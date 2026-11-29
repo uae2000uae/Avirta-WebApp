@@ -19,11 +19,14 @@
     "created_at": "2025-05-29T20:28:45.411824",
     "explanation": "Jurassic Park is set on Isla Nublar, a fictional island located off the coast of Costa Rica. It serves as the location for the dinosaur theme park created by John Hammond.",
     "id": "Q0000999",
-    "points": 100,
+    "points": 200,
     "question": "What is the name of the island where Jurassic Park is set?",
     "type": "text",
-    "updated_at": "2025-09-21T16:35:14.379536",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "Nublar"
+    ]
   },
   {
     "active": true,
@@ -82,13 +85,17 @@
     "category_id": "jurassic_park",
     "correct_answer": "InGen",
     "created_at": "2025-05-29T20:28:45.457341",
-    "explanation": "InGen, short for International Genetic Technologies, is the company that created the dinosaurs in the Jurassic Park and Jurassic World films.",
+    "explanation": "InGen (International Genetic Technologies) is Hammond's company; it cloned the dinosaurs for Jurassic Park and was later bought by Masrani Global.",
     "id": "Q0001006",
-    "points": 100,
-    "question": "Which company is responsible for creating the dinosaurs in Jurassic World?",
+    "points": 300,
+    "question": "In the original Jurassic Park (1993), what is the name of John Hammond's genetics company that cloned the dinosaurs?",
     "type": "text",
-    "updated_at": "2025-09-21T16:35:21.752783",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "International Genetic Technologies",
+      "InGen Inc."
+    ]
   },
   {
     "active": true,
@@ -97,11 +104,15 @@
     "created_at": "2025-05-29T20:28:45.463345",
     "explanation": "The Indominus rex is a fictional genetically modified dinosaur introduced in the film Jurassic World. It was created by combining the DNA of several dinosaurs and modern animals.",
     "id": "Q0001007",
-    "points": 100,
+    "points": 200,
     "question": "What is the name of the genetically modified dinosaur introduced in Jurassic World?",
     "type": "text",
-    "updated_at": "2025-09-21T16:35:21.752783",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "Indominus",
+      "I. rex"
+    ]
   },
   {
     "active": true,
@@ -113,8 +124,12 @@
     "points": 200,
     "question": "What is the name of John Hammond's granddaughter in the original Jurassic Park film?",
     "type": "text",
-    "updated_at": "2025-09-21T16:35:21.752783",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "Lex",
+      "Alexis Murphy"
+    ]
   },
   {
     "active": true,
@@ -123,11 +138,14 @@
     "created_at": "2025-05-29T20:28:45.490347",
     "explanation": "Chris Pratt played the role of Owen Grady, a dinosaur researcher and trainer, in the film Jurassic World.",
     "id": "Q0001011",
-    "points": 200,
+    "points": 100,
     "question": "Which actor portrayed Owen Grady in the film Jurassic World?",
     "type": "text",
-    "updated_at": "2025-09-21T16:35:21.752783",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "Pratt"
+    ]
   },
   {
     "active": true,
@@ -139,21 +157,26 @@
     "points": 200,
     "question": "What is the name of the second film in the Jurassic Park series?",
     "type": "text",
-    "updated_at": "2025-09-21T16:35:30.671572",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "The Lost World",
+      "Jurassic Park 2"
+    ]
   },
   {
     "active": true,
     "category_id": "jurassic_park",
-    "correct_answer": "Velociraptor",
+    "correct_answer": "Montana",
     "created_at": "2025-05-29T20:28:45.504345",
-    "explanation": "In the opening scenes of 'Jurassic Park', Dr. Alan Grant is shown excavating and studying a Velociraptor skeleton in Montana.",
+    "explanation": "The opening caption places the dig in the badlands near the fictional town of Snakewater, Montana; the scenes were actually filmed in California.",
     "id": "Q0001013",
-    "points": 200,
-    "question": "Which dinosaur does Dr. Alan Grant study in Montana at the beginning of Jurassic Park?",
+    "points": 300,
+    "question": "At the start of Jurassic Park (1993), Alan Grant and Ellie Sattler are digging up a raptor skeleton in the badlands of which US state?",
     "type": "text",
-    "updated_at": "2025-09-21T16:35:30.671572",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": []
   },
   {
     "active": true,
@@ -189,10 +212,14 @@
     "explanation": "Dr. Henry Wu is the chief geneticist in the Jurassic Park series, responsible for the creation and cloning of the dinosaurs.",
     "id": "Q0001016",
     "points": 200,
-    "question": "Who is the head geneticist responsible for dinosaur cloning in the Jurassic Park series?",
+    "question": "In the Jurassic Park and Jurassic World films, who is InGen's chief geneticist, responsible for cloning the dinosaurs?",
     "type": "text",
-    "updated_at": "2025-09-21T16:35:30.671572",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "Henry Wu",
+      "Wu"
+    ]
   },
   {
     "active": true,
@@ -223,67 +250,19 @@
   {
     "active": true,
     "category_id": "jurassic_park",
-    "correct_answer": "Velociraptor",
-    "created_at": "2025-05-29T20:28:45.544878",
-    "explanation": "Blue is a Velociraptor in 'Jurassic World'. She is known for her intelligence, loyalty to her trainer Owen Grady, and distinctive blue stripe.",
-    "id": "Q0001019",
-    "points": 300,
-    "question": "In 'Jurassic World', what species of dinosaur is Blue?",
-    "type": "text",
-    "updated_at": "2025-09-21T16:35:40.393137",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "Dr. Ian Malcolm",
-    "created_at": "2025-05-29T20:28:45.550871",
-    "explanation": "Dr. Ian Malcolm, a mathematician and chaos theorist, is the character who delivers the iconic line 'Life finds a way' in 'Jurassic Park', highlighting the unpredictability of nature.",
-    "id": "Q0001020",
-    "points": 300,
-    "question": "Which character from 'Jurassic Park' famously says, 'Life finds a way'?",
-    "type": "text",
-    "updated_at": "2025-09-21T16:35:40.393137",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "Biosyn",
-    "created_at": "2025-05-29T20:28:45.556871",
-    "explanation": "In Crichton's novel, Lewis Dodgson of the rival company Biosyn pays InGen programmer Dennis Nedry to smuggle frozen dinosaur embryos off Isla Nublar.",
-    "id": "Q0001021",
-    "points": 300,
-    "question": "In Michael Crichton's novel 'Jurassic Park', which rival genetics company, represented by Lewis Dodgson, pays Dennis Nedry to steal dinosaur embryos?",
-    "type": "text",
-    "updated_at": "2026-11-12T07:00:13",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
     "correct_answer": "Dr. Ian Malcolm",
     "created_at": "2025-05-29T20:28:45.563875",
     "explanation": "Dr. Ian Malcolm is a mathematician who specializes in chaos theory. He is one of the main characters in Jurassic Park, known for his skepticism about the park's safety.",
     "id": "Q0001022",
-    "points": 300,
+    "points": 200,
     "question": "Which character in Jurassic Park is a mathematician?",
     "type": "text",
-    "updated_at": "2025-11-14T18:40:32.041079",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "Dilophosaurus",
-    "created_at": "2025-05-29T20:28:45.575881",
-    "explanation": "The Dilophosaurus is depicted in Jurassic Park as having a frill and the ability to spit venom, although these traits are fictionalized for the movie.",
-    "id": "Q0001024",
-    "points": 300,
-    "question": "What is the name of the dinosaur with a frill and venomous spit in Jurassic Park?",
-    "type": "text",
-    "updated_at": "2025-11-14T18:47:21.135622",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "Ian Malcolm",
+      "Malcolm"
+    ]
   },
   {
     "active": true,
@@ -292,11 +271,14 @@
     "created_at": "2025-05-29T20:28:45.582885",
     "explanation": "Mount Sibo is the volcano on Isla Nublar that erupts in Jurassic World: Fallen Kingdom, threatening the island's dinosaur inhabitants.",
     "id": "Q0001025",
-    "points": 300,
+    "points": 400,
     "question": "What is the name of the volcano that threatens Isla Nublar in Jurassic World: Fallen Kingdom?",
     "type": "text",
-    "updated_at": "2025-11-14T19:05:42.888864",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "Sibo"
+    ]
   },
   {
     "active": true,
@@ -305,10 +287,10 @@
     "created_at": "2025-05-29T20:28:45.588878",
     "explanation": "Blue is the name of the Velociraptor that Owen Grady trains in Jurassic World. She is known for her intelligence and loyalty to Owen.",
     "id": "Q0001026",
-    "points": 300,
+    "points": 200,
     "question": "What is the name of Owen Grady’s main trained raptor in Jurassic World?",
     "type": "text",
-    "updated_at": "2025-11-14T18:51:47.639305",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 1
   },
   {
@@ -318,11 +300,15 @@
     "created_at": "2025-05-29T20:28:45.594879",
     "explanation": "In The Lost World: Jurassic Park, a T. rex is transported to San Diego where it escapes and causes chaos, highlighting the dangers of bringing dinosaurs to the mainland.",
     "id": "Q0001027",
-    "points": 300,
-    "question": "In which movie does a T. rex rampage through San Diego?",
+    "points": 200,
+    "question": "In which Jurassic Park film does a T. rex rampage through the streets of San Diego?",
     "type": "text",
-    "updated_at": "2025-11-14T18:53:42.020259",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "The Lost World",
+      "Jurassic Park 2"
+    ]
   },
   {
     "active": true,
@@ -334,34 +320,28 @@
     "points": 300,
     "question": "In the original Jurassic Park film, what is the name of the chief engineer, played by Samuel L. Jackson, who is killed while trying to restore the park's power?",
     "type": "text",
-    "updated_at": "2026-11-12T07:00:13",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "Arnold"
+    ]
   },
   {
     "active": true,
     "category_id": "jurassic_park",
     "correct_answer": "Velociraptor",
     "created_at": "2025-05-29T20:28:45.614874",
-    "explanation": "In the original Jurassic Park film, Velociraptors are depicted as highly intelligent predators, capable of problem-solving and strategic thinking.",
+    "explanation": "Game warden Robert Muldoon warns that the Velociraptors show extreme, even problem-solving, intelligence - especially the big one.",
     "id": "Q0001030",
-    "points": 300,
-    "question": "Which dinosaur is described as the most intelligent in the original Jurassic Park film?",
+    "points": 200,
+    "question": "In Jurassic Park (1993), which dinosaurs does the park's game warden say show 'extreme intelligence, even problem-solving intelligence'?",
     "type": "text",
-    "updated_at": "2025-09-21T16:35:58.107835",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "Dr. Henry Wu",
-    "created_at": "2025-05-29T20:28:45.620879",
-    "explanation": "Dr. Henry Wu, a geneticist working for InGen, is responsible for creating the Indoraptor, a hybrid dinosaur introduced in Jurassic World: Fallen Kingdom.",
-    "id": "Q0001031",
-    "points": 300,
-    "question": "Who is the creator of the Indoraptor in the Jurassic Park series?",
-    "type": "text",
-    "updated_at": "2025-09-21T16:35:58.107835",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "Raptors",
+      "Velociraptors"
+    ]
   },
   {
     "active": true,
@@ -371,10 +351,14 @@
     "explanation": "Jurassic Park III features a scene where the characters are attacked by pteranodons in a large aviary, showcasing the dangers of these flying reptiles.",
     "id": "Q0001032",
     "points": 300,
-    "question": "In which Jurassic Park movie do pteranodons attack people in an aviary?",
+    "question": "In which film are the main characters attacked by Pteranodons inside a giant bird cage on Isla Sorna?",
     "type": "text",
-    "updated_at": "2025-09-21T16:35:58.107835",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "JP3",
+      "Jurassic Park 3"
+    ]
   },
   {
     "active": true,
@@ -383,11 +367,14 @@
     "created_at": "2025-05-29T20:28:45.632891",
     "explanation": "Dennis Nedry, a computer programmer at Jurassic Park, sabotages the park's security systems to steal dinosaur embryos, leading to the park's catastrophic failure.",
     "id": "Q0001033",
-    "points": 300,
+    "points": 200,
     "question": "Who is responsible for sabotaging Jurassic Park's security systems in the first film?",
     "type": "text",
-    "updated_at": "2025-11-14T19:04:09.859314",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "Nedry"
+    ]
   },
   {
     "active": true,
@@ -399,34 +386,28 @@
     "points": 300,
     "question": "In Jurassic World, what is the name of Claire Dearing's older nephew, who visits the park with his younger brother Gray?",
     "type": "text",
-    "updated_at": "2026-11-12T07:00:13",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "Zach"
+    ]
   },
   {
     "active": true,
     "category_id": "jurassic_park",
     "correct_answer": "Rexy",
     "created_at": "2025-05-29T20:28:45.645418",
-    "explanation": "Rexy is the nickname given to the Tyrannosaurus rex that first appeared in the original Jurassic Park film and returned in Jurassic World: Fallen Kingdom.",
+    "explanation": "Fans and the filmmakers call the original park's female T. rex 'Rexy'; she returns in Jurassic World, Fallen Kingdom and Dominion.",
     "id": "Q0001035",
     "points": 300,
-    "question": "What is the name of the T. rex in Jurassic World: Fallen Kingdom?",
+    "question": "What nickname is commonly given to the Tyrannosaurus rex that appears in both Jurassic Park (1993) and the Jurassic World films?",
     "type": "text",
-    "updated_at": "2025-11-14T19:05:17.563397",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "Dr. Henry Wu",
-    "created_at": "2025-05-29T20:28:45.658416",
-    "explanation": "Dr. Henry Wu is a geneticist responsible for cloning dinosaurs in Jurassic Park. He is a key character in the development of the park's dinosaur attractions.",
-    "id": "Q0001037",
-    "points": 300,
-    "question": "What is the full name of the scientist who cloned the first dinosaur in Jurassic Park?",
-    "type": "text",
-    "updated_at": "2025-11-14T18:51:14.446032",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "Rexie",
+      "Rexi"
+    ]
   },
   {
     "active": true,
@@ -435,11 +416,14 @@
     "created_at": "2025-05-29T20:28:45.665417",
     "explanation": "Las Cinco Muertes ('The Five Deaths') is a fictional island chain off Costa Rica. It includes Isla Sorna, where InGen bred its dinosaurs. Isla Nublar, home of Jurassic Park and Jurassic World, is a separate island.",
     "id": "Q0001038",
-    "points": 400,
+    "points": 500,
     "question": "In the Jurassic Park franchise, what is the name of the fictional island chain off Costa Rica that includes Isla Sorna, InGen's 'Site B'?",
     "type": "text",
-    "updated_at": "2026-11-12T07:00:13",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "The Five Deaths"
+    ]
   },
   {
     "active": true,
@@ -451,8 +435,12 @@
     "points": 400,
     "question": "Which actor plays geneticist Dr. Henry Wu in both Jurassic Park (1993) and Jurassic World: Dominion (2022)?",
     "type": "text",
-    "updated_at": "2026-11-12T07:00:13",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "BD Wong",
+      "Bradley Darryl Wong"
+    ]
   },
   {
     "active": true,
@@ -461,11 +449,14 @@
     "created_at": "2025-05-29T20:28:45.677424",
     "explanation": "In The Lost World: Jurassic Park, Cathy Bowman is the young girl who is attacked by a group of Compsognathus, also known as Compys, while vacationing with her family on Isla Sorna.",
     "id": "Q0001040",
-    "points": 400,
+    "points": 500,
     "question": "What is the name of the little girl who is attacked by Compys in The Lost World: Jurassic Park?",
     "type": "text",
-    "updated_at": "2025-09-21T16:36:17.151444",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "Cathy"
+    ]
   },
   {
     "active": true,
@@ -490,21 +481,11 @@
     "points": 300,
     "question": "What is the name of the young scientist who assists Dr. Alan Grant in Jurassic Park III?",
     "type": "text",
-    "updated_at": "2025-09-21T16:36:17.151444",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "Robert Muldoon",
-    "created_at": "2025-05-29T20:28:45.699427",
-    "explanation": "In Jurassic Park, the character Robert Muldoon, a game warden, utters the line 'Clever girl' just before he is ambushed and killed by a Velociraptor, highlighting the intelligence of the dinosaurs.",
-    "id": "Q0001043",
-    "points": 300,
-    "question": "Which character in Jurassic Park says, 'Clever girl,' before being attacked by a Velociraptor?",
-    "type": "text",
-    "updated_at": "2025-11-14T18:50:10.886157",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 1,
+    "acceptable_answers": [
+      "Billy"
+    ]
   },
   {
     "active": true,
@@ -513,11 +494,15 @@
     "created_at": "2025-05-29T20:28:45.705422",
     "explanation": "Dr. Ellie Sattler is the paleobotanist in the original Jurassic Park film. She is a key character who analyzes plant life on the island and helps the group survive the dinosaur outbreak.",
     "id": "Q0001044",
-    "points": 300,
+    "points": 200,
     "question": "What is the name of the paleobotanist featured in the original Jurassic Park?",
     "type": "text",
-    "updated_at": "2025-09-21T16:36:17.151444",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 0,
+    "acceptable_answers": [
+      "Ellie Sattler",
+      "Ellie"
+    ]
   },
   {
     "active": true,
@@ -539,11 +524,14 @@
     "created_at": "2025-05-29T20:28:45.717423",
     "explanation": "Biosyn Genetics, headed by CEO Lewis Dodgson, runs a dinosaur sanctuary in the Dolomites and secretly engineers the prehistoric locusts that threaten global crops.",
     "id": "Q0001046",
-    "points": 400,
+    "points": 300,
     "question": "In 'Jurassic World Dominion', what is the name of the genetics company, run by Lewis Dodgson, that serves as the main corporate antagonist?",
     "type": "text",
-    "updated_at": "2026-11-12T07:00:13",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 0,
+    "acceptable_answers": [
+      "Biosyn Genetics"
+    ]
   },
   {
     "active": true,
@@ -552,11 +540,14 @@
     "created_at": "2025-05-29T20:28:45.723425",
     "explanation": "Jeff Goldblum portrays Dr. Ian Malcolm, a mathematician and chaos theorist, in both 'Jurassic Park' and 'Jurassic World: Fallen Kingdom'.",
     "id": "Q0001047",
-    "points": 300,
+    "points": 200,
     "question": "Which actor appears in both 'Jurassic Park' and 'Jurassic World: Fallen Kingdom' as Dr. Ian Malcolm?",
     "type": "text",
-    "updated_at": "2025-09-21T16:36:25.264061",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 0,
+    "acceptable_answers": [
+      "Goldblum"
+    ]
   },
   {
     "active": true,
@@ -599,19 +590,6 @@
   {
     "active": true,
     "category_id": "jurassic_park",
-    "correct_answer": "True",
-    "created_at": "2025-05-31T19:16:56.592649",
-    "explanation": "In 'Jurassic Park,' a power outage occurs due to sabotage, which disables the electric fences and allows the dinosaurs to escape their enclosures.",
-    "id": "Q0001177",
-    "points": 200,
-    "question": "In 'Jurassic Park,' the power outage allows the dinosaurs to escape their enclosures.",
-    "type": "true_false",
-    "updated_at": "2026-11-12T06:30:44",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
     "correct_answer": "Brachiosaurus",
     "created_at": "2025-05-31T19:16:56.625181",
     "explanation": "In the original 'Jurassic Park' film, the first dinosaur the visitors encounter is a Brachiosaurus, which they see while traveling through the park in jeeps.",
@@ -643,44 +621,6 @@
     ],
     "points": 200,
     "question": "In 'The Lost World: Jurassic Park,' what does the T. rex eat in San Diego?",
-    "type": "multiple_choice",
-    "updated_at": "2025-09-21T16:36:33.569576",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "Dilophosaurus",
-    "created_at": "2025-05-31T19:16:56.689173",
-    "explanation": "In the original 'Jurassic Park,' the Dilophosaurus is depicted as spitting venom at Dennis Nedry, leading to his demise.",
-    "id": "Q0001180",
-    "options": [
-      "Dilophosaurus",
-      "Velociraptor",
-      "Compsognathus",
-      "Gallimimus"
-    ],
-    "points": 200,
-    "question": "What dinosaur is known for spitting venom at Dennis Nedry in the original 'Jurassic Park'?",
-    "type": "multiple_choice",
-    "updated_at": "2025-09-21T16:36:33.569576",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "Indominus rex",
-    "created_at": "2025-05-31T19:16:56.722685",
-    "explanation": "In 'Jurassic World,' the Indominus rex is a genetically engineered hybrid dinosaur created by combining the DNA of multiple species to create a new, formidable predator.",
-    "id": "Q0001181",
-    "options": [
-      "Indominus rex",
-      "Spinosaurus",
-      "Giganotosaurus",
-      "Allosaurus"
-    ],
-    "points": 200,
-    "question": "In 'Jurassic World,' what is the name of the genetically engineered hybrid dinosaur?",
     "type": "multiple_choice",
     "updated_at": "2025-09-21T16:36:33.569576",
     "use_count": 1
@@ -730,29 +670,10 @@
       "Aboard the ship Arcadia",
       "Inside the Jurassic World visitor center"
     ],
-    "points": 200,
+    "points": 300,
     "question": "In 'Jurassic World: Fallen Kingdom,' where does Owen Grady first track down Blue the Velociraptor?",
     "type": "multiple_choice",
-    "updated_at": "2026-11-12T07:00:13",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "John Hammond",
-    "created_at": "2025-05-31T19:16:56.863290",
-    "explanation": "John Hammond is the visionary billionaire who founded Jurassic Park, as depicted in the original 'Jurassic Park' film and novel. He envisioned a theme park where visitors could see living dinosaurs.",
-    "id": "Q0001185",
-    "options": [
-      "John Hammond",
-      "Simon Masrani",
-      "Henry Wu",
-      "Roland Tembo"
-    ],
-    "points": 100,
-    "question": "What is the name of the billionaire who originally created Jurassic Park?",
-    "type": "multiple_choice",
-    "updated_at": "2025-09-21T16:36:42.583408",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 1
   },
   {
@@ -760,7 +681,7 @@
     "category_id": "jurassic_park",
     "correct_answer": "Mosasaurus",
     "created_at": "2025-05-31T19:16:56.900294",
-    "explanation": "In 'Jurassic World', the Mosasaurus is a massive aquatic reptile that is featured in a spectacular feeding show where it leaps from the water to snatch a shark, highlighting the park's attractions.",
+    "explanation": "The Mosasaurus show is a park highlight: the huge marine reptile (not a dinosaur) leaps from its lagoon to grab a shark.",
     "id": "Q0001186",
     "options": [
       "Mosasaurus",
@@ -769,41 +690,9 @@
       "Baryonyx"
     ],
     "points": 100,
-    "question": "In 'Jurassic World,' what aquatic dinosaur leaps out of the water to eat a shark during a show?",
+    "question": "In 'Jurassic World,' which giant marine reptile leaps out of the water to eat a shark during a park show?",
     "type": "multiple_choice",
-    "updated_at": "2025-09-27T10:50:49.579725",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "True",
-    "created_at": "2025-05-31T19:16:56.938817",
-    "explanation": "In 'Jurassic Park III,' Eric Kirby is stranded on Isla Sorna after a parasailing accident. He manages to survive alone for several weeks until he is found by his parents and Dr. Alan Grant.",
-    "id": "Q0001187",
-    "points": 200,
-    "question": "In 'Jurassic Park III,' Eric Kirby survives alone on Isla Sorna for weeks.",
-    "type": "true_false",
-    "updated_at": "2026-11-12T06:30:44",
-    "use_count": 0
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "A resonating chamber",
-    "created_at": "2025-05-31T19:16:56.975813",
-    "explanation": "In 'Jurassic Park III,' it is discovered that the raptors use a resonating chamber to communicate with each other. Dr. Alan Grant uses a replica of this chamber to interact with them.",
-    "id": "Q0001188",
-    "options": [
-      "A resonating chamber",
-      "Fire",
-      "Water",
-      "Lights"
-    ],
-    "points": 200,
-    "question": "What do the raptors use to communicate in 'Jurassic Park III'?",
-    "type": "multiple_choice",
-    "updated_at": "2025-09-27T10:09:54.205020",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 1
   },
   {
@@ -819,10 +708,10 @@
       "Dilophosaurus",
       "Brachiosaurus"
     ],
-    "points": 300,
+    "points": 100,
     "question": "In 'Jurassic Park,' which dinosaur attacks the stranded tour vehicles during the storm?",
     "type": "multiple_choice",
-    "updated_at": "2026-11-12T07:00:13",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 1
   },
   {
@@ -857,61 +746,10 @@
       "Zach Mitchell",
       "Dr. Wu"
     ],
-    "points": 200,
+    "points": 100,
     "question": "In 'Jurassic World,' who is the trainer that works closely with the raptors?",
     "type": "multiple_choice",
-    "updated_at": "2026-11-12T07:00:13",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "A pile of droppings",
-    "created_at": "2025-05-31T19:16:57.130157",
-    "explanation": "Dr. Ellie Sattler examines a pile of droppings in the Triceratops's enclosure to determine if the dinosaur's illness is related to something it ingested.",
-    "id": "Q0001192",
-    "options": [
-      "A pile of droppings",
-      "A nest of eggs",
-      "A dead animal",
-      "A broken fence"
-    ],
-    "points": 200,
-    "question": "In 'Jurassic Park,' what does Dr. Ellie Sattler find in the sick Triceratops's enclosure?",
-    "type": "multiple_choice",
-    "updated_at": "2025-09-26T20:31:03.900423",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "True",
-    "created_at": "2025-05-31T19:16:57.169151",
-    "explanation": "In 'The Lost World: Jurassic Park,' a T. rex escapes from a cargo ship and causes chaos in San Diego, which is a pivotal scene in the movie.",
-    "id": "Q0001193",
-    "points": 200,
-    "question": "In 'The Lost World: Jurassic Park,' a T. rex rampages through San Diego.",
-    "type": "true_false",
-    "updated_at": "2026-11-12T06:30:44",
-    "use_count": 0
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "Spinosaurus",
-    "created_at": "2025-05-31T19:16:57.210085",
-    "explanation": "The Spinosaurus is responsible for the plane crash in 'Jurassic Park III' as it attacks the aircraft, causing it to crash-land on the island.",
-    "id": "Q0001194",
-    "options": [
-      "Spinosaurus",
-      "Velociraptor",
-      "T. rex",
-      "Pteranodon"
-    ],
-    "points": 300,
-    "question": "In 'Jurassic Park III,' which dinosaur is responsible for the plane crash?",
-    "type": "multiple_choice",
-    "updated_at": "2025-09-21T16:36:59.544568",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 1
   },
   {
@@ -927,29 +765,10 @@
       "Sammy",
       "Brooklynn"
     ],
-    "points": 200,
+    "points": 300,
     "question": "In 'Jurassic World: Camp Cretaceous,' what is the name of the main character who wins a chance to attend the camp?",
     "type": "multiple_choice",
-    "updated_at": "2025-09-21T16:36:59.544568",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "Velociraptor",
-    "created_at": "2025-05-31T19:16:57.293275",
-    "explanation": "In 'Jurassic Park,' Velociraptors chase Tim and Lex in the kitchen, showcasing their intelligence and hunting abilities in a tense and thrilling scene.",
-    "id": "Q0001196",
-    "options": [
-      "Velociraptor",
-      "T. rex",
-      "Dilophosaurus",
-      "Triceratops"
-    ],
-    "points": 200,
-    "question": "Which dinosaur chases Tim and Lex in the kitchen in 'Jurassic Park'?",
-    "type": "multiple_choice",
-    "updated_at": "2025-09-26T21:37:19.305926",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 1
   },
   {
@@ -965,10 +784,10 @@
       "Hurricane",
       "Wildfire"
     ],
-    "points": 200,
+    "points": 100,
     "question": "In 'Jurassic World: Fallen Kingdom,' what natural disaster threatens to wipe out the dinosaurs on Isla Nublar?",
     "type": "multiple_choice",
-    "updated_at": "2026-11-12T07:00:13",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 1
   },
   {
@@ -1012,25 +831,6 @@
   {
     "active": true,
     "category_id": "jurassic_park",
-    "correct_answer": "Dr. Henry Wu",
-    "created_at": "2025-05-31T19:16:57.467349",
-    "explanation": "Dr. Henry Wu is the lead geneticist in the Jurassic World series, responsible for the creation and genetic modification of dinosaurs.",
-    "id": "Q0001200",
-    "options": [
-      "Dr. Henry Wu",
-      "Dr. Alan Grant",
-      "Simon Masrani",
-      "Dr. Ian Malcolm"
-    ],
-    "points": 200,
-    "question": "Who is the lead geneticist responsible for creating the dinosaurs in the Jurassic World movies?",
-    "type": "multiple_choice",
-    "updated_at": "2025-09-27T11:46:03.522814",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
     "correct_answer": "True",
     "created_at": "2025-05-31T19:16:57.510370",
     "explanation": "In 'Jurassic Park III,' the Spinosaurus defeats the T. rex in a fight, showcasing its strength and dominance.",
@@ -1054,10 +854,10 @@
       "Indominus rex",
       "Spinoraptor"
     ],
-    "points": 200,
+    "points": 400,
     "question": "In 'Jurassic World: Camp Cretaceous,' which hybrid dinosaur is introduced after being kept in cryogenic stasis in Dr. Henry Wu's secret lab on Isla Nublar?",
     "type": "multiple_choice",
-    "updated_at": "2026-11-12T07:00:13",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 1
   },
   {
@@ -1073,10 +873,10 @@
       "Sarah Harding",
       "Eddie Carr"
     ],
-    "points": 200,
+    "points": 300,
     "question": "In 'The Lost World: Jurassic Park,' who tranquilizes the male T. rex on Isla Sorna so it can be captured?",
     "type": "multiple_choice",
-    "updated_at": "2026-11-12T07:00:13",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 1
   },
   {
@@ -1092,10 +892,10 @@
       "A large cooking pot",
       "A puddle on the floor"
     ],
-    "points": 200,
+    "points": 300,
     "question": "In the kitchen scene of 'Jurassic Park,' a Velociraptor is fooled into lunging at Lex's reflection. Where does it see the reflection?",
     "type": "multiple_choice",
-    "updated_at": "2026-11-12T07:00:13",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 1
   },
   {
@@ -1139,19 +939,6 @@
   {
     "active": true,
     "category_id": "jurassic_park",
-    "correct_answer": "True",
-    "created_at": "2025-05-31T19:16:57.836710",
-    "explanation": "Alan Grant is a paleontologist who studies dinosaur fossils, while Ellie Sattler is a paleobotanist who studies prehistoric plants.",
-    "id": "Q0001208",
-    "points": 200,
-    "question": "In 'Jurassic Park,' Dr. Alan Grant is a paleontologist and Dr. Ellie Sattler is a paleobotanist.",
-    "type": "true_false",
-    "updated_at": "2026-11-12T07:00:13",
-    "use_count": 0
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
     "correct_answer": "Brachiosaurus",
     "created_at": "2025-05-31T19:16:57.885719",
     "explanation": "After the T. rex attack, Dr. Grant and the children find refuge in a tree where they encounter a Brachiosaurus, a large herbivorous dinosaur.",
@@ -1171,44 +958,6 @@
   {
     "active": true,
     "category_id": "jurassic_park",
-    "correct_answer": "Ray Arnold",
-    "created_at": "2025-05-31T19:16:57.936874",
-    "explanation": "Ray Arnold, played by Samuel L. Jackson, heads to the maintenance shed to restore power and is killed by Velociraptors. Ellie Sattler later turns the power back on.",
-    "id": "Q0001210",
-    "options": [
-      "Ray Arnold",
-      "Robert Muldoon",
-      "Donald Gennaro",
-      "Ian Malcolm"
-    ],
-    "points": 300,
-    "question": "In 'Jurassic Park,' which character goes to the maintenance shed to restore the park's power but is killed by Velociraptors?",
-    "type": "multiple_choice",
-    "updated_at": "2026-11-12T07:00:13",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "Isla Nublar",
-    "created_at": "2025-05-31T19:16:57.986265",
-    "explanation": "Isla Nublar is the fictional island off the coast of Costa Rica where the Jurassic World theme park is built.",
-    "id": "Q0001211",
-    "options": [
-      "Isla Nublar",
-      "Isla Sorna",
-      "Isla Muerta",
-      "Isla Pena"
-    ],
-    "points": 200,
-    "question": "What is the name of the island where 'Jurassic World' is built?",
-    "type": "multiple_choice",
-    "updated_at": "2025-09-27T11:13:17.316115",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
     "correct_answer": "Ankylosaurus",
     "created_at": "2025-05-31T19:16:58.036861",
     "explanation": "Bumpy is an Ankylosaurus, a type of armored dinosaur known for its club-like tail, which is featured prominently in the animated series 'Jurassic World: Camp Cretaceous.'",
@@ -1219,29 +968,10 @@
       "Velociraptor",
       "Stygimoloch"
     ],
-    "points": 200,
+    "points": 300,
     "question": "In 'Jurassic World: Camp Cretaceous,' what kind of dinosaur is Bumpy?",
     "type": "multiple_choice",
-    "updated_at": "2025-11-24T20:38:58.849991",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "Owen Grady",
-    "created_at": "2025-05-31T19:16:58.088985",
-    "explanation": "Owen Grady, played by Chris Pratt, raised and trained Blue and the other raptors at Jurassic World. His bond with Blue is central to 'Jurassic World: Fallen Kingdom.'",
-    "id": "Q0001213",
-    "options": [
-      "Owen Grady",
-      "Claire Dearing",
-      "Simon Masrani",
-      "Henry Wu"
-    ],
-    "points": 200,
-    "question": "In the 'Jurassic World' films, which character trained the Velociraptor Blue and her pack?",
-    "type": "multiple_choice",
-    "updated_at": "2026-11-12T07:00:13",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 1
   },
   {
@@ -1276,10 +1006,10 @@
       "Ray Arnold",
       "Tim Murphy"
     ],
-    "points": 300,
-    "question": "Which character in 'Jurassic Park' gets covered in dinosaur droppings while investigating why a Triceratops is sick?",
+    "points": 200,
+    "question": "Which character in 'Jurassic Park' plunges her arms into a huge pile of dinosaur droppings while investigating a sick Triceratops?",
     "type": "multiple_choice",
-    "updated_at": "2025-09-21T16:37:34.694649",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -1295,10 +1025,10 @@
       "Yaz",
       "Darius"
     ],
-    "points": 300,
+    "points": 400,
     "question": "In 'Jurassic World: Camp Cretaceous,' which camper is revealed to be a spy for Mantah Corp?",
     "type": "multiple_choice",
-    "updated_at": "2025-09-21T16:37:34.694649",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -1342,20 +1072,20 @@
   {
     "active": true,
     "category_id": "jurassic_park",
-    "correct_answer": "Climbing through the ceiling",
+    "correct_answer": "Climbing into the ceiling",
     "created_at": "2025-05-31T19:16:58.415137",
-    "explanation": "In 'Jurassic Park,' the characters escape the velociraptors in the visitor center by climbing through the ceiling, using the air ducts to safely navigate away from the dinosaurs.",
+    "explanation": "They push up the ceiling panels and crawl through the space above the control room while a raptor jumps up after them.",
     "id": "Q0001219",
     "options": [
-      "Climbing through the ceiling",
+      "Climbing into the ceiling",
       "Running through the kitchen",
       "Hiding in a freezer",
       "Jumping out a window"
     ],
     "points": 300,
-    "question": "In 'Jurassic Park,' how do the characters escape the velociraptors in the visitor center?",
+    "question": "In 'Jurassic Park,' how do Grant, Ellie, Lex and Tim escape the raptor breaking into the visitor center's control room?",
     "type": "multiple_choice",
-    "updated_at": "2025-09-21T16:37:45.972058",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -1371,37 +1101,18 @@
       "Gunnar Eversol",
       "Henry Wu"
     ],
-    "points": 300,
+    "points": 400,
     "question": "In 'Jurassic World: Fallen Kingdom,' which aide to Benjamin Lockwood secretly plans to sell the rescued dinosaurs at auction?",
     "type": "multiple_choice",
-    "updated_at": "2026-11-12T07:00:13",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "Unpredictability of nature",
-    "created_at": "2025-05-31T19:16:58.530690",
-    "explanation": "Dr. Ian Malcolm warns against cloning dinosaurs in 'Jurassic Park' due to the unpredictability of nature, emphasizing that humans cannot control the complex systems of life.",
-    "id": "Q0001221",
-    "options": [
-      "Unpredictability of nature",
-      "Expense",
-      "Tourist danger",
-      "Outdated technology"
-    ],
-    "points": 300,
-    "question": "What is the main reason Dr. Ian Malcolm warns against cloning dinosaurs in the original 'Jurassic Park'?",
-    "type": "multiple_choice",
-    "updated_at": "2025-09-21T16:37:45.972058",
-    "use_count": 0
   },
   {
     "active": true,
     "category_id": "jurassic_park",
     "correct_answer": "Velociraptor eggs",
     "created_at": "2025-05-31T19:16:58.589678",
-    "explanation": "In the movie 'Jurassic Park III,' the main characters steal Velociraptor eggs, which prompts the raptors to pursue them to retrieve their stolen eggs.",
+    "explanation": "Billy Brennan takes two Velociraptor eggs from a nest, and the raptors track the group to get them back.",
     "id": "Q0001222",
     "options": [
       "Velociraptor eggs",
@@ -1409,10 +1120,10 @@
       "Pteranodon eggs",
       "Spinosaurus eggs"
     ],
-    "points": 300,
-    "question": "In 'Jurassic Park III,' what kind of eggs do the main characters steal, causing the raptors to chase them?",
+    "points": 200,
+    "question": "In 'Jurassic Park III,' what kind of eggs does Grant's assistant secretly take from a nest, causing a pack to hunt the group?",
     "type": "multiple_choice",
-    "updated_at": "2025-09-21T16:37:56.409730",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -1420,18 +1131,18 @@
     "category_id": "jurassic_park",
     "correct_answer": "Baby T. rex",
     "created_at": "2025-05-31T19:16:58.648216",
-    "explanation": "In 'The Lost World: Jurassic Park,' the T. rex is attracted to the ship in San Diego by using its offspring, the Baby T. rex, as bait.",
+    "explanation": "Malcolm and Harding take the infant T. rex from InGen's facility and use it to lead the parent back to the cargo ship.",
     "id": "Q0001223",
     "options": [
       "Baby T. rex",
-      "Goat",
-      "Emergency lights",
+      "A live goat",
+      "Flashing emergency lights",
       "Recorded dinosaur sounds"
     ],
     "points": 300,
-    "question": "In 'The Lost World: Jurassic Park,' what device is used to attract the T. rex to the ship in San Diego?",
+    "question": "In 'The Lost World: Jurassic Park,' what do Ian Malcolm and Sarah Harding use to lure the adult T. rex back to the ship in San Diego?",
     "type": "multiple_choice",
-    "updated_at": "2025-09-27T12:20:28.720646",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 1
   },
   {
@@ -1451,19 +1162,6 @@
     "question": "In 'Jurassic Park,' Lex recognizes the control room computer and exclaims 'I know this!' What kind of system does she say it is?",
     "type": "multiple_choice",
     "updated_at": "2026-11-12T07:00:13",
-    "use_count": 0
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "Mosasaurus",
-    "created_at": "2025-05-31T19:16:58.826518",
-    "explanation": "At the end of 'Jurassic World,' the Mosasaurus drags the Indominus rex into the lagoon, killing it.",
-    "id": "Q0001226",
-    "points": 300,
-    "question": "What type of dinosaur kills the Indominus rex at the end of 'Jurassic World'?",
-    "type": "text",
-    "updated_at": "2025-09-21T16:37:56.409730",
     "use_count": 0
   },
   {
@@ -1498,10 +1196,10 @@
       "Roland Tembo",
       "Ajay Sidhu"
     ],
-    "points": 400,
+    "points": 300,
     "question": "Which character sacrifices himself to save the others from the T. rex in 'The Lost World: Jurassic Park'?",
     "type": "multiple_choice",
-    "updated_at": "2025-09-27T11:11:12.617368",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 1
   },
   {
@@ -1530,11 +1228,14 @@
     "created_at": "2025-05-31T19:16:59.128187",
     "explanation": "Maisie Lockwood is the cloned granddaughter of Sir Benjamin Lockwood in 'Jurassic World: Fallen Kingdom.' Her existence raises ethical questions about cloning and genetic engineering within the storyline.",
     "id": "Q0001231",
-    "points": 400,
+    "points": 300,
     "question": "What is the name of the cloned girl in 'Jurassic World: Fallen Kingdom'?",
     "type": "text",
-    "updated_at": "2025-09-21T16:38:06.719344",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 0,
+    "acceptable_answers": [
+      "Maisie"
+    ]
   },
   {
     "active": true,
@@ -1568,10 +1269,10 @@
       "Nick Van Owen",
       "Eddie Carr"
     ],
-    "points": 300,
+    "points": 400,
     "question": "In 'The Lost World: Jurassic Park,' what is the name of John Hammond’s nephew who takes over InGen?",
     "type": "multiple_choice",
-    "updated_at": "2025-09-21T16:38:16.184581",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -1606,29 +1307,29 @@
       "Allosaurus",
       "Ceratosaurus"
     ],
-    "points": 300,
+    "points": 400,
     "question": "In 'Jurassic World: Camp Cretaceous,' what type of dinosaur is Toro?",
     "type": "multiple_choice",
-    "updated_at": "2025-09-21T16:38:16.184581",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
     "active": true,
     "category_id": "jurassic_park",
-    "correct_answer": "Frog DNA",
+    "correct_answer": "Frog",
     "created_at": "2025-05-31T19:16:59.447039",
-    "explanation": "Frog DNA is used to fill in gaps in the dinosaur DNA, which inadvertently allows the dinosaurs to change sex and breed.",
+    "explanation": "InGen fills gaps in the dinosaur DNA with frog DNA, which lets some of the all-female dinosaurs change sex and breed.",
     "id": "Q0001236",
     "options": [
-      "Frog DNA",
-      "Bird DNA",
-      "Lizard DNA",
-      "Fish DNA"
+      "Frog",
+      "Bird",
+      "Lizard",
+      "Fish"
     ],
     "points": 300,
-    "question": "In 'Jurassic Park,' what genetic method is used to fill gaps in dinosaur DNA?",
+    "question": "In 'Jurassic Park,' DNA from which type of animal is used to fill the gaps in the dinosaur genetic code?",
     "type": "multiple_choice",
-    "updated_at": "2025-09-26T20:49:34.133893",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 1
   },
   {
@@ -1653,39 +1354,20 @@
   {
     "active": true,
     "category_id": "jurassic_park",
-    "correct_answer": "To sell dinosaurs on the black market",
-    "created_at": "2025-05-31T19:16:59.709225",
-    "explanation": "The operation on Isla Nublar is a front for a plan to capture and sell dinosaurs on the black market, under the guise of rescuing them from the island's impending volcanic eruption.",
-    "id": "Q0001240",
-    "options": [
-      "To sell dinosaurs on the black market",
-      "To rescue endangered species",
-      "To relocate dinosaurs",
-      "To study volcanic activity"
-    ],
-    "points": 400,
-    "question": "In 'Jurassic World: Fallen Kingdom,' what is the real purpose of the operation on Isla Nublar?",
-    "type": "multiple_choice",
-    "updated_at": "2025-09-21T16:38:26.584739",
-    "use_count": 1
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "T-Rex urine",
+    "correct_answer": "T. rex urine",
     "created_at": "2025-05-31T19:16:59.912795",
     "explanation": "Eric Kirby uses T-Rex urine to deter raptors at night, as the scent of a larger predator can keep smaller predators at bay.",
     "id": "Q0001243",
     "options": [
-      "T-Rex urine",
+      "T. rex urine",
       "A flare",
       "A flashlight",
       "Loud music"
     ],
     "points": 300,
-    "question": "In 'Jurassic Park III,' what item does Eric Kirby use to keep the raptors away at night?",
+    "question": "In 'Jurassic Park III,' what does Eric Kirby say he collected to keep other dinosaurs away while he survived on Isla Sorna?",
     "type": "multiple_choice",
-    "updated_at": "2025-09-21T16:38:36.211056",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -1701,30 +1383,11 @@
       "Maisie Lockwood",
       "Claire Dearing"
     ],
-    "points": 300,
+    "points": 400,
     "question": "Who is the first person to be attacked by the Indoraptor in 'Jurassic World: Fallen Kingdom'?",
     "type": "multiple_choice",
-    "updated_at": "2025-09-21T16:38:36.211056",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
-  },
-  {
-    "active": true,
-    "category_id": "jurassic_park",
-    "correct_answer": "Dr. Henry Wu",
-    "created_at": "2025-05-31T19:17:00.062045",
-    "explanation": "Dr. Henry Wu is the geneticist responsible for the creation of the Indominus rex in 'Jurassic World.' He is known for his work in genetic engineering and played a key role in the development of the park's dinosaurs.",
-    "id": "Q0001245",
-    "options": [
-      "Dr. Henry Wu",
-      "Dr. Alan Grant",
-      "Dr. Ellie Sattler",
-      "Dr. Ian Malcolm"
-    ],
-    "points": 200,
-    "question": "In 'Jurassic World,' what is the name of the scientist who helps create the Indominus rex?",
-    "type": "multiple_choice",
-    "updated_at": "2025-11-24T20:38:43.966263",
-    "use_count": 1
   },
   {
     "active": true,
@@ -1747,14 +1410,14 @@
   },
   {
     "type": "true_false",
-    "question": "In Jurassic World (2015), Bryce Dallas Howard plays the park's operations manager, Claire Dearing.",
+    "question": "In Jurassic World (2015), Claire Dearing is played by Bryce Dallas Howard.",
     "correct_answer": "True",
-    "explanation": "Bryce Dallas Howard plays Claire Dearing, who runs Jurassic World's operations, opposite Chris Pratt's Owen Grady.",
+    "explanation": "Bryce Dallas Howard plays Claire Dearing, the park's operations manager, opposite Chris Pratt.",
     "points": 100,
     "id": "Q0002323",
     "category_id": "jurassic_park",
     "created_at": "2026-11-12T08:21:12.001041",
-    "updated_at": "2026-11-12T08:21:12.001041",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -1773,14 +1436,14 @@
   },
   {
     "type": "true_false",
-    "question": "Steven Spielberg directed Jurassic Park III (2001).",
+    "question": "The Lost World: Jurassic Park (1997) was directed by Joe Johnston.",
     "correct_answer": "False",
-    "explanation": "Jurassic Park III was directed by Joe Johnston, and it was the first film in the franchise not directed by Spielberg.",
+    "explanation": "Steven Spielberg directed The Lost World; Joe Johnston later directed Jurassic Park III (2001).",
     "points": 200,
     "id": "Q0002325",
     "category_id": "jurassic_park",
     "created_at": "2026-11-12T08:21:12.013026",
-    "updated_at": "2026-11-12T08:21:12.013026",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -1799,27 +1462,14 @@
   },
   {
     "type": "true_false",
-    "question": "Jurassic World Rebirth (2025), starring Scarlett Johansson, was directed by Gareth Edwards.",
+    "question": "Jurassic World Rebirth (2025) was directed by Gareth Edwards.",
     "correct_answer": "True",
-    "explanation": "Gareth Edwards directed Jurassic World Rebirth from a script by David Koepp, with Scarlett Johansson in the lead.",
+    "explanation": "Gareth Edwards, director of Godzilla (2014) and Rogue One, directed Jurassic World Rebirth.",
     "points": 400,
     "id": "Q0002327",
     "category_id": "jurassic_park",
     "created_at": "2026-11-12T08:21:12.023034",
-    "updated_at": "2026-11-12T08:21:12.023034",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "true_false",
-    "question": "In Jurassic Park III (2001), the missing boy whom Paul and Amanda Kirby are searching for on Isla Sorna is named Billy.",
-    "correct_answer": "False",
-    "explanation": "The Kirbys' missing son is Eric, while Billy Brennan is Alan Grant's young assistant.",
-    "points": 500,
-    "id": "Q0002328",
-    "category_id": "jurassic_park",
-    "created_at": "2026-11-12T08:21:12.029031",
-    "updated_at": "2026-11-12T08:21:12.029031",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -1877,28 +1527,517 @@
   },
   {
     "type": "true_false",
-    "question": "Jurassic World Dominion (2022) held its world premiere in Rio de Janeiro.",
-    "correct_answer": "False",
-    "explanation": "Jurassic World Dominion premiered in Mexico City on May 23, 2022, not in Rio de Janeiro.",
-    "points": 400,
-    "id": "Q0002333",
+    "question": "The screenplay of Jurassic World Rebirth (2025) was written by David Koepp.",
+    "correct_answer": "True",
+    "explanation": "David Koepp, who co-wrote Jurassic Park (1993) with Michael Crichton and wrote The Lost World (1997), returned to write Rebirth.",
+    "points": 500,
+    "id": "Q0002334",
     "category_id": "jurassic_park",
-    "created_at": "2026-11-12T08:21:12.056459",
-    "updated_at": "2026-11-12T08:21:12.056459",
+    "created_at": "2026-11-12T08:21:12.061531",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "true_false",
-    "question": "Jurassic World Rebirth (2025) was written by David Koepp, who also co-wrote the screenplay of the original Jurassic Park (1993).",
+    "question": "In Jurassic Park (1993), all of the park's dinosaurs were bred to be female so that they could not reproduce.",
     "correct_answer": "True",
-    "explanation": "David Koepp co-wrote Jurassic Park (1993) with Michael Crichton, wrote The Lost World (1997) and returned to write Jurassic World Rebirth.",
-    "points": 500,
-    "id": "Q0002334",
+    "explanation": "Henry Wu explains that every animal in the park is female to control breeding - a plan that fails thanks to the frog DNA.",
+    "points": 200,
+    "id": "Q0002651",
     "category_id": "jurassic_park",
-    "created_at": "2026-11-12T08:21:12.061531",
-    "updated_at": "2026-11-12T08:21:12.061531",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0
+    "use_count": 0,
+    "source_url": "https://filmsite.org/jurassicpark.html"
+  },
+  {
+    "type": "true_false",
+    "question": "Hans Zimmer composed the music for Jurassic Park (1993).",
+    "correct_answer": "False",
+    "explanation": "The famous Jurassic Park score was composed by John Williams, Spielberg's long-time collaborator.",
+    "points": 200,
+    "id": "Q0002652",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_Park_(film)"
+  },
+  {
+    "type": "true_false",
+    "question": "Jurassic Park (1993) won the Academy Award for Best Visual Effects.",
+    "correct_answer": "True",
+    "explanation": "Jurassic Park won three Oscars: Best Visual Effects, Best Sound and Best Sound Effects Editing.",
+    "points": 300,
+    "id": "Q0002653",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_Park_(film)"
+  },
+  {
+    "type": "true_false",
+    "question": "In Jurassic World (2015), park owner Simon Masrani dies in a helicopter crash.",
+    "correct_answer": "True",
+    "explanation": "Masrani flies a helicopter to hunt the Indominus rex, but escaped pterosaurs bring it down and he is killed.",
+    "points": 300,
+    "id": "Q0002654",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_World"
+  },
+  {
+    "type": "true_false",
+    "question": "In The Lost World: Jurassic Park (1997), Dr. Sarah Harding is played by Julianne Moore.",
+    "correct_answer": "True",
+    "explanation": "Julianne Moore plays Sarah Harding, the behavioural paleontologist and Ian Malcolm's girlfriend.",
+    "points": 400,
+    "id": "Q0002655",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/The_Lost_World:_Jurassic_Park"
+  },
+  {
+    "type": "true_false",
+    "question": "Jurassic World Rebirth (2025) is the sixth film in the Jurassic Park franchise.",
+    "correct_answer": "False",
+    "explanation": "Rebirth is the seventh film, after Jurassic Park, The Lost World, Jurassic Park III, Jurassic World, Fallen Kingdom and Dominion.",
+    "points": 400,
+    "id": "Q0002656",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_World_Rebirth"
+  },
+  {
+    "type": "true_false",
+    "question": "In Jurassic World Rebirth (2025), Scarlett Johansson plays Zora Bennett.",
+    "correct_answer": "True",
+    "explanation": "Scarlett Johansson leads Rebirth as Zora Bennett, a covert-operations expert hired to collect dinosaur DNA.",
+    "points": 400,
+    "id": "Q0002657",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_World_Rebirth"
+  },
+  {
+    "type": "true_false",
+    "question": "In Jurassic World Dominion (2022), Biosyn's dinosaur sanctuary is located in the Swiss Alps.",
+    "correct_answer": "False",
+    "explanation": "Biosyn's sanctuary in Dominion is set in the Dolomites, a mountain range in northern Italy.",
+    "points": 400,
+    "id": "Q0002658",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_World_Dominion"
+  },
+  {
+    "type": "true_false",
+    "question": "In Michael Crichton's novel Jurassic Park, Lex is older than her brother Tim.",
+    "correct_answer": "False",
+    "explanation": "In the novel Tim is the older child and the computer whiz; the film swapped their ages, making Lex the older sister.",
+    "points": 500,
+    "id": "Q0002659",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.cinemablend.com/news/2551906/jurassic-park-differences-between-the-book-and-movie-adaptation"
+  },
+  {
+    "type": "true_false",
+    "question": "In Michael Crichton's novel Jurassic Park, the lawyer Donald Gennaro is killed by a dinosaur.",
+    "correct_answer": "False",
+    "explanation": "Unlike in the film, Gennaro survives the novel; the PR man Ed Regis is the one eaten by the T. rex.",
+    "points": 500,
+    "id": "Q0002660",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_Park_(novel)"
+  },
+  {
+    "type": "multiple_choice",
+    "question": "In Michael Crichton's novel Jurassic Park, which small dinosaurs kill John Hammond?",
+    "options": [
+      "Procompsognathus",
+      "Velociraptor",
+      "Dilophosaurus",
+      "Troodon"
+    ],
+    "correct_answer": "Procompsognathus",
+    "explanation": "In the novel Hammond falls down a hill, breaks his ankle and is killed by a pack of tiny Procompsognathus ('compys'); in the film he survives.",
+    "points": 500,
+    "id": "Q0002661",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_Park_(novel)"
+  },
+  {
+    "type": "multiple_choice",
+    "question": "In Jurassic World Rebirth (2025), to which island does the team travel to collect dinosaur DNA?",
+    "options": [
+      "Isla Sorna",
+      "Île Saint-Hubert",
+      "Isla Nublar",
+      "Isla Muerta"
+    ],
+    "correct_answer": "Île Saint-Hubert",
+    "explanation": "The team goes to Île Saint-Hubert, a remote island with a former InGen research facility, to take samples from three giant creatures.",
+    "points": 500,
+    "id": "Q0002662",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_World_Rebirth"
+  },
+  {
+    "type": "multiple_choice",
+    "question": "In The Lost World: Jurassic Park (1997), which actor plays the big-game hunter Roland Tembo?",
+    "options": [
+      "Vince Vaughn",
+      "Peter Stormare",
+      "Pete Postlethwaite",
+      "Richard Schiff"
+    ],
+    "correct_answer": "Pete Postlethwaite",
+    "explanation": "Pete Postlethwaite plays Roland Tembo; Vince Vaughn plays Nick Van Owen, Peter Stormare plays Dieter Stark and Richard Schiff plays Eddie Carr.",
+    "points": 500,
+    "id": "Q0002663",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/The_Lost_World:_Jurassic_Park"
+  },
+  {
+    "type": "multiple_choice",
+    "question": "Which film overtook Jurassic Park (1993) as the highest-grossing film of all time?",
+    "options": [
+      "Independence Day",
+      "Star Wars: The Phantom Menace",
+      "Avatar",
+      "Titanic"
+    ],
+    "correct_answer": "Titanic",
+    "explanation": "Jurassic Park held the worldwide box-office record from 1993 until James Cameron's Titanic (1997) passed it.",
+    "points": 300,
+    "id": "Q0002664",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_Park_(film)"
+  },
+  {
+    "type": "multiple_choice",
+    "question": "Which visual-effects company created the computer-generated dinosaurs in Jurassic Park (1993)?",
+    "options": [
+      "Industrial Light & Magic",
+      "Weta Digital",
+      "Pixar",
+      "Digital Domain"
+    ],
+    "correct_answer": "Industrial Light & Magic",
+    "explanation": "George Lucas's Industrial Light & Magic (ILM) made the CGI dinosaurs, while Stan Winston's team built the animatronics.",
+    "points": 400,
+    "id": "Q0002665",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_Park_(film)"
+  },
+  {
+    "type": "multiple_choice",
+    "question": "In Jurassic Park (1993), Dennis Nedry smuggles the stolen embryos inside a fake can of what?",
+    "options": [
+      "Hair spray",
+      "Shaving cream",
+      "Soda",
+      "Bug spray"
+    ],
+    "correct_answer": "Shaving cream",
+    "explanation": "Dodgson gives Nedry a fake can of Barbasol shaving cream that hides a cooled compartment for the embryos.",
+    "points": 300,
+    "id": "Q0002666",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_Park_(film)"
+  },
+  {
+    "type": "multiple_choice",
+    "question": "In Jurassic Park (1993), which character says 'Hold on to your butts' while rebooting the park's computer system?",
+    "options": [
+      "Dennis Nedry",
+      "John Hammond",
+      "Ray Arnold",
+      "Robert Muldoon"
+    ],
+    "correct_answer": "Ray Arnold",
+    "explanation": "Chief engineer Ray Arnold (Samuel L. Jackson) says the line as he shuts down and restarts the park's systems.",
+    "points": 300,
+    "id": "Q0002667",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.mentalfloss.com/entertainment/movies/story-behind-hold-your-butts-jurassic-park-samuel-l-jackson"
+  },
+  {
+    "type": "multiple_choice",
+    "question": "In Jurassic Park (1993), what animal is lowered into the T. rex paddock as bait?",
+    "options": [
+      "A goat",
+      "A cow",
+      "A pig",
+      "A sheep"
+    ],
+    "correct_answer": "A goat",
+    "explanation": "A tethered goat is offered to the T. rex; during the storm only its severed leg lands on the tour car.",
+    "points": 200,
+    "id": "Q0002668",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://filmsite.org/jurassicpark.html"
+  },
+  {
+    "type": "multiple_choice",
+    "question": "In Jurassic Park (1993), which dinosaurs stampede past Grant, Tim and Lex before the T. rex catches one of them?",
+    "options": [
+      "Parasaurolophus",
+      "Triceratops",
+      "Gallimimus",
+      "Stegosaurus"
+    ],
+    "correct_answer": "Gallimimus",
+    "explanation": "A flock of ostrich-like Gallimimus runs past the trio ('They're flocking this way!') and the T. rex snatches one.",
+    "points": 300,
+    "id": "Q0002669",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://filmsite.org/jurassicpark.html"
+  },
+  {
+    "type": "multiple_choice",
+    "question": "In Jurassic World Dominion (2022), what giant insects created by Biosyn threaten the world's crops?",
+    "options": [
+      "Dragonflies",
+      "Beetles",
+      "Mosquitoes",
+      "Locusts"
+    ],
+    "correct_answer": "Locusts",
+    "explanation": "Biosyn engineers giant prehistoric-style locusts that eat every crop except those grown from Biosyn seed.",
+    "points": 300,
+    "id": "Q0002670",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_World_Dominion"
+  },
+  {
+    "type": "multiple_choice",
+    "question": "In Jurassic World (2015), what kind of ride are Zach and Gray using when the Indominus rex attacks them?",
+    "options": [
+      "A gyrosphere",
+      "A monorail",
+      "A river raft",
+      "A helicopter"
+    ],
+    "correct_answer": "A gyrosphere",
+    "explanation": "The brothers explore the valley in a rolling glass gyrosphere, which the Indominus rex smashes.",
+    "points": 300,
+    "id": "Q0002671",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://jurassicpark.fandom.com/wiki/Gyrosphere"
+  },
+  {
+    "type": "multiple_choice",
+    "question": "In Jurassic Park (1993), what make of car are the park's automated, track-guided tour vehicles?",
+    "options": [
+      "Jeep Wrangler",
+      "Land Rover Defender",
+      "Ford Explorer",
+      "Toyota Land Cruiser"
+    ],
+    "correct_answer": "Ford Explorer",
+    "explanation": "The electric tour cars are modified Ford Explorers; the staff drive Jeep Wranglers.",
+    "points": 400,
+    "id": "Q0002672",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://filmsite.org/jurassicpark.html"
+  },
+  {
+    "type": "text",
+    "question": "In Jurassic Park, the dinosaur DNA comes from blood inside which insect, preserved in amber?",
+    "correct_answer": "Mosquito",
+    "acceptable_answers": [
+      "Mosquitoes"
+    ],
+    "explanation": "InGen extracts dinosaur blood from mosquitoes trapped in ancient amber and clones the DNA.",
+    "points": 100,
+    "id": "Q0002673",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_Park_(film)"
+  },
+  {
+    "type": "text",
+    "question": "What is the name of the cartoon character who explains how the dinosaurs were cloned in the park's tour film in Jurassic Park (1993)?",
+    "correct_answer": "Mr. DNA",
+    "acceptable_answers": [
+      "Mister DNA"
+    ],
+    "explanation": "The cheerful animated strand Mr. DNA explains extracting DNA from amber and filling gaps with frog DNA.",
+    "points": 300,
+    "id": "Q0002674",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_Park_(film)"
+  },
+  {
+    "type": "text",
+    "question": "Whose effects studio built the full-size animatronic T. rex for Jurassic Park (1993)?",
+    "correct_answer": "Stan Winston",
+    "acceptable_answers": [
+      "Stan Winston Studio",
+      "Winston"
+    ],
+    "explanation": "Stan Winston's team built the life-size animatronic dinosaurs, including the huge T. rex, and shared the Visual Effects Oscar.",
+    "points": 500,
+    "id": "Q0002675",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_Park_(film)"
+  },
+  {
+    "type": "text",
+    "question": "What is the name of the six-limbed mutant T. rex in Jurassic World Rebirth (2025)?",
+    "correct_answer": "Distortus rex",
+    "acceptable_answers": [
+      "D. rex",
+      "Distortus"
+    ],
+    "explanation": "The Distortus rex ('D. rex') is a failed, six-limbed mutant Tyrannosaurus that roams Île Saint-Hubert.",
+    "points": 500,
+    "id": "Q0002676",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_World_Rebirth"
+  },
+  {
+    "type": "text",
+    "question": "In Jurassic World: Fallen Kingdom (2018), what is the name of the new hybrid made from Indominus rex and Velociraptor DNA?",
+    "correct_answer": "Indoraptor",
+    "acceptable_answers": [
+      "Indo-raptor"
+    ],
+    "explanation": "The Indoraptor, built by Henry Wu as a weapon, is shown at the Lockwood auction and later hunts Maisie in the mansion.",
+    "points": 300,
+    "id": "Q0002677",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_World:_Fallen_Kingdom"
+  },
+  {
+    "type": "text",
+    "question": "In Jurassic World Dominion (2022), which giant predator, larger than the T. rex, is the film's final dinosaur villain?",
+    "correct_answer": "Giganotosaurus",
+    "acceptable_answers": [
+      "Giga"
+    ],
+    "explanation": "The Giganotosaurus rules Biosyn's sanctuary and is finally defeated by the T. rex and a Therizinosaurus.",
+    "points": 400,
+    "id": "Q0002678",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Jurassic_World_Dominion"
+  },
+  {
+    "type": "text",
+    "question": "In The Lost World: Jurassic Park (1997), what is the name of Ian Malcolm's daughter who secretly joins the trip to Isla Sorna?",
+    "correct_answer": "Kelly",
+    "acceptable_answers": [
+      "Kelly Malcolm",
+      "Kelly Curtis"
+    ],
+    "explanation": "Kelly stows away in her father's research trailer and so ends up with the team on Isla Sorna.",
+    "points": 400,
+    "id": "Q0002679",
+    "category_id": "jurassic_park",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/The_Lost_World:_Jurassic_Park"
   }
 ]

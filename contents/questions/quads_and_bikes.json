@@ -1,9 +1,9 @@
 [
   {
     "type": "multiple_choice",
-    "question": "Since 2020, the Dakar Rally, which includes bike and quad classes, has been held in which country?",
+    "question": "From 2020 to 2026, every edition of the Dakar Rally was held in which country?",
     "correct_answer": "Saudi Arabia",
-    "explanation": "",
+    "explanation": "The Dakar Rally moved to Saudi Arabia in 2020, and every edition from 2020 to 2026 was held there.",
     "points": 100,
     "options": [
       "United Arab Emirates",
@@ -14,7 +14,7 @@
     "id": "Q0002560",
     "category_id": "quads_and_bikes",
     "created_at": "2026-11-14T14:22:45.489762",
-    "updated_at": "2026-11-14T14:22:45.489762",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -41,8 +41,8 @@
     "type": "multiple_choice",
     "question": "In which US city was the motorcycle company Harley-Davidson founded in 1903?",
     "correct_answer": "Milwaukee",
-    "explanation": "",
-    "points": 200,
+    "explanation": "William Harley and Arthur Davidson founded Harley-Davidson in Milwaukee, Wisconsin, in 1903.",
+    "points": 300,
     "options": [
       "Milwaukee",
       "Cleveland",
@@ -52,15 +52,15 @@
     "id": "Q0002562",
     "category_id": "quads_and_bikes",
     "created_at": "2026-11-14T14:22:45.494158",
-    "updated_at": "2026-11-14T14:22:45.494158",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "multiple_choice",
-    "question": "The off-road motorcycle and quad maker KTM is headquartered in which country?",
+    "question": "The motorcycle maker KTM is headquartered in which country?",
     "correct_answer": "Austria",
-    "explanation": "",
+    "explanation": "KTM is based in Mattighofen, Austria.",
     "points": 300,
     "options": [
       "Austria",
@@ -71,15 +71,15 @@
     "id": "Q0002563",
     "category_id": "quads_and_bikes",
     "created_at": "2026-11-14T14:22:45.495830",
-    "updated_at": "2026-11-14T14:22:45.495830",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "multiple_choice",
-    "question": "Which Japanese company introduced the US90, a three-wheeled all-terrain vehicle, in 1970?",
+    "question": "Which Japanese company introduced the US90, a three-wheeled off-road vehicle, in 1970?",
     "correct_answer": "Honda",
-    "explanation": "",
+    "explanation": "Honda's US90 of 1970, soon renamed the ATC90, started the three-wheeler craze.",
     "points": 400,
     "options": [
       "Yamaha",
@@ -90,16 +90,16 @@
     "id": "Q0002564",
     "category_id": "quads_and_bikes",
     "created_at": "2026-11-14T14:22:45.497797",
-    "updated_at": "2026-11-14T14:22:45.497797",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "multiple_choice",
-    "question": "Which manufacturer launched the QuadRunner LT125 in 1982, widely recognised as the first mass-produced four-wheeled ATV?",
+    "question": "The QuadRunner, one of the first four-wheeled ATVs of the early 1980s, was made by which company?",
     "correct_answer": "Suzuki",
-    "explanation": "",
-    "points": 500,
+    "explanation": "Suzuki's QuadRunner LT125 arrived in the early 1980s and helped move the ATV world from three wheels to four.",
+    "points": 400,
     "options": [
       "Suzuki",
       "Honda",
@@ -109,7 +109,7 @@
     "id": "Q0002565",
     "category_id": "quads_and_bikes",
     "created_at": "2026-11-14T14:22:45.500782",
-    "updated_at": "2026-11-14T14:22:45.500782",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -117,8 +117,8 @@
     "type": "multiple_choice",
     "question": "In the off-road vehicle world, what does the abbreviation ATV stand for?",
     "correct_answer": "All-Terrain Vehicle",
-    "explanation": "",
-    "points": 200,
+    "explanation": "ATV stands for All-Terrain Vehicle, the general name for quad bikes.",
+    "points": 100,
     "options": [
       "All-Terrain Vehicle",
       "All-Track Velocity",
@@ -128,7 +128,7 @@
     "id": "Q0002566",
     "category_id": "quads_and_bikes",
     "created_at": "2026-11-14T14:22:45.503110",
-    "updated_at": "2026-11-14T14:22:45.503110",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -167,25 +167,6 @@
     "category_id": "quads_and_bikes",
     "created_at": "2026-11-14T14:22:45.533578",
     "updated_at": "2026-11-14T14:22:45.533578",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "multiple_choice",
-    "question": "In which year did a consent decree in the United States end the sale of new three-wheeled ATVs by major manufacturers?",
-    "correct_answer": "1988",
-    "explanation": "",
-    "points": 400,
-    "options": [
-      "1995",
-      "1988",
-      "1983",
-      "1978"
-    ],
-    "id": "Q0002569",
-    "category_id": "quads_and_bikes",
-    "created_at": "2026-11-14T14:22:45.536100",
-    "updated_at": "2026-11-14T14:22:45.536100",
     "active": true,
     "use_count": 0
   },
@@ -231,8 +212,8 @@
     "type": "multiple_choice",
     "question": "The ATV and off-road vehicle maker Polaris is headquartered in which US state?",
     "correct_answer": "Minnesota",
-    "explanation": "",
-    "points": 300,
+    "explanation": "Polaris is headquartered in Medina, Minnesota.",
+    "points": 400,
     "options": [
       "Michigan",
       "Wisconsin",
@@ -242,7 +223,7 @@
     "id": "Q0002572",
     "category_id": "quads_and_bikes",
     "created_at": "2026-11-14T14:22:45.543534",
-    "updated_at": "2026-11-14T14:22:45.543534",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -267,9 +248,9 @@
   },
   {
     "type": "multiple_choice",
-    "question": "The 2008 Dakar Rally, which included motorcycle and quad classes, was cancelled because of security threats in which country?",
+    "question": "The 2008 Dakar Rally was cancelled because of terrorist threats in which country on its route?",
     "correct_answer": "Mauritania",
-    "explanation": "",
+    "explanation": "Organisers called off the 2008 race after terrorist threats and attacks in Mauritania.",
     "points": 400,
     "options": [
       "Morocco",
@@ -280,15 +261,15 @@
     "id": "Q0002574",
     "category_id": "quads_and_bikes",
     "created_at": "2026-11-14T14:22:45.548164",
-    "updated_at": "2026-11-14T14:22:45.548164",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "multiple_choice",
-    "question": "Which Frenchman founded the Paris–Dakar Rally after getting lost in the Libyan desert during a motorcycle rally?",
+    "question": "Which Frenchman founded the Paris–Dakar Rally after getting lost in the desert during the Abidjan–Nice motorcycle rally?",
     "correct_answer": "Thierry Sabine",
-    "explanation": "",
+    "explanation": "Thierry Sabine got lost in the Sahara during the Abidjan–Nice rally and then created the Paris–Dakar, first run in 1978–79.",
     "points": 500,
     "options": [
       "Jean-Claude Olivier",
@@ -299,26 +280,7 @@
     "id": "Q0002575",
     "category_id": "quads_and_bikes",
     "created_at": "2026-11-14T14:22:45.550439",
-    "updated_at": "2026-11-14T14:22:45.550439",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "multiple_choice",
-    "question": "BMW Motorrad motorcycles, such as the R 1250 GS adventure bike, come from which country?",
-    "correct_answer": "Germany",
-    "explanation": "",
-    "points": 100,
-    "options": [
-      "Germany",
-      "Italy",
-      "Austria",
-      "Sweden"
-    ],
-    "id": "Q0002576",
-    "category_id": "quads_and_bikes",
-    "created_at": "2026-11-14T14:22:45.554512",
-    "updated_at": "2026-11-14T14:22:45.554512",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -362,9 +324,9 @@
   },
   {
     "type": "multiple_choice",
-    "question": "Honda's three-wheeled off-road vehicles of the 1970s and 1980s were sold under the trademark \"ATC\". What did ATC stand for?",
+    "question": "Three-wheeled off-road vehicles of the 1970s and 1980s were often called 'ATCs', after a trademark. What did ATC stand for?",
     "correct_answer": "All-Terrain Cycle",
-    "explanation": "",
+    "explanation": "Honda trademarked the name 'All-Terrain Cycle' (ATC) for its three-wheelers in 1970.",
     "points": 400,
     "options": [
       "Auto Trail Cycle",
@@ -375,7 +337,7 @@
     "id": "Q0002579",
     "category_id": "quads_and_bikes",
     "created_at": "2026-11-14T14:22:45.566535",
-    "updated_at": "2026-11-14T14:22:45.566535",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -395,25 +357,6 @@
     "category_id": "quads_and_bikes",
     "created_at": "2026-11-14T14:22:45.569280",
     "updated_at": "2026-11-14T14:22:45.569280",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "multiple_choice",
-    "question": "What does the rider of a standard quad bike (ATV) use to steer it?",
-    "correct_answer": "Handlebars",
-    "explanation": "",
-    "points": 100,
-    "options": [
-      "A steering wheel",
-      "Handlebars",
-      "Foot pedals",
-      "A joystick"
-    ],
-    "id": "Q0002581",
-    "category_id": "quads_and_bikes",
-    "created_at": "2026-11-14T14:22:45.571902",
-    "updated_at": "2026-11-14T14:22:45.571902",
     "active": true,
     "use_count": 0
   },
@@ -457,7 +400,7 @@
   },
   {
     "type": "multiple_choice",
-    "question": "In 2012, the Italian motorcycle maker Ducati was acquired by which carmaker, through its Lamborghini subsidiary?",
+    "question": "In 2012, the motorcycle maker Ducati was acquired by which carmaker, through its Lamborghini subsidiary?",
     "correct_answer": "Audi",
     "explanation": "",
     "points": 400,
@@ -470,26 +413,7 @@
     "id": "Q0002584",
     "category_id": "quads_and_bikes",
     "created_at": "2026-11-14T14:22:45.580308",
-    "updated_at": "2026-11-14T14:22:45.580308",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "multiple_choice",
-    "question": "The Yamaha Banshee sport quad, launched in 1987, used a two-stroke twin-cylinder engine derived from which Yamaha motorcycle?",
-    "correct_answer": "RZ350",
-    "explanation": "",
-    "points": 500,
-    "options": [
-      "RZ350",
-      "RD400",
-      "YZ250",
-      "TZR250"
-    ],
-    "id": "Q0002585",
-    "category_id": "quads_and_bikes",
-    "created_at": "2026-11-14T14:22:45.583114",
-    "updated_at": "2026-11-14T14:22:45.583114",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -514,9 +438,9 @@
   },
   {
     "type": "multiple_choice",
-    "question": "From 2009 to 2019, the Dakar Rally, including its bike and quad classes, was held on which continent?",
+    "question": "From 2009 to 2019, the Dakar Rally was held on which continent?",
     "correct_answer": "South America",
-    "explanation": "",
+    "explanation": "The Dakar was held in South American countries such as Argentina, Chile and Peru from 2009 to 2019.",
     "points": 200,
     "options": [
       "South America",
@@ -527,7 +451,7 @@
     "id": "Q0002587",
     "category_id": "quads_and_bikes",
     "created_at": "2026-11-14T14:22:45.589022",
-    "updated_at": "2026-11-14T14:22:45.589022",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -566,6 +490,382 @@
     "category_id": "quads_and_bikes",
     "created_at": "2026-11-14T14:22:45.595063",
     "updated_at": "2026-11-14T14:22:45.595063",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "true_false",
+    "question": "Valentino Rossi, the famous MotoGP champion, is from Spain.",
+    "correct_answer": "False",
+    "explanation": "Valentino Rossi is from Italy; he won nine world titles, seven of them in the top class.",
+    "points": 100,
+    "id": "Q0002606",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.motogp.com/en/news/2025/09/28/introducing-marc-marquez-2025-motogp-world-champion/759804"
+  },
+  {
+    "type": "true_false",
+    "question": "Motocross races are held on paved race circuits.",
+    "correct_answer": "False",
+    "explanation": "Motocross is raced off-road on closed dirt tracks full of jumps, bumps and tight turns.",
+    "points": 100,
+    "id": "Q0002607",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "true_false",
+    "question": "Marc Márquez, a multiple MotoGP world champion, is from Spain.",
+    "correct_answer": "True",
+    "explanation": "Marc Márquez is from Cervera in Catalonia, Spain, and won his seventh MotoGP title in 2025.",
+    "points": 100,
+    "id": "Q0002608",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.motogp.com/en/news/2025/09/28/introducing-marc-marquez-2025-motogp-world-champion/759804"
+  },
+  {
+    "type": "true_false",
+    "question": "Moto3 is the top class of Grand Prix motorcycle racing.",
+    "correct_answer": "False",
+    "explanation": "MotoGP is the top class; Moto2 and Moto3 are the smaller classes that race on the same weekends.",
+    "points": 200,
+    "id": "Q0002609",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "true_false",
+    "question": "On a standard motorcycle, the clutch lever is on the right handlebar.",
+    "correct_answer": "False",
+    "explanation": "On a standard motorcycle the clutch lever is on the left handlebar and is worked with the left hand.",
+    "points": 200,
+    "id": "Q0002610",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "true_false",
+    "question": "Kawasaki's signature racing colour is green.",
+    "correct_answer": "True",
+    "explanation": "Kawasaki's factory racing bikes are known around the world for their lime green colour.",
+    "points": 200,
+    "id": "Q0002611",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "true_false",
+    "question": "The Hayabusa sport bike is made by Kawasaki.",
+    "correct_answer": "False",
+    "explanation": "The Hayabusa, named after the Japanese word for the peregrine falcon, is made by Suzuki.",
+    "points": 300,
+    "id": "Q0002612",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "true_false",
+    "question": "The Isle of Man TT motorcycle races are run on public roads that are closed for racing.",
+    "correct_answer": "True",
+    "explanation": "The TT is a time-trial held on the island's ordinary roads, which are closed to traffic for the races.",
+    "points": 300,
+    "id": "Q0002613",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Isle_of_Man_TT"
+  },
+  {
+    "type": "true_false",
+    "question": "The Yamaha Banshee sport quad is powered by a two-stroke engine.",
+    "correct_answer": "True",
+    "explanation": "The Banshee used a 347 cc liquid-cooled two-stroke twin-cylinder engine, which made it a favourite with dune riders.",
+    "points": 300,
+    "id": "Q0002614",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Yamaha_Banshee_350"
+  },
+  {
+    "type": "true_false",
+    "question": "The 2008 Qatar Grand Prix at Losail was the first MotoGP race held at night.",
+    "correct_answer": "True",
+    "explanation": "The 2008 race at Losail started at 11 p.m. local time under floodlights and was won by Casey Stoner.",
+    "points": 400,
+    "id": "Q0002615",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/2008_Qatar_motorcycle_Grand_Prix"
+  },
+  {
+    "type": "true_false",
+    "question": "MotoGP champion Marc Márquez is known for racing with the number 99.",
+    "correct_answer": "False",
+    "explanation": "Márquez has raced with number 93 since his MotoGP debut in 2013; number 99 was used by Jorge Lorenzo.",
+    "points": 400,
+    "id": "Q0002616",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Marc_Marquez"
+  },
+  {
+    "type": "true_false",
+    "question": "The quad class was dropped from the Dakar Rally starting with the 2025 edition.",
+    "correct_answer": "True",
+    "explanation": "Organisers removed quads after entries fell to just 10 in 2024, so the 2025 Dakar had no quad class.",
+    "points": 400,
+    "id": "Q0002617",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.rideapart.com/news/717895/dakar-atv-ban-quad/ ; https://www.thecheckeredflag.co.uk/2024/04/aso-pulls-plug-on-quads-for-2025-dakar-rally/"
+  },
+  {
+    "type": "true_false",
+    "question": "Giacomo Agostini won 10 Grand Prix motorcycle world championships.",
+    "correct_answer": "False",
+    "explanation": "Agostini won a record 15 world titles (eight in 500cc and seven in 350cc) and 122 Grand Prix races.",
+    "points": 500,
+    "id": "Q0002618",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Giacomo_Agostini"
+  },
+  {
+    "type": "true_false",
+    "question": "The 2026 Dakar Rally motorcycle class was won by a margin of just two seconds.",
+    "correct_answer": "True",
+    "explanation": "Argentina's Luciano Benavides won the 2026 bike class by two seconds after 13 stages.",
+    "points": 500,
+    "id": "Q0002619",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://racer.com/2026/01/17/al-attiyah-takes-sixth-dakar-win-benavides-stuns-brabec"
+  },
+  {
+    "type": "true_false",
+    "question": "The Isle of Man TT motorcycle races were first held in 1957.",
+    "correct_answer": "False",
+    "explanation": "The first Isle of Man TT was held on 28 May 1907.",
+    "points": 500,
+    "id": "Q0002620",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Isle_of_Man_TT"
+  },
+  {
+    "type": "text",
+    "question": "What name is given to the stunt in which a motorcycle rider lifts the front wheel and rides on the back wheel only?",
+    "correct_answer": "Wheelie",
+    "acceptable_answers": [
+      "A wheelie",
+      "Wheelies"
+    ],
+    "explanation": "In a wheelie the front wheel comes off the ground while the bike keeps moving on its rear wheel.",
+    "points": 100,
+    "id": "Q0002621",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "text",
+    "question": "Racing motorcyclists wear protective one-piece suits made mainly of what material?",
+    "correct_answer": "Leather",
+    "acceptable_answers": [
+      "Leathers",
+      "Cowhide",
+      "Kangaroo leather"
+    ],
+    "explanation": "Racing suits, often called 'leathers', are made of thick cow or kangaroo leather because it resists wearing through on tarmac.",
+    "points": 100,
+    "id": "Q0002622",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "text",
+    "question": "On a motorcycle, what is the name of the twist grip on the right handlebar that controls the engine speed?",
+    "correct_answer": "Throttle",
+    "acceptable_answers": [
+      "Throttle grip",
+      "Accelerator"
+    ],
+    "explanation": "Twisting the throttle towards you feeds the engine more fuel and air, so the bike speeds up.",
+    "points": 200,
+    "id": "Q0002623",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "text",
+    "question": "What racing number did MotoGP legend Valentino Rossi make famous?",
+    "correct_answer": "46",
+    "acceptable_answers": [
+      "Forty-six",
+      "Number 46"
+    ],
+    "explanation": "Rossi wore number 46 throughout his MotoGP career, and MotoGP retired the number in his honour in 2022.",
+    "points": 200,
+    "id": "Q0002624",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.motogp.com/en/videos/2022/05/27/historic-yellow-a-king-what-does-the-46-mean-to-riders/422193"
+  },
+  {
+    "type": "text",
+    "question": "What is the stunt called when a motorcycle rider brakes hard so the rear wheel lifts and the bike balances on its front wheel?",
+    "correct_answer": "Stoppie",
+    "acceptable_answers": [
+      "Endo",
+      "Nose wheelie",
+      "Stoppy"
+    ],
+    "explanation": "In a stoppie, hard front braking lifts the rear wheel so the bike balances on the front tyre.",
+    "points": 300,
+    "id": "Q0002625",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "text",
+    "question": "What name is given to the form of motorcycle racing held on man-made tracks built inside stadiums, with tight turns and big jumps?",
+    "correct_answer": "Supercross",
+    "acceptable_answers": [
+      "SX",
+      "Stadium motocross"
+    ],
+    "explanation": "Supercross brings off-road racing into stadiums, as in the AMA Supercross series in the USA.",
+    "points": 300,
+    "id": "Q0002626",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "text",
+    "question": "Which American motorcycle brand, which built its first bikes in Springfield, Massachusetts, in 1901, is a long-time rival of Harley-Davidson?",
+    "correct_answer": "Indian",
+    "acceptable_answers": [
+      "Indian Motorcycle",
+      "Indian Motocycle"
+    ],
+    "explanation": "Indian began making motorcycles in Springfield in 1901, two years before Harley-Davidson was founded.",
+    "points": 400,
+    "id": "Q0002627",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Indian_Motorcycle"
+  },
+  {
+    "type": "text",
+    "question": "Which motorcycle manufacturer's riders won 18 Dakar Rally bike titles in a row, a streak ended by Honda in 2020?",
+    "correct_answer": "KTM",
+    "explanation": "KTM riders won every Dakar bike class from 2001 to 2019 (the 2008 race was cancelled), until Honda won in 2020.",
+    "points": 400,
+    "id": "Q0002628",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.motorsport.com/dakar/news/honda-brabec-title-ktm-streak/4654138/"
+  },
+  {
+    "type": "text",
+    "question": "Which American rider won the Dakar Rally motorcycle class in 2020, the first American to do so?",
+    "correct_answer": "Ricky Brabec",
+    "acceptable_answers": [
+      "Brabec"
+    ],
+    "explanation": "Ricky Brabec, riding for Honda, became the first American to win the Dakar's motorcycle class in 2020.",
+    "points": 500,
+    "id": "Q0002629",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://global.honda/newsroom/news/2020/c200117beng.html"
+  },
+  {
+    "type": "text",
+    "question": "In motocross, what is the term for being the first rider into the first corner after the start?",
+    "correct_answer": "Holeshot",
+    "acceptable_answers": [
+      "The holeshot",
+      "Hole shot"
+    ],
+    "explanation": "Grabbing the holeshot lets a rider lead the pack into the first turn, and series often give a prize for it.",
+    "points": 500,
+    "id": "Q0002630",
+    "category_id": "quads_and_bikes",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   }

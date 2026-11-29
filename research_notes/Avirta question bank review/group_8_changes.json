@@ -1,0 +1,2532 @@
+{
+ "reviewed_ids": [
+  "Q0000211",
+  "Q0000212",
+  "Q0000213",
+  "Q0000214",
+  "Q0000215",
+  "Q0000216",
+  "Q0000217",
+  "Q0000218",
+  "Q0000219",
+  "Q0000220",
+  "Q0000221",
+  "Q0000222",
+  "Q0000223",
+  "Q0000224",
+  "Q0000225",
+  "Q0000226",
+  "Q0000227",
+  "Q0000228",
+  "Q0000229",
+  "Q0000230",
+  "Q0001887",
+  "Q0001888",
+  "Q0001889",
+  "Q0001890",
+  "Q0001891",
+  "Q0001892",
+  "Q0001893",
+  "Q0001894",
+  "Q0001895",
+  "Q0001896",
+  "Q0001897",
+  "Q0001898",
+  "Q0001899",
+  "Q0001900",
+  "Q0001901",
+  "Q0001903",
+  "Q0001904",
+  "Q0001905",
+  "Q0001906",
+  "Q0001907",
+  "Q0001908",
+  "Q0001909",
+  "Q0001910",
+  "Q0001911",
+  "Q0001912",
+  "Q0001913",
+  "Q0001914",
+  "Q0001915",
+  "Q0001916",
+  "Q0001917",
+  "Q0001918",
+  "Q0001919",
+  "Q0001920",
+  "Q0001921",
+  "Q0001922",
+  "Q0001923",
+  "Q0001924",
+  "Q0001925",
+  "Q0001926",
+  "Q0001927",
+  "Q0001928",
+  "Q0001929",
+  "Q0001930",
+  "Q0001931",
+  "Q0001933",
+  "Q0001934",
+  "Q0001462",
+  "Q0001463",
+  "Q0001464",
+  "Q0001465",
+  "Q0001466",
+  "Q0001467",
+  "Q0001468",
+  "Q0001469",
+  "Q0001470",
+  "Q0001471",
+  "Q0001472",
+  "Q0001473",
+  "Q0001475",
+  "Q0001476",
+  "Q0001477",
+  "Q0001478",
+  "Q0001480",
+  "Q0001481",
+  "Q0001483",
+  "Q0001484",
+  "Q0001485",
+  "Q0001486",
+  "Q0001487",
+  "Q0001488",
+  "Q0001489",
+  "Q0001490",
+  "Q0001491",
+  "Q0001492",
+  "Q0001493",
+  "Q0001494",
+  "Q0001495",
+  "Q0001496",
+  "Q0001497",
+  "Q0001498",
+  "Q0001499",
+  "Q0001500",
+  "Q0001501",
+  "Q0001502",
+  "Q0001503",
+  "Q0001504",
+  "Q0001505",
+  "Q0001506",
+  "Q0001509",
+  "Q0001510",
+  "Q0001512",
+  "Q0001514",
+  "Q0001515",
+  "Q0001516",
+  "Q0001517",
+  "Q0001845",
+  "Q0001846",
+  "Q0001847",
+  "Q0001848",
+  "Q0001849",
+  "Q0001850",
+  "Q0001851",
+  "Q0001852",
+  "Q0001853",
+  "Q0001854",
+  "Q0001855",
+  "Q0001857",
+  "Q0001858",
+  "Q0001859",
+  "Q0001860",
+  "Q0001861",
+  "Q0001862",
+  "Q0001863",
+  "Q0001864",
+  "Q0001865",
+  "Q0001866",
+  "Q0001867",
+  "Q0001868",
+  "Q0001870",
+  "Q0001871",
+  "Q0001872",
+  "Q0001873",
+  "Q0001874",
+  "Q0001875",
+  "Q0001876",
+  "Q0001878",
+  "Q0001879",
+  "Q0001880",
+  "Q0001881",
+  "Q0001882",
+  "Q0001883",
+  "Q0001884",
+  "Q0001885",
+  "Q0001886",
+  "Q0000090",
+  "Q0000091",
+  "Q0000092",
+  "Q0000093",
+  "Q0000095",
+  "Q0000096",
+  "Q0000730",
+  "Q0000731",
+  "Q0000732",
+  "Q0000733",
+  "Q0000734",
+  "Q0000735",
+  "Q0000736",
+  "Q0000737",
+  "Q0000739",
+  "Q0000740",
+  "Q0000742",
+  "Q0000743",
+  "Q0000744",
+  "Q0000745",
+  "Q0000746",
+  "Q0000747",
+  "Q0000748",
+  "Q0000749",
+  "Q0000750",
+  "Q0000751",
+  "Q0000752",
+  "Q0000753",
+  "Q0000754",
+  "Q0000755",
+  "Q0000756",
+  "Q0000757",
+  "Q0000758",
+  "Q0000759",
+  "Q0000760",
+  "Q0000761",
+  "Q0000762",
+  "Q0000764",
+  "Q0000765",
+  "Q0000767",
+  "Q0000768",
+  "Q0000769",
+  "Q0000770",
+  "Q0000771",
+  "Q0000773",
+  "Q0000774",
+  "Q0000775",
+  "Q0000776"
+ ],
+ "edit": [
+  {
+   "id": "Q0000211",
+   "fields": {
+    "question": "ما تسارع جسم يتحرك في خط مستقيم بسرعة ثابتة؟"
+   },
+   "kind": "wording",
+   "reason": "Awkward Arabic «يعاني من تسارع»",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000212",
+   "fields": {
+    "question": "ما المعادلة التي تعبّر عن قانون نيوتن الثاني للحركة؟",
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "F = ma is an equation, not a law name; reworded and re-rated (well known)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000213",
+   "fields": {
+    "question": "إذا كانت السرعة الابتدائية لجسم 10 م/ث، وتسارعه ثابت مقداره 2 م/ث² في اتجاه حركته، فما سرعته بعد 5 ثوانٍ؟"
+   },
+   "kind": "wording",
+   "reason": "State that the acceleration is constant and in the direction of motion",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000214",
+   "fields": {
+    "question": "أي مما يلي يُعد مثالًا على الحركة الدائرية المنتظمة؟",
+    "options": [
+     "عجلة تدور بمعدل ثابت",
+     "سيارة تسير في خط مستقيم",
+     "كرة تتدحرج على منحدر",
+     "طائرة تحلق في مسار مستقيم"
+    ],
+    "correct_answer": "عجلة تدور بمعدل ثابت"
+   },
+   "kind": "wording",
+   "reason": "Answer must be uniform circular motion (suggestion applied)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000215",
+   "fields": {
+    "question": "الجسم الذي يتحرك في مسار دائري بسرعة ثابتة المقدار ليس له تسارع.",
+    "explanation": "خطأ؛ فاتجاه سرعة الجسم يتغير باستمرار في المسار الدائري، فيكون له تسارع مركزي يتجه نحو مركز الدائرة رغم ثبات مقدار سرعته."
+   },
+   "kind": "wording",
+   "reason": "Clarify constant speed magnitude; awkward Arabic; explanation states the correct fact",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000216",
+   "fields": {
+    "options": [
+     "السرعة المتجهة تحدد الاتجاه، والقياسية لا تحدده",
+     "السرعة القياسية تحدد الاتجاه، والمتجهة لا تحدده",
+     "كلتاهما تحدد الاتجاه",
+     "لا فرق بينهما"
+    ],
+    "correct_answer": "السرعة المتجهة تحدد الاتجاه، والقياسية لا تحدده"
+   },
+   "kind": "wording",
+   "reason": "Options were grammatically incomplete",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000217",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Needs a moment of recall from school physics (200, not 100)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000219",
+   "fields": {
+    "question": "إذا سقط جسم سقوطًا حرًا من السكون من ارتفاع 20 مترًا، فما سرعته لحظة وصوله إلى الأرض؟ (اعتبر تسارع الجاذبية 10 م/ث² وأهمل مقاومة الهواء)",
+    "options": [
+     "10 م/ث",
+     "20 م/ث",
+     "40 م/ث",
+     "200 م/ث"
+    ],
+    "correct_answer": "20 م/ث",
+    "explanation": "من معادلة الحركة v² = 2gh نجد أن v² = 2 × 10 × 20 = 400، فتكون السرعة 20 م/ث، ويستغرق السقوط ثانيتين."
+   },
+   "kind": "fact",
+   "reason": "sqrt(392) is not mental arithmetic; use g = 10 so v = 20 m/s exactly",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000220",
+   "fields": {
+    "question": "ما الاسم الآخر الذي يُعرف به قانون نيوتن الأول للحركة؟",
+    "acceptable_answers": [
+     "القصور الذاتي",
+     "قانون العطالة",
+     "قانون القصور"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Add acceptable answers",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000221",
+   "fields": {
+    "question": "في الفيزياء، ما المقصود بالإزاحة؟",
+    "options": [
+     "طول المسار الكلي الذي قطعه الجسم",
+     "الخط المستقيم من نقطة البداية إلى نقطة النهاية مع اتجاهه",
+     "الزمن الذي استغرقته الحركة",
+     "متوسط سرعة الجسم"
+    ],
+    "correct_answer": "الخط المستقيم من نقطة البداية إلى نقطة النهاية مع اتجاهه",
+    "explanation": "الإزاحة كمية متجهة تمثل التغير في موضع الجسم: الخط المستقيم من موضعه الابتدائي إلى موضعه النهائي مع اتجاهه، أما طول المسار الكلي فهو المسافة المقطوعة.",
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "Reported by players: options were unclear; clearer definition, re-rated 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000222",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "School-level unit; 200 rather than 100",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000225",
+   "fields": {
+    "question": "ما الكمية الفيزيائية التي تُعرَّف بأنها معدل تغيّر السرعة المتجهة بالنسبة للزمن؟",
+    "correct_answer": "التسارع",
+    "acceptable_answers": [
+     "العجلة"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Answer had parentheses; alternative moved to acceptable_answers (suggestion applied)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000226",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Requires knowing p = mv; 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000228",
+   "fields": {
+    "question": "أي قانون حفظ يفسّر ارتداد البندقية إلى الخلف عند إطلاق الرصاصة إلى الأمام؟",
+    "explanation": "قبل الإطلاق يكون الزخم الكلي للبندقية والرصاصة صفرًا، وبعده تندفع الرصاصة إلى الأمام فترتد البندقية إلى الخلف بزخم مساوٍ ومعاكس، فيبقى الزخم الكلي ثابتًا.",
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "The question defined momentum and so gave the answer away; now asks about gun recoil, re-rated 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001888",
+   "fields": {
+    "question": "إذا تضاعفت سرعة سيارة، تصبح طاقتها الحركية ضعف ما كانت عليه.",
+    "correct_answer": "False",
+    "explanation": "خطأ؛ الطاقة الحركية تساوي نصف الكتلة مضروبًا في مربع السرعة، فإذا تضاعفت السرعة أصبحت الطاقة الحركية أربعة أمثال ما كانت عليه.",
+    "points": 400
+   },
+   "kind": "mixed",
+   "reason": "Original compound/obvious; now a single-detail False about KE ∝ v², re-rated 400",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001889",
+   "fields": {
+    "question": "أي مما يلي مثال على طاقة الوضع (الطاقة الكامنة) المخزّنة؟",
+    "options": [
+     "كرة تتدحرج على الأرض",
+     "نابض (زنبرك) مضغوط",
+     "ماء يغلي في غلاية",
+     "مصباح مضاء"
+    ],
+    "correct_answer": "نابض (زنبرك) مضغوط",
+    "explanation": "النابض المضغوط يخزن طاقة وضع مرونية تتحرر عند إفلاته، أما الكرة المتدحرجة فتملك طاقة حركية، والماء المغلي طاقة حرارية، والمصباح المضاء يشع طاقة ضوئية."
+   },
+   "kind": "fact",
+   "reason": "A charged battery holds chemical energy; a compressed spring is the unambiguous example of potential energy",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001890",
+   "fields": {
+    "question": "ما الجهاز المستخدم لقياس الضغط الجوي؟",
+    "acceptable_answers": [
+     "الباروميتر",
+     "بارومتر",
+     "مقياس الضغط الجوي"
+    ],
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Re-rated 200; acceptable spellings",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001892",
+   "fields": {
+    "question": "وفق قانون كولوم، ماذا يحدث لمقدار القوة الكهربائية بين شحنتين إذا تضاعفت المسافة بينهما؟",
+    "options": [
+     "تقل إلى الربع",
+     "تقل إلى النصف",
+     "تتضاعف",
+     "تبقى كما هي"
+    ],
+    "correct_answer": "تقل إلى الربع",
+    "explanation": "تتناسب القوة الكهربائية بين شحنتين عكسيًا مع مربع المسافة بينهما، فإذا تضاعفت المسافة قلّت القوة إلى ربع قيمتها.",
+    "points": 400
+   },
+   "kind": "mixed",
+   "reason": "Vague direct/inverse relation with a nonsense option («علاقة دائرية»); now Coulomb's inverse-square law",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001893",
+   "fields": {
+    "question": "ما اسم الظاهرة التي يتغير فيها اتجاه الضوء عند انتقاله من وسط شفاف إلى وسط شفاف آخر؟",
+    "acceptable_answers": [
+     "انكسار الضوء"
+    ],
+    "explanation": "ينكسر الضوء لأن سرعته تختلف من وسط إلى آخر، ولذلك يبدو القلم مكسورًا عند وضعه في كأس ماء.",
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Clearer wording (suggestion); well known, 200",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001896",
+   "fields": {
+    "question": "ما اسم الظاهرة التي يتغير فيها تردد الموجة المُدرَك بسبب حركة المصدر أو المراقب؟",
+    "acceptable_answers": [
+     "ظاهرة دوبلر",
+     "أثر دوبلر",
+     "دوبلر",
+     "تأثير دوبلر"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Reported by players: add acceptable variants of the name (suggestion applied)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001900",
+   "fields": {
+    "question": "ماذا يُسمّى تحوّل المادة من الحالة الصلبة إلى الحالة السائلة؟",
+    "acceptable_answers": [
+     "الذوبان",
+     "الإنصهار"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Add common variant الذوبان",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001903",
+   "fields": {
+    "acceptable_answers": [
+     "فضة"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Acceptable answer",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001905",
+   "fields": {
+    "question": "في الفيزياء، ما التعريف الصحيح لـ«الشغل»؟",
+    "options": [
+     "القدرة على إحداث تغيير",
+     "المسافة التي يقطعها الجسم",
+     "القوة المؤثرة في الجسم وحدها",
+     "حاصل ضرب القوة في الإزاحة باتجاهها"
+    ],
+    "correct_answer": "حاصل ضرب القوة في الإزاحة باتجاهها",
+    "explanation": "الشغل في الفيزياء هو حاصل ضرب القوة المؤثرة في الجسم في الإزاحة التي يتحركها في اتجاه القوة، ويُقاس بالجول.",
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "The physics term in Arabic is «الشغل»; answer made precise (suggestion); 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001906",
+   "fields": {
+    "acceptable_answers": [
+     "الحرارة"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Acceptable answer",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001909",
+   "fields": {
+    "question": "ما الجهاز المستخدم لقياس شدة التيار الكهربائي؟",
+    "acceptable_answers": [
+     "الأمّيتر",
+     "الأمبير ميتر",
+     "الأميتر",
+     "مقياس التيار"
+    ],
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Less common term than thermometer; 200; spellings",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001911",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Sublimation is school knowledge; 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001914",
+   "fields": {
+    "question": "ما درجة غليان الماء النقي عند الضغط الجوي القياسي بمقياس كلفن تقريبًا؟",
+    "explanation": "يغلي الماء النقي عند 100 درجة مئوية تحت الضغط الجوي القياسي، وهي تعادل 373.15 كلفن، أي نحو 373 كلفن، لأن الصفر المئوي يعادل 273.15 كلفن."
+   },
+   "kind": "wording",
+   "reason": "Specify pure water at standard pressure and 'approximately' (373.15 K)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001915",
+   "fields": {
+    "acceptable_answers": [
+     "حيود الضوء",
+     "حيود"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Acceptable answers",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001918",
+   "fields": {
+    "question": "ما المفهوم الفيزيائي الذي يعبّر عن المعدل الزمني لتغيّر موقع الجسم؟",
+    "acceptable_answers": [
+     "السرعة المتجهة",
+     "السرعة القياسية"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Clearer wording (suggestion); acceptable variant",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001921",
+   "fields": {
+    "acceptable_answers": [
+     "هيدروجين"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Acceptable answer",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001923",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "The four fundamental forces are enthusiast knowledge; 400",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001924",
+   "fields": {
+    "question": "ما القانون الذي ينص على أن ضغط كمية محددة من الغاز يتناسب عكسيًا مع حجمها عند ثبات درجة الحرارة؟",
+    "acceptable_answers": [
+     "بويل",
+     "قانون بويل-ماريوت",
+     "قانون بويل وماريوت"
+    ],
+    "explanation": "ينص قانون بويل على أن ضغط كمية محددة من الغاز يتناسب عكسيًا مع حجمها عند ثبات درجة الحرارة، فإذا قلّ الحجم إلى النصف تضاعف الضغط.",
+    "points": 400
+   },
+   "kind": "mixed",
+   "reason": "Naming Boyle's law is enthusiast level (400); clearer wording (suggestion)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001925",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Everyone knows light is faster (lightning before thunder); 100",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001928",
+   "fields": {
+    "question": "يضيء المصباح في دائرة كهربائية بسيطة حتى لو كانت الدائرة مفتوحة.",
+    "correct_answer": "False",
+    "explanation": "خطأ؛ لا يسري التيار الكهربائي إلا في دائرة مغلقة، ولذلك ينطفئ المصباح فور فتح المفتاح."
+   },
+   "kind": "mixed",
+   "reason": "Vague statement; now a single clear False about open circuits",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001929",
+   "fields": {
+    "question": "ما الكمية الفيزيائية التي تُقاس بوحدة الأوم (Ω)؟",
+    "explanation": "المقاومة الكهربائية تعبّر عن ممانعة المادة لمرور التيار الكهربائي، وتُقاس بالأوم نسبةً إلى العالم الألماني جورج أوم.",
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "The question («مقاومة المادة») gave away the answer «المقاومة»; reworded (suggestion), 200",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001930",
+   "fields": {
+    "acceptable_answers": [
+     "التمدد",
+     "التمدد بالحرارة"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Acceptable answers",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001931",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Needs the term 'mechanical wave'; 200",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001933",
+   "fields": {
+    "question": "ما اسم العملية التي تتحول فيها المادة من الحالة الغازية إلى الحالة السائلة؟",
+    "correct_answer": "التكاثف",
+    "acceptable_answers": [
+     "التكثف",
+     "التكثيف"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Standard term is التكاثف; variants accepted (suggestion)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001934",
+   "fields": {
+    "question": "تزداد طاقة الوضع الجاذبية لجسم كلما زاد ارتفاعه عن سطح الأرض."
+   },
+   "kind": "wording",
+   "reason": "Clearer statement (suggestion)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001463",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "The ecliptic definition is enthusiast knowledge; 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001467",
+   "fields": {
+    "question": "يُعدّ زحل كوكبًا ذا حلقات بارزة تحيط به."
+   },
+   "kind": "wording",
+   "reason": "Grammar: «ذا» not «ذو»",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001475",
+   "fields": {
+    "explanation": "خطأ؛ أورانوس هو الكوكب السابع بعدًا عن الشمس ونبتون الثامن، فأورانوس أقرب إلى الشمس من نبتون."
+   },
+   "kind": "wording",
+   "reason": "Explanation states the correct order",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001476",
+   "fields": {
+    "question": "يُعدّ علم التنجيم علمًا معترفًا به في الأوساط العلمية الحديثة.",
+    "explanation": "خطأ؛ يصنّف المجتمع العلمي التنجيم ضمن العلوم الزائفة لأنه لا يقوم على أدلة تجريبية، بخلاف علم الفلك الذي يدرس الأجرام السماوية دراسة علمية."
+   },
+   "kind": "wording",
+   "reason": "Grammar; explanation states the correct fact",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001483",
+   "fields": {
+    "question": "ما اسم الحزام الضوئي الذي يظهر في السماء ليلًا بعيدًا عن أضواء المدن، ويتكوّن من عدد هائل من النجوم؟",
+    "options": [
+     "درب التبانة",
+     "الدب الأكبر",
+     "حزام الجبار",
+     "الثريا"
+    ],
+    "explanation": "درب التبانة هو المنظر الذي نراه من داخل مجرتنا، إذ تتراكم أضواء مليارات النجوم في قرصها على شكل حزام ضوئي."
+   },
+   "kind": "wording",
+   "reason": "«سلسلة أوريون» is not a real name; better distractors (suggestion wording)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001484",
+   "fields": {
+    "question": "تحترق معظم الشهب كليًا في الغلاف الجوي للأرض قبل أن تبلغ سطحها.",
+    "correct_answer": "True",
+    "explanation": "صحيح؛ معظم الشهب حبيبات صغيرة تحترق على ارتفاع عشرات الكيلومترات، أما الصخور الفضائية التي تنجو وتصل إلى سطح الأرض فتُسمّى نيازك."
+   },
+   "kind": "mixed",
+   "reason": "'Always' trap removed; now the correct positive statement (suggestion)",
+   "source": "https://science.nasa.gov/solar-system/meteors-meteorites/"
+  },
+  {
+   "id": "Q0001485",
+   "fields": {
+    "options": [
+     "أزرق",
+     "أحمر",
+     "أصفر",
+     "بني"
+    ],
+    "explanation": "يبدو نبتون أزرق بسبب غاز الميثان في غلافه الجوي الذي يمتص الضوء الأحمر، وقد أظهرت دراسة لجامعة أكسفورد عام 2024 أن لونه الحقيقي أزرق مائل إلى الخضرة وأفتح مما تُظهره الصور المعالجة."
+   },
+   "kind": "fact",
+   "reason": "A 2024 Oxford re-analysis showed Neptune is a pale greenish-blue, so «أخضر» became defensible; distractor replaced",
+   "source": "https://www.ox.ac.uk/news/2024-01-05-new-images-reveal-what-neptune-and-uranus-really-look-0"
+  },
+  {
+   "id": "Q0001488",
+   "fields": {
+    "points": 400,
+    "explanation": "الشعرى اليمانية ألمع نجوم سماء الليل، وتقع في كوكبة الكلب الأكبر."
+   },
+   "kind": "difficulty",
+   "reason": "Constellation of Sirius is enthusiast knowledge; 400",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001489",
+   "fields": {
+    "question": "في التنجيم، ما الرمز التقليدي لبرج القوس؟"
+   },
+   "kind": "wording",
+   "reason": "Incomplete-sentence format; marked as astrology",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001490",
+   "fields": {
+    "explanation": "عطارد والزهرة هما الكوكبان الوحيدان في المجموعة الشمسية بلا أقمار طبيعية، أما الأرض فلها قمر واحد، وللمريخ قمران، ولزحل مئات الأقمار."
+   },
+   "kind": "wording",
+   "reason": "Explanation completed",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001495",
+   "fields": {
+    "question": "في ترتيب الأبراج الاثني عشر على دائرة البروج، ما البرج المقابل لبرج الحمل؟",
+    "explanation": "الحمل هو البرج الأول والميزان هو السابع، فيقع كل منهما في الجهة المقابلة للآخر على دائرة البروج."
+   },
+   "kind": "wording",
+   "reason": "Framed as the order of the zodiac on the ecliptic (Aries and Libra are opposite)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001501",
+   "fields": {
+    "question": "النجم القطبي هو ألمع نجم في سماء الليل.",
+    "explanation": "خطأ؛ ألمع نجم في سماء الليل هو الشعرى اليمانية، أما النجم القطبي فأهميته في ثبات موقعه تقريبًا فوق القطب الشمالي للأرض، وليس من ألمع النجوم."
+   },
+   "kind": "wording",
+   "reason": "Explanation must name the brightest star; 'night sky' qualifier",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001502",
+   "fields": {
+    "question": "في مارس 2025 أعلن الفلكيون اكتشاف 128 قمرًا جديدًا لكوكب واحد، فرسّخ بذلك مكانته صاحبًا لأكبر عدد من الأقمار المعروفة. ما هذا الكوكب؟",
+    "options": [
+     "المشتري",
+     "زحل",
+     "أورانوس",
+     "نبتون"
+    ],
+    "correct_answer": "زحل",
+    "explanation": "في 11 مارس 2025 اعتمد الاتحاد الفلكي الدولي 128 قمرًا جديدًا لزحل، فبلغ عدد أقماره المعروفة آنذاك 274 قمرًا، أي قرابة ثلاثة أمثال أقمار المشتري. وما زالت هذه الأعداد تتغير مع كل اكتشاف جديد."
+   },
+   "kind": "fact",
+   "reason": "Reported by players; moon counts keep changing (Saturn 285 by March 2026), so the question is now fixed to the dated March 2025 announcement",
+   "source": "https://news.ubc.ca/2025/03/saturn-128-new-moons/"
+  },
+  {
+   "id": "Q0001503",
+   "fields": {
+    "options": [
+     "بروكسيما قنطورس",
+     "الشعرى اليمانية",
+     "النجم القطبي",
+     "رجل الجبار"
+    ],
+    "correct_answer": "بروكسيما قنطورس",
+    "explanation": "بروكسيما قنطورس قزم أحمر يبعد نحو 4.2 سنوات ضوئية، وهو أقرب النجوم إلى الشمس، وينتمي إلى نظام ألفا قنطورس.",
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "Consistent spelling; 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001505",
+   "fields": {
+    "question": "كم تبلغ مدة السنة على كوكب المريخ تقريبًا بالأيام الأرضية؟",
+    "options": [
+     "687 يومًا",
+     "88 يومًا",
+     "365 يومًا",
+     "225 يومًا"
+    ],
+    "correct_answer": "687 يومًا"
+   },
+   "kind": "wording",
+   "reason": "Arabic number agreement «يومًا» (suggestion)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001509",
+   "fields": {
+    "question": "تتطابق المواقع الفعلية للشمس بين كوكبات البروج اليوم مع التواريخ التقليدية للأبراج المستخدمة في التنجيم الغربي.",
+    "explanation": "خطأ؛ بسبب مبادرة الاعتدالين (الترنح البطيء لمحور الأرض) انزاحت مواقع الكوكبات بنحو برج كامل عن التواريخ التي وُضعت قبل نحو ألفي عام، فالشمس مثلًا تكون في كوكبة الحوت معظم فترة «برج الحمل»."
+   },
+   "kind": "wording",
+   "reason": "Clearer statement (suggestion); explanation states the correct fact",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001514",
+   "fields": {
+    "acceptable_answers": [
+     "أندروميدا",
+     "المرأة المسلسلة",
+     "مجرة المرأة المسلسلة",
+     "M31"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Acceptable answers",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001516",
+   "fields": {
+    "question": "ما اسم الظاهرة التي يختفي فيها القمر جزئيًا أو كليًا بسبب وقوعه في ظل الأرض؟",
+    "acceptable_answers": [
+     "الخسوف",
+     "الخسوف القمري"
+    ],
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Well known in Arabic (صلاة الخسوف); 200; wording (suggestion)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001517",
+   "fields": {
+    "question": "ماذا يُسمّى القمر حين يظهر قرصه المواجه للأرض مضيئًا بالكامل؟",
+    "acceptable_answers": [
+     "بدر",
+     "القمر بدرًا",
+     "اكتمال القمر"
+    ],
+    "points": 100
+   },
+   "kind": "mixed",
+   "reason": "Very well known in Arabic; 100; acceptable answers",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001845",
+   "fields": {
+    "explanation": "هبط المسبار الأمريكي فايكنغ 1 على سطح المريخ في 20 يوليو 1976، وكان أول مسبار يعمل بنجاح على سطح الكوكب ويرسل صورًا وبيانات لفترة طويلة. وقد سبقه المسبار السوفيتي مارس 3 عام 1971، لكنه توقف عن الإرسال بعد ثوانٍ معدودة من هبوطه.",
+    "points": 400
+   },
+   "kind": "mixed",
+   "reason": "Specific '20 seconds' for Mars 3 is disputed across sources; removed. Enthusiast level: 400",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001847",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "The long description practically names the theory; 100",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001848",
+   "fields": {
+    "question": "يدور كوكب الزهرة حول محوره في الاتجاه المعاكس لاتجاه دوران معظم كواكب المجموعة الشمسية.",
+    "explanation": "صحيح؛ تدور الزهرة حول محورها من الشرق إلى الغرب (دورانًا تراجعيًا)، فتشرق الشمس فيها من الغرب. ويشاركها أورانوس في دورانه غير المعتاد بسبب ميل محوره الشديد."
+   },
+   "kind": "wording",
+   "reason": "Specify rotation about its axis (suggestion); explanation corrected",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001849",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Enthusiast knowledge; 400",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001852",
+   "fields": {
+    "type": "multiple_choice",
+    "question": "مِمَّ تتكوّن حلقات كوكب زحل بشكل رئيسي؟",
+    "options": [
+     "قطع من الجليد والصخور",
+     "غازات متوهجة",
+     "أقمار كبيرة متلاصقة",
+     "حمم بركانية متجمدة"
+    ],
+    "correct_answer": "قطع من الجليد والصخور",
+    "explanation": "تتكوّن حلقات زحل من مليارات القطع الجليدية والصخرية التي تتراوح أحجامها بين حبيبات الغبار وكتل بحجم المنازل، وتدور جميعها حول الكوكب."
+   },
+   "kind": "type",
+   "reason": "Statement mixed up moons and rings (nonsensical as true/false); now a clear multiple-choice on what the rings are made of",
+   "source": "https://science.nasa.gov/saturn/facts/"
+  },
+  {
+   "id": "Q0001857",
+   "fields": {
+    "acceptable_answers": [
+     "قانون المساحات",
+     "قانون كيبلر الثاني",
+     "كبلر الثاني"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Acceptable answers",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001858",
+   "fields": {
+    "question": "ثابت هابل مقياس لمعدل تمدد الكون.",
+    "points": 400
+   },
+   "kind": "mixed",
+   "reason": "Enthusiast knowledge; 400; wording",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001859",
+   "fields": {
+    "question": "أي النظريات الفيزيائية التالية تقترح وجود أبعاد مكانية إضافية تتجاوز الأبعاد الأربعة المعروفة (ثلاثة للمكان وواحد للزمان)؟",
+    "options": [
+     "نظرية الأوتار",
+     "النسبية العامة",
+     "النسبية الخاصة",
+     "قانون الجذب العام"
+    ],
+    "correct_answer": "نظرية الأوتار",
+    "explanation": "تفترض نظرية الأوتار أن المكونات الأساسية للمادة أوتار متناهية الصغر تهتز، وتتطلب صيغها وجود أبعاد مكانية إضافية (عشرة أبعاد أو أحد عشر بعدًا في المجموع)، ولم تُثبت تجريبيًا بعد."
+   },
+   "kind": "wording",
+   "reason": "«نظرية التوحد» reads as 'autism'; clearer wording and distractors (suggestion)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001860",
+   "fields": {
+    "explanation": "خطأ؛ تسارع الجاذبية على سطح القمر نحو سدس قيمته على سطح الأرض، ولذلك يقل وزن الأجسام هناك إلى نحو السدس."
+   },
+   "kind": "wording",
+   "reason": "Explanation gives the correct value",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001861",
+   "fields": {
+    "question": "ما اسم الظاهرة التي تحدث عندما يحجب القمر ضوء الشمس كليًا أو جزئيًا عن الأرض؟",
+    "options": [
+     "الخسوف",
+     "الكسوف",
+     "الشفق القطبي",
+     "المحاق"
+    ],
+    "correct_answer": "الكسوف",
+    "explanation": "يحدث الكسوف عندما يمر القمر بين الأرض والشمس فيحجب ضوءها عن جزء من الأرض، أما الخسوف فهو دخول القمر في ظل الأرض."
+   },
+   "kind": "wording",
+   "reason": "Typo «الانفجار النجم»; answer «الكسوف الشمسي» repeated «الشمس» from the question",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001862",
+   "fields": {
+    "type": "multiple_choice",
+    "points": 500,
+    "options": [
+     "الانبعاث الكتلي الإكليلي",
+     "الرياح الشمسية",
+     "البقع الشمسية",
+     "الشفق القطبي"
+    ],
+    "correct_answer": "الانبعاث الكتلي الإكليلي"
+   },
+   "kind": "type",
+   "reason": "The Arabic technical term is too obscure to answer free-text; as multiple choice it is a fair 500",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001863",
+   "fields": {
+    "question": "ستتحول الشمس في نهاية حياتها إلى ثقب أسود.",
+    "correct_answer": "False",
+    "explanation": "خطأ؛ كتلة الشمس أصغر بكثير من أن تنهار إلى ثقب أسود، إذ يُتوقع أن تتضخم إلى عملاق أحمر ثم تنتهي قزمًا أبيض.",
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "'Final stage' is debatable (white dwarfs cool to black dwarfs); replaced by a single-detail False about the Sun's fate",
+   "source": "https://science.nasa.gov/sun/facts/"
+  },
+  {
+   "id": "Q0001864",
+   "fields": {
+    "points": 300,
+    "explanation": "يتكوّن الغلاف الجوي لكوكب الزهرة من نحو 96% من ثاني أكسيد الكربون، وهو ما يسبب احتباسًا حراريًا شديدًا على سطحه."
+   },
+   "kind": "difficulty",
+   "reason": "Not common knowledge; 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001866",
+   "fields": {
+    "question": "ما اسم الجسم الفضائي الصغير المكوّن أساسًا من الجليد والغبار، والذي تتكوّن له هالة وذيل عند اقترابه من الشمس؟",
+    "acceptable_answers": [
+     "مذنب",
+     "المذنبات"
+    ],
+    "points": 100,
+    "explanation": "المذنبات أجسام جليدية صغيرة تدور حول الشمس، وعندما تقترب منها يتبخر جليدها فتتكوّن لها هالة وذيل مضيء يمتد بعيدًا عن الشمس."
+   },
+   "kind": "mixed",
+   "reason": "Clearer description (suggestion); with the tail it is very easy, 100",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001867",
+   "fields": {
+    "question": "ما اسم الظاهرة التي يتغير فيها الموقع الظاهري لنجم قريب بالنسبة إلى النجوم البعيدة، نتيجة رصده من مواقع مختلفة في مدار الأرض حول الشمس؟",
+    "options": [
+     "اختلاف المنظر (البارالاكس)",
+     "الاضطراب الفلكي",
+     "التشتت الضوئي",
+     "الانزياح الأحمر"
+    ],
+    "correct_answer": "اختلاف المنظر (البارالاكس)",
+    "points": 500,
+    "explanation": "اختلاف المنظر السنوي هو التغير الظاهري في موقع نجم قريب خلال السنة بسبب دوران الأرض حول الشمس، ويستخدمه الفلكيون لقياس المسافات إلى النجوم القريبة."
+   },
+   "kind": "mixed",
+   "reason": "Use the standard Arabic term «اختلاف المنظر»; clearer definition (suggestion); expert-level, 500",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001868",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Common misconception makes this harder than it looks; 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001870",
+   "fields": {
+    "acceptable_answers": [
+     "الشفق",
+     "الأورورا"
+    ],
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Well known; 200; acceptable answers",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001872",
+   "fields": {
+    "question": "ما النظرية التي تصف كيف تحني الأجسام الهائلة الكتلة، مثل الثقوب السوداء، الزمانَ والمكان؟",
+    "options": [
+     "النسبية العامة",
+     "ميكانيكا الكم",
+     "نظرية الأوتار",
+     "قانون الجذب العام لنيوتن"
+    ],
+    "correct_answer": "النسبية العامة",
+    "explanation": "تصف نظرية النسبية العامة لأينشتاين (1915) الجاذبية بأنها انحناء في الزمكان تسببه الكتل الكبيرة، وقد تنبأت بوجود الثقوب السوداء.",
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "Clearer question; «نظرية الجاذبية الكمومية» was a defensible distractor; 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001875",
+   "fields": {
+    "question": "ما اسم الظاهرة التي ينحرف فيها ضوء نجم أو مجرة بعيدة بفعل جاذبية جسم ضخم يقع بينه وبين الأرض؟",
+    "explanation": "تحدث العدسة الجاذبية عندما تحني جاذبية جسم هائل، كمجرة أو عنقود مجري، مسار الضوء القادم من جرم أبعد منه، فتظهر صورته مكبّرة أو مشوهة أو متعددة."
+   },
+   "kind": "wording",
+   "reason": "Clearer wording (suggestion)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001876",
+   "fields": {
+    "question": "النجوم النيوترونية هي بقايا نوى نجوم ضخمة انهارت على نفسها في انفجار مستعر أعظم (سوبرنوفا).",
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "Precise wording (suggestion); 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001880",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Shape of the galaxy is not instant knowledge; 200",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001881",
+   "fields": {
+    "acceptable_answers": [
+     "سنة ضوئية"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Acceptable answer",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001885",
+   "fields": {
+    "question": "أي من العوامل التالية لا يؤثر تأثيرًا يُذكر في حركة الكواكب في مداراتها حول الشمس؟"
+   },
+   "kind": "wording",
+   "reason": "Clearer wording (suggestion)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001886",
+   "fields": {
+    "question": "ما الاسم الذي يُطلق على المادة غير المرئية التي لا تبعث الضوء، ويُستدل على وجودها من أثر جاذبيتها، وتشكل معظم المادة في الكون؟",
+    "acceptable_answers": [
+     "المادة السوداء",
+     "المادة المعتمة"
+    ],
+    "explanation": "لا تبعث المادة المظلمة الضوء ولا تمتصه، ويُستدل عليها من أثر جاذبيتها في المجرات، ويُقدَّر أنها تشكل نحو 85% من المادة في الكون.",
+    "points": 400
+   },
+   "kind": "mixed",
+   "reason": "Dark matter is most of the matter, not most of the mass-energy (dark energy is larger); 400",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000090",
+   "fields": {
+    "question": "ما وحدة قياس القوة في النظام الدولي للوحدات؟",
+    "acceptable_answers": [
+     "النيوتن"
+    ],
+    "points": 200,
+    "explanation": "سُمّيت وحدة القوة «نيوتن» تكريمًا للعالم إسحاق نيوتن، والنيوتن الواحد هو القوة التي تُكسب كتلة 1 كيلوغرام تسارعًا مقداره 1 م/ث²."
+   },
+   "kind": "mixed",
+   "reason": "Missing explanation; wording (suggestion); 200",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000091",
+   "fields": {
+    "explanation": "العنصر الأكثر وفرة في القشرة الأرضية هو الأكسجين، إذ يشكل نحو 46% من كتلتها، معظمه مرتبط بالسيليكون والفلزات في الصخور، ويليه السيليكون ثم الألومنيوم."
+   },
+   "kind": "wording",
+   "reason": "Explanation punctuation; note: same fact as معلومات_عامة Q0000406 (kept here, native to science)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000093",
+   "fields": {
+    "acceptable_answers": [
+     "نيوتن"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Kept over the bank's apple-legend version (مخترعون Q0000872); acceptable answer",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000095",
+   "fields": {
+    "acceptable_answers": [
+     "زئبق"
+    ],
+    "explanation": "Hg اختصار للاسم اللاتيني Hydrargyrum ومعناه «الفضة المائية»، والزئبق فلز سائل في درجة حرارة الغرفة."
+   },
+   "kind": "wording",
+   "reason": "Missing explanation",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000731",
+   "fields": {
+    "explanation": "العنصر الأكثر وفرة في الكون هو الهيدروجين، إذ يشكل نحو 74% من كتلة المادة العادية، ويليه الهيليوم بنحو 24%، وهما المكوّنان الرئيسيان للنجوم."
+   },
+   "kind": "wording",
+   "reason": "Typo «لعنصر»; percentages are of ordinary matter by mass",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000733",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Easy; 200",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000734",
+   "fields": {
+    "acceptable_answers": [
+     "ميزان الحرارة",
+     "الثرمومتر",
+     "مقياس الحرارة",
+     "ترمومتر"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Acceptable answers",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000735",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Very easy (plants make their own food); 100",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000736",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Many adults believe air is mostly oxygen; 200. Note: overlaps معلومات_عامة Q0000523",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000740",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Very easy; 100",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000742",
+   "fields": {
+    "question": "ما اسم العملية التي تحوّل فيها النباتات الطاقة الضوئية إلى طاقة كيميائية؟",
+    "acceptable_answers": [
+     "التمثيل الضوئي"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Acceptable answer; spelling",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000743",
+   "fields": {
+    "explanation": "الأمبير هو وحدة شدة التيار الكهربائي في النظام الدولي، ويعبّر عن كمية الشحنة الكهربائية المارّة في الموصل كل ثانية."
+   },
+   "kind": "wording",
+   "reason": "Explanation clarified. Note: near-identical to معلومات_عامة Q0000510 (kept here, native to science)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000744",
+   "fields": {
+    "explanation": "خطأ؛ الذهب الخالص فلز غير مغناطيسي فلا ينجذب إلى المغناطيس، ولذلك فإن انجذاب قطعة «ذهبية» إلى المغناطيس يدل على أنها ليست ذهبًا خالصًا.",
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "Explanation's unpaired-electron claim was wrong for the gold atom; 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000748",
+   "fields": {
+    "question": "أي من الغازات التالية يُستخدم في تعبئة بالونات الاحتفال التي تطفو في الهواء؟",
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Easy; 200; wording (suggestion)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000750",
+   "fields": {
+    "question": "ما الاسم العام لتحوّل المادة من الحالة السائلة إلى الحالة الغازية؟",
+    "acceptable_answers": [
+     "التبخّر",
+     "التبخير"
+    ],
+    "explanation": "التبخر هو تحوّل السائل إلى غاز، ويحدث عند سطح السائل في أي درجة حرارة، أما الغليان فهو تبخر سريع يحدث في جميع أجزاء السائل عند درجة الغليان."
+   },
+   "kind": "wording",
+   "reason": "Boiling is also liquid-to-gas; ask for the general name (suggestion)",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000754",
+   "fields": {
+    "explanation": "السفيغمومانوميتر هو جهاز قياس ضغط الدم. أما السبيرومتر فيقيس سعة الرئتين، والباروميتر يقيس الضغط الجوي، والهيغرومتر يقيس الرطوبة."
+   },
+   "kind": "wording",
+   "reason": "Explanation names the common Arabic term",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000757",
+   "fields": {
+    "explanation": "تُسمّى الزهرة «توأم الأرض» لتقاربهما في الحجم والكتلة، رغم اختلاف ظروف سطحيهما اختلافًا شديدًا."
+   },
+   "kind": "wording",
+   "reason": "Explanation completed",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000759",
+   "fields": {
+    "acceptable_answers": [
+     "حديد"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Acceptable answer",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000760",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Seismograph is fairly well known; 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000761",
+   "fields": {
+    "question": "تمتص النباتات غاز الأكسجين وتُطلق غاز ثاني أكسيد الكربون في عملية البناء الضوئي.",
+    "correct_answer": "False",
+    "explanation": "خطأ؛ في البناء الضوئي تمتص النباتات ثاني أكسيد الكربون والماء وتُطلق الأكسجين، مستعينةً بطاقة ضوء الشمس.",
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Stray line break and negated wording; now a single-detail False statement",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000765",
+   "fields": {
+    "question": "وفق تصنيف الاتحاد الفلكي الدولي المعتمد منذ عام 2006، يبلغ عدد كواكب المجموعة الشمسية 9 كواكب.",
+    "correct_answer": "False",
+    "explanation": "خطأ؛ عدد كواكب المجموعة الشمسية 8 كواكب، إذ أعاد الاتحاد الفلكي الدولي تصنيف بلوتو عام 2006 كوكبًا قزمًا."
+   },
+   "kind": "mixed",
+   "reason": "Dated qualifier (IAU 2006) and turned into a single-detail False",
+   "source": "https://www.iau.org/public/themes/pluto/"
+  },
+  {
+   "id": "Q0000767",
+   "fields": {
+    "explanation": "البقعة الحمراء العظيمة على المشتري عاصفة عملاقة أعرض من كوكب الأرض، يرصدها الفلكيون منذ أكثر من 150 عامًا.",
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "Well known (Great Red Spot); 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000768",
+   "fields": {
+    "explanation": "خطأ؛ لا تستطيع النباتات استخدام نيتروجين الهواء مباشرة، بل تعتمد على بكتيريا مثبتة للنيتروجين في التربة أو في العقد الجذرية للبقوليات تحوّله إلى مركبات صالحة للامتصاص."
+   },
+   "kind": "wording",
+   "reason": "Explanation states the correct fact",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000769",
+   "fields": {
+    "question": "أي من الكائنات التالية يُعدّ من اللافقاريات؟",
+    "points": 300,
+    "explanation": "العقرب من المفصليات ولا يملك عمودًا فقريًا، أما الأسماك والثعابين والضفادع فكلها فقاريات."
+   },
+   "kind": "mixed",
+   "reason": "300; wording (suggestion); explanation",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000771",
+   "fields": {
+    "points": 400,
+    "acceptable_answers": [
+     "التنفس الهوائي",
+     "التنفس الخلوي الهوائي"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "School biology term; 400; acceptable answers",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000773",
+   "fields": {
+    "question": "تحتوي الميتوكوندريا في الخلية على حمض نووي (DNA) خاص بها.",
+    "correct_answer": "True",
+    "explanation": "صحيح؛ يوجد معظم الحمض النووي في نواة الخلية، لكن الميتوكوندريا تحتوي أيضًا على حمض نووي خاص بها يُورَّث من الأم."
+   },
+   "kind": "mixed",
+   "reason": "'Only in the nucleus' trap removed; now the positive fact about mitochondrial DNA",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000775",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "SI unit of energy is school knowledge; 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000774",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Restored during cross-group reconciliation (its twins in عالم_الحيوان were removed); salmon living in fresh and salt water is medium, not expert level.",
+   "source": "common knowledge"
+  }
+ ],
+ "remove": [
+  {
+   "id": "Q0000218",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000215 (constant-speed circular motion has centripetal acceleration); kept the False version"
+  },
+  {
+   "id": "Q0000223",
+   "reason_code": "duplicate",
+   "reason": "Same idea as Q0000211 (constant velocity means zero acceleration), with jargon units rad/s²"
+  },
+  {
+   "id": "Q0000229",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000212 (Newton's second law F = ma)"
+  },
+  {
+   "id": "Q0000230",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000224 (zero displacement after returning to the start)"
+  },
+  {
+   "id": "Q0001891",
+   "reason_code": "bad_true_false",
+   "reason": "Vague and trivially true (a force can act at different angles)"
+  },
+  {
+   "id": "Q0001894",
+   "reason_code": "bad_true_false",
+   "reason": "'Only metals' trap: many metals (aluminium, copper, gold) are not attracted either, so the reasoning is muddled"
+  },
+  {
+   "id": "Q0001895",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000731 in علوم_عامة (hydrogen dominates the universe and its stars); a star fact in physics"
+  },
+  {
+   "id": "Q0001898",
+   "reason_code": "bad_true_false",
+   "reason": "Definition-dependent (sound energy is listed as its own form in many textbooks)"
+  },
+  {
+   "id": "Q0001910",
+   "reason_code": "too_easy",
+   "reason": "The word «المتعادلة» (neutral) already gives the answer"
+  },
+  {
+   "id": "Q0001912",
+   "reason_code": "duplicate",
+   "reason": "Same concept and answer as Q0000220 (inertia / Newton's first law)"
+  },
+  {
+   "id": "Q0001913",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001931 (light/EM waves need no medium); also astronomy Q0001871"
+  },
+  {
+   "id": "Q0001919",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001893 (refraction of light)"
+  },
+  {
+   "id": "Q0001920",
+   "reason_code": "off_topic",
+   "reason": "Chemistry, not physics, and trivially easy (H₂O)"
+  },
+  {
+   "id": "Q0001922",
+   "reason_code": "bad_true_false",
+   "reason": "Vague («stable») chemistry statement whose truth depends on the definition"
+  },
+  {
+   "id": "Q0001927",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000742 in علوم_عامة (photosynthesis); biology, not physics"
+  },
+  {
+   "id": "Q0001462",
+   "reason_code": "too_easy",
+   "reason": "Absurd false statement: everyone knows the Sun is a star (Jupiter = largest planet is Q0001477)"
+  },
+  {
+   "id": "Q0001472",
+   "reason_code": "bad_true_false",
+   "reason": "Vague, trivially true; same topic as Q0001476 (kept)"
+  },
+  {
+   "id": "Q0001473",
+   "reason_code": "too_easy",
+   "reason": "The category name «علم الفلك» is itself the answer"
+  },
+  {
+   "id": "Q0001480",
+   "reason_code": "bad_true_false",
+   "reason": "'All planets' trap; the fact (Jupiter is gaseous) is already Q0001874"
+  },
+  {
+   "id": "Q0001481",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001847 (Big Bang theory)"
+  },
+  {
+   "id": "Q0001486",
+   "reason_code": "off_topic",
+   "reason": "Astrology 'element' classification (air signs) is not astronomy and not a factual property of the sky"
+  },
+  {
+   "id": "Q0001487",
+   "reason_code": "off_topic",
+   "reason": "Reported by players; Vedic astrology belief, obscure, and a statement that is a guess for everyone"
+  },
+  {
+   "id": "Q0001491",
+   "reason_code": "ambiguous",
+   "reason": "Season depends on hemisphere; astrology date convention"
+  },
+  {
+   "id": "Q0001492",
+   "reason_code": "duplicate",
+   "reason": "Same fact as مخترعون_ومكتشفون Q0000922 (Galileo discovered Jupiter's four large moons in 1610)"
+  },
+  {
+   "id": "Q0001493",
+   "reason_code": "bad_true_false",
+   "reason": "Vague, trivially true; the dwarf-planet/Pluto fact is kept in علوم_عامة Q0000765"
+  },
+  {
+   "id": "Q0001499",
+   "reason_code": "too_easy",
+   "reason": "The answer «الدب الأكبر» repeats the word «دب» from the question"
+  },
+  {
+   "id": "Q0001500",
+   "reason_code": "off_topic",
+   "reason": "Astrology 'element' classification (earth signs) is not astronomy"
+  },
+  {
+   "id": "Q0001506",
+   "reason_code": "bad_true_false",
+   "reason": "True/false on an approximate number («حوالي 8.6») is a guess for everyone"
+  },
+  {
+   "id": "Q0001515",
+   "reason_code": "duplicate",
+   "reason": "Same fact as التاريخ_المعاصر Q0002075 (Gagarin first human in space)"
+  },
+  {
+   "id": "Q0001850",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001866 (comet = icy body of ice and dust); compound statement"
+  },
+  {
+   "id": "Q0001851",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001475 (Uranus is closer to the Sun than Neptune)"
+  },
+  {
+   "id": "Q0001853",
+   "reason_code": "too_easy",
+   "reason": "«تتغير سطوعها» in the question gives away «النجوم المتغيرة»"
+  },
+  {
+   "id": "Q0001855",
+   "reason_code": "bad_true_false",
+   "reason": "Depends on the frame of reference (centrifugal force exists in a rotating frame); explanation was muddled"
+  },
+  {
+   "id": "Q0001865",
+   "reason_code": "bad_true_false",
+   "reason": "Compound, definition-based statement (two claims joined)"
+  },
+  {
+   "id": "Q0001871",
+   "reason_code": "duplicate",
+   "reason": "Same fact as الفيزياء Q0001931 (light needs no medium)"
+  },
+  {
+   "id": "Q0001873",
+   "reason_code": "ambiguous",
+   "reason": "Term «الحد الأقصى الشمسي» is not standard in Arabic (also «الذروة الشمسية»); a host cannot judge it"
+  },
+  {
+   "id": "Q0001878",
+   "reason_code": "too_easy",
+   "reason": "Answer «بروكسيما بي» repeats the star name in the question; other options are not planets"
+  },
+  {
+   "id": "Q0001879",
+   "reason_code": "bad_true_false",
+   "reason": "'Completely empty of any matter' absolute trap; definition-dependent"
+  },
+  {
+   "id": "Q0001882",
+   "reason_code": "bad_true_false",
+   "reason": "Answer is a guess for everyone (muons); explanation also wrong (solar fusion involves protons, not neutrons as input)"
+  },
+  {
+   "id": "Q0001884",
+   "reason_code": "bad_true_false",
+   "reason": "Compound and only partly true (some cosmic rays come from the Sun)"
+  },
+  {
+   "id": "Q0000092",
+   "reason_code": "duplicate",
+   "reason": "Same fact as جسم_الإنسان Q0000324 and معلومات_عامة Q0000501 (kidneys)"
+  },
+  {
+   "id": "Q0000096",
+   "reason_code": "duplicate",
+   "reason": "Same fact as معلومات_عامة Q0000493 and مخترعون Q0002307 (Einstein's relativity)"
+  },
+  {
+   "id": "Q0000730",
+   "reason_code": "duplicate",
+   "reason": "Nearly identical to معلومات_عامة Q0002545 (water boils at 100 °C)"
+  },
+  {
+   "id": "Q0000737",
+   "reason_code": "duplicate",
+   "reason": "Same fact as جسم_الإنسان Q0000320/Q0000978 (206 bones)"
+  },
+  {
+   "id": "Q0000745",
+   "reason_code": "time_sensitive",
+   "reason": "Moon counts change often (Jupiter 101+ by 2026); Saturn, the leader, is not even an option"
+  },
+  {
+   "id": "Q0000746",
+   "reason_code": "duplicate",
+   "reason": "Same fact as عالم_الحيوان Q0001394 (blue whale largest animal)"
+  },
+  {
+   "id": "Q0000747",
+   "reason_code": "duplicate",
+   "reason": "Same fact as جسم_الإنسان Q0001951 (stapes smallest bone)"
+  },
+  {
+   "id": "Q0000749",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000093 (Newton's law of gravitation), and مخترعون Q0000872"
+  },
+  {
+   "id": "Q0000751",
+   "reason_code": "duplicate",
+   "reason": "Same fact as جسم_الإنسان Q0000319 (calcium for bones)"
+  },
+  {
+   "id": "Q0000752",
+   "reason_code": "bad_true_false",
+   "reason": "'All plants' trap; some parasitic plants do not photosynthesise"
+  },
+  {
+   "id": "Q0000753",
+   "reason_code": "duplicate",
+   "reason": "Same question as علم_الفلك Q0001490 (Mercury has no moons)"
+  },
+  {
+   "id": "Q0000755",
+   "reason_code": "duplicate",
+   "reason": "Same fact as معلومات_عامة Q0000494 (which planet is not a gas giant / rocky); also Uranus is strictly an ice giant, making the options ambiguous"
+  },
+  {
+   "id": "Q0000756",
+   "reason_code": "bad_true_false",
+   "reason": "Microscopy detail that is a guess for everyone"
+  },
+  {
+   "id": "Q0000758",
+   "reason_code": "duplicate",
+   "reason": "Same fact as التاريخ_المعاصر Q0001073 (Edison's 1879 lamp)"
+  },
+  {
+   "id": "Q0000762",
+   "reason_code": "duplicate",
+   "reason": "Same fact as علم_الفلك Q0001483 (the Milky Way); also a silly option «مجرة طريق الحرير»"
+  },
+  {
+   "id": "Q0000764",
+   "reason_code": "duplicate",
+   "reason": "Same question as الفيزياء Q0001900 (melting)"
+  },
+  {
+   "id": "Q0000770",
+   "reason_code": "duplicate",
+   "reason": "Same wording as جسم_الإنسان Q0000991 (liver largest gland)"
+  },
+  {
+   "id": "Q0000776",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000771 (cellular respiration)"
+  }
+ ],
+ "add": [
+  {
+   "category_id": "الفيزياء",
+   "type": "true_false",
+   "points": 500,
+   "question": "حصل ألبرت أينشتاين على جائزة نوبل في الفيزياء عن نظرية النسبية.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ مُنح أينشتاين جائزة نوبل في الفيزياء لعام 1921 «لخدماته في الفيزياء النظرية، وخاصة اكتشافه قانون التأثير الكهروضوئي»، ولم تُذكر النسبية في حيثيات الجائزة.",
+   "source": "https://www.nobelprize.org/prizes/physics/1921/summary/"
+  },
+  {
+   "category_id": "الفيزياء",
+   "type": "true_false",
+   "points": 500,
+   "question": "تبلغ كثافة الماء أعلى قيمة لها عند درجة الصفر المئوي.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ يبلغ الماء أعلى كثافة له عند نحو 4 درجات مئوية، ولذلك يطفو الجليد على الماء وتتجمد البحيرات من سطحها أولًا.",
+   "source": "https://www.usgs.gov/special-topics/water-science-school/science/water-density"
+  },
+  {
+   "category_id": "الفيزياء",
+   "type": "true_false",
+   "points": 500,
+   "question": "سرعة الضوء في الماء أقل من سرعته في الفراغ.",
+   "correct_answer": "True",
+   "explanation": "صحيح؛ يتباطأ الضوء في الماء إلى نحو ثلاثة أرباع سرعته في الفراغ، وهذا التباطؤ هو سبب انكسار الضوء عند دخوله الماء.",
+   "source": "https://www.britannica.com/science/refractive-index"
+  },
+  {
+   "category_id": "الفيزياء",
+   "type": "true_false",
+   "points": 400,
+   "question": "ينتقل الصوت في الماء أسرع من انتقاله في الهواء.",
+   "correct_answer": "True",
+   "explanation": "صحيح؛ تبلغ سرعة الصوت في الهواء نحو 343 م/ث، وفي الماء نحو 1500 م/ث، أي أسرع بأكثر من أربعة أمثال.",
+   "source": "https://www.britannica.com/science/sound-physics"
+  },
+  {
+   "category_id": "الفيزياء",
+   "type": "true_false",
+   "points": 400,
+   "question": "تُقاس شدة الصوت، أي مدى قوته أو ضعفه، بوحدة الهيرتز.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ يُقاس مستوى شدة الصوت بالديسيبل، أما الهيرتز فهو وحدة قياس التردد، أي عدد الاهتزازات في الثانية.",
+   "source": "https://www.britannica.com/science/decibel"
+  },
+  {
+   "category_id": "الفيزياء",
+   "type": "true_false",
+   "points": 300,
+   "question": "يغلي الماء على قمة جبل مرتفع عند درجة حرارة أعلى من 100 درجة مئوية.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ يقل الضغط الجوي كلما ارتفعنا، فيغلي الماء في المرتفعات عند درجة أقل من 100 درجة مئوية، ولذلك يستغرق طهي الطعام هناك وقتًا أطول.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "الفيزياء",
+   "type": "true_false",
+   "points": 300,
+   "question": "تبدو السماء زرقاء لأنها تعكس لون مياه البحار والمحيطات.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ تبدو السماء زرقاء لأن جزيئات الهواء تشتت الضوء الأزرق ذا الطول الموجي القصير أكثر من بقية الألوان، وتُسمّى هذه الظاهرة تشتت رايلي.",
+   "source": "https://www.britannica.com/story/why-is-the-sky-blue"
+  },
+  {
+   "category_id": "الفيزياء",
+   "type": "true_false",
+   "points": 300,
+   "question": "في الفراغ، تسقط كرة حديدية أسرع من ريشة إذا أُفلتتا معًا من الارتفاع نفسه.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ في غياب مقاومة الهواء تسقط الأجسام كلها بالتسارع نفسه، وقد أثبت ذلك رائد الفضاء ديفيد سكوت على سطح القمر عام 1971 حين أسقط مطرقة وريشة معًا فوصلتا في اللحظة نفسها.",
+   "source": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html"
+  },
+  {
+   "category_id": "الفيزياء",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "من العالم الذي اكتشف النشاط الإشعاعي عام 1896 أثناء دراسته أملاح اليورانيوم؟",
+   "options": [
+    "هنري بيكريل",
+    "ماري كوري",
+    "فيلهلم رونتغن",
+    "إرنست رذرفورد"
+   ],
+   "correct_answer": "هنري بيكريل",
+   "explanation": "اكتشف الفرنسي هنري بيكريل عام 1896 أن أملاح اليورانيوم تطلق إشعاعًا تلقائيًا، وتقاسم جائزة نوبل في الفيزياء عام 1903 مع بيير وماري كوري.",
+   "source": "https://www.nobelprize.org/prizes/physics/1903/becquerel/facts/"
+  },
+  {
+   "category_id": "الفيزياء",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "ما نوع التفاعل النووي الذي تعتمد عليه محطة براكة للطاقة النووية في الإمارات لإنتاج الكهرباء؟",
+   "options": [
+    "الانشطار النووي",
+    "الاندماج النووي",
+    "الاحتراق الكيميائي",
+    "التحليل الكهربائي"
+   ],
+   "correct_answer": "الانشطار النووي",
+   "explanation": "تعمل محطة براكة، كسائر محطات الطاقة النووية الحالية، بانشطار أنوية اليورانيوم داخل المفاعل، فتتحرر حرارة تحوّل الماء إلى بخار يدير التوربينات. أما الاندماج النووي فهو مصدر طاقة الشمس.",
+   "source": "https://www.enec.gov.ae/"
+  },
+  {
+   "category_id": "الفيزياء",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "أي ألوان الطيف المرئي له أطول طول موجي؟",
+   "options": [
+    "الأحمر",
+    "البنفسجي",
+    "الأخضر",
+    "الأزرق"
+   ],
+   "correct_answer": "الأحمر",
+   "explanation": "يمتد الطيف المرئي من البنفسجي ذي الطول الموجي الأقصر إلى الأحمر ذي الطول الموجي الأطول، وما بعد الأحمر هو الأشعة تحت الحمراء.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "الفيزياء",
+   "type": "multiple_choice",
+   "points": 200,
+   "question": "ما اسم الظاهرة التي تجعل الطريق المعبّد يبدو كأنه مغطى بالماء في يوم صيفي حار؟",
+   "options": [
+    "السراب",
+    "قوس قزح",
+    "الشفق",
+    "الكسوف"
+   ],
+   "correct_answer": "السراب",
+   "explanation": "السراب ظاهرة بصرية سببها انكسار الضوء في طبقات الهواء المتفاوتة الحرارة فوق الأرض الساخنة، فتظهر صورة السماء على الأرض كأنها ماء.",
+   "source": "https://www.britannica.com/science/mirage"
+  },
+  {
+   "category_id": "الفيزياء",
+   "type": "multiple_choice",
+   "points": 100,
+   "question": "ما الظاهرة التي تتكوّن عندما يتحلل ضوء الشمس إلى ألوانه داخل قطرات المطر؟",
+   "options": [
+    "قوس قزح",
+    "الشفق القطبي",
+    "السراب",
+    "الهالة القمرية"
+   ],
+   "correct_answer": "قوس قزح",
+   "explanation": "يتكوّن قوس قزح عندما ينكسر ضوء الشمس وينعكس داخل قطرات المطر فيتحلل إلى ألوان الطيف، ولذلك يُرى عادة والشمس خلف الناظر.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "الفيزياء",
+   "type": "text",
+   "points": 300,
+   "question": "ما اسم قانون نيوتن الذي ينص على أن لكل فعل ردَّ فعل مساويًا له في المقدار ومعاكسًا له في الاتجاه؟",
+   "correct_answer": "قانون نيوتن الثالث",
+   "explanation": "ينص قانون نيوتن الثالث على أن القوى تنشأ أزواجًا متساوية ومتعاكسة، وعليه تعمل محركات الصواريخ التي تدفع الغازات إلى الخلف فتندفع إلى الأمام.",
+   "source": "common knowledge",
+   "acceptable_answers": [
+    "القانون الثالث",
+    "قانون الفعل ورد الفعل",
+    "الثالث"
+   ]
+  },
+  {
+   "category_id": "الفيزياء",
+   "type": "text",
+   "points": 500,
+   "question": "ما اسم الوحدة الدولية لقياس شدة المجال المغناطيسي (كثافة الفيض المغناطيسي)؟",
+   "correct_answer": "التسلا",
+   "explanation": "التسلا وحدة كثافة الفيض المغناطيسي في النظام الدولي، وسُميت تكريمًا للمخترع نيكولا تسلا.",
+   "source": "https://www.nist.gov/pml/owm/metric-si/si-units",
+   "acceptable_answers": [
+    "تسلا"
+   ]
+  },
+  {
+   "category_id": "الفيزياء",
+   "type": "text",
+   "points": 500,
+   "question": "ما اسم الجسيم الأولي الذي أعلن مختبر سيرن (CERN) قرب جنيف اكتشافه في 4 يوليو 2012؟",
+   "correct_answer": "بوزون هيغز",
+   "explanation": "أعلن مختبر سيرن في 4 يوليو 2012 رصد بوزون هيغز في مصادم الهادرونات الكبير، وهو الجسيم المرتبط بالحقل الذي يمنح الجسيمات الأولية كتلتها، ونال بيتر هيغز وفرانسوا إنغلير جائزة نوبل في الفيزياء عام 2013 عن التنبؤ النظري به.",
+   "source": "https://home.cern/science/physics/higgs-boson",
+   "acceptable_answers": [
+    "هيغز",
+    "جسيم هيغز",
+    "بوزون هيجز",
+    "هيجز"
+   ]
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "true_false",
+   "points": 500,
+   "question": "تكون الأرض في أقرب نقطة لها من الشمس خلال شهر يوليو.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ تبلغ الأرض أقرب نقطة لها من الشمس (الحضيض) في أوائل شهر يناير، وأبعد نقطة (الأوج) في أوائل يوليو، فالفصول سببها ميل محور الأرض لا المسافة عن الشمس.",
+   "source": "https://spaceplace.nasa.gov/seasons/"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "true_false",
+   "points": 500,
+   "question": "يُعدّ تيتان، أحد أقمار زحل، أكبر قمر في المجموعة الشمسية.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ أكبر قمر في المجموعة الشمسية هو غانيميد التابع للمشتري، وقطره أكبر من قطر كوكب عطارد، ويأتي تيتان في المرتبة الثانية.",
+   "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "true_false",
+   "points": 500,
+   "question": "كانت الأمريكية سالي رايد أول امرأة تصعد إلى الفضاء.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ أول امرأة في الفضاء هي السوفيتية فالنتينا تيريشكوفا عام 1963 على متن المركبة فوستوك 6، أما سالي رايد فكانت أول امرأة أمريكية تصعد إلى الفضاء عام 1983.",
+   "source": "https://www.britannica.com/biography/Valentina-Tereshkova"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "true_false",
+   "points": 400,
+   "question": "كثافة كوكب زحل أقل من كثافة الماء.",
+   "correct_answer": "True",
+   "explanation": "صحيح؛ زحل الكوكب الوحيد في المجموعة الشمسية الذي تقل كثافته المتوسطة عن كثافة الماء، لأنه يتكوّن أساسًا من الهيدروجين والهيليوم.",
+   "source": "https://science.nasa.gov/saturn/facts/"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "true_false",
+   "points": 400,
+   "question": "اليوم على كوكب المشتري هو الأقصر بين كواكب المجموعة الشمسية.",
+   "correct_answer": "True",
+   "explanation": "صحيح؛ يُتم المشتري دورة كاملة حول محوره في أقل من 10 ساعات، وهي أسرع دورة بين الكواكب.",
+   "source": "https://science.nasa.gov/jupiter/facts/"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "true_false",
+   "points": 400,
+   "question": "انطلق أول مسبار إماراتي إلى المريخ في رحلته من قاعدة إطلاق في اليابان.",
+   "correct_answer": "True",
+   "explanation": "صحيح؛ أُطلق مسبار الأمل في يوليو 2020 من مركز تانيغاشيما للفضاء في اليابان على صاروخ ياباني، ووصل إلى مدار المريخ في 9 فبراير 2021.",
+   "source": "https://www.collectspace.com/news/news-020921a-uae-hope-emirates-mars-arrival.html"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "true_false",
+   "points": 300,
+   "question": "يقع حزام الكويكبات الرئيسي في المجموعة الشمسية بين مداري الأرض والمريخ.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ يقع حزام الكويكبات الرئيسي بين مداري المريخ والمشتري، ويضم ملايين الأجسام الصخرية.",
+   "source": "https://science.nasa.gov/solar-system/asteroids/"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "true_false",
+   "points": 300,
+   "question": "للمريخ قمران طبيعيان.",
+   "correct_answer": "True",
+   "explanation": "صحيح؛ يدور حول المريخ قمران صغيران هما فوبوس وديموس، اكتشفهما الفلكي الأمريكي آساف هول عام 1877.",
+   "source": "https://science.nasa.gov/mars/moons/"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "true_false",
+   "points": 200,
+   "question": "يمكن أن يبلغ الشهر الهجري 31 يومًا.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ يعتمد الشهر الهجري على دورة القمر، ولا يكون إلا 29 يومًا أو 30 يومًا، لأن متوسط الدورة بين هلالين نحو 29.5 يومًا.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "true_false",
+   "points": 200,
+   "question": "حجم كوكب المريخ أكبر من حجم كوكب الأرض.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ قطر المريخ يقارب نصف قطر الأرض فقط، فهو ثاني أصغر كواكب المجموعة الشمسية بعد عطارد.",
+   "source": "https://science.nasa.gov/mars/facts/"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "text",
+   "points": 500,
+   "question": "ما اسم الحزام الواقع خلف مدار نبتون، والذي يضم أجسامًا جليدية كثيرة من بينها الكوكب القزم بلوتو؟",
+   "correct_answer": "حزام كايبر",
+   "explanation": "حزام كايبر منطقة على شكل قرص خلف مدار نبتون، تضم عددًا هائلًا من الأجسام الجليدية، ومنها بلوتو وكثير من المذنبات قصيرة الدورة.",
+   "source": "https://science.nasa.gov/solar-system/kuiper-belt/",
+   "acceptable_answers": [
+    "كايبر",
+    "حزام كويبر"
+   ]
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "text",
+   "points": 500,
+   "question": "ما الاسم العربي لألمع نجوم كوكبة الثور، والذي يعني «التابع» لأنه يبدو كأنه يتبع عنقود الثريا؟",
+   "correct_answer": "الدبران",
+   "explanation": "اسم النجم Aldebaran مأخوذ من الكلمة العربية «الدبران» أي التابع، لأنه يطلع بعد الثريا ويبدو كأنه يتبعها، وهو عملاق برتقالي اللون.",
+   "source": "https://www.britannica.com/place/Aldebaran",
+   "acceptable_answers": [
+    "ألديباران",
+    "دبران"
+   ]
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "text",
+   "points": 300,
+   "question": "ما اسم النجم اللامع الذي يرتبط طلوعه فجرًا في سماء الخليج العربي، في أواخر شهر أغسطس، بقرب انكسار حرّ الصيف؟",
+   "correct_answer": "سهيل",
+   "explanation": "يطلع نجم سهيل (كانوب) في سماء الإمارات نحو 24 أغسطس، ويرتبط طلوعه في التراث الخليجي ببداية انكسار شدة الحر، وهو ثاني ألمع نجوم سماء الليل.",
+   "source": "https://www.khaleejtimes.com/uae/weather/suhail-star-rises-august-24-uae-cooler-weather",
+   "acceptable_answers": [
+    "نجم سهيل",
+    "كانوب",
+    "كانوبس"
+   ]
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "text",
+   "points": 300,
+   "question": "ما اسم المذنب الشهير الذي يمكن رؤيته من الأرض مرة كل 76 عامًا تقريبًا، وكانت آخر عودة له عام 1986؟",
+   "correct_answer": "مذنب هالي",
+   "explanation": "سُمّي مذنب هالي باسم الفلكي إدموند هالي الذي تنبأ بعودته، وتبلغ دورته نحو 76 عامًا، ومن المتوقع أن يعود عام 2061.",
+   "source": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+   "acceptable_answers": [
+    "هالي",
+    "مذنب هالي"
+   ]
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "text",
+   "points": 300,
+   "question": "ما اسم التلسكوب الفضائي الذي أطلقته ناسا بالتعاون مع وكالتي الفضاء الأوروبية والكندية في 25 ديسمبر 2021؟",
+   "correct_answer": "تلسكوب جيمس ويب",
+   "explanation": "أُطلق تلسكوب جيمس ويب الفضائي في 25 ديسمبر 2021، وهو يرصد الكون بالأشعة تحت الحمراء، ويُعدّ خليفة تلسكوب هابل.",
+   "source": "https://science.nasa.gov/mission/webb/",
+   "acceptable_answers": [
+    "جيمس ويب",
+    "ويب",
+    "جيمس ويب الفضائي"
+   ]
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "text",
+   "points": 300,
+   "question": "ما اسم رائد الفضاء الإماراتي الذي أصبح في 28 أبريل 2023 أول عربي يسير في الفضاء خارج محطة الفضاء الدولية؟",
+   "correct_answer": "سلطان النيادي",
+   "explanation": "خرج سلطان النيادي من محطة الفضاء الدولية في 28 أبريل 2023 في أول سير في الفضاء يقوم به رائد فضاء عربي، وذلك خلال مهمته الطويلة على متن المحطة.",
+   "source": "https://www.wam.ae/en/article/hszrgyfl-sultan-alneyadi-makes-history-the-first-arab",
+   "acceptable_answers": [
+    "النيادي"
+   ]
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "text",
+   "points": 200,
+   "question": "ما اسم المسبار الإماراتي الذي وصل إلى مدار المريخ في 9 فبراير 2021؟",
+   "correct_answer": "مسبار الأمل",
+   "explanation": "مسبار الأمل أول مهمة عربية لاستكشاف كوكب آخر، ودخل مدار المريخ في 9 فبراير 2021 لدراسة غلافه الجوي وطقسه.",
+   "source": "https://www.wam.ae/en/article/hszrbqng-uaes-hope-probe-reaches-mars-orbit",
+   "acceptable_answers": [
+    "الأمل",
+    "مسبار الإمارات للمريخ"
+   ]
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "text",
+   "points": 100,
+   "question": "ما اسم الأداة البصرية التي يستخدمها الفلكيون لتكبير الأجرام البعيدة ورصدها؟",
+   "correct_answer": "التلسكوب",
+   "explanation": "التلسكوب (المقراب) يجمع الضوء القادم من الأجرام البعيدة ويكبّر صورها، وكان غاليليو من أوائل من وجهوه إلى السماء عام 1609.",
+   "source": "common knowledge",
+   "acceptable_answers": [
+    "المقراب",
+    "المنظار الفلكي",
+    "تلسكوب",
+    "المنظار"
+   ]
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "text",
+   "points": 100,
+   "question": "ماذا يُسمّى القمر في أول ليالي الشهر الهجري، حين يظهر جزء رفيع مضيء منه بعد غروب الشمس؟",
+   "correct_answer": "الهلال",
+   "explanation": "الهلال أول ما يُرى من القمر بعد المحاق، وبرؤيته تبدأ الشهور الهجرية مثل رمضان وشوال.",
+   "source": "common knowledge",
+   "acceptable_answers": [
+    "هلال"
+   ]
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "ما اسم المسبار الذي أصبح عام 2012 أول جسم من صنع الإنسان يبلغ الفضاء بين النجوم؟",
+   "options": [
+    "فوياجر 1",
+    "فوياجر 2",
+    "بايونير 10",
+    "نيو هورايزونز"
+   ],
+   "correct_answer": "فوياجر 1",
+   "explanation": "أُطلق فوياجر 1 عام 1977، وفي أغسطس 2012 عبر حدود الغلاف الشمسي إلى الفضاء بين النجوم، ثم لحق به فوياجر 2 عام 2018.",
+   "source": "https://science.nasa.gov/mission/voyager/voyager-1/"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "كم كوكبًا في المجموعة الشمسية تحيط به حلقات؟",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "6"
+   ],
+   "correct_answer": "4",
+   "explanation": "جميع الكواكب العملاقة الأربعة - المشتري وزحل وأورانوس ونبتون - تحيط بها حلقات، لكن حلقات زحل وحدها لامعة وواضحة، أما حلقات الثلاثة الأخرى فخافتة.",
+   "source": "https://www.britannica.com/science/planetary-ring"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "على أي كوكب يقع بركان أوليمبوس مونس، أكبر بركان معروف في المجموعة الشمسية؟",
+   "options": [
+    "المريخ",
+    "الزهرة",
+    "عطارد",
+    "الأرض"
+   ],
+   "correct_answer": "المريخ",
+   "explanation": "أوليمبوس مونس بركان درعي ضخم على المريخ، يزيد ارتفاعه على ضعفي ارتفاع جبل إيفرست، وساعدت جاذبية المريخ الضعيفة وثبات قشرته على نموه إلى هذا الحجم.",
+   "source": "https://www.jpl.nasa.gov/images/pia00300-olympus-mons/"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "أي كواكب المجموعة الشمسية يدور وهو مائل على جنبه تقريبًا، إذ يميل محوره نحو 98 درجة؟",
+   "options": [
+    "أورانوس",
+    "المشتري",
+    "المريخ",
+    "عطارد"
+   ],
+   "correct_answer": "أورانوس",
+   "explanation": "يميل محور أورانوس نحو 98 درجة، فيبدو كأنه يتدحرج على جنبه حول الشمس، ويُرجَّح أن اصطدامًا هائلًا في بداية تكوّنه هو السبب.",
+   "source": "https://science.nasa.gov/uranus/facts/"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "كم يستغرق ضوء الشمس تقريبًا ليصل إلى الأرض؟",
+   "options": [
+    "8 ثوانٍ",
+    "8 دقائق",
+    "8 ساعات",
+    "8 أيام"
+   ],
+   "correct_answer": "8 دقائق",
+   "explanation": "يقطع ضوء الشمس المسافة إلى الأرض (نحو 150 مليون كيلومتر) في نحو 8 دقائق و20 ثانية، أي أننا نرى الشمس كما كانت قبل 8 دقائق.",
+   "source": "https://science.nasa.gov/sun/facts/"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "ما أشد كواكب المجموعة الشمسية حرارة على سطحه؟",
+   "options": [
+    "عطارد",
+    "الزهرة",
+    "المريخ",
+    "المشتري"
+   ],
+   "correct_answer": "الزهرة",
+   "explanation": "رغم أن عطارد أقرب إلى الشمس، فإن الزهرة أشد الكواكب حرارة، إذ تتجاوز حرارة سطحها 460 درجة مئوية بسبب الاحتباس الحراري في غلافها الجوي الكثيف.",
+   "source": "https://science.nasa.gov/venus/facts/"
+  },
+  {
+   "category_id": "علم_الفلك",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "ما اسم طور القمر الذي لا يكاد يُرى فيه لأنه يقع بين الأرض والشمس؟",
+   "options": [
+    "المحاق",
+    "البدر",
+    "التربيع الأول",
+    "الأحدب"
+   ],
+   "correct_answer": "المحاق",
+   "explanation": "في طور المحاق يكون وجه القمر المضيء متجهًا نحو الشمس بعيدًا عن الأرض فلا نراه، ويليه ظهور الهلال.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "true_false",
+   "points": 500,
+   "question": "الغاز الرئيسي المكوّن للغاز الطبيعي هو البروبان.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ يتكوّن الغاز الطبيعي أساسًا من غاز الميثان، أما البروبان فيُستخرج منه بكميات أقل ويُستخدم في أسطوانات غاز الطهي.",
+   "source": "https://www.eia.gov/energyexplained/natural-gas/"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "true_false",
+   "points": 500,
+   "question": "يحتوي الفولاذ المقاوم للصدأ على عنصر الكروم الذي يحميه من التآكل.",
+   "correct_answer": "True",
+   "explanation": "صحيح؛ يحتوي الفولاذ المقاوم للصدأ على 10.5% على الأقل من الكروم، الذي يكوّن على سطحه طبقة رقيقة من الأكسيد تحميه من الصدأ.",
+   "source": "https://www.britannica.com/technology/stainless-steel"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "true_false",
+   "points": 400,
+   "question": "الماء المقطّر النقي موصل جيد للكهرباء.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ الماء النقي موصل رديء للكهرباء، وما يجعل مياه الصنبور والبحر موصلة هو الأملاح والمعادن الذائبة فيها على شكل أيونات.",
+   "source": "https://www.usgs.gov/special-topics/water-science-school/science/conductivity-electrical-conductance-and-water"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "true_false",
+   "points": 400,
+   "question": "يتكوّن جزيء الأوزون من ثلاث ذرات أكسجين.",
+   "correct_answer": "True",
+   "explanation": "صحيح؛ صيغة الأوزون O₃، أي ثلاث ذرات أكسجين، بينما يتكوّن جزيء الأكسجين الذي نتنفسه من ذرتين (O₂).",
+   "source": "https://www.britannica.com/science/ozone"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "true_false",
+   "points": 400,
+   "question": "يتخذ جزيء الحمض النووي (DNA) شكل حلزون مزدوج.",
+   "correct_answer": "True",
+   "explanation": "صحيح؛ يتكوّن الحمض النووي من شريطين ملتفين حول بعضهما على شكل سلّم حلزوني، وقد وصف واطسون وكريك هذا الشكل عام 1953.",
+   "source": "https://www.genome.gov/genetics-glossary/Double-Helix"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "true_false",
+   "points": 300,
+   "question": "يحدث صدأ الحديد بسبب تفاعله مع غاز النيتروجين.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ يصدأ الحديد عندما يتفاعل مع الأكسجين بوجود الماء أو الرطوبة، فيتكوّن أكسيد الحديد البني المحمر.",
+   "source": "https://www.britannica.com/science/rust-chemistry"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "true_false",
+   "points": 300,
+   "question": "يتكوّن الماس من عنصر الكربون.",
+   "correct_answer": "True",
+   "explanation": "صحيح؛ الماس شكل بلوري من الكربون النقي تترابط فيه الذرات ترابطًا شديدًا، والجرافيت المستخدم في أقلام الرصاص شكل آخر من الكربون نفسه.",
+   "source": "https://www.britannica.com/science/diamond-gemstone"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "true_false",
+   "points": 100,
+   "question": "يُعدّ النفط من مصادر الطاقة المتجددة.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ النفط وقود أحفوري تكوّن عبر ملايين السنين ولا يتجدد بسرعة استهلاكه، أما الطاقة المتجددة فمثل الطاقة الشمسية وطاقة الرياح.",
+   "source": "https://www.eia.gov/energyexplained/renewable-sources/"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "true_false",
+   "points": 100,
+   "question": "يتكوّن جزيء الماء من ذرتين من الأكسجين وذرة هيدروجين واحدة.",
+   "correct_answer": "False",
+   "explanation": "خطأ؛ صيغة الماء H₂O، أي أن جزيئه يتكوّن من ذرتين من الهيدروجين وذرة أكسجين واحدة.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "ما اسم المقياس الذي تُرتَّب عليه المعادن بحسب صلابتها من 1 إلى 10؟",
+   "options": [
+    "مقياس موس",
+    "مقياس ريختر",
+    "مقياس بوفورت",
+    "مقياس كلفن"
+   ],
+   "correct_answer": "مقياس موس",
+   "explanation": "وضع الجيولوجي الألماني فريدريش موس عام 1812 مقياسًا للصلابة يبدأ بالتلك (1) وينتهي بالماس (10)، ويعتمد على قدرة المعدن الأصلب على خدش الأقل صلابة.",
+   "source": "https://www.britannica.com/science/Mohs-hardness"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "ما الاسم الكيميائي لـ«غاز الضحك» الذي يُستخدم في التخدير الخفيف؟",
+   "options": [
+    "أكسيد النيتروز",
+    "أول أكسيد الكربون",
+    "ثاني أكسيد الكبريت",
+    "الأمونيا"
+   ],
+   "correct_answer": "أكسيد النيتروز",
+   "explanation": "غاز الضحك هو أكسيد النيتروز (N₂O)، ويُستخدم في طب الأسنان والولادة مسكنًا ومخدرًا خفيفًا، وسُمّي بذلك لأنه قد يسبب شعورًا بالنشوة والضحك.",
+   "source": "https://www.britannica.com/science/nitrous-oxide"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "ما الرقم الهيدروجيني (pH) للماء النقي عند درجة 25 مئوية؟",
+   "options": [
+    "0",
+    "7",
+    "10",
+    "14"
+   ],
+   "correct_answer": "7",
+   "explanation": "الماء النقي متعادل، ورقمه الهيدروجيني 7 عند 25 درجة مئوية، وما دون 7 حمضي وما فوقه قاعدي.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "ما اسم طبقة الغلاف الجوي الأقرب إلى سطح الأرض، والتي تحدث فيها معظم الظواهر الجوية كالسحب والأمطار؟",
+   "options": [
+    "التروبوسفير",
+    "الستراتوسفير",
+    "الميزوسفير",
+    "الثيرموسفير"
+   ],
+   "correct_answer": "التروبوسفير",
+   "explanation": "التروبوسفير أدنى طبقات الغلاف الجوي، ويمتد من سطح الأرض حتى نحو 8 إلى 15 كيلومترًا، ويحتوي على معظم بخار الماء والسحب.",
+   "source": "https://scied.ucar.edu/learning-zone/atmosphere/troposphere"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "ما الغاز النبيل الذي يُستخدم في اللافتات المضيئة ويعطي ضوءًا أحمر برتقاليًا؟",
+   "options": [
+    "النيون",
+    "الهيليوم",
+    "الأرغون",
+    "الكريبتون"
+   ],
+   "correct_answer": "النيون",
+   "explanation": "يتوهج غاز النيون بلون أحمر برتقالي عند مرور تيار كهربائي فيه، ومنه جاءت تسمية «لافتات النيون».",
+   "source": "https://www.britannica.com/science/neon-chemical-element"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "multiple_choice",
+   "points": 200,
+   "question": "ما الاسم الكيميائي لملح الطعام؟",
+   "options": [
+    "كلوريد الصوديوم",
+    "كربونات الكالسيوم",
+    "بيكربونات الصوديوم",
+    "كبريتات المغنيسيوم"
+   ],
+   "correct_answer": "كلوريد الصوديوم",
+   "explanation": "ملح الطعام هو كلوريد الصوديوم (NaCl)، أما بيكربونات الصوديوم فهي «بيكنج صودا» المستخدمة في الخبز.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "text",
+   "points": 100,
+   "question": "ما اسم الجهاز الذي يُستخدم لرؤية الأجسام الدقيقة جدًا كالخلايا والبكتيريا؟",
+   "correct_answer": "المجهر",
+   "explanation": "يكبّر المجهر صور الأجسام الدقيقة التي لا تُرى بالعين المجردة، وبفضله اكتُشفت الخلايا والبكتيريا.",
+   "source": "common knowledge",
+   "acceptable_answers": [
+    "الميكروسكوب",
+    "مجهر"
+   ]
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "text",
+   "points": 300,
+   "question": "ما اسم الصبغة الخضراء في أوراق النبات التي تمتص ضوء الشمس لإجراء عملية البناء الضوئي؟",
+   "correct_answer": "الكلوروفيل",
+   "explanation": "الكلوروفيل (اليخضور) صبغة خضراء في البلاستيدات الخضراء تمتص الضوء الأحمر والأزرق وتعكس الأخضر، ولذلك تبدو الأوراق خضراء.",
+   "source": "common knowledge",
+   "acceptable_answers": [
+    "اليخضور",
+    "كلوروفيل"
+   ]
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "text",
+   "points": 400,
+   "question": "ما اسم الغاز عديم اللون والرائحة الذي ينتج عن الاحتراق غير الكامل للوقود، ويسبب الاختناق لأنه يرتبط بهيموغلوبين الدم بدل الأكسجين؟",
+   "correct_answer": "أول أكسيد الكربون",
+   "explanation": "أول أكسيد الكربون (CO) غاز سام لا لون له ولا رائحة، ينتج عن المدافئ والمحركات في الأماكن سيئة التهوية، ويمنع الدم من نقل الأكسجين.",
+   "source": "https://www.cdc.gov/carbon-monoxide/",
+   "acceptable_answers": [
+    "CO",
+    "أول أكسيد كربون"
+   ]
+  },
+  {
+   "category_id": "علوم_عامة",
+   "type": "text",
+   "points": 500,
+   "question": "ما اسم الطبقة الصخرية التي تقع مباشرة أسفل القشرة الأرضية، وتشكل معظم حجم الأرض؟",
+   "correct_answer": "الوشاح",
+   "explanation": "الوشاح طبقة سميكة من الصخور الساخنة تمتد إلى عمق نحو 2900 كيلومتر، وتشكل نحو 84% من حجم الأرض.",
+   "source": "https://education.nationalgeographic.org/resource/mantle/",
+   "acceptable_answers": [
+    "الستار",
+    "وشاح الأرض"
+   ]
+  }
+ ]
+}

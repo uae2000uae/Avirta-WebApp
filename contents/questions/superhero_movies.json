@@ -14,68 +14,83 @@
   },
   {
     "type": "text",
-    "question": "In the movie 'Avengers: Endgame', who wields Thor's hammer, Mjolnir, besides Thor?",
+    "question": "In 'Avengers: Endgame' (2019), which character besides Thor wields Thor's hammer, Mjolnir?",
     "correct_answer": "Captain America",
     "explanation": "",
     "points": 200,
     "id": "Q0001752",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.120703",
-    "updated_at": "2025-09-13T03:11:11.266582",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1
+    "use_count": 1,
+    "acceptable_answers": [
+      "Steve Rogers",
+      "Cap"
+    ]
   },
   {
     "type": "text",
-    "question": "What powerful stone does Vision have embedded in his forehead?",
+    "question": "In the Marvel Cinematic Universe, which Infinity Stone is embedded in Vision's forehead?",
     "correct_answer": "Mind Stone",
     "explanation": "",
     "points": 200,
     "id": "Q0001753",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.137696",
-    "updated_at": "2025-11-19T01:01:52.020633",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1
+    "use_count": 1,
+    "acceptable_answers": [
+      "The Mind Stone"
+    ]
   },
   {
     "type": "text",
-    "question": "What is the superhero alias of T'Challa, the king of Wakanda?",
+    "question": "What is the superhero alias of the Marvel character T'Challa?",
     "correct_answer": "Black Panther",
     "explanation": "",
     "points": 100,
     "id": "Q0001754",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.154701",
-    "updated_at": "2025-08-02T01:04:55.154701",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "text",
-    "question": "In 'Justice League', what is the name of the artifact that Cyborg is linked to?",
+    "question": "In the film 'Justice League' (2017), what is the name of the alien artifact that Cyborg is linked to?",
     "correct_answer": "Mother Box",
     "explanation": "",
-    "points": 300,
+    "points": 400,
     "id": "Q0001755",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.170710",
-    "updated_at": "2025-09-13T03:11:58.028702",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1
+    "use_count": 1,
+    "acceptable_answers": [
+      "Mother Boxes",
+      "The Mother Box"
+    ]
   },
   {
     "type": "text",
-    "question": "Who is the main antagonist in the movie 'Spider-Man: Homecoming'?",
+    "question": "Who is the main villain in the movie 'Spider-Man: Homecoming' (2017)?",
     "correct_answer": "Vulture",
     "explanation": "",
     "points": 200,
     "id": "Q0001756",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.187239",
-    "updated_at": "2025-08-02T01:04:55.187239",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0
+    "use_count": 0,
+    "acceptable_answers": [
+      "Adrian Toomes",
+      "The Vulture"
+    ]
   },
   {
     "type": "text",
@@ -92,16 +107,20 @@
   },
   {
     "type": "text",
-    "question": "Who is the alter ego of the superhero Wonder Woman?",
+    "question": "What is the civilian name of the superhero Wonder Woman?",
     "correct_answer": "Diana Prince",
     "explanation": "",
     "points": 200,
     "id": "Q0001758",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.226591",
-    "updated_at": "2025-08-02T01:04:55.226591",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0
+    "use_count": 0,
+    "acceptable_answers": [
+      "Diana",
+      "Princess Diana"
+    ]
   },
   {
     "type": "text",
@@ -121,24 +140,27 @@
     "question": "What is the name of the secret agency headed by Nick Fury?",
     "correct_answer": "S.H.I.E.L.D.",
     "explanation": "",
-    "points": 100,
+    "points": 200,
     "id": "Q0001760",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.264727",
-    "updated_at": "2025-08-02T01:04:55.264727",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0
+    "use_count": 0,
+    "acceptable_answers": [
+      "SHIELD"
+    ]
   },
   {
     "type": "text",
-    "question": "In 'Aquaman', what is the name of Aquaman's mother?",
+    "question": "In the 2018 film 'Aquaman', what is the name of Aquaman's mother?",
     "correct_answer": "Atlanna",
     "explanation": "",
-    "points": 300,
+    "points": 400,
     "id": "Q0001761",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.285368",
-    "updated_at": "2025-08-02T01:04:55.285368",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -183,19 +205,6 @@
   },
   {
     "type": "text",
-    "question": "What is the real name of the superhero Doctor Strange?",
-    "correct_answer": "Stephen Strange",
-    "explanation": "",
-    "points": 200,
-    "id": "Q0001765",
-    "category_id": "superhero_movies",
-    "created_at": "2025-08-02T01:04:55.375912",
-    "updated_at": "2025-08-02T01:04:55.375912",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "text",
     "question": "Which X-Men character, played by Hugh Jackman in the film series, is famous for his regenerative healing factor and claws?",
     "correct_answer": "Wolverine",
     "explanation": "Wolverine (Logan) has a regenerative healing factor and adamantium claws. Hugh Jackman played him from 2000 onward.",
@@ -209,81 +218,95 @@
   },
   {
     "type": "text",
-    "question": "In 'Black Panther', what is the name of T'Challa's sister who is a genius inventor?",
+    "question": "In the 2018 film 'Black Panther', what is the name of the hero's younger sister, a genius inventor?",
     "correct_answer": "Shuri",
     "explanation": "",
-    "points": 300,
+    "points": 200,
     "id": "Q0001767",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.440956",
-    "updated_at": "2025-08-02T01:04:55.440956",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "text",
-    "question": "What is the name of the artificial intelligence created by Tony Stark that later becomes Vision?",
+    "question": "In the Marvel Cinematic Universe, what is the name of Tony Stark's AI assistant whose programming becomes part of Vision?",
     "correct_answer": "J.A.R.V.I.S.",
     "explanation": "",
-    "points": 400,
+    "points": 300,
     "id": "Q0001768",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.476551",
-    "updated_at": "2025-09-13T03:08:49.888690",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1
+    "use_count": 1,
+    "acceptable_answers": [
+      "JARVIS",
+      "Jarvis"
+    ]
   },
   {
     "type": "text",
-    "question": "In 'The Dark Knight Rises', who is revealed to be the child who escaped the pit prison?",
+    "question": "In 'The Dark Knight Rises' (2012), who is revealed to be the child who escaped the pit prison?",
     "correct_answer": "Talia al Ghul",
     "explanation": "",
-    "points": 500,
+    "points": 400,
     "id": "Q0001769",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.507313",
-    "updated_at": "2026-11-12T06:30:44",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1
+    "use_count": 1,
+    "acceptable_answers": [
+      "Talia",
+      "Miranda Tate"
+    ]
   },
   {
     "type": "text",
-    "question": "What is the name of the prison where the Guardians of the Galaxy are initially held?",
+    "question": "In 'Guardians of the Galaxy' (2014), what is the name of the prison where the future Guardians are held and first team up?",
     "correct_answer": "Kyln",
     "explanation": "",
-    "points": 400,
+    "points": 500,
     "id": "Q0001770",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.533262",
-    "updated_at": "2025-08-02T01:04:55.533262",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0
+    "use_count": 0,
+    "acceptable_answers": [
+      "The Kyln"
+    ]
   },
   {
     "type": "text",
-    "question": "In 'Man of Steel', who is Superman's biological father?",
+    "question": "In Zack Snyder's 2013 Superman film, who is Superman's biological father?",
     "correct_answer": "Jor-El",
     "explanation": "",
     "points": 200,
     "id": "Q0001771",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.560259",
-    "updated_at": "2025-08-02T01:04:55.560259",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "text",
-    "question": "Who is known as the 'Scarlet Speedster' in the DC universe?",
+    "question": "Which DC superhero is nicknamed the 'Scarlet Speedster'?",
     "correct_answer": "The Flash",
     "explanation": "",
     "points": 100,
     "id": "Q0001772",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.589783",
-    "updated_at": "2025-08-02T01:04:55.589783",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0
+    "use_count": 0,
+    "acceptable_answers": [
+      "Flash"
+    ]
   },
   {
     "type": "text",
@@ -300,79 +323,73 @@
   },
   {
     "type": "text",
-    "question": "In 'Doctor Strange', which ancient relic chooses Stephen Strange as its new master?",
+    "question": "In 'Doctor Strange' (2016), which ancient relic chooses Stephen Strange as its new master?",
     "correct_answer": "The Cloak of Levitation",
     "explanation": "",
     "points": 400,
     "id": "Q0001774",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.652796",
-    "updated_at": "2025-08-02T01:04:55.652796",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0
+    "use_count": 0,
+    "acceptable_answers": [
+      "Cloak of Levitation"
+    ]
   },
   {
     "type": "text",
-    "question": "What is the alias of the character Selina Kyle?",
+    "question": "What is the superhero alias of the character Selina Kyle?",
     "correct_answer": "Catwoman",
     "explanation": "",
-    "points": 100,
+    "points": 200,
     "id": "Q0001775",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.684006",
-    "updated_at": "2025-08-02T01:04:55.684006",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "text",
-    "question": "In 'X-Men: Days of Future Past', who is the character that can manipulate magnetic fields?",
-    "correct_answer": "Magneto",
-    "explanation": "",
-    "points": 100,
-    "id": "Q0001776",
-    "category_id": "superhero_movies",
-    "created_at": "2025-08-02T01:04:55.714007",
-    "updated_at": "2025-08-02T01:04:55.714007",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "text",
-    "question": "In 'Avengers: Age of Ultron', which AI assistant does Tony Stark choose to replace JARVIS?",
+    "question": "In 'Avengers: Age of Ultron' (2015), what is the name of the new AI assistant Tony Stark starts using near the end of the film?",
     "correct_answer": "FRIDAY",
-    "explanation": "After JARVIS is lost and becomes part of Vision, Tony Stark switches to the AI FRIDAY in 'Avengers: Age of Ultron' (2015).",
-    "points": 300,
+    "explanation": "Tony Stark switches to the AI FRIDAY after his previous assistant becomes part of Vision.",
+    "points": 400,
     "id": "Q0001777",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.741003",
-    "updated_at": "2026-11-12T07:00:12",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0
+    "use_count": 0,
+    "acceptable_answers": [
+      "F.R.I.D.A.Y.",
+      "Friday"
+    ]
   },
   {
     "type": "text",
-    "question": "Which hero's real name is Arthur Curry?",
+    "question": "Which DC superhero's real name is Arthur Curry?",
     "correct_answer": "Aquaman",
     "explanation": "",
     "points": 100,
     "id": "Q0001778",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.774020",
-    "updated_at": "2025-08-02T01:04:55.774020",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "text",
-    "question": "In 'Thor', who is Thor's brother and often considered the God of Mischief?",
+    "question": "In the film 'Thor' (2011), what is the name of Thor's adoptive brother, the God of Mischief?",
     "correct_answer": "Loki",
     "explanation": "",
     "points": 100,
     "id": "Q0001779",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.804135",
-    "updated_at": "2025-08-02T01:04:55.804135",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -381,104 +398,92 @@
     "question": "In the Marvel Cinematic Universe, Carol Danvers, played by Brie Larson, is known by what superhero name?",
     "correct_answer": "Captain Marvel",
     "explanation": "Carol Danvers is the title hero of the 2019 film 'Captain Marvel'. In the comics she first used the name Ms. Marvel.",
-    "points": 300,
+    "points": 200,
     "id": "Q0001780",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.839142",
-    "updated_at": "2026-11-12T07:00:12",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "text",
-    "question": "In 'Avengers: Infinity War', which character uses the Infinity Gauntlet to wipe out half of all life?",
-    "correct_answer": "Thanos",
-    "explanation": "",
-    "points": 200,
-    "id": "Q0001781",
-    "category_id": "superhero_movies",
-    "created_at": "2025-08-02T01:04:55.885489",
-    "updated_at": "2025-08-02T01:04:55.885489",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "text",
-    "question": "Who is the superhero with the real name Barry Allen?",
+    "question": "Which DC superhero has the real name Barry Allen?",
     "correct_answer": "The Flash",
     "explanation": "",
     "points": 200,
     "id": "Q0001782",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.922410",
-    "updated_at": "2025-08-02T01:04:55.922410",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0
+    "use_count": 0,
+    "acceptable_answers": [
+      "Flash"
+    ]
   },
   {
     "type": "text",
-    "question": "In 'Wonder Woman', what is the name of the island where Diana grows up?",
+    "question": "In the 2017 film 'Wonder Woman', what is the name of the island where the title hero grows up?",
     "correct_answer": "Themyscira",
     "explanation": "",
     "points": 300,
     "id": "Q0001783",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.962501",
-    "updated_at": "2025-08-02T01:04:55.962501",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "text",
-    "question": "What is the superhero alias of the character named Scott Lang?",
+    "question": "What is the superhero alias of the Marvel character Scott Lang?",
     "correct_answer": "Ant-Man",
     "explanation": "",
     "points": 200,
     "id": "Q0001784",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.004955",
-    "updated_at": "2025-08-02T01:04:56.004955",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0
+    "use_count": 0,
+    "acceptable_answers": [
+      "Antman"
+    ]
   },
   {
     "type": "text",
-    "question": "In 'Batman Begins', who is the head of the League of Shadows?",
+    "question": "In 'Batman Begins' (2005), who is the true head of the League of Shadows?",
     "correct_answer": "Ra's al Ghul",
     "explanation": "",
     "points": 400,
     "id": "Q0001785",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.038941",
-    "updated_at": "2025-08-02T01:04:56.038941",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0
+    "use_count": 0,
+    "acceptable_answers": [
+      "Ra's al Ghul",
+      "Henri Ducard",
+      "Ducard"
+    ]
   },
   {
     "type": "text",
-    "question": "What is the name of the fictional metal that is the primary component of Captain America's shield?",
-    "correct_answer": "Vibranium",
-    "explanation": "",
-    "points": 300,
-    "id": "Q0001786",
-    "category_id": "superhero_movies",
-    "created_at": "2025-08-02T01:04:56.071956",
-    "updated_at": "2025-08-02T01:04:56.071956",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "text",
-    "question": "In 'Spider-Man: Into the Spider-Verse', who is the primary antagonist?",
+    "question": "In 'Spider-Man: Into the Spider-Verse' (2018), who is the main villain?",
     "correct_answer": "Kingpin",
     "explanation": "",
-    "points": 200,
+    "points": 300,
     "id": "Q0001787",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.107007",
-    "updated_at": "2025-08-02T01:04:56.107007",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0
+    "use_count": 0,
+    "acceptable_answers": [
+      "Wilson Fisk"
+    ]
   },
   {
     "type": "text",
@@ -495,29 +500,19 @@
   },
   {
     "type": "text",
-    "question": "Who is the alter ego of the superhero known as Cyborg?",
+    "question": "What is the real name of the DC superhero Cyborg?",
     "correct_answer": "Victor Stone",
     "explanation": "",
-    "points": 200,
+    "points": 300,
     "id": "Q0001789",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.175526",
-    "updated_at": "2025-08-02T01:04:56.175526",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "text",
-    "question": "In the movie 'The Avengers', who is the director of the secret agency that brings the team together?",
-    "correct_answer": "Nick Fury",
-    "explanation": "",
-    "points": 200,
-    "id": "Q0001790",
-    "category_id": "superhero_movies",
-    "created_at": "2025-08-02T01:04:56.214061",
-    "updated_at": "2025-08-02T01:04:56.214061",
-    "active": true,
-    "use_count": 0
+    "use_count": 0,
+    "acceptable_answers": [
+      "Vic Stone"
+    ]
   },
   {
     "type": "text",
@@ -534,27 +529,27 @@
   },
   {
     "type": "text",
-    "question": "In 'Suicide Squad', which character can manipulate fire?",
+    "question": "In the 2016 film 'Suicide Squad', which character can create and control fire?",
     "correct_answer": "El Diablo",
     "explanation": "",
     "points": 300,
     "id": "Q0001792",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.296582",
-    "updated_at": "2025-08-02T01:04:56.296582",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "text",
-    "question": "In the 1978 film 'Superman', in which polar region does Superman build his Fortress of Solitude?",
+    "question": "In the original 'Superman' film starring Christopher Reeve, in which polar region does Superman build his Fortress of Solitude?",
     "correct_answer": "The Arctic",
-    "explanation": "In 'Superman' (1978), Clark Kent travels to the Arctic, where a Kryptonian crystal forms the Fortress of Solitude out of ice.",
+    "explanation": "In the film, Clark Kent travels to the Arctic, where a crystal from his home planet grows the Fortress of Solitude out of ice.",
     "points": 500,
     "id": "Q0001793",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.343123",
-    "updated_at": "2026-11-12T07:00:12",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -563,24 +558,24 @@
     "question": "In 'Black Panther', what is the name of the rare metal found in Wakanda?",
     "correct_answer": "Vibranium",
     "explanation": "",
-    "points": 100,
+    "points": 200,
     "id": "Q0001794",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.378694",
-    "updated_at": "2025-08-02T01:04:56.378694",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "text",
-    "question": "Who is the superhero with an alias of Natasha Romanoff?",
+    "question": "What is the superhero alias of Natasha Romanoff in the Marvel films?",
     "correct_answer": "Black Widow",
     "explanation": "",
     "points": 200,
     "id": "Q0001795",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.427729",
-    "updated_at": "2025-08-02T01:04:56.427729",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -589,11 +584,11 @@
     "question": "In 'Batman v Superman: Dawn of Justice', who manipulates Batman to fight Superman?",
     "correct_answer": "Lex Luthor",
     "explanation": "",
-    "points": 300,
+    "points": 200,
     "id": "Q0001796",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.467799",
-    "updated_at": "2025-08-02T01:04:56.467799",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -625,33 +620,23 @@
   },
   {
     "type": "text",
-    "question": "In 'Deadpool', who is Deadpool's girlfriend?",
+    "question": "In the 2016 film 'Deadpool', what is the name of Wade Wilson's girlfriend, played by Morena Baccarin?",
     "correct_answer": "Vanessa Carlysle",
     "explanation": "",
     "points": 300,
     "id": "Q0001799",
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.588866",
-    "updated_at": "2025-08-02T01:04:56.588866",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "text",
-    "question": "In the 2017 film 'Justice League', which superhero comes from the undersea kingdom of Atlantis?",
-    "correct_answer": "Aquaman",
-    "explanation": "Aquaman (Arthur Curry), played by Jason Momoa, is the Atlantean member of the Justice League. He becomes King of Atlantis in the follow-up film 'Aquaman' (2018).",
-    "points": 200,
-    "id": "Q0001800",
-    "category_id": "superhero_movies",
-    "created_at": "2025-08-02T01:04:56.634866",
-    "updated_at": "2026-11-12T07:00:12",
-    "active": true,
-    "use_count": 0
+    "use_count": 0,
+    "acceptable_answers": [
+      "Vanessa"
+    ]
   },
   {
     "type": "multiple_choice",
-    "question": "Which actor played Tony Stark in the 2008 film 'Iron Man'?",
+    "question": "Which actor played the title hero in the 2008 film 'Iron Man'?",
     "correct_answer": "Robert Downey Jr.",
     "explanation": "Robert Downey Jr. starred as Tony Stark in 'Iron Man' (2008), the film that launched the Marvel Cinematic Universe.",
     "points": 100,
@@ -664,7 +649,7 @@
     "id": "Q0002098",
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.180161",
-    "updated_at": "2026-11-12T07:51:10.180161",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -727,10 +712,10 @@
   },
   {
     "type": "multiple_choice",
-    "question": "Which actor played the Joker in Tim Burton's 1989 film 'Batman'?",
+    "question": "Which actor played the Joker in Tim Burton's 'Batman', starring Michael Keaton?",
     "correct_answer": "Jack Nicholson",
     "explanation": "Jack Nicholson played the Joker opposite Michael Keaton's Batman in the 1989 film.",
-    "points": 400,
+    "points": 300,
     "options": [
       "Christopher Walken",
       "Danny DeVito",
@@ -740,7 +725,7 @@
     "id": "Q0002102",
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.192207",
-    "updated_at": "2026-11-12T07:51:10.192207",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -806,7 +791,7 @@
     "question": "Which actress played the title role in the 2017 DC film 'Wonder Woman'?",
     "correct_answer": "Gal Gadot",
     "explanation": "Gal Gadot played Diana in Patty Jenkins' 2017 film 'Wonder Woman'.",
-    "points": 200,
+    "points": 100,
     "options": [
       "Amber Heard",
       "Connie Nielsen",
@@ -816,70 +801,13 @@
     "id": "Q0002106",
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.204899",
-    "updated_at": "2026-11-12T07:51:10.204899",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "multiple_choice",
-    "question": "In the 2019 DC film 'Shazam!', which actor plays the villain Dr. Thaddeus Sivana?",
-    "correct_answer": "Mark Strong",
-    "explanation": "Mark Strong plays Dr. Thaddeus Sivana, while Djimon Hounsou plays the wizard Shazam.",
-    "points": 300,
-    "options": [
-      "Djimon Hounsou",
-      "Ben Mendelsohn",
-      "Jude Law",
-      "Mark Strong"
-    ],
-    "id": "Q0002107",
-    "category_id": "superhero_movies",
-    "created_at": "2026-11-12T07:51:10.208580",
-    "updated_at": "2026-11-12T07:51:10.208580",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "multiple_choice",
-    "question": "In the 2019 Marvel film 'Captain Marvel', which actor plays the Skrull leader Talos?",
-    "correct_answer": "Ben Mendelsohn",
-    "explanation": "Ben Mendelsohn plays Talos, while Jude Law plays the Kree commander Yon-Rogg.",
-    "points": 400,
-    "options": [
-      "Lee Pace",
-      "Jude Law",
-      "Ben Mendelsohn",
-      "Clark Gregg"
-    ],
-    "id": "Q0002108",
-    "category_id": "superhero_movies",
-    "created_at": "2026-11-12T07:51:10.208580",
-    "updated_at": "2026-11-12T07:51:10.208580",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "multiple_choice",
-    "question": "The 2019 film 'Captain Marvel' is which numbered film in the Marvel Cinematic Universe?",
-    "correct_answer": "21st",
-    "explanation": "'Captain Marvel' came after 'Ant-Man and the Wasp' (20th) and before 'Avengers: Endgame' (22nd), making it the 21st MCU film.",
-    "points": 500,
-    "options": [
-      "20th",
-      "19th",
-      "21st",
-      "22nd"
-    ],
-    "id": "Q0002109",
-    "category_id": "superhero_movies",
-    "created_at": "2026-11-12T07:51:10.216243",
-    "updated_at": "2026-11-12T07:51:10.216243",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "multiple_choice",
-    "question": "Which actor played T'Challa in the 2018 Marvel film 'Black Panther'?",
+    "question": "Which actor played the title hero in the 2018 Marvel film 'Black Panther'?",
     "correct_answer": "Chadwick Boseman",
     "explanation": "Chadwick Boseman played T'Challa, first in 'Captain America: Civil War' and then in the 2018 solo film 'Black Panther'.",
     "points": 100,
@@ -892,13 +820,13 @@
     "id": "Q0002110",
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.219114",
-    "updated_at": "2026-11-12T07:51:10.219114",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "multiple_choice",
-    "question": "Which actor played Bruce Wayne in Christopher Nolan's 2005 film 'Batman Begins'?",
+    "question": "Which actor played Batman in Christopher Nolan's 2005 film 'Batman Begins'?",
     "correct_answer": "Christian Bale",
     "explanation": "Christian Bale played Batman in all three films of Nolan's trilogy, starting with 'Batman Begins' in 2005.",
     "points": 200,
@@ -911,7 +839,7 @@
     "id": "Q0002111",
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.222707",
-    "updated_at": "2026-11-12T07:51:10.222707",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -920,7 +848,7 @@
     "question": "In the 2019 DC film 'Shazam!', what is the name of Billy Batson's superhero-obsessed foster brother?",
     "correct_answer": "Freddy Freeman",
     "explanation": "Freddy Freeman, played by Jack Dylan Grazer, helps Billy discover his new powers.",
-    "points": 300,
+    "points": 400,
     "options": [
       "Jimmy Olsen",
       "Freddy Freeman",
@@ -930,16 +858,16 @@
     "id": "Q0002112",
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.226779",
-    "updated_at": "2026-11-12T07:51:10.226779",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "multiple_choice",
-    "question": "In the 2019 Marvel film 'Captain Marvel', which actor plays Yon-Rogg, Carol Danvers' Kree commander?",
+    "question": "In the 2019 Marvel film 'Captain Marvel', which actor plays Yon-Rogg, the heroine's Kree commander?",
     "correct_answer": "Jude Law",
     "explanation": "Jude Law plays Yon-Rogg, the commander of the Kree Starforce team that Carol Danvers belongs to.",
-    "points": 300,
+    "points": 400,
     "options": [
       "Djimon Hounsou",
       "Jude Law",
@@ -949,7 +877,7 @@
     "id": "Q0002113",
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.228752",
-    "updated_at": "2026-11-12T07:51:10.228752",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -969,25 +897,6 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.233401",
     "updated_at": "2026-11-12T07:51:10.233401",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "multiple_choice",
-    "question": "Principal photography for the 2019 DC film 'Shazam!' took place mainly in which city?",
-    "correct_answer": "Toronto",
-    "explanation": "Filming began in Toronto in January 2018, with most of the movie shot at Pinewood Toronto Studios.",
-    "points": 500,
-    "options": [
-      "Vancouver",
-      "Atlanta",
-      "Toronto",
-      "Montreal"
-    ],
-    "id": "Q0002115",
-    "category_id": "superhero_movies",
-    "created_at": "2026-11-12T07:51:10.235330",
-    "updated_at": "2026-11-12T07:51:10.235330",
     "active": true,
     "use_count": 0
   },
@@ -1048,11 +957,11 @@
     "question": "Chris Evans played Steve Rogers in the 2011 film 'Captain America: The First Avenger'.",
     "correct_answer": "True",
     "explanation": "Chris Evans first played Steve Rogers, alias Captain America, in 'Captain America: The First Avenger' (2011).",
-    "points": 200,
+    "points": 100,
     "id": "Q0002350",
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T08:21:12.147215",
-    "updated_at": "2026-11-12T08:21:12.147215",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -1084,40 +993,14 @@
   },
   {
     "type": "true_false",
-    "question": "The 2019 Marvel film 'Captain Marvel' had its world premiere in Paris.",
+    "question": "In 'Avengers: Infinity War' (2018), the main villain is played by Jason Momoa.",
     "correct_answer": "False",
-    "explanation": "'Captain Marvel' premiered in London on February 27, 2019, not in Paris.",
-    "points": 400,
-    "id": "Q0002353",
-    "category_id": "superhero_movies",
-    "created_at": "2026-11-12T08:21:12.164311",
-    "updated_at": "2026-11-12T08:21:12.164311",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "true_false",
-    "question": "In the 2019 Marvel film 'Captain Marvel', Gemma Chan plays Carol Danvers' best friend Maria Rambeau.",
-    "correct_answer": "False",
-    "explanation": "Maria Rambeau is played by Lashana Lynch; Gemma Chan plays the Kree sniper Minn-Erva.",
-    "points": 500,
-    "id": "Q0002354",
-    "category_id": "superhero_movies",
-    "created_at": "2026-11-12T08:21:12.168310",
-    "updated_at": "2026-11-12T08:21:12.168310",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "true_false",
-    "question": "In the 2018 Marvel film 'Avengers: Infinity War', the villain Thanos is played by Jason Momoa.",
-    "correct_answer": "False",
-    "explanation": "Thanos is played by Josh Brolin, while Jason Momoa is known for playing DC's Aquaman.",
+    "explanation": "The main villain of 'Infinity War' is played by Josh Brolin.",
     "points": 200,
     "id": "Q0002355",
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T08:21:12.172310",
-    "updated_at": "2026-11-12T08:21:12.172310",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -1136,14 +1019,14 @@
   },
   {
     "type": "true_false",
-    "question": "The 2017 DC film 'Wonder Woman', starring Gal Gadot, was directed by Kathryn Bigelow.",
+    "question": "The 2017 DC film 'Wonder Woman' was directed by Kathryn Bigelow.",
     "correct_answer": "False",
     "explanation": "The 2017 'Wonder Woman' film was directed by Patty Jenkins, not Kathryn Bigelow.",
     "points": 300,
     "id": "Q0002357",
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T08:21:12.179319",
-    "updated_at": "2026-11-12T08:21:12.179319",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -1162,14 +1045,317 @@
   },
   {
     "type": "true_false",
-    "question": "The 2019 Marvel film 'Captain Marvel' borrowed elements from the 1971 'Kree–Skrull War' comic book storyline written by Roy Thomas.",
-    "correct_answer": "True",
-    "explanation": "The film's writers drew on Roy Thomas's 1971 'Kree–Skrull War' storyline, which pits the Kree against the shape-shifting Skrulls.",
-    "points": 500,
-    "id": "Q0002359",
+    "question": "In the Batman films, Batman's loyal butler is named Jarvis.",
+    "correct_answer": "False",
+    "explanation": "Batman's loyal butler in the films is Alfred Pennyworth.",
+    "points": 100,
+    "id": "Q0002631",
     "category_id": "superhero_movies",
-    "created_at": "2026-11-12T08:21:12.187826",
-    "updated_at": "2026-11-12T08:21:12.187826",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "true_false",
+    "question": "In the films, Superman's home planet is Krypton.",
+    "correct_answer": "True",
+    "explanation": "Superman was born on Krypton and sent to Earth as a baby before the planet was destroyed.",
+    "points": 100,
+    "id": "Q0002632",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "true_false",
+    "question": "In the Batman films, Batman protects the city of Metropolis.",
+    "correct_answer": "False",
+    "explanation": "Batman protects Gotham City; Metropolis is Superman's home city.",
+    "points": 100,
+    "id": "Q0002633",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "true_false",
+    "question": "Henry Cavill plays Superman in James Gunn's film 'Superman' (2025).",
+    "correct_answer": "False",
+    "explanation": "David Corenswet plays Superman in the 2025 film; Henry Cavill had played the role in DC films from 2013.",
+    "points": 200,
+    "id": "Q0002634",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://fortune.com/2025/07/14/warner-brothers-superman-box-office-217-million-global-opening-weekend/"
+  },
+  {
+    "type": "true_false",
+    "question": "Harrison Ford plays Thaddeus Ross in 'Captain America: Brave New World' (2025).",
+    "correct_answer": "True",
+    "explanation": "Ford took over the role from the late William Hurt, and his President Ross turns into the Red Hulk.",
+    "points": 300,
+    "id": "Q0002635",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://abc7.com/post/harrison-ford-joins-mcu-playing-dual-roles-captain-america-brave-new-world/15877430/"
+  },
+  {
+    "type": "true_false",
+    "question": "In 'Black Panther' (2018), the villain Erik Killmonger is played by Daniel Kaluuya.",
+    "correct_answer": "False",
+    "explanation": "Killmonger is played by Michael B. Jordan; Daniel Kaluuya plays T'Challa's friend W'Kabi.",
+    "points": 300,
+    "id": "Q0002636",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "true_false",
+    "question": "In the 2008 film 'Iron Man', the hero is held captive by terrorists in Iraq.",
+    "correct_answer": "False",
+    "explanation": "Tony Stark is captured in Afghanistan, where he builds his first armoured suit in a cave.",
+    "points": 400,
+    "id": "Q0002637",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "true_false",
+    "question": "'Logan' (2017) was the first live-action superhero film nominated for the Academy Award for Best Adapted Screenplay.",
+    "correct_answer": "True",
+    "explanation": "Its nomination at the 2018 Oscars was the first screenwriting nod for a live-action superhero film.",
+    "points": 500,
+    "id": "Q0002638",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.npr.org/2018/01/25/580219918/a-superhero-movie-got-a-screenplay-nomination-glitch-or-game-changer"
+  },
+  {
+    "type": "true_false",
+    "question": "'Joker' (2019) won the Golden Lion, the top prize at the Venice Film Festival.",
+    "correct_answer": "True",
+    "explanation": "Todd Phillips' 'Joker' won the Golden Lion at the 76th Venice Film Festival in September 2019.",
+    "points": 500,
+    "id": "Q0002639",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.euronews.com/2019/09/07/joker-wins-golden-lion-at-venice-film-festival"
+  },
+  {
+    "type": "multiple_choice",
+    "question": "Which actor plays Batman in Matt Reeves' 2022 film 'The Batman'?",
+    "options": [
+      "Robert Pattinson",
+      "Ben Affleck",
+      "Christian Bale",
+      "Michael Keaton"
+    ],
+    "correct_answer": "Robert Pattinson",
+    "explanation": "Robert Pattinson plays a younger, detective-style Batman in 'The Batman' (2022).",
+    "points": 200,
+    "id": "Q0002640",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "multiple_choice",
+    "question": "Which actor plays Reed Richards, Mister Fantastic, in 'The Fantastic Four: First Steps' (2025)?",
+    "options": [
+      "Pedro Pascal",
+      "Joseph Quinn",
+      "John Krasinski",
+      "Oscar Isaac"
+    ],
+    "correct_answer": "Pedro Pascal",
+    "explanation": "Pedro Pascal leads the 2025 film as Reed Richards, alongside Vanessa Kirby as Sue Storm.",
+    "points": 300,
+    "id": "Q0002641",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.rottentomatoes.com/m/the_fantastic_four_first_steps/cast-and-crew"
+  },
+  {
+    "type": "multiple_choice",
+    "question": "In 'The Dark Knight' (2008), which actor plays Harvey Dent, who becomes Two-Face?",
+    "options": [
+      "Aaron Eckhart",
+      "Tommy Lee Jones",
+      "Cillian Murphy",
+      "Gary Oldman"
+    ],
+    "correct_answer": "Aaron Eckhart",
+    "explanation": "Aaron Eckhart plays Harvey Dent; Tommy Lee Jones had played Two-Face in 'Batman Forever' (1995).",
+    "points": 400,
+    "id": "Q0002642",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "multiple_choice",
+    "question": "Who directed 'Iron Man' (2008), the first film of the Marvel Cinematic Universe?",
+    "options": [
+      "Jon Favreau",
+      "Joss Whedon",
+      "Shane Black",
+      "Kenneth Branagh"
+    ],
+    "correct_answer": "Jon Favreau",
+    "explanation": "Jon Favreau directed 'Iron Man' and also plays Tony Stark's driver and bodyguard, Happy Hogan.",
+    "points": 400,
+    "id": "Q0002643",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "multiple_choice",
+    "question": "Who directed the first 'Superman' film starring Christopher Reeve?",
+    "options": [
+      "Richard Donner",
+      "Richard Lester",
+      "Tim Burton",
+      "Bryan Singer"
+    ],
+    "correct_answer": "Richard Donner",
+    "explanation": "Richard Donner directed Reeve's first Superman film; Richard Lester took over for 'Superman II'.",
+    "points": 500,
+    "id": "Q0002644",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "multiple_choice",
+    "question": "Who directed 'Logan' (2017), starring Hugh Jackman?",
+    "options": [
+      "James Mangold",
+      "Bryan Singer",
+      "Gavin Hood",
+      "Matthew Vaughn"
+    ],
+    "correct_answer": "James Mangold",
+    "explanation": "James Mangold directed 'Logan' and its 2013 predecessor; Gavin Hood and Bryan Singer directed earlier X-Men films.",
+    "points": 500,
+    "id": "Q0002645",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "text",
+    "question": "Which actor played Magneto in the first 'X-Men' film (2000)?",
+    "correct_answer": "Ian McKellen",
+    "acceptable_answers": [
+      "Sir Ian McKellen",
+      "McKellen"
+    ],
+    "explanation": "Ian McKellen played the older Magneto, while Michael Fassbender played the younger version from 'X-Men: First Class' (2011).",
+    "points": 300,
+    "id": "Q0002646",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "text",
+    "question": "Which actress plays the assassin Yelena Belova in 'Thunderbolts*' (2025)?",
+    "correct_answer": "Florence Pugh",
+    "acceptable_answers": [
+      "Pugh"
+    ],
+    "explanation": "Florence Pugh leads 'Thunderbolts*', which ends with the team being renamed the New Avengers.",
+    "points": 300,
+    "id": "Q0002647",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-ending-explained-mcu"
+  },
+  {
+    "type": "text",
+    "question": "In the Avengers films, on which planet must a person sacrifice someone they love to obtain the Soul Stone?",
+    "correct_answer": "Vormir",
+    "explanation": "Thanos sacrifices Gamora on Vormir in 'Infinity War', and Black Widow gives her life there in 'Endgame'.",
+    "points": 400,
+    "id": "Q0002648",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "text",
+    "question": "Which actor played the Hulk in 'The Incredible Hulk' (2008), before Mark Ruffalo took over the role?",
+    "correct_answer": "Edward Norton",
+    "acceptable_answers": [
+      "Norton"
+    ],
+    "explanation": "Edward Norton starred in the 2008 film; Mark Ruffalo played the Hulk from 'The Avengers' onwards.",
+    "points": 400,
+    "id": "Q0002649",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "text",
+    "question": "In 'Guardians of the Galaxy' (2014), which Infinity Stone is hidden inside the Orb that Star-Lord steals?",
+    "correct_answer": "Power Stone",
+    "acceptable_answers": [
+      "The Power Stone",
+      "Power"
+    ],
+    "explanation": "The purple Power Stone is kept inside the Orb, which the villain Ronan wants to use to destroy the planet Xandar.",
+    "points": 500,
+    "id": "Q0002650",
+    "category_id": "superhero_movies",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   }

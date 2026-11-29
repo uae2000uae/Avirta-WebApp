@@ -1,0 +1,2711 @@
+{
+ "reviewed_ids": [
+  "Q0000121",
+  "Q0000122",
+  "Q0000123",
+  "Q0000124",
+  "Q0000125",
+  "Q0000575",
+  "Q0000576",
+  "Q0000577",
+  "Q0000578",
+  "Q0000579",
+  "Q0000580",
+  "Q0000581",
+  "Q0000582",
+  "Q0000583",
+  "Q0000584",
+  "Q0000585",
+  "Q0000586",
+  "Q0000587",
+  "Q0000588",
+  "Q0000589",
+  "Q0000590",
+  "Q0000591",
+  "Q0000592",
+  "Q0000593",
+  "Q0000594",
+  "Q0000595",
+  "Q0000596",
+  "Q0000597",
+  "Q0000598",
+  "Q0000599",
+  "Q0000600",
+  "Q0000601",
+  "Q0000602",
+  "Q0000603",
+  "Q0000604",
+  "Q0000605",
+  "Q0000606",
+  "Q0000607",
+  "Q0000608",
+  "Q0000609",
+  "Q0000610",
+  "Q0000611",
+  "Q0000612",
+  "Q0000613",
+  "Q0000614",
+  "Q0000615",
+  "Q0000616",
+  "Q0000617",
+  "Q0000618",
+  "Q0000619",
+  "Q0000620",
+  "Q0000621",
+  "Q0000622",
+  "Q0000623",
+  "Q0000624",
+  "Q0000625",
+  "Q0000626",
+  "Q0000627",
+  "Q0000628",
+  "Q0002261",
+  "Q0002262",
+  "Q0002263",
+  "Q0002264",
+  "Q0002265",
+  "Q0002266",
+  "Q0002267",
+  "Q0002268",
+  "Q0002269",
+  "Q0002270",
+  "Q0002271",
+  "Q0002272",
+  "Q0002494",
+  "Q0002495",
+  "Q0002496",
+  "Q0002497",
+  "Q0002498",
+  "Q0002499",
+  "Q0002500",
+  "Q0002501",
+  "Q0002502",
+  "Q0002503",
+  "Q0000336",
+  "Q0000337",
+  "Q0000338",
+  "Q0000339",
+  "Q0000340",
+  "Q0000341",
+  "Q0000342",
+  "Q0000343",
+  "Q0000344",
+  "Q0000345",
+  "Q0000346",
+  "Q0000347",
+  "Q0000348",
+  "Q0000349",
+  "Q0000350",
+  "Q0000351",
+  "Q0000352",
+  "Q0000353",
+  "Q0000354",
+  "Q0001591",
+  "Q0001592",
+  "Q0001593",
+  "Q0001594",
+  "Q0001595",
+  "Q0001596",
+  "Q0001597",
+  "Q0001598",
+  "Q0001599",
+  "Q0001600",
+  "Q0001601",
+  "Q0001602",
+  "Q0001603",
+  "Q0001604",
+  "Q0001605",
+  "Q0001606",
+  "Q0001607",
+  "Q0001608",
+  "Q0001609",
+  "Q0001610",
+  "Q0001611",
+  "Q0001612",
+  "Q0001613",
+  "Q0001614",
+  "Q0001990",
+  "Q0001991",
+  "Q0001992",
+  "Q0001993",
+  "Q0001994",
+  "Q0001995",
+  "Q0001996",
+  "Q0001997",
+  "Q0001998",
+  "Q0001999",
+  "Q0002000",
+  "Q0002001",
+  "Q0002002",
+  "Q0002003",
+  "Q0002004",
+  "Q0002252",
+  "Q0002253",
+  "Q0002254",
+  "Q0002255",
+  "Q0002256",
+  "Q0002257",
+  "Q0002258",
+  "Q0002259",
+  "Q0002260",
+  "Q0002504",
+  "Q0002505",
+  "Q0002506",
+  "Q0002507",
+  "Q0002508",
+  "Q0002509",
+  "Q0002510",
+  "Q0002511",
+  "Q0002512",
+  "Q0000061",
+  "Q0000062",
+  "Q0000063",
+  "Q0000064",
+  "Q0000079",
+  "Q0000082",
+  "Q0000084",
+  "Q0000085",
+  "Q0000086",
+  "Q0000087",
+  "Q0000088",
+  "Q0000392",
+  "Q0000394",
+  "Q0000395",
+  "Q0000396",
+  "Q0000397",
+  "Q0000398",
+  "Q0000399",
+  "Q0000400",
+  "Q0000402",
+  "Q0000403",
+  "Q0000404",
+  "Q0000405",
+  "Q0000406",
+  "Q0000407",
+  "Q0000481",
+  "Q0000484",
+  "Q0000486",
+  "Q0000487",
+  "Q0000488",
+  "Q0000489",
+  "Q0000490",
+  "Q0000491",
+  "Q0000492",
+  "Q0000493",
+  "Q0000494",
+  "Q0000495",
+  "Q0000496",
+  "Q0000497",
+  "Q0000498",
+  "Q0000499",
+  "Q0000500",
+  "Q0000501",
+  "Q0000502",
+  "Q0000503",
+  "Q0000504",
+  "Q0000505",
+  "Q0000506",
+  "Q0000507",
+  "Q0000510",
+  "Q0000512",
+  "Q0000513",
+  "Q0000514",
+  "Q0000515",
+  "Q0000516",
+  "Q0000517",
+  "Q0000518",
+  "Q0000519",
+  "Q0000521",
+  "Q0000522",
+  "Q0000523",
+  "Q0000524",
+  "Q0000525",
+  "Q0000526",
+  "Q0000528",
+  "Q0000529",
+  "Q0002282",
+  "Q0002283",
+  "Q0002284",
+  "Q0002285",
+  "Q0002286",
+  "Q0002287",
+  "Q0002288",
+  "Q0002289",
+  "Q0002537",
+  "Q0002538",
+  "Q0002539",
+  "Q0002540",
+  "Q0002541",
+  "Q0002542",
+  "Q0002543",
+  "Q0002544",
+  "Q0002545",
+  "Q0002546",
+  "Q0002547",
+  "Q0002548"
+ ],
+ "edit": [
+  {
+   "id": "Q0000121",
+   "fields": {
+    "question": "ما الرياضة التي اشتهر بها الأسطورة الأمريكي محمد علي كلاي؟",
+    "points": 100,
+    "explanation": "محمد علي كلاي ملاكم أمريكي أحرز لقب بطل العالم في الوزن الثقيل ثلاث مرات، ويُعد من أعظم الملاكمين في التاريخ."
+   },
+   "kind": "mixed",
+   "reason": "Wording (MSA, qualifier) and difficulty: Ali's sport is very common knowledge."
+  },
+  {
+   "id": "Q0000122",
+   "fields": {
+    "question": "كم عدد لاعبي الفريق الواحد في كرة القدم داخل الملعب في الوقت نفسه؟",
+    "explanation": "يبدأ كل فريق المباراة بـ11 لاعبًا داخل الملعب، من بينهم حارس المرمى."
+   },
+   "kind": "wording",
+   "reason": "Clarify 'on the pitch at the same time' (squads are larger than 11)."
+  },
+  {
+   "id": "Q0000123",
+   "fields": {
+    "question": "حتى نهاية موسم 2024-2025، ما النادي الأكثر فوزًا بلقب دوري أبطال أوروبا؟",
+    "points": 100,
+    "acceptable_answers": [
+     "ريال مدريد الإسباني"
+    ],
+    "explanation": "يملك ريال مدريد الرقم القياسي بـ15 لقبًا حتى نهاية موسم 2024-2025، ويليه ميلان الإيطالي بـ7 ألقاب."
+   },
+   "kind": "mixed",
+   "reason": "Record changes over time: dated it; re-rated (very well known in the Gulf)."
+  },
+  {
+   "id": "Q0000124",
+   "fields": {
+    "acceptable_answers": [
+     "زيدان"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Added a common short form of the answer."
+  },
+  {
+   "id": "Q0000576",
+   "fields": {
+    "points": 300,
+    "explanation": "سجّل ليونيل ميسي 30 هدفًا مع برشلونة في موسم 2020-2021 ونال لقب هداف الدوري الإسباني، وكان آخر مواسمه مع النادي."
+   },
+   "kind": "difficulty",
+   "reason": "A specific season's top scorer is not a 100-point fact."
+  },
+  {
+   "id": "Q0000577",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Needs recall of a specific season."
+  },
+  {
+   "id": "Q0000580",
+   "fields": {
+    "question": "حتى نهاية موسم 2024-2025، ما النادي الأكثر فوزًا بلقب الدوري الإنجليزي الممتاز (البريميرليغ) منذ انطلاقه عام 1992؟",
+    "explanation": "أحرز مانشستر يونايتد 13 لقبًا في الدوري الإنجليزي الممتاز، كلها تحت قيادة المدرب أليكس فيرغسون بين عامي 1993 و2013."
+   },
+   "kind": "wording",
+   "reason": "Dated the record and made clear it is the Premier League era (since 1992), not all English league titles (Liverpool also has 20 league titles)."
+  },
+  {
+   "id": "Q0000582",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Linking facts across clubs; medium."
+  },
+  {
+   "id": "Q0000583",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Coach names are medium difficulty."
+  },
+  {
+   "id": "Q0000585",
+   "fields": {
+    "options": [
+     "الهلال السعودي",
+     "النصر السعودي",
+     "السد القطري",
+     "العين الإماراتي"
+    ],
+    "explanation": "فاز الهلال السعودي بلقب دوري أبطال آسيا 2021 بعد تغلبه على بوهانغ ستيلرز الكوري الجنوبي 2-0 في النهائي الذي أقيم في الرياض."
+   },
+   "kind": "mixed",
+   "reason": "Two options (Al Ahly, Espérance) are African clubs that cannot play in the AFC Champions League; replaced with Asian Arab clubs."
+  },
+  {
+   "id": "Q0000588",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Needs recall of a specific edition."
+  },
+  {
+   "id": "Q0000590",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Fourth place at the Club World Cup is an enthusiast detail."
+  },
+  {
+   "id": "Q0000592",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Requires comparing four clubs over 15 seasons; hard."
+  },
+  {
+   "id": "Q0000593",
+   "fields": {
+    "question": "أي منتخب فاز بكأس أمم إفريقيا 2021 التي أقيمت في الكاميرون مطلع عام 2022؟",
+    "explanation": "توّجت السنغال بلقبها الأول في كأس أمم إفريقيا بعد فوزها على مصر بركلات الترجيح في نهائي نسخة 2021."
+   },
+   "kind": "wording",
+   "reason": "Added host and timing (AFCON 2021 was played in early 2022)."
+  },
+  {
+   "id": "Q0000596",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Who scored the 4th goal of a final is an enthusiast detail."
+  },
+  {
+   "id": "Q0000597",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Needs a moment of recall."
+  },
+  {
+   "id": "Q0000598",
+   "fields": {
+    "points": 400,
+    "explanation": "يحمل ريان غيغز الرقم القياسي لأكثر عدد من التمريرات الحاسمة في تاريخ الدوري الإنجليزي الممتاز برصيد 162 تمريرة حاسمة، صنعها كلها مع مانشستر يونايتد."
+   },
+   "kind": "mixed",
+   "reason": "Re-rated (enthusiast level, not expert) and added the figure."
+  },
+  {
+   "id": "Q0000599",
+   "fields": {
+    "question": "حتى نهاية مونديال 2026، أي من المنتخبات الأوروبية التالية فاز بكأس العالم مرتين؟",
+    "options": [
+     "فرنسا",
+     "إيطاليا",
+     "ألمانيا",
+     "إنجلترا"
+    ],
+    "explanation": "فازت فرنسا بكأس العالم مرتين (1998 و2018)، وفازت كل من إيطاليا وألمانيا 4 مرات، وإنجلترا مرة واحدة عام 1966."
+   },
+   "kind": "fact",
+   "reason": "Spain won its 2nd title at the 2026 World Cup, so two options were correct; replaced Spain with England and dated the question.",
+   "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+  },
+  {
+   "id": "Q0000600",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "The question gives strong hints (Moroccan right-back); easy."
+  },
+  {
+   "id": "Q0000601",
+   "fields": {
+    "points": 200,
+    "explanation": "فازت الجزائر بكأس العرب 2021 في قطر بعد تغلبها على تونس 2-0 بعد التمديد في النهائي."
+   },
+   "kind": "mixed",
+   "reason": "Well known in the Arab world; added final detail."
+  },
+  {
+   "id": "Q0000602",
+   "fields": {
+    "question": "حتى نهاية موسم 2022-2023، كم عدد ألقاب دوري أبطال أوروبا التي أحرزها نادي ريال مدريد؟",
+    "points": 400,
+    "explanation": "أحرز ريال مدريد لقبه الرابع عشر عام 2022، ثم أضاف لقبه الخامس عشر عام 2024."
+   },
+   "kind": "mixed",
+   "reason": "Dated precisely and re-rated (number recall, hard but not expert)."
+  },
+  {
+   "id": "Q0000603",
+   "fields": {
+    "points": 300,
+    "explanation": "فشلت إيطاليا، بطلة يورو 2020، في التأهل إلى مونديال 2022 بعد خسارتها أمام مقدونيا الشمالية في الملحق الأوروبي."
+   },
+   "kind": "mixed",
+   "reason": "Widely reported; medium. Explanation expanded."
+  },
+  {
+   "id": "Q0000604",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Well-known recent record among fans; medium, not very hard."
+  },
+  {
+   "id": "Q0000605",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Club nickname known mainly to Egyptian fans; medium for the Gulf."
+  },
+  {
+   "id": "Q0000607",
+   "fields": {
+    "points": 200,
+    "explanation": "فازت البرتغال بأول ألقابها في يورو 2016 بعد تغلبها على فرنسا المضيفة 1-0 بعد التمديد في النهائي."
+   },
+   "kind": "mixed",
+   "reason": "Very well known (Ronaldo's Portugal); re-rated."
+  },
+  {
+   "id": "Q0000608",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Al-Dawsari's winner against Argentina is famous in the Gulf."
+  },
+  {
+   "id": "Q0000609",
+   "fields": {
+    "question": "أي من اللاعبين التاليين لم يلعب قط في الدوري الإنجليزي الممتاز حتى عام 2026؟",
+    "explanation": "لعب ميسي لبرشلونة وباريس سان جيرمان وإنتر ميامي الأمريكي ولم يلعب في إنجلترا، بينما لعب صلاح ورونالدو ومحرز جميعًا في الدوري الإنجليزي الممتاز."
+   },
+   "kind": "wording",
+   "reason": "'حتى الآن' replaced by a date."
+  },
+  {
+   "id": "Q0000613",
+   "fields": {
+    "question": "حتى نهاية موسم 2024-2025، من هو اللاعب صاحب أسرع هاتريك في تاريخ الدوري الإنجليزي الممتاز؟",
+    "explanation": "سجّل السنغالي ساديو ماني ثلاثة أهداف في دقيقتين و56 ثانية مع ساوثهامبتون أمام أستون فيلا في مايو 2015."
+   },
+   "kind": "wording",
+   "reason": "Dated the record and added the time."
+  },
+  {
+   "id": "Q0000614",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "'الماكينات' is a very common Arabic nickname for Germany."
+  },
+  {
+   "id": "Q0000615",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Enthusiast detail, not expert."
+  },
+  {
+   "id": "Q0000616",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Mbappé's 2022 final hat-trick is widely known."
+  },
+  {
+   "id": "Q0000617",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Klopp at Liverpool is well known."
+  },
+  {
+   "id": "Q0000618",
+   "fields": {
+    "points": 200,
+    "explanation": "فاز منتخب قطر بكأس آسيا 2019 في الإمارات لأول مرة في تاريخه بعد فوزه على اليابان 3-1 في النهائي."
+   },
+   "kind": "mixed",
+   "reason": "Qatar won two Asian Cups (2019, 2023): needs recall of the year."
+  },
+  {
+   "id": "Q0000619",
+   "fields": {
+    "question": "أي من الأندية التالية فاز بلقب دوري أبطال أوروبا ثلاث مرات متتالية في الأعوام 2016 و2017 و2018؟",
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Clearer wording; well known."
+  },
+  {
+   "id": "Q0000621",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Hard but answerable by fans."
+  },
+  {
+   "id": "Q0000622",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Messi as Argentina captain is very common knowledge."
+  },
+  {
+   "id": "Q0000625",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Napoli's 2023 title was big news; medium."
+  },
+  {
+   "id": "Q0000626",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Needs a moment of recall."
+  },
+  {
+   "id": "Q0000628",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Award winners are medium difficulty."
+  },
+  {
+   "id": "Q0002262",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Needs recall of a specific year."
+  },
+  {
+   "id": "Q0002264",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Bolt's country is very common knowledge."
+  },
+  {
+   "id": "Q0002266",
+   "fields": {
+    "question": "في أي رياضة اشتهر النجم السويسري روجر فيدرر؟"
+   },
+   "kind": "wording",
+   "reason": "'Wimbledon 8 times' gave the answer away; removed."
+  },
+  {
+   "id": "Q0002269",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Famous milestone; hard rather than expert."
+  },
+  {
+   "id": "Q0002271",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Gymnastics history is less known in the region; hard."
+  },
+  {
+   "id": "Q0002272",
+   "fields": {
+    "points": 500
+   },
+   "kind": "difficulty",
+   "reason": "Specific long-jump history; expert level."
+  },
+  {
+   "id": "Q0002496",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Well known in the Gulf; medium."
+  },
+  {
+   "id": "Q0002502",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Sydney 2000 is fairly well known; easy."
+  },
+  {
+   "id": "Q0000337",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Uruguay as first winner is fairly well known."
+  },
+  {
+   "id": "Q0000338",
+   "fields": {
+    "question": "كم مرة فازت البرازيل بكأس العالم حتى نهاية مونديال 2026؟",
+    "explanation": "فازت البرازيل بكأس العالم 5 مرات (1958 و1962 و1970 و1994 و2002)، وهو الرقم القياسي حتى نهاية مونديال 2026."
+   },
+   "kind": "fact",
+   "reason": "'حتى 2023' updated after the 2026 World Cup (Spain won; Brazil still 5).",
+   "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+  },
+  {
+   "id": "Q0000339",
+   "fields": {
+    "question": "أي دولتين استضافتا كأس العالم لكرة القدم 2002 بشكل مشترك؟",
+    "options": [
+     "كوريا الجنوبية واليابان",
+     "الصين واليابان",
+     "كوريا الجنوبية والصين",
+     "أستراليا واليابان"
+    ],
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Only one option named two countries, which gave the answer away; all options are now pairs. Re-rated."
+  },
+  {
+   "id": "Q0000340",
+   "fields": {
+    "question": "حتى نهاية مونديال 2026، من هو الهداف التاريخي لنهائيات كأس العالم لكرة القدم؟",
+    "options": [
+     "كيليان مبابي",
+     "ميروسلاف كلوزه",
+     "ليونيل ميسي",
+     "رونالدو البرازيلي"
+    ],
+    "correct_answer": "كيليان مبابي",
+    "points": 300,
+    "explanation": "رفع الفرنسي كيليان مبابي رصيده إلى 22 هدفًا في نهائيات كأس العالم (4 في 2018 و8 في 2022 و10 في 2026)، متجاوزًا الرقم السابق للألماني ميروسلاف كلوزه (16 هدفًا)."
+   },
+   "kind": "fact",
+   "reason": "Record changed at the 2026 World Cup: Mbappé reached 22 goals and passed Klose (16).",
+   "source": "https://www.guinnessworldrecords.com/news/2026/7/fifa-world-cup-2026-biggest-and-best-records-broken-as-spain-defeat-argentina"
+  },
+  {
+   "id": "Q0000343",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Del Bosque is fairly well known to fans."
+  },
+  {
+   "id": "Q0000345",
+   "fields": {
+    "question": "حتى نهاية مونديال 2026، كم مرة بلغت الأرجنتين المباراة النهائية لكأس العالم؟",
+    "options": [
+     "5 مرات",
+     "6 مرات",
+     "7 مرات",
+     "8 مرات"
+    ],
+    "correct_answer": "7 مرات",
+    "explanation": "بلغت الأرجنتين النهائي في 1930 و1978 و1986 و1990 و2014 و2022 و2026، وفازت في ثلاث منها (1978 و1986 و2022)."
+   },
+   "kind": "fact",
+   "reason": "Argentina reached its 7th final in 2026 (lost 0-1 to Spain).",
+   "source": "https://www.npr.org/2026/07/19/nx-s1-5899071/2026-world-cup-fifa-argentina-spain-final-championship"
+  },
+  {
+   "id": "Q0000347",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Cameroon 1990 is fairly well known."
+  },
+  {
+   "id": "Q0000348",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Iniesta's 2010 winner is one of the most famous World Cup goals."
+  },
+  {
+   "id": "Q0000350",
+   "fields": {
+    "question": "حتى نهاية مونديال 2026، كم مرة خسرت ألمانيا (بما في ذلك ألمانيا الغربية) المباراة النهائية لكأس العالم؟",
+    "options": [
+     "مرتان",
+     "3 مرات",
+     "4 مرات",
+     "5 مرات"
+    ],
+    "correct_answer": "4 مرات",
+    "explanation": "خسرت ألمانيا نهائيات 1966 و1982 و1986 و2002، وعادلتها الأرجنتين في هذا الرقم بخسارتها نهائي 2026 أمام إسبانيا."
+   },
+   "kind": "fact",
+   "reason": "After losing the 2026 final, Argentina shares the record (4 lost finals) with Germany, so the old question had two answers; rewritten as a count.",
+   "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+  },
+  {
+   "id": "Q0000351",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "32 teams in 2018 is common knowledge."
+  },
+  {
+   "id": "Q0000353",
+   "fields": {
+    "question": "حتى نهاية مونديال 2022، ما الرقم القياسي لأكبر عدد من الأهداف المسجلة في مباراة واحدة في تاريخ نهائيات كأس العالم؟"
+   },
+   "kind": "wording",
+   "reason": "Record dated (a post-2026 check of the single-match record was not available)."
+  },
+  {
+   "id": "Q0000354",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "1982 winner needs recall; easy rather than very easy."
+  },
+  {
+   "id": "Q0001591",
+   "fields": {
+    "question": "حتى نهاية مونديال 2022، من هو اللاعب صاحب أسرع هدف في تاريخ نهائيات كأس العالم؟",
+    "options": [
+     "هاكان شوكور",
+     "فاتسلاف ماشيك",
+     "بريان روبسون",
+     "كلينت ديمبسي"
+    ],
+    "explanation": "سجّل التركي هاكان شوكور بعد 11 ثانية من بداية مباراة تحديد المركز الثالث أمام كوريا الجنوبية في مونديال 2002، ويليه التشيكوسلوفاكي فاتسلاف ماشيك (15 ثانية عام 1962)."
+   },
+   "kind": "mixed",
+   "reason": "Dated the record; the three superstar distractors made the answer obvious, replaced with other famous early scorers.",
+   "source": "https://blog.wego.com/what-is-the-fastest-goal-in-world-cup-history/"
+  },
+  {
+   "id": "Q0001593",
+   "fields": {
+    "explanation": "فازت المجر على السلفادور 10-1 في كأس العالم 1982 بإسبانيا، وهي المرة الوحيدة حتى نهاية مونديال 2022 التي سجّل فيها منتخب 10 أهداف في مباراة واحدة بالنهائيات."
+   },
+   "kind": "wording",
+   "reason": "Explanation's 'only time' claim dated."
+  },
+  {
+   "id": "Q0001595",
+   "fields": {
+    "question": "استضافت الأرجنتين نهائيات كأس العالم عام 1978.",
+    "points": 300,
+    "explanation": "استضافت الأرجنتين نسخة 1978 وتُوّجت فيها بلقبها الأول على أرضها."
+   },
+   "kind": "mixed",
+   "reason": "'For the first time' implied several hostings (Argentina hosted only in 1978); medium difficulty."
+  },
+  {
+   "id": "Q0001596",
+   "fields": {
+    "question": "أي منتخب فاز بنسخة كأس العالم الوحيدة التي حُسم لقبها بنظام المجموعة النهائية بدلًا من مباراة نهائية؟",
+    "options": [
+     "الأرجنتين",
+     "البرازيل",
+     "إيطاليا",
+     "أوروغواي"
+    ],
+    "correct_answer": "أوروغواي",
+    "explanation": "فازت أوروغواي بنسخة 1950 في البرازيل، وحُسم اللقب فيها عبر مجموعة نهائية من أربعة منتخبات بدلًا من مباراة نهائية."
+   },
+   "kind": "wording",
+   "reason": "Clearer wording; standard spelling أوروغواي."
+  },
+  {
+   "id": "Q0001597",
+   "fields": {
+    "question": "من هو اللاعب الذي حصل على لقب هداف كأس العالم 1986 في المكسيك؟",
+    "acceptable_answers": [
+     "لينيكر"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Added host for clarity and a short answer form."
+  },
+  {
+   "id": "Q0001599",
+   "fields": {
+    "points": 200,
+    "explanation": "طُرد زيدان في الشوط الإضافي الثاني من نهائي 2006 أمام إيطاليا بعد نطحه المدافع ماركو ماتيراتزي، وكانت آخر مباراة في مسيرته."
+   },
+   "kind": "mixed",
+   "reason": "Famous but needs recall; clearer explanation."
+  },
+  {
+   "id": "Q0001600",
+   "fields": {
+    "options": [
+     "السويد",
+     "بلغاريا",
+     "هولندا",
+     "رومانيا"
+    ],
+    "points": 400,
+    "explanation": "فازت السويد على بلغاريا 4-0 في مباراة تحديد المركز الثالث لمونديال 1994 في الولايات المتحدة."
+   },
+   "kind": "mixed",
+   "reason": "Finalists Brazil and Italy were weak distractors; replaced with other 1994 quarter-finalists (Bulgaria was 4th). Re-rated."
+  },
+  {
+   "id": "Q0001602",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "The 'Hand of God' is very common knowledge."
+  },
+  {
+   "id": "Q0001603",
+   "fields": {
+    "points": 400,
+    "explanation": "احتفظت البرازيل بكأس جول ريميه نهائيًا بعد فوزها باللقب للمرة الثالثة عام 1970، فصُممت الكأس الحالية وقُدّمت لأول مرة لبطل نسخة 1974 ألمانيا الغربية."
+   },
+   "kind": "mixed",
+   "reason": "Explanation was vague; the year is an enthusiast detail."
+  },
+  {
+   "id": "Q0001604",
+   "fields": {
+    "question": "من كان قائد منتخب ألمانيا الغربية الفائز بكأس العالم 1990؟",
+    "points": 400,
+    "explanation": "قاد لوثار ماثيوس منتخب ألمانيا الغربية إلى لقب 1990 في إيطاليا، وكان فرانز بيكنباور مدربًا للفريق."
+   },
+   "kind": "mixed",
+   "reason": "In 1990 it was West Germany; re-rated (captain is an enthusiast detail)."
+  },
+  {
+   "id": "Q0001609",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Specific historic name; hard."
+  },
+  {
+   "id": "Q0001610",
+   "fields": {
+    "question": "كم عدد المنتخبات التي شاركت في أول نسخة من كأس العالم عام 1930؟",
+    "explanation": "شارك 13 منتخبًا في نسخة 1930 بالأوروغواي، منها 4 منتخبات أوروبية فقط بسبب صعوبة السفر عبر المحيط الأطلسي."
+   },
+   "kind": "wording",
+   "reason": "Clearer wording; removed an unsupported claim from the explanation."
+  },
+  {
+   "id": "Q0001612",
+   "fields": {
+    "question": "حتى نهاية مونديال 2026، من هو أصغر لاعب سجّل هدفًا في مباراة نهائية لكأس العالم؟",
+    "points": 300,
+    "explanation": "سجّل بيليه هدفين في نهائي 1958 أمام السويد وعمره 17 عامًا، ولا يزال أصغر من سجّل في مباراة نهائية."
+   },
+   "kind": "mixed",
+   "reason": "Dated (2026 final: Spain's teenagers did not score; the only goal was Ferran Torres'); re-rated.",
+   "source": "https://inside.fifa.com/en/news/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026"
+  },
+  {
+   "id": "Q0001614",
+   "fields": {
+    "options": [
+     "ستاد فرنسا",
+     "بارك دي برانس",
+     "ستاد فيلودروم",
+     "ستاد جيرلان"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Stade de France was the only French stadium among the options; replaced with French stadiums."
+  },
+  {
+   "id": "Q0001991",
+   "fields": {
+    "question": "في أي عام أُقيمت أول نسخة من كأس العالم في منطقة الشرق الأوسط؟"
+   },
+   "kind": "wording",
+   "reason": "Turned the fill-in-the-blank into a proper question."
+  },
+  {
+   "id": "Q0001992",
+   "fields": {
+    "question": "منتخب البرازيل هو المنتخب الوحيد الذي شارك في جميع نسخ كأس العالم من 1930 حتى 2026.",
+    "points": 200,
+    "explanation": "شاركت البرازيل في النسخ الـ23 كلها من 1930 حتى 2026، وهي المنتخب الوحيد الذي لم يغب عن أي نسخة."
+   },
+   "kind": "mixed",
+   "reason": "Dated through 2026 (Brazil played in 2026); easy rather than very easy.",
+   "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+  },
+  {
+   "id": "Q0001993",
+   "fields": {
+    "points": 300,
+    "explanation": "توسعت البطولة إلى 32 منتخبًا بدءًا من فرنسا 1998 واستمر ذلك حتى قطر 2022، ثم ارتفع العدد إلى 48 منتخبًا في نسخة 2026."
+   },
+   "kind": "mixed",
+   "reason": "Medium; explanation updated for the 48-team 2026 edition."
+  },
+  {
+   "id": "Q0001994",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Needs real knowledge; medium."
+  },
+  {
+   "id": "Q0001995",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Needs real knowledge; medium."
+  },
+  {
+   "id": "Q0001996",
+   "fields": {
+    "question": "حتى نهاية مونديال 2022، من هو أكبر لاعب سنًا سجّل هدفًا في تاريخ نهائيات كأس العالم؟",
+    "acceptable_answers": [
+     "ميلا",
+     "روجر ميلا"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Record dated; short answer form added."
+  },
+  {
+   "id": "Q0001997",
+   "fields": {
+    "question": "حتى نهاية مونديال 2026، من هو أصغر لاعب شارك في تاريخ نهائيات كأس العالم؟",
+    "points": 400,
+    "acceptable_answers": [
+     "وايتسايد"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "Dated (the youngest player at 2026, Gilberto Mora, was older than 17y41d); re-rated.",
+   "source": "https://www.foxsports.com/stories/soccer/youngest-players-2026-fifa-world-cup"
+  },
+  {
+   "id": "Q0001999",
+   "fields": {
+    "question": "حتى نهاية مونديال 2026، أي اتحاد قاري تملك منتخباته أكبر عدد من ألقاب كأس العالم؟",
+    "points": 300,
+    "explanation": "رفع فوز إسبانيا بمونديال 2026 رصيد منتخبات أوروبا (يويفا) إلى 13 لقبًا، مقابل 10 ألقاب لمنتخبات أمريكا الجنوبية (كونميبول)."
+   },
+   "kind": "fact",
+   "reason": "Updated after Spain's 2026 title: UEFA 13, CONMEBOL 10.",
+   "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+  },
+  {
+   "id": "Q0002001",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Morocco's 2022 run is very well known in the Arab world."
+  },
+  {
+   "id": "Q0002002",
+   "fields": {
+    "question": "حتى نهاية مونديال 2022، أي منتخب سجّل أكبر عدد من الأهداف في نسخة واحدة من كأس العالم؟"
+   },
+   "kind": "wording",
+   "reason": "Record dated to 2022 (no post-2026 confirmation found)."
+  },
+  {
+   "id": "Q0002003",
+   "fields": {
+    "points": 300,
+    "acceptable_answers": [
+     "ماراكانا"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "Maracanã is a natural guess; medium. Short answer form added."
+  },
+  {
+   "id": "Q0002004",
+   "fields": {
+    "question": "حتى نهاية مونديال 2022، أي منتخب يملك أكبر عدد من الانتصارات بركلات الترجيح في تاريخ كأس العالم؟",
+    "explanation": "فازت الأرجنتين في 6 ركلات ترجيح حتى نهاية مونديال 2022، منها مرتان في 1990 ومرتان في 2022 بينهما النهائي أمام فرنسا."
+   },
+   "kind": "wording",
+   "reason": "Record dated to 2022 (2026 shoot-outs not checked)."
+  },
+  {
+   "id": "Q0002254",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "The question says 'first in Africa', which makes it very easy."
+  },
+  {
+   "id": "Q0002256",
+   "fields": {
+    "question": "من هو اللاعب الفرنسي الذي سجّل 13 هدفًا في كأس العالم 1958، وهو أكبر عدد من الأهداف يسجله لاعب في نسخة واحدة حتى نهاية مونديال 2026؟",
+    "acceptable_answers": [
+     "فونتين",
+     "جست فونتين"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Record dated through 2026 (2026 Golden Boot: Mbappé, 10 goals); short answer added.",
+   "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+  },
+  {
+   "id": "Q0002257",
+   "fields": {
+    "points": 200,
+    "explanation": "استضافت إنجلترا مونديال 1966 وتغلبت على ألمانيا الغربية 4-2 بعد التمديد في النهائي، فأحرزت لقبها الوحيد حتى نهاية مونديال 2026."
+   },
+   "kind": "mixed",
+   "reason": "Well known; explanation dated."
+  },
+  {
+   "id": "Q0002258",
+   "fields": {
+    "points": 200,
+    "acceptable_answers": [
+     "رونالدو البرازيلي",
+     "رونالدو نازاريو"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "Easy for fans; alternative names added."
+  },
+  {
+   "id": "Q0002259",
+   "fields": {
+    "acceptable_answers": [
+     "ألمانيا"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Accept 'ألمانيا'."
+  },
+  {
+   "id": "Q0002260",
+   "fields": {
+    "points": 300,
+    "acceptable_answers": [
+     "خاميس",
+     "جيمس رودريغيز"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "Medium for fans; alternative spellings added."
+  },
+  {
+   "id": "Q0002510",
+   "fields": {
+    "explanation": "أقيمت نسخة 1986 في المكسيك، وكانت ثاني استضافة لها بعد 1970، ثم شاركت في استضافة نسخة 2026 مع الولايات المتحدة وكندا."
+   },
+   "kind": "wording",
+   "reason": "Explanation updated: Mexico co-hosted 2026."
+  },
+  {
+   "id": "Q0000063",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Distance to the nearest star is not easy for ordinary players."
+  },
+  {
+   "id": "Q0000064",
+   "fields": {
+    "question": "عند أي درجة على مقياس فهرنهايت يتجمد الماء النقي تحت الضغط الجوي المعتاد؟"
+   },
+   "kind": "wording",
+   "reason": "Clearer MSA wording."
+  },
+  {
+   "id": "Q0000082",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Well known in the Arab world."
+  },
+  {
+   "id": "Q0000086",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "The '17,000 islands' hint makes it medium."
+  },
+  {
+   "id": "Q0000088",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Vatican as smallest state is well known."
+  },
+  {
+   "id": "Q0000398",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Very common knowledge for Arab players."
+  },
+  {
+   "id": "Q0000402",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Pacific is the natural answer; easy."
+  },
+  {
+   "id": "Q0000403",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "China is a fairly common guess; medium."
+  },
+  {
+   "id": "Q0000405",
+   "fields": {
+    "explanation": "الماندرين الصينية هي الأولى من حيث عدد الناطقين بها لغةً أمًّا، تليها الإسبانية ثم الإنجليزية، مع أن الإنجليزية هي الأكثر انتشارًا إذا احتُسب من يتحدثونها لغةً ثانية."
+   },
+   "kind": "wording",
+   "reason": "Explanation mixed 'most spoken' with 'most native speakers' (English leads in total speakers); clarified."
+  },
+  {
+   "id": "Q0000407",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Needs real knowledge; medium."
+  },
+  {
+   "id": "Q0000484",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "George Washington is very common knowledge, not a 400."
+  },
+  {
+   "id": "Q0000486",
+   "fields": {
+    "question": "من هي مؤلفة سلسلة روايات «هاري بوتر»؟",
+    "options": [
+     "ج. ك. رولينغ",
+     "أغاثا كريستي",
+     "سوزان كولينز",
+     "ستيفاني ماير"
+    ],
+    "correct_answer": "ج. ك. رولينغ",
+    "explanation": "ألّفت البريطانية ج. ك. رولينغ سلسلة «هاري بوتر» المكونة من سبعة أجزاء، وصدر أولها عام 1997."
+   },
+   "kind": "wording",
+   "reason": "'مؤلفة' (feminine) ruled out the male options; replaced them with female authors and fixed the spelling of the name."
+  },
+  {
+   "id": "Q0000489",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Nile as Africa's longest river is very common knowledge."
+  },
+  {
+   "id": "Q0000491",
+   "fields": {
+    "question": "ما الاسم الذي يُطلق على المنطقة الجغرافية التي تضم أستراليا وميلانيزيا وميكرونيزيا وبولينيزيا؟",
+    "options": [
+     "أوقيانوسيا",
+     "تيرا أستراليس",
+     "ساهول",
+     "ميغانيزيا"
+    ],
+    "correct_answer": "أوقيانوسيا",
+    "explanation": "تُعرف هذه المنطقة باسم أوقيانوسيا، وتضم أستراليا وجزر المحيط الهادئ الموزعة على ميلانيزيا وميكرونيزيا وبولينيزيا."
+   },
+   "kind": "wording",
+   "reason": "Standard Arabic name أوقيانوسيا and clearer wording."
+  },
+  {
+   "id": "Q0000496",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Very common knowledge for Arab players."
+  },
+  {
+   "id": "Q0000498",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Chemical symbols are medium for ordinary adults."
+  },
+  {
+   "id": "Q0000506",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Well known in the Arab world."
+  },
+  {
+   "id": "Q0000512",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "The Suez Canal is very common knowledge in the Arab world."
+  },
+  {
+   "id": "Q0000522",
+   "fields": {
+    "question": "أيٌّ من الدول الآتية ليست جزءًا من المملكة المتحدة؟",
+    "options": [
+     "جمهورية أيرلندا",
+     "ويلز",
+     "أسكتلندا",
+     "إنجلترا"
+    ],
+    "correct_answer": "جمهورية أيرلندا",
+    "points": 200,
+    "explanation": "جمهورية أيرلندا دولة مستقلة، أما المملكة المتحدة فتتكون من إنجلترا وأسكتلندا وويلز وأيرلندا الشمالية."
+   },
+   "kind": "mixed",
+   "reason": "'Ireland' is ambiguous (Northern Ireland is in the UK); now 'Republic of Ireland'. Re-rated."
+  },
+  {
+   "id": "Q0000523",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Many would guess oxygen; medium."
+  },
+  {
+   "id": "Q0000525",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Marie Curie is well known."
+  },
+  {
+   "id": "Q0000526",
+   "fields": {
+    "question": "أيٌّ من الحيوانات الآتية لا يستطيع القفز؟",
+    "options": [
+     "الفيل",
+     "الكنغر",
+     "الأرنب",
+     "الضفدع"
+    ],
+    "points": 100,
+    "explanation": "لا يستطيع الفيل البالغ القفز بسبب وزنه الكبير وبنية ساقيه، إذ تبقى إحدى قدميه على الأقل ملامسة للأرض حتى أثناء حركته السريعة."
+   },
+   "kind": "mixed",
+   "reason": "Penguins, giraffes and pigs can all jump to some degree, which made the options shaky; replaced with clear jumpers. Explanation corrected (an elephant always keeps one foot on the ground)."
+  },
+  {
+   "id": "Q0000528",
+   "fields": {
+    "question": "في أي خندق محيطي تقع أعمق نقطة معروفة في محيطات العالم؟",
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "Clearer wording; medium."
+  },
+  {
+   "id": "Q0000529",
+   "fields": {
+    "question": "ما اللغة التي يتحدث بها معظم سكان الأرجنتين؟",
+    "options": [
+     "الإسبانية",
+     "البرتغالية",
+     "الإيطالية",
+     "الإنجليزية"
+    ],
+    "explanation": "الإسبانية هي لغة الأغلبية في الأرجنتين ولغتها الوطنية الفعلية، رغم أن الدستور لا ينص على لغة رسمية."
+   },
+   "kind": "mixed",
+   "reason": "Argentina has no de jure official language; asked about the majority language instead, and replaced the non-existent 'Argentinian language' option."
+  },
+  {
+   "id": "Q0002284",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "The year is fairly well known in the Arab world."
+  },
+  {
+   "id": "Q0002286",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Leonardo and the Mona Lisa is very common knowledge."
+  },
+  {
+   "id": "Q0002540",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Mehmed the Conqueror is well known; medium."
+  },
+  {
+   "id": "Q0002541",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Medium rather than hard."
+  },
+  {
+   "id": "Q0002544",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Hard rather than expert for Arab players."
+  }
+ ],
+ "remove": [
+  {
+   "id": "Q0000125",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001991 (كأس_العالم): Qatar hosted the 2022 World Cup, the first in the Middle East; also trivially easy for a Gulf audience."
+  },
+  {
+   "id": "Q0000575",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0000336 (كأس_العالم): who won the 2018 World Cup."
+  },
+  {
+   "id": "Q0000579",
+   "reason_code": "duplicate",
+   "reason": "Same event and answer as Q0002001 (كأس_العالم): Morocco became the first Arab/African semi-finalist in 2022."
+  },
+  {
+   "id": "Q0000581",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000631 (مشاهير_عرب): Salah joined Liverpool in 2017; the 'plays since 2017' wording is also time-sensitive."
+  },
+  {
+   "id": "Q0000586",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001991 / Q0000125 (Qatar hosted the 2022 World Cup); trivially easy."
+  },
+  {
+   "id": "Q0000589",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000338 (كأس_العالم): Brazil's 5 World Cup titles; 'حتى الآن' wording was also undated."
+  },
+  {
+   "id": "Q0000606",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000584 (Benzema was the best player of 2022: Ballon d'Or / UEFA award); keep the Ballon d'Or version."
+  },
+  {
+   "id": "Q0000610",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0000341 (كأس_العالم): who won the 2014 World Cup."
+  },
+  {
+   "id": "Q0000620",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0000657 (مشاهير_عرب): Mahrez, African Player of the Year 2016."
+  },
+  {
+   "id": "Q0000624",
+   "reason_code": "wrong",
+   "reason": "Klose is no longer the all-time World Cup top scorer: Mbappé reached 22 goals at the 2026 World Cup (Guinness). Also duplicates Q0000340, which is updated instead."
+  },
+  {
+   "id": "Q0000627",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0000347 (كأس_العالم): Cameroon, first African quarter-finalist (1990)."
+  },
+  {
+   "id": "Q0001592",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000341 (Germany won the 2014 World Cup, beating Argentina); trivially true."
+  },
+  {
+   "id": "Q0001594",
+   "reason_code": "too_obscure",
+   "reason": "How many goals Zagallo scored in 1958 (one) is expert-only trivia; ordinary players could only guess."
+  },
+  {
+   "id": "Q0001607",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000344 (France won its first World Cup in 1998)."
+  },
+  {
+   "id": "Q0001611",
+   "reason_code": "bad_true_false",
+   "reason": "'Brazil never lost a final' is a never-type statement, and its explanation counts 1950, which was a final-round group match rather than a final."
+  },
+  {
+   "id": "Q0002000",
+   "reason_code": "bad_true_false",
+   "reason": "Negative universal statement ('no final was ever decided by a golden goal'); the answer is a guess for nearly everyone."
+  },
+  {
+   "id": "Q0000061",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000109 (جغرافيا): Qatar is the Arab country bordered by only one country."
+  },
+  {
+   "id": "Q0000062",
+   "reason_code": "off_topic",
+   "reason": "Flag colours belong to أعلام_الدول; the answer is also a loose two-colour phrase."
+  },
+  {
+   "id": "Q0000079",
+   "reason_code": "too_easy",
+   "reason": "Capital of Saudi Arabia: trivially easy for a Gulf audience, and capitals have their own categories."
+  },
+  {
+   "id": "Q0000084",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0002027 (جغرافيا): Greenland is the largest island."
+  },
+  {
+   "id": "Q0000087",
+   "reason_code": "duplicate",
+   "reason": "The Nile as longest river is already asked in this category (Q0000489); trivially easy for Arab players."
+  },
+  {
+   "id": "Q0000392",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0001248 (دول_عربية): capital of Egypt; also too easy."
+  },
+  {
+   "id": "Q0000394",
+   "reason_code": "duplicate",
+   "reason": "Everest as the highest mountain is in Q0002450 (جغرافيا) and Q0001683 (دول_العالم); the 'second highest' false statement is also trivially obvious."
+  },
+  {
+   "id": "Q0000395",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0001466 (علم_الفلك): planet closest to the Sun."
+  },
+  {
+   "id": "Q0000399",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0001464 (علم_الفلك): the Red Planet."
+  },
+  {
+   "id": "Q0000400",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000489 in this category (Nile longest river in Africa)."
+  },
+  {
+   "id": "Q0000404",
+   "reason_code": "too_easy",
+   "reason": "'King of the jungle' = lion: nobody could get it wrong."
+  },
+  {
+   "id": "Q0000406",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0000091 (علوم_عامة): most abundant element in Earth's crust."
+  },
+  {
+   "id": "Q0000481",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001073 (التاريخ_المعاصر) and Q0000871 (مخترعون_ومكتشفون): Edison's carbon-filament lamp."
+  },
+  {
+   "id": "Q0000487",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0001477 (علم_الفلك): largest planet."
+  },
+  {
+   "id": "Q0000488",
+   "reason_code": "too_easy",
+   "reason": "Which continent Egypt is in, with Europe/Australia/South America as options: nobody could get it wrong."
+  },
+  {
+   "id": "Q0000490",
+   "reason_code": "too_easy",
+   "reason": "The question contains the answer (الأحياء الدقيقة = microbiology), and the option 'biology' is arguably also correct."
+  },
+  {
+   "id": "Q0000492",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0002404 (الاقتصاد_العالمي): the yen is Japan's currency."
+  },
+  {
+   "id": "Q0000493",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0002307 (مخترعون_ومكتشفون) and Q0000096 (علوم_عامة): Einstein and relativity."
+  },
+  {
+   "id": "Q0000494",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001874 (علم_الفلك): Jupiter is a gas planet."
+  },
+  {
+   "id": "Q0000495",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0002005 (جغرافيا): largest continent."
+  },
+  {
+   "id": "Q0000499",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0002450 (جغرافيا) and Q0001683 (دول_العالم): Everest is the highest mountain."
+  },
+  {
+   "id": "Q0000500",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0002180 (براندات_عالمية): Ferrari's country."
+  },
+  {
+   "id": "Q0000501",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0000092 (علوم_عامة): the kidneys filter blood."
+  },
+  {
+   "id": "Q0000502",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0001504 (علم_الفلك): Sputnik 1."
+  },
+  {
+   "id": "Q0000503",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0000257 (العصر_الذهبي): al-Khwarizmi and algebra."
+  },
+  {
+   "id": "Q0000504",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0000244 (التاريخ_المعاصر): UN founded in 1945."
+  },
+  {
+   "id": "Q0000505",
+   "reason_code": "duplicate",
+   "reason": "Reported by players. The fact is correct, but it duplicates Q0002274 (عالم_الحيوان): fastest land animal; that copy's wording (short-distance sprint) is better."
+  },
+  {
+   "id": "Q0000510",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0000743 (علوم_عامة): unit of electric current."
+  },
+  {
+   "id": "Q0000514",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0002082 (التاريخ_المعاصر, 'July 1969' in the question) and Q0001494 (علم_الفلك): first Moon landing."
+  },
+  {
+   "id": "Q0000515",
+   "reason_code": "too_easy",
+   "reason": "Great Wall as the longest wall; one option ('Buckingham wall') does not exist."
+  },
+  {
+   "id": "Q0000516",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000555 (جغرافيا), Q0000307 and Q0001672 (دول_العالم): the Red Sea separates Arabia and Africa."
+  },
+  {
+   "id": "Q0000517",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0000874 (مخترعون_ومكتشفون): who discovered penicillin. Q0002542 (year) is kept here."
+  },
+  {
+   "id": "Q0000518",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0002301 (مشاهير_عرب): Taha Hussein wrote «الأيام»."
+  },
+  {
+   "id": "Q0000519",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0000530 (جغرافيا): which country does not border the Mediterranean."
+  },
+  {
+   "id": "Q0000521",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000632 (مشاهير_عرب): Naguib Mahfouz's Nobel Prize."
+  },
+  {
+   "id": "Q0000524",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000106 (جغرافيا): the Sahara is the largest hot desert."
+  },
+  {
+   "id": "Q0002282",
+   "reason_code": "duplicate",
+   "reason": "Same question as Q0000122 (رياضة): 11 players per football team."
+  },
+  {
+   "id": "Q0002537",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001308 (أعلام_الدول): Japan's flag; flags have their own category."
+  },
+  {
+   "id": "Q0002539",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000632 (مشاهير_عرب): Mahfouz won the 1988 Nobel Prize in Literature."
+  },
+  {
+   "id": "Q0002545",
+   "reason_code": "duplicate",
+   "reason": "Same statement as Q0000730 (علوم_عامة): water boils at 100 °C."
+  },
+  {
+   "id": "Q0002546",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001494 (علم_الفلك) and Q0002082 (التاريخ_المعاصر): Armstrong was first on the Moon."
+  },
+  {
+   "id": "Q0002548",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001056 and Q0000238 (التاريخ_المعاصر): the Berlin Wall fell in 1989."
+  },
+  {
+   "id": "Q0000497",
+   "reason_code": "duplicate",
+   "reason": "Cross-group reconciliation: identical to مخترعون_ومكتشفون Q0000873 (Bell's 1876 telephone patent)."
+  }
+ ],
+ "add": [
+  {
+   "category_id": "رياضة",
+   "type": "true_false",
+   "points": 200,
+   "question": "تُقام مباريات بطولة رولان غاروس (فرنسا المفتوحة) للتنس على ملاعب عشبية.",
+   "correct_answer": "False",
+   "explanation": "تُلعب بطولة رولان غاروس في باريس على الملاعب الترابية الحمراء، أما ويمبلدون فهي البطولة الكبرى التي تُلعب على العشب.",
+   "source": "https://www.britannica.com/sports/French-Open"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "true_false",
+   "points": 200,
+   "question": "يتكوّن فريق الكرة الطائرة داخل الملعب من 7 لاعبين.",
+   "correct_answer": "False",
+   "explanation": "يلعب كل فريق في الكرة الطائرة بـ6 لاعبين داخل الملعب.",
+   "source": "https://www.britannica.com/sports/volleyball"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "true_false",
+   "points": 300,
+   "question": "يتكوّن فريق كرة اليد داخل الملعب من 6 لاعبين بمن فيهم حارس المرمى.",
+   "correct_answer": "False",
+   "explanation": "يلعب كل فريق في كرة اليد بـ7 لاعبين داخل الملعب: 6 لاعبين وحارس مرمى.",
+   "source": "https://www.britannica.com/sports/team-handball"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "true_false",
+   "points": 300,
+   "question": "تبلغ المسافة الرسمية لسباق الماراثون 42.195 كيلومترًا.",
+   "correct_answer": "True",
+   "explanation": "اعتُمدت مسافة 42.195 كيلومترًا رسميًا لسباق الماراثون عام 1921.",
+   "source": "https://www.britannica.com/sports/marathon-race"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "true_false",
+   "points": 400,
+   "question": "أصبح مايك تايسون عام 1986 أصغر ملاكم يحرز لقب بطل العالم في الوزن الثقيل.",
+   "correct_answer": "True",
+   "explanation": "انتزع تايسون اللقب في نوفمبر 1986 وعمره 20 عامًا بعد فوزه على تريفور بيربيك.",
+   "source": "https://www.britannica.com/biography/Mike-Tyson"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "true_false",
+   "points": 400,
+   "question": "أُقيم أول سباق للفورمولا 1 في الشرق الأوسط في البحرين عام 2004.",
+   "correct_answer": "True",
+   "explanation": "استضافت حلبة البحرين الدولية في الصخير جائزة البحرين الكبرى عام 2004، وكانت أول سباق فورمولا 1 في المنطقة.",
+   "source": "https://en.wikipedia.org/wiki/Bahrain_Grand_Prix"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "true_false",
+   "points": 400,
+   "question": "تبعد علامة ركلة الجزاء في كرة القدم 9 أمتار عن خط المرمى.",
+   "correct_answer": "False",
+   "explanation": "تبعد علامة الجزاء 11 مترًا (12 ياردة) عن خط المرمى، أما مسافة 9.15 متر فهي المسافة التي يبتعدها لاعبو الخصم عند تنفيذ الركلة الحرة.",
+   "source": "common knowledge (IFAB Laws of the Game, Law 1)"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "true_false",
+   "points": 400,
+   "question": "تتكوّن مباراة كرة السلة في الدوري الأمريكي للمحترفين (NBA) من 4 أرباع مدة كل منها 10 دقائق.",
+   "correct_answer": "False",
+   "explanation": "مدة الربع في الدوري الأمريكي للمحترفين 12 دقيقة، أما في قوانين الاتحاد الدولي لكرة السلة (فيبا) فمدته 10 دقائق.",
+   "source": "common knowledge (NBA and FIBA rules)"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "true_false",
+   "points": 500,
+   "question": "فاز الإسباني رافاييل نادال بلقب بطولة رولان غاروس للتنس 14 مرة.",
+   "correct_answer": "True",
+   "explanation": "أحرز نادال، الملقب بملك الملاعب الترابية، لقب فرنسا المفتوحة 14 مرة بين عامي 2005 و2022، وهو أكبر عدد من الألقاب يحققه لاعب في بطولة كبرى واحدة.",
+   "source": "https://www.britannica.com/biography/Rafael-Nadal"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "multiple_choice",
+   "points": 100,
+   "question": "إلى أي نادٍ سعودي انضم النجم البرتغالي كريستيانو رونالدو مطلع عام 2023؟",
+   "options": [
+    "الهلال",
+    "النصر",
+    "الاتحاد",
+    "الأهلي"
+   ],
+   "correct_answer": "النصر",
+   "explanation": "انضم رونالدو إلى نادي النصر في يناير 2023 بعد رحيله عن مانشستر يونايتد.",
+   "source": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "multiple_choice",
+   "points": 200,
+   "question": "أي نادٍ فاز بلقب دوري أبطال أوروبا لأول مرة في تاريخه عام 2025؟",
+   "options": [
+    "أرسنال",
+    "إنتر ميلان",
+    "باريس سان جيرمان",
+    "مانشستر سيتي"
+   ],
+   "correct_answer": "باريس سان جيرمان",
+   "explanation": "تُوّج باريس سان جيرمان بأول ألقابه في البطولة بعد فوزه على إنتر ميلان 5-0 في نهائي ميونخ، وهو أكبر فارق في تاريخ نهائيات البطولة.",
+   "source": "https://www.espn.com/soccer/report/_/gameId/733620"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "multiple_choice",
+   "points": 200,
+   "question": "أي منتخب فاز ببطولة أمم أوروبا (يورو 2024) التي أقيمت في ألمانيا؟",
+   "options": [
+    "إنجلترا",
+    "فرنسا",
+    "إسبانيا",
+    "ألمانيا"
+   ],
+   "correct_answer": "إسبانيا",
+   "explanation": "فازت إسبانيا على إنجلترا 2-1 في نهائي برلين، لتحرز لقبها الأوروبي الرابع، وهو رقم قياسي.",
+   "source": "common knowledge (UEFA Euro 2024 final, 14 July 2024)"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "أي نادٍ فاز بكأس العالم للأندية 2025، أول نسخة بمشاركة 32 فريقًا، والتي أقيمت في الولايات المتحدة؟",
+   "options": [
+    "ريال مدريد",
+    "باريس سان جيرمان",
+    "بايرن ميونخ",
+    "تشيلسي"
+   ],
+   "correct_answer": "تشيلسي",
+   "explanation": "فاز تشيلسي الإنجليزي على باريس سان جيرمان 3-0 في النهائي الذي أقيم في 13 يوليو 2025، وسجّل كول بالمر هدفين.",
+   "source": "https://www.nbcnews.com/sports/soccer/chelsea-beats-psg-club-world-cup-rcna218575"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "ما لون القميص الذي يرتديه متصدر الترتيب العام في سباق طواف فرنسا للدراجات الهوائية؟",
+   "options": [
+    "الأخضر",
+    "الأصفر",
+    "الأحمر",
+    "الوردي"
+   ],
+   "correct_answer": "الأصفر",
+   "explanation": "يرتدي متصدر الترتيب العام في طواف فرنسا القميص الأصفر، أما القميص الوردي فيرتديه متصدر طواف إيطاليا.",
+   "source": "https://www.britannica.com/sports/Tour-de-France"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "كم يبلغ ارتفاع حلقة السلة عن أرض الملعب في كرة السلة الرسمية؟",
+   "options": [
+    "2.75 متر",
+    "3.05 متر",
+    "3.35 متر",
+    "3.50 متر"
+   ],
+   "correct_answer": "3.05 متر",
+   "explanation": "تُثبَّت حلقة السلة على ارتفاع 3.05 متر (10 أقدام) عن الأرض في المباريات الرسمية.",
+   "source": "https://www.britannica.com/sports/basketball"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "من هو أول لاعب عربي يفوز بجائزة أفضل لاعب في إفريقيا، وكان ذلك عام 1975؟",
+   "options": [
+    "محمود الخطيب",
+    "رابح ماجر",
+    "الأخضر بلومي",
+    "أحمد فرس"
+   ],
+   "correct_answer": "أحمد فرس",
+   "explanation": "نال المغربي أحمد فرس جائزة أفضل لاعب في إفريقيا عام 1975، وفاز بها لاحقًا الجزائري الأخضر بلومي والمصري محمود الخطيب والجزائري رابح ماجر.",
+   "source": "https://inside.fifa.com/en/news/faras-our-generation-is-unique-2770237"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "من هو الملاكم الذي ألحق بمحمد علي كلاي أول هزيمة احترافية في مسيرته، في النزال الذي عُرف بـ«نزال القرن» عام 1971؟",
+   "options": [
+    "جورج فورمان",
+    "جو فريزر",
+    "كين نورتون",
+    "ليون سبينكس"
+   ],
+   "correct_answer": "جو فريزر",
+   "explanation": "تغلّب جو فريزر على محمد علي بالنقاط في نيويورك عام 1971، وكانت أول خسارة لعلي في مسيرته الاحترافية.",
+   "source": "https://www.britannica.com/biography/Joe-Frazier"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "text",
+   "points": 200,
+   "question": "ما اسم رياضة المصارعة اليابانية التقليدية التي يتنافس فيها مصارعان ضخما الجسم داخل حلقة دائرية؟",
+   "correct_answer": "السومو",
+   "acceptable_answers": [
+    "سومو"
+   ],
+   "explanation": "السومو رياضة يابانية تقليدية يفوز فيها المصارع بإخراج خصمه من الحلقة أو إسقاطه أرضًا.",
+   "source": "https://www.britannica.com/sports/sumo"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "text",
+   "points": 300,
+   "question": "من هو اللاعب القطري الذي سجّل ثلاثية من ركلات الجزاء في نهائي كأس آسيا 2023 أمام الأردن؟",
+   "correct_answer": "أكرم عفيف",
+   "acceptable_answers": [
+    "عفيف"
+   ],
+   "explanation": "قاد أكرم عفيف قطر للفوز على الأردن 3-1 في النهائي الذي أقيم في فبراير 2024، فاحتفظت قطر باللقب للمرة الثانية على التوالي.",
+   "source": "https://www.aljazeera.com/sports/2024/2/11/qatar-keep-afc-asian-cup-trophy-at-home-with-3-1-win-over-jordan"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "text",
+   "points": 300,
+   "question": "ما الفن القتالي الكوري القائم على الركلات العالية والدوّارة، والذي أصبح رياضة أولمبية رسمية منذ أولمبياد سيدني 2000؟",
+   "correct_answer": "التايكوندو",
+   "acceptable_answers": [
+    "تايكوندو"
+   ],
+   "explanation": "التايكوندو فن قتالي كوري أُدرج ضمن الرياضات الأولمبية الرسمية لأول مرة في دورة سيدني 2000.",
+   "source": "https://www.britannica.com/sports/tae-kwon-do"
+  },
+  {
+   "category_id": "رياضة",
+   "type": "text",
+   "points": 400,
+   "question": "أي مدينة أسترالية اختارتها اللجنة الأولمبية الدولية عام 2021 لاستضافة دورة الألعاب الأولمبية الصيفية 2032؟",
+   "correct_answer": "بريزبن",
+   "acceptable_answers": [
+    "بريسبان",
+    "بريزبان"
+   ],
+   "explanation": "انتخبت اللجنة الأولمبية الدولية مدينة بريزبن في يوليو 2021 لاستضافة أولمبياد 2032، لتكون ثالث مدينة أسترالية تستضيف الألعاب بعد ملبورن وسيدني.",
+   "source": "https://olympics.com/ioc/news/ioc-elects-brisbane-2032-as-olympic-and-paralympic-host"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "multiple_choice",
+   "points": 100,
+   "question": "أي منتخب فاز بكأس العالم 2026 التي أقيمت في الولايات المتحدة وكندا والمكسيك؟",
+   "options": [
+    "الأرجنتين",
+    "فرنسا",
+    "إسبانيا",
+    "إنجلترا"
+   ],
+   "correct_answer": "إسبانيا",
+   "explanation": "فازت إسبانيا على الأرجنتين 1-0 بعد التمديد في النهائي يوم 19 يوليو 2026، وأحرزت لقبها الثاني بعد 2010.",
+   "source": "https://www.npr.org/2026/07/19/nx-s1-5899071/2026-world-cup-fifa-argentina-spain-final-championship"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "multiple_choice",
+   "points": 200,
+   "question": "كم منتخبًا شارك في نهائيات كأس العالم 2026، أول نسخة بهذا العدد؟",
+   "options": [
+    "36 منتخبًا",
+    "40 منتخبًا",
+    "48 منتخبًا",
+    "64 منتخبًا"
+   ],
+   "correct_answer": "48 منتخبًا",
+   "explanation": "كانت نسخة 2026 أول نسخة بمشاركة 48 منتخبًا بدلًا من 32، وأقيمت فيها 104 مباريات.",
+   "source": "https://inside.fifa.com/en/news/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "إلى أي دور وصل المنتخب المغربي في كأس العالم 2026؟",
+   "options": [
+    "دور الـ32",
+    "دور الـ16",
+    "ربع النهائي",
+    "نصف النهائي"
+   ],
+   "correct_answer": "ربع النهائي",
+   "explanation": "أقصى المغرب هولندا بركلات الترجيح في دور الـ32، وخرج من ربع النهائي بالخسارة أمام فرنسا 0-2، وكان المنتخب العربي والأفريقي الوحيد في ذلك الدور.",
+   "source": "https://wtop.com/sports/2026/07/morocco-again-knocked-out-of-world-cup-by-france-2-0-this-time-in-the-quarterfinals/"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "من فاز بجائزة الكرة الذهبية لأفضل لاعب في كأس العالم 2026؟",
+   "options": [
+    "لامين يامال",
+    "رودري",
+    "كيليان مبابي",
+    "ليونيل ميسي"
+   ],
+   "correct_answer": "رودري",
+   "explanation": "نال لاعب الوسط الإسباني رودري جائزة أفضل لاعب في البطولة بعد قيادته إسبانيا إلى اللقب.",
+   "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "من فاز بجائزة القفاز الذهبي لأفضل حارس مرمى في كأس العالم 2026؟",
+   "options": [
+    "إيميليانو مارتينيز",
+    "جوردان بيكفورد",
+    "أوناي سيمون",
+    "ياسين بونو"
+   ],
+   "correct_answer": "أوناي سيمون",
+   "explanation": "حافظ الحارس الإسباني أوناي سيمون على نظافة شباكه في 7 مباريات، وهو رقم قياسي في نسخة واحدة، ولم تستقبل إسبانيا سوى هدف واحد في البطولة كلها.",
+   "source": "https://inside.fifa.com/en/news/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "true_false",
+   "points": 200,
+   "question": "شارك منتخب الأردن في نهائيات كأس العالم لأول مرة في نسخة 2022.",
+   "correct_answer": "False",
+   "explanation": "كانت أول مشاركة للأردن في نسخة 2026، وكان ضمن 4 منتخبات شاركت للمرة الأولى مع أوزبكستان والرأس الأخضر وكوراساو.",
+   "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "true_false",
+   "points": 300,
+   "question": "أُقيمت المباراة النهائية لكأس العالم 2026 على ملعب أزتيكا في مكسيكو سيتي.",
+   "correct_answer": "False",
+   "explanation": "أقيم النهائي على ملعب ميتلايف (ملعب نيويورك نيوجيرسي) في ولاية نيوجيرسي الأمريكية، أما ملعب أزتيكا فاستضاف المباراة الافتتاحية.",
+   "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "true_false",
+   "points": 300,
+   "question": "منح الاتحاد الدولي لكرة القدم (فيفا) عام 2024 حق استضافة كأس العالم 2030 لمصر وإسبانيا والبرتغال.",
+   "correct_answer": "False",
+   "explanation": "منح فيفا في ديسمبر 2024 استضافة نسخة 2030 للمغرب وإسبانيا والبرتغال، مع ثلاث مباريات احتفالية في الأوروغواي والأرجنتين والباراغواي بمناسبة مئوية البطولة.",
+   "source": "https://inside.fifa.com/en/news/extraordinary-congress-appoints-hosts-of-2030-and-2034-editions-of-fifa-world-cup"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "true_false",
+   "points": 300,
+   "question": "أصبح كريستيانو رونالدو في مونديال 2026 أول لاعب يسجل أهدافًا في 6 نسخ مختلفة من كأس العالم.",
+   "correct_answer": "True",
+   "explanation": "سجّل رونالدو في نسخ 2006 و2010 و2014 و2018 و2022 و2026.",
+   "source": "https://www.guinnessworldrecords.com/news/2026/7/fifa-world-cup-2026-biggest-and-best-records-broken-as-spain-defeat-argentina"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "true_false",
+   "points": 400,
+   "question": "أصبح كيليان مبابي في مونديال 2026 أول لاعب يفوز بجائزة الحذاء الذهبي لهداف كأس العالم مرتين.",
+   "correct_answer": "True",
+   "explanation": "تصدّر مبابي ترتيب الهدافين في نسخة 2022 (8 أهداف) ونسخة 2026 (10 أهداف).",
+   "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "true_false",
+   "points": 400,
+   "question": "احتل منتخب فرنسا المركز الثالث في كأس العالم 2026.",
+   "correct_answer": "False",
+   "explanation": "فازت إنجلترا على فرنسا 6-4 في مباراة تحديد المركز الثالث، فحلّت إنجلترا ثالثة وفرنسا رابعة.",
+   "source": "https://www.itv.com/news/2026-07-18/england-v-france-world-cup-third-place-play-off-kick-off-time-latest-updates"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "true_false",
+   "points": 500,
+   "question": "أصبح لويس دي لا فوينتي، مدرب إسبانيا، أكبر مدرب سنًا يفوز بكأس العالم عند تتويجه عام 2026.",
+   "correct_answer": "True",
+   "explanation": "فاز دي لا فوينتي باللقب وعمره 65 عامًا، متجاوزًا مواطنه فيسنتي ديل بوسكي.",
+   "source": "https://inside.fifa.com/en/news/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "true_false",
+   "points": 500,
+   "question": "بلغ رصيد ليونيل ميسي بعد مونديال 2026 أربعًا وثلاثين مباراة في نهائيات كأس العالم.",
+   "correct_answer": "True",
+   "explanation": "رفع ميسي رقمه القياسي لعدد المباريات في نهائيات كأس العالم إلى 34 مباراة خلال 6 نسخ (من 2006 إلى 2026).",
+   "source": "https://www.guinnessworldrecords.com/news/2026/7/fifa-world-cup-2026-biggest-and-best-records-broken-as-spain-defeat-argentina"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "true_false",
+   "points": 500,
+   "question": "سجّل ليونيل ميسي أول ثلاثية (هاتريك) له في كأس العالم أمام منتخب مصر في مونديال 2026.",
+   "correct_answer": "False",
+   "explanation": "سجّل ميسي أول ثلاثية له في كأس العالم أمام الجزائر في دور المجموعات لمونديال 2026، فأصبح بعمر 38 عامًا أكبر لاعب يسجل ثلاثية في تاريخ البطولة.",
+   "source": "https://www.si.com/onsi/athlete-lifestyle/every-record-broken-at-the-2026-fifa-world-cup"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "text",
+   "points": 200,
+   "question": "ما الدولة العربية التي منحها الاتحاد الدولي لكرة القدم (فيفا) عام 2024 حق استضافة كأس العالم 2034؟",
+   "correct_answer": "السعودية",
+   "acceptable_answers": [
+    "المملكة العربية السعودية"
+   ],
+   "explanation": "أقرّ كونغرس فيفا في ديسمبر 2024 منح المملكة العربية السعودية استضافة نسخة 2034، لتكون ثاني دولة عربية تستضيف البطولة بعد قطر 2022.",
+   "source": "https://inside.fifa.com/en/news/extraordinary-congress-appoints-hosts-of-2030-and-2034-editions-of-fifa-world-cup"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "text",
+   "points": 200,
+   "question": "ما المنتخب الذي هزم البرازيل 7-1 على أرضها في نصف نهائي مونديال 2014؟",
+   "correct_answer": "ألمانيا",
+   "acceptable_answers": [
+    "المنتخب الألماني"
+   ],
+   "explanation": "فازت ألمانيا على البرازيل 7-1 في بيلو هوريزونتي، وهي أثقل هزيمة للبرازيل في تاريخ كأس العالم، ثم توّجت ألمانيا باللقب.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "text",
+   "points": 400,
+   "question": "من هو اللاعب الإسباني الذي سجّل هدف الفوز في نهائي كأس العالم 2026 أمام الأرجنتين؟",
+   "correct_answer": "فيران توريس",
+   "acceptable_answers": [
+    "توريس"
+   ],
+   "explanation": "سجّل فيران توريس هدف المباراة الوحيد في الشوط الإضافي، لتفوز إسبانيا 1-0 وتحرز لقبها الثاني.",
+   "source": "https://www.npr.org/2026/07/19/nx-s1-5899071/2026-world-cup-fifa-argentina-spain-final-championship"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "text",
+   "points": 500,
+   "question": "ما المنتخب الذي أصبح في مونديال 2026 أصغر دولة من حيث عدد السكان تبلغ الأدوار الإقصائية في تاريخ كأس العالم؟",
+   "correct_answer": "الرأس الأخضر",
+   "acceptable_answers": [
+    "كاب فيردي",
+    "كابو فيردي",
+    "جزر الرأس الأخضر"
+   ],
+   "explanation": "تأهل الرأس الأخضر، الذي يزيد عدد سكانه قليلًا على نصف مليون نسمة، إلى الأدوار الإقصائية في أول مشاركة له قبل أن يخرج أمام الأرجنتين.",
+   "source": "https://www.si.com/onsi/athlete-lifestyle/every-record-broken-at-the-2026-fifa-world-cup"
+  },
+  {
+   "category_id": "كأس_العالم",
+   "type": "text",
+   "points": 500,
+   "question": "من هو المدافع الفرنسي الذي سجّل أول «هدف ذهبي» في تاريخ كأس العالم، وكان ذلك أمام باراغواي في مونديال 1998؟",
+   "correct_answer": "لوران بلان",
+   "acceptable_answers": [
+    "بلان"
+   ],
+   "explanation": "سجّل لوران بلان هدف الفوز في الوقت الإضافي من مباراة دور الـ16 أمام باراغواي عام 1998، وهو أول هدف ذهبي في تاريخ البطولة.",
+   "source": "https://en.wikipedia.org/wiki/Golden_goal"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "true_false",
+   "points": 100,
+   "question": "تتكوّن الأبجدية الإنجليزية من 24 حرفًا.",
+   "correct_answer": "False",
+   "explanation": "تتكوّن الأبجدية الإنجليزية من 26 حرفًا من A إلى Z.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "true_false",
+   "points": 200,
+   "question": "كان تمثال الحرية في نيويورك هدية من فرنسا إلى الولايات المتحدة.",
+   "correct_answer": "True",
+   "explanation": "أهدت فرنسا التمثال إلى الولايات المتحدة رمزًا للصداقة بين البلدين، ودُشّن عام 1886.",
+   "source": "https://www.nps.gov/stli/learn/historyculture/index.htm"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "true_false",
+   "points": 200,
+   "question": "يُعرف مسلسل الرسوم المتحركة الياباني «كابتن تسوباسا» في العالم العربي باسم «كابتن ماجد».",
+   "correct_answer": "True",
+   "explanation": "دُبلج مسلسل كرة القدم الياباني إلى العربية باسم «كابتن ماجد»، وأصبح بطله يُعرف عند العرب باسم ماجد.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "true_false",
+   "points": 200,
+   "question": "يُضرب المثل العربي «رجع بخُفَّي حُنين» لمن عاد منتصرًا بعد أن حقق ما أراد.",
+   "correct_answer": "False",
+   "explanation": "يُضرب المثل لمن عاد خائبًا دون أن يحقق شيئًا مما سعى إليه.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "true_false",
+   "points": 200,
+   "question": "إشارة الاستغاثة الدولية المعروفة في شفرة مورس هي SOS.",
+   "correct_answer": "True",
+   "explanation": "تتكوّن إشارة SOS من ثلاث نقاط ثم ثلاث شرطات ثم ثلاث نقاط، واعتُمدت دوليًا للاستغاثة في أوائل القرن العشرين.",
+   "source": "https://www.britannica.com/topic/SOS-distress-signal"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "true_false",
+   "points": 300,
+   "question": "رسم الفنان الإيطالي رافائيل سقف كنيسة سيستينا في الفاتيكان.",
+   "correct_answer": "False",
+   "explanation": "رسم مايكل أنجلو سقف كنيسة سيستينا بين عامي 1508 و1512.",
+   "source": "https://www.britannica.com/topic/Sistine-Chapel"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "true_false",
+   "points": 300,
+   "question": "مؤلف رواية «البؤساء» هو الأديب الفرنسي ألكسندر دوما.",
+   "correct_answer": "False",
+   "explanation": "ألّف فيكتور هوغو رواية «البؤساء» ونشرها عام 1862، أما ألكسندر دوما فمؤلف «الفرسان الثلاثة».",
+   "source": "https://www.britannica.com/topic/Les-Miserables-novel-by-Hugo"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "true_false",
+   "points": 400,
+   "question": "في حجر النرد القياسي يكون مجموع النقاط على كل وجهين متقابلين 7.",
+   "correct_answer": "True",
+   "explanation": "تتقابل الأوجه 1 و6، و2 و5، و3 و4، فيكون مجموع كل زوج منها 7.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "true_false",
+   "points": 400,
+   "question": "«بيغ بن» هو في الأصل اسم الجرس الكبير داخل برج الساعة في لندن.",
+   "correct_answer": "True",
+   "explanation": "يُطلق اسم «بيغ بن» على الجرس الكبير، أما البرج نفسه فيُسمى منذ عام 2012 «برج إليزابيث».",
+   "source": "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "true_false",
+   "points": 400,
+   "question": "يُحتفل باليوم العالمي للغة العربية في 18 ديسمبر من كل عام.",
+   "correct_answer": "True",
+   "explanation": "اختير هذا التاريخ لأنه يوافق اعتماد العربية لغةً رسمية في الأمم المتحدة عام 1973.",
+   "source": "https://www.un.org/ar/observances/arabic-language-day"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "true_false",
+   "points": 500,
+   "question": "تُمنح جائزة نوبل للسلام في مدينة ستوكهولم السويدية.",
+   "correct_answer": "False",
+   "explanation": "تُمنح جائزة نوبل للسلام في أوسلو عاصمة النرويج، بينما تُمنح جوائز نوبل الأخرى في ستوكهولم.",
+   "source": "https://www.nobelprize.org/ceremonies/"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "true_false",
+   "points": 500,
+   "question": "نُحتت على جبل راشمور في الولايات المتحدة وجوه 5 رؤساء أمريكيين.",
+   "correct_answer": "False",
+   "explanation": "يضم النصب وجوه 4 رؤساء: جورج واشنطن وتوماس جيفرسون وثيودور روزفلت وأبراهام لينكولن.",
+   "source": "https://www.nps.gov/moru/"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "true_false",
+   "points": 500,
+   "question": "يعود اسم قهوة «موكا» إلى ميناء المخا في اليمن.",
+   "correct_answer": "True",
+   "explanation": "كان ميناء المخا على البحر الأحمر مركزًا رئيسيًا لتصدير البن اليمني إلى العالم، فارتبط اسمه بالقهوة.",
+   "source": "https://www.britannica.com/place/Mocha"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 100,
+   "question": "من مؤلف المسرحية الشهيرة «روميو وجولييت»؟",
+   "options": [
+    "تشارلز ديكنز",
+    "وليام شكسبير",
+    "فيكتور هوغو",
+    "موليير"
+   ],
+   "correct_answer": "وليام شكسبير",
+   "explanation": "كتب الأديب الإنجليزي وليام شكسبير مسرحية «روميو وجولييت» في أواخر القرن السادس عشر.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 100,
+   "question": "كم عدد القطع في «الدستة» الواحدة؟",
+   "options": [
+    "10",
+    "12",
+    "20",
+    "24"
+   ],
+   "correct_answer": "12",
+   "explanation": "الدستة (الدزينة) تساوي 12 قطعة.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 200,
+   "question": "أي قطعة في الشطرنج تتحرك على شكل حرف L؟",
+   "options": [
+    "الفيل",
+    "الرخ (القلعة)",
+    "الحصان",
+    "الوزير"
+   ],
+   "correct_answer": "الحصان",
+   "explanation": "يتحرك الحصان مربعين في اتجاه ثم مربعًا واحدًا بشكل متعامد، وهو القطعة الوحيدة التي تقفز فوق القطع الأخرى.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 200,
+   "question": "كم عدد الأوتار في الغيتار (الجيتار) القياسي؟",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "correct_answer": "6",
+   "explanation": "يحتوي الغيتار القياسي على 6 أوتار، أما غيتار الباص فيحتوي غالبًا على 4 أوتار.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 200,
+   "question": "ما العجيبة الوحيدة التي ما زالت قائمة من عجائب الدنيا السبع القديمة؟",
+   "options": [
+    "منارة الإسكندرية",
+    "الهرم الأكبر في الجيزة",
+    "حدائق بابل المعلقة",
+    "تمثال رودس العملاق"
+   ],
+   "correct_answer": "الهرم الأكبر في الجيزة",
+   "explanation": "الهرم الأكبر (هرم خوفو) هو أقدم عجائب الدنيا السبع القديمة والوحيد الباقي منها حتى اليوم.",
+   "source": "https://www.britannica.com/topic/Seven-Wonders-of-the-World"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 200,
+   "question": "بعد كم عامًا من الزواج يُحتفل باليوبيل الفضي؟",
+   "options": [
+    "10 أعوام",
+    "25 عامًا",
+    "40 عامًا",
+    "50 عامًا"
+   ],
+   "correct_answer": "25 عامًا",
+   "explanation": "يكون اليوبيل الفضي بعد 25 عامًا، أما اليوبيل الذهبي فبعد 50 عامًا.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "من الكاتب الذي ابتكر شخصية المحقق الشهير «شيرلوك هولمز»؟",
+   "options": [
+    "أغاثا كريستي",
+    "إدغار آلان بو",
+    "آرثر كونان دويل",
+    "تشارلز ديكنز"
+   ],
+   "correct_answer": "آرثر كونان دويل",
+   "explanation": "ظهر شيرلوك هولمز لأول مرة عام 1887 في رواية «دراسة في اللون القرمزي» للكاتب الاسكتلندي آرثر كونان دويل.",
+   "source": "https://www.britannica.com/topic/Sherlock-Holmes"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "كم «بت» يحتوي «البايت» الواحد في الحوسبة؟",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "32"
+   ],
+   "correct_answer": "8",
+   "explanation": "البايت وحدة لقياس البيانات الرقمية تتكون من 8 بتات.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "من أخرج فيلم «تايتانيك» الذي صدر عام 1997؟",
+   "options": [
+    "ستيفن سبيلبرغ",
+    "كريستوفر نولان",
+    "مارتن سكورسيزي",
+    "جيمس كاميرون"
+   ],
+   "correct_answer": "جيمس كاميرون",
+   "explanation": "أخرج جيمس كاميرون فيلم «تايتانيك» الذي فاز بـ11 جائزة أوسكار منها أفضل فيلم وأفضل مخرج.",
+   "source": "https://www.britannica.com/topic/Titanic-film-by-Cameron-1997"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "ما العدد الذي يرمز له الحرف L في الأرقام الرومانية؟",
+   "options": [
+    "5",
+    "50",
+    "100",
+    "500"
+   ],
+   "correct_answer": "50",
+   "explanation": "في الأرقام الرومانية: V تساوي 5، وL تساوي 50، وC تساوي 100، وD تساوي 500، وM تساوي 1000.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "أي موسيقار ألّف «السيمفونية التاسعة» الشهيرة وهو شبه فاقد للسمع؟",
+   "options": [
+    "فولفغانغ أماديوس موتسارت",
+    "يوهان سباستيان باخ",
+    "لودفيغ فان بيتهوفن",
+    "فريدريك شوبان"
+   ],
+   "correct_answer": "لودفيغ فان بيتهوفن",
+   "explanation": "أتمّ بيتهوفن سيمفونيته التاسعة عام 1824 وهو شبه أصم، ويُعزف لحن «نشيد الفرح» منها نشيدًا رسميًا للاتحاد الأوروبي.",
+   "source": "https://www.britannica.com/biography/Ludwig-van-Beethoven"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "من أي نوع من البقول يُصنع «التوفو»؟",
+   "options": [
+    "الحمص",
+    "فول الصويا",
+    "العدس",
+    "الفول"
+   ],
+   "correct_answer": "فول الصويا",
+   "explanation": "يُصنع التوفو من حليب فول الصويا بعد تخثيره وكبسه، وهو من الأطعمة التقليدية في شرق آسيا.",
+   "source": "https://www.britannica.com/topic/tofu"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "كم مفتاحًا يحتوي البيانو الحديث القياسي؟",
+   "options": [
+    "66",
+    "76",
+    "88",
+    "96"
+   ],
+   "correct_answer": "88",
+   "explanation": "يضم البيانو القياسي 88 مفتاحًا: 52 مفتاحًا أبيض و36 مفتاحًا أسود.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "من رسم اللوحة الشهيرة «الصرخة»؟",
+   "options": [
+    "سلفادور دالي",
+    "بابلو بيكاسو",
+    "غوستاف كليمت",
+    "إدفارد مونك"
+   ],
+   "correct_answer": "إدفارد مونك",
+   "explanation": "رسم الفنان النرويجي إدفارد مونك لوحة «الصرخة» عام 1893، وهي من أشهر الأعمال الفنية في العالم.",
+   "source": "https://www.britannica.com/topic/The-Scream"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "من مؤلف الرواية الروسية الشهيرة «الحرب والسلام»؟",
+   "options": [
+    "ليو تولستوي",
+    "فيودور دوستويفسكي",
+    "أنطون تشيخوف",
+    "ألكسندر بوشكين"
+   ],
+   "correct_answer": "ليو تولستوي",
+   "explanation": "كتب ليو تولستوي «الحرب والسلام» في ستينيات القرن التاسع عشر، وتدور أحداثها في زمن غزو نابليون لروسيا.",
+   "source": "https://www.britannica.com/topic/War-and-Peace"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "من أي نوع من المكسرات تُصنع حلوى «المرزبان»؟",
+   "options": [
+    "الفستق",
+    "البندق",
+    "اللوز",
+    "الجوز"
+   ],
+   "correct_answer": "اللوز",
+   "explanation": "المرزبان عجينة حلوة تُصنع أساسًا من اللوز المطحون والسكر.",
+   "source": "https://www.britannica.com/topic/marzipan"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "من أي جزء من زهرة نبات الزعفران تُستخرج خيوط الزعفران المستخدمة في الطبخ؟",
+   "options": [
+    "البتلات",
+    "المياسم",
+    "الجذور",
+    "البذور"
+   ],
+   "correct_answer": "المياسم",
+   "explanation": "خيوط الزعفران هي مياسم زهرة نبات الزعفران بعد تجفيفها، وتُقطف يدويًا، ولذلك يُعد من أغلى التوابل.",
+   "source": "https://www.britannica.com/topic/saffron"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "من مؤسس حركة الصليب الأحمر الذي تقاسم أول جائزة نوبل للسلام عام 1901؟",
+   "options": [
+    "ألفريد نوبل",
+    "فلورنس نايتنغيل",
+    "لويس باستور",
+    "هنري دونان"
+   ],
+   "correct_answer": "هنري دونان",
+   "explanation": "تقاسم السويسري هنري دونان، مؤسس الصليب الأحمر، أول جائزة نوبل للسلام عام 1901 مع الفرنسي فريدريك باسي.",
+   "source": "https://www.nobelprize.org/prizes/peace/1901/summary/"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "في أي مدينة افتُتح أول خط لقطارات الأنفاق (المترو) في العالم عام 1863؟",
+   "options": [
+    "باريس",
+    "نيويورك",
+    "لندن",
+    "بودابست"
+   ],
+   "correct_answer": "لندن",
+   "explanation": "افتُتحت سكة «متروبوليتان» في لندن في يناير 1863، فكانت أول سكة حديد تحت الأرض لنقل الركاب في العالم.",
+   "source": "https://www.britannica.com/topic/London-Underground"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "text",
+   "points": 100,
+   "question": "ما اسم الشبل بطل فيلم الرسوم المتحركة «الأسد الملك» من إنتاج ديزني؟",
+   "correct_answer": "سيمبا",
+   "explanation": "سيمبا هو الشبل ابن الملك موفاسا في فيلم «الأسد الملك» الصادر عام 1994.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "text",
+   "points": 100,
+   "question": "ما اسم الراوية التي تحكي حكايات «ألف ليلة وليلة» للملك شهريار؟",
+   "correct_answer": "شهرزاد",
+   "acceptable_answers": [
+    "شهرازاد"
+   ],
+   "explanation": "تروي شهرزاد للملك شهريار كل ليلة حكاية وتتوقف عند ذروتها، فيؤجل قتلها ليسمع بقيتها.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "text",
+   "points": 200,
+   "question": "ما اسم الشخصية الكرتونية الشهيرة التي ابتكرها والت ديزني وظهرت عام 1928 في فيلم «ستيمبوت ويلي»؟",
+   "correct_answer": "ميكي ماوس",
+   "acceptable_answers": [
+    "ميكي"
+   ],
+   "explanation": "يُعد فيلم «ستيمبوت ويلي» (1928) الظهور الرسمي الأول لميكي ماوس، الذي أصبح رمزًا لشركة ديزني.",
+   "source": "https://www.britannica.com/topic/Mickey-Mouse"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "text",
+   "points": 200,
+   "question": "إلى أي شاعر جاهلي يُنسب الكرم في المثل العربي «أكرم من ...»؟",
+   "correct_answer": "حاتم الطائي",
+   "acceptable_answers": [
+    "حاتم"
+   ],
+   "explanation": "اشتهر الشاعر الجاهلي حاتم الطائي بكرمه حتى صار مضرب المثل، فيقال: «أكرم من حاتم».",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "text",
+   "points": 300,
+   "question": "ما الاسم الذي يُطلق على أشهر القصائد الطويلة في الشعر الجاهلي، ومنها قصيدة امرئ القيس «قفا نبكِ من ذكرى حبيب ومنزل»؟",
+   "correct_answer": "المعلقات",
+   "acceptable_answers": [
+    "المعلقات السبع",
+    "المعلقات العشر"
+   ],
+   "explanation": "المعلقات قصائد جاهلية طويلة تُعد من عيون الشعر العربي، وأشهرها معلقة امرئ القيس.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "text",
+   "points": 300,
+   "question": "ما الوحدة التي يُقاس بها وزن الأحجار الكريمة مثل الألماس؟",
+   "correct_answer": "القيراط",
+   "acceptable_answers": [
+    "قيراط"
+   ],
+   "explanation": "القيراط المتري يساوي 0.2 غرام، وهو الوحدة المعتمدة لوزن الأحجار الكريمة.",
+   "source": "https://www.britannica.com/science/carat"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "text",
+   "points": 400,
+   "question": "من الأديب الروسي مؤلف رواية «الجريمة والعقاب»؟",
+   "correct_answer": "فيودور دوستويفسكي",
+   "acceptable_answers": [
+    "دوستويفسكي",
+    "دستويفسكي"
+   ],
+   "explanation": "نشر دوستويفسكي «الجريمة والعقاب» عام 1866، وتروي قصة الطالب راسكولنيكوف.",
+   "source": "https://www.britannica.com/topic/Crime-and-Punishment-novel"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "text",
+   "points": 400,
+   "question": "ما اسم الخط العربي الذي ابتكره الخطاطون العثمانيون واستُخدم في كتابة الفرمانات والمراسلات الرسمية للسلاطين؟",
+   "correct_answer": "الخط الديواني",
+   "acceptable_answers": [
+    "الديواني"
+   ],
+   "explanation": "سُمّي الخط الديواني بهذا الاسم لاستخدامه في دواوين الدولة العثمانية لكتابة الفرمانات والمراسلات الرسمية.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "text",
+   "points": 400,
+   "question": "إلى أي دولة ينتمي إرنو روبيك مخترع المكعب الشهير الذي يحمل اسمه؟",
+   "correct_answer": "المجر",
+   "acceptable_answers": [
+    "هنغاريا"
+   ],
+   "explanation": "اخترع المهندس المعماري المجري إرنو روبيك مكعبه عام 1974 في بودابست.",
+   "source": "https://www.britannica.com/biography/Erno-Rubik"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "text",
+   "points": 500,
+   "question": "ما اسم المحقق البلجيكي الشهير الذي ابتكرته الكاتبة البريطانية أغاثا كريستي؟",
+   "correct_answer": "هيركيول بوارو",
+   "acceptable_answers": [
+    "بوارو",
+    "هركيول بوارو"
+   ],
+   "explanation": "ظهر هيركيول بوارو في عشرات روايات أغاثا كريستي، منها «جريمة في قطار الشرق السريع».",
+   "source": "https://www.britannica.com/topic/Hercule-Poirot"
+  },
+  {
+   "category_id": "معلومات_عامة",
+   "type": "text",
+   "points": 500,
+   "question": "من الكاتب والطيار الفرنسي مؤلف قصة «الأمير الصغير»؟",
+   "correct_answer": "أنطوان دو سانت إكزوبيري",
+   "acceptable_answers": [
+    "سانت إكزوبيري",
+    "إكزوبيري"
+   ],
+   "explanation": "نُشرت قصة «الأمير الصغير» عام 1943، وهي من أكثر الكتب ترجمة في العالم.",
+   "source": "https://www.britannica.com/biography/Antoine-de-Saint-Exupery"
+  }
+ ]
+}

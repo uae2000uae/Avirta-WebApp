@@ -1,0 +1,2097 @@
+{
+ "reviewed_ids": [
+  "Q0001331",
+  "Q0001332",
+  "Q0001333",
+  "Q0001334",
+  "Q0001335",
+  "Q0001336",
+  "Q0001337",
+  "Q0001338",
+  "Q0001339",
+  "Q0001340",
+  "Q0001341",
+  "Q0001342",
+  "Q0001343",
+  "Q0001344",
+  "Q0001345",
+  "Q0001346",
+  "Q0001347",
+  "Q0001348",
+  "Q0001349",
+  "Q0001350",
+  "Q0001351",
+  "Q0001352",
+  "Q0001353",
+  "Q0001354",
+  "Q0001355",
+  "Q0001356",
+  "Q0001357",
+  "Q0001358",
+  "Q0001360",
+  "Q0001361",
+  "Q0001362",
+  "Q0001363",
+  "Q0001364",
+  "Q0001365",
+  "Q0001366",
+  "Q0001367",
+  "Q0001368",
+  "Q0001369",
+  "Q0001370",
+  "Q0001371",
+  "Q0001372",
+  "Q0001373",
+  "Q0001374",
+  "Q0001375",
+  "Q0001376",
+  "Q0001377",
+  "Q0001378",
+  "Q0001379",
+  "Q0001380",
+  "Q0001381",
+  "Q0001382",
+  "Q0001383",
+  "Q0001385",
+  "Q0001386",
+  "Q0001387",
+  "Q0001388",
+  "Q0002051",
+  "Q0002052",
+  "Q0002053",
+  "Q0002054",
+  "Q0002055",
+  "Q0002056",
+  "Q0002057",
+  "Q0002058",
+  "Q0002059",
+  "Q0002060",
+  "Q0002061",
+  "Q0002062",
+  "Q0002064",
+  "Q0002065",
+  "Q0002066",
+  "Q0002067",
+  "Q0002068",
+  "Q0002069",
+  "Q0002070",
+  "Q0002071",
+  "Q0002072",
+  "Q0002073",
+  "Q0002074",
+  "Q0002360",
+  "Q0002361",
+  "Q0002362",
+  "Q0002363",
+  "Q0002364",
+  "Q0002365",
+  "Q0002366",
+  "Q0002367",
+  "Q0002368",
+  "Q0002369",
+  "Q0002370",
+  "Q0002371",
+  "Q0002372",
+  "Q0002373",
+  "Q0002374",
+  "Q0002375",
+  "Q0002560",
+  "Q0002561",
+  "Q0002562",
+  "Q0002563",
+  "Q0002564",
+  "Q0002565",
+  "Q0002566",
+  "Q0002567",
+  "Q0002568",
+  "Q0002569",
+  "Q0002570",
+  "Q0002571",
+  "Q0002572",
+  "Q0002573",
+  "Q0002574",
+  "Q0002575",
+  "Q0002576",
+  "Q0002577",
+  "Q0002578",
+  "Q0002579",
+  "Q0002580",
+  "Q0002581",
+  "Q0002582",
+  "Q0002583",
+  "Q0002584",
+  "Q0002585",
+  "Q0002586",
+  "Q0002587",
+  "Q0002588",
+  "Q0002589",
+  "Q0001751",
+  "Q0001752",
+  "Q0001753",
+  "Q0001754",
+  "Q0001755",
+  "Q0001756",
+  "Q0001757",
+  "Q0001758",
+  "Q0001759",
+  "Q0001760",
+  "Q0001761",
+  "Q0001762",
+  "Q0001763",
+  "Q0001764",
+  "Q0001765",
+  "Q0001766",
+  "Q0001767",
+  "Q0001768",
+  "Q0001769",
+  "Q0001770",
+  "Q0001771",
+  "Q0001772",
+  "Q0001773",
+  "Q0001774",
+  "Q0001775",
+  "Q0001776",
+  "Q0001777",
+  "Q0001778",
+  "Q0001779",
+  "Q0001780",
+  "Q0001781",
+  "Q0001782",
+  "Q0001783",
+  "Q0001784",
+  "Q0001785",
+  "Q0001786",
+  "Q0001787",
+  "Q0001788",
+  "Q0001789",
+  "Q0001790",
+  "Q0001791",
+  "Q0001792",
+  "Q0001793",
+  "Q0001794",
+  "Q0001795",
+  "Q0001796",
+  "Q0001797",
+  "Q0001798",
+  "Q0001799",
+  "Q0001800",
+  "Q0002098",
+  "Q0002099",
+  "Q0002100",
+  "Q0002101",
+  "Q0002102",
+  "Q0002103",
+  "Q0002104",
+  "Q0002105",
+  "Q0002106",
+  "Q0002107",
+  "Q0002108",
+  "Q0002109",
+  "Q0002110",
+  "Q0002111",
+  "Q0002112",
+  "Q0002113",
+  "Q0002114",
+  "Q0002115",
+  "Q0002346",
+  "Q0002347",
+  "Q0002348",
+  "Q0002349",
+  "Q0002350",
+  "Q0002351",
+  "Q0002352",
+  "Q0002353",
+  "Q0002354",
+  "Q0002355",
+  "Q0002356",
+  "Q0002357",
+  "Q0002358",
+  "Q0002359"
+ ],
+ "edit": [
+  {
+   "id": "Q0001337",
+   "fields": {
+    "question": "Which British luxury car brand has a winged 'B' logo?"
+   },
+   "kind": "wording",
+   "reason": "Turned the instruction into a proper question.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001343",
+   "fields": {
+    "question": "Which car brand makes the Impreza?"
+   },
+   "kind": "wording",
+   "reason": "'Associated with' is vague; ask who makes it.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001344",
+   "fields": {
+    "acceptable_answers": [
+     "Volkswagen Group",
+     "VW",
+     "VW Group"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Accept the group name and abbreviation.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001345",
+   "fields": {
+    "question": "Which car manufacturer makes the F-150 pickup truck?"
+   },
+   "kind": "wording",
+   "reason": "Clearer wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001347",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Beetle = Volkswagen is instant common knowledge.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001348",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Acura is not sold in the Gulf, so few ordinary players know it.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001351",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Model S = Tesla is instant common knowledge.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001355",
+   "fields": {
+    "acceptable_answers": [
+     "Rolls Royce"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Accept spelling without hyphen.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001356",
+   "fields": {
+    "acceptable_answers": [
+     "Mercedes"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Accept the short brand name.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001357",
+   "fields": {
+    "acceptable_answers": [
+     "Chevy"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Accept the common short name.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001358",
+   "fields": {
+    "acceptable_answers": [
+     "Jaguar Land Rover",
+     "JLR"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Accept the parent company name.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001360",
+   "fields": {
+    "question": "The Supra sports car is a model from which Japanese car brand?"
+   },
+   "kind": "wording",
+   "reason": "The current Supra is assembled by Magna Steyr in Austria, so 'producing' is ambiguous; ask for the brand.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001362",
+   "fields": {
+    "question": "What is the name of Nissan's luxury car brand?",
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Infiniti is a common brand in the Gulf; clearer wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001364",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "The question already says 'Japanese'; MX-5 = Mazda is well known.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001366",
+   "fields": {
+    "question": "Which Italian car manufacturer built the Aventador supercar?",
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Aventador production ended in 2022, so use past tense; well known to car fans.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001367",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Panamera = Porsche is well known.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001368",
+   "fields": {
+    "question": "Which British automaker makes the Bentayga luxury SUV?",
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "Bentayga is common in the Gulf; added 'British'.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001369",
+   "fields": {
+    "question": "Which German carmaker built the i3 electric city car from 2013 to 2022?"
+   },
+   "kind": "wording",
+   "reason": "The i3 went out of production in 2022, so 'manufactures' is outdated.",
+   "source": "https://www.topgear.com/car-news/electric/sad-times-production-bmw-i3-has-finally-ended"
+  },
+  {
+   "id": "Q0001370",
+   "fields": {
+    "question": "Which German car manufacturer is famous for its 'quattro' all-wheel-drive system?",
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "Audi quattro is well known to car fans.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001371",
+   "fields": {
+    "question": "Which Italian car brand makes the 500 city car?",
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Dropped the time-sensitive ownership clause; Fiat 500 is easy.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001373",
+   "fields": {
+    "question": "Which French car company did Peugeot take over in 1976 to form the PSA Group?",
+    "acceptable_answers": [
+     "Citroen"
+    ],
+    "points": 300,
+    "explanation": "Peugeot took control of Citroën in 1976, creating PSA Peugeot Citroën."
+   },
+   "kind": "mixed",
+   "reason": "PSA was formed when Peugeot took over Citroen in 1976 (not a merger of equals).",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001374",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Phantom = Rolls-Royce is well known.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001376",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Aston Martin Vantage is well known to car fans.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001380",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Genesis is sold in the Gulf and the question narrows it to Korea.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001381",
+   "fields": {
+    "points": 400,
+    "acceptable_answers": [
+     "Rover"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "Hard business-history fact; accept the short name.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001382",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "The Leaf is rare in the Gulf; needs a moment of recall.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001383",
+   "fields": {
+    "acceptable_answers": [
+     "Mercedes"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Accept the short brand name.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001386",
+   "fields": {
+    "acceptable_answers": [
+     "GM"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Accept the abbreviation.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001388",
+   "fields": {
+    "question": "In 2010, which Chinese automotive company bought Volvo Cars from Ford?",
+    "acceptable_answers": [
+     "Geely Holding",
+     "Zhejiang Geely"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Ownership can change; anchored to the 2010 purchase from Ford so it cannot go stale.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002051",
+   "fields": {
+    "question": "Which American company built the famous Model T car?",
+    "explanation": "Ford's Model T made motoring affordable for millions of ordinary families in the early 20th century."
+   },
+   "kind": "wording",
+   "reason": "The question gave away 1908 and the assembly line, which are the answers of Q0002367 and Q0002065.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002367",
+   "fields": {
+    "question": "The Model T car was first introduced to the public in 1920.",
+    "explanation": "The Model T was introduced in 1908, not 1920."
+   },
+   "kind": "wording",
+   "reason": "'Ford Model T' gave away the answer of Q0002051.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002375",
+   "fields": {
+    "question": "The Mustang car was first introduced in 1974.",
+    "explanation": "The Mustang was introduced in April 1964, not 1974."
+   },
+   "kind": "wording",
+   "reason": "'Ford Mustang' gave away the answer of Q0001335.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002369",
+   "fields": {
+    "question": "The Patent-Motorwagen of 1886, often called the first true automobile, had four wheels.",
+    "explanation": "The Patent-Motorwagen of 1886 was a three-wheeled vehicle."
+   },
+   "kind": "wording",
+   "reason": "'Karl Benz's' gave away the answer of Q0002057.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002057",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Karl Benz as inventor of the car is well known; not expert level.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002061",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "The description makes 'airbag' instant.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002062",
+   "fields": {
+    "points": 300,
+    "question": "The original Beetle car of the 1930s was designed under the direction of which engineer?",
+    "explanation": "Ferdinand Porsche led the Beetle's design in the 1930s."
+   },
+   "kind": "mixed",
+   "reason": "Porsche and the Beetle is a well-known link for car fans; 'Volkswagen Beetle' gave away Q0001347.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002064",
+   "fields": {
+    "question": "Lotus Cars, the British maker of sports cars, was founded by which engineer?",
+    "explanation": "Colin Chapman built the first Lotus car, the Mark I, in 1948 and formally founded the company, Lotus Engineering, in 1952."
+   },
+   "kind": "mixed",
+   "reason": "Chapman built the first Lotus in 1948 but the company was formed in 1952; 'luxury' removed.",
+   "source": "https://en.wikipedia.org/wiki/Lotus_Cars"
+  },
+  {
+   "id": "Q0002065",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "The moving assembly line is well known.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002066",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Common car knowledge, not 'hard'.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002067",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Prius = Toyota is well known.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002070",
+   "fields": {
+    "question": "What name is given to the internal combustion engine cycle made up of the intake, compression, power and exhaust strokes?",
+    "correct_answer": "Four-stroke cycle",
+    "acceptable_answers": [
+     "Four-stroke",
+     "Four stroke",
+     "Four-stroke engine",
+     "Otto cycle"
+    ],
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Listing the four strokes makes 'four-stroke' easy to work out; cleaner wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002071",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "'Silver Ghost' and 'best car in the world' point strongly to Rolls-Royce.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002072",
+   "fields": {
+    "question": "In car safety systems, what does the abbreviation ABS stand for?",
+    "acceptable_answers": [
+     "Anti-lock brakes",
+     "Antilock braking system",
+     "Anti-lock brake system"
+    ],
+    "explanation": "ABS, the Anti-lock Braking System, stops the wheels locking under hard braking so the driver can still steer."
+   },
+   "kind": "wording",
+   "reason": "The question contained 'anti-lock' and so gave away its own answer.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002074",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "The 2021 Stellantis merger is well known to car fans.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002361",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Knowing the year 1903 needs recall; not instant.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002368",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Tata owning Jaguar Land Rover needs real car knowledge.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002370",
+   "fields": {
+    "question": "The name 'Mercedes' in Mercedes-Benz comes from the daughter of the businessman Emil Jellinek."
+   },
+   "kind": "wording",
+   "reason": "Jellinek was born in Leipzig and served as an Austro-Hungarian consul, so 'Austrian' invites dispute; removed the nationality.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002560",
+   "fields": {
+    "question": "From 2020 to 2026, every edition of the Dakar Rally was held in which country?",
+    "explanation": "The Dakar Rally moved to Saudi Arabia in 2020, and every edition from 2020 to 2026 was held there."
+   },
+   "kind": "fact",
+   "reason": "The Dakar quad class was dropped from 2025, so 'which includes bike and quad classes' is no longer true; dated the Saudi fact.",
+   "source": "https://www.rideapart.com/news/717895/dakar-atv-ban-quad/ ; https://racer.com/2026/01/17/al-attiyah-takes-sixth-dakar-win-benavides-stuns-brabec"
+  },
+  {
+   "id": "Q0002562",
+   "fields": {
+    "points": 300,
+    "explanation": "William Harley and Arthur Davidson founded Harley-Davidson in Milwaukee, Wisconsin, in 1903."
+   },
+   "kind": "mixed",
+   "reason": "Milwaukee is not well known to Gulf players; needs real knowledge.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002563",
+   "fields": {
+    "question": "The motorcycle maker KTM is headquartered in which country?",
+    "explanation": "KTM is based in Mattighofen, Austria."
+   },
+   "kind": "fact",
+   "reason": "KTM no longer makes quads (it sold sport ATVs only around 2008-2012); removed 'and quad maker'.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002565",
+   "fields": {
+    "question": "The QuadRunner, one of the first four-wheeled ATVs of the early 1980s, was made by which company?",
+    "points": 400,
+    "explanation": "Suzuki's QuadRunner LT125 arrived in the early 1980s and helped move the ATV world from three wheels to four."
+   },
+   "kind": "mixed",
+   "reason": "'First mass-produced four-wheeled ATV' is disputed (Honda claims its 1984 TRX200; Suzuki's own dates say 1983); dropped the superlative and year.",
+   "source": "https://en.wikipedia.org/wiki/Suzuki_LT125D"
+  },
+  {
+   "id": "Q0002566",
+   "fields": {
+    "points": 100,
+    "explanation": "ATV stands for All-Terrain Vehicle, the general name for quad bikes."
+   },
+   "kind": "mixed",
+   "reason": "Basic, instantly known abbreviation.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002572",
+   "fields": {
+    "points": 400,
+    "explanation": "Polaris is headquartered in Medina, Minnesota."
+   },
+   "kind": "mixed",
+   "reason": "A US state for an ATV maker is enthusiast knowledge for Gulf players.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002574",
+   "fields": {
+    "question": "The 2008 Dakar Rally was cancelled because of terrorist threats in which country on its route?",
+    "explanation": "Organisers called off the 2008 race after terrorist threats and attacks in Mauritania."
+   },
+   "kind": "wording",
+   "reason": "The cancelled 2008 race 'included' nothing; simplified.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002575",
+   "fields": {
+    "question": "Which Frenchman founded the Paris–Dakar Rally after getting lost in the desert during the Abidjan–Nice motorcycle rally?",
+    "explanation": "Thierry Sabine got lost in the Sahara during the Abidjan–Nice rally and then created the Paris–Dakar, first run in 1978–79."
+   },
+   "kind": "fact",
+   "reason": "Sources disagree on where (Libyan desert vs Tenere) and when (1975 vs 1977) Sabine got lost; removed both.",
+   "source": "https://en.wikipedia.org/wiki/Thierry_Sabine"
+  },
+  {
+   "id": "Q0002587",
+   "fields": {
+    "question": "From 2009 to 2019, the Dakar Rally was held on which continent?",
+    "explanation": "The Dakar was held in South American countries such as Argentina, Chile and Peru from 2009 to 2019."
+   },
+   "kind": "wording",
+   "reason": "Removed 'including its bike and quad classes', which is unnecessary.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002584",
+   "fields": {
+    "question": "In 2012, the motorcycle maker Ducati was acquired by which carmaker, through its Lamborghini subsidiary?"
+   },
+   "kind": "wording",
+   "reason": "'Italian' gave away the answer of Q0002561.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002564",
+   "fields": {
+    "question": "Which Japanese company introduced the US90, a three-wheeled off-road vehicle, in 1970?",
+    "explanation": "Honda's US90 of 1970, soon renamed the ATC90, started the three-wheeler craze."
+   },
+   "kind": "wording",
+   "reason": "'all-terrain vehicle' gave away the answer of Q0002566 (ATV).",
+   "source": "https://en.wikipedia.org/wiki/Honda_US90"
+  },
+  {
+   "id": "Q0002579",
+   "fields": {
+    "question": "Three-wheeled off-road vehicles of the 1970s and 1980s were often called 'ATCs', after a trademark. What did ATC stand for?",
+    "explanation": "Honda trademarked the name 'All-Terrain Cycle' (ATC) for its three-wheelers in 1970."
+   },
+   "kind": "wording",
+   "reason": "'Honda's three-wheeled off-road vehicles' gave away the answer of Q0002564.",
+   "source": "https://en.wikipedia.org/wiki/Honda_US90"
+  },
+  {
+   "id": "Q0001752",
+   "fields": {
+    "question": "In 'Avengers: Endgame' (2019), which character besides Thor wields Thor's hammer, Mjolnir?",
+    "acceptable_answers": [
+     "Steve Rogers",
+     "Cap"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Added the year and accepted the real name.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001753",
+   "fields": {
+    "question": "In the Marvel Cinematic Universe, which Infinity Stone is embedded in Vision's forehead?",
+    "acceptable_answers": [
+     "The Mind Stone"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Clearer wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001755",
+   "fields": {
+    "question": "In the film 'Justice League' (2017), what is the name of the alien artifact that Cyborg is linked to?",
+    "acceptable_answers": [
+     "Mother Boxes",
+     "The Mother Box"
+    ],
+    "points": 400
+   },
+   "kind": "mixed",
+   "reason": "'Mother Box' is a fan-level detail; added the year.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001756",
+   "fields": {
+    "question": "Who is the main villain in the movie 'Spider-Man: Homecoming' (2017)?",
+    "acceptable_answers": [
+     "Adrian Toomes",
+     "The Vulture"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Added the year and the real name.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001758",
+   "fields": {
+    "question": "What is the civilian name of the superhero Wonder Woman?",
+    "acceptable_answers": [
+     "Diana",
+     "Princess Diana"
+    ]
+   },
+   "kind": "wording",
+   "reason": "'Alter ego of' was unclear.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001760",
+   "fields": {
+    "points": 200,
+    "acceptable_answers": [
+     "SHIELD"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "Needs a moment of recall for casual viewers; accept no-dots spelling.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001761",
+   "fields": {
+    "question": "In the 2018 film 'Aquaman', what is the name of Aquaman's mother?",
+    "points": 400
+   },
+   "kind": "mixed",
+   "reason": "The mother's name is fan-level detail; added the year.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001767",
+   "fields": {
+    "question": "In the 2018 film 'Black Panther', what is the name of the hero's younger sister, a genius inventor?",
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Shuri is very well known since the 'Black Panther' films; added the year.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001768",
+   "fields": {
+    "question": "In the Marvel Cinematic Universe, what is the name of Tony Stark's AI assistant whose programming becomes part of Vision?",
+    "acceptable_answers": [
+     "JARVIS",
+     "Jarvis"
+    ],
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "Clearer wording; JARVIS is well known to MCU fans.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001769",
+   "fields": {
+    "question": "In 'The Dark Knight Rises' (2012), who is revealed to be the child who escaped the pit prison?",
+    "acceptable_answers": [
+     "Talia",
+     "Miranda Tate"
+    ],
+    "points": 400
+   },
+   "kind": "mixed",
+   "reason": "Added year; accept her cover name.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001770",
+   "fields": {
+    "question": "In 'Guardians of the Galaxy' (2014), what is the name of the prison where the future Guardians are held and first team up?",
+    "acceptable_answers": [
+     "The Kyln"
+    ],
+    "points": 500
+   },
+   "kind": "mixed",
+   "reason": "The prison's name (Kyln) is expert-level detail.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001754",
+   "fields": {
+    "question": "What is the superhero alias of the Marvel character T'Challa?"
+   },
+   "kind": "wording",
+   "reason": "'king of Wakanda' linked it to Q0001794 ('Black Panther' ... Wakanda), giving the answer away.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001771",
+   "fields": {
+    "question": "In Zack Snyder's 2013 Superman film, who is Superman's biological father?"
+   },
+   "kind": "wording",
+   "reason": "The title 'Man of Steel' gave away the answer of Q0001757; added the year.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001772",
+   "fields": {
+    "question": "Which DC superhero is nicknamed the 'Scarlet Speedster'?",
+    "acceptable_answers": [
+     "Flash"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Clearer wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001774",
+   "fields": {
+    "question": "In 'Doctor Strange' (2016), which ancient relic chooses Stephen Strange as its new master?",
+    "acceptable_answers": [
+     "Cloak of Levitation"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Added the year.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001775",
+   "fields": {
+    "question": "What is the superhero alias of the character Selina Kyle?",
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "The name Selina Kyle needs recall.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001777",
+   "fields": {
+    "question": "In 'Avengers: Age of Ultron' (2015), what is the name of the new AI assistant Tony Stark starts using near the end of the film?",
+    "explanation": "Tony Stark switches to the AI FRIDAY after his previous assistant becomes part of Vision.",
+    "acceptable_answers": [
+     "F.R.I.D.A.Y.",
+     "Friday"
+    ],
+    "points": 400
+   },
+   "kind": "mixed",
+   "reason": "FRIDAY is a fan-level detail; 'JARVIS' in the question gave away Q0001768.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001778",
+   "fields": {
+    "question": "Which DC superhero's real name is Arthur Curry?"
+   },
+   "kind": "wording",
+   "reason": "Clearer wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001779",
+   "fields": {
+    "question": "In the film 'Thor' (2011), what is the name of Thor's adoptive brother, the God of Mischief?"
+   },
+   "kind": "wording",
+   "reason": "Loki is Thor's adoptive brother.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001780",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "The question gives Brie Larson and the film is famous.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001782",
+   "fields": {
+    "question": "Which DC superhero has the real name Barry Allen?",
+    "acceptable_answers": [
+     "Flash"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Clearer wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001783",
+   "fields": {
+    "question": "In the 2017 film 'Wonder Woman', what is the name of the island where the title hero grows up?"
+   },
+   "kind": "wording",
+   "reason": "Added the year; 'Diana' gave away Q0001758.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001784",
+   "fields": {
+    "question": "What is the superhero alias of the Marvel character Scott Lang?",
+    "acceptable_answers": [
+     "Antman"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Clearer wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001785",
+   "fields": {
+    "question": "In 'Batman Begins' (2005), who is the true head of the League of Shadows?",
+    "acceptable_answers": [
+     "Ra's al Ghul",
+     "Henri Ducard",
+     "Ducard"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Added year; accept the alias he uses in the film.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001787",
+   "fields": {
+    "question": "In 'Spider-Man: Into the Spider-Verse' (2018), who is the main villain?",
+    "acceptable_answers": [
+     "Wilson Fisk"
+    ],
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "Needs real knowledge of the film; added year and real name.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001789",
+   "fields": {
+    "question": "What is the real name of the DC superhero Cyborg?",
+    "acceptable_answers": [
+     "Vic Stone"
+    ],
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "Cyborg's real name is fan-level; clearer wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001792",
+   "fields": {
+    "question": "In the 2016 film 'Suicide Squad', which character can create and control fire?"
+   },
+   "kind": "wording",
+   "reason": "Added the year.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001793",
+   "fields": {
+    "question": "In the original 'Superman' film starring Christopher Reeve, in which polar region does Superman build his Fortress of Solitude?",
+    "explanation": "In the film, Clark Kent travels to the Arctic, where a crystal from his home planet grows the Fortress of Solitude out of ice."
+   },
+   "kind": "wording",
+   "reason": "'1978' gave away the answer of Q0002352 (Reeve's first Superman film year).",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001794",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "'Vibranium' needs a moment of recall for casual viewers.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001795",
+   "fields": {
+    "question": "What is the superhero alias of Natasha Romanoff in the Marvel films?"
+   },
+   "kind": "wording",
+   "reason": "Garbled wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001796",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Lex Luthor is the obvious, well-known answer.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001799",
+   "fields": {
+    "question": "In the 2016 film 'Deadpool', what is the name of Wade Wilson's girlfriend, played by Morena Baccarin?",
+    "acceptable_answers": [
+     "Vanessa"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Added year; accept first name only.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002102",
+   "fields": {
+    "question": "Which actor played the Joker in Tim Burton's 'Batman', starring Michael Keaton?",
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "'1989' gave away the answer of Q0002358; Nicholson's Joker is fairly well known.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002106",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Gal Gadot as Wonder Woman is instant common knowledge.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002112",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "A side character's name is fan-level.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002113",
+   "fields": {
+    "points": 400,
+    "question": "In the 2019 Marvel film 'Captain Marvel', which actor plays Yon-Rogg, the heroine's Kree commander?"
+   },
+   "kind": "mixed",
+   "reason": "A supporting-cast question is fan-level; 'Carol Danvers' gave away Q0001780.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002355",
+   "fields": {
+    "question": "In 'Avengers: Infinity War' (2018), the main villain is played by Jason Momoa.",
+    "explanation": "The main villain of 'Infinity War' is played by Josh Brolin."
+   },
+   "kind": "wording",
+   "reason": "'Thanos' gave away the answer of Q0002099.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002111",
+   "fields": {
+    "question": "Which actor played Batman in Christopher Nolan's 2005 film 'Batman Begins'?"
+   },
+   "kind": "wording",
+   "reason": "'Bruce Wayne' gave away the answer of Q0001751.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002098",
+   "fields": {
+    "question": "Which actor played the title hero in the 2008 film 'Iron Man'?"
+   },
+   "kind": "wording",
+   "reason": "'Tony Stark' gave away the answer of Q0001762.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002110",
+   "fields": {
+    "question": "Which actor played the title hero in the 2018 Marvel film 'Black Panther'?"
+   },
+   "kind": "wording",
+   "reason": "'T'Challa' in a 'Black Panther' question gave away the answer of Q0001754.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002357",
+   "fields": {
+    "question": "The 2017 DC film 'Wonder Woman' was directed by Kathryn Bigelow."
+   },
+   "kind": "wording",
+   "reason": "'starring Gal Gadot' gave away the answer of Q0002106.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002350",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Chris Evans as Captain America is instant common knowledge.",
+   "source": "common knowledge"
+  }
+ ],
+ "remove": [
+  {
+   "id": "Q0002052",
+   "reason_code": "too_easy",
+   "reason": "'Which part burns fuel to move the car' - the engine; a child knows it."
+  },
+  {
+   "id": "Q0002053",
+   "reason_code": "too_easy",
+   "reason": "'How many wheels does a car have' - nobody can get it wrong."
+  },
+  {
+   "id": "Q0002054",
+   "reason_code": "too_easy",
+   "reason": "'Tesla makes electric cars' (True) - trivially obvious."
+  },
+  {
+   "id": "Q0002056",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001336 (Toyota is from Japan)."
+  },
+  {
+   "id": "Q0001342",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0002060 (Lexus is Toyota's luxury brand); kept the MC version, MC 200 is thin."
+  },
+  {
+   "id": "Q0001354",
+   "reason_code": "duplicate",
+   "reason": "Third Lexus-Toyota question; the question itself says 'Toyota-owned luxury brand', same fact as Q0002060."
+  },
+  {
+   "id": "Q0001372",
+   "reason_code": "duplicate",
+   "reason": "Fourth Lexus-Toyota question; same fact as Q0002060."
+  },
+  {
+   "id": "Q0001378",
+   "reason_code": "ambiguous",
+   "reason": "Musk's 'co-founder' title comes from a 2009 legal settlement (Tesla was founded in 2003 by Eberhard and Tarpenning); also trivially easy and Tesla is already the answer of Q0001351."
+  },
+  {
+   "id": "Q0001363",
+   "reason_code": "too_obscure",
+   "reason": "US-only advertising slogan ('Like a Rock'); Gulf players would only guess."
+  },
+  {
+   "id": "Q0002362",
+   "reason_code": "too_easy",
+   "reason": "'Honda was founded by Soichiro Honda' - the brand name gives the answer away."
+  },
+  {
+   "id": "Q0002374",
+   "reason_code": "too_easy",
+   "reason": "'Porsche was founded by Ferdinand Porsche' - the brand name gives the answer away."
+  },
+  {
+   "id": "Q0002372",
+   "reason_code": "too_easy",
+   "reason": "'BMW is French' - an absurd false statement almost nobody would believe."
+  },
+  {
+   "id": "Q0001365",
+   "reason_code": "duplicate",
+   "reason": "'Swedish safety car maker' = Volvo is the same fact as Q0002366 (Volvo founded in Sweden); replaced by a new seatbelt question."
+  },
+  {
+   "id": "Q0002068",
+   "reason_code": "duplicate",
+   "reason": "Mazda's rotary (Wankel) engine is the same fact as Q0001385, and the question names Mazda."
+  },
+  {
+   "id": "Q0002581",
+   "reason_code": "too_easy",
+   "reason": "'What does a quad rider steer with' - handlebars; a child knows it."
+  },
+  {
+   "id": "Q0002576",
+   "reason_code": "too_easy",
+   "reason": "'BMW motorcycles come from which country' - the brand name makes Germany instant."
+  },
+  {
+   "id": "Q0002569",
+   "reason_code": "too_obscure",
+   "reason": "Year of a US regulatory consent decree (1988) - a pure guess for Gulf players."
+  },
+  {
+   "id": "Q0002585",
+   "reason_code": "too_obscure",
+   "reason": "Which engine the Banshee borrowed (RZ350) is expert detail; the Banshee's two-stroke engine is kept as a new true/false."
+  },
+  {
+   "id": "Q0001765",
+   "reason_code": "too_easy",
+   "reason": "'Real name of Doctor Strange' - the surname is in the question."
+  },
+  {
+   "id": "Q0001776",
+   "reason_code": "too_easy",
+   "reason": "'Which character manipulates magnetic fields' - Magneto; the name gives it away. Replaced by a Magneto actor question."
+  },
+  {
+   "id": "Q0001781",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0002099 (Thanos is the Infinity War villain who collects the stones)."
+  },
+  {
+   "id": "Q0001786",
+   "reason_code": "duplicate",
+   "reason": "Vibranium is already the answer of Q0001794; the shield fact adds nothing new."
+  },
+  {
+   "id": "Q0001790",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001760 (Nick Fury heads S.H.I.E.L.D.), reversed."
+  },
+  {
+   "id": "Q0001800",
+   "reason_code": "too_easy",
+   "reason": "'Which hero comes from Atlantis' - Aquaman; given away, and Q0001778 already covers Aquaman."
+  },
+  {
+   "id": "Q0002107",
+   "reason_code": "other",
+   "reason": "Over-concentration: the category had 6 'Shazam!' questions; minor casting trivia."
+  },
+  {
+   "id": "Q0002108",
+   "reason_code": "other",
+   "reason": "Over-concentration: the category had 10 'Captain Marvel' questions; minor casting trivia."
+  },
+  {
+   "id": "Q0002109",
+   "reason_code": "too_obscure",
+   "reason": "The film's number in the MCU order is expert trivia and depends on counting rules."
+  },
+  {
+   "id": "Q0002115",
+   "reason_code": "too_obscure",
+   "reason": "Filming location of 'Shazam!' - production trivia nobody knows."
+  },
+  {
+   "id": "Q0002353",
+   "reason_code": "bad_true_false",
+   "reason": "Premiere city of 'Captain Marvel' - a pure guess for everyone."
+  },
+  {
+   "id": "Q0002354",
+   "reason_code": "other",
+   "reason": "Over-concentration on 'Captain Marvel'; minor casting detail."
+  },
+  {
+   "id": "Q0002359",
+   "reason_code": "bad_true_false",
+   "reason": "Which 1971 comic storyline the film borrowed from - a guess for everyone."
+  }
+ ],
+ "add": [
+  {
+   "category_id": "cars",
+   "type": "true_false",
+   "points": 100,
+   "question": "The Audi logo is made up of five interlocking rings.",
+   "correct_answer": "False",
+   "explanation": "Audi's logo has four rings, one for each of the four companies (Audi, DKW, Horch and Wanderer) that formed Auto Union in 1932.",
+   "source": "https://www.audi.com/en/company/history/history-of-the-logo.html"
+  },
+  {
+   "category_id": "cars",
+   "type": "true_false",
+   "points": 200,
+   "question": "The Lamborghini logo shows a charging bull.",
+   "correct_answer": "True",
+   "explanation": "Lamborghini's badge shows a charging bull, and many of its models are named after famous fighting bulls.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "cars",
+   "type": "true_false",
+   "points": 200,
+   "question": "Nasser Al-Attiyah, the multiple Dakar Rally car champion, is from Saudi Arabia.",
+   "correct_answer": "False",
+   "explanation": "Nasser Al-Attiyah is from Qatar; in January 2026 he won the Dakar Rally car category for the sixth time.",
+   "source": "https://www.fia.com/news/record-equalling-al-attiyah-earns-his-sixth-dakar-victory-maiden-success-dacia-sandriders-and"
+  },
+  {
+   "category_id": "cars",
+   "type": "true_false",
+   "points": 300,
+   "question": "The car brand Škoda comes from the Czech Republic.",
+   "correct_answer": "True",
+   "explanation": "Škoda is a Czech car brand based in Mladá Boleslav and is part of the Volkswagen Group.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "cars",
+   "type": "true_false",
+   "points": 300,
+   "question": "The Nissan GT-R sports car is nicknamed 'Godzilla'.",
+   "correct_answer": "True",
+   "explanation": "Fans and the motoring press have long called the Nissan GT-R 'Godzilla', after the Japanese movie monster.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "cars",
+   "type": "true_false",
+   "points": 400,
+   "question": "Since 2003, Rolls-Royce Motor Cars has been owned by the Volkswagen Group.",
+   "correct_answer": "False",
+   "explanation": "BMW has owned Rolls-Royce Motor Cars since 2003 and builds its cars at Goodwood in England.",
+   "source": "https://en.wikipedia.org/wiki/Rolls-Royce_Motor_Cars"
+  },
+  {
+   "category_id": "cars",
+   "type": "true_false",
+   "points": 400,
+   "question": "In 2025, Yazeed Al-Rajhi became the first Saudi driver to win the car category of the Dakar Rally.",
+   "correct_answer": "True",
+   "explanation": "Al-Rajhi won the 2025 Dakar in a Toyota Hilux on home soil, at his eleventh attempt.",
+   "source": "https://www.arabnews.pk/node/2586774"
+  },
+  {
+   "category_id": "cars",
+   "type": "true_false",
+   "points": 500,
+   "question": "Before founding his own company, Enzo Ferrari raced for the Italian team Maserati.",
+   "correct_answer": "False",
+   "explanation": "Enzo Ferrari raced for Alfa Romeo from 1920, and the Scuderia Ferrari team he founded in 1929 first ran Alfa Romeo cars.",
+   "source": "https://www.britannica.com/biography/Enzo-Ferrari"
+  },
+  {
+   "category_id": "cars",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "What does the name BMW stand for in English?",
+   "correct_answer": "Bavarian Motor Works",
+   "options": [
+    "Bavarian Motor Works",
+    "Berlin Motor Works",
+    "Bremen Motor Works",
+    "Baden Motor Works"
+   ],
+   "explanation": "BMW stands for Bayerische Motoren Werke, German for Bavarian Motor Works; the company is based in Munich.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "cars",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "In which Italian town are Ferrari's headquarters and main factory?",
+   "correct_answer": "Maranello",
+   "options": [
+    "Maranello",
+    "Modena",
+    "Turin",
+    "Sant'Agata Bolognese"
+   ],
+   "explanation": "Ferrari has built its cars in Maranello, near Modena, since the 1940s.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "cars",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "What was the first production car made by Lamborghini, launched in 1964?",
+   "correct_answer": "350 GT",
+   "options": [
+    "350 GT",
+    "Miura",
+    "Islero",
+    "Espada"
+   ],
+   "explanation": "The 350 GT made its debut at the 1964 Geneva Motor Show as Lamborghini's first production car.",
+   "source": "https://www.motorauthority.com/news/1142603_lamborghini-s-first-car-the-350-gt-turns-60"
+  },
+  {
+   "category_id": "cars",
+   "type": "text",
+   "points": 300,
+   "question": "Which car company introduced the three-point seatbelt, designed by its engineer Nils Bohlin, in 1959?",
+   "correct_answer": "Volvo",
+   "acceptable_answers": [
+    "Volvo Cars"
+   ],
+   "explanation": "Volvo fitted Nils Bohlin's three-point belt to its cars in 1959 and let other carmakers use the patent for free.",
+   "source": "https://www.volvocars.com/us/media/press-releases/AB6920962B1525C9/"
+  },
+  {
+   "category_id": "cars",
+   "type": "text",
+   "points": 400,
+   "question": "In which German city are both Mercedes-Benz and Porsche headquartered?",
+   "correct_answer": "Stuttgart",
+   "explanation": "Mercedes-Benz is based in Stuttgart, and Porsche's headquarters are in the city's Zuffenhausen district.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "cars",
+   "type": "text",
+   "points": 400,
+   "question": "The car brand MG takes its initials from which British company name?",
+   "correct_answer": "Morris Garages",
+   "acceptable_answers": [
+    "Morris Garage"
+   ],
+   "explanation": "MG grew out of Morris Garages, the Oxford dealership of carmaker William Morris, in the 1920s.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "cars",
+   "type": "text",
+   "points": 500,
+   "question": "Which Mercedes-Benz sports car of the 1950s is nicknamed the 'Gullwing' because of its upward-opening doors?",
+   "correct_answer": "300 SL",
+   "acceptable_answers": [
+    "300SL",
+    "Mercedes 300 SL",
+    "Mercedes-Benz 300 SL"
+   ],
+   "explanation": "The 300 SL coupe had doors hinged in the roof that opened upwards like a gull's wings.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "cars",
+   "type": "text",
+   "points": 500,
+   "question": "Toyota began in 1933 as a department of a company famous for making what kind of machines?",
+   "correct_answer": "Looms",
+   "acceptable_answers": [
+    "Loom",
+    "Automatic looms",
+    "Weaving looms",
+    "Textile looms"
+   ],
+   "explanation": "Toyota began as the car division of Toyoda Automatic Loom Works, the weaving-loom company founded by inventor Sakichi Toyoda.",
+   "source": "https://global.toyota/en/company/trajectory-of-toyota/history/01/"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "true_false",
+   "points": 100,
+   "question": "Valentino Rossi, the famous MotoGP champion, is from Spain.",
+   "correct_answer": "False",
+   "explanation": "Valentino Rossi is from Italy; he won nine world titles, seven of them in the top class.",
+   "source": "https://www.motogp.com/en/news/2025/09/28/introducing-marc-marquez-2025-motogp-world-champion/759804"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "true_false",
+   "points": 100,
+   "question": "Motocross races are held on paved race circuits.",
+   "correct_answer": "False",
+   "explanation": "Motocross is raced off-road on closed dirt tracks full of jumps, bumps and tight turns.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "true_false",
+   "points": 100,
+   "question": "Marc Márquez, a multiple MotoGP world champion, is from Spain.",
+   "correct_answer": "True",
+   "explanation": "Marc Márquez is from Cervera in Catalonia, Spain, and won his seventh MotoGP title in 2025.",
+   "source": "https://www.motogp.com/en/news/2025/09/28/introducing-marc-marquez-2025-motogp-world-champion/759804"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "true_false",
+   "points": 200,
+   "question": "Moto3 is the top class of Grand Prix motorcycle racing.",
+   "correct_answer": "False",
+   "explanation": "MotoGP is the top class; Moto2 and Moto3 are the smaller classes that race on the same weekends.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "true_false",
+   "points": 200,
+   "question": "On a standard motorcycle, the clutch lever is on the right handlebar.",
+   "correct_answer": "False",
+   "explanation": "On a standard motorcycle the clutch lever is on the left handlebar and is worked with the left hand.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "true_false",
+   "points": 200,
+   "question": "Kawasaki's signature racing colour is green.",
+   "correct_answer": "True",
+   "explanation": "Kawasaki's factory racing bikes are known around the world for their lime green colour.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "true_false",
+   "points": 300,
+   "question": "The Hayabusa sport bike is made by Kawasaki.",
+   "correct_answer": "False",
+   "explanation": "The Hayabusa, named after the Japanese word for the peregrine falcon, is made by Suzuki.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "true_false",
+   "points": 300,
+   "question": "The Isle of Man TT motorcycle races are run on public roads that are closed for racing.",
+   "correct_answer": "True",
+   "explanation": "The TT is a time-trial held on the island's ordinary roads, which are closed to traffic for the races.",
+   "source": "https://en.wikipedia.org/wiki/Isle_of_Man_TT"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "true_false",
+   "points": 300,
+   "question": "The Yamaha Banshee sport quad is powered by a two-stroke engine.",
+   "correct_answer": "True",
+   "explanation": "The Banshee used a 347 cc liquid-cooled two-stroke twin-cylinder engine, which made it a favourite with dune riders.",
+   "source": "https://en.wikipedia.org/wiki/Yamaha_Banshee_350"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "true_false",
+   "points": 400,
+   "question": "The 2008 Qatar Grand Prix at Losail was the first MotoGP race held at night.",
+   "correct_answer": "True",
+   "explanation": "The 2008 race at Losail started at 11 p.m. local time under floodlights and was won by Casey Stoner.",
+   "source": "https://en.wikipedia.org/wiki/2008_Qatar_motorcycle_Grand_Prix"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "true_false",
+   "points": 400,
+   "question": "MotoGP champion Marc Márquez is known for racing with the number 99.",
+   "correct_answer": "False",
+   "explanation": "Márquez has raced with number 93 since his MotoGP debut in 2013; number 99 was used by Jorge Lorenzo.",
+   "source": "https://en.wikipedia.org/wiki/Marc_Marquez"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "true_false",
+   "points": 400,
+   "question": "The quad class was dropped from the Dakar Rally starting with the 2025 edition.",
+   "correct_answer": "True",
+   "explanation": "Organisers removed quads after entries fell to just 10 in 2024, so the 2025 Dakar had no quad class.",
+   "source": "https://www.rideapart.com/news/717895/dakar-atv-ban-quad/ ; https://www.thecheckeredflag.co.uk/2024/04/aso-pulls-plug-on-quads-for-2025-dakar-rally/"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "true_false",
+   "points": 500,
+   "question": "Giacomo Agostini won 10 Grand Prix motorcycle world championships.",
+   "correct_answer": "False",
+   "explanation": "Agostini won a record 15 world titles (eight in 500cc and seven in 350cc) and 122 Grand Prix races.",
+   "source": "https://en.wikipedia.org/wiki/Giacomo_Agostini"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "true_false",
+   "points": 500,
+   "question": "The 2026 Dakar Rally motorcycle class was won by a margin of just two seconds.",
+   "correct_answer": "True",
+   "explanation": "Argentina's Luciano Benavides won the 2026 bike class by two seconds after 13 stages.",
+   "source": "https://racer.com/2026/01/17/al-attiyah-takes-sixth-dakar-win-benavides-stuns-brabec"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "true_false",
+   "points": 500,
+   "question": "The Isle of Man TT motorcycle races were first held in 1957.",
+   "correct_answer": "False",
+   "explanation": "The first Isle of Man TT was held on 28 May 1907.",
+   "source": "https://en.wikipedia.org/wiki/Isle_of_Man_TT"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "text",
+   "points": 100,
+   "question": "What name is given to the stunt in which a motorcycle rider lifts the front wheel and rides on the back wheel only?",
+   "correct_answer": "Wheelie",
+   "acceptable_answers": [
+    "A wheelie",
+    "Wheelies"
+   ],
+   "explanation": "In a wheelie the front wheel comes off the ground while the bike keeps moving on its rear wheel.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "text",
+   "points": 100,
+   "question": "Racing motorcyclists wear protective one-piece suits made mainly of what material?",
+   "correct_answer": "Leather",
+   "acceptable_answers": [
+    "Leathers",
+    "Cowhide",
+    "Kangaroo leather"
+   ],
+   "explanation": "Racing suits, often called 'leathers', are made of thick cow or kangaroo leather because it resists wearing through on tarmac.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "text",
+   "points": 200,
+   "question": "On a motorcycle, what is the name of the twist grip on the right handlebar that controls the engine speed?",
+   "correct_answer": "Throttle",
+   "acceptable_answers": [
+    "Throttle grip",
+    "Accelerator"
+   ],
+   "explanation": "Twisting the throttle towards you feeds the engine more fuel and air, so the bike speeds up.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "text",
+   "points": 200,
+   "question": "What racing number did MotoGP legend Valentino Rossi make famous?",
+   "correct_answer": "46",
+   "acceptable_answers": [
+    "Forty-six",
+    "Number 46"
+   ],
+   "explanation": "Rossi wore number 46 throughout his MotoGP career, and MotoGP retired the number in his honour in 2022.",
+   "source": "https://www.motogp.com/en/videos/2022/05/27/historic-yellow-a-king-what-does-the-46-mean-to-riders/422193"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "text",
+   "points": 300,
+   "question": "What is the stunt called when a motorcycle rider brakes hard so the rear wheel lifts and the bike balances on its front wheel?",
+   "correct_answer": "Stoppie",
+   "acceptable_answers": [
+    "Endo",
+    "Nose wheelie",
+    "Stoppy"
+   ],
+   "explanation": "In a stoppie, hard front braking lifts the rear wheel so the bike balances on the front tyre.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "text",
+   "points": 300,
+   "question": "What name is given to the form of motorcycle racing held on man-made tracks built inside stadiums, with tight turns and big jumps?",
+   "correct_answer": "Supercross",
+   "acceptable_answers": [
+    "SX",
+    "Stadium motocross"
+   ],
+   "explanation": "Supercross brings off-road racing into stadiums, as in the AMA Supercross series in the USA.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "text",
+   "points": 400,
+   "question": "Which American motorcycle brand, which built its first bikes in Springfield, Massachusetts, in 1901, is a long-time rival of Harley-Davidson?",
+   "correct_answer": "Indian",
+   "acceptable_answers": [
+    "Indian Motorcycle",
+    "Indian Motocycle"
+   ],
+   "explanation": "Indian began making motorcycles in Springfield in 1901, two years before Harley-Davidson was founded.",
+   "source": "https://en.wikipedia.org/wiki/Indian_Motorcycle"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "text",
+   "points": 400,
+   "question": "Which motorcycle manufacturer's riders won 18 Dakar Rally bike titles in a row, a streak ended by Honda in 2020?",
+   "correct_answer": "KTM",
+   "explanation": "KTM riders won every Dakar bike class from 2001 to 2019 (the 2008 race was cancelled), until Honda won in 2020.",
+   "source": "https://www.motorsport.com/dakar/news/honda-brabec-title-ktm-streak/4654138/"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "text",
+   "points": 500,
+   "question": "Which American rider won the Dakar Rally motorcycle class in 2020, the first American to do so?",
+   "correct_answer": "Ricky Brabec",
+   "acceptable_answers": [
+    "Brabec"
+   ],
+   "explanation": "Ricky Brabec, riding for Honda, became the first American to win the Dakar's motorcycle class in 2020.",
+   "source": "https://global.honda/newsroom/news/2020/c200117beng.html"
+  },
+  {
+   "category_id": "quads_and_bikes",
+   "type": "text",
+   "points": 500,
+   "question": "In motocross, what is the term for being the first rider into the first corner after the start?",
+   "correct_answer": "Holeshot",
+   "acceptable_answers": [
+    "The holeshot",
+    "Hole shot"
+   ],
+   "explanation": "Grabbing the holeshot lets a rider lead the pack into the first turn, and series often give a prize for it.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "true_false",
+   "points": 100,
+   "question": "In the Batman films, Batman's loyal butler is named Jarvis.",
+   "correct_answer": "False",
+   "explanation": "Batman's loyal butler in the films is Alfred Pennyworth.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "true_false",
+   "points": 100,
+   "question": "In the films, Superman's home planet is Krypton.",
+   "correct_answer": "True",
+   "explanation": "Superman was born on Krypton and sent to Earth as a baby before the planet was destroyed.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "true_false",
+   "points": 100,
+   "question": "In the Batman films, Batman protects the city of Metropolis.",
+   "correct_answer": "False",
+   "explanation": "Batman protects Gotham City; Metropolis is Superman's home city.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "true_false",
+   "points": 200,
+   "question": "Henry Cavill plays Superman in James Gunn's film 'Superman' (2025).",
+   "correct_answer": "False",
+   "explanation": "David Corenswet plays Superman in the 2025 film; Henry Cavill had played the role in DC films from 2013.",
+   "source": "https://fortune.com/2025/07/14/warner-brothers-superman-box-office-217-million-global-opening-weekend/"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "true_false",
+   "points": 300,
+   "question": "Harrison Ford plays Thaddeus Ross in 'Captain America: Brave New World' (2025).",
+   "correct_answer": "True",
+   "explanation": "Ford took over the role from the late William Hurt, and his President Ross turns into the Red Hulk.",
+   "source": "https://abc7.com/post/harrison-ford-joins-mcu-playing-dual-roles-captain-america-brave-new-world/15877430/"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "true_false",
+   "points": 300,
+   "question": "In 'Black Panther' (2018), the villain Erik Killmonger is played by Daniel Kaluuya.",
+   "correct_answer": "False",
+   "explanation": "Killmonger is played by Michael B. Jordan; Daniel Kaluuya plays T'Challa's friend W'Kabi.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "true_false",
+   "points": 400,
+   "question": "In the 2008 film 'Iron Man', the hero is held captive by terrorists in Iraq.",
+   "correct_answer": "False",
+   "explanation": "Tony Stark is captured in Afghanistan, where he builds his first armoured suit in a cave.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "true_false",
+   "points": 500,
+   "question": "'Logan' (2017) was the first live-action superhero film nominated for the Academy Award for Best Adapted Screenplay.",
+   "correct_answer": "True",
+   "explanation": "Its nomination at the 2018 Oscars was the first screenwriting nod for a live-action superhero film.",
+   "source": "https://www.npr.org/2018/01/25/580219918/a-superhero-movie-got-a-screenplay-nomination-glitch-or-game-changer"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "true_false",
+   "points": 500,
+   "question": "'Joker' (2019) won the Golden Lion, the top prize at the Venice Film Festival.",
+   "correct_answer": "True",
+   "explanation": "Todd Phillips' 'Joker' won the Golden Lion at the 76th Venice Film Festival in September 2019.",
+   "source": "https://www.euronews.com/2019/09/07/joker-wins-golden-lion-at-venice-film-festival"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "multiple_choice",
+   "points": 200,
+   "question": "Which actor plays Batman in Matt Reeves' 2022 film 'The Batman'?",
+   "correct_answer": "Robert Pattinson",
+   "options": [
+    "Robert Pattinson",
+    "Ben Affleck",
+    "Christian Bale",
+    "Michael Keaton"
+   ],
+   "explanation": "Robert Pattinson plays a younger, detective-style Batman in 'The Batman' (2022).",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "Which actor plays Reed Richards, Mister Fantastic, in 'The Fantastic Four: First Steps' (2025)?",
+   "correct_answer": "Pedro Pascal",
+   "options": [
+    "Pedro Pascal",
+    "Joseph Quinn",
+    "John Krasinski",
+    "Oscar Isaac"
+   ],
+   "explanation": "Pedro Pascal leads the 2025 film as Reed Richards, alongside Vanessa Kirby as Sue Storm.",
+   "source": "https://www.rottentomatoes.com/m/the_fantastic_four_first_steps/cast-and-crew"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "In 'The Dark Knight' (2008), which actor plays Harvey Dent, who becomes Two-Face?",
+   "correct_answer": "Aaron Eckhart",
+   "options": [
+    "Aaron Eckhart",
+    "Tommy Lee Jones",
+    "Cillian Murphy",
+    "Gary Oldman"
+   ],
+   "explanation": "Aaron Eckhart plays Harvey Dent; Tommy Lee Jones had played Two-Face in 'Batman Forever' (1995).",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "Who directed 'Iron Man' (2008), the first film of the Marvel Cinematic Universe?",
+   "correct_answer": "Jon Favreau",
+   "options": [
+    "Jon Favreau",
+    "Joss Whedon",
+    "Shane Black",
+    "Kenneth Branagh"
+   ],
+   "explanation": "Jon Favreau directed 'Iron Man' and also plays Tony Stark's driver and bodyguard, Happy Hogan.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "Who directed the first 'Superman' film starring Christopher Reeve?",
+   "correct_answer": "Richard Donner",
+   "options": [
+    "Richard Donner",
+    "Richard Lester",
+    "Tim Burton",
+    "Bryan Singer"
+   ],
+   "explanation": "Richard Donner directed Reeve's first Superman film; Richard Lester took over for 'Superman II'.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "Who directed 'Logan' (2017), starring Hugh Jackman?",
+   "correct_answer": "James Mangold",
+   "options": [
+    "James Mangold",
+    "Bryan Singer",
+    "Gavin Hood",
+    "Matthew Vaughn"
+   ],
+   "explanation": "James Mangold directed 'Logan' and its 2013 predecessor; Gavin Hood and Bryan Singer directed earlier X-Men films.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "text",
+   "points": 300,
+   "question": "Which actor played Magneto in the first 'X-Men' film (2000)?",
+   "correct_answer": "Ian McKellen",
+   "acceptable_answers": [
+    "Sir Ian McKellen",
+    "McKellen"
+   ],
+   "explanation": "Ian McKellen played the older Magneto, while Michael Fassbender played the younger version from 'X-Men: First Class' (2011).",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "text",
+   "points": 300,
+   "question": "Which actress plays the assassin Yelena Belova in 'Thunderbolts*' (2025)?",
+   "correct_answer": "Florence Pugh",
+   "acceptable_answers": [
+    "Pugh"
+   ],
+   "explanation": "Florence Pugh leads 'Thunderbolts*', which ends with the team being renamed the New Avengers.",
+   "source": "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-ending-explained-mcu"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "text",
+   "points": 400,
+   "question": "In the Avengers films, on which planet must a person sacrifice someone they love to obtain the Soul Stone?",
+   "correct_answer": "Vormir",
+   "explanation": "Thanos sacrifices Gamora on Vormir in 'Infinity War', and Black Widow gives her life there in 'Endgame'.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "text",
+   "points": 400,
+   "question": "Which actor played the Hulk in 'The Incredible Hulk' (2008), before Mark Ruffalo took over the role?",
+   "correct_answer": "Edward Norton",
+   "acceptable_answers": [
+    "Norton"
+   ],
+   "explanation": "Edward Norton starred in the 2008 film; Mark Ruffalo played the Hulk from 'The Avengers' onwards.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "superhero_movies",
+   "type": "text",
+   "points": 500,
+   "question": "In 'Guardians of the Galaxy' (2014), which Infinity Stone is hidden inside the Orb that Star-Lord steals?",
+   "correct_answer": "Power Stone",
+   "acceptable_answers": [
+    "The Power Stone",
+    "Power"
+   ],
+   "explanation": "The purple Power Stone is kept inside the Orb, which the villain Ronan wants to use to destroy the planet Xandar.",
+   "source": "common knowledge"
+  }
+ ]
+}

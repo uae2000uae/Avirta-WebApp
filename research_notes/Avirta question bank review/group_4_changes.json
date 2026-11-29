@@ -1,0 +1,2595 @@
+{
+ "reviewed_ids": [
+  "Q0000297",
+  "Q0000298",
+  "Q0000299",
+  "Q0000300",
+  "Q0000301",
+  "Q0000302",
+  "Q0000303",
+  "Q0000304",
+  "Q0000305",
+  "Q0000306",
+  "Q0000307",
+  "Q0000308",
+  "Q0000309",
+  "Q0000310",
+  "Q0000311",
+  "Q0000314",
+  "Q0000315",
+  "Q0001661",
+  "Q0001662",
+  "Q0001663",
+  "Q0001664",
+  "Q0001665",
+  "Q0001666",
+  "Q0001667",
+  "Q0001669",
+  "Q0001670",
+  "Q0001671",
+  "Q0001672",
+  "Q0001673",
+  "Q0001674",
+  "Q0001675",
+  "Q0001676",
+  "Q0001677",
+  "Q0001678",
+  "Q0001679",
+  "Q0001680",
+  "Q0001681",
+  "Q0001682",
+  "Q0001683",
+  "Q0001684",
+  "Q0001685",
+  "Q0001686",
+  "Q0001687",
+  "Q0001688",
+  "Q0001689",
+  "Q0001690",
+  "Q0001691",
+  "Q0001692",
+  "Q0001693",
+  "Q0001694",
+  "Q0001695",
+  "Q0001696",
+  "Q0001697",
+  "Q0001698",
+  "Q0001700",
+  "Q0001701",
+  "Q0001702",
+  "Q0001703",
+  "Q0001704",
+  "Q0001705",
+  "Q0001706",
+  "Q0001248",
+  "Q0001249",
+  "Q0001250",
+  "Q0001251",
+  "Q0001252",
+  "Q0001253",
+  "Q0001254",
+  "Q0001255",
+  "Q0001256",
+  "Q0001257",
+  "Q0001258",
+  "Q0001259",
+  "Q0001260",
+  "Q0001261",
+  "Q0001262",
+  "Q0001263",
+  "Q0001264",
+  "Q0001265",
+  "Q0001266",
+  "Q0001267",
+  "Q0001268",
+  "Q0001269",
+  "Q0001270",
+  "Q0001271",
+  "Q0001272",
+  "Q0001274",
+  "Q0001275",
+  "Q0001276",
+  "Q0001277",
+  "Q0001278",
+  "Q0001280",
+  "Q0001281",
+  "Q0001282",
+  "Q0001283",
+  "Q0001284",
+  "Q0001285",
+  "Q0001286",
+  "Q0001287",
+  "Q0001288",
+  "Q0001289",
+  "Q0001290",
+  "Q0001291",
+  "Q0001293",
+  "Q0001294",
+  "Q0001297",
+  "Q0001298",
+  "Q0001299",
+  "Q0001301",
+  "Q0001302",
+  "Q0001303",
+  "Q0001304",
+  "Q0001305",
+  "Q0001306",
+  "Q0000533",
+  "Q0002226",
+  "Q0002227",
+  "Q0002228",
+  "Q0002229",
+  "Q0002230",
+  "Q0002231",
+  "Q0002232",
+  "Q0002233",
+  "Q0002234",
+  "Q0000355",
+  "Q0000356",
+  "Q0000358",
+  "Q0000359",
+  "Q0000360",
+  "Q0000361",
+  "Q0000362",
+  "Q0000363",
+  "Q0000364",
+  "Q0000365",
+  "Q0000366",
+  "Q0000367",
+  "Q0000368",
+  "Q0000369",
+  "Q0000370",
+  "Q0000371",
+  "Q0001801",
+  "Q0001802",
+  "Q0001804",
+  "Q0001805",
+  "Q0001806",
+  "Q0001807",
+  "Q0001808",
+  "Q0001809",
+  "Q0001810",
+  "Q0001811",
+  "Q0001814",
+  "Q0001816",
+  "Q0001817",
+  "Q0001820",
+  "Q0001821",
+  "Q0001824",
+  "Q0001825",
+  "Q0001826",
+  "Q0001827",
+  "Q0001828",
+  "Q0001829",
+  "Q0001832",
+  "Q0001834",
+  "Q0001835",
+  "Q0001836",
+  "Q0001839",
+  "Q0001840",
+  "Q0001841",
+  "Q0001842",
+  "Q0001844",
+  "Q0000187",
+  "Q0000188",
+  "Q0000189",
+  "Q0000190",
+  "Q0000191",
+  "Q0000192",
+  "Q0000193",
+  "Q0000194",
+  "Q0000195",
+  "Q0000629",
+  "Q0000630",
+  "Q0000631",
+  "Q0000632",
+  "Q0000633",
+  "Q0000634",
+  "Q0000636",
+  "Q0000637",
+  "Q0000638",
+  "Q0000639",
+  "Q0000640",
+  "Q0000641",
+  "Q0000643",
+  "Q0000644",
+  "Q0000645",
+  "Q0000646",
+  "Q0000647",
+  "Q0000648",
+  "Q0000649",
+  "Q0000650",
+  "Q0000651",
+  "Q0000652",
+  "Q0000654",
+  "Q0000655",
+  "Q0000657",
+  "Q0000658",
+  "Q0000659",
+  "Q0000660",
+  "Q0000661",
+  "Q0000662",
+  "Q0000663",
+  "Q0000668",
+  "Q0000669",
+  "Q0000670",
+  "Q0000672",
+  "Q0000674",
+  "Q0000676",
+  "Q0000677",
+  "Q0000678",
+  "Q0002290",
+  "Q0002291",
+  "Q0002292",
+  "Q0002293",
+  "Q0002294",
+  "Q0002295",
+  "Q0002296",
+  "Q0002297",
+  "Q0002298",
+  "Q0002299",
+  "Q0002300",
+  "Q0002301",
+  "Q0002302",
+  "Q0002303",
+  "Q0002304",
+  "Q0002305",
+  "Q0002529",
+  "Q0002530",
+  "Q0002531",
+  "Q0002532",
+  "Q0002533",
+  "Q0002534",
+  "Q0002535",
+  "Q0002536"
+ ],
+ "edit": [
+  {
+   "id": "Q0000297",
+   "fields": {
+    "question": "أي من الدول التالية ليست عضوًا في الاتحاد الأوروبي؟",
+    "explanation": "النرويج ليست عضوًا في الاتحاد الأوروبي؛ فقد رفض ناخبوها الانضمام في استفتاءين عامَي 1972 و1994، لكنها عضو في المنطقة الاقتصادية الأوروبية."
+   },
+   "kind": "wording",
+   "reason": "Reported: clearer wording and a more informative explanation; fact is correct.",
+   "source": "https://www.britannica.com/place/Norway"
+  },
+  {
+   "id": "Q0000298",
+   "fields": {
+    "explanation": "أعلنت هيئة المعلومات الجغرافية المكانية في اليابان عام 2023 أن عدد جزر البلاد 14125 جزيرة وفق إحصاء رقمي جديد، بعد أن كان الرقم المعتمد منذ عام 1987 هو 6852 جزيرة."
+   },
+   "kind": "fact",
+   "reason": "Explanation updated with the 2023 official recount (14,125 islands); statement stays true.",
+   "source": "https://www.nippon.com/en/japan-data/h01615"
+  },
+  {
+   "id": "Q0000299",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Many players would answer Toronto; needs a moment of recall.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000300",
+   "fields": {
+    "question": "وفق تقديرات الأمم المتحدة، أي دولة تجاوزت الصين عام 2023 لتصبح الأكثر سكانًا في العالم؟",
+    "options": [
+     "الهند",
+     "الولايات المتحدة",
+     "إندونيسيا",
+     "باكستان"
+    ],
+    "correct_answer": "الهند",
+    "explanation": "قدّرت الأمم المتحدة أن عدد سكان الهند تجاوز عدد سكان الصين في أبريل 2023، فأصبحت الهند الدولة الأكثر سكانًا في العالم بعد أن تصدّرت الصين القائمة لعقود."
+   },
+   "kind": "mixed",
+   "reason": "Reported: 'حتى عام 2020' was confusing; reframed on the dated 2023 change, which is the livelier fact.",
+   "source": "https://www.un.org/en/desa/india-overtake-china-world-most-populous-country-april-2023-united-nations-projects"
+  },
+  {
+   "id": "Q0000303",
+   "fields": {
+    "points": 100,
+    "explanation": "يُسمّي اليابانيون بلادهم «نيبون» أو «نيهون»، ومعناها «منشأ الشمس»، ومن هنا جاء لقب «بلاد الشمس المشرقة»."
+   },
+   "kind": "mixed",
+   "reason": "Very well-known nickname in the region; explanation now gives the real origin of the name.",
+   "source": "https://www.britannica.com/place/Japan"
+  },
+  {
+   "id": "Q0000305",
+   "fields": {
+    "question": "يقسم مضيق الدردنيل مدينة إسطنبول إلى شطر أوروبي وشطر آسيوي.",
+    "explanation": "المضيق الذي يشطر إسطنبول بين أوروبا وآسيا هو مضيق البوسفور، أما مضيق الدردنيل فيقع جنوب غرب المدينة ويصل بحر مرمرة ببحر إيجه."
+   },
+   "kind": "wording",
+   "reason": "'Istanbul lies in two countries' was a trick on the word countries/continents; now one clear detail (strait name) is changed.",
+   "source": "https://www.britannica.com/place/Bosporus"
+  },
+  {
+   "id": "Q0000308",
+   "fields": {
+    "question": "في أي دولة عاش الفلاسفة سقراط وأفلاطون وأرسطو، وهي الدولة التي تُوصف غالبًا بأنها مهد الحضارة الغربية؟",
+    "options": [
+     "إيطاليا",
+     "اليونان",
+     "مصر",
+     "تركيا"
+    ],
+    "points": 200,
+    "explanation": "عاش سقراط وأفلاطون وأرسطو في اليونان القديمة، وفي أثينا نشأت أول ديمقراطية معروفة، لذلك تُوصف اليونان بمهد الحضارة الغربية."
+   },
+   "kind": "mixed",
+   "reason": "'Cradle of western civilisation' alone is an opinion (Italy is defensible); anchored on a clear fact, weak option replaced.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000311",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Many players would guess Spanish; needs a moment.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000314",
+   "fields": {
+    "question": "وفق بيانات منظمة الأغذية والزراعة (فاو) لعام 2022، ما أكبر دولة منتجة للكاكاو في العالم؟",
+    "explanation": "تتصدر كوت ديفوار إنتاج الكاكاو عالميًا منذ عقود، وتنتج وحدها نحو 40% من كاكاو العالم، تليها غانا."
+   },
+   "kind": "wording",
+   "reason": "Ranking dated to avoid a time-sensitive superlative.",
+   "source": "https://www.fao.org/faostat/en/#data/QCL"
+  },
+  {
+   "id": "Q0001661",
+   "fields": {
+    "question": "أي دولة عربية تشترك في حدود برية مع إسبانيا؟",
+    "points": 300,
+    "explanation": "للمغرب حدود برية مع إسبانيا عند مدينتي سبتة ومليلية الخاضعتين للسيادة الإسبانية على الساحل المغربي."
+   },
+   "kind": "mixed",
+   "reason": "'The only Arab country bordering a European country' is shaky (Syria and Iraq border Turkey); asked about Spain directly.",
+   "source": "https://en.wikipedia.org/wiki/Ceuta"
+  },
+  {
+   "id": "Q0001662",
+   "fields": {
+    "question": "يقع الجزء الأكبر من غابة الأمازون المطيرة داخل أراضي البرازيل.",
+    "explanation": "تمتد غابة الأمازون، أكبر غابة مطيرة استوائية في العالم، على تسع دول وأقاليم، ويقع نحو 60% منها داخل البرازيل."
+   },
+   "kind": "wording",
+   "reason": "'Brazil contains the largest rainforest' was loose (it spans nine countries); precise wording.",
+   "source": "https://en.wikipedia.org/wiki/Amazon_rainforest"
+  },
+  {
+   "id": "Q0001663",
+   "fields": {
+    "question": "من هو أول رئيس للولايات المتحدة يزور جمهورية الصين الشعبية أثناء ولايته، وكان ذلك عام 1972؟",
+    "explanation": "زار ريتشارد نيكسون الصين في فبراير 1972 والتقى الزعيم ماو تسي تونغ، في زيارة فتحت الطريق لتطبيع العلاقات بين البلدين."
+   },
+   "kind": "wording",
+   "reason": "'زار الصين لأول مرة' was unclear; clarified as first sitting US president to visit the PRC.",
+   "source": "https://www.britannica.com/biography/Richard-Nixon"
+  },
+  {
+   "id": "Q0001664",
+   "fields": {
+    "question": "أيّ الأقاليم الفرنسية التالية يقع في أمريكا الجنوبية؟",
+    "options": [
+     "غويانا الفرنسية",
+     "بولينيزيا الفرنسية",
+     "كاليدونيا الجديدة",
+     "ريونيون"
+    ],
+    "points": 300,
+    "explanation": "غويانا الفرنسية إقليم فرنسي على الساحل الشمالي لأمريكا الجنوبية، أما بولينيزيا الفرنسية وكاليدونيا الجديدة ففي المحيط الهادئ، وريونيون في المحيط الهندي."
+   },
+   "kind": "mixed",
+   "reason": "Only one option said 'French', a giveaway; options balanced and difficulty lowered from 500.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001666",
+   "fields": {
+    "question": "أي من الدول التالية اعترف مؤتمر فيينا عام 1815 بحيادها الدائم؟",
+    "explanation": "اعترفت القوى الأوروبية عام 1815 بحياد سويسرا الدائم، ولم تخض سويسرا منذ ذلك الحين أي حرب خارجية."
+   },
+   "kind": "mixed",
+   "reason": "'Never in any war since 1815' conflicts with the 1847 Swiss civil war; reworded to the recognised neutrality.",
+   "source": "https://en.wikipedia.org/wiki/Swiss_neutrality"
+  },
+  {
+   "id": "Q0001667",
+   "fields": {
+    "question": "من هو مؤسس دولة باكستان وأول حاكم عام لها، والملقب بـ«القائد الأعظم»؟",
+    "options": [
+     "محمد علي جناح",
+     "محمد إقبال",
+     "لياقت علي خان",
+     "ذو الفقار علي بوتو"
+    ],
+    "points": 300,
+    "explanation": "قاد محمد علي جناح حركة إنشاء باكستان حتى استقلالها عام 1947، وأصبح أول حاكم عام لها، ويُلقّب بـ«القائد الأعظم». أما لياقت علي خان فكان أول رئيس وزراء."
+   },
+   "kind": "mixed",
+   "reason": "Distractors were invented or non-Pakistani (Indira Gandhi); replaced with real Pakistani leaders; 500 was far too high for the Gulf.",
+   "source": "https://www.britannica.com/biography/Mohammed-Ali-Jinnah"
+  },
+  {
+   "id": "Q0001670",
+   "fields": {
+    "question": "ما الدولة التي تتصدر إنتاج الزيتون في العالم منذ عقود؟",
+    "options": [
+     "إيطاليا",
+     "اليونان",
+     "تركيا",
+     "إسبانيا"
+    ],
+    "explanation": "إسبانيا أكبر منتج للزيتون وزيت الزيتون في العالم، ويأتي معظم إنتاجها من إقليم الأندلس في جنوب البلاد."
+   },
+   "kind": "mixed",
+   "reason": "Reported: weak option (Jordan) replaced by a real competitor; dated as a long-standing ranking.",
+   "source": "https://www.fao.org/faostat/en/#data/QCL"
+  },
+  {
+   "id": "Q0001673",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "India's 1947 independence is well-known; medium, not hard.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001674",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Many players would pick Cyprus or Crete; medium rather than easy.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001677",
+   "fields": {
+    "question": "أي من الحيوانات التالية يُعدّ رمزًا وطنيًا لأستراليا؟",
+    "explanation": "الكنغر لا يعيش في البرية إلا في أستراليا، ويظهر مع طائر الإيمو على شعار النبالة الأسترالي، لا على العلم."
+   },
+   "kind": "fact",
+   "reason": "Explanation wrongly said the kangaroo is on the Australian flag; it is on the coat of arms.",
+   "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Australia"
+  },
+  {
+   "id": "Q0001679",
+   "fields": {
+    "question": "ما الحيوان الوطني لجمهورية الهند؟",
+    "options": [
+     "الفيل",
+     "النمر البنغالي",
+     "الأسد",
+     "وحيد القرن"
+    ],
+    "correct_answer": "النمر البنغالي",
+    "points": 300,
+    "explanation": "النمر البنغالي هو الحيوان الوطني للهند ويرمز إلى القوة، أما الطاووس فهو طائرها الوطني."
+   },
+   "kind": "mixed",
+   "reason": "Precise answer (Bengal tiger); medium difficulty since elephant is a tempting guess.",
+   "source": "https://en.wikipedia.org/wiki/National_symbols_of_India"
+  },
+  {
+   "id": "Q0001684",
+   "fields": {
+    "question": "تقع شلالات إغوازو على الحدود بين الأرجنتين والبرازيل.",
+    "explanation": "تقع شلالات إغوازو على نهر إغوازو عند الحدود بين الأرجنتين والبرازيل، ويقع معظمها في الجانب الأرجنتيني."
+   },
+   "kind": "wording",
+   "reason": "Removed vague 'one of the greatest waterfalls'; one clear fact.",
+   "source": "https://en.wikipedia.org/wiki/Iguazu_Falls"
+  },
+  {
+   "id": "Q0001686",
+   "fields": {
+    "question": "أي من الدول التالية تضم أكبر عدد من البراكين النشطة؟",
+    "explanation": "تضم إندونيسيا أكثر من 120 بركانًا نشطًا لوقوعها على «حزام النار» في المحيط الهادئ، وهو أكبر عدد بين الدول المذكورة."
+   },
+   "kind": "wording",
+   "reason": "Restricted to the listed options (some counts put the US first overall).",
+   "source": "https://www.britannica.com/place/Indonesia"
+  },
+  {
+   "id": "Q0001691",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Rome/Italy is instant knowledge.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001693",
+   "fields": {
+    "question": "تربط قناة بنما بين المحيط الأطلسي والمحيط الهادئ.",
+    "points": 200,
+    "explanation": "تعبر قناة بنما برزخ بنما في أمريكا الوسطى، فتصل البحر الكاريبي التابع للمحيط الأطلسي بالمحيط الهادئ، وقد افتُتحت عام 1914."
+   },
+   "kind": "mixed",
+   "reason": "Original was a compound statement (Pacific AND Caribbean); now one fact.",
+   "source": "https://www.britannica.com/topic/Panama-Canal"
+  },
+  {
+   "id": "Q0001694",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Helmut Kohl is known to well-read players; hard, not expert.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001695",
+   "fields": {
+    "question": "في أي دولة يقع أعلى شلال في العالم؟",
+    "points": 400,
+    "explanation": "يقع شلال أنجل، أعلى شلال متواصل في العالم بارتفاع 979 مترًا، في فنزويلا."
+   },
+   "kind": "mixed",
+   "reason": "Clearer wording ('أكبر شلال من حيث ارتفاعه'); one level easier.",
+   "source": "https://en.wikipedia.org/wiki/Angel_Falls"
+  },
+  {
+   "id": "Q0001697",
+   "fields": {
+    "question": "وفق تقديرات مركز بيو للأبحاث لعام 2020، ما الدولة التي تضم أكبر عدد من المسلمين في العالم؟",
+    "explanation": "قدّر مركز بيو عدد المسلمين في إندونيسيا عام 2020 بنحو 239 مليونًا، تليها باكستان بنحو 227 مليونًا ثم الهند بنحو 213 مليونًا."
+   },
+   "kind": "mixed",
+   "reason": "Indonesia and Pakistan are close and Pakistan is projected to overtake; dated to Pew 2020.",
+   "source": "https://www.pewresearch.org/religion/2025/06/09/muslim-population-change/"
+  },
+  {
+   "id": "Q0001698",
+   "fields": {
+    "question": "موناكو هي ثاني أصغر دولة في العالم من حيث المساحة.",
+    "correct_answer": "True",
+    "points": 400,
+    "explanation": "تبلغ مساحة موناكو نحو 2 كيلومتر مربع، فهي ثاني أصغر دولة في العالم بعد الفاتيكان."
+   },
+   "kind": "mixed",
+   "reason": "'Denmark is Europe's smallest country' was absurd; replaced by a plausible, checkable fact.",
+   "source": "https://www.britannica.com/place/Monaco"
+  },
+  {
+   "id": "Q0001702",
+   "fields": {
+    "question": "في أي دولة وُلد المعماري أنطونيو غاودي؟",
+    "points": 300,
+    "explanation": "وُلد أنطونيو غاودي عام 1852 في إقليم كتالونيا في إسبانيا، وأشهر أعماله كنيسة العائلة المقدسة في برشلونة."
+   },
+   "kind": "mixed",
+   "reason": "Far too easy for 500; clearer wording.",
+   "source": "https://www.britannica.com/biography/Antoni-Gaudi"
+  },
+  {
+   "id": "Q0001705",
+   "fields": {
+    "question": "ما الدولة الآسيوية التي كانت تُعرف سابقًا باسم بورما؟",
+    "points": 300,
+    "acceptable_answers": [
+     "ماينمار"
+    ],
+    "explanation": "غيّرت الحكومة العسكرية اسم البلاد رسميًا من بورما إلى ميانمار عام 1989."
+   },
+   "kind": "mixed",
+   "reason": "Medium rather than hard; explanation gives the year.",
+   "source": "https://www.britannica.com/place/Myanmar"
+  },
+  {
+   "id": "Q0001706",
+   "fields": {
+    "question": "كندا هي ثاني أكبر دولة في العالم من حيث المساحة.",
+    "correct_answer": "True",
+    "points": 200,
+    "explanation": "تبلغ مساحة كندا نحو 10 ملايين كيلومتر مربع، فهي الثانية بعد روسيا."
+   },
+   "kind": "mixed",
+   "reason": "Duplicated Q0000301 (largest country = Russia); turned into a different fact.",
+   "source": "https://www.britannica.com/place/Canada"
+  },
+  {
+   "id": "Q0001250",
+   "fields": {
+    "question": "ما البحر الذي يحد لبنان من الغرب؟"
+   },
+   "kind": "wording",
+   "reason": "Simpler wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001252",
+   "fields": {
+    "points": 100,
+    "explanation": "مصر الدولة العربية الأكثر سكانًا، وقد تجاوز عدد سكانها 100 مليون نسمة عام 2020."
+   },
+   "kind": "mixed",
+   "reason": "With Morocco/Jordan/Qatar as options this is very easy; explanation dated.",
+   "source": "https://www.britannica.com/place/Egypt"
+  },
+  {
+   "id": "Q0001257",
+   "fields": {
+    "question": "ما عاصمة المملكة الأردنية الهاشمية؟",
+    "correct_answer": "عمّان",
+    "acceptable_answers": [
+     "عمان"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Spell عمّان with shadda so it is not read as Oman.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001259",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Needs the link Arabian Sea -> Indian Ocean.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001262",
+   "fields": {
+    "points": 200,
+    "explanation": "تبلغ مساحة الجزائر نحو 2.38 مليون كيلومتر مربع، وهي أكبر دولة عربية وأفريقية مساحةً منذ انفصال جنوب السودان عام 2011."
+   },
+   "kind": "mixed",
+   "reason": "Many would guess Saudi Arabia or Sudan; explanation clarifies why it is also Africa's largest.",
+   "source": "https://www.britannica.com/place/Algeria"
+  },
+  {
+   "id": "Q0001263",
+   "fields": {
+    "question": "أيّ الدول العربية التالية دولة جزرية؟"
+   },
+   "kind": "wording",
+   "reason": "Clearer wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001267",
+   "fields": {
+    "question": "ما أعلى قمة جبلية في المغرب؟",
+    "options": [
+     "جبل توبقال",
+     "جبل مكون",
+     "جبل العياشي",
+     "جبل بويبلان"
+    ],
+    "correct_answer": "جبل توبقال",
+    "explanation": "يبلغ ارتفاع جبل توبقال في الأطلس الكبير نحو 4167 مترًا، وهو أعلى قمة في المغرب وشمال أفريقيا."
+   },
+   "kind": "mixed",
+   "reason": "Options included a range (الأطلس) and a town (إفران); replaced with real Moroccan peaks.",
+   "source": "https://en.wikipedia.org/wiki/Toubkal"
+  },
+  {
+   "id": "Q0001268",
+   "fields": {
+    "question": "في أي دولة عربية تقع مدينة البتراء الأثرية المعروفة بالمدينة الوردية؟",
+    "points": 100
+   },
+   "kind": "mixed",
+   "reason": "Petra/Jordan is instant knowledge in the region.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001269",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Jabal Sabir is specific Yemeni geography; hard for most Gulf players.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001271",
+   "fields": {
+    "question": "في أي دولة عربية تقع واحة سيوة؟"
+   },
+   "kind": "wording",
+   "reason": "Clearer wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001274",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Options Alps/Himalayas/Pyrenees make it very easy.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001275",
+   "fields": {
+    "question": "ما اسم عاصمة موريتانيا؟"
+   },
+   "kind": "wording",
+   "reason": "Simpler wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001276",
+   "fields": {
+    "question": "ما الدولة العربية الوحيدة التي تمتد أراضيها على قارتي آسيا وأفريقيا؟",
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Sinai fact is widely known; clearer wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001277",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "UNESCO pearling site needs real knowledge; Qatar and UAE are tempting.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001278",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Specific origin of a product; medium.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001281",
+   "fields": {
+    "question": "أي من الدول التالية لا تشترك في حدود برية مع المملكة العربية السعودية؟",
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Reported: Saudi Arabia's neighbours are well known in the Gulf; 400 was too high; clearer wording.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001282",
+   "fields": {
+    "options": [
+     "العراق",
+     "لبنان",
+     "الأردن",
+     "فلسطين"
+    ],
+    "points": 100
+   },
+   "kind": "mixed",
+   "reason": "Syria (part of historic Mesopotamia) made a second defensible answer; replaced with Jordan.",
+   "source": "https://en.wikipedia.org/wiki/Mesopotamia"
+  },
+  {
+   "id": "Q0001283",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Well known in the region.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001285",
+   "fields": {
+    "question": "ما عاصمة سلطنة عُمان؟",
+    "points": 100
+   },
+   "kind": "mixed",
+   "reason": "Instant knowledge for a Gulf audience.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001286",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Salalah/Oman is instant knowledge in the Gulf.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001287",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Aqaba is well known.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001288",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Jeddah's nickname is widely known in the Gulf.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001290",
+   "fields": {
+    "options": [
+     "اليمن",
+     "عُمان",
+     "الصومال",
+     "السعودية"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "Removed the UAE option to avoid a politically loaded distractor; sovereignty is Yemen's.",
+   "source": "https://www.britannica.com/place/Socotra"
+  },
+  {
+   "id": "Q0001291",
+   "fields": {
+    "question": "في أي دولة عربية تقع منطقة جبال القلمون؟",
+    "options": [
+     "سوريا",
+     "الأردن",
+     "العراق",
+     "تونس"
+    ],
+    "points": 300,
+    "explanation": "تقع منطقة القلمون في غرب سوريا شمال دمشق، وتمتد جبالها على طول الحدود مع لبنان ضمن سلسلة جبال لبنان الشرقية."
+   },
+   "kind": "mixed",
+   "reason": "The range straddles the Lebanese border, so Lebanon was a defensible answer; explanation wrongly said 'centre of the country'.",
+   "source": "https://en.wikipedia.org/wiki/Qalamoun_Mountains"
+  },
+  {
+   "id": "Q0001293",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Casablanca is widely known.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001294",
+   "fields": {
+    "question": "في أي دولة عربية يقع الجزء الأكبر من صحراء الربع الخالي؟",
+    "points": 100,
+    "explanation": "يقع معظم صحراء الربع الخالي في جنوب شرق السعودية، وتمتد أجزاء منها إلى الإمارات وعُمان واليمن، وهي من أكبر الصحاري الرملية المتصلة في العالم."
+   },
+   "kind": "mixed",
+   "reason": "The desert spans four countries; asks for the largest part. Very easy for the Gulf.",
+   "source": "https://www.britannica.com/place/Rub-al-Khali"
+  },
+  {
+   "id": "Q0001298",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Reported: Al-Qarawiyyin as the oldest university is fairly well known among Arabs; fact verified (Guinness).",
+   "source": "https://www.guinnessworldrecords.com/world-records/oldest-university"
+  },
+  {
+   "id": "Q0001299",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Tamanrasset needs real knowledge.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001302",
+   "fields": {
+    "question": "ما الدولة العربية التي تضم مدينة شحات (قورينا) الأثرية؟",
+    "points": 400,
+    "explanation": "تقع شحات في الجبل الأخضر شرق ليبيا، وهي موقع مدينة قورينا التي أسسها الإغريق في القرن السابع قبل الميلاد ثم ازدهرت في العهد الروماني، وهي مدرجة على قائمة التراث العالمي لليونسكو."
+   },
+   "kind": "mixed",
+   "reason": "Reported: explanation called it Roman, but Cyrene was a Greek foundation; added the classical name; harder than 300.",
+   "source": "https://whc.unesco.org/en/list/190"
+  },
+  {
+   "id": "Q0001303",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "The clues make the Dead Sea easy for Arab players.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001306",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Specific recent infrastructure fact; hard.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002229",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Bab al-Mandab is well known in the Gulf.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002231",
+   "fields": {
+    "points": 500,
+    "acceptable_answers": [
+     "لبدة",
+     "لبتس ماغنا"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "Expert-level detail; added accepted spellings.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002234",
+   "fields": {
+    "acceptable_answers": [
+     "جبل تاهات"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Accept the form with جبل.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000359",
+   "fields": {
+    "question": "ما اسم المعاهدة التي وُقِّعت عام 1820 بين بريطانيا وشيوخ ساحل الخليج العربي، ومنهم شيوخ الإمارات الحالية؟",
+    "acceptable_answers": [
+     "معاهدة السلام العامة",
+     "المعاهدة العامة",
+     "معاهدة السلم العامة",
+     "المعاهدة العامة للسلم البحري"
+    ],
+    "explanation": "وُقّعت المعاهدة العامة للسلام في رأس الخيمة مطلع عام 1820 عقب الحملة البريطانية على الساحل، ومهّدت لمعاهدات لاحقة أطلقت على المنطقة اسم «الساحل المتصالح»."
+   },
+   "kind": "mixed",
+   "reason": "Clearer wording; the treaty has several Arabic names, so accepted variants added.",
+   "source": "https://www.britannica.com/place/United-Arab-Emirates/History"
+  },
+  {
+   "id": "Q0000360",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Burj Khalifa is instant knowledge in the UAE.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000361",
+   "fields": {
+    "question": "عُرفت المنطقة التي تشكّلت منها دولة الإمارات قبل الاتحاد باسم «الساحل المتصالح».",
+    "points": 200,
+    "explanation": "أُطلق اسم «الساحل المتصالح» على المنطقة بعد معاهدات الهدنة البحرية التي وقّعها شيوخها مع بريطانيا في القرن التاسع عشر."
+   },
+   "kind": "mixed",
+   "reason": "Clearer statement; basic UAE history, so easier.",
+   "source": "https://en.wikipedia.org/wiki/Trucial_States"
+  },
+  {
+   "id": "Q0000363",
+   "fields": {
+    "explanation": "اكتُشف النفط بكميات تجارية لأول مرة في أبوظبي في حقل أم الشيف البحري في 28 مارس 1958."
+   },
+   "kind": "fact",
+   "reason": "Explanation now names the field and exact date.",
+   "source": "https://www.thenationalnews.com/uae/2022/07/04/abu-dhabi-marks-60-years-since-first-oil-shipment-left-emirates-shores"
+  },
+  {
+   "id": "Q0000364",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Instant knowledge in the UAE.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000365",
+   "fields": {
+    "question": "من حاكم دبي الذي حكمها من عام 1958 حتى عام 1990، ويُلقَّب بـ«باني دبي الحديثة»؟",
+    "acceptable_answers": [
+     "راشد بن سعيد",
+     "الشيخ راشد بن سعيد"
+    ],
+    "explanation": "قاد الشيخ راشد بن سعيد آل مكتوم مشاريع كبرى غيّرت وجه دبي، منها ميناء راشد وميناء جبل علي ومركز دبي التجاري العالمي."
+   },
+   "kind": "mixed",
+   "reason": "'Founder of modern Dubai' alone is open to debate; anchored with his reign dates.",
+   "source": "https://en.wikipedia.org/wiki/Rashid_bin_Saeed_Al_Maktoum"
+  },
+  {
+   "id": "Q0000367",
+   "fields": {
+    "question": "ما اسم الجبل الذي يُعد أعلى جبل في دولة الإمارات العربية المتحدة؟",
+    "points": 200,
+    "acceptable_answers": [
+     "جيس"
+    ],
+    "explanation": "يقع جبل جيس في رأس الخيمة، ويبلغ ارتفاع أعلى نقطة منه داخل الإمارات نحو 1892 مترًا، أما قمته (نحو 1934 مترًا) فتقع في الجانب العُماني."
+   },
+   "kind": "mixed",
+   "reason": "Well known in the UAE; explanation notes the summit itself is in Oman.",
+   "source": "https://en.wikipedia.org/wiki/Jebel_Jais"
+  },
+  {
+   "id": "Q0000368",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Instant knowledge in the UAE.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000370",
+   "fields": {
+    "points": 400,
+    "acceptable_answers": [
+     "KhalifaSat"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "Fairly well known in the UAE; one level easier.",
+   "source": "https://www.mbrsc.ae"
+  },
+  {
+   "id": "Q0001808",
+   "fields": {
+    "question": "ما اسم المهرجان التراثي السنوي الذي يُقام في منطقة الوثبة بإمارة أبوظبي؟",
+    "options": [
+     "مهرجان الشيخ زايد",
+     "مهرجان الظفرة",
+     "مهرجان ليوا للرطب",
+     "مهرجان دبي للتسوق"
+    ],
+    "correct_answer": "مهرجان الشيخ زايد",
+    "points": 200,
+    "explanation": "يُقام مهرجان الشيخ زايد، المعروف سابقًا بمهرجان الشيخ زايد التراثي، سنويًا في منطقة الوثبة بأبوظبي، ويحتفي بالتراث الإماراتي وثقافات العالم."
+   },
+   "kind": "mixed",
+   "reason": "Current name is 'Sheikh Zayed Festival' and it is held at Al Wathba, not in Abu Dhabi city; options now all real festivals.",
+   "source": "https://www.mediaoffice.abudhabi/en/abu-dhabi-events/sheikh-zayed-festival-1/"
+  },
+  {
+   "id": "Q0001809",
+   "fields": {
+    "question": "تطل إمارة أم القيوين على ساحل خليج عُمان.",
+    "correct_answer": "False",
+    "explanation": "تقع أم القيوين على ساحل الخليج العربي بين عجمان ورأس الخيمة، ولا تطل على خليج عُمان."
+   },
+   "kind": "mixed",
+   "reason": "Original was a compound statement (Ajman AND Umm Al Quwain) with a grammar error; now one detail.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001810",
+   "fields": {
+    "acceptable_answers": [
+     "عجمان"
+    ]
+   },
+   "kind": "wording",
+   "reason": "Accept the bare name.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001811",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Louvre Abu Dhabi on Saadiyat is well known in the UAE.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001814",
+   "fields": {
+    "points": 100,
+    "acceptable_answers": [
+     "أبوظبي",
+     "أبو ظبي"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "Instant knowledge in the UAE.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001816",
+   "fields": {
+    "question": "تتبع مدينة خورفكان إمارة الفجيرة.",
+    "explanation": "خورفكان مدينة ساحلية على خليج عُمان تتبع إمارة الشارقة، مثل كلباء ودبا الحصن."
+   },
+   "kind": "mixed",
+   "reason": "'Sharjah is the ONLY emirate on the Gulf of Oman' was an only-trap; now one clear detail.",
+   "source": "https://en.wikipedia.org/wiki/Khor_Fakkan"
+  },
+  {
+   "id": "Q0001820",
+   "fields": {
+    "question": "في أي عام أصبح الدستور المؤقت لدولة الإمارات، الصادر عام 1971، دستورًا دائمًا للدولة؟",
+    "correct_answer": "1996",
+    "points": 500,
+    "explanation": "صدر دستور الإمارات عام 1971 بصفة مؤقتة، ثم أقرّه المجلس الأعلى للاتحاد دستورًا دائمًا عام 1996."
+   },
+   "kind": "mixed",
+   "reason": "Original ('the basic system known by its laws' -> the constitution) was vague and trivial; asks a real history fact.",
+   "source": "https://u.ae/en/about-the-uae/the-constitution-of-the-uae"
+  },
+  {
+   "id": "Q0001827",
+   "fields": {
+    "points": 100,
+    "acceptable_answers": [
+     "نخلة جميرة",
+     "النخلة",
+     "جزيرة النخلة"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "Reported: accept common spellings; very easy in the UAE.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001828",
+   "fields": {
+    "question": "ما اسم المتحف الوطني لدولة الإمارات الذي افتُتح في ديسمبر 2025 في المنطقة الثقافية بالسعديات في أبوظبي؟",
+    "points": 200,
+    "explanation": "افتُتح متحف زايد الوطني في 3 ديسمبر 2025 في المنطقة الثقافية في السعديات، ويروي تاريخ الإمارات وسيرة الشيخ زايد."
+   },
+   "kind": "mixed",
+   "reason": "Museum opened on 3 December 2025; dated, and far too easy for 500.",
+   "source": "https://www.mediaoffice.abudhabi/en/arts-culture/zayed-national-museum-opens-to-the-public-in-saadiyat-cultural-district/"
+  },
+  {
+   "id": "Q0001829",
+   "fields": {
+    "question": "أُدرجت مواقع العين الثقافية (حفيت وهيلي وبدع بنت سعود ومناطق الواحات) على قائمة التراث العالمي لليونسكو عام 2011.",
+    "points": 400,
+    "explanation": "أدرجت اليونسكو مواقع العين الثقافية عام 2011، فكانت أول موقع في دولة الإمارات على قائمة التراث العالمي."
+   },
+   "kind": "mixed",
+   "reason": "'One of the largest oases' was vague; replaced with a dated, checkable fact about Al Ain.",
+   "source": "https://whc.unesco.org/en/list/1343"
+  },
+  {
+   "id": "Q0001834",
+   "fields": {
+    "question": "في أي عام أُقيمت الدورة الأولى من مهرجان دبي للتسوق؟",
+    "options": [
+     "1990",
+     "1996",
+     "2000",
+     "2004"
+    ],
+    "correct_answer": "1996",
+    "points": 400,
+    "explanation": "انطلقت الدورة الأولى من مهرجان دبي للتسوق في فبراير 1996، واستقطبت أكثر من 1.6 مليون زائر."
+   },
+   "kind": "mixed",
+   "reason": "Original gave the answer away ('famous shopping festival in Dubai'); now asks the founding year.",
+   "source": "https://en.wikipedia.org/wiki/Dubai_Shopping_Festival"
+  },
+  {
+   "id": "Q0001835",
+   "fields": {
+    "points": 300,
+    "acceptable_answers": [
+     "جافزا",
+     "المنطقة الحرة لجبل علي",
+     "المنطقة الحرة بجبل علي"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "Jebel Ali is widely known in the UAE; accepted variants added.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001836",
+   "fields": {
+    "question": "أي إمارة تستضيف سنويًا منذ عام 2009 جولة من بطولة العالم لسباقات الفورمولا 1؟",
+    "points": 200
+   },
+   "kind": "mixed",
+   "reason": "Clearer, dated wording; well known in the UAE.",
+   "source": "https://www.yasmarinacircuit.com"
+  },
+  {
+   "id": "Q0001839",
+   "fields": {
+    "question": "ما اسم مركز التسوق الملاصق لبرج خليفة في وسط مدينة دبي، والذي افتُتح عام 2008؟",
+    "points": 100,
+    "acceptable_answers": [
+     "مول دبي"
+    ],
+    "explanation": "افتُتح دبي مول في نوفمبر 2008 عند قاعدة برج خليفة، ويُعد من أكبر مراكز التسوق في العالم."
+   },
+   "kind": "mixed",
+   "reason": "'One of the largest malls' could also fit Mall of the Emirates; anchored on Burj Khalifa. Very easy.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0001840",
+   "fields": {
+    "question": "في أي إمارة تقع محمية وادي الوريعة، أول محمية جبلية في دولة الإمارات؟",
+    "options": [
+     "الفجيرة",
+     "رأس الخيمة",
+     "الشارقة",
+     "أم القيوين"
+    ],
+    "points": 400,
+    "explanation": "أُعلن وادي الوريعة في الفجيرة محمية عام 2009 لتكون أول محمية جبلية في الدولة، وأصبح عام 2013 أول متنزه وطني في الإمارات."
+   },
+   "kind": "mixed",
+   "reason": "'Emirate known for many wadis and springs' was vague (RAK fits too); anchored on Wadi Wurayah.",
+   "source": "https://en.wikipedia.org/wiki/Wadi_Wurayah"
+  },
+  {
+   "id": "Q0001842",
+   "fields": {
+    "question": "في أي عام افتُتح جامع الشيخ زايد الكبير في أبوظبي للمصلين؟",
+    "options": [
+     "1996",
+     "2002",
+     "2007",
+     "2010"
+    ],
+    "correct_answer": "2007",
+    "points": 400,
+    "explanation": "بدأ بناء جامع الشيخ زايد الكبير عام 1996، وافتُتح للمصلين في عيد الأضحى عام 2007، ويرقد الشيخ زايد في ساحته."
+   },
+   "kind": "mixed",
+   "reason": "Original gave the answer away (Sheikh Zayed mosque in Abu Dhabi); now asks the opening year.",
+   "source": "https://www.szgmc.gov.ae/en/overview"
+  },
+  {
+   "id": "Q0000188",
+   "fields": {
+    "question": "فازت السورية رويدة عطية بلقب الموسم الأول من برنامج «سوبر ستار» عام 2003.",
+    "explanation": "فازت الأردنية ديانا كرزون بلقب الموسم الأول من «سوبر ستار» عام 2003، وحلّت السورية رويدة عطية في المركز الثاني.",
+    "points": 300
+   },
+   "kind": "mixed",
+   "reason": "The old false statement (Nancy Ajram won Super Star) was not a one-detail change of a true fact; now the winner's name is the single changed detail.",
+   "source": "https://en.wikipedia.org/wiki/Diana_Karazon"
+  },
+  {
+   "id": "Q0000189",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Faten Hamama's title is well known.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000191",
+   "fields": {
+    "question": "لحّن الموسيقار محمد عبد الوهاب أغنية «إنت عمري» لأم كلثوم.",
+    "points": 300,
+    "explanation": "غنّت أم كلثوم «إنت عمري» عام 1964 من كلمات أحمد شفيق كامل وألحان محمد عبد الوهاب، وكانت أول تعاون بينهما فسُمّي «لقاء السحاب»."
+   },
+   "kind": "mixed",
+   "reason": "'Umm Kulthum was the first to sing Enta Omri' was trivially true; now a real fact about the song.",
+   "source": "https://en.wikipedia.org/wiki/Enta_Omri"
+  },
+  {
+   "id": "Q0000193",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "'الزعيم' = Adel Imam is instant knowledge.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000194",
+   "fields": {
+    "question": "أيٌّ من الفنانات التاليات كانت عضوًا في فرقة «فور كاتس» اللبنانية؟"
+   },
+   "kind": "wording",
+   "reason": "Grammar (feminine).",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000195",
+   "fields": {
+    "question": "كاظم الساهر هو ملحن أغنية «زيديني عشقًا».",
+    "explanation": "«زيديني عشقًا» قصيدة للشاعر نزار قباني، لحّنها وغنّاها كاظم الساهر."
+   },
+   "kind": "wording",
+   "reason": "Removed the 'صحيح أم خطأ:' prefix; explanation names the poet.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000630",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Needs recall of the song; Elissa and Najwa are plausible.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000632",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "Mahfouz's Nobel is common knowledge for Arab adults.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000633",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Business founder names need real knowledge.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000641",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Bab al-Hara was hugely popular across the region.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000645",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Specific Oscar-night fact; medium.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000646",
+   "fields": {
+    "question": "من هو رجل الأعمال الإماراتي الذي أسس شركة «إعمار العقارية» عام 1997؟"
+   },
+   "kind": "wording",
+   "reason": "Dated for precision.",
+   "source": "https://en.wikipedia.org/wiki/Mohamed_Alabbar"
+  },
+  {
+   "id": "Q0000649",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Co-star of a specific film; medium.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000650",
+   "fields": {
+    "explanation": "«ساق البامبو» رواية للكاتب الكويتي سعود السنعوسي، وفازت بالجائزة العالمية للرواية العربية (البوكر العربية) عام 2013."
+   },
+   "kind": "wording",
+   "reason": "Explanation contained a stray 'not Lebanese'.",
+   "source": "https://www.arabicfiction.org"
+  },
+  {
+   "id": "Q0000652",
+   "fields": {
+    "options": [
+     "نزار قباني",
+     "بدر شاكر السياب",
+     "عبد الوهاب البياتي",
+     "محمود درويش"
+    ],
+    "explanation": "«لا تسألوني ما اسمه حبيبي» قصيدة لنزار قباني غنّتها فيروز، وكانت أول تعاون بينها وبين نزار."
+   },
+   "kind": "mixed",
+   "reason": "Distractor 'كاظم السعدي' looked invented; replaced with a real poet.",
+   "source": "https://www.enabbaladi.net/549065"
+  },
+  {
+   "id": "Q0000654",
+   "fields": {
+    "question": "من هو السباح التونسي الذي فاز بذهبية سباق 1500 متر حرة في أولمبياد بكين 2008؟",
+    "options": [
+     "أسامة الملولي",
+     "أحمد الحفناوي",
+     "محمد القمودي",
+     "وهبي الخزري"
+    ],
+    "points": 300,
+    "explanation": "فاز أسامة الملولي بذهبية 1500 متر حرة في بكين 2008، ثم بذهبية سباق 10 كيلومترات في المياه المفتوحة في لندن 2012. أما أحمد الحفناوي فسباح تونسي فاز بذهبية 400 متر حرة في طوكيو 2020."
+   },
+   "kind": "mixed",
+   "reason": "'The Tunisian swimmer with Olympic medals' now has two answers (Hafnaoui, 2021); invented distractors replaced with real Tunisian athletes.",
+   "source": "https://en.wikipedia.org/wiki/Ous_Mellouli"
+  },
+  {
+   "id": "Q0000658",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Taghmaoui is little known to Gulf players.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000659",
+   "fields": {
+    "options": [
+     "توكل كرمان",
+     "أروى عثمان",
+     "بشرى المقطري",
+     "رشا جرهوم"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "Distractors looked invented; replaced with real Yemeni women writers/activists.",
+   "source": "https://www.nobelprize.org/prizes/peace/2011/karman/facts/"
+  },
+  {
+   "id": "Q0000661",
+   "fields": {
+    "options": [
+     "أنس جابر",
+     "سليمة صفر",
+     "ميار شريف",
+     "فاطمة النبهاني"
+    ],
+    "points": 200,
+    "explanation": "أنس جابر لاعبة تنس تونسية، وصلت إلى نهائي ويمبلدون عام 2022 فكانت أول لاعبة عربية تبلغ نهائي إحدى البطولات الأربع الكبرى في الفردي، ثم بلغت نهائي ويمبلدون مرة أخرى عام 2023."
+   },
+   "kind": "mixed",
+   "reason": "Distractors included a man (Malek Jaziri) and invented names; replaced with real Arab women players. Ons Jabeur is well known.",
+   "source": "https://en.wikipedia.org/wiki/Ons_Jabeur"
+  },
+  {
+   "id": "Q0000662",
+   "fields": {
+    "points": 500
+   },
+   "kind": "difficulty",
+   "reason": "Expert-level historian.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000668",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Composer attribution among Rahbanis needs real knowledge.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000669",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Literary prize winner; hard for most players.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000672",
+   "fields": {
+    "question": "من هو المخرج الجزائري الفرنسي الذي رُشّح فيلمه «خارجون عن القانون» (2010) لجائزة الأوسكار لأفضل فيلم بلغة أجنبية؟",
+    "points": 400,
+    "explanation": "رُشّح فيلم رشيد بوشارب «خارجون عن القانون» للأوسكار في حفل عام 2011، وسبق أن رُشّح له فيلمه «بلديون» (أيام المجد)."
+   },
+   "kind": "mixed",
+   "reason": "'Nominated in 2010' was wrong (the ceremony was 2011) and he had other nominations; the film is now named.",
+   "source": "https://en.wikipedia.org/wiki/Rachid_Bouchareb"
+  },
+  {
+   "id": "Q0000674",
+   "fields": {
+    "points": 400,
+    "explanation": "أخرج هاني أبو أسعد فيلم «عمر» (2013) الذي رُشّح لجائزة الأوسكار لأفضل فيلم بلغة أجنبية، كما رُشّح لها من قبل فيلمه «الجنة الآن»."
+   },
+   "kind": "mixed",
+   "reason": "Hard for ordinary players; explanation made informative.",
+   "source": "https://www.oscars.org"
+  },
+  {
+   "id": "Q0002293",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Zaha Hadid is very well known in the Gulf.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002294",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "Nawal El Moutawakel is known to sports fans; hard, not expert.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002296",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "Needs a moment of recall.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002298",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "Sultan bin Salman is well known in the Gulf.",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0002301",
+   "fields": {
+    "question": "من هو الأديب المصري الكفيف الملقب بـ«عميد الأدب العربي»؟",
+    "points": 200,
+    "explanation": "طه حسين (1889-1973) أديب ومفكر مصري فقد بصره في طفولته، ولُقّب بـ«عميد الأدب العربي»."
+   },
+   "kind": "mixed",
+   "reason": "Dropped the 'Al-Ayyam' clue, which is already asked by Q0000518 in معلومات_عامة; the nickname alone is well known.",
+   "source": "common knowledge"
+  }
+ ],
+ "remove": [
+  {
+   "id": "Q0001682",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000297 (Norway is not an EU member); kept the multiple-choice version."
+  },
+  {
+   "id": "Q0001672",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000307 (Red Sea separates Arabia and Africa), and trivially easy as true/false."
+  },
+  {
+   "id": "Q0000315",
+   "reason_code": "duplicate",
+   "reason": "Same fact and answer as Q0002228 in دول_عربية (Strait of Gibraltar) and Q0000110 in جغرافيا."
+  },
+  {
+   "id": "Q0001685",
+   "reason_code": "duplicate",
+   "reason": "Near-identical wording to Q0000952 in أين_يقع (Mammoth Cave, longest cave system)."
+  },
+  {
+   "id": "Q0001669",
+   "reason_code": "too_easy",
+   "reason": "Amounts to 'Spanish is the official language of Spain'; the legal wording adds confusion, not difficulty."
+  },
+  {
+   "id": "Q0001671",
+   "reason_code": "too_obscure",
+   "reason": "Norway's highest peak (Galdhøpiggen) and its invented-looking distractors are beyond ordinary players even at 500."
+  },
+  {
+   "id": "Q0001248",
+   "reason_code": "too_easy",
+   "reason": "Capital of Egypt with options Cairo/Rabat/Damascus/Tunis: no Arab adult can get it wrong (also repeats Q0000392 in معلومات_عامة)."
+  },
+  {
+   "id": "Q0001249",
+   "reason_code": "too_easy",
+   "reason": "Saudi Arabia is in Asia, with Europe/Africa/South America as options: below the 100-point bar."
+  },
+  {
+   "id": "Q0001253",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001807 in تاريخ_الإمارات (UAE currency is the dirham); both are below the bar for a Gulf audience."
+  },
+  {
+   "id": "Q0001260",
+   "reason_code": "too_easy",
+   "reason": "Capital of Syria for an Arab audience: nobody can get it wrong."
+  },
+  {
+   "id": "Q0000533",
+   "reason_code": "too_easy",
+   "reason": "Capital of Lebanon for an Arab audience: nobody can get it wrong."
+  },
+  {
+   "id": "Q0001251",
+   "reason_code": "too_easy",
+   "reason": "'Tunisia is in North Africa' is trivially true for an Arab audience."
+  },
+  {
+   "id": "Q0001256",
+   "reason_code": "too_easy",
+   "reason": "'Yemen is in the Arabian Peninsula' is trivially true for an Arab audience."
+  },
+  {
+   "id": "Q0001270",
+   "reason_code": "bad_true_false",
+   "reason": "'Tunisia is famous for olive oil' is vague (famous); no clear true/false."
+  },
+  {
+   "id": "Q0001297",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001280 (capital of Comoros is Moroni); kept the multiple-choice version."
+  },
+  {
+   "id": "Q0002226",
+   "reason_code": "too_easy",
+   "reason": "The Kaaba is in Makkah: nobody in the audience can get it wrong."
+  },
+  {
+   "id": "Q0002232",
+   "reason_code": "too_easy",
+   "reason": "The Prophet's Mosque is in Madinah: nobody in the audience can get it wrong."
+  },
+  {
+   "id": "Q0000362",
+   "reason_code": "too_easy",
+   "reason": "The UAE lies on the Arabian Gulf, with Red/Dead/Mediterranean Sea as options: nobody in the audience can get it wrong."
+  },
+  {
+   "id": "Q0000366",
+   "reason_code": "too_easy",
+   "reason": "'The UAE is a federation of seven emirates' is below the bar for this audience; its explanation was also off-topic."
+  },
+  {
+   "id": "Q0000369",
+   "reason_code": "bad_true_false",
+   "reason": "Reported. 'All seven emirates border Oman' is an all-trap that hinges on exclaves, and the explanation (only Abu Dhabi and RAK) is wrong."
+  },
+  {
+   "id": "Q0000371",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0001836 (Abu Dhabi hosts Formula 1); kept Q0001836."
+  },
+  {
+   "id": "Q0001801",
+   "reason_code": "too_easy",
+   "reason": "Asks for Dubai's main airport; 'Dubai International' is given away by the question."
+  },
+  {
+   "id": "Q0001804",
+   "reason_code": "duplicate",
+   "reason": "Reported. Same fact as Q0000355 (UAE founded 2 December 1971); at 400 it was also badly over-rated."
+  },
+  {
+   "id": "Q0001805",
+   "reason_code": "ambiguous",
+   "reason": "Reported. 'Al Ain Zoo is in Abu Dhabi' is true for the emirate and false for the city; same fact as Q0001814."
+  },
+  {
+   "id": "Q0001806",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000367 (Jebel Jais is the UAE's / RAK's highest mountain); kept Q0000367."
+  },
+  {
+   "id": "Q0001807",
+   "reason_code": "too_easy",
+   "reason": "The UAE dirham is instant knowledge for a Gulf audience (and repeats Q0001253)."
+  },
+  {
+   "id": "Q0001817",
+   "reason_code": "other",
+   "reason": "Vague ('known for diverse cultural shows'), and the answer is the only Islamic-art option, so it is given away."
+  },
+  {
+   "id": "Q0001824",
+   "reason_code": "too_easy",
+   "reason": "'Traditional market famous for gold' -> 'Gold Souk': answer given away by the question."
+  },
+  {
+   "id": "Q0001826",
+   "reason_code": "wrong",
+   "reason": "Says the Abu Dhabi Film Festival 'is held'; it was discontinued in May 2015 after eight editions."
+  },
+  {
+   "id": "Q0001832",
+   "reason_code": "ambiguous",
+   "reason": "E11 is called Sheikh Zayed Road only in Dubai; the Abu Dhabi section has another name, so the answer is debatable."
+  },
+  {
+   "id": "Q0001841",
+   "reason_code": "bad_true_false",
+   "reason": "'The Palm is one of the leading artificial islands' is vague (leading); no clear true/false."
+  },
+  {
+   "id": "Q0000187",
+   "reason_code": "duplicate",
+   "reason": "Same fact as Q0000634 (Mohammed Abdu is 'فنان العرب'); kept Q0000634."
+  },
+  {
+   "id": "Q0000638",
+   "reason_code": "too_obscure",
+   "reason": "Moroccan painter Mohamed Melehi and the 'Casablanca School' are unknown to ordinary players even at 500."
+  },
+  {
+   "id": "Q0000643",
+   "reason_code": "ambiguous",
+   "reason": "'العاشرة مساءً' was first presented by Mona El-Shazly (2005-2013) and only later by Wael El-Ibrashi, so 'famous for presenting it' has two answers."
+  },
+  {
+   "id": "Q0000647",
+   "reason_code": "off_topic",
+   "reason": "Thon Maker is a South Sudanese-born Australian basketball player, not an Arab figure."
+  },
+  {
+   "id": "Q0000655",
+   "reason_code": "other",
+   "reason": "Khashoggi's killing is a politically sensitive topic, unsuitable for a party game in the Gulf; owner may restore it with a neutral explanation."
+  },
+  {
+   "id": "Q0000670",
+   "reason_code": "too_obscure",
+   "reason": "Pulitzer-winning photojournalist Muhammed Muheisen is unknown to ordinary players."
+  },
+  {
+   "id": "Q0000678",
+   "reason_code": "too_obscure",
+   "reason": "The UGTT secretary-general in 2015 (Houcine Abassi) is expert-level political detail."
+  },
+  {
+   "id": "Q0000307",
+   "reason_code": "duplicate",
+   "reason": "Cross-group reconciliation: same fact as جغرافيا Q0000555 (the Red Sea separates Arabia from Africa)."
+  }
+ ],
+ "add": [
+  {
+   "category_id": "دول_العالم",
+   "type": "true_false",
+   "points": 200,
+   "question": "تقع جزيرة بالي السياحية في ماليزيا.",
+   "correct_answer": "False",
+   "explanation": "جزيرة بالي جزء من إندونيسيا، وتقع شرق جزيرة جاوة.",
+   "source": "https://en.wikipedia.org/wiki/Bali"
+  },
+  {
+   "category_id": "دول_العالم",
+   "type": "true_false",
+   "points": 400,
+   "question": "عاصمة نيجيريا هي مدينة لاغوس.",
+   "correct_answer": "False",
+   "explanation": "نقلت نيجيريا عاصمتها رسميًا من لاغوس إلى أبوجا عام 1991، وبقيت لاغوس أكبر مدنها.",
+   "source": "https://en.wikipedia.org/wiki/Abuja"
+  },
+  {
+   "category_id": "دول_العالم",
+   "type": "true_false",
+   "points": 400,
+   "question": "تتبع جزر غالاباغوس دولة الإكوادور.",
+   "correct_answer": "True",
+   "explanation": "تقع جزر غالاباغوس في المحيط الهادئ على بعد نحو 1000 كيلومتر من ساحل الإكوادور، وهي إحدى مقاطعاتها.",
+   "source": "https://www.britannica.com/place/Galapagos-Islands"
+  },
+  {
+   "category_id": "دول_العالم",
+   "type": "true_false",
+   "points": 400,
+   "question": "خرجت المملكة المتحدة رسميًا من الاتحاد الأوروبي عام 2016.",
+   "correct_answer": "False",
+   "explanation": "صوّت البريطانيون على الخروج في استفتاء يونيو 2016، لكن الخروج الرسمي تم في 31 يناير 2020.",
+   "source": "https://en.wikipedia.org/wiki/Brexit"
+  },
+  {
+   "category_id": "دول_العالم",
+   "type": "true_false",
+   "points": 500,
+   "question": "دولة ليسوتو محاطة بالكامل بأراضي جنوب أفريقيا.",
+   "correct_answer": "True",
+   "explanation": "ليسوتو مملكة جبلية تحيط بها جنوب أفريقيا من جميع الجهات، وهي مع الفاتيكان وسان مارينو الدول الوحيدة التي تحيط بها دولة واحدة إحاطة كاملة.",
+   "source": "https://www.britannica.com/place/Lesotho"
+  },
+  {
+   "category_id": "دول_العالم",
+   "type": "true_false",
+   "points": 500,
+   "question": "عاصمة كازاخستان هي مدينة ألماتي.",
+   "correct_answer": "False",
+   "explanation": "نقلت كازاخستان عاصمتها من ألماتي إلى أستانا عام 1997، وما زالت ألماتي أكبر مدن البلاد.",
+   "source": "https://www.britannica.com/place/Astana"
+  },
+  {
+   "category_id": "دول_العالم",
+   "type": "true_false",
+   "points": 500,
+   "question": "يمر نهر الدانوب بمدينة براغ عاصمة التشيك.",
+   "correct_answer": "False",
+   "explanation": "النهر الذي يمر ببراغ هو نهر فلتافا، أما الدانوب فيمر بعواصم أخرى منها فيينا وبراتيسلافا وبودابست وبلغراد.",
+   "source": "https://www.britannica.com/place/Danube-River"
+  },
+  {
+   "category_id": "دول_العالم",
+   "type": "text",
+   "points": 200,
+   "question": "ما عاصمة تركيا؟",
+   "correct_answer": "أنقرة",
+   "acceptable_answers": [
+    "انقره"
+   ],
+   "explanation": "أصبحت أنقرة عاصمة الجمهورية التركية عام 1923، أما إسطنبول فهي أكبر مدن البلاد.",
+   "source": "https://www.britannica.com/place/Ankara"
+  },
+  {
+   "category_id": "دول_العالم",
+   "type": "text",
+   "points": 400,
+   "question": "ما الاسم الذي كانت تُعرف به دولة سريلانكا حتى عام 1972؟",
+   "correct_answer": "سيلان",
+   "acceptable_answers": [
+    "سيلون"
+   ],
+   "explanation": "غيّرت سيلان اسمها إلى سريلانكا عام 1972 عندما أعلنت نفسها جمهورية.",
+   "source": "https://www.britannica.com/place/Sri-Lanka"
+  },
+  {
+   "category_id": "دول_العالم",
+   "type": "text",
+   "points": 400,
+   "question": "ما الاسم الذي عُرفت به تايلاند لقرون قبل أن تتخذ اسمها الحالي في القرن العشرين؟",
+   "correct_answer": "سيام",
+   "acceptable_answers": [
+    "مملكة سيام"
+   ],
+   "explanation": "عُرفت تايلاند باسم «سيام»، واعتمدت اسم «تايلاند» أول مرة عام 1939 ثم نهائيًا عام 1949.",
+   "source": "https://www.britannica.com/place/Thailand"
+  },
+  {
+   "category_id": "دول_العالم",
+   "type": "text",
+   "points": 500,
+   "question": "ما الاسم الذي كانت تحمله دولة غانا قبل استقلالها عن بريطانيا عام 1957؟",
+   "correct_answer": "ساحل الذهب",
+   "acceptable_answers": [
+    "الساحل الذهبي",
+    "Gold Coast"
+   ],
+   "explanation": "كانت غانا مستعمرة بريطانية تُعرف باسم «ساحل الذهب» لكثرة الذهب فيها، ونالت استقلالها في 6 مارس 1957 باسمها الحالي.",
+   "source": "https://www.britannica.com/place/Ghana"
+  },
+  {
+   "category_id": "دول_العالم",
+   "type": "text",
+   "points": 500,
+   "question": "ما الاسم الذي حملته جمهورية الكونغو الديمقراطية بين عامي 1971 و1997؟",
+   "correct_answer": "زائير",
+   "acceptable_answers": [
+    "Zaire"
+   ],
+   "explanation": "أطلق الرئيس موبوتو سيسي سيكو على البلاد اسم «زائير» عام 1971، وأُعيد اسم «جمهورية الكونغو الديمقراطية» بعد سقوط حكمه عام 1997.",
+   "source": "https://www.britannica.com/place/Democratic-Republic-of-the-Congo"
+  },
+  {
+   "category_id": "دول_العالم",
+   "type": "multiple_choice",
+   "points": 200,
+   "question": "ما عاصمة كينيا؟",
+   "options": [
+    "نيروبي",
+    "مومباسا",
+    "كمبالا",
+    "أديس أبابا"
+   ],
+   "correct_answer": "نيروبي",
+   "explanation": "نيروبي عاصمة كينيا وأكبر مدنها، أما مومباسا فأكبر موانئها، وكمبالا عاصمة أوغندا، وأديس أبابا عاصمة إثيوبيا.",
+   "source": "https://www.britannica.com/place/Nairobi"
+  },
+  {
+   "category_id": "دول_العالم",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "ما الدولة التي تتصدر إنتاج البن (القهوة) في العالم منذ أكثر من 150 عامًا؟",
+   "options": [
+    "البرازيل",
+    "كولومبيا",
+    "فيتنام",
+    "إثيوبيا"
+   ],
+   "correct_answer": "البرازيل",
+   "explanation": "تنتج البرازيل نحو ثلث قهوة العالم، وتأتي بعدها فيتنام ثم كولومبيا.",
+   "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Brazil"
+  },
+  {
+   "category_id": "دول_العالم",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "وفق كتاب حقائق العالم الصادر عن وكالة المخابرات المركزية الأمريكية، ما الدولة صاحبة أطول خط ساحلي في العالم؟",
+   "options": [
+    "كندا",
+    "روسيا",
+    "أستراليا",
+    "إندونيسيا"
+   ],
+   "correct_answer": "كندا",
+   "explanation": "يزيد طول ساحل كندا على 200 ألف كيلومتر بفضل آلاف الجزر والخلجان في شمالها، وهو الأطول في العالم.",
+   "source": "https://www.cia.gov/the-world-factbook/field/coastline/"
+  },
+  {
+   "category_id": "دول_العالم",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "ما أكبر دولة حبيسة (لا تطل على أي بحر أو محيط مفتوح) في العالم من حيث المساحة؟",
+   "options": [
+    "كازاخستان",
+    "منغوليا",
+    "تشاد",
+    "بوليفيا"
+   ],
+   "correct_answer": "كازاخستان",
+   "explanation": "تبلغ مساحة كازاخستان نحو 2.7 مليون كيلومتر مربع، فهي أكبر دولة حبيسة في العالم، إذ يُعد بحر قزوين الذي تطل عليه بحيرة مغلقة.",
+   "source": "https://www.britannica.com/place/Kazakhstan"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "true_false",
+   "points": 100,
+   "question": "عملة دولة قطر هي الدينار القطري.",
+   "correct_answer": "False",
+   "explanation": "العملة الرسمية لقطر هي الريال القطري.",
+   "source": "https://www.qcb.gov.qa"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "true_false",
+   "points": 100,
+   "question": "تقع مدينة طنجة في الجزائر.",
+   "correct_answer": "False",
+   "explanation": "طنجة مدينة مغربية تطل على مضيق جبل طارق في أقصى شمال المغرب.",
+   "source": "https://www.britannica.com/place/Tangier"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "true_false",
+   "points": 400,
+   "question": "تقع مدينة الموصل العراقية على ضفاف نهر الفرات.",
+   "correct_answer": "False",
+   "explanation": "تقع الموصل على ضفتي نهر دجلة في شمال العراق، مقابل أطلال مدينة نينوى القديمة.",
+   "source": "https://www.britannica.com/place/Mosul"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "true_false",
+   "points": 400,
+   "question": "جبل شمس هو أعلى قمة جبلية في سلطنة عُمان.",
+   "correct_answer": "True",
+   "explanation": "يبلغ ارتفاع جبل شمس في سلسلة جبال الحجر نحو 3000 متر، وهو أعلى قمة في عُمان.",
+   "source": "https://en.wikipedia.org/wiki/Jebel_Shams"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "true_false",
+   "points": 400,
+   "question": "العملة الرسمية لموريتانيا هي الأوقية.",
+   "correct_answer": "True",
+   "explanation": "الأوقية عملة موريتانيا منذ عام 1973، وقد أُعيد إصدارها بقيمة جديدة عام 2018.",
+   "source": "https://www.bcm.mr"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "true_false",
+   "points": 500,
+   "question": "جبل رم هو أعلى قمة في الأردن.",
+   "correct_answer": "False",
+   "explanation": "ظل جبل رم يُعتقد طويلًا أنه الأعلى، لكن أعلى قمة في الأردن هي جبل أم الدامي قرب الحدود السعودية بارتفاع نحو 1854 مترًا.",
+   "source": "https://en.wikipedia.org/wiki/Jabal_Umm_al_Dami"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "true_false",
+   "points": 500,
+   "question": "أول موقع سعودي أُدرج على قائمة التراث العالمي لليونسكو هو حي الطريف في الدرعية.",
+   "correct_answer": "False",
+   "explanation": "أول موقع سعودي على القائمة هو موقع الحِجر (مدائن صالح) عام 2008، ثم حي الطريف في الدرعية عام 2010.",
+   "source": "https://whc.unesco.org/en/statesparties/sa"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "true_false",
+   "points": 500,
+   "question": "أعلى قمة جبلية في شبه الجزيرة العربية هي جبل النبي شعيب في اليمن.",
+   "correct_answer": "True",
+   "explanation": "يقع جبل النبي شعيب غرب صنعاء، ويبلغ ارتفاعه نحو 3666 مترًا، وهو أعلى نقطة في اليمن وشبه الجزيرة العربية.",
+   "source": "https://en.wikipedia.org/wiki/Jabal_An-Nabi_Shu%27ayb"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "في أي دولة عربية يقع جامع عقبة بن نافع المعروف بجامع القيروان الكبير؟",
+   "options": [
+    "تونس",
+    "ليبيا",
+    "الجزائر",
+    "المغرب"
+   ],
+   "correct_answer": "تونس",
+   "explanation": "أسس القائد عقبة بن نافع مدينة القيروان وجامعها في تونس نحو عام 670م، وهو من أقدم المساجد في شمال أفريقيا.",
+   "source": "https://whc.unesco.org/en/list/499"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "ما الدولة العربية التي يتضمن اسمها الرسمي عبارة «الجمهورية الإسلامية»؟",
+   "options": [
+    "موريتانيا",
+    "السودان",
+    "الصومال",
+    "جيبوتي"
+   ],
+   "correct_answer": "موريتانيا",
+   "explanation": "الاسم الرسمي لموريتانيا هو «الجمهورية الإسلامية الموريتانية».",
+   "source": "https://www.britannica.com/place/Mauritania"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "في أي دولة عربية تقع مدينة وليلي الأثرية الرومانية؟",
+   "options": [
+    "المغرب",
+    "الجزائر",
+    "تونس",
+    "ليبيا"
+   ],
+   "correct_answer": "المغرب",
+   "explanation": "تقع وليلي قرب مدينة مكناس في المغرب، وأُدرجت على قائمة التراث العالمي لليونسكو عام 1997.",
+   "source": "https://whc.unesco.org/en/list/836"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "ما العاصمة العربية الأعلى ارتفاعًا عن سطح البحر؟",
+   "options": [
+    "صنعاء",
+    "عمّان",
+    "الرباط",
+    "دمشق"
+   ],
+   "correct_answer": "صنعاء",
+   "explanation": "تقع صنعاء على هضبة جبلية بارتفاع يزيد على 2200 متر فوق سطح البحر، وهي أعلى العواصم العربية.",
+   "source": "https://www.britannica.com/place/Sanaa"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "في أي دولة عربية يقع «وادي الحيتان» المدرج على قائمة التراث العالمي لليونسكو لاحتوائه على هياكل متحجرة لحيتان قديمة؟",
+   "options": [
+    "مصر",
+    "عُمان",
+    "المغرب",
+    "الأردن"
+   ],
+   "correct_answer": "مصر",
+   "explanation": "يقع وادي الحيتان في محافظة الفيوم بالصحراء الغربية في مصر، وأُدرج على قائمة التراث العالمي عام 2005.",
+   "source": "https://whc.unesco.org/en/list/1186"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "text",
+   "points": 300,
+   "question": "ما اسم المدينة الأثرية الأردنية الملقبة بـ«بومبي الشرق» لآثارها الرومانية المحفوظة؟",
+   "correct_answer": "جرش",
+   "explanation": "تقع جرش شمال عمّان، وتضم شوارع معمدة ومسارح ومعابد رومانية حُفظت بصورة لافتة.",
+   "source": "https://en.wikipedia.org/wiki/Jerash"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "text",
+   "points": 400,
+   "question": "ما اسم المدينة الجزائرية الملقبة بـ«مدينة الجسور المعلقة»؟",
+   "correct_answer": "قسنطينة",
+   "explanation": "تقع قسنطينة شرق الجزائر على هضبة صخرية يشقها وادي الرمال، وتربط أحياءها جسور معلقة عديدة.",
+   "source": "https://en.wikipedia.org/wiki/Constantine,_Algeria"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "text",
+   "points": 400,
+   "question": "ما اسم الواحة الليبية القديمة الملقبة بـ«جوهرة الصحراء»، والمدرجة على قائمة التراث العالمي لليونسكو؟",
+   "correct_answer": "غدامس",
+   "explanation": "تقع غدامس قرب حدود ليبيا مع تونس والجزائر، وتشتهر بمدينتها القديمة ذات البيوت الطينية المتلاصقة، وأُدرجت على قائمة اليونسكو عام 1986.",
+   "source": "https://whc.unesco.org/en/list/362"
+  },
+  {
+   "category_id": "دول_عربية",
+   "type": "text",
+   "points": 500,
+   "question": "ما اسم أطول نهر يجري بالكامل داخل أراضي لبنان؟",
+   "correct_answer": "نهر الليطاني",
+   "acceptable_answers": [
+    "الليطاني"
+   ],
+   "explanation": "ينبع نهر الليطاني من سهل البقاع قرب بعلبك ويصب في البحر المتوسط شمال صور، ويبلغ طوله نحو 170 كيلومترًا.",
+   "source": "https://en.wikipedia.org/wiki/Litani_River"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "true_false",
+   "points": 300,
+   "question": "انضمت إمارة رأس الخيمة إلى دولة الإمارات العربية المتحدة في 10 فبراير 1972.",
+   "correct_answer": "True",
+   "explanation": "أُعلن الاتحاد في 2 ديسمبر 1971 بست إمارات، وانضمت إليه رأس الخيمة في 10 فبراير 1972 لتكتمل الإمارات السبع.",
+   "source": "https://www.britannica.com/place/United-Arab-Emirates/History"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "true_false",
+   "points": 300,
+   "question": "أُقيم معرض إكسبو 2020 دبي خلال عام 2020.",
+   "correct_answer": "False",
+   "explanation": "أُجّل المعرض بسبب جائحة كورونا، فأُقيم من 1 أكتوبر 2021 إلى 31 مارس 2022 مع احتفاظه باسم «إكسبو 2020».",
+   "source": "https://en.wikipedia.org/wiki/Expo_2020"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "true_false",
+   "points": 400,
+   "question": "أُطلق «مسبار الأمل» الإماراتي إلى المريخ من قاعدة كيب كانافيرال في الولايات المتحدة.",
+   "correct_answer": "False",
+   "explanation": "أُطلق مسبار الأمل في 20 يوليو 2020 من مركز تانيغاشيما الفضائي في اليابان، ووصل إلى مدار المريخ في 9 فبراير 2021.",
+   "source": "https://www.emiratesmarsmission.ae"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "true_false",
+   "points": 400,
+   "question": "تأسست شركة طيران الاتحاد، الناقل الوطني لدولة الإمارات، عام 1985.",
+   "correct_answer": "False",
+   "explanation": "تأسست الاتحاد للطيران في أبوظبي عام 2003، أما طيران الإمارات في دبي فتأسست عام 1985.",
+   "source": "https://en.wikipedia.org/wiki/Etihad_Airways"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "true_false",
+   "points": 400,
+   "question": "اختيرت مدينة الشارقة عاصمةً للثقافة العربية عام 1998.",
+   "correct_answer": "True",
+   "explanation": "مُنحت الشارقة لقب عاصمة الثقافة العربية عام 1998، كما اختارتها اليونسكو عاصمةً عالمية للكتاب عام 2019.",
+   "source": "https://en.wikipedia.org/wiki/Arab_Capital_of_Culture"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "true_false",
+   "points": 400,
+   "question": "يقع مسجد البدية، أقدم مسجد قائم في دولة الإمارات، في إمارة عجمان.",
+   "correct_answer": "False",
+   "explanation": "يقع مسجد البدية في إمارة الفجيرة على ساحل خليج عُمان، ويُقدَّر عمره بأكثر من 500 عام.",
+   "source": "https://en.wikipedia.org/wiki/Al_Bidya_Mosque"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "true_false",
+   "points": 500,
+   "question": "صدر الدرهم الإماراتي، العملة الوطنية للدولة، لأول مرة عام 1981.",
+   "correct_answer": "False",
+   "explanation": "صدر الدرهم الإماراتي في 19 مايو 1973، وحلّ محل الريال القطري الدبوي والدينار البحريني اللذين كانا متداولين في الإمارات.",
+   "source": "https://en.wikipedia.org/wiki/United_Arab_Emirates_dirham"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "true_false",
+   "points": 500,
+   "question": "أُجريت أول انتخابات للمجلس الوطني الاتحادي في دولة الإمارات عام 2006.",
+   "correct_answer": "True",
+   "explanation": "انتخبت هيئات انتخابية عام 2006 نصف أعضاء المجلس الوطني الاتحادي لأول مرة، بعد أن كان جميع أعضائه يُعيَّنون منذ تأسيسه عام 1972.",
+   "source": "https://en.wikipedia.org/wiki/Federal_National_Council"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "true_false",
+   "points": 500,
+   "question": "عُقد لقاء عرقوب السديرة التاريخي بين الشيخ زايد والشيخ راشد عام 1971.",
+   "correct_answer": "False",
+   "explanation": "التقى الشيخ زايد بن سلطان والشيخ راشد بن سعيد في عرقوب السديرة على الحدود بين أبوظبي ودبي في 18 فبراير 1968، واتفقا على مبدأ الاتحاد.",
+   "source": "https://en.wikipedia.org/wiki/Argoub_Al_Sedirah"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "multiple_choice",
+   "points": 200,
+   "question": "من الرئيس الثالث لدولة الإمارات العربية المتحدة؟",
+   "options": [
+    "الشيخ محمد بن زايد آل نهيان",
+    "الشيخ محمد بن راشد آل مكتوم",
+    "الشيخ منصور بن زايد آل نهيان",
+    "الشيخ سيف بن زايد آل نهيان"
+   ],
+   "correct_answer": "الشيخ محمد بن زايد آل نهيان",
+   "explanation": "انتخب المجلس الأعلى للاتحاد الشيخ محمد بن زايد آل نهيان رئيسًا للدولة في 14 مايو 2022، ليكون الرئيس الثالث بعد الشيخ زايد والشيخ خليفة.",
+   "source": "https://www.wam.ae"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "من كان أول نائب لرئيس دولة الإمارات العربية المتحدة؟",
+   "options": [
+    "الشيخ راشد بن سعيد آل مكتوم",
+    "الشيخ مكتوم بن راشد آل مكتوم",
+    "الشيخ صقر بن محمد القاسمي",
+    "الشيخ خليفة بن زايد آل نهيان"
+   ],
+   "correct_answer": "الشيخ راشد بن سعيد آل مكتوم",
+   "explanation": "شغل الشيخ راشد بن سعيد آل مكتوم، حاكم دبي، منصب نائب رئيس الدولة منذ قيام الاتحاد عام 1971 حتى وفاته عام 1990.",
+   "source": "https://en.wikipedia.org/wiki/Rashid_bin_Saeed_Al_Maktoum"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "أي دولة طوّرت صناعة اللؤلؤ المستزرع التي أسهمت في انهيار تجارة اللؤلؤ الطبيعي في الخليج في ثلاثينيات القرن العشرين؟",
+   "options": [
+    "اليابان",
+    "الهند",
+    "الصين",
+    "فرنسا"
+   ],
+   "correct_answer": "اليابان",
+   "explanation": "أدى انتشار اللؤلؤ المستزرع الياباني، مع الكساد الاقتصادي العالمي، إلى انهيار تجارة اللؤلؤ التي كانت مصدر الرزق الرئيسي لأهل الساحل.",
+   "source": "https://en.wikipedia.org/wiki/Pearl_hunting"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "من صمّم علم دولة الإمارات العربية المتحدة عام 1971؟",
+   "options": [
+    "عبدالله محمد المعينة",
+    "عارف الشيخ",
+    "أحمد خليفة السويدي",
+    "سعد عبد الوهاب"
+   ],
+   "correct_answer": "عبدالله محمد المعينة",
+   "explanation": "صمّم عبدالله محمد المعينة العلم وهو في التاسعة عشرة من عمره بعد أن فاز تصميمه في مسابقة أعلنت عنها صحيفة الاتحاد، ورُفع العلم لأول مرة في 2 ديسمبر 1971.",
+   "source": "https://www.thenationalnews.com/uae/teen-who-designed-uae-national-flag-was-in-a-flutter-1.585290"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "من أي جزيرة صُدِّرت أول شحنة من نفط أبوظبي عام 1962؟",
+   "options": [
+    "جزيرة داس",
+    "جزيرة صير بني ياس",
+    "جزيرة دلما",
+    "جزيرة السعديات"
+   ],
+   "correct_answer": "جزيرة داس",
+   "explanation": "حمّلت الناقلة «بريتيش سيغنال» أول شحنة من نفط أبوظبي من جزيرة داس في يوليو 1962، وكان النفط من حقل أم الشيف البحري.",
+   "source": "https://www.thenationalnews.com/uae/2022/07/04/abu-dhabi-marks-60-years-since-first-oil-shipment-left-emirates-shores"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "text",
+   "points": 200,
+   "question": "من أول رائد فضاء إماراتي، الذي وصل إلى محطة الفضاء الدولية في سبتمبر 2019؟",
+   "correct_answer": "هزاع المنصوري",
+   "acceptable_answers": [
+    "هزاع علي المنصوري"
+   ],
+   "explanation": "انطلق هزاع المنصوري إلى محطة الفضاء الدولية في 25 سبتمبر 2019 في مهمة استمرت ثمانية أيام، فكان أول إماراتي يصل إلى الفضاء.",
+   "source": "https://www.mbrsc.ae"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "text",
+   "points": 300,
+   "question": "ما اسم المبنى في دبي الذي وُقِّع فيه إعلان قيام دولة الإمارات في 2 ديسمبر 1971؟",
+   "correct_answer": "دار الاتحاد",
+   "acceptable_answers": [
+    "بيت الاتحاد"
+   ],
+   "explanation": "وُقّع إعلان الاتحاد ورُفع علم الدولة لأول مرة في دار الاتحاد بمنطقة جميرا في دبي، ويقع بجوارها اليوم متحف الاتحاد الذي افتُتح عام 2017.",
+   "source": "https://en.wikipedia.org/wiki/Etihad_Museum"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "text",
+   "points": 300,
+   "question": "ما اسم أقدم مبنى حجري في مدينة أبوظبي، والذي كان مقرًا لحكام آل نهيان؟",
+   "correct_answer": "قصر الحصن",
+   "acceptable_answers": [
+    "الحصن"
+   ],
+   "explanation": "بدأ قصر الحصن برجَ مراقبة بُني في القرن الثامن عشر لحماية مصدر المياه في الجزيرة، ثم صار مقرًا للحكم والحكومة.",
+   "source": "https://en.wikipedia.org/wiki/Qasr_Al_Hosn"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "text",
+   "points": 400,
+   "question": "من كان أول رئيس لمجلس الوزراء في دولة الإمارات العربية المتحدة؟",
+   "correct_answer": "الشيخ مكتوم بن راشد آل مكتوم",
+   "acceptable_answers": [
+    "مكتوم بن راشد",
+    "الشيخ مكتوم بن راشد"
+   ],
+   "explanation": "ترأس الشيخ مكتوم بن راشد آل مكتوم أول حكومة اتحادية من عام 1971 حتى عام 1979.",
+   "source": "https://en.wikipedia.org/wiki/Maktoum_bin_Rashid_Al_Maktoum"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "text",
+   "points": 400,
+   "question": "ما اسم الحصن الذي بُني نحو عام 1787 ويُعد أقدم مبنى قائم في دبي؟",
+   "correct_answer": "حصن الفهيدي",
+   "acceptable_answers": [
+    "قلعة الفهيدي",
+    "الفهيدي"
+   ],
+   "explanation": "بُني حصن الفهيدي نحو عام 1787 وكان مقرًا للحكم ومخزنًا للسلاح، ثم أصبح منذ عام 1971 مقرًا لمتحف دبي.",
+   "source": "https://gulfnews.com/uae/1787-to-now-dubais-oldest-building-the-story-of-al-fahidi-fort-1.500233205"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "text",
+   "points": 400,
+   "question": "ما الاسم التاريخي لمدينة رأس الخيمة الذي عُرفت به في العصور الإسلامية؟",
+   "correct_answer": "جلفار",
+   "explanation": "كانت جلفار ميناءً تجاريًا مزدهرًا في العصور الإسلامية، وتقع آثارها شمال مدينة رأس الخيمة الحالية، وإليها يُنسب الملاح أحمد بن ماجد.",
+   "source": "https://en.wikipedia.org/wiki/Julfar"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "text",
+   "points": 400,
+   "question": "ما اسم الشرطي الإماراتي الذي يُعد أول شهيد للدولة، وقد استشهد في جزيرة طنب الكبرى في 30 نوفمبر 1971؟",
+   "correct_answer": "سالم سهيل بن خميس",
+   "acceptable_answers": [
+    "سالم سهيل",
+    "سالم سهيل خميس"
+   ],
+   "explanation": "يُحيي الإماراتيون في 30 نوفمبر من كل عام «يوم الشهيد» تخليدًا لذكرى سالم سهيل بن خميس وجميع شهداء الوطن.",
+   "source": "https://mohap.gov.ae/en/w/commemoration-day-1"
+  },
+  {
+   "category_id": "تاريخ_الإمارات",
+   "type": "text",
+   "points": 500,
+   "question": "من الشاعر الذي كتب كلمات النشيد الوطني الإماراتي «عيشي بلادي» عام 1986؟",
+   "correct_answer": "عارف الشيخ",
+   "acceptable_answers": [
+    "الدكتور عارف الشيخ",
+    "عارف الشيخ عبدالله الحسن"
+   ],
+   "explanation": "لُحّن النشيد عام 1971 دون كلمات، ثم كتب الشاعر الدكتور عارف الشيخ عبدالله الحسن كلماته عام 1986.",
+   "source": "https://gulfnews.com/uae/watch-dr-arif-al-sheikh-the-man-who-penned-uae-national-anthems-lyrics-1.84049459"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "true_false",
+   "points": 100,
+   "question": "مسلسل «باب الحارة» مسلسل مصري.",
+   "correct_answer": "False",
+   "explanation": "«باب الحارة» مسلسل سوري من إخراج بسام الملا، عُرض جزؤه الأول عام 2006.",
+   "source": "https://en.wikipedia.org/wiki/Bab_Al-Hara"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "true_false",
+   "points": 100,
+   "question": "شارك الفنان عادل إمام في بطولة مسرحية «مدرسة المشاغبين».",
+   "correct_answer": "True",
+   "explanation": "أدّى عادل إمام في «مدرسة المشاغبين» شخصية «بهجت الأباصيري» إلى جانب سعيد صالح وأحمد زكي، وهي من أشهر المسرحيات العربية.",
+   "source": "common knowledge"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "true_false",
+   "points": 300,
+   "question": "وُلد الممثل المصري عمر الشريف في مدينة القاهرة.",
+   "correct_answer": "False",
+   "explanation": "وُلد عمر الشريف عام 1932 في مدينة الإسكندرية، واسمه الأصلي ميشيل ديمتري شلهوب.",
+   "source": "https://www.britannica.com/biography/Omar-Sharif"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "true_false",
+   "points": 400,
+   "question": "الاسم الحقيقي للمطربة اللبنانية صباح هو جانيت فغالي.",
+   "correct_answer": "True",
+   "explanation": "وُلدت صباح باسم جانيت جرجس فغالي عام 1927 في بلدة بدادون، ولُقّبت بـ«الشحرورة».",
+   "source": "https://en.wikipedia.org/wiki/Sabah_(singer)"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "true_false",
+   "points": 400,
+   "question": "لحّن رياض السنباطي أغنية «سيرة الحب» لأم كلثوم.",
+   "correct_answer": "False",
+   "explanation": "لحّن بليغ حمدي «سيرة الحب» عام 1964 من كلمات مرسي جميل عزيز، وهي من أشهر أغاني أم كلثوم.",
+   "source": "https://www.aljazeera.net/doc/2017/9/8/بليغ-حمدي-شاعر-الموسيقى"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "true_false",
+   "points": 400,
+   "question": "وُلد الأديب جبران خليل جبران في مدينة بيروت.",
+   "correct_answer": "False",
+   "explanation": "وُلد جبران عام 1883 في بلدة بشرّي شمال لبنان، وهاجر صغيرًا إلى الولايات المتحدة.",
+   "source": "https://www.britannica.com/biography/Khalil-Gibran"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "true_false",
+   "points": 500,
+   "question": "ألّف نجيب محفوظ رواية «عودة الروح».",
+   "correct_answer": "False",
+   "explanation": "«عودة الروح» رواية للأديب توفيق الحكيم نُشرت عام 1933، وتُعد من أبرز أعماله المبكرة.",
+   "source": "https://en.wikipedia.org/wiki/Tawfiq_al-Hakim"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "true_false",
+   "points": 500,
+   "question": "الاسم الحقيقي للمطرب عبد الحليم حافظ هو عبد الحليم علي شبانة.",
+   "correct_answer": "True",
+   "explanation": "وُلد عبد الحليم علي إسماعيل شبانة، واتخذ اسم «حافظ» تقديرًا للإذاعي حافظ عبد الوهاب الذي قدّمه للجمهور.",
+   "source": "https://en.wikipedia.org/wiki/Abdel_Halim_Hafez"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "multiple_choice",
+   "points": 200,
+   "question": "من المطرب السعودي الملقب بـ«صوت الأرض»؟",
+   "options": [
+    "طلال مداح",
+    "محمد عبده",
+    "عبادي الجوهر",
+    "عبد المجيد عبد الله"
+   ],
+   "correct_answer": "طلال مداح",
+   "explanation": "طلال مداح (1940-2000) من رواد الأغنية السعودية ولُقّب بـ«صوت الأرض»، وتوفي على خشبة المسرح أثناء حفل في أبها عام 2000.",
+   "source": "https://en.wikipedia.org/wiki/Talal_Maddah"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "multiple_choice",
+   "points": 200,
+   "question": "من الشاعر التونسي صاحب البيت الشهير «إذا الشعب يومًا أراد الحياة»؟",
+   "options": [
+    "أبو القاسم الشابي",
+    "محمود درويش",
+    "إيليا أبو ماضي",
+    "أحمد شوقي"
+   ],
+   "correct_answer": "أبو القاسم الشابي",
+   "explanation": "البيت مطلع قصيدة «إرادة الحياة» لأبي القاسم الشابي (1909-1934)، وبعض أبياتها جزء من النشيد الوطني التونسي.",
+   "source": "https://en.wikipedia.org/wiki/Aboul-Qacem_Echebbi"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "من المخرج السوري الأمريكي الذي أخرج فيلم «الرسالة» عام 1976؟",
+   "options": [
+    "مصطفى العقاد",
+    "يوسف شاهين",
+    "صلاح أبو سيف",
+    "نجدت أنزور"
+   ],
+   "correct_answer": "مصطفى العقاد",
+   "explanation": "أخرج مصطفى العقاد، المولود في حلب، فيلم «الرسالة» بنسختين عربية وإنجليزية، ثم أخرج «عمر المختار: أسد الصحراء» عام 1981.",
+   "source": "https://en.wikipedia.org/wiki/Moustapha_Akkad"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "multiple_choice",
+   "points": 300,
+   "question": "من الشاعر العراقي صاحب قصيدة «أنشودة المطر»؟",
+   "options": [
+    "بدر شاكر السياب",
+    "محمد مهدي الجواهري",
+    "معروف الرصافي",
+    "عبد الوهاب البياتي"
+   ],
+   "correct_answer": "بدر شاكر السياب",
+   "explanation": "«أنشودة المطر» من أشهر قصائد بدر شاكر السياب، أحد رواد شعر التفعيلة (الشعر الحر) في العالم العربي.",
+   "source": "https://en.wikipedia.org/wiki/Badr_Shakir_al-Sayyab"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "من الكاتب اللبناني الفرنسي الذي فاز بجائزة غونكور الفرنسية عام 1993 عن رواية «صخرة طانيوس»؟",
+   "options": [
+    "أمين معلوف",
+    "الطاهر بن جلون",
+    "إلياس خوري",
+    "ياسمينة خضرا"
+   ],
+   "correct_answer": "أمين معلوف",
+   "explanation": "نال أمين معلوف جائزة غونكور عام 1993 عن «صخرة طانيوس»، أما المغربي الطاهر بن جلون فنالها عام 1987 عن «ليلة القدر».",
+   "source": "https://www.britannica.com/biography/Amin-Maalouf"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "من أول فائز بالجائزة العالمية للرواية العربية (البوكر العربية) عند انطلاقها عام 2008؟",
+   "options": [
+    "بهاء طاهر",
+    "يوسف زيدان",
+    "عبده خال",
+    "ربيع جابر"
+   ],
+   "correct_answer": "بهاء طاهر",
+   "explanation": "فاز المصري بهاء طاهر بالدورة الأولى للجائزة عام 2008 عن روايته «واحة الغروب»، ثم فاز يوسف زيدان عام 2009 وعبده خال عام 2010.",
+   "source": "https://en.wikipedia.org/wiki/International_Prize_for_Arabic_Fiction"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "text",
+   "points": 200,
+   "question": "من الممثل السوري الذي اشتهر بتجسيد شخصية «غوار الطوشة»؟",
+   "correct_answer": "دريد لحام",
+   "explanation": "ابتكر دريد لحام شخصية «غوار الطوشة» في ستينيات القرن العشرين، وقدّمها في أعمال شهيرة منها «صح النوم».",
+   "source": "https://en.wikipedia.org/wiki/Duraid_Lahham"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "text",
+   "points": 200,
+   "question": "من الموسيقار المصري الملقب بـ«موسيقار الأجيال»؟",
+   "correct_answer": "محمد عبد الوهاب",
+   "acceptable_answers": [
+    "عبد الوهاب"
+   ],
+   "explanation": "محمد عبد الوهاب ملحن ومطرب مصري راحل لُقّب بـ«موسيقار الأجيال»، ولحّن لكثير من كبار المطربين العرب.",
+   "source": "https://en.wikipedia.org/wiki/Mohammed_Abdel_Wahab"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "text",
+   "points": 300,
+   "question": "من الممثل الكويتي الذي أدّى شخصية «حسينوه» في المسلسل الكوميدي الشهير «درب الزلق» (1977)؟",
+   "correct_answer": "عبد الحسين عبد الرضا",
+   "acceptable_answers": [
+    "عبدالحسين عبدالرضا"
+   ],
+   "explanation": "عبد الحسين عبد الرضا (1939-2017) من رواد الكوميديا في الخليج، وشخصية «حسينوه» في «درب الزلق» من أشهر أدواره.",
+   "source": "https://en.wikipedia.org/wiki/Abdulhussain_Abdulredha"
+  },
+  {
+   "category_id": "مشاهير_عرب",
+   "type": "text",
+   "points": 300,
+   "question": "من المطرب والملحن الملقب بـ«ملك العود»، صاحب أغنية «الربيع»؟",
+   "correct_answer": "فريد الأطرش",
+   "explanation": "فريد الأطرش مطرب وملحن راحل سوري الأصل عاش في مصر، واشتهر بعزفه على العود حتى لُقّب بـ«ملك العود».",
+   "source": "https://en.wikipedia.org/wiki/Farid_al-Atrash"
+  }
+ ]
+}

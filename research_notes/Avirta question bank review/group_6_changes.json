@@ -1,0 +1,2410 @@
+{
+ "reviewed_ids": [
+  "Q0000177",
+  "Q0000178",
+  "Q0000179",
+  "Q0000181",
+  "Q0000182",
+  "Q0000184",
+  "Q0000185",
+  "Q0000186",
+  "Q0000207",
+  "Q0000208",
+  "Q0000209",
+  "Q0000210",
+  "Q0000680",
+  "Q0000681",
+  "Q0000682",
+  "Q0000683",
+  "Q0000684",
+  "Q0000685",
+  "Q0000686",
+  "Q0000687",
+  "Q0000688",
+  "Q0000689",
+  "Q0000690",
+  "Q0000691",
+  "Q0000692",
+  "Q0000693",
+  "Q0000694",
+  "Q0000695",
+  "Q0000696",
+  "Q0000697",
+  "Q0000698",
+  "Q0000699",
+  "Q0000700",
+  "Q0000701",
+  "Q0000702",
+  "Q0000703",
+  "Q0000704",
+  "Q0000705",
+  "Q0000706",
+  "Q0000707",
+  "Q0000708",
+  "Q0000709",
+  "Q0000710",
+  "Q0000711",
+  "Q0000712",
+  "Q0000713",
+  "Q0000714",
+  "Q0000715",
+  "Q0000716",
+  "Q0000717",
+  "Q0000718",
+  "Q0000719",
+  "Q0000720",
+  "Q0000721",
+  "Q0000722",
+  "Q0000723",
+  "Q0000724",
+  "Q0000725",
+  "Q0000726",
+  "Q0000727",
+  "Q0000728",
+  "Q0000796",
+  "Q0000797",
+  "Q0000798",
+  "Q0000799",
+  "Q0000800",
+  "Q0000801",
+  "Q0000802",
+  "Q0000803",
+  "Q0000804",
+  "Q0000805",
+  "Q0000806",
+  "Q0000807",
+  "Q0000808",
+  "Q0000809",
+  "Q0000810",
+  "Q0000811",
+  "Q0000812",
+  "Q0000813",
+  "Q0000814",
+  "Q0000815",
+  "Q0000816",
+  "Q0000817",
+  "Q0000818",
+  "Q0000819",
+  "Q0000821",
+  "Q0000822",
+  "Q0000823",
+  "Q0000824",
+  "Q0000825",
+  "Q0000826",
+  "Q0000828",
+  "Q0000829",
+  "Q0000830",
+  "Q0000831",
+  "Q0000833",
+  "Q0000834",
+  "Q0000835",
+  "Q0000372",
+  "Q0000373",
+  "Q0000374",
+  "Q0000376",
+  "Q0000377",
+  "Q0000379",
+  "Q0000380",
+  "Q0000381",
+  "Q0000382",
+  "Q0000383",
+  "Q0000384",
+  "Q0000386",
+  "Q0000387",
+  "Q0000388",
+  "Q0000389",
+  "Q0000390",
+  "Q0000391",
+  "Q0000408",
+  "Q0000409",
+  "Q0000411",
+  "Q0000412",
+  "Q0000413",
+  "Q0000414",
+  "Q0000415",
+  "Q0000416",
+  "Q0000417",
+  "Q0000418",
+  "Q0000419",
+  "Q0000420",
+  "Q0000421",
+  "Q0000422",
+  "Q0000423",
+  "Q0000424",
+  "Q0000425",
+  "Q0000426",
+  "Q0000427",
+  "Q0000428",
+  "Q0000429",
+  "Q0000430",
+  "Q0000431",
+  "Q0000432",
+  "Q0000434",
+  "Q0000435",
+  "Q0000436",
+  "Q0000437",
+  "Q0000438",
+  "Q0000439",
+  "Q0000440",
+  "Q0000441",
+  "Q0000442",
+  "Q0000443",
+  "Q0000444",
+  "Q0000445",
+  "Q0000446",
+  "Q0000447",
+  "Q0000449",
+  "Q0000450",
+  "Q0000451",
+  "Q0000452",
+  "Q0000453",
+  "Q0000455",
+  "Q0000456",
+  "Q0000457",
+  "Q0001518",
+  "Q0001519",
+  "Q0001520",
+  "Q0001521",
+  "Q0001522",
+  "Q0001523",
+  "Q0001524",
+  "Q0001525",
+  "Q0001526",
+  "Q0001527",
+  "Q0001528",
+  "Q0001529",
+  "Q0001530",
+  "Q0001531",
+  "Q0001532",
+  "Q0001533",
+  "Q0001534",
+  "Q0001535",
+  "Q0001536",
+  "Q0001537",
+  "Q0001538",
+  "Q0001539",
+  "Q0001540",
+  "Q0001541",
+  "Q0001542",
+  "Q0001543",
+  "Q0001544",
+  "Q0001545",
+  "Q0001546",
+  "Q0001547",
+  "Q0001548",
+  "Q0001549",
+  "Q0001550",
+  "Q0001551",
+  "Q0001552",
+  "Q0001553",
+  "Q0001554",
+  "Q0001555",
+  "Q0001556",
+  "Q0001559",
+  "Q0001560",
+  "Q0001561",
+  "Q0001562",
+  "Q0001563",
+  "Q0001564",
+  "Q0001565",
+  "Q0001566",
+  "Q0001567",
+  "Q0001568",
+  "Q0002198",
+  "Q0002199",
+  "Q0002200",
+  "Q0002201",
+  "Q0002202",
+  "Q0002203",
+  "Q0002204",
+  "Q0002205",
+  "Q0002206",
+  "Q0002207",
+  "Q0002208",
+  "Q0002209",
+  "Q0002210",
+  "Q0002211",
+  "Q0002212",
+  "Q0002213",
+  "Q0002214",
+  "Q0002215",
+  "Q0002435",
+  "Q0002436",
+  "Q0002437",
+  "Q0002438",
+  "Q0002439",
+  "Q0002440",
+  "Q0002441",
+  "Q0002442",
+  "Q0002443",
+  "Q0002444",
+  "Q0002445",
+  "Q0002446",
+  "Q0002447",
+  "Q0002448"
+ ],
+ "edit": [
+  {
+   "id": "Q0000178",
+   "fields": {
+    "question": "ما السورة التي وردت فيها «بسم الله الرحمن الرحيم» مرتين؟",
+    "explanation": "ترد البسملة في أول سورة النمل، ثم في الآية 30 ضمن كتاب سليمان عليه السلام: «إِنَّهُ مِن سُلَيْمَانَ وَإِنَّهُ بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ»."
+   },
+   "kind": "wording",
+   "reason": "clearer wording; explanation now shows where the second basmala is",
+   "source": "https://quran.com/27/30"
+  },
+  {
+   "id": "Q0000182",
+   "fields": {
+    "explanation": "نزل القرآن الكريم على النبي ﷺ مفرّقًا (منجّمًا) على مدى 23 سنة تقريبًا، وكان ابتداء نزوله في ليلة القدر من شهر رمضان."
+   },
+   "kind": "wording",
+   "reason": "explanation clarified (revelation began in Laylat al-Qadr but was gradual)",
+   "source": "https://quran.com/97/1"
+  },
+  {
+   "id": "Q0000184",
+   "fields": {
+    "question": "ما السورة التي تُسمّى «أم الكتاب»؟",
+    "options": [
+     "الفاتحة",
+     "البقرة",
+     "آل عمران",
+     "الرحمن"
+    ],
+    "points": 100,
+    "explanation": "سورة الفاتحة تُسمّى «أم الكتاب» و«أم القرآن»، قال البخاري: سُمّيت أم الكتاب لأنه يُبدأ بكتابتها في المصاحف ويُبدأ بقراءتها في الصلاة."
+   },
+   "kind": "mixed",
+   "reason": "option 'العمران' misspelt (آل عمران); very well known -> 100",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000186",
+   "fields": {
+    "acceptable_answers": [
+     "أبو بكر",
+     "أبي بكر الصديق",
+     "أبي بكر"
+    ]
+   },
+   "kind": "wording",
+   "reason": "accept the short form of the name",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000207",
+   "fields": {
+    "question": "ما السورة التي اشتُهر وصفها بأنها «قلب القرآن»؟",
+    "points": 200,
+    "explanation": "اشتهر بين الناس وصف سورة يس بـ«قلب القرآن» استنادًا إلى حديث رواه الترمذي (2887)، وقد ضعّف الترمذي نفسه إسناده لجهالة أحد رواته."
+   },
+   "kind": "mixed",
+   "reason": "label is popular, but the hadith is weak - wording now says 'اشتُهر'; widely known -> 200; old explanation invented a reason",
+   "source": "https://hadithprophet.com/hadith-61090.html"
+  },
+  {
+   "id": "Q0000210",
+   "fields": {
+    "question": "أي من هذه السور تُعرف بـ«السبع المثاني»؟",
+    "explanation": "سُمّيت الفاتحة «السبع المثاني» لأنها سبع آيات تُثنّى أي تُكرَّر في كل ركعة من الصلاة."
+   },
+   "kind": "wording",
+   "reason": "wording and explanation",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000680",
+   "fields": {
+    "acceptable_answers": [
+     "وانحر"
+    ]
+   },
+   "kind": "wording",
+   "reason": "accept the form with the conjunction",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000701",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "answer is given away by the contrast اليسر/العسر -> 100",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000703",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "very famous phrase (يوسف: 21) -> 200",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000704",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "answer (الجنة) is easily guessed -> 200",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000708",
+   "fields": {
+    "points": 400,
+    "acceptable_answers": [
+     "إملاق"
+    ],
+    "explanation": "الإملاق هو الفقر، والآية من سورة الإسراء (31): «وَلَا تَقْتُلُوا أَوْلَادَكُمْ خَشْيَةَ إِمْلَاقٍ»، وفي سورة الأنعام (151) جاء: «مِنْ إِمْلَاقٍ»."
+   },
+   "kind": "mixed",
+   "reason": "reported: verse text is correct; added explanation distinguishing Al-An'am 151 and set 400 (rare word, not expert-only)",
+   "source": "https://quran.com/17/31"
+  },
+  {
+   "id": "Q0000711",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "famous verse of Ismail's story -> 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000714",
+   "fields": {
+    "question": "قال الله تعالى: {وَمَا تَفَرَّقُوا إِلَّا مِنْ بَعْدِ مَا جَاءَهُمُ الْعِلْمُ _____} [الشورى: 14]. املأ الفراغ بكلمتين.",
+    "acceptable_answers": [
+     "بغيا بينهم"
+    ]
+   },
+   "kind": "wording",
+   "reason": "the blank needs two words - say so",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000716",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "surah An-Naba (Juz Amma) is widely memorised -> 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000721",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "very famous verse -> 200",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000722",
+   "fields": {
+    "explanation": "في سورة الانفطار (3): «وَإِذَا الْبِحَارُ فُجِّرَتْ»، أما في سورة التكوير (6) فجاء: «وَإِذَا الْبِحَارُ سُجِّرَتْ»."
+   },
+   "kind": "wording",
+   "reason": "explanation added to separate the two similar verses",
+   "source": "https://quran.com/82/3"
+  },
+  {
+   "id": "Q0000728",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "rare word (خصاصة) -> 400",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000797",
+   "fields": {
+    "question": "ما السورة الوحيدة في القرآن الكريم التي لا تبدأ بالبسملة؟",
+    "explanation": "سورة التوبة (براءة) هي السورة الوحيدة التي لم تُكتب في أولها البسملة."
+   },
+   "kind": "wording",
+   "reason": "add 'الوحيدة' and explanation",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000798",
+   "fields": {
+    "question": "سورة الإخلاص تتكون من أربع آيات.",
+    "explanation": "سورة الإخلاص أربع آيات: «قُلْ هُوَ اللَّهُ أَحَدٌ * اللَّهُ الصَّمَدُ * لَمْ يَلِدْ وَلَمْ يُولَدْ * وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ»."
+   },
+   "kind": "wording",
+   "reason": "drop 'فقط'; explanation",
+   "source": "https://api.alquran.cloud/v1/meta"
+  },
+  {
+   "id": "Q0000799",
+   "fields": {
+    "question": "من هو النبي الذي ورد اسمه في القرآن الكريم أكثر من غيره من الأنبياء؟",
+    "points": 200,
+    "explanation": "ورد اسم موسى عليه السلام في القرآن الكريم 136 مرة، وهو أكثر الأنبياء ذكرًا باسمه."
+   },
+   "kind": "mixed",
+   "reason": "clearer wording; many think the answer is محمد -> 200; explanation with the count",
+   "source": "https://mawdoo3.com/أكثر_الأنبياء_ذكرًا_في_القرآن_الكريم"
+  },
+  {
+   "id": "Q0000800",
+   "fields": {
+    "question": "ما السورة التي تبدأ بالحروف المقطعة «المر»؟",
+    "explanation": "سورة الرعد هي السورة الوحيدة التي تبدأ بـ«المر»، أما يونس وهود ويوسف وإبراهيم والحجر فتبدأ بـ«الر»."
+   },
+   "kind": "wording",
+   "reason": "clearer wording; explanation",
+   "source": "https://quran.com/13/1"
+  },
+  {
+   "id": "Q0000802",
+   "fields": {
+    "question": "ما السورة الوحيدة في القرآن الكريم التي سُمّيت باسم امرأة؟",
+    "explanation": "سورة مريم هي السورة الوحيدة المسمّاة باسم امرأة، ومريم عليها السلام هي المرأة الوحيدة التي ذُكر اسمها صراحة في القرآن."
+   },
+   "kind": "wording",
+   "reason": "add 'الوحيدة'; explanation",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000804",
+   "fields": {
+    "question": "من هو الصحابي الذي كلّفه أبو بكر الصديق بجمع القرآن الكريم في مصحف واحد؟",
+    "points": 300,
+    "acceptable_answers": [
+     "زيد"
+    ],
+    "explanation": "كلّف أبو بكر الصديق زيدَ بن ثابت، كاتب الوحي، بجمع القرآن بعد معركة اليمامة، كما في صحيح البخاري."
+   },
+   "kind": "mixed",
+   "reason": "clearer wording; a specific name -> 300",
+   "source": "https://sunnah.com/bukhari:4986"
+  },
+  {
+   "id": "Q0000806",
+   "fields": {
+    "question": "في أي سورة ورد ذكر شهر «رمضان» باسمه؟",
+    "explanation": "ورد اسم شهر رمضان مرة واحدة في القرآن الكريم، في قوله تعالى: «شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ» (البقرة: 185)."
+   },
+   "kind": "wording",
+   "reason": "clearer wording; explanation",
+   "source": "https://quran.com/2/185"
+  },
+  {
+   "id": "Q0000807",
+   "fields": {
+    "question": "سورة المجادلة هي السورة الوحيدة في القرآن الكريم التي ورد لفظ الجلالة «الله» في كل آية من آياتها.",
+    "points": 400,
+    "explanation": "تتكون سورة المجادلة من 22 آية، وفي كل آية منها لفظ الجلالة «الله»، ولا يوجد ذلك في سورة أخرى."
+   },
+   "kind": "mixed",
+   "reason": "checked all 22 verses; enthusiast-level fact -> 400",
+   "source": "https://api.alquran.cloud/v1/surah/58"
+  },
+  {
+   "id": "Q0000812",
+   "fields": {
+    "question": "من الصحابي الذي لُقّب بـ«ترجمان القرآن»؟",
+    "explanation": "لُقّب عبد الله بن عباس رضي الله عنهما بـ«ترجمان القرآن» لسعة علمه بتفسيره، وقد دعا له النبي ﷺ: «اللهم فقّهه في الدين»."
+   },
+   "kind": "wording",
+   "reason": "wording and explanation",
+   "source": "https://sunnah.com/bukhari:143"
+  },
+  {
+   "id": "Q0000813",
+   "fields": {
+    "question": "ما السورة التي تُلقّب بـ«عروس القرآن»؟",
+    "explanation": "اشتهر وصف سورة الرحمن بـ«عروس القرآن» من حديث رواه البيهقي في شعب الإيمان، وهو حديث ضعيف عند أهل الحديث، لكن اللقب شائع."
+   },
+   "kind": "wording",
+   "reason": "label is popular but the hadith is weak - explanation says so",
+   "source": "https://islamqa.info/ar/224418"
+  },
+  {
+   "id": "Q0000814",
+   "fields": {
+    "question": "أي من سور القرآن الكريم الآتية سُمّيت باسم فاكهة؟",
+    "points": 100,
+    "explanation": "سورة التين سُمّيت بالتين الذي أقسم الله به في أولها: «وَالتِّينِ وَالزَّيْتُونِ»."
+   },
+   "kind": "mixed",
+   "reason": "only one option is a fruit, so the answer is obvious -> 100",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000816",
+   "fields": {
+    "question": "في أي سورة تقع أطول آية في القرآن الكريم؟",
+    "points": 200,
+    "explanation": "أطول آية في القرآن الكريم هي آية الدَّين، الآية 282 من سورة البقرة."
+   },
+   "kind": "mixed",
+   "reason": "well-known fact -> 200; explanation",
+   "source": "https://quran.com/2/282"
+  },
+  {
+   "id": "Q0000817",
+   "fields": {
+    "question": "ما أقصر سورة في القرآن الكريم؟",
+    "explanation": "سورة الكوثر أقصر سور القرآن الكريم، وهي ثلاث آيات قصيرة: «إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ...»."
+   },
+   "kind": "wording",
+   "reason": "wording; explanation",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000819",
+   "fields": {
+    "question": "كم مرة ورد لفظ «مكة» صراحةً في القرآن الكريم؟",
+    "explanation": "ورد لفظ «مكة» مرة واحدة في قوله تعالى: «بِبَطْنِ مَكَّةَ» (الفتح: 24)، وورد اسم «بكة» في سورة آل عمران (96)."
+   },
+   "kind": "wording",
+   "reason": "'صراحةً' excludes بكة; explanation",
+   "source": "https://quran.com/48/24"
+  },
+  {
+   "id": "Q0000821",
+   "fields": {
+    "explanation": "القرآن الكريم 30 جزءًا، وكل جزء حزبان، فعدد الأحزاب 60 حزبًا."
+   },
+   "kind": "wording",
+   "reason": "explanation added",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000822",
+   "fields": {
+    "question": "أي سورة من السور التالية لا يرد في آياتها حرف الميم (دون احتساب البسملة)؟",
+    "explanation": "لا يرد حرف الميم في آيات سورة الكوثر الثلاث، بينما يرد في الإخلاص («الصمد»، «لم») وفي الكافرون والفاتحة. والبسملة نفسها فيها ميم، لذلك استُثنيت."
+   },
+   "kind": "wording",
+   "reason": "basmala contains meem, so it must be excluded explicitly (this is why Q0000181 was reported)",
+   "source": "https://quran.com/108"
+  },
+  {
+   "id": "Q0000823",
+   "fields": {
+    "question": "ما عدد سور القرآن الكريم التي تبدأ بالحروف المقطعة؟",
+    "explanation": "تبدأ 29 سورة بالحروف المقطعة، مثل البقرة «الم» ومريم «كهيعص» والقلم «ن»."
+   },
+   "kind": "wording",
+   "reason": "wording; explanation",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000824",
+   "fields": {
+    "question": "أي سورة من سور القرآن الكريم تُسمّى أيضًا «سورة القتال»؟",
+    "explanation": "تُسمّى سورة محمد «سورة القتال» لكثرة ما فيها من أحكام القتال، كقوله تعالى: «فَإِذَا لَقِيتُمُ الَّذِينَ كَفَرُوا فَضَرْبَ الرِّقَابِ»."
+   },
+   "kind": "wording",
+   "reason": "wording; explanation",
+   "source": "https://quran.com/47/4"
+  },
+  {
+   "id": "Q0000825",
+   "fields": {
+    "question": "بحسب ترتيب المصحف، في أي سورة ورد اسم النبي زكريا عليه السلام لأول مرة؟",
+    "explanation": "أول موضع لاسم زكريا في ترتيب المصحف هو سورة آل عمران (37): «وَكَفَّلَهَا زَكَرِيَّا»، ثم ورد في الأنعام ومريم والأنبياء."
+   },
+   "kind": "wording",
+   "reason": "'first' must say 'in mushaf order'",
+   "source": "https://quran.com/3/37"
+  },
+  {
+   "id": "Q0000826",
+   "fields": {
+    "question": "سورة الفيل هي السورة رقم 105 في ترتيب المصحف.",
+    "points": 400,
+    "explanation": "رقم سورة الفيل في المصحف 105، وتليها سورة قريش (106)."
+   },
+   "kind": "mixed",
+   "reason": "surah numbers are enthusiast knowledge -> 400",
+   "source": "https://api.alquran.cloud/v1/meta"
+  },
+  {
+   "id": "Q0000828",
+   "fields": {
+    "acceptable_answers": [
+     "سورة محمد",
+     "القتال"
+    ]
+   },
+   "kind": "wording",
+   "reason": "accept alternative name of the surah",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000835",
+   "fields": {
+    "question": "كم عدد آيات القرآن الكريم بحسب العد الكوفي المعتمد في مصحف رواية حفص عن عاصم؟",
+    "options": [
+     "6236",
+     "6666",
+     "6346",
+     "6136"
+    ],
+    "explanation": "عدد آيات القرآن الكريم 6236 آية بحسب العد الكوفي المعتمد في المصحف برواية حفص عن عاصم، أما الرقم 6666 فشائع على الألسنة لكنه غير صحيح."
+   },
+   "kind": "mixed",
+   "reason": "other counting traditions give other totals, so the count must be named; 6666 is a common myth and a good distractor",
+   "source": "https://api.alquran.cloud/v1/meta"
+  },
+  {
+   "id": "Q0000372",
+   "fields": {
+    "question": "ما معنى كلمة «الغيث» في القرآن الكريم؟",
+    "acceptable_answers": [
+     "مطر",
+     "المطر النافع"
+    ],
+    "explanation": "الغيث هو المطر، كما في قوله تعالى: «وَهُوَ الَّذِي يُنَزِّلُ الْغَيْثَ مِن بَعْدِ مَا قَنَطُوا» (الشورى: 28)."
+   },
+   "kind": "wording",
+   "reason": "wording, acceptable answers, explanation",
+   "source": "https://quran.com/42/28"
+  },
+  {
+   "id": "Q0000376",
+   "fields": {
+    "question": "ما معنى «الأبتر» في قوله تعالى: «إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ»؟",
+    "acceptable_answers": [
+     "المنقطع",
+     "المقطوع من كل خير",
+     "الذي لا ذكر له"
+    ],
+    "explanation": "الأبتر هو المقطوع المنقطع ذكره من كل خير، وقد ردّ الله به على من عاب النبي ﷺ بأنه أبتر."
+   },
+   "kind": "wording",
+   "reason": "give the verse context; accept equivalent tafsir wordings",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/108:3"
+  },
+  {
+   "id": "Q0000377",
+   "fields": {
+    "question": "ما معنى «الْمُزْن» في قوله تعالى: «أَأَنتُمْ أَنزَلْتُمُوهُ مِنَ الْمُزْنِ أَمْ نَحْنُ الْمُنزِلُونَ»؟",
+    "points": 200,
+    "acceptable_answers": [
+     "السحب",
+     "الغيوم",
+     "الغيم",
+     "سحاب"
+    ],
+    "explanation": "المزن هو السحاب، والمعنى: أأنتم أنزلتم الماء من السحاب أم الله هو المنزل (الواقعة: 69)."
+   },
+   "kind": "mixed",
+   "reason": "less known than الغيث -> 200; verse context; acceptable answers",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/56:69"
+  },
+  {
+   "id": "Q0000379",
+   "fields": {
+    "acceptable_answers": [
+     "الذنب",
+     "الإثم العظيم",
+     "الشرك"
+    ]
+   },
+   "kind": "wording",
+   "reason": "accept the other mainstream tafsir wordings",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000382",
+   "fields": {
+    "question": "ما معنى «الفلق» في قوله تعالى: «قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ»؟",
+    "acceptable_answers": [
+     "الفجر",
+     "الصباح"
+    ],
+    "explanation": "الفلق هو الصبح عند جمهور المفسرين، لأن الليل ينفلق عنه."
+   },
+   "kind": "wording",
+   "reason": "verse context; acceptable answers",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/113:1"
+  },
+  {
+   "id": "Q0000383",
+   "fields": {
+    "question": "ما معنى «الطور» في قوله تعالى: «وَالطُّورِ * وَكِتَابٍ مَّسْطُورٍ»؟",
+    "points": 200,
+    "acceptable_answers": [
+     "جبل",
+     "جبل الطور",
+     "الجبل الذي كلم الله عليه موسى"
+    ],
+    "explanation": "الطور في اللغة الجبل، والمراد به الجبل الذي كلّم الله عنده موسى عليه السلام."
+   },
+   "kind": "mixed",
+   "reason": "verse context; well known -> 200",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/52:1"
+  },
+  {
+   "id": "Q0000384",
+   "fields": {
+    "question": "ما معنى «غِسْلِين» في قوله تعالى: «وَلَا طَعَامٌ إِلَّا مِنْ غِسْلِينٍ» (الحاقة: 36)؟",
+    "acceptable_answers": [
+     "الصديد",
+     "صديد",
+     "ما يسيل من جلود أهل النار"
+    ],
+    "explanation": "الغسلين صديد أهل النار وما يسيل من جلودهم، وهو من طعامهم."
+   },
+   "kind": "wording",
+   "reason": "verse context; acceptable answers",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/69:36"
+  },
+  {
+   "id": "Q0000386",
+   "fields": {
+    "question": "ما معنى «العِهْن» في قوله تعالى: «وَتَكُونُ الْجِبَالُ كَالْعِهْنِ الْمَنفُوشِ»؟",
+    "points": 300,
+    "acceptable_answers": [
+     "صوف",
+     "الصوف المصبوغ",
+     "الصوف المنفوش"
+    ],
+    "explanation": "العهن هو الصوف، والمعنى أن الجبال تصير يوم القيامة كالصوف المنفوش (القارعة: 5)."
+   },
+   "kind": "mixed",
+   "reason": "verse context; Juz Amma verse -> 300",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/101:5"
+  },
+  {
+   "id": "Q0000389",
+   "fields": {
+    "points": 400,
+    "acceptable_answers": [
+     "عذق النخلة",
+     "عود العذق",
+     "العذق اليابس"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "well-read players know it -> 400; acceptable answers",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000390",
+   "fields": {
+    "question": "ما معنى «السَّمُوم» في قوله تعالى: «فِي سَمُومٍ وَحَمِيمٍ» (الواقعة: 42)؟",
+    "correct_answer": "الريح الحارة",
+    "acceptable_answers": [
+     "الحر الشديد",
+     "ريح حارة",
+     "الريح الشديدة الحرارة"
+    ],
+    "explanation": "السموم الريح الشديدة الحرارة، والحميم الماء الشديد الغليان، وهما من عذاب أصحاب الشمال."
+   },
+   "kind": "mixed",
+   "reason": "more precise answer (wind, not just heat) and verse context",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/56:42"
+  },
+  {
+   "id": "Q0000391",
+   "fields": {
+    "acceptable_answers": [
+     "الشبرق",
+     "نبات شائك",
+     "شوك"
+    ]
+   },
+   "kind": "wording",
+   "reason": "acceptable answers",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000419",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "reported: answer verified against al-Tabari/Ibn Kathir/al-Muyassar; it corrects a common misconception (الفتنة = النميمة) -> 300",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:217"
+  },
+  {
+   "id": "Q0000420",
+   "fields": {
+    "points": 100,
+    "explanation": "الأبرار جمع بَرّ، وهم أهل الطاعة والصلاح، كقوله تعالى: «إِنَّ الْأَبْرَارَ لَفِي نَعِيمٍ»."
+   },
+   "kind": "mixed",
+   "reason": "easy with an antonym among the options -> 100; explanation",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000424",
+   "fields": {
+    "question": "كلمة «الْمَلَأُ» في قوله تعالى: «قَالَ الْمَلَأُ مِن قَوْمِهِ إِنَّا لَنَرَاكَ فِي ضَلَالٍ مُّبِينٍ» تعني أشراف القوم وسادتهم.",
+    "points": 300,
+    "explanation": "الملأ هم الأشراف والسادة والكبراء من القوم، وفسّرها الميسر في هذه الآية (الأعراف: 60) بقوله: «سادتهم وكبراؤهم»."
+   },
+   "kind": "fact",
+   "reason": "the old statement 'الجماعة أو القوم' was only partly true; tafsir: the chiefs/notables",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/7:60"
+  },
+  {
+   "id": "Q0000425",
+   "fields": {
+    "question": "كلمة «الصِّرَاط» في قوله تعالى: «اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ» تعني الطريق.",
+    "points": 100,
+    "explanation": "الصراط هو الطريق، والصراط المستقيم هو الطريق الواضح الذي لا عوج فيه، وهو الإسلام."
+   },
+   "kind": "mixed",
+   "reason": "verse context; basic fact -> 100",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/1:6"
+  },
+  {
+   "id": "Q0000429",
+   "fields": {
+    "question": "ما معنى «الرُّجْز» في قوله تعالى: «وَالرُّجْزَ فَاهْجُرْ» (المدثر: 5)؟",
+    "explanation": "فسّر ابن عباس ومجاهد وقتادة الرجز هنا بالأوثان والأصنام، أي: اترك عبادتها."
+   },
+   "kind": "fact",
+   "reason": "verse was misquoted as «فاهجر الرجز»; the Quran reads «وَالرُّجْزَ فَاهْجُرْ»",
+   "source": "https://quran.com/74/5"
+  },
+  {
+   "id": "Q0000430",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "اليم = البحر is widely known -> 200",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000432",
+   "fields": {
+    "points": 400
+   },
+   "kind": "difficulty",
+   "reason": "needs tafsir knowledge -> 400",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000437",
+   "fields": {
+    "type": "multiple_choice",
+    "question": "ما معنى كلمة «سُبْحَانَ» في القرآن الكريم، كقوله تعالى: «سُبْحَانَ اللَّهِ عَمَّا يَصِفُونَ»؟",
+    "options": [
+     "تنزيه الله عن كل نقص",
+     "طلب المغفرة من الله",
+     "الثناء على الله بنعمه",
+     "الدعاء بطول العمر"
+    ],
+    "points": 200,
+    "explanation": "التسبيح هو تنزيه الله تعالى وتقديسه عن كل نقص وعيب وعمّا لا يليق به."
+   },
+   "kind": "type",
+   "reason": "phrase answer is hard for a host to judge -> multiple choice; 200",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/37:159"
+  },
+  {
+   "id": "Q0000438",
+   "fields": {
+    "question": "أيّ مما يلي من معاني «القدر» في «ليلة القدر» عند المفسرين؟",
+    "options": [
+     "الشرف والمنزلة",
+     "النور والضياء",
+     "الراحة والسكينة",
+     "الرزق والمال"
+    ],
+    "points": 300,
+    "explanation": "سُمّيت ليلة القدر لعظم قدرها وشرفها، وقيل أيضًا: لأن الله يقدّر فيها ما يكون في السنة."
+   },
+   "kind": "mixed",
+   "reason": "القدر has two established meanings (الشرف / التقدير): wording now asks 'which of these is a meaning'; better distractors; 300",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/97:1"
+  },
+  {
+   "id": "Q0000439",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "الزقوم is widely known to Muslims -> 300",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000440",
+   "fields": {
+    "question": "ما معنى «عَلَق» في قوله تعالى: «خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ»؟",
+    "options": [
+     "قطعة دم متجمد",
+     "نطفة من ماء",
+     "قطعة لحم صغيرة",
+     "تراب وطين"
+    ],
+    "points": 300,
+    "explanation": "العلق جمع علقة، وهي القطعة من الدم الغليظ، وهي طور من خلق الإنسان بعد النطفة وقبل المضغة (قطعة اللحم)."
+   },
+   "kind": "mixed",
+   "reason": "distractor 'حيوان' could be argued (leech); new distractors are the other stages of creation; 300",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/96:2"
+  },
+  {
+   "id": "Q0000442",
+   "fields": {
+    "points": 200,
+    "explanation": "الأنعام هي الإبل والبقر والغنم (ومنها المعز)، وبها سُمّيت سورة الأنعام."
+   },
+   "kind": "mixed",
+   "reason": "well known -> 200; explanation",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000443",
+   "fields": {
+    "question": "فُسّرت كلمة «الْبَأْسَاء» في قوله تعالى: «وَالصَّابِرِينَ فِي الْبَأْسَاءِ وَالضَّرَّاءِ» بالمرض.",
+    "correct_answer": "False",
+    "explanation": "البأساء هي الفقر والشدة في المال، أما الضراء فهي المرض، وفسّرها الميسر بقوله: «ومن صبر في حال فقره ومرضه»."
+   },
+   "kind": "mixed",
+   "reason": "old statement ('الشدة والكرب') was vague; now one concrete detail swapped (فقر -> مرض), answer False",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/2:177"
+  },
+  {
+   "id": "Q0000450",
+   "fields": {
+    "question": "ما المقصود بـ«الأعراف» التي سُمّيت بها سورة الأعراف؟",
+    "options": [
+     "سور مرتفع بين الجنة والنار",
+     "نهر من أنهار الجنة",
+     "باب من أبواب جهنم",
+     "وادٍ في جهنم"
+    ],
+    "correct_answer": "سور مرتفع بين الجنة والنار",
+    "points": 400,
+    "explanation": "الأعراف جمع عُرف وهو كل مكان مرتفع، والمراد السور العالي بين الجنة والنار المذكور في قوله تعالى: «وَعَلَى الْأَعْرَافِ رِجَالٌ» (الأعراف: 46)."
+   },
+   "kind": "mixed",
+   "reason": "distractor 'جبال' is close to one tafsir report (تل/جبل); clearer options; 400",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/7:46"
+  },
+  {
+   "id": "Q0000451",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "the meaning is transparent from the root (رجع) -> 100",
+   "source": "common knowledge"
+  },
+  {
+   "id": "Q0000452",
+   "fields": {
+    "options": [
+     "الزمن الطويل",
+     "الأرض الواسعة",
+     "الظلمة الشديدة",
+     "الماء المهين"
+    ],
+    "points": 200,
+    "explanation": "الدهر هو الزمان الطويل، والمعنى: قد مضى على الإنسان زمن طويل قبل أن يُخلق لم يكن شيئًا مذكورًا (الإنسان: 1)."
+   },
+   "kind": "mixed",
+   "reason": "old distractors (المال، الولد، الكتاب) were absurd; 500 was far too high -> 200",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/76:1"
+  },
+  {
+   "id": "Q0000453",
+   "fields": {
+    "question": "كلمة «بَأْسَنَا» في قوله تعالى: «فَلَمَّا رَأَوْا بَأْسَنَا قَالُوا آمَنَّا بِاللَّهِ وَحْدَهُ» تعني عذابنا.",
+    "points": 400,
+    "explanation": "البأس في هذه الآية هو العذاب، وفسّرها الميسر: «فلما رأوا عذابنا أقرّوا حين لا ينفع الإقرار» (غافر: 84)."
+   },
+   "kind": "mixed",
+   "reason": "«البأس» has several meanings (strength, war, punishment); verse context makes it unambiguous",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/40:84"
+  },
+  {
+   "id": "Q0000457",
+   "fields": {
+    "points": 300,
+    "acceptable_answers": [
+     "المحسن",
+     "اللطيف",
+     "كثير البر"
+    ],
+    "explanation": "البَرّ من أسماء الله، ومعناه المحسن الواسع الإحسان إلى عباده (الطور: 28)."
+   },
+   "kind": "mixed",
+   "reason": "500 too high -> 300; tafsir gives المحسن/اللطيف, accept them",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/52:28"
+  },
+  {
+   "id": "Q0001518",
+   "fields": {
+    "acceptable_answers": [
+     "مفعول به"
+    ]
+   },
+   "kind": "wording",
+   "reason": "accept the short form",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001519",
+   "fields": {
+    "question": "ما نوع الفعل «ذهبَ» من حيث الزمن في جملة: ذهب الطالبُ إلى المدرسة؟",
+    "correct_answer": "فعل ماضٍ",
+    "acceptable_answers": [
+     "ماض",
+     "ماضي",
+     "الماضي",
+     "فعل ماض"
+    ]
+   },
+   "kind": "wording",
+   "reason": "say which classification is asked (time)",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001520",
+   "fields": {
+    "acceptable_answers": [
+     "الضمة"
+    ]
+   },
+   "kind": "wording",
+   "reason": "accept the short form",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001521",
+   "fields": {
+    "question": "ما إعراب كلمة «الحديقةِ» في جملة: جلس الأطفالُ في الحديقةِ؟",
+    "acceptable_answers": [
+     "مجرور",
+     "اسم مجرور بفي",
+     "اسم مجرور بحرف الجر"
+    ]
+   },
+   "kind": "wording",
+   "reason": "vowelling; acceptable answers",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001523",
+   "fields": {
+    "question": "كيف تُعرَب كلمة «محمدٌ» في جملة: أكل محمدٌ الطعامَ؟",
+    "acceptable_answers": [
+     "فاعل"
+    ]
+   },
+   "kind": "wording",
+   "reason": "the sentence was mis-vowelled (محمدُ without tanween)",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001524",
+   "fields": {
+    "points": 100
+   },
+   "kind": "difficulty",
+   "reason": "basic school knowledge -> 100",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001525",
+   "fields": {
+    "acceptable_answers": [
+     "الفتحة"
+    ]
+   },
+   "kind": "wording",
+   "reason": "accept the short form",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001526",
+   "fields": {
+    "question": "ما نوع الجملة في: الشمسُ مشرقةٌ؟",
+    "acceptable_answers": [
+     "اسمية"
+    ]
+   },
+   "kind": "wording",
+   "reason": "vowelling",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001528",
+   "fields": {
+    "points": 200,
+    "acceptable_answers": [
+     "الياء نيابة عن الفتحة"
+    ],
+    "explanation": "«الكتابين» مثنى منصوب، والمثنى يُنصب ويُجرّ بالياء نيابة عن الفتحة والكسرة."
+   },
+   "kind": "mixed",
+   "reason": "school-level rule -> 200; explanation",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001530",
+   "fields": {
+    "acceptable_answers": [
+     "الواو نيابة عن الضمة"
+    ],
+    "explanation": "يُرفع جمع المذكر السالم بالواو نيابة عن الضمة، مثل: جاء المعلمون."
+   },
+   "kind": "wording",
+   "reason": "explanation",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001531",
+   "fields": {
+    "question": "في جملة: أطعمت الأمُّ الطفلَ الحليبَ، ما إعراب كلمة «الحليبَ»؟",
+    "acceptable_answers": [
+     "مفعول به ثان"
+    ],
+    "explanation": "«أطعم» فعل ينصب مفعولين، فـ«الطفلَ» مفعول به أول، و«الحليبَ» مفعول به ثانٍ منصوب وعلامة نصبه الفتحة."
+   },
+   "kind": "wording",
+   "reason": "vowelling; replaced a grading note that was stored as the explanation",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001532",
+   "fields": {
+    "question": "ما إعراب كلمة «المجتهدُ» في جملة: جاء الطالبُ المجتهدُ؟",
+    "acceptable_answers": [
+     "نعت",
+     "صفة مرفوعة"
+    ]
+   },
+   "kind": "wording",
+   "reason": "vowelling; acceptable answers",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001533",
+   "fields": {
+    "question": "ما نوع التوكيد في جملة: جاء المعلمُ نفسُه؟",
+    "points": 300,
+    "explanation": "التوكيد المعنوي يكون بألفاظ مخصوصة مثل: نفس، عين، كل، جميع، كلا، كلتا، أما التوكيد اللفظي فيكون بتكرار اللفظ."
+   },
+   "kind": "mixed",
+   "reason": "school-level -> 300; explanation",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001534",
+   "fields": {
+    "question": "ما الأثر الإعرابي لـ«إنّ» وأخواتها حين تدخل على المبتدأ والخبر؟",
+    "explanation": "تنصب «إنّ» وأخواتها المبتدأ ويُسمّى اسمها، وترفع الخبر ويُسمّى خبرها، مثل: إنّ العلمَ نورٌ."
+   },
+   "kind": "wording",
+   "reason": "clearer wording; explanation",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001535",
+   "fields": {
+    "question": "ما إعراب كلمة «طالبين» وما علامة إعرابها في جملة: سلّمتُ على طالبين؟",
+    "acceptable_answers": [
+     "مجرور بالياء"
+    ]
+   },
+   "kind": "wording",
+   "reason": "wording; acceptable answers",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001539",
+   "fields": {
+    "question": "ما نوع الحال في جملة: جاء الطفلُ مسرورًا؟",
+    "acceptable_answers": [
+     "مفردة",
+     "حال مفرد"
+    ],
+    "explanation": "الحال ثلاثة أنواع: مفردة (كلمة واحدة) مثل «مسرورًا»، وجملة، وشبه جملة."
+   },
+   "kind": "wording",
+   "reason": "question form; explanation",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001540",
+   "fields": {
+    "points": 300,
+    "explanation": "التمييز اسم نكرة منصوب يُذكر لإزالة الإبهام عمّا قبله، مثل: عندي عشرون كتابًا، وطاب الطالبُ نفسًا."
+   },
+   "kind": "mixed",
+   "reason": "school-level -> 300; explanation shortened",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001543",
+   "fields": {
+    "question": "ما إعراب كلمة «ركضًا» في جملة: ركضَ الطفلُ ركضًا؟",
+    "acceptable_answers": [
+     "مفعول مطلق منصوب"
+    ]
+   },
+   "kind": "wording",
+   "reason": "vowelling; acceptable answers",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001544",
+   "fields": {
+    "question": "ما محل جملة «تحسّنَ» من الإعراب في جملة: الطقسُ تحسّنَ فجأةً؟",
+    "correct_answer": "في محل رفع خبر",
+    "acceptable_answers": [
+     "جملة فعلية في محل رفع خبر",
+     "خبر"
+    ],
+    "points": 400,
+    "explanation": "جملة «تحسّن» فعلية وقعت خبرًا للمبتدأ «الطقسُ»، فهي في محل رفع خبر."
+   },
+   "kind": "mixed",
+   "reason": "the old wording half-answered itself; 400",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001545",
+   "fields": {
+    "question": "ما إعراب كلمة «المجتهدينَ» في جملة: كافأ المديرُ الطلابَ المجتهدينَ؟",
+    "correct_answer": "نعت منصوب",
+    "acceptable_answers": [
+     "صفة منصوبة",
+     "نعت منصوب بالياء"
+    ],
+    "explanation": "«المجتهدين» نعت لـ«الطلابَ» المنصوب فهو منصوب مثله، وعلامة نصبه الياء لأنه جمع مذكر سالم."
+   },
+   "kind": "wording",
+   "reason": "answer 'نعت أو صفة' was incomplete; ask one thing",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001547",
+   "fields": {
+    "question": "ما إعراب كلمة «الورقةُ» في جملة: كُتِبَتِ الورقةُ؟",
+    "acceptable_answers": [
+     "نائب فاعل"
+    ],
+    "explanation": "الفعل «كُتبت» مبني للمجهول، فـ«الورقةُ» نائب فاعل مرفوع حلّ محل الفاعل المحذوف."
+   },
+   "kind": "wording",
+   "reason": "vowelling; explanation",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001551",
+   "fields": {
+    "points": 200
+   },
+   "kind": "difficulty",
+   "reason": "basic idafa -> 200",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001553",
+   "fields": {
+    "question": "ما نوع «إلا» في جملة: حضر الطلابُ إلا طالبًا؟",
+    "points": 100,
+    "acceptable_answers": [
+     "حرف استثناء",
+     "أداة الاستثناء"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "basic -> 100",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001554",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "school-level -> 300",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001555",
+   "fields": {
+    "question": "ما الأنواع الثلاثة لخبر «كان» وأخواتها؟",
+    "correct_answer": "مفرد، جملة، شبه جملة",
+    "acceptable_answers": [
+     "مفرد وجملة وشبه جملة"
+    ],
+    "points": 300,
+    "explanation": "يأتي خبر كان مفردًا (كان الجوُّ جميلًا)، وجملة (كان الطالبُ يقرأ)، وشبه جملة (كان الكتابُ على المكتب)."
+   },
+   "kind": "mixed",
+   "reason": "question form; school-level -> 300",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001556",
+   "fields": {
+    "question": "ماذا يُسمّى الاسم الذي يدل على اثنين أو اثنتين بزيادة ألف ونون أو ياء ونون في آخره؟",
+    "points": 100
+   },
+   "kind": "mixed",
+   "reason": "basic -> 100; clearer definition",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001559",
+   "fields": {
+    "points": 300,
+    "acceptable_answers": [
+     "ظرف",
+     "ظرف الزمان والمكان"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "school-level -> 300",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001560",
+   "fields": {
+    "question": "ما نوع الجملة في قولنا: «اكتبِ الدرسَ» من حيث الخبر والإنشاء؟",
+    "correct_answer": "إنشائية طلبية",
+    "acceptable_answers": [
+     "إنشائية",
+     "طلبية",
+     "جملة إنشائية",
+     "جملة طلبية"
+    ],
+    "points": 300,
+    "explanation": "الجملة الخبرية تحتمل الصدق والكذب، أما «اكتبِ الدرسَ» فأمر لا يحتملهما، فهي جملة إنشائية طلبية."
+   },
+   "kind": "mixed",
+   "reason": "reported: players answered 'جملة فعلية' (also true); question now says which classification; 300",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001563",
+   "fields": {
+    "points": 200,
+    "acceptable_answers": [
+     "فعل",
+     "فَعَلَ",
+     "الفاء والعين واللام"
+    ]
+   },
+   "kind": "mixed",
+   "reason": "taught in school -> 200",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001564",
+   "fields": {
+    "acceptable_answers": [
+     "التعريف والتخصيص"
+    ]
+   },
+   "kind": "wording",
+   "reason": "accept 'و'",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001565",
+   "fields": {
+    "points": 400,
+    "acceptable_answers": [
+     "سببي"
+    ],
+    "explanation": "النعت السببي يصف اسمًا مرتبطًا بالمنعوت لا المنعوت نفسه، فـ«الكريمُ» هنا صفة للأب لا للرجل."
+   },
+   "kind": "mixed",
+   "reason": "taught in school -> 400",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001566",
+   "fields": {
+    "points": 400,
+    "acceptable_answers": [
+     "تمييز ذات",
+     "ملفوظ"
+    ],
+    "explanation": "التمييز الملفوظ (تمييز الذات) يزيل الإبهام عن اسم قبله يدل على وزن أو كيل أو مساحة أو عدد، و«رطلًا» اسم وزن، فـ«زيتًا» تمييز ملفوظ."
+   },
+   "kind": "mixed",
+   "reason": "explanation shortened; 400",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0001568",
+   "fields": {
+    "points": 400,
+    "acceptable_answers": [
+     "النصب",
+     "منصوب وجوبًا"
+    ],
+    "explanation": "المستثنى بـ«إلا» يجب نصبه إذا كان الكلام تامًّا موجبًا (مثبتًا)، كما في: حضر الطلابُ إلا زيدًا."
+   },
+   "kind": "mixed",
+   "reason": "explanation was confusing (it used a negative example); 400",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "id": "Q0002202",
+   "fields": {
+    "points": 300
+   },
+   "kind": "difficulty",
+   "reason": "school-level rule -> 300",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  }
+ ],
+ "remove": [
+  {
+   "id": "Q0000179",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0000817 (shortest surah); also unfair because العصر has 3 verses like الكوثر"
+  },
+  {
+   "id": "Q0000181",
+   "reason_code": "duplicate",
+   "reason": "reported; same fact as Q0000822, and ambiguous because the basmala contains meem"
+  },
+  {
+   "id": "Q0000185",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0000373 (الفرقان name of the Quran) in كلمات_قرآنية"
+  },
+  {
+   "id": "Q0000208",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0000796 (first revelation from Al-Alaq)"
+  },
+  {
+   "id": "Q0000681",
+   "reason_code": "too_easy",
+   "reason": "completing Al-Ikhlas: every Muslim child knows it"
+  },
+  {
+   "id": "Q0000683",
+   "reason_code": "too_easy",
+   "reason": "completing Al-Fatiha: recited in every prayer, nobody can get it wrong"
+  },
+  {
+   "id": "Q0000687",
+   "reason_code": "duplicate",
+   "reason": "same verse (البقرة 153) as Q0000686"
+  },
+  {
+   "id": "Q0000725",
+   "reason_code": "too_easy",
+   "reason": "«إنا لله وإنا إليه راجعون» is an everyday phrase; nobody can get it wrong"
+  },
+  {
+   "id": "Q0000727",
+   "reason_code": "duplicate",
+   "reason": "same blank and answer (يسرا) as Q0000685"
+  },
+  {
+   "id": "Q0000805",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0000184 (أم الكتاب)"
+  },
+  {
+   "id": "Q0000808",
+   "reason_code": "too_easy",
+   "reason": "Al-Baqarah against three tiny surahs; also repeats Q0000177"
+  },
+  {
+   "id": "Q0000810",
+   "reason_code": "ambiguous",
+   "reason": "last surah revealed is a matter of scholarly disagreement; avoid"
+  },
+  {
+   "id": "Q0000811",
+   "reason_code": "duplicate",
+   "reason": "same question as Q0000210 (السبع المثاني)"
+  },
+  {
+   "id": "Q0000374",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0000439 (الزقوم شجرة في النار)"
+  },
+  {
+   "id": "Q0000381",
+   "reason_code": "too_easy",
+   "reason": "«عبوسًا» is everyday Arabic (عابس); the answer is the word itself; phrase answer hard to judge"
+  },
+  {
+   "id": "Q0000408",
+   "reason_code": "too_easy",
+   "reason": "يسر = سهولة is obvious; distractor 'راحة' is arguably also correct"
+  },
+  {
+   "id": "Q0000409",
+   "reason_code": "ambiguous",
+   "reason": "«الكتاب» also means التوراة/الإنجيل, صحيفة الأعمال, اللوح المحفوظ; distractors absurd"
+  },
+  {
+   "id": "Q0000411",
+   "reason_code": "too_easy",
+   "reason": "تجري = تتحرك, given away"
+  },
+  {
+   "id": "Q0000412",
+   "reason_code": "too_easy",
+   "reason": "غفور = كثير المغفرة, given away by the root"
+  },
+  {
+   "id": "Q0000413",
+   "reason_code": "too_easy",
+   "reason": "الصادقين = الذين لا يكذبون: nobody can get it wrong"
+  },
+  {
+   "id": "Q0000414",
+   "reason_code": "too_easy",
+   "reason": "absurd false statement (الرحمن = القوي)"
+  },
+  {
+   "id": "Q0000415",
+   "reason_code": "bad_true_false",
+   "reason": "definitional and trivial"
+  },
+  {
+   "id": "Q0000416",
+   "reason_code": "too_easy",
+   "reason": "العليم = الذي يعلم, given away by the root"
+  },
+  {
+   "id": "Q0000418",
+   "reason_code": "ambiguous",
+   "reason": "«الحق» has many Quranic meanings (الله، العدل، القرآن، الثابت); absurd distractors"
+  },
+  {
+   "id": "Q0000422",
+   "reason_code": "too_easy",
+   "reason": "الآخرة = الحياة بعد الموت with absurd distractors"
+  },
+  {
+   "id": "Q0000423",
+   "reason_code": "too_easy",
+   "reason": "absurd false statement (الفساد = الإصلاح)"
+  },
+  {
+   "id": "Q0000428",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0000387 (الكوثر نهر في الجنة); absurd distractors"
+  },
+  {
+   "id": "Q0000431",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0000373 (الفرقان); absurd distractors"
+  },
+  {
+   "id": "Q0000434",
+   "reason_code": "too_easy",
+   "reason": "absurd false statement (الظلمات = النور)"
+  },
+  {
+   "id": "Q0000435",
+   "reason_code": "too_easy",
+   "reason": "البينات = الأدلة الواضحة is given away by the word"
+  },
+  {
+   "id": "Q0000436",
+   "reason_code": "too_easy",
+   "reason": "أزواج = زوجات, no knowledge needed"
+  },
+  {
+   "id": "Q0000441",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0000383 (الطور = الجبل)"
+  },
+  {
+   "id": "Q0000444",
+   "reason_code": "too_easy",
+   "reason": "absurd false statement (الرجز = الطهارة); الرجز is covered by Q0000380/Q0000429"
+  },
+  {
+   "id": "Q0000445",
+   "reason_code": "bad_true_false",
+   "reason": "truth depends on definitions: scholars distinguish الحمد from الشكر"
+  },
+  {
+   "id": "Q0000455",
+   "reason_code": "bad_true_false",
+   "reason": "odd constructed false statement (المرجان = المرج أو البحر)"
+  },
+  {
+   "id": "Q0000456",
+   "reason_code": "off_topic",
+   "reason": "«المعيد» is not a name used in the Quran (only the verb يعيد); meaning is transparent"
+  },
+  {
+   "id": "Q0001522",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0001518 (simple مفعول به منصوب)"
+  },
+  {
+   "id": "Q0001527",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0001518 (simple مفعول به منصوب)"
+  },
+  {
+   "id": "Q0001537",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0001523 (simple فاعل مرفوع)"
+  },
+  {
+   "id": "Q0001538",
+   "reason_code": "too_easy",
+   "reason": "reported; plural of مدرسة is vocabulary every speaker knows, not grammar"
+  },
+  {
+   "id": "Q0001541",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0001518 (simple مفعول به منصوب)"
+  },
+  {
+   "id": "Q0001546",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0001547 (نائب الفاعل)"
+  },
+  {
+   "id": "Q0001548",
+   "reason_code": "duplicate",
+   "reason": "same fact and example as Q0002202 (لم يسعَ - حذف حرف العلة)"
+  },
+  {
+   "id": "Q0001549",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0001518 (simple مفعول به منصوب), rated 300"
+  },
+  {
+   "id": "Q0001550",
+   "reason_code": "too_easy",
+   "reason": "'which is the preposition in ذهبت إلى المدرسة' - given away"
+  },
+  {
+   "id": "Q0001552",
+   "reason_code": "too_easy",
+   "reason": "الجملة الاسمية تبدأ باسم - the answer is in the name"
+  },
+  {
+   "id": "Q0001561",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0001534 (إنّ تنصب المبتدأ)"
+  },
+  {
+   "id": "Q0001562",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0002203 (المضارع مع نون النسوة مبني على السكون)"
+  },
+  {
+   "id": "Q0002204",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0002436 (الجر بالكسرة الظاهرة)"
+  },
+  {
+   "id": "Q0002435",
+   "reason_code": "bad_true_false",
+   "reason": "compound statement (two rules joined) and same fact as Q0002200"
+  },
+  {
+   "id": "Q0002437",
+   "reason_code": "duplicate",
+   "reason": "same fact as Q0002201 (الممنوع من الصرف يجر بالفتحة)"
+  },
+  {
+   "id": "Q0002441",
+   "reason_code": "duplicate",
+   "reason": "same fact and example as Q0002198 (المثنى يرفع بالألف: الطالبان)"
+  }
+ ],
+ "add": [
+  {
+   "type": "true_false",
+   "points": 100,
+   "question": "آخر سورة في ترتيب المصحف هي سورة الفلق.",
+   "correct_answer": "False",
+   "explanation": "آخر سورة في المصحف هي سورة الناس (رقم 114)، وتسبقها سورة الفلق (113).",
+   "source": "https://api.alquran.cloud/v1/meta",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "true_false",
+   "points": 100,
+   "question": "تبدأ سورة البقرة بالحروف المقطعة «الم».",
+   "correct_answer": "True",
+   "explanation": "تبدأ سورة البقرة بقوله تعالى: «الم * ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ».",
+   "source": "https://quran.com/2/1",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "true_false",
+   "points": 300,
+   "question": "تبدأ سورة النجم بقوله تعالى: «سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا».",
+   "correct_answer": "False",
+   "explanation": "هذه الآية هي أول سورة الإسراء، أما سورة النجم فتبدأ بقوله تعالى: «وَالنَّجْمِ إِذَا هَوَىٰ».",
+   "source": "https://quran.com/17/1",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "true_false",
+   "points": 300,
+   "question": "يبدأ الجزء التاسع والعشرون من القرآن الكريم بسورة الملك.",
+   "correct_answer": "True",
+   "explanation": "يبدأ الجزء 29 (جزء تبارك) بسورة الملك: «تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ»، ويبدأ الجزء 30 بسورة النبأ.",
+   "source": "https://api.alquran.cloud/v1/meta",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "true_false",
+   "points": 400,
+   "question": "تقع آية الكرسي في الجزء الثاني من القرآن الكريم.",
+   "correct_answer": "False",
+   "explanation": "آية الكرسي هي الآية 255 من سورة البقرة، وتقع في الجزء الثالث الذي يبدأ بالآية 253: «تِلْكَ الرُّسُلُ».",
+   "source": "https://api.alquran.cloud/v1/meta",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "true_false",
+   "points": 500,
+   "question": "سورة الشعراء هي ثانية سور القرآن الكريم في عدد الآيات بعد سورة البقرة.",
+   "correct_answer": "True",
+   "explanation": "عدد آيات سورة الشعراء 227 آية، وهي الثانية بعد البقرة (286)، ثم الأعراف (206) وآل عمران (200).",
+   "source": "https://api.alquran.cloud/v1/meta",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "true_false",
+   "points": 500,
+   "question": "تبدأ سورة الأحزاب بقوله تعالى: «يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ».",
+   "correct_answer": "False",
+   "explanation": "تبدأ سورة الأحزاب بقوله تعالى: «يَا أَيُّهَا النَّبِيُّ اتَّقِ اللَّهَ»، أما «يا أيها الناس اتقوا ربكم» فافتتاح سورتي النساء والحج.",
+   "source": "https://quran.com/33/1",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "true_false",
+   "points": 500,
+   "question": "أول الحواميم (السور المبدوءة بـ«حم») في ترتيب المصحف هي سورة فصلت.",
+   "correct_answer": "False",
+   "explanation": "أول الحواميم في ترتيب المصحف سورة غافر (40)، ثم فصلت والشورى والزخرف والدخان والجاثية والأحقاف.",
+   "source": "https://quran.com/40/1",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "كم مرة تكررت آية «فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ» في سورة الرحمن؟",
+   "options": [
+    "21",
+    "29",
+    "31",
+    "33"
+   ],
+   "correct_answer": "31",
+   "explanation": "تكررت هذه الآية في سورة الرحمن 31 مرة، أولها الآية 13 وآخرها الآية 77.",
+   "source": "https://api.alquran.cloud/v1/surah/55",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "كم مرة تكررت آية «وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ» في سورة المرسلات؟",
+   "options": [
+    "5",
+    "7",
+    "10",
+    "12"
+   ],
+   "correct_answer": "10",
+   "explanation": "تكررت هذه الآية في سورة المرسلات 10 مرات، أولها الآية 15 وآخرها الآية 49.",
+   "source": "https://api.alquran.cloud/v1/surah/77",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "ما السورة التي قال عنها ابن عباس رضي الله عنهما: «تلك سورة بدر»؟",
+   "options": [
+    "الأنفال",
+    "آل عمران",
+    "الأحزاب",
+    "الحشر"
+   ],
+   "correct_answer": "الأنفال",
+   "explanation": "في صحيح مسلم أن سعيد بن جبير سأل ابن عباس عن سورة الأنفال فقال: «تلك سورة بدر»، لأنها نزلت في غزوة بدر.",
+   "source": "https://dorar.net/h/M7fCaNDk",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "كم عدد سور القرآن الكريم التي تبدأ بعبارة «الحمد لله»؟",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "correct_answer": "5",
+   "explanation": "خمس سور تبدأ بـ«الحمد لله»: الفاتحة والأنعام والكهف وسبأ وفاطر.",
+   "source": "https://fraz.journals.ekb.eg/article_303479.html",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "text",
+   "points": 500,
+   "question": "ما السورة التي تبدأ بالحروف المقطعة «حم * عسق»؟",
+   "correct_answer": "الشورى",
+   "acceptable_answers": [
+    "سورة الشورى"
+   ],
+   "explanation": "سورة الشورى (42) هي السورة الوحيدة التي تبدأ بـ«حم * عسق».",
+   "source": "https://quran.com/42/1",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "text",
+   "points": 500,
+   "question": "ما السورة التي قال عنها ابن عباس رضي الله عنهما: «بل هي الفاضحة»، لكثرة ما ذكرت من أحوال المنافقين؟",
+   "correct_answer": "التوبة",
+   "acceptable_answers": [
+    "براءة",
+    "سورة التوبة",
+    "سورة براءة"
+   ],
+   "explanation": "روى البخاري ومسلم أن ابن عباس قال عن سورة التوبة: «هي الفاضحة، ما زالت تنزل: ومنهم، ومنهم» حتى ظنوا أنها لا تُبقي أحدًا إلا ذكرته.",
+   "source": "https://dorar.net/h/M7fCaNDk",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "text",
+   "points": 400,
+   "question": "كم مرة ورد اسم «محمد» صراحةً في القرآن الكريم؟",
+   "correct_answer": "4",
+   "acceptable_answers": [
+    "أربع مرات",
+    "4 مرات",
+    "أربع"
+   ],
+   "explanation": "ورد اسم «محمد» 4 مرات: آل عمران 144، والأحزاب 40، ومحمد 2، والفتح 29، وورد اسم «أحمد» مرة في سورة الصف (6).",
+   "source": "https://quran.com/48/29",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "text",
+   "points": 400,
+   "question": "ما اسم الصحابي الوحيد الذي ذُكر اسمه صراحةً في القرآن الكريم؟",
+   "correct_answer": "زيد بن حارثة",
+   "acceptable_answers": [
+    "زيد"
+   ],
+   "explanation": "ورد اسمه في سورة الأحزاب (37): «فَلَمَّا قَضَىٰ زَيْدٌ مِّنْهَا وَطَرًا»، وهو زيد بن حارثة مولى النبي ﷺ.",
+   "source": "https://quran.com/33/37",
+   "category_id": "القرآن_الكريم"
+  },
+  {
+   "type": "true_false",
+   "points": 100,
+   "question": "«الْحُطَمَة» في قوله تعالى: «كَلَّا لَيُنبَذَنَّ فِي الْحُطَمَةِ» اسم من أسماء الجنة.",
+   "correct_answer": "False",
+   "explanation": "الحطمة اسم من أسماء النار، وفسّرتها السورة نفسها: «نَارُ اللَّهِ الْمُوقَدَةُ» (الهمزة: 6).",
+   "source": "https://quran.com/104/4-6",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "true_false",
+   "points": 100,
+   "question": "«الْقَارِعَة» في قوله تعالى: «الْقَارِعَةُ * مَا الْقَارِعَةُ» اسم من أسماء يوم القيامة.",
+   "correct_answer": "True",
+   "explanation": "القارعة من أسماء يوم القيامة، سُمّيت بذلك لأنها تقرع القلوب بأهوالها.",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/101:1",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "true_false",
+   "points": 200,
+   "question": "«أَبَابِيل» في قوله تعالى: «وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ» اسم لنوع معيّن من الطيور.",
+   "correct_answer": "False",
+   "explanation": "أبابيل ليست اسم نوع من الطير، بل معناها جماعات متتابعة، وفي الميسر: «وبعث عليهم طيرًا في جماعات متتابعة».",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/105:3",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "true_false",
+   "points": 200,
+   "question": "«سِجِّيل» في قوله تعالى: «تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ» يعني الطين المتحجّر.",
+   "correct_answer": "True",
+   "explanation": "السجيل هو الطين المتحجّر، وفي الميسر: «تقذفهم بحجارة من طين متحجِّر» (الفيل: 4).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/105:3",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "true_false",
+   "points": 200,
+   "question": "«النَّفَّاثَات فِي الْعُقَد» في سورة الفلق هم الحاسدون.",
+   "correct_answer": "False",
+   "explanation": "النفاثات في العقد هن الساحرات اللاتي ينفثن في العقد، أما الحاسد فذُكر بعدها: «وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ».",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/113:4",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "true_false",
+   "points": 300,
+   "question": "«الصَّاخَّة» في قوله تعالى: «فَإِذَا جَاءَتِ الصَّاخَّةُ» من أسماء يوم القيامة.",
+   "correct_answer": "True",
+   "explanation": "الصاخة من أسماء يوم القيامة، وهي الصيحة التي تصمّ الأسماع من هولها (عبس: 33).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/80:33",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "true_false",
+   "points": 300,
+   "question": "«الْخَنَّاس» في سورة الناس هو الشيطان الذي يتأخر ويختفي إذا ذُكر الله.",
+   "correct_answer": "True",
+   "explanation": "الخناس من الخنوس وهو التأخر والاختفاء، فالشيطان يوسوس عند الغفلة ويخنس عند ذكر الله.",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/114:4",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "true_false",
+   "points": 400,
+   "question": "«سِجِّين» المذكور في سورة المطففين هو الموضع الذي فيه كتاب أعمال الأبرار.",
+   "correct_answer": "False",
+   "explanation": "قال تعالى: «كَلَّا إِنَّ كِتَابَ الْفُجَّارِ لَفِي سِجِّينٍ»، أما كتاب الأبرار ففي «عِلِّيِّين» (المطففين: 18).",
+   "source": "https://quran.com/83/7",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "true_false",
+   "points": 400,
+   "question": "«الزَّمْهَرِير» في قوله تعالى: «لَا يَرَوْنَ فِيهَا شَمْسًا وَلَا زَمْهَرِيرًا» يعني شدة البرد.",
+   "correct_answer": "True",
+   "explanation": "الزمهرير هو البرد الشديد، والمعنى أن أهل الجنة لا يرون فيها حرّ شمس ولا شدة برد (الإنسان: 13).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/76:13",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "true_false",
+   "points": 500,
+   "question": "«السُّنْدُس» في وصف ثياب أهل الجنة هو الحرير الغليظ.",
+   "correct_answer": "False",
+   "explanation": "السندس رقيق الحرير، أما الحرير الغليظ فهو «الإستبرق»، كما في قوله تعالى: «ثِيَابًا خُضْرًا مِّن سُندُسٍ وَإِسْتَبْرَقٍ» (الكهف: 31).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/18:31",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "true_false",
+   "points": 500,
+   "question": "«دُسُر» في قوله تعالى: «وَحَمَلْنَاهُ عَلَىٰ ذَاتِ أَلْوَاحٍ وَدُسُرٍ» تعني الأشرعة.",
+   "correct_answer": "False",
+   "explanation": "الدسر هي المسامير التي شُدّت بها ألواح سفينة نوح عليه السلام، وفي الميسر: «على سفينة ذات ألواح ومسامير شُدَّت بها».",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/54:13",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "true_false",
+   "points": 500,
+   "question": "«الأحقاف» التي سُمّيت بها سورة الأحقاف كانت منازل قوم ثمود.",
+   "correct_answer": "False",
+   "explanation": "الأحقاف الرمال المرتفعة جنوب الجزيرة العربية، وكانت منازل قوم عاد الذين أرسل إليهم هود عليه السلام (الأحقاف: 21).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/46:21",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "multiple_choice",
+   "points": 100,
+   "question": "ما معنى «تَنْهَرْ» في قوله تعالى: «وَأَمَّا السَّائِلَ فَلَا تَنْهَرْ»؟",
+   "options": [
+    "تزجره بغلظة",
+    "تعطيه كثيرًا",
+    "تسأله عن حاله",
+    "تمشي معه"
+   ],
+   "correct_answer": "تزجره بغلظة",
+   "explanation": "النهر هو الزجر بغلظة، والمعنى: لا تردّ السائل بقسوة، بل أعطه أو ردّه ردًّا جميلًا (الضحى: 10).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/93:10",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "ما معنى «فُرَات» في قوله تعالى: «هَٰذَا عَذْبٌ فُرَاتٌ وَهَٰذَا مِلْحٌ أُجَاجٌ»؟",
+   "options": [
+    "شديد العذوبة",
+    "نهر الفرات في العراق",
+    "شديد الملوحة",
+    "الماء الراكد"
+   ],
+   "correct_answer": "شديد العذوبة",
+   "explanation": "الفرات هو الماء الشديد العذوبة، أما الأجاج فهو الشديد الملوحة (الفرقان: 53).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/25:53",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "ما معنى «جَاثِيَة» في قوله تعالى: «وَتَرَىٰ كُلَّ أُمَّةٍ جَاثِيَةً»؟",
+   "options": [
+    "باركة على ركبها",
+    "هاربة مسرعة",
+    "ساجدة على وجهها",
+    "متفرقة في الأرض"
+   ],
+   "correct_answer": "باركة على ركبها",
+   "explanation": "جاثية أي باركة على الركب من شدة الهول، وفي الميسر: «جاثمين على رُكَبهم» (الجاثية: 28).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/45:28",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "ما معنى «نَمَارِق» في قوله تعالى: «وَنَمَارِقُ مَصْفُوفَةٌ»؟",
+   "options": [
+    "الوسائد",
+    "الأكواب",
+    "البسط والسجاد",
+    "الأسرّة"
+   ],
+   "correct_answer": "الوسائد",
+   "explanation": "النمارق هي الوسائد، وفي الميسر: «ووسائد مصفوفة، الواحدة جنب الأخرى»، أما البسط فهي «الزرابي» (الغاشية: 15-16).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/88:15",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "ما معنى «زُخْرُف» في قوله تعالى: «أَوْ يَكُونَ لَكَ بَيْتٌ مِّن زُخْرُفٍ»؟",
+   "options": [
+    "الذهب",
+    "الرخام",
+    "الفضة",
+    "الياقوت"
+   ],
+   "correct_answer": "الذهب",
+   "explanation": "الزخرف هنا الذهب، وفي الميسر: «أو يكون لك بيت من ذهب» (الإسراء: 93).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/17:93",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "text",
+   "points": 100,
+   "question": "ما معنى «أَفْوَاجًا» في قوله تعالى: «وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا»؟",
+   "correct_answer": "جماعات",
+   "acceptable_answers": [
+    "جماعات جماعات",
+    "جماعات متتابعة",
+    "زرافات"
+   ],
+   "explanation": "الأفواج الجماعات، أي يدخل الناس في الإسلام جماعة بعد جماعة (النصر: 2).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/110:2",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "text",
+   "points": 100,
+   "question": "ما معنى «القِسْطَاس» في قوله تعالى: «وَزِنُوا بِالْقِسْطَاسِ الْمُسْتَقِيمِ»؟",
+   "correct_answer": "الميزان",
+   "acceptable_answers": [
+    "ميزان",
+    "الميزان العادل"
+   ],
+   "explanation": "القسطاس هو الميزان، وفي الميسر: «وزِنوا بالميزان السوي» (الإسراء: 35).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/17:35",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "text",
+   "points": 200,
+   "question": "ما معنى «تَبَّتْ» في قوله تعالى: «تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ»؟",
+   "correct_answer": "خسرت",
+   "acceptable_answers": [
+    "هلكت",
+    "خابت",
+    "خسرت وهلكت"
+   ],
+   "explanation": "تبّت أي خسرت وهلكت، والآية دعاء على أبي لهب بالخسران، ثم خبر بأنه قد خسر (المسد: 1).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/111:1",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "text",
+   "points": 300,
+   "question": "ما معنى «الأَجْدَاث» في قوله تعالى: «فَإِذَا هُم مِّنَ الْأَجْدَاثِ إِلَىٰ رَبِّهِمْ يَنسِلُونَ»؟",
+   "correct_answer": "القبور",
+   "acceptable_answers": [
+    "قبور"
+   ],
+   "explanation": "الأجداث جمع جَدَث وهو القبر، والمعنى أنهم يخرجون من قبورهم مسرعين إلى ربهم (يس: 51).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/36:51",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "text",
+   "points": 400,
+   "question": "ما معنى «كَنُود» في قوله تعالى: «إِنَّ الْإِنسَانَ لِرَبِّهِ لَكَنُودٌ»؟",
+   "correct_answer": "جحود",
+   "acceptable_answers": [
+    "الجحود",
+    "كفور",
+    "الكفور",
+    "جحود لنعم الله"
+   ],
+   "explanation": "الكنود هو الجحود الكفور لنعم ربه، وفي الميسر: «إن الإنسان لِنعم ربه لَجحود» (العاديات: 6).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/100:6",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "text",
+   "points": 500,
+   "question": "ما معنى «سَرْمَدًا» في قوله تعالى: «قُلْ أَرَأَيْتُمْ إِن جَعَلَ اللَّهُ عَلَيْكُمُ اللَّيْلَ سَرْمَدًا»؟",
+   "correct_answer": "دائمًا",
+   "acceptable_answers": [
+    "دائما",
+    "الدائم",
+    "مستمرا",
+    "دائما بلا انقطاع"
+   ],
+   "explanation": "السرمد هو الدائم الذي لا ينقطع، وفي الميسر: «إن جعل الله عليكم الليل دائمًا إلى يوم القيامة» (القصص: 71).",
+   "source": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/28:71",
+   "category_id": "كلمات_قرآنية"
+  },
+  {
+   "type": "true_false",
+   "points": 200,
+   "question": "«لعلّ» من أخوات «كان».",
+   "correct_answer": "False",
+   "explanation": "«لعلّ» من أخوات «إنّ»، فهي تنصب الاسم وترفع الخبر، مثل: لعلّ الفرجَ قريبٌ.",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "type": "true_false",
+   "points": 200,
+   "question": "«كي» من أدوات جزم الفعل المضارع.",
+   "correct_answer": "False",
+   "explanation": "«كي» من نواصب الفعل المضارع، مثل: جئتُ كي أتعلّمَ، أما أدوات الجزم فمنها: لم، لمّا، لا الناهية، لام الأمر.",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "type": "true_false",
+   "points": 300,
+   "question": "تُنصب الأسماء الخمسة بالألف نيابةً عن الفتحة، مثل: إنّ أباكَ كريمٌ.",
+   "correct_answer": "True",
+   "explanation": "الأسماء الخمسة (أب، أخ، حم، فو، ذو) تُرفع بالواو وتُنصب بالألف وتُجرّ بالياء.",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "type": "true_false",
+   "points": 400,
+   "question": "المنادى المضاف يُبنى على الضم في محل نصب، مثل: يا عبد الله.",
+   "correct_answer": "False",
+   "explanation": "المنادى المضاف منصوب معرب، فنقول: يا عبدَ اللهِ، أما المنادى العلم المفرد فهو الذي يُبنى على الضم، مثل: يا محمدُ.",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "type": "true_false",
+   "points": 500,
+   "question": "«عسى» فعل متصرف يأتي منه المضارع والأمر.",
+   "correct_answer": "False",
+   "explanation": "«عسى» فعل جامد لا يأتي منه مضارع ولا أمر، وهو من أفعال الرجاء.",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "type": "true_false",
+   "points": 500,
+   "question": "اسم «لا» النافية للجنس يُبنى على الفتح إذا كان مضافًا، مثل: لا طالب علم مذمومٌ.",
+   "correct_answer": "False",
+   "explanation": "اسم «لا» النافية للجنس يكون معربًا منصوبًا إذا كان مضافًا، فنقول: لا طالبَ علمٍ مذمومٌ، ويُبنى فقط إذا كان مفردًا مثل: لا رجلَ في الدار.",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "type": "true_false",
+   "points": 500,
+   "question": "«ما» في أسلوب التعجب «ما أجملَ السماءَ!» تُعرب مبتدأً.",
+   "correct_answer": "True",
+   "explanation": "«ما» التعجبية نكرة تامة بمعنى «شيء» مبنية على السكون في محل رفع مبتدأ، والجملة الفعلية بعدها «أجملَ السماءَ» في محل رفع خبر.",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "ما إعراب كلمة «علمًا» في جملة: ازدادَ الطالبُ علمًا؟",
+   "options": [
+    "حال منصوبة",
+    "مفعول به منصوب",
+    "تمييز منصوب",
+    "مفعول مطلق منصوب"
+   ],
+   "correct_answer": "تمييز منصوب",
+   "explanation": "«علمًا» تمييز نسبة (ملحوظ) يزيل الإبهام عن نسبة الزيادة إلى الطالب، والفعل «ازداد» لازم لا ينصب مفعولًا به.",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "ما نوع الواو في جملة: جاءَ محمدٌ والشمسُ طالعةٌ؟",
+   "options": [
+    "واو العطف",
+    "واو الحال",
+    "واو المعية",
+    "واو القسم"
+   ],
+   "correct_answer": "واو الحال",
+   "explanation": "الواو هنا واو الحال، والجملة الاسمية بعدها «الشمسُ طالعةٌ» في محل نصب حال تبيّن هيئة وقت المجيء.",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "ما محل جملة «يضحكُ» من الإعراب في جملة: جاءَ الطفلُ يضحكُ؟",
+   "options": [
+    "في محل رفع خبر",
+    "في محل نصب حال",
+    "في محل جر نعت",
+    "لا محل لها من الإعراب"
+   ],
+   "correct_answer": "في محل نصب حال",
+   "explanation": "جاءت الجملة الفعلية «يضحك» بعد اسم معرفة «الطفلُ» تبيّن هيئته، فهي في محل نصب حال، والقاعدة: الجمل بعد المعارف أحوال.",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "type": "multiple_choice",
+   "points": 400,
+   "question": "ما إعراب كلمة «النيلَ» في جملة: سرتُ والنيلَ؟",
+   "options": [
+    "اسم معطوف منصوب",
+    "مفعول معه منصوب",
+    "مفعول به منصوب",
+    "حال منصوبة"
+   ],
+   "correct_answer": "مفعول معه منصوب",
+   "explanation": "الواو هنا واو المعية بمعنى «مع»، و«النيلَ» مفعول معه منصوب، ولا يصح العطف لأن النيل لا يسير مع المتكلم.",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "ما إعراب كلمة «عليٌّ» في جملة: ما حضرَ إلا عليٌّ؟",
+   "options": [
+    "مستثنى منصوب",
+    "فاعل مرفوع",
+    "بدل مرفوع",
+    "مبتدأ مؤخر مرفوع"
+   ],
+   "correct_answer": "فاعل مرفوع",
+   "explanation": "الاستثناء هنا مفرّغ (حُذف المستثنى منه والكلام منفي)، فيُعرب ما بعد «إلا» بحسب موقعه، و«عليٌّ» فاعل للفعل «حضر».",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "type": "multiple_choice",
+   "points": 500,
+   "question": "ما إعراب كلمة «سبحانَ» في قولنا: سبحانَ اللهِ؟",
+   "options": [
+    "مفعول مطلق منصوب لفعل محذوف",
+    "مفعول به منصوب",
+    "ظرف زمان منصوب",
+    "منادى منصوب"
+   ],
+   "correct_answer": "مفعول مطلق منصوب لفعل محذوف",
+   "explanation": "«سبحانَ» مصدر منصوب على أنه مفعول مطلق لفعل محذوف تقديره «أُسبّح»، وهو مضاف ولفظ الجلالة مضاف إليه.",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "type": "text",
+   "points": 400,
+   "question": "ما الاسم الذي اشتهر به كتاب سيبويه في النحو؟",
+   "correct_answer": "الكتاب",
+   "acceptable_answers": [
+    "كتاب سيبويه"
+   ],
+   "explanation": "عُرف كتاب سيبويه باسم «الكتاب»، حتى صار النحاة يقولون: «قرأ الكتاب» فيُفهم أنه كتاب سيبويه.",
+   "source": "common knowledge (history of Arabic grammar)",
+   "category_id": "النحو"
+  },
+  {
+   "type": "text",
+   "points": 500,
+   "question": "ما اسم المسألة النحوية الشهيرة التي تناظر فيها سيبويه والكسائي في بغداد؟",
+   "correct_answer": "المسألة الزنبورية",
+   "acceptable_answers": [
+    "الزنبورية"
+   ],
+   "explanation": "سُمّيت بالزنبورية لأنها دارت حول قول العرب: «كنتُ أظن أن العقرب أشدّ لسعة من الزنبور فإذا هو هي» أو «فإذا هو إياها».",
+   "source": "common knowledge (history of Arabic grammar)",
+   "category_id": "النحو"
+  },
+  {
+   "type": "text",
+   "points": 400,
+   "question": "من مؤلف «الألفية» في النحو التي شرحها ابن عقيل؟",
+   "correct_answer": "ابن مالك",
+   "acceptable_answers": [
+    "محمد بن مالك",
+    "ابن مالك الأندلسي"
+   ],
+   "explanation": "ألّف ابن مالك الأندلسي منظومة «الألفية» في النحو والصرف، ومن أشهر شروحها «شرح ابن عقيل».",
+   "source": "common knowledge (history of Arabic grammar)",
+   "category_id": "النحو"
+  },
+  {
+   "type": "text",
+   "points": 400,
+   "question": "ماذا يُسمّى الاسم المعرب الذي آخره ألف لازمة، مثل: الفتى والعصا؟",
+   "correct_answer": "الاسم المقصور",
+   "acceptable_answers": [
+    "المقصور",
+    "اسم مقصور"
+   ],
+   "explanation": "الاسم المقصور تُقدَّر عليه الحركات الثلاث للتعذر، مثل: جاء الفتى، ورأيت الفتى، ومررت بالفتى.",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "type": "text",
+   "points": 500,
+   "question": "ماذا يُسمّى الاسم المعرب الذي آخره همزة قبلها ألف زائدة، مثل: صحراء وسماء؟",
+   "correct_answer": "الاسم الممدود",
+   "acceptable_answers": [
+    "الممدود",
+    "اسم ممدود"
+   ],
+   "explanation": "الاسم الممدود ما آخره همزة قبلها ألف زائدة، مثل: صحراء، سماء، بناء.",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  },
+  {
+   "type": "text",
+   "points": 500,
+   "question": "ماذا يُسمّى الأسلوب الذي يُحثّ فيه المخاطَب على أمر محمود بتكرار لفظه، مثل: الصدقَ الصدقَ؟",
+   "correct_answer": "الإغراء",
+   "acceptable_answers": [
+    "أسلوب الإغراء"
+   ],
+   "explanation": "الإغراء تنبيه المخاطب على أمر محمود ليفعله، والاسم فيه مفعول به منصوب لفعل محذوف تقديره «الزم»، ويقابله أسلوب التحذير مثل: إياك والكذبَ.",
+   "category_id": "النحو",
+   "source": "Sharh Ibn Aqil 'ala Alfiyyat Ibn Malik; Jami' al-Durus al-Arabiyya (mainstream Basran grammar)"
+  }
+ ]
+}

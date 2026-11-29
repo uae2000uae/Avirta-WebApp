@@ -85,9 +85,9 @@
     "explanation": "",
     "id": "Q0001337",
     "points": 200,
-    "question": "Name the British luxury car brand with a winged 'B' logo.",
+    "question": "Which British luxury car brand has a winged 'B' logo?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -145,27 +145,14 @@
   {
     "active": true,
     "category_id": "cars",
-    "correct_answer": "Lexus",
-    "created_at": "2026-07-04T17:39:00",
-    "explanation": "",
-    "id": "Q0001342",
-    "points": 200,
-    "question": "What is the luxury division of Toyota?",
-    "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
-    "use_count": 0
-  },
-  {
-    "active": true,
-    "category_id": "cars",
     "correct_answer": "Subaru",
     "created_at": "2026-07-04T17:39:00",
     "explanation": "",
     "id": "Q0001343",
     "points": 200,
-    "question": "Which car brand is associated with the Impreza model?",
+    "question": "Which car brand makes the Impreza?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -178,8 +165,13 @@
     "points": 200,
     "question": "What is the parent company of the Audi brand?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 0,
+    "acceptable_answers": [
+      "Volkswagen Group",
+      "VW",
+      "VW Group"
+    ]
   },
   {
     "active": true,
@@ -189,9 +181,9 @@
     "explanation": "",
     "id": "Q0001345",
     "points": 200,
-    "question": "Which car manufacturer is known for the F-150 truck?",
+    "question": "Which car manufacturer makes the F-150 pickup truck?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -214,10 +206,10 @@
     "created_at": "2026-07-04T17:39:00",
     "explanation": "",
     "id": "Q0001347",
-    "points": 200,
+    "points": 100,
     "question": "Which German car manufacturer is known for the Beetle?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -227,10 +219,10 @@
     "created_at": "2026-07-04T17:39:00",
     "explanation": "",
     "id": "Q0001348",
-    "points": 200,
+    "points": 300,
     "question": "Which luxury car brand is a division of Honda?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -266,10 +258,10 @@
     "created_at": "2026-07-04T17:39:00",
     "explanation": "Tesla began deliveries of the all-electric Model S sedan in 2012.",
     "id": "Q0001351",
-    "points": 200,
+    "points": 100,
     "question": "Which company manufactures the all-electric Model S sedan, launched in 2012?",
     "type": "text",
-    "updated_at": "2026-11-12T07:00:12",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -301,19 +293,6 @@
   {
     "active": true,
     "category_id": "cars",
-    "correct_answer": "Lexus",
-    "created_at": "2026-07-04T17:39:00",
-    "explanation": "The Lexus RX is a luxury crossover SUV, first launched in 1998. Lexus is the luxury division of Toyota.",
-    "id": "Q0001354",
-    "points": 200,
-    "question": "Which Toyota-owned luxury car brand produces the RX SUV?",
-    "type": "text",
-    "updated_at": "2026-11-12T07:00:12",
-    "use_count": 0
-  },
-  {
-    "active": true,
-    "category_id": "cars",
     "correct_answer": "Rolls-Royce",
     "created_at": "2026-07-04T17:39:00",
     "explanation": "",
@@ -321,8 +300,11 @@
     "points": 200,
     "question": "Which company is known for its 'Spirit of Ecstasy' hood ornament?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 0,
+    "acceptable_answers": [
+      "Rolls Royce"
+    ]
   },
   {
     "active": true,
@@ -334,8 +316,11 @@
     "points": 200,
     "question": "Which German car manufacturer produces the A-Class?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 0,
+    "acceptable_answers": [
+      "Mercedes"
+    ]
   },
   {
     "active": true,
@@ -347,8 +332,11 @@
     "points": 200,
     "question": "Which American manufacturer produces the Corvette sports car?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 0,
+    "acceptable_answers": [
+      "Chevy"
+    ]
   },
   {
     "active": true,
@@ -360,8 +348,12 @@
     "points": 200,
     "question": "Which British manufacturer is known for producing the Defender model?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 0,
+    "acceptable_answers": [
+      "Jaguar Land Rover",
+      "JLR"
+    ]
   },
   {
     "active": true,
@@ -371,9 +363,9 @@
     "explanation": "",
     "id": "Q0001360",
     "points": 200,
-    "question": "Which company is responsible for producing the sports car model Supra?",
+    "question": "The Supra sports car is a model from which Japanese car brand?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -396,23 +388,10 @@
     "created_at": "2026-07-04T17:39:00",
     "explanation": "",
     "id": "Q0001362",
-    "points": 300,
-    "question": "What is the main luxury vehicle brand of Nissan?",
+    "points": 200,
+    "question": "What is the name of Nissan's luxury car brand?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
-    "use_count": 0
-  },
-  {
-    "active": true,
-    "category_id": "cars",
-    "correct_answer": "Chevrolet",
-    "created_at": "2026-07-04T17:39:00",
-    "explanation": "",
-    "id": "Q0001363",
-    "points": 300,
-    "question": "Which American car manufacturer used the slogan 'Like a Rock' in its advertising campaigns?",
-    "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -422,23 +401,10 @@
     "created_at": "2026-07-04T17:39:00",
     "explanation": "",
     "id": "Q0001364",
-    "points": 300,
+    "points": 200,
     "question": "Which Japanese company manufactures the MX-5 Miata?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
-    "use_count": 0
-  },
-  {
-    "active": true,
-    "category_id": "cars",
-    "correct_answer": "Volvo",
-    "created_at": "2026-07-04T17:39:00",
-    "explanation": "",
-    "id": "Q0001365",
-    "points": 300,
-    "question": "Which Swedish company is renowned for its focus on safety and produced the 240 model?",
-    "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -448,10 +414,10 @@
     "created_at": "2026-07-04T17:39:00",
     "explanation": "",
     "id": "Q0001366",
-    "points": 300,
-    "question": "Which car manufacturer produces the Aventador supercar?",
+    "points": 200,
+    "question": "Which Italian car manufacturer built the Aventador supercar?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -461,10 +427,10 @@
     "created_at": "2026-07-04T17:39:00",
     "explanation": "",
     "id": "Q0001367",
-    "points": 300,
+    "points": 200,
     "question": "Which German car manufacturer produces the Panamera luxury sedan?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -474,10 +440,10 @@
     "created_at": "2026-07-04T17:39:00",
     "explanation": "",
     "id": "Q0001368",
-    "points": 400,
-    "question": "Which automaker is responsible for producing the luxury SUV Bentayga?",
+    "points": 300,
+    "question": "Which British automaker makes the Bentayga luxury SUV?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -488,9 +454,9 @@
     "explanation": "",
     "id": "Q0001369",
     "points": 300,
-    "question": "Which company manufactures the i3 electric city car?",
+    "question": "Which German carmaker built the i3 electric city car from 2013 to 2022?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -500,10 +466,10 @@
     "created_at": "2026-07-04T17:39:00",
     "explanation": "",
     "id": "Q0001370",
-    "points": 400,
-    "question": "Which car manufacturer is renowned for its Quattro all-wheel-drive system?",
+    "points": 300,
+    "question": "Which German car manufacturer is famous for its 'quattro' all-wheel-drive system?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -513,23 +479,10 @@
     "created_at": "2026-07-04T17:39:00",
     "explanation": "",
     "id": "Q0001371",
-    "points": 300,
-    "question": "Which Italian company, owned by Stellantis, manufactures the 500 model?",
+    "points": 200,
+    "question": "Which Italian car brand makes the 500 city car?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
-    "use_count": 0
-  },
-  {
-    "active": true,
-    "category_id": "cars",
-    "correct_answer": "Lexus",
-    "created_at": "2026-07-04T17:39:00",
-    "explanation": "The Lexus LS launched in 1989 as the first model of Lexus, Toyota's luxury brand.",
-    "id": "Q0001372",
-    "points": 300,
-    "question": "Which luxury car brand, owned by Toyota, produces the LS flagship sedan?",
-    "type": "text",
-    "updated_at": "2026-11-12T07:00:12",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -537,13 +490,16 @@
     "category_id": "cars",
     "correct_answer": "Citroën",
     "created_at": "2026-07-04T17:39:00",
-    "explanation": "",
+    "explanation": "Peugeot took control of Citroën in 1976, creating PSA Peugeot Citroën.",
     "id": "Q0001373",
-    "points": 400,
-    "question": "Which French car company merged with Peugeot to form the PSA Group?",
+    "points": 300,
+    "question": "Which French car company did Peugeot take over in 1976 to form the PSA Group?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 0,
+    "acceptable_answers": [
+      "Citroen"
+    ]
   },
   {
     "active": true,
@@ -552,10 +508,10 @@
     "created_at": "2026-07-04T17:39:00",
     "explanation": "",
     "id": "Q0001374",
-    "points": 300,
+    "points": 200,
     "question": "Which British brand is renowned for producing the Phantom luxury car?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -578,10 +534,10 @@
     "created_at": "2026-07-04T17:39:00",
     "explanation": "",
     "id": "Q0001376",
-    "points": 400,
+    "points": 300,
     "question": "Which British automaker is known for producing the Vantage model?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -593,19 +549,6 @@
     "id": "Q0001377",
     "points": 400,
     "question": "Which luxury car manufacturer has its headquarters located in Crewe, England?",
-    "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
-    "use_count": 0
-  },
-  {
-    "active": true,
-    "category_id": "cars",
-    "correct_answer": "Tesla",
-    "created_at": "2026-07-04T17:39:00",
-    "explanation": "",
-    "id": "Q0001378",
-    "points": 200,
-    "question": "Which American electric vehicle company was co-founded by Elon Musk?",
     "type": "text",
     "updated_at": "2026-07-04T17:39:00",
     "use_count": 0
@@ -630,10 +573,10 @@
     "created_at": "2026-07-04T17:39:00",
     "explanation": "",
     "id": "Q0001380",
-    "points": 400,
+    "points": 300,
     "question": "Which South Korean automaker is the parent company of the luxury brand Genesis?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -643,11 +586,14 @@
     "created_at": "2026-07-04T17:39:00",
     "explanation": "BMW bought Rover Group from British Aerospace in 1994. The classic Mini was originally launched by the British Motor Corporation in 1959. BMW kept the Mini brand when it broke up Rover in 2000.",
     "id": "Q0001381",
-    "points": 300,
+    "points": 400,
     "question": "Which British car company, then the maker of the classic Mini, was acquired by BMW in 1994?",
     "type": "text",
-    "updated_at": "2026-11-12T07:00:12",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 0,
+    "acceptable_answers": [
+      "Rover"
+    ]
   },
   {
     "active": true,
@@ -656,10 +602,10 @@
     "created_at": "2026-07-04T17:39:00",
     "explanation": "",
     "id": "Q0001382",
-    "points": 100,
+    "points": 200,
     "question": "Which company produces the electric car known as the Leaf?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
+    "updated_at": "2026-11-30T00:26:21",
     "use_count": 0
   },
   {
@@ -672,8 +618,11 @@
     "points": 100,
     "question": "Which company produces the luxury sedan known as the S-Class?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 0,
+    "acceptable_answers": [
+      "Mercedes"
+    ]
   },
   {
     "active": true,
@@ -698,8 +647,11 @@
     "points": 400,
     "question": "Which American manufacturer produced the EV1, one of the first modern electric cars?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 0,
+    "acceptable_answers": [
+      "GM"
+    ]
   },
   {
     "active": true,
@@ -722,14 +674,18 @@
     "explanation": "",
     "id": "Q0001388",
     "points": 300,
-    "question": "Which Chinese automotive company owns Volvo Cars?",
+    "question": "In 2010, which Chinese automotive company bought Volvo Cars from Ford?",
     "type": "text",
-    "updated_at": "2026-07-04T17:39:00",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21",
+    "use_count": 0,
+    "acceptable_answers": [
+      "Geely Holding",
+      "Zhejiang Geely"
+    ]
   },
   {
     "type": "multiple_choice",
-    "question": "Which American company produced the Model T, the car introduced in 1908 that was built on the first moving assembly line?",
+    "question": "Which American company built the famous Model T car?",
     "options": [
       "Ford",
       "General Motors",
@@ -737,68 +693,14 @@
       "Packard"
     ],
     "correct_answer": "Ford",
-    "explanation": "Ford introduced the Model T in 1908. In 1913 Ford began building it on a moving assembly line, which made the car affordable for millions of people.",
+    "explanation": "Ford's Model T made motoring affordable for millions of ordinary families in the early 20th century.",
     "points": 100,
     "id": "Q0002051",
     "category_id": "cars",
     "created_at": "2026-07-04T14:43:28.867702",
-    "updated_at": "2026-11-12T07:00:12",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 2
-  },
-  {
-    "type": "text",
-    "question": "In a petrol-powered car, which part burns fuel to produce the power that moves the car?",
-    "correct_answer": "Engine",
-    "explanation": "In a petrol car, the internal combustion engine burns fuel and turns that energy into mechanical motion.",
-    "points": 100,
-    "acceptable_answers": [
-      "Motor",
-      "The engine"
-    ],
-    "id": "Q0002052",
-    "category_id": "cars",
-    "created_at": "2026-07-04T14:43:28.873792",
-    "updated_at": "2026-11-12T07:00:12",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "multiple_choice",
-    "question": "How many wheels does a standard car typically have?",
-    "options": [
-      "Two",
-      "Three",
-      "Four",
-      "Six"
-    ],
-    "correct_answer": "Four",
-    "explanation": "Most definitions of cars state they have four wheels.",
-    "points": 100,
-    "fact_id": "3c1e01c9-61e4-4bc2-8d24-5791c57fa3de",
-    "source_fact_used": "Most definitions of cars state they have four wheels.",
-    "source_title": "Car",
-    "source_url": "https://en.wikipedia.org/wiki/Car",
-    "id": "Q0002053",
-    "category_id": "cars",
-    "created_at": "2026-07-04T14:43:28.879178",
-    "updated_at": "2026-07-04T14:43:28.879178",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "true_false",
-    "question": "Tesla is an automobile manufacturer known for producing electric cars.",
-    "options": [],
-    "correct_answer": "True",
-    "explanation": "Tesla is an American manufacturer famous for electric vehicles.",
-    "points": 100,
-    "id": "Q0002054",
-    "category_id": "cars",
-    "created_at": "2026-07-04T14:43:28.884742",
-    "updated_at": "2026-07-04T14:43:28.884742",
-    "active": true,
-    "use_count": 0
   },
   {
     "type": "multiple_choice",
@@ -820,20 +722,6 @@
     "use_count": 0
   },
   {
-    "type": "text",
-    "question": "In which country is the car manufacturer Toyota headquartered?",
-    "options": [],
-    "correct_answer": "Japan",
-    "explanation": "Toyota is headquartered in Toyota City, Japan.",
-    "points": 200,
-    "id": "Q0002056",
-    "category_id": "cars",
-    "created_at": "2026-07-04T14:43:28.895597",
-    "updated_at": "2026-07-04T14:43:28.895597",
-    "active": true,
-    "use_count": 0
-  },
-  {
     "type": "multiple_choice",
     "question": "Which German engineer is widely credited with building the first practical automobile powered by an internal combustion engine in 1885-1886?",
     "options": [
@@ -844,11 +732,11 @@
     ],
     "correct_answer": "Karl Benz",
     "explanation": "Karl Benz built the Benz Patent-Motorwagen in 1885-1886, widely regarded as the first practical automobile.",
-    "points": 500,
+    "points": 300,
     "id": "Q0002057",
     "category_id": "cars",
     "created_at": "2026-07-04T14:43:28.901044",
-    "updated_at": "2026-07-04T14:43:28.901044",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -917,7 +805,7 @@
     "options": [],
     "correct_answer": "Airbag",
     "explanation": "Airbags deploy rapidly on impact and became widely adopted in the 1980s and 1990s.",
-    "points": 200,
+    "points": 100,
     "acceptable_answers": [
       "Airbags",
       "Air bag"
@@ -925,13 +813,13 @@
     "id": "Q0002061",
     "category_id": "cars",
     "created_at": "2026-07-04T14:43:28.922754",
-    "updated_at": "2026-07-04T14:43:28.922754",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "multiple_choice",
-    "question": "The Volkswagen Beetle was originally designed in the 1930s under the direction of which engineer?",
+    "question": "The original Beetle car of the 1930s was designed under the direction of which engineer?",
     "options": [
       "Ferdinand Porsche",
       "Enzo Ferrari",
@@ -939,21 +827,21 @@
       "Wilhelm Maybach"
     ],
     "correct_answer": "Ferdinand Porsche",
-    "explanation": "Ferdinand Porsche led the design of the Volkswagen Beetle in the 1930s.",
-    "points": 400,
+    "explanation": "Ferdinand Porsche led the Beetle's design in the 1930s.",
+    "points": 300,
     "id": "Q0002062",
     "category_id": "cars",
     "created_at": "2026-07-04T14:43:28.928363",
-    "updated_at": "2026-07-04T14:43:28.928363",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "text",
-    "question": "Lotus Cars, the British maker of luxury sports cars and electric vehicles, was founded by which engineer?",
+    "question": "Lotus Cars, the British maker of sports cars, was founded by which engineer?",
     "options": [],
     "correct_answer": "Colin Chapman",
-    "explanation": "Colin Chapman founded Lotus Cars in 1948.",
+    "explanation": "Colin Chapman built the first Lotus car, the Mark I, in 1948 and formally founded the company, Lotus Engineering, in 1952.",
     "points": 500,
     "acceptable_answers": [
       "Anthony Colin Bruce Chapman",
@@ -966,7 +854,7 @@
     "id": "Q0002064",
     "category_id": "cars",
     "created_at": "2026-07-04T14:43:28.940020",
-    "updated_at": "2026-07-04T14:43:28.940020",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -981,11 +869,11 @@
     ],
     "correct_answer": "The moving assembly line",
     "explanation": "Ford introduced the moving assembly line in 1913, dramatically cutting production time and cost.",
-    "points": 300,
+    "points": 200,
     "id": "Q0002065",
     "category_id": "cars",
     "created_at": "2026-07-04T14:43:28.946303",
-    "updated_at": "2026-07-04T14:43:28.946303",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -1000,11 +888,11 @@
     ],
     "correct_answer": "Air",
     "explanation": "A turbocharger forces more air into the combustion chamber, allowing more fuel to burn and increasing power.",
-    "points": 400,
+    "points": 300,
     "id": "Q0002066",
     "category_id": "cars",
     "created_at": "2026-07-04T14:43:28.952327",
-    "updated_at": "2026-07-04T14:43:28.952327",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -1014,30 +902,11 @@
     "options": [],
     "correct_answer": "Toyota",
     "explanation": "Toyota launched the Prius in 1997, the first mass-produced hybrid car.",
-    "points": 400,
+    "points": 200,
     "id": "Q0002067",
     "category_id": "cars",
     "created_at": "2026-07-04T14:43:28.958282",
-    "updated_at": "2026-07-04T14:43:28.958282",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "multiple_choice",
-    "question": "The Wankel engine, used notably in some Mazda cars, is best described as which type of engine?",
-    "options": [
-      "Rotary engine",
-      "Two-stroke engine",
-      "Radial engine",
-      "Turbine engine"
-    ],
-    "correct_answer": "Rotary engine",
-    "explanation": "The Wankel engine is a rotary engine, famously used in Mazda's RX series.",
-    "points": 400,
-    "id": "Q0002068",
-    "category_id": "cars",
-    "created_at": "2026-07-04T14:43:28.964379",
-    "updated_at": "2026-07-04T14:43:28.964379",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -1062,20 +931,21 @@
   },
   {
     "type": "text",
-    "question": "In an internal combustion engine, what name is given to the four sequential stages of the operating cycle: intake, compression, power, and exhaust?",
+    "question": "What name is given to the internal combustion engine cycle made up of the intake, compression, power and exhaust strokes?",
     "options": [],
-    "correct_answer": "The four-stroke cycle",
+    "correct_answer": "Four-stroke cycle",
     "explanation": "The four-stroke cycle (also called the Otto cycle) consists of intake, compression, power, and exhaust strokes.",
-    "points": 500,
+    "points": 200,
     "acceptable_answers": [
       "Four-stroke",
-      "Otto cycle",
-      "Four stroke cycle"
+      "Four stroke",
+      "Four-stroke engine",
+      "Otto cycle"
     ],
     "id": "Q0002070",
     "category_id": "cars",
     "created_at": "2026-07-04T14:43:28.977332",
-    "updated_at": "2026-07-04T14:43:28.977332",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -1090,30 +960,30 @@
     ],
     "correct_answer": "Rolls-Royce",
     "explanation": "The Rolls-Royce Silver Ghost was famed as 'the best car in the world.'",
-    "points": 500,
+    "points": 400,
     "id": "Q0002071",
     "category_id": "cars",
     "created_at": "2026-07-04T14:43:28.983226",
-    "updated_at": "2026-07-04T14:43:28.983226",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "text",
-    "question": "What anti-lock system, abbreviated ABS, prevents a car's wheels from locking up during hard braking?",
+    "question": "In car safety systems, what does the abbreviation ABS stand for?",
     "options": [],
     "correct_answer": "Anti-lock Braking System",
-    "explanation": "The Anti-lock Braking System (ABS) prevents wheels from locking during hard braking.",
+    "explanation": "ABS, the Anti-lock Braking System, stops the wheels locking under hard braking so the driver can still steer.",
     "points": 200,
     "acceptable_answers": [
       "Anti-lock brakes",
       "Antilock braking system",
-      "ABS"
+      "Anti-lock brake system"
     ],
     "id": "Q0002072",
     "category_id": "cars",
     "created_at": "2026-07-04T14:43:28.990951",
-    "updated_at": "2026-07-04T14:43:28.990951",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -1147,11 +1017,11 @@
     ],
     "correct_answer": "Fiat Chrysler and PSA Group",
     "explanation": "Stellantis was formed in 2021 by the merger of Fiat Chrysler Automobiles and the PSA Group.",
-    "points": 500,
+    "points": 400,
     "id": "Q0002074",
     "category_id": "cars",
     "created_at": "2026-07-04T14:43:29.003939",
-    "updated_at": "2026-07-04T14:43:29.003939",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -1173,24 +1043,11 @@
     "question": "Henry Ford founded the Ford Motor Company in 1903.",
     "correct_answer": "True",
     "explanation": "Henry Ford incorporated the Ford Motor Company in Michigan in June 1903.",
-    "points": 100,
+    "points": 200,
     "id": "Q0002361",
     "category_id": "cars",
     "created_at": "2026-11-12T08:21:12.195841",
-    "updated_at": "2026-11-12T08:21:12.195841",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "true_false",
-    "question": "The Japanese car company Honda was founded by Soichiro Honda.",
-    "correct_answer": "True",
-    "explanation": "Soichiro Honda founded the Honda Motor Company in 1948, and the company bears his family name.",
-    "points": 200,
-    "id": "Q0002362",
-    "category_id": "cars",
-    "created_at": "2026-11-12T08:21:12.199987",
-    "updated_at": "2026-11-12T08:21:12.199987",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -1248,14 +1105,14 @@
   },
   {
     "type": "true_false",
-    "question": "The Ford Model T was first introduced to the public in 1920.",
+    "question": "The Model T car was first introduced to the public in 1920.",
     "correct_answer": "False",
-    "explanation": "Ford introduced the Model T in 1908, not 1920.",
+    "explanation": "The Model T was introduced in 1908, not 1920.",
     "points": 200,
     "id": "Q0002367",
     "category_id": "cars",
     "created_at": "2026-11-12T08:21:12.218999",
-    "updated_at": "2026-11-12T08:21:12.218999",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -1264,37 +1121,37 @@
     "question": "In 2008, Ford sold Jaguar and Land Rover to the Indian company Mahindra.",
     "correct_answer": "False",
     "explanation": "The buyer in 2008 was Tata Motors, not Mahindra.",
-    "points": 200,
+    "points": 300,
     "id": "Q0002368",
     "category_id": "cars",
     "created_at": "2026-11-12T08:21:12.222998",
-    "updated_at": "2026-11-12T08:21:12.222998",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "true_false",
-    "question": "Karl Benz's Patent-Motorwagen, patented in 1886 and often called the first true automobile, had four wheels.",
+    "question": "The Patent-Motorwagen of 1886, often called the first true automobile, had four wheels.",
     "correct_answer": "False",
-    "explanation": "The Benz Patent-Motorwagen of 1886 was a three-wheeled vehicle.",
+    "explanation": "The Patent-Motorwagen of 1886 was a three-wheeled vehicle.",
     "points": 300,
     "id": "Q0002369",
     "category_id": "cars",
     "created_at": "2026-11-12T08:21:12.226999",
-    "updated_at": "2026-11-12T08:21:12.226999",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "true_false",
-    "question": "The name 'Mercedes' in Mercedes-Benz comes from the daughter of the Austrian businessman Emil Jellinek.",
+    "question": "The name 'Mercedes' in Mercedes-Benz comes from the daughter of the businessman Emil Jellinek.",
     "correct_answer": "True",
     "explanation": "Emil Jellinek, a key Daimler dealer and racer, named the cars after his daughter Mercedes Jellinek.",
     "points": 400,
     "id": "Q0002370",
     "category_id": "cars",
     "created_at": "2026-11-12T08:21:12.231145",
-    "updated_at": "2026-11-12T08:21:12.231145",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
@@ -1313,19 +1170,6 @@
   },
   {
     "type": "true_false",
-    "question": "BMW is a French car manufacturer.",
-    "correct_answer": "False",
-    "explanation": "BMW (Bayerische Motoren Werke) is a German manufacturer based in Munich, Bavaria.",
-    "points": 100,
-    "id": "Q0002372",
-    "category_id": "cars",
-    "created_at": "2026-11-12T08:21:12.238981",
-    "updated_at": "2026-11-12T08:21:12.238981",
-    "active": true,
-    "use_count": 0
-  },
-  {
-    "type": "true_false",
     "question": "The Patrol SUV is made by Toyota.",
     "correct_answer": "False",
     "explanation": "The Patrol is made by Nissan, and Toyota's rival model is the Land Cruiser.",
@@ -1339,28 +1183,266 @@
   },
   {
     "type": "true_false",
-    "question": "The German sports car company Porsche was founded by Ferdinand Porsche.",
-    "correct_answer": "True",
-    "explanation": "Ferdinand Porsche founded the company that bears his family name in 1931.",
-    "points": 200,
-    "id": "Q0002374",
+    "question": "The Mustang car was first introduced in 1974.",
+    "correct_answer": "False",
+    "explanation": "The Mustang was introduced in April 1964, not 1974.",
+    "points": 300,
+    "id": "Q0002375",
     "category_id": "cars",
-    "created_at": "2026-11-12T08:21:12.246985",
-    "updated_at": "2026-11-12T08:21:12.246985",
+    "created_at": "2026-11-12T08:21:12.249979",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
   },
   {
     "type": "true_false",
-    "question": "The Ford Mustang was first introduced in 1974.",
+    "question": "The Audi logo is made up of five interlocking rings.",
     "correct_answer": "False",
-    "explanation": "The Ford Mustang was introduced in April 1964.",
-    "points": 300,
-    "id": "Q0002375",
+    "explanation": "Audi's logo has four rings, one for each of the four companies (Audi, DKW, Horch and Wanderer) that formed Auto Union in 1932.",
+    "points": 100,
+    "id": "Q0002590",
     "category_id": "cars",
-    "created_at": "2026-11-12T08:21:12.249979",
-    "updated_at": "2026-11-12T08:21:12.249979",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.audi.com/en/company/history/history-of-the-logo.html"
+  },
+  {
+    "type": "true_false",
+    "question": "The Lamborghini logo shows a charging bull.",
+    "correct_answer": "True",
+    "explanation": "Lamborghini's badge shows a charging bull, and many of its models are named after famous fighting bulls.",
+    "points": 200,
+    "id": "Q0002591",
+    "category_id": "cars",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "use_count": 0
+  },
+  {
+    "type": "true_false",
+    "question": "Nasser Al-Attiyah, the multiple Dakar Rally car champion, is from Saudi Arabia.",
+    "correct_answer": "False",
+    "explanation": "Nasser Al-Attiyah is from Qatar; in January 2026 he won the Dakar Rally car category for the sixth time.",
+    "points": 200,
+    "id": "Q0002592",
+    "category_id": "cars",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.fia.com/news/record-equalling-al-attiyah-earns-his-sixth-dakar-victory-maiden-success-dacia-sandriders-and"
+  },
+  {
+    "type": "true_false",
+    "question": "The car brand Škoda comes from the Czech Republic.",
+    "correct_answer": "True",
+    "explanation": "Škoda is a Czech car brand based in Mladá Boleslav and is part of the Volkswagen Group.",
+    "points": 300,
+    "id": "Q0002593",
+    "category_id": "cars",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "true_false",
+    "question": "The Nissan GT-R sports car is nicknamed 'Godzilla'.",
+    "correct_answer": "True",
+    "explanation": "Fans and the motoring press have long called the Nissan GT-R 'Godzilla', after the Japanese movie monster.",
+    "points": 300,
+    "id": "Q0002594",
+    "category_id": "cars",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "true_false",
+    "question": "Since 2003, Rolls-Royce Motor Cars has been owned by the Volkswagen Group.",
+    "correct_answer": "False",
+    "explanation": "BMW has owned Rolls-Royce Motor Cars since 2003 and builds its cars at Goodwood in England.",
+    "points": 400,
+    "id": "Q0002595",
+    "category_id": "cars",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Rolls-Royce_Motor_Cars"
+  },
+  {
+    "type": "true_false",
+    "question": "In 2025, Yazeed Al-Rajhi became the first Saudi driver to win the car category of the Dakar Rally.",
+    "correct_answer": "True",
+    "explanation": "Al-Rajhi won the 2025 Dakar in a Toyota Hilux on home soil, at his eleventh attempt.",
+    "points": 400,
+    "id": "Q0002596",
+    "category_id": "cars",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.arabnews.pk/node/2586774"
+  },
+  {
+    "type": "true_false",
+    "question": "Before founding his own company, Enzo Ferrari raced for the Italian team Maserati.",
+    "correct_answer": "False",
+    "explanation": "Enzo Ferrari raced for Alfa Romeo from 1920, and the Scuderia Ferrari team he founded in 1929 first ran Alfa Romeo cars.",
+    "points": 500,
+    "id": "Q0002597",
+    "category_id": "cars",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.britannica.com/biography/Enzo-Ferrari"
+  },
+  {
+    "type": "multiple_choice",
+    "question": "What does the name BMW stand for in English?",
+    "options": [
+      "Bavarian Motor Works",
+      "Berlin Motor Works",
+      "Bremen Motor Works",
+      "Baden Motor Works"
+    ],
+    "correct_answer": "Bavarian Motor Works",
+    "explanation": "BMW stands for Bayerische Motoren Werke, German for Bavarian Motor Works; the company is based in Munich.",
+    "points": 300,
+    "id": "Q0002598",
+    "category_id": "cars",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "multiple_choice",
+    "question": "In which Italian town are Ferrari's headquarters and main factory?",
+    "options": [
+      "Maranello",
+      "Modena",
+      "Turin",
+      "Sant'Agata Bolognese"
+    ],
+    "correct_answer": "Maranello",
+    "explanation": "Ferrari has built its cars in Maranello, near Modena, since the 1940s.",
+    "points": 400,
+    "id": "Q0002599",
+    "category_id": "cars",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "multiple_choice",
+    "question": "What was the first production car made by Lamborghini, launched in 1964?",
+    "options": [
+      "350 GT",
+      "Miura",
+      "Islero",
+      "Espada"
+    ],
+    "correct_answer": "350 GT",
+    "explanation": "The 350 GT made its debut at the 1964 Geneva Motor Show as Lamborghini's first production car.",
+    "points": 500,
+    "id": "Q0002600",
+    "category_id": "cars",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.motorauthority.com/news/1142603_lamborghini-s-first-car-the-350-gt-turns-60"
+  },
+  {
+    "type": "text",
+    "question": "Which car company introduced the three-point seatbelt, designed by its engineer Nils Bohlin, in 1959?",
+    "correct_answer": "Volvo",
+    "acceptable_answers": [
+      "Volvo Cars"
+    ],
+    "explanation": "Volvo fitted Nils Bohlin's three-point belt to its cars in 1959 and let other carmakers use the patent for free.",
+    "points": 300,
+    "id": "Q0002601",
+    "category_id": "cars",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://www.volvocars.com/us/media/press-releases/AB6920962B1525C9/"
+  },
+  {
+    "type": "text",
+    "question": "In which German city are both Mercedes-Benz and Porsche headquartered?",
+    "correct_answer": "Stuttgart",
+    "explanation": "Mercedes-Benz is based in Stuttgart, and Porsche's headquarters are in the city's Zuffenhausen district.",
+    "points": 400,
+    "id": "Q0002602",
+    "category_id": "cars",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "text",
+    "question": "The car brand MG takes its initials from which British company name?",
+    "correct_answer": "Morris Garages",
+    "acceptable_answers": [
+      "Morris Garage"
+    ],
+    "explanation": "MG grew out of Morris Garages, the Oxford dealership of carmaker William Morris, in the 1920s.",
+    "points": 400,
+    "id": "Q0002603",
+    "category_id": "cars",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "text",
+    "question": "Which Mercedes-Benz sports car of the 1950s is nicknamed the 'Gullwing' because of its upward-opening doors?",
+    "correct_answer": "300 SL",
+    "acceptable_answers": [
+      "300SL",
+      "Mercedes 300 SL",
+      "Mercedes-Benz 300 SL"
+    ],
+    "explanation": "The 300 SL coupe had doors hinged in the roof that opened upwards like a gull's wings.",
+    "points": 500,
+    "id": "Q0002604",
+    "category_id": "cars",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0
+  },
+  {
+    "type": "text",
+    "question": "Toyota began in 1933 as a department of a company famous for making what kind of machines?",
+    "correct_answer": "Looms",
+    "acceptable_answers": [
+      "Loom",
+      "Automatic looms",
+      "Weaving looms",
+      "Textile looms"
+    ],
+    "explanation": "Toyota began as the car division of Toyoda Automatic Loom Works, the weaving-loom company founded by inventor Sakichi Toyoda.",
+    "points": 500,
+    "id": "Q0002605",
+    "category_id": "cars",
+    "created_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-11-30T00:26:21",
+    "active": true,
+    "use_count": 0,
+    "source_url": "https://global.toyota/en/company/trajectory-of-toyota/history/01/"
   }
 ]
