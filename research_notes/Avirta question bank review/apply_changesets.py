@@ -4,8 +4,10 @@ Usage:  python apply_changesets.py [--dry-run]
 
 Re-runnable on a fresh checkout: edits and removals are matched by question id
 (ids missing from the current files are skipped and logged), new questions get
-ids from Q0002590 up (above every id ever used), and use_count / created_at of
-existing questions are never touched. Files are written in the bank's own
+ids from Q0002590 up (above every id ever used), and created_at of existing
+questions is never touched. use_count is kept, except for the questions listed
+in reset_use_count.json (replaced by a different question): those go to 0 and
+are dropped from the usage ledgers in datastore/usage/. Files are written in the bank's own
 format (json indent=2, ensure_ascii=False).
 """
 import collections
@@ -77,6 +79,15 @@ def main():
     log = {"applied_at": now, "changesets": [os.path.basename(f) for f in files],
            "edited": [], "removed": [], "added": [], "skipped": []}
     to_remove = set()
+    # Guard: refuse to run on files that already contain these changes.
+    existing_texts = {q.get("question") for qs in bank.values() for q in qs}
+    already = [a["question"] for f in files for a in json.load(open(f, encoding="utf-8")).get("add", [])
+               if a["question"] in existing_texts]
+    if already:
+        print(f"ABORT: {len(already)} of the new questions are already in the bank, so these files already "
+              f"contain the review. Start from fresh copies of the live question files. "
+              f"First one: {already[0][:80]}")
+        return 2
     for f in files:
         cs = json.load(open(f, encoding="utf-8"))
         group = re.search(r"group_(\d+)_", f).group(1)
@@ -138,6 +149,31 @@ def main():
 
     for cat in bank:
         bank[cat] = [q for q in bank[cat] if q["id"] not in to_remove]
+
+    # Questions replaced by a different question start again as never played:
+    # use_count 0 in the file, and their tallies dropped from the usage ledgers
+    # (effective plays = file use_count + sum over datastore/usage/*.json).
+    reset_path = os.path.join(NOTES, "reset_use_count.json")
+    reset_ids = set(json.load(open(reset_path, encoding="utf-8"))["ids"]) if os.path.isfile(reset_path) else set()
+    log["use_count_reset"] = []
+    for qid in sorted(reset_ids):
+        if qid not in by_id or qid in to_remove:
+            log["skipped"].append({"group": "reset", "id": qid, "why": "reset: id not in final bank"})
+            continue
+        q = by_id[qid][1]
+        log["use_count_reset"].append({"id": qid, "use_count_before": q.get("use_count", 0)})
+        q["use_count"] = 0
+    ledger_edits = {}
+    for path in sorted(glob.glob(os.path.join(REPO, "datastore", "usage", "*.json"))):
+        rawb = open(path, "rb").read()
+        counts = json.loads(rawb.decode("utf-8"))
+        dropped = {k: v for k, v in counts.items() if k in reset_ids}
+        if dropped:
+            kept = {k: v for k, v in counts.items() if k not in reset_ids}
+            eol = "\r\n" if b"\r\n" in rawb else "\n"
+            ledger_edits[path] = (json.dumps(kept, ensure_ascii=False, sort_keys=True, indent=0), eol)
+            log["use_count_reset"].append({"ledger": os.path.basename(path), "dropped": dropped})
+
     after = stats(bank)
 
     # ---- validate the whole resulting bank
@@ -217,6 +253,9 @@ def main():
         out = json.dumps(qs, ensure_ascii=False, indent=2) + ("\n" if ends_nl else "")
         with open(os.path.join(QDIR, f"{cat}.json"), "w", encoding="utf-8", newline=eol) as fh:
             fh.write(out)
+    for path, (text, eol) in ledger_edits.items():
+        with open(path, "w", encoding="utf-8", newline=eol) as fh:
+            fh.write(text)
     with open(os.path.join(NOTES, "applied_changes_log.json"), "w", encoding="utf-8") as fh:
         json.dump(log, fh, ensure_ascii=False, indent=1)
     print("written: contents/questions/*.json and applied_changes_log.json")

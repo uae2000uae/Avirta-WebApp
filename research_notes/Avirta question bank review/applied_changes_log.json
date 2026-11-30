@@ -1,5 +1,5 @@
 {
- "applied_at": "2026-11-30T00:26:21",
+ "applied_at": "2026-11-30T17:29:35",
  "changesets": [
   "group_1_changes.json",
   "group_2_changes.json",
@@ -31536,6 +31536,133 @@
   }
  ],
  "skipped": [],
+ "use_count_reset": [
+  {
+   "id": "Q0000264",
+   "use_count_before": 5
+  },
+  {
+   "id": "Q0000271",
+   "use_count_before": 2
+  },
+  {
+   "id": "Q0000305",
+   "use_count_before": 2
+  },
+  {
+   "id": "Q0000350",
+   "use_count_before": 2
+  },
+  {
+   "id": "Q0001013",
+   "use_count_before": 1
+  },
+  {
+   "id": "Q0001120",
+   "use_count_before": 1
+  },
+  {
+   "id": "Q0001627",
+   "use_count_before": 1
+  },
+  {
+   "id": "Q0001628",
+   "use_count_before": 0
+  },
+  {
+   "id": "Q0001629",
+   "use_count_before": 0
+  },
+  {
+   "id": "Q0001633",
+   "use_count_before": 0
+  },
+  {
+   "id": "Q0001652",
+   "use_count_before": 0
+  },
+  {
+   "id": "Q0001655",
+   "use_count_before": 0
+  },
+  {
+   "id": "Q0001698",
+   "use_count_before": 1
+  },
+  {
+   "id": "Q0001816",
+   "use_count_before": 0
+  },
+  {
+   "id": "Q0001820",
+   "use_count_before": 0
+  },
+  {
+   "id": "Q0001829",
+   "use_count_before": 0
+  },
+  {
+   "id": "Q0001834",
+   "use_count_before": 1
+  },
+  {
+   "id": "Q0001842",
+   "use_count_before": 1
+  },
+  {
+   "id": "Q0001852",
+   "use_count_before": 0
+  },
+  {
+   "id": "Q0001888",
+   "use_count_before": 0
+  },
+  {
+   "id": "Q0001892",
+   "use_count_before": 2
+  },
+  {
+   "id": "Q0001928",
+   "use_count_before": 0
+  },
+  {
+   "id": "Q0002044",
+   "use_count_before": 0
+  },
+  {
+   "id": "Q0002116",
+   "use_count_before": 0
+  },
+  {
+   "id": "Q0002418",
+   "use_count_before": 0
+  },
+  {
+   "id": "Q0002433",
+   "use_count_before": 0
+  },
+  {
+   "ledger": "usage_avirta-01210-998_6f9c2174.json",
+   "dropped": {
+    "Q0001629": 1
+   }
+  },
+  {
+   "ledger": "usage_avirta-01213-dcm_df7777f8.json",
+   "dropped": {
+    "Q0001633": 1
+   }
+  },
+  {
+   "ledger": "usage_avirta-01217-vxb_91dfb94d.json",
+   "dropped": {
+    "Q0001698": 1,
+    "Q0001820": 1,
+    "Q0001842": 1,
+    "Q0001852": 1
+   }
+  }
+ ],
  "possible_duplicates": [
   {
    "id": "Q0001323",

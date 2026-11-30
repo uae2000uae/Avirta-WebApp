@@ -1,0 +1,31 @@
+{
+ "_about": "Questions whose edit replaced them with a different question (different fact or answer, not a rewording). apply_changesets.py resets their use_count to 0 and removes them from the usage ledgers in datastore/usage/, so they count as never played.",
+ "ids": {
+  "Q0001013": "Which dinosaur Grant studies -> where Grant digs (Montana)",
+  "Q0002044": "McDonald's main meal (burger) -> name of the Big Mac",
+  "Q0002116": "Organisation founded in Baghdad 1960 (OPEC) -> OPEC headquarters city (Vienna)",
+  "Q0002433": "Lamborghini founded 1963 -> horse in Lamborghini's logo (False)",
+  "Q0000305": "Istanbul lies in two countries -> which strait divides Istanbul (False)",
+  "Q0001698": "Denmark smallest European country -> Monaco second smallest country",
+  "Q0001816": "Sharjah only emirate on both coasts -> Khor Fakkan belongs to Fujairah (False)",
+  "Q0001820": "Name of the UAE's basic law -> year the constitution became permanent (1996)",
+  "Q0001829": "Al Ain as a large oasis -> Al Ain cultural sites on the UNESCO list",
+  "Q0001834": "Name of Dubai's shopping festival -> year of its first edition (1996)",
+  "Q0001842": "Name of the big Abu Dhabi mosque -> year it opened (2007)",
+  "Q0001120": "Agadir earthquake date (29 February) -> year (1960)",
+  "Q0001627": "Name of Omar's diwan -> which caliph founded the first diwan",
+  "Q0001628": "Umayyad caliphate began after Ali's death -> al-Hajjaj founded Wasit",
+  "Q0001629": "Abbasid cultural capital (Baghdad) -> Baghdad's official name (Madinat al-Salam)",
+  "Q0001633": "Name of Omar's covenant -> city it was written for (Jerusalem)",
+  "Q0001652": "Fatimid influence on North Africa -> Fatimids began in al-Andalus (False)",
+  "Q0001655": "Crusades were against Byzantines -> Saladin fought Byzantines at Hattin (False)",
+  "Q0000264": "Founder of optics (Ibn al-Haytham) -> Ibn al-Haytham's birthplace (Basra)",
+  "Q0000271": "Author of the Muqaddimah -> which science Ibn Khaldun pioneered",
+  "Q0002418": "Ibn al-Nafis's century -> Ibn al-Nafis died in Cairo",
+  "Q0001888": "Kinetic energy depends on mass and speed -> doubling speed doubles kinetic energy (False)",
+  "Q0001892": "Relation between charge and force -> Coulomb's law when distance doubles",
+  "Q0001928": "Charge moves in a closed circuit -> bulb lights in an open circuit (False)",
+  "Q0001852": "Saturn's moons form its rings (true/false) -> what Saturn's rings are made of (multiple choice)",
+  "Q0000350": "Team with most lost finals (Germany) -> how many finals Germany lost (4)"
+ }
+}
