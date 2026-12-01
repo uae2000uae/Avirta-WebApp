@@ -465,6 +465,35 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', openScoresFromAddress);
   else openScoresFromAddress();
 
+  /* ----------------------------------------------------- QR tab */
+  /* [data-qr-tab]: a click on the handle pulls the code out. It slides back
+   * 1.2 s after the pointer leaves it, after 8 s if the pointer never
+   * comes over it (touch screens), or at once on Escape or a click elsewhere. */
+  function setupQrTab(tab) {
+    var handle = tab.querySelector('.qr-handle');
+    var panel = tab.querySelector('.qr-panel');
+    var timer = null;
+    function later(ms) { clearTimeout(timer); timer = setTimeout(function () { setOpen(false); }, ms); }
+    function setOpen(open) {
+      clearTimeout(timer);
+      tab.classList.toggle('is-open', open);
+      handle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.setAttribute('aria-hidden', open ? 'false' : 'true');
+      if (open) later(8000);
+    }
+    panel.setAttribute('aria-hidden', 'true');
+    handle.addEventListener('click', function () { setOpen(!tab.classList.contains('is-open')); });
+    tab.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse' && tab.classList.contains('is-open')) clearTimeout(timer); });
+    tab.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse' && tab.classList.contains('is-open')) later(1200); });
+    document.addEventListener('click', function (e) { if (tab.classList.contains('is-open') && !tab.contains(e.target)) setOpen(false); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && tab.classList.contains('is-open')) { setOpen(false); handle.focus(); }
+    });
+  }
+  function setupQrTabs() { document.querySelectorAll('[data-qr-tab]').forEach(setupQrTab); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setupQrTabs);
+  else setupQrTabs();
+
   /* ------------------------------------------------- invite links */
   document.addEventListener('click', function (e) {
     var btn = e.target.closest && e.target.closest('[data-invite]');

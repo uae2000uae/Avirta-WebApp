@@ -186,6 +186,11 @@ def is_arabic(text):
 # Add enumerate function to Jinja2 environment
 app.jinja_env.globals.update(enumerate=enumerate)
 
+# QR codes for the game boards' pull-out join tab (templates/_qr_tab.html).
+from markupsafe import Markup
+from contents.qr import qr_svg as _qr_svg
+app.jinja_env.globals['qr_svg'] = lambda text: Markup(_qr_svg(text))
+
 # Initialize game components
 admin_setup = AdminSetup()
 

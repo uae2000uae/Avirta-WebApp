@@ -1,5 +1,6 @@
 {% extends "gamebase.html" %}
 {% from "_bi.html" import bi, end_game_form %}
+{% from "_qr_tab.html" import qr_tab %}
 
 {% block extra_head %}
     <script src="{{ url_for('static', filename='js/livestatus.js') }}"></script>
@@ -122,6 +123,7 @@
         </form>
     </div>
     {% endif %}
+{{ qr_tab(url_for('join_room', room=room.room_id, _external=True)) }}
 </div>
 {% endblock %}
 

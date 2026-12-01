@@ -4,6 +4,7 @@
    action_url, play_again_url. #}
 {% extends "gamebase.html" %}
 {% from "_bi.html" import bi, end_game_form %}
+{% from "_qr_tab.html" import qr_tab %}
 
 {% block title %}Avirta - {{ game_title }}{% endblock %}
 
@@ -79,4 +80,5 @@
 </div>
 
 <script type="application/json" id="stage-state">{{ state|tojson }}</script>
+{{ qr_tab(url_for('join_room', room=room.room_id, _external=True)) }}
 {% endblock %}

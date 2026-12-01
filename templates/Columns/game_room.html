@@ -1,5 +1,6 @@
 {% extends "gamebase.html" %}
 {% from "_bi.html" import bi, bi_stack, end_game_form %}
+{% from "_qr_tab.html" import qr_tab %}
 
 {% block extra_head %}
     <script src="{{ url_for('static', filename='js/livestatus.js') }}"></script>
@@ -100,6 +101,7 @@
     </div>
   {% endif %}
 </div> <!-- End of game-room-section -->
+{{ qr_tab(url_for('join_room', room=room.room_id, _external=True)) }}
 {% if answer_result %}{% include "Columns/_answer_popup.html" %}{% endif %}
 {% endblock %}
 

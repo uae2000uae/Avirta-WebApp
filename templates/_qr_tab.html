@@ -1,0 +1,15 @@
+{# A QR code tucked into the middle of the right edge of a game board. Only
+   its handle shows; a click pulls it out, and it slides back by itself once
+   the pointer leaves it (ui.js, [data-qr-tab]). #}
+{% from "_bi.html" import bi_stack %}
+{% macro qr_tab(url, en='Scan to join', ar='امسح للانضمام') -%}
+<aside class="qr-tab" data-qr-tab aria-label="QR code">
+  <button type="button" class="qr-handle" aria-expanded="false" aria-controls="qr-panel" title="Show the QR code | أظهر رمز QR">
+    <i class="fas fa-qrcode" aria-hidden="true"></i><span class="visually-hidden">Show the QR code</span>
+  </button>
+  <div class="qr-panel" id="qr-panel">
+    {{ qr_svg(url) }}
+    <p class="qr-caption">{{ bi_stack(en, ar) }}</p>
+  </div>
+</aside>
+{%- endmacro %}

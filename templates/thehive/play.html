@@ -1,6 +1,7 @@
 
 {% extends "gamebase.html" %}
 {% from "_bi.html" import bi, end_game_form %}
+{% from "_qr_tab.html" import qr_tab %}
 
 {% block title %}{{ room.name }} - The Hive{% endblock %}
 
@@ -80,6 +81,8 @@
     </div>
   </div>
 </div>
+{# The Hive is played on one screen: the code opens this board on another device. #}
+{{ qr_tab(url_for('hex_play', room_id=room.room_id, _external=True), 'Scan to open this board', 'امسح لفتح اللوحة') }}
 {% endblock %}
 
 {% block scripts %}
