@@ -2011,6 +2011,7 @@ html.fit-stage .quiz-page .info-text { margin: var(--s-1) 0; }
 .score-card .winner-banner { margin-top: 0; }
 .score-card .form-actions { flex-shrink: 0; flex-wrap: wrap; }
 .score-card .score-close { position: absolute; top: var(--s-2); right: var(--s-3); }
+.score-card .score-error { margin: var(--s-4) var(--s-2) var(--s-2); text-align: center; color: var(--muted); }
 .modal.confirm-dialog { z-index: 1300; }   /* above any pop-up that opened it */
 .report-note { margin-top: var(--s-2) !important; }
 .result {
@@ -2101,6 +2102,7 @@ html.fit-stage .quiz-page .info-text { margin: var(--s-1) 0; }
 .hive-win .winner-banner, .winner-popup .winner-banner { width: min(92vw, 560px); margin: 0; }
 .hive-win .winner-score { display: flex; align-items: center; justify-content: center; gap: var(--s-2); flex-wrap: wrap; }
 .hive-win-swatch { width: 14px; height: 14px; border-radius: 50%; outline: 1px solid var(--line); }
+.hive-team-swatch { display: inline-block; width: 12px; height: 12px; margin-inline-end: 6px; border-radius: 50%; vertical-align: -1px; outline: 1px solid var(--line); }
 .hive-win .form-actions, .winner-popup .form-actions { margin-top: var(--s-4); flex-wrap: wrap; }
 
 /* Depth without shadows: each cell gets a lit top and shaded bottom, plus an

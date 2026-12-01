@@ -7,8 +7,9 @@
 
 {% block game_name %}{{ bi('The Hive', 'الخلية') }}{% endblock %}
 
-{# End Game lives in the logo menu of the top bar. #}
+{# Leaderboard and End Game live in the logo menu of the top bar. #}
 {% block game_menu %}
+    <a href="{{ url_for('hex_scores', room_id=room.room_id) }}" class="button" data-score-popup>{{ bi('Leaderboard', 'عرض النتائج') }}</a>
     {{ end_game_form(room.room_id) }}
 {% endblock %}
 

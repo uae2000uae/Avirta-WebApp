@@ -1,0 +1,43 @@
+{# The Hive scoreboard, shown only inside the scores pop-up over the board
+   (ui.js fetches /hex/scores/<room>?popup=1 and shows .leaderboard-section).
+   Expects: room, teams ([{name, color, cells, points}], leader first), winner. #}
+{% from "_bi.html" import bi, end_game_form %}
+<div class="leaderboard-section" data-final="{{ 'true' if winner else 'false' }}">
+    <div class="leaderboard-header">
+        <h1 class="leaderboard-title">{% if winner %}{{ bi('Final Scores', 'النتائج النهائية') }}{% else %}{{ bi('Current Scores', 'النتائج الحالية') }}{% endif %}</h1>
+    </div>
+    <div class="leaderboard-display">
+        {% if winner %}
+        <div class="winner-banner" role="status" aria-live="polite">
+            <div class="winner-trophy" aria-hidden="true"><i class="fas fa-trophy"></i></div>
+            <div class="winner-label">{{ bi('Winner', 'الفائز') }}</div>
+            <div class="winner-name" dir="auto">{{ winner.team }}</div>
+            <div class="winner-score"><span class="hive-win-swatch" aria-hidden="true" style="background: {{ winner.color }}"></span>
+                <span class="winner-unit">{% if winner.edges == 'top-bottom' %}Connected top to bottom{% else %}Connected left to right{% endif %} | <span lang="ar" dir="rtl">ربط الحافتين</span></span></div>
+        </div>
+        {% endif %}
+        <table class="leaderboard-table">
+            <thead>
+                <tr>
+                    <th>{{ bi('Team', 'الفريق') }}</th>
+                    <th>{{ bi('Cells', 'الخلايا') }}</th>
+                    <th>{{ bi('Points', 'النقاط') }}</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for t in teams %}
+                <tr>
+                    <td><span class="hive-team-swatch" aria-hidden="true" style="background: {{ t.color }}"></span> {{ t.name }}</td>
+                    <td>{{ t.cells }}</td>
+                    <td>{{ t.points }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% if winner %}
+    <div class="form-actions center">
+        {{ end_game_form(room.room_id) }}
+    </div>
+    {% endif %}
+</div>

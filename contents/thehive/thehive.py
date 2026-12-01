@@ -205,6 +205,33 @@ def register_hive_routes(app, game_rooms, game_status_manager, question_uploader
         game_status_manager.persist_game_room(room_id, hex_room)
         return jsonify(res)
 
+    @app.route('/hex/scores/<room_id>')
+    def hex_scores(room_id):
+        """The Hive scoreboard: cells and points each team has claimed. Shown
+        only as a pop-up over the board (ui.js fetches it with ?popup=1); a
+        plain visit goes to the board, which opens the pop-up itself."""
+        if room_id not in game_rooms:
+            loaded = game_status_manager.load_game_room(room_id)
+            if not loaded:
+                flash('Room not found', 'error')
+                return redirect(url_for('index'))
+            game_rooms[room_id] = loaded
+        if request.args.get('popup') != '1':
+            return redirect(url_for('hex_play', room_id=room_id, scores=1))
+        hex_room = game_rooms[room_id]
+        winner = hex_room.find_winner()
+        teams = []
+        for team in (hex_room.team_a, hex_room.team_b):
+            owned = [c for c in hex_room.grid if c.get('state') == team]
+            teams.append({'name': team, 'color': hex_room.team_colors.get(team),
+                          'cells': len(owned), 'points': sum(c.get('points', 0) for c in owned)})
+        # The linked team wins; until then, the team ahead on points leads.
+        if winner:
+            teams.sort(key=lambda t: t['name'] != winner['team'])
+        else:
+            teams.sort(key=lambda t: (-t['points'], -t['cells']))
+        return render_template('thehive/scores.html', room=hex_room, teams=teams, winner=winner)
+
     @app.route('/hex/game_updates/<room_id>')
     def hex_game_updates(room_id):
         if room_id not in game_rooms:

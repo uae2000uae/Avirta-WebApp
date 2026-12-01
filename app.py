@@ -1261,6 +1261,12 @@ def leaderboard(room_id):
 
     game_room = game_rooms[room_id]
 
+    # The scores only ever show as a pop-up over the board (ui.js fetches
+    # this page with ?popup=1). A plain visit goes to the board, which
+    # opens the pop-up itself.
+    if request.args.get('popup') != '1':
+        return redirect(url_for('game_room', room_id=room_id, scores=1))
+
     # Get the leaderboard
     leaderboard = []
     if hasattr(game_room, 'question_manager'):

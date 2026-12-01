@@ -292,9 +292,11 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
             flash('Only the host can award points.', 'error')
             return redirect(url_for('fastest_play', room_id=room_id))
 
-        # Award points to the player
-        points = game_room.current_question.get('points', 0)
-        game_room.award_points_to_player(player_name)
+        # Award points to the player (once per question)
+        points = game_room.current_question.get('points', 0) if game_room.current_question else 0
+        if not game_room.award_points_to_player(player_name):
+            flash('Points for this question were already given.', 'error')
+            return redirect(url_for('fastest_play', room_id=room_id, scores=1))
 
         # Add a game event for the points being awarded
         add_game_event(room_id, 'points_awarded', {
@@ -308,7 +310,8 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
         # Persist the game room to disk
         game_status_manager.persist_game_room(room_id, game_room)
 
-        return redirect(url_for('fastest_leaderboard', room_id=room_id))
+        # Back to the game with the scores open in a pop-up.
+        return redirect(url_for('fastest_play', room_id=room_id, scores=1))
 
     @app.route('/fastest/next_question', methods=['POST'])
     def fastest_next_question():
@@ -332,7 +335,7 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
         # Prevent advancing if the board is already completed (server-side safety)
         if game_room.is_board_completed():
             flash('Game Over! All questions have been answered.')
-            return redirect(url_for('fastest_leaderboard', room_id=room_id))
+            return redirect(url_for('fastest_play', room_id=room_id, scores=1))
 
         # Get the next question
         next_question = game_room.get_next_question()
@@ -340,7 +343,7 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
         # Check if there are no more questions
         if not next_question:
             flash('Game Over! All questions have been answered.')
-            return redirect(url_for('fastest_leaderboard', room_id=room_id))
+            return redirect(url_for('fastest_play', room_id=room_id, scores=1))
 
         # Add a game event for moving to the next question
         add_game_event(room_id, 'next_question', {
@@ -378,6 +381,12 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
             flash('You are not a player in this room.', 'error')
             return redirect(url_for('index'))
 
+        # The scores only ever show as a pop-up over the game (ui.js fetches
+        # this page with ?popup=1). A plain visit goes to the game, which
+        # opens the pop-up itself.
+        if request.args.get('popup') != '1':
+            return redirect(url_for('fastest_play', room_id=room_id, scores=1))
+
         # Check if the player is the host
         is_host = player_name == game_room.host
 
@@ -413,6 +422,7 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
             'refresh': False,  # Don't refresh the page by default
             'question_revealed': stats['question_revealed'],
             'answer_revealed': stats['answer_revealed'],
+            'points_awarded': getattr(game_room, 'points_awarded', False),
             'current_question_number': stats['current_question_number'],
             'total_questions': stats['total_questions'],
             'current_question': stats['current_question'],

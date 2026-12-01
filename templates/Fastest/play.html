@@ -97,6 +97,8 @@
 
     <!-- Who answered first -->
     {% if current_question and stats.answer_revealed %}
+    {# Once the points are given, the players lock and the host moves on. #}
+    {% set awarded = room.points_awarded|default(false) %}
     <div class="section fastest-players">
         <h2 class="text-center h4-like" role="status">{{ bi('Who answered correctly first?', 'من أول من جاوب صح؟') }}</h2>
         <div class="form-group-inline-grid">
@@ -104,7 +106,7 @@
                 <form action="{{ url_for('fastest_award_points') }}" method="post" class="form-group">
                     <input type="hidden" name="room_id" value="{{ room.room_id }}">
                     <input type="hidden" name="player_name" value="{{ player }}">
-                    <button type="submit" class="player-button" data-sfx="correct" {% if not is_host or not stats.answer_revealed %}disabled{% endif %}>
+                    <button type="submit" class="player-button" data-sfx="correct" {% if not is_host or not stats.answer_revealed or awarded %}disabled{% endif %}>
                         {{ player }}
                     </button>
                 </form>
@@ -112,7 +114,11 @@
         </div>
         <form action="{{ url_for('fastest_next_question') }}" method="post" class="form-actions clear">
             <input type="hidden" name="room_id" value="{{ room.room_id }}">
+            {% if awarded %}
+            <button type="submit" class="button" {% if not is_host %}disabled{% endif %}>{{ bi('Next Question', 'السؤال التالي') }}</button>
+            {% else %}
             <button type="submit" class="delete-button no-one-button" data-sfx="noAnswer" {% if not is_host or not stats.answer_revealed %}disabled{% endif %}>{{ bi('No one', 'لا أحد') }}</button>
+            {% endif %}
         </form>
     </div>
     {% endif %}
@@ -490,7 +496,7 @@
             const playerButtons = document.querySelectorAll('.player-button');
             const isHost = pageSection.getAttribute('data-is-host') === 'true';
             playerButtons.forEach(button => {
-                button.disabled = !data.answer_revealed || !isHost;
+                button.disabled = !data.answer_revealed || !isHost || !!data.points_awarded;   // one award per question
             });
         }
 

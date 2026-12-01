@@ -64,6 +64,7 @@ class FastestGameRoom(GameRoom):
         self.timer_active = False
         self.question_revealed = False
         self.answer_revealed = False
+        self.points_awarded = False     # the current question's points were given
         self.current_question_number = 0
         self.total_questions = 0
         self.player_scores = {player: 0 for player in self.players}
@@ -187,6 +188,7 @@ class FastestGameRoom(GameRoom):
         # Reset question state
         self.question_revealed = False
         self.answer_revealed = False
+        self.points_awarded = False
         self.timer_active = False
 
         return self.current_question
@@ -264,6 +266,8 @@ class FastestGameRoom(GameRoom):
         """
         if not self.current_question or player_name not in self.players:
             return False
+        if getattr(self, 'points_awarded', False):    # one award per question
+            return False
 
         # Award points to the player
         points = self.current_question.get('points', 0)
@@ -280,6 +284,7 @@ class FastestGameRoom(GameRoom):
             # Avoid breaking gameplay if increment fails
             pass
 
+        self.points_awarded = True
         return True
 
     def get_leaderboard(self):
