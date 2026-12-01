@@ -572,20 +572,17 @@ class GameStatusManager:
         file_path = os.path.join(self.rooms_dir, f"{timestamp}_{room_id}.json")
 
         try:
-            # Serialize the game room to JSON
+            # The room's full state, tagged with its class, so every game
+            # (Knowledge Columns, Who is the fastest, The Hive, Survival, The
+            # Ladder) comes back as itself. Same safe format as the live room
+            # store: only the known room classes can be rebuilt.
+            from contents.game_room.room_store import encode, _class_path
             room_data = {
-                'room_id': game_room.room_id,
-                'name': game_room.name,
-                'host': game_room.host,
-                'players': game_room.players,
-                'max_players': game_room.max_players,
-                'is_active': game_room.is_active,
-                'current_player': game_room.current_player,
-                'question_active': game_room.question_active,
-                'categories': game_room.categories,
-                'board': game_room.board,
-                'answered_questions': list(game_room.answered_questions),  # Convert set to list for JSON serialization
-                'player_tools': game_room.player_tools
+                'format': 2,
+                'room_id': room_id,
+                'name': getattr(game_room, 'name', ''),
+                'kind': _class_path(game_room),
+                'room': encode(game_room),
             }
 
             # Write to file
@@ -647,6 +644,15 @@ class GameStatusManager:
         try:
             with open(file_path, 'r', encoding="utf-8") as f:
                 room_data = json.load(f)
+
+            if room_data.get('format') == 2:
+                from contents.game_room.room_store import decode
+                return decode(room_data['room'])
+
+            # Older files only kept Knowledge Columns fields. Rebuilding any
+            # other game from them gives a broken room, so treat it as gone.
+            if not str(room_data.get('room_id', '')).startswith('room_'):
+                return None
 
             # Import here to avoid circular imports
             from contents.game_room.game_room import GameRoom
