@@ -27,11 +27,13 @@ This document defines the core specifications, design guidelines, and system cod
    - [PRJ-007: Player Tools Functionality](#prj-007-player-tools-functionality)
    - [PRJ-011: Game Room Persistence Across Instances](#prj-011-game-room-persistence-across-instances)
    - [PRJ-013: Who is the Fastest Game Mode](#prj-013-who-is-the-fastest-game-mode)
+   - [PRJ-017: Turn-Based Quiz Stage Games (Survival, The Ladder)](#prj-017-turn-based-quiz-stage-games-survival-the-ladder)
 5. [Frontend Polling, Navigation & UI Rules](#5-frontend-polling-navigation--ui-rules)
    - [PRJ-008: Guest Player Navigation Restrictions](#prj-008-guest-player-navigation-restrictions)
    - [PRJ-009: Dynamic Game Board Updates](#prj-009-dynamic-game-board-updates)
    - [PRJ-010: Real-time Polling Mechanisms](#prj-010-real-time-polling-mechanisms)
    - [PRJ-015: Modal Handling and User Interface Messaging](#prj-015-modal-handling-and-user-interface-messaging)
+   - [PRJ-018: Game Screens: Creation Form, Game Status and Winner Pop-up](#prj-018-game-screens-creation-form-game-status-and-winner-pop-up)
 6. [Version Control & GitHub Integration Rules](#6-version-control--github-integration-rules)
    - [PRJ-016: GitHub Integration & Auto-Sync of Question Data](#prj-016-github-integration--auto-sync-of-question-data)
    - [PRJ-017: GitHub Data Is Live in Every Session](#prj-017-github-data-is-live-in-every-session)
@@ -389,6 +391,30 @@ This document defines the core specifications, design guidelines, and system cod
   * Tracks player scores to determine the winner.
   * Persists game state to ensure continuity across sessions.
 
+### PRJ-017: Turn-Based Quiz Stage Games (Survival, The Ladder)
+
+* **Rule**: Turn-based trivia games run by the host on one stage share the `contents/quiz_stage` base. One player at a time gets a question; the host shows it, records the answer, and moves the game on. Each game lives in its own module and only defines its own rules.
+* **Games**:
+  * **Survival** (`contents/survival`): every player starts with the same number of lives (1–5, chosen by the host). A wrong answer costs a life; a player with no lives is out. There are no points and no score is shown: only lives count. Questions go from the easiest to the hardest. The last player standing wins; if the questions run out first, the player with the most lives left wins.
+  * **The Ladder** (`contents/ladder`): on their turn a player climbs questions worth more points each time. Each correct answer adds its points to the turn's pot. After a correct answer the player banks the pot (ending the turn) or climbs. A wrong answer loses the pot. Reaching the top banks automatically. After the chosen number of rounds (1–5), the most banked points wins.
+* **Implementation Requirements**:
+  1. A game's room class extends `QuizStageRoom` (`contents/quiz_stage/quiz_room.py`), which extends `GameRoom`, and sets `GAME_KEY`, `GAME_TITLE` and `PLAY_ENDPOINT`.
+  2. A game's routes module calls `register_quiz_game_routes` (`contents/quiz_stage/quiz_routes.py`), which registers `/<game_key>/create_room`, `/<game_key>/play/<room_id>` and `/<game_key>/action`.
+  3. The board comes from `game_board_creator` (PRJ-012). The points shown for a question are always the question's own points (PRJ-004).
+  4. Only the host can run actions, and only the buttons the room currently offers (`_actions()`) are accepted.
+  5. The correct answer is sent to the page only after it is revealed.
+  6. A question's `use_count` is incremented once, when its answer is revealed.
+  7. Every action logs its effects through `add_game_event` with the standard event types (PRJ-006) and persists the room (PRJ-011). New room classes must be listed in `_ALLOWED` in `contents/game_room/room_store.py`.
+  8. The play page (`templates/QuizStage/play.html`, `static/js/quizstage.js`) is drawn from the room's `get_state()`, which the central `/api/game_updates/<room_id>` endpoint returns as `game_state` (PRJ-009, PRJ-010).
+  9. The create form, the game status log and the winner pop-up follow PRJ-018.
+  10. A judged answer is shown in the answer pop-up used by Knowledge Columns (`.answer-popup`): right or wrong, what it changed, the question, the correct answer and its explanation. It closes with a click anywhere outside it, its Continue button or Escape.
+  11. In the player table the row of the player whose turn it is is highlighted (`tr.is-turn`); no "turn" tag is shown.
+  12. On a phone in landscape (`html.fit-stage`) the stage and the player table sit side by side so the whole game fits one screen without scrolling.
+  13. Above the question a five-bar difficulty gauge (`.level-gauge`) shows the question's level, 1 to 5 (points / 100, PRJ-002): bars are lit up to the level and all take the level's colour (`--level-1` green to `--level-5` red). In games with points the gauge carries the points value in its last lit bar and no separate points line is shown; Survival shows the bars only.
+* **Rationale**:
+  * New turn-based games need only their own rules, so they stay small and consistent with each other.
+  * One shared, tested flow for questions, answers, timing and events reduces bugs.
+
 ---
 
 ## 5. Frontend Polling, Navigation & UI Rules
@@ -511,6 +537,32 @@ This document defines the core specifications, design guidelines, and system cod
   * Template safety measures prevent JavaScript errors while maintaining security.
   * Centralized modal handling reduces code duplication and ensures consistent behavior across the application.
   * Sequential modal display maintains user focus and prevents information overload.
+
+### PRJ-018: Game Screens: Creation Form, Game Status and Winner Pop-up
+
+* **Rule**: Every game mode added to Avirta uses the same three screen conventions: (1) its creation form has the same format as the Knowledge Columns form, (2) the live game status log is hidden on the host's screen and shown only to players who joined the room, and (3) the winner is announced in the shared winner pop-up with its turning trophy, counting score and confetti.
+* **Examples**:
+  * **Valid**: A new game's create page has the same numbered steps as `templates/Columns/create_room.html`: 1 Room and players, 2 Question types, 3 Categories, built from the shared player list and category picker.
+  * **Valid**: A game adds its own setting (for example lives or rounds) as one more field in step 2, before the question types.
+  * **Valid**: The host's play page has no game status log; a joined player's page shows it.
+  * **Valid**: When the game ends, a pop-up over the page shows the winner banner, and the confetti and win sound play once.
+  * **Invalid**: A create page with its own layout, an introduction box, or different default question types.
+  * **Invalid**: Showing the game status log on the host's screen.
+  * **Invalid**: Announcing the winner only as text in the page, or with a new winner design.
+* **Implementation Requirements**:
+  1. **Creation form**: same steps, fields, labels, classes and behaviour as `templates/Columns/create_room.html`: a `setup-form` of numbered `form-step` fieldsets, the shared `_player_list.html` and `_category_picker.html` partials with `static/js/setup_form.js`, question types as chips with all three ticked by default, categories without enough questions for the selected types disabled, no more than `max_categories_per_room` categories selectable, and "Play again" pre-filling the players (`?host=&players=`). The heading is `Create a "<Game Name>" game`. Forms outside Columns load the availability behaviour from `static/js/category_availability.js`.
+  2. **Game settings**: a game's own settings are extra fields in that same form; they never replace or reorder the shared fields.
+  3. **Game status**: the status log (`#status-updates`) is rendered only when the viewer is not the host. The host's page must not contain it. Events are still recorded for everyone through `add_game_event` (PRJ-006).
+  4. **Winner pop-up**: use the shared winner banner (`.winner-banner`, `.winner-trophy`, `.winner-name`, `.winner-score`) inside a pop-up overlay (`.winner-popup`, the same pop-up as The Hive's `.hive-win`). The trophy turns in, the score counts up (`AvirtaUI.countUp`) and the celebration plays (`AvirtaUI.celebrate`) with the `win` sound.
+  5. The pop-up closes with its button, a click on the overlay or the Escape key (PRJ-015), and offers Play again and End Game to the host (End Game is the confirmed POST form, `end_game_form`), and Leave Game to other players.
+  6. The win sound and confetti play once per room per browser session, even if the page is reloaded.
+  7. A shared win lists every winner's name; when nobody wins, no pop-up is shown.
+  8. **Top bar**: every game page shows the name of its game in the centre of the top bar (the `game_name` block of `templates/gamebase.html`).
+  9. **Game menu**: a game page has no row of commands at the bottom. Commands such as Leaderboard, End Game and Leave Game go in the `game_menu` block, which opens from the logo in the top bar and closes with a second click, a click outside it or Escape.
+* **Rationale**:
+  * Hosts create every game the same way, so a new game needs no explanation.
+  * The host's screen is usually the one everybody watches; keeping the status log off it keeps the stage clean, while joined players still follow the game on their own devices.
+  * One winner pop-up gives every game the same ending and avoids duplicate designs.
 
 ---
 

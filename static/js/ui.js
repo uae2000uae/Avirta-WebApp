@@ -327,6 +327,31 @@
     });
   });
 
+  /* ----------------------------------------------------- game menu */
+  /* The logo in the game bar opens the page's commands (gamebase.html). It
+   * closes on a second click, a click anywhere else, or Escape. */
+  function gameMenu() { return document.getElementById('game-menu'); }
+  function setGameMenu(open) {
+    var menu = gameMenu(), toggle = document.querySelector('[data-game-menu-toggle]');
+    if (!menu || !toggle) return;
+    menu.hidden = !open;
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  document.addEventListener('click', function (e) {
+    var menu = gameMenu();
+    if (!menu) return;
+    var toggle = e.target.closest && e.target.closest('[data-game-menu-toggle]');
+    if (toggle) { setGameMenu(menu.hidden); return; }
+    if (!menu.hidden && !menu.contains(e.target)) setGameMenu(false);
+  });
+  document.addEventListener('keydown', function (e) {
+    var menu = gameMenu();
+    if (e.key !== 'Escape' || !menu || menu.hidden) return;
+    setGameMenu(false);
+    var toggle = document.querySelector('[data-game-menu-toggle]');
+    if (toggle) toggle.focus();
+  });
+
   /* ------------------------------------------------- invite links */
   document.addEventListener('click', function (e) {
     var btn = e.target.closest && e.target.closest('[data-invite]');
@@ -389,7 +414,8 @@
     }
     var zoom = parseFloat(getComputedStyle(html).zoom) || 1;
     var h = stage.offsetHeight;                     // layout height, unaffected by the transform
-    var needed = Math.min(1, Math.floor(((window.innerHeight / zoom) / h) * 10000) / 10000);
+    var room = window.innerHeight / zoom - stage.offsetTop;   // height left under the game bar
+    var needed = Math.min(1, Math.floor((room / h) * 10000) / 10000);
     // Never shrink below MIN_FIT (text and tap targets get too small); the few
     // screens that would need more shrinking scroll a little instead.
     var s = Math.max(MIN_FIT, needed);
@@ -403,6 +429,14 @@
     paintThemeButtons();
     paintSoundButtons();
     initFlashes();
+
+    // A game page without commands: the logo is decorative, not a button.
+    var menu = gameMenu(), menuToggle = document.querySelector('[data-game-menu-toggle]');
+    if (menu && menuToggle && !menu.children.length) {
+      menuToggle.disabled = true;
+      menuToggle.setAttribute('aria-hidden', 'true');
+      menuToggle.removeAttribute('title');
+    }
 
     // The logo draws itself in once per visit (not on every page).
     if (!reduceMotion && store.once('avirta-brand-intro')) {

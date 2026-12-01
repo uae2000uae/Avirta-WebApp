@@ -5,6 +5,13 @@
 {% block title %}{{ room.name }} - The Hive{% endblock %}
 
 
+{% block game_name %}{{ bi('The Hive', 'الخلية') }}{% endblock %}
+
+{# End Game lives in the logo menu of the top bar. #}
+{% block game_menu %}
+    {{ end_game_form(room.room_id) }}
+{% endblock %}
+
 {% block content %}
 <div id="hex_root" data-color-a="{{ room.team_colors[room.team_a] }}" data-color-b="{{ room.team_colors[room.team_b] }}" data-team-a="{{ room.team_a }}" data-team-b="{{ room.team_b }}">
   <div class="hive-title">
@@ -71,9 +78,6 @@
 	  </div>
     </div>
   </div>
-	  <div class="hive-end">
-	   {{ end_game_form(room.room_id, 'answer-option hive-end-btn') }}
-	</div>
 </div>
 {% endblock %}
 
@@ -343,7 +347,7 @@
 
   // Ending is a confirmed POST (the form's data-confirm dialog in ui.js).
   function handleEndGameClick() {
-    const form = document.querySelector('.hive-end form');
+    const form = document.querySelector('#game-menu form');
     if (form) form.requestSubmit ? form.requestSubmit() : form.querySelector('button').click();
   }
 

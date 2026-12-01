@@ -1,0 +1,58 @@
+{# Create form shared by the turn-based quiz games (Survival, The Ladder).
+   Same format as the Knowledge Columns form (PRJ-018): numbered form steps,
+   the shared player list and category picker, plus the game's own settings
+   in step 2. Expects: game_title, create_endpoint, options, and everything
+   the shared partials need (categories, max_players, max_categories,
+   prefill_host, prefill_players, tag_groups, category_tags). #}
+{% extends "base.html" %}
+
+{% block title %}Avirta - Create Room{% endblock %}
+
+{% block content %}
+<div class="page-section">
+    <h1 class="page-title">Create a "{{ game_title.split(' | ')[0] }}" game</h1>
+  <form action="{{ url_for(create_endpoint) }}" method="post" class="form-group-xx setup-form" data-max-categories="{{ max_categories }}">
+      <fieldset class="form-step">
+        <legend><span class="step-num">1</span> Room and players</legend>
+        <div class="form-group-equal-md">
+            <label for="room_name">Room name</label>
+            <input type="text" id="room_name" name="room_name" required placeholder="Game room title">
+        </div>
+        <div class="form-group-equal-sm">
+            <label for="host_name">Host (player 1)</label>
+            <input type="text" id="host_name" name="host_name" required placeholder="Player 1 (the host)" value="{{ prefill_host|default('') }}" autocomplete="nickname">
+        </div>
+        {% include "_player_list.html" %}
+      </fieldset>
+
+      <fieldset class="form-step">
+        <legend><span class="step-num">2</span> Game settings and question types</legend>
+        {% for option in options %}
+        <div class="form-group-equal-sm">
+            <label for="option_{{ option.name }}">{{ option.label }}</label>
+            <input type="number" id="option_{{ option.name }}" name="{{ option.name }}" min="{{ option.min }}" max="{{ option.max }}" value="{{ option.default }}" required>
+        </div>
+        {% endfor %}
+        <span class="field-label" id="types-label">Question types</span>
+        <div class="chip-group" role="group" aria-labelledby="types-label">
+            <input type="checkbox" class="chip-input" id="type_text" name="question_types" value="text" checked>
+            <label class="chip" for="type_text">Text</label>
+            <input type="checkbox" class="chip-input" id="type_multiple_choice" name="question_types" value="multiple_choice" checked>
+            <label class="chip" for="type_multiple_choice">Multiple choice</label>
+            <input type="checkbox" class="chip-input" id="type_true_false" name="question_types" value="true_false" checked>
+            <label class="chip" for="type_true_false">True / False</label>
+        </div>
+      </fieldset>
+
+      {% include "_category_picker.html" %}
+
+        <div class="form-actions">
+            <button type="submit">Create Room</button>
+            <a class="button secondary" href="{{ url_for('index') }}">Cancel</a>
+        </div>
+    </form>
+</div>
+
+<script src="{{ url_for('static', filename='js/setup_form.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/category_availability.js') }}" defer></script>
+{% endblock %}

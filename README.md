@@ -27,6 +27,7 @@ Cloud Run through Cloud Build. See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 ## Features
 
 - Create game rooms with customizable categories
+- Five game modes: Knowledge Columns, Who is the fastest, The Hive, Survival (lives, last player standing) and The Ladder (bank your points or climb for more)
 - Join existing game rooms
 - Interactive game board with questions of varying difficulty
 - Special player tools (Double Points, Change Question, Steal Question)

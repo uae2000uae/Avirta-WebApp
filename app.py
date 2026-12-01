@@ -32,6 +32,8 @@ from questionmanagement.bulk_upload.bulk_import import BulkImport
 from questionmanagement.reported_questions.reported_question_manager import ReportedQuestionManager
 from contents.thehive.thehive import register_hive_routes
 from contents.fastest.fastest import register_fastest_routes
+from contents.survival.survival import register_survival_routes
+from contents.ladder.ladder import register_ladder_routes
 from questionmanagement.question_bank import QuestionBank, increment_use_count, set_question_bank_instance
 from questionmanagement.question_import_export import export_template
 from questionmanagement.ai_engine.batches import get_batch, get_batch_metadata, get_all_batches
@@ -279,6 +281,10 @@ register_hive_routes(app, game_rooms, game_status_manager, question_uploader, ad
 # Register Fastest game routes in a separate module to keep app.py clean
 register_fastest_routes(app, game_rooms, game_status_manager, question_uploader, add_game_event, admin_setup)
 
+# Register the turn-based quiz games (Survival, The Ladder), each in its own module
+register_survival_routes(app, game_rooms, game_status_manager, question_uploader, add_game_event, admin_setup)
+register_ladder_routes(app, game_rooms, game_status_manager, question_uploader, add_game_event, admin_setup)
+
 @app.route('/')
 def index():
     """Render the home page."""
@@ -397,6 +403,10 @@ def game_updates(room_id):
     # Include current player's tools if the player is the host
     if current_player_tools is not None:
         response_data['current_player_tools'] = current_player_tools
+
+    # Turn-based quiz games (Survival, The Ladder) publish their whole stage here
+    if hasattr(game_room, 'get_state'):
+        response_data['game_state'] = game_room.get_state(game_room.is_host(player_name))
 
     # Add optional data if requested
     if player_events is not None:
@@ -600,6 +610,10 @@ def joined_room(room_id):
     if player_name not in game_room.players:
         flash('You are not in this game room.', 'error')
         return redirect(url_for('join_room'))
+
+    # Games with their own play page (Survival, The Ladder) show it to joined players too
+    if getattr(game_room, 'PLAY_ENDPOINT', ''):
+        return redirect(url_for(game_room.PLAY_ENDPOINT, room_id=room_id))
 
     # Get the current player (whose turn it is)
     current_player = game_room.current_player

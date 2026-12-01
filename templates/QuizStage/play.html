@@ -1,0 +1,82 @@
+{# Play page shared by the turn-based quiz games (Survival, The Ladder).
+   The page is drawn and kept up to date by static/js/quizstage.js from the
+   room's state. Expects: room, game_title, player_name, is_host, state,
+   action_url, play_again_url. #}
+{% extends "gamebase.html" %}
+{% from "_bi.html" import bi, end_game_form %}
+
+{% block title %}Avirta - {{ game_title }}{% endblock %}
+
+{% block extra_head %}
+    <script src="{{ url_for('static', filename='js/quizstage.js') }}" defer></script>
+{% endblock %}
+
+{% block game_name %}{{ bi(game_title.split(' | ')[0], game_title.split(' | ')[1]) }}{% endblock %}
+
+{# End Game (host) or Leave Game (joined players) lives in the logo menu of the top bar. #}
+{% block game_menu %}
+    {% if is_host %}
+        {{ end_game_form(room.room_id) }}
+    {% else %}
+        <a href="{{ url_for('leave_game', room_id=room.room_id) }}" class="button red-button">{{ bi('Leave Game', 'مغادرة اللعبة') }}</a>
+    {% endif %}
+{% endblock %}
+
+{% block content %}
+<div class="page-section fastest-page quiz-page" data-room-id="{{ room.room_id }}" data-player-name="{{ player_name }}"
+     data-is-host="{{ 'true' if is_host else 'false' }}" data-action-url="{{ action_url }}"
+     {% if is_host %}data-play-again-url="{{ play_again_url }}"{% endif %}>
+    <div class="fastest-head">
+        <h1 class="text-nomargin">{{ room.name }}</h1>
+        <p class="fastest-meta"><strong>Host:</strong> {{ room.host }} · <strong>Room ID:</strong> <span>{{ room.room_id }}</span>
+            <button type="button" class="invite-btn" data-invite="{{ url_for('join_room', room=room.room_id, _external=True) }}" title="Copy a link that opens the join page with this Room ID filled in"><i class="fas fa-link" aria-hidden="true"></i> Copy invite link</button></p>
+    </div>
+    <div class="fastest-info" id="stage-chips"></div>
+
+    {# Question stage and player table: stacked, or side by side on a phone in landscape. #}
+    <div class="quiz-body">
+        <div class="section quiz-stage">
+            {# Turn, category and points: English title | value | Arabic title. #}
+            <table class="info-table" id="stage-info" aria-live="polite"><tbody></tbody></table>
+            <h2 class="text-center" id="stage-over" hidden></h2>
+            <div id="stage-question"></div>
+            <div class="form-actions" id="stage-actions"></div>
+        </div>
+
+        <div class="section fastest-players">
+            <table class="leaderboard-table turn-table">
+                <thead><tr id="stage-scores-head"></tr></thead>
+                <tbody id="stage-scores"></tbody>
+            </table>
+        </div>
+    </div>
+
+    {# Live game status: only for players who joined the room, never on the host's screen (PRJ-018). #}
+    {% if not is_host %}
+    <div class="section">
+        <p><em>Game Status...</em></p>
+        <div class="status-container">
+            <div class="status-updates" id="status-updates"></div>
+        </div>
+    </div>
+    {% endif %}
+</div>
+
+<!-- Report a question (opened by the flag next to the answer) -->
+<div id="report-modal" class="modal" role="dialog" aria-modal="true" aria-label="Report question">
+    <div class="modal-content">
+        <button type="button" class="close-modal" aria-label="Close">&times;</button>
+        <p>Would you like to report this question for review?</p>
+        <p lang="ar" dir="rtl">هل تريد الإبلاغ عن هذا السؤال للمراجعة؟</p>
+        <form action="{{ url_for('report_question') }}" method="post" class="form-actions" id="report-form">
+            <input type="hidden" name="question_id" value="">
+            <input type="hidden" name="room_id" value="{{ room.room_id }}">
+            <input type="hidden" name="is_correct" value="False">
+            <button type="submit" class="button confirm-report">{{ bi('Yes', 'نعم') }}</button>
+            <button type="button" class="button cancel-report">{{ bi('No', 'إلغاء') }}</button>
+        </form>
+    </div>
+</div>
+
+<script type="application/json" id="stage-state">{{ state|tojson }}</script>
+{% endblock %}

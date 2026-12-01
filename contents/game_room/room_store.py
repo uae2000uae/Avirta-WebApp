@@ -36,6 +36,8 @@ _ALLOWED = {
     "contents.game_room.game_room:GameRoom",
     "contents.thehive.hex_game_room:HexGameRoom",
     "contents.fastest.fastest_game_room:FastestGameRoom",
+    "contents.survival.survival_game_room:SurvivalGameRoom",
+    "contents.ladder.ladder_game_room:LadderGameRoom",
     "questionmanagement.question_manager:QuestionManager",
 }
 

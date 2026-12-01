@@ -69,6 +69,15 @@
     --confetti-2: #8f6220;
     --sweep: rgb(176 126 46 / .28);
 
+    /* difficulty gauge (quiz stage games): level 1 easiest ... 5 hardest */
+    --level-1: #639922;
+    --level-2: #97c459;
+    --level-3: #ef9f27;
+    --level-4: #f0884a;
+    --level-5: #e24b4a;
+    --level-ink-dark: #2a1a04;        /* points text on levels 2, 3 and 4 */
+    --level-ink-light: #fff6f3;       /* points text on levels 1 and 5 */
+
     /* derived */
     --accent: linear-gradient(135deg, var(--grad-1), var(--grad-2));
     --hairline: linear-gradient(90deg, transparent, var(--accent-1) 50%, transparent);
@@ -234,9 +243,33 @@ footer p { margin: 0; }
     -webkit-mask: url("../images/logo-wordmark.png") center / contain no-repeat;
             mask: url("../images/logo-wordmark.png") center / contain no-repeat;
 }
-/* Game bar: a small decorative mark at the start of the 32px bar. */
-.game-brand { position: absolute; top: 4px; inset-inline-start: 10px; line-height: 0; }
+/* Game bar: the mark at the start of the 32px bar opens the game menu; the
+   game's name sits in the centre. */
+.game-brand {
+    position: absolute; top: 4px; inset-inline-start: 10px;
+    min-height: 0; margin: 0; padding: 0; border: 0; border-radius: var(--r-pill);
+    line-height: 0; cursor: pointer; background: none; outline: none;
+}
+.game-brand:hover, .game-brand:active { background: none; }
+.game-brand:focus-visible { outline: 2px solid var(--accent-1); outline-offset: 2px; }
+.game-brand:disabled { cursor: default; opacity: 1; }
 .game-brand .brand-mark { height: 24px; }
+.game-brand[aria-expanded="true"] .brand-mark { transform: rotate(180deg); }
+.game-name {
+    position: absolute; top: 0; left: 50%; translate: -50% 0;
+    max-width: calc(100% - 200px); margin: 0; overflow: hidden;
+    line-height: 32px; white-space: nowrap; text-overflow: ellipsis;
+    font-size: var(--fs-2); font-weight: bold; color: var(--text);
+}
+.game-menu {
+    position: absolute; top: calc(100% + var(--s-1)); inset-inline-start: var(--s-2); z-index: 1150;
+    display: flex; flex-direction: column; gap: var(--s-2); min-width: 200px;
+    padding: var(--s-2); border-radius: var(--r-4);
+    background: var(--edge-hi), var(--surface); outline: 1px solid var(--line-strong); outline-offset: -1px;
+    animation: modal-in var(--t-2) var(--ease);
+}
+.game-menu[hidden] { display: none; }
+.game-menu .button, .game-menu button { width: 100%; margin: 0; box-sizing: border-box; justify-content: center; text-align: center; white-space: nowrap; }
 :root[data-theme="dark"] .logo-on-light, :root:not([data-theme="dark"]) .logo-on-dark { display: none !important; }
 .timestamp-info {
     grid-column: 1;
@@ -1710,6 +1743,79 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
 .player-button:hover, .player-button:active { color: var(--on-accent); background: var(--veil-2), var(--accent); outline-color: var(--text); }
 .player-button:disabled { opacity: .45; cursor: not-allowed; }
 
+/* Quiz stage games (Survival, The Ladder): answer options once the answer is
+   shown, and a player's lives. Colours only; sizes come from the rules above. */
+.option-button:disabled { opacity: 1; cursor: default; }
+.option-button.correct { color: var(--success); outline-color: var(--success); background: var(--success-tint); }
+.option-button.incorrect { color: var(--danger); outline-color: var(--danger); background: var(--danger-tint); }
+.life { margin: 0 2px; color: var(--danger); }
+.life.lost { color: var(--muted); }
+/* Player table: the row of the player whose turn it is is highlighted (no
+   leader styling on the first row: Survival has no ranking). */
+.turn-table tbody tr:first-child td { font-weight: normal; color: inherit; }
+.turn-table tbody tr.is-turn td { font-weight: bold; color: var(--text); background: var(--tint-2); }
+.turn-table tbody tr.is-turn td:first-child { border-inline-start: 3px solid var(--accent-1); }
+.turn-table tbody tr.is-out td { color: var(--muted); }
+/* Turn / category / points: a transparent three-column table. English title
+   left, value centre, Arabic title right. */
+.info-table { width: 100%; margin: 0 0 var(--s-2); border-collapse: collapse; table-layout: fixed; background: transparent; }
+.info-table[hidden] { display: none; }
+.info-table th, .info-table td { padding: 2px var(--s-2); border: 0; background: transparent; }
+.info-table th { width: 25%; font-weight: normal; color: var(--muted); }
+.info-table .info-en { text-align: left; }
+.info-table .info-ar { text-align: right; }
+.info-table td { text-align: center; font-weight: bold; font-size: var(--fs-4); color: var(--text); overflow-wrap: anywhere; }
+/* Difficulty gauge above the question: five bars, lit up to the level, all in
+   the level's colour. The points value (games with points) sits in the last
+   lit bar. */
+.level-gauge {
+    --level-color: var(--level-1); --level-ink: var(--level-ink-light);
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px;
+    margin: 0 0 var(--s-2);
+}
+.level-gauge[data-level="2"] { --level-color: var(--level-2); --level-ink: var(--level-ink-dark); }
+.level-gauge[data-level="3"] { --level-color: var(--level-3); --level-ink: var(--level-ink-dark); }
+.level-gauge[data-level="4"] { --level-color: var(--level-4); --level-ink: var(--level-ink-dark); }
+.level-gauge[data-level="5"] { --level-color: var(--level-5); --level-ink: var(--level-ink-light); }
+.level-bar { height: 24px; border-radius: var(--r-2); background: var(--raised); outline: 1px solid var(--line); outline-offset: -1px; }
+.level-bar.is-lit { background: var(--level-color); outline-color: transparent; }
+.level-gauge.no-points .level-bar { height: 12px; }
+.level-points {
+    display: flex; align-items: center; justify-content: center;
+    font-size: var(--fs-2); font-weight: bold; line-height: 1; color: var(--level-ink);
+}
+/* Answer options: one row of equal-width buttons. The widths stay put; a long
+   answer wraps and the row grows taller instead. */
+.quiz-page .form-options { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: var(--s-2); align-items: stretch; margin-bottom: var(--s-2); }
+.quiz-page .option-button { width: 100%; max-width: none; margin: 0; white-space: normal; overflow-wrap: anywhere; }
+.quiz-body { display: flex; flex-direction: column; gap: var(--s-2); }
+.quiz-body > .section { margin: 0; }
+.quiz-stage > h2 { margin-top: 0; }
+/* Phone landscape (html.fit-stage, set by ui.js): the stage and the player
+   table sit side by side and rows tighten, so the whole game fits one screen. */
+html.fit-stage .quiz-page .quiz-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 32%); align-items: start; }
+html.fit-stage .quiz-page .turn-table { width: 100%; margin: 0; font-size: var(--fs-2); }
+html.fit-stage .quiz-page .turn-table th, html.fit-stage .quiz-page .turn-table td { padding: var(--s-1); }
+html.fit-stage .quiz-page .turn-table th .bi { display: inline-flex; flex-direction: column; line-height: 1.2; }
+html.fit-stage .quiz-page .turn-table th .bi-sep { display: none; }
+html.fit-stage .quiz-page .fastest-head h1 { font-size: var(--fs-5); }
+html.fit-stage .quiz-page .quiz-stage { padding: var(--s-2); }
+html.fit-stage .quiz-page .quiz-stage > h2 { margin: 0 0 var(--s-1); font-size: var(--fs-4); }
+html.fit-stage .quiz-page .info-table { margin-bottom: var(--s-1); }
+html.fit-stage .quiz-page .level-gauge { margin-bottom: var(--s-1); }
+html.fit-stage .quiz-page .level-bar { height: 18px; }
+html.fit-stage .quiz-page .level-gauge.no-points .level-bar { height: 8px; }
+html.fit-stage .quiz-page .info-table th, html.fit-stage .quiz-page .info-table td { padding-block: 0; }
+html.fit-stage .quiz-page .info-table td { font-size: var(--fs-3); }
+html.fit-stage .quiz-page .question-text { margin-bottom: var(--s-1); font-size: 20px; }
+html.fit-stage .quiz-page .timer-container { height: auto; gap: var(--s-2); }
+html.fit-stage .quiz-page .timer-container p, html.fit-stage .quiz-page .timer-container h4 { margin: 0; }
+html.fit-stage .quiz-page .option-button { padding: var(--s-2); }
+html.fit-stage .quiz-page .form-options { margin-bottom: var(--s-1); }
+html.fit-stage .quiz-page .fastest-answer h2 { margin: 0; font-size: var(--fs-5); }
+html.fit-stage .quiz-page .fastest-players { padding: var(--s-1); }
+html.fit-stage .quiz-page .info-text { margin: var(--s-1) 0; }
+
 /* Who is the fastest: compact play page. Font sizes are unchanged; only gaps,
    padding and arrangement are tighter. */
 .fastest-page { display: flex; flex-direction: column; gap: var(--s-2); }
@@ -1727,6 +1833,8 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
 .fastest-page .form-actions { margin-top: var(--s-1); }
 .fastest-answer { display: flex; align-items: center; justify-content: center; gap: var(--s-2); }
 .fastest-answer h2 { margin: var(--s-1) 0; }
+.answer-card .fastest-answer { flex-shrink: 0; }
+.answer-card .fastest-answer .report-button { margin: 0; flex-shrink: 0; }
 /* Timer on one line, Reveal Answer on the next. */
 .fastest-timer-row { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--s-1); margin-top: var(--s-1); }
 .fastest-timer-row .timer-container { height: auto; gap: var(--s-2); }
@@ -1950,16 +2058,17 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
 #hex_root.hive-winning .cell.active-glow:not(.win-path) { animation-duration: .8s; }
 @keyframes hive-path { to { filter: brightness(1.5) saturate(1.15); } }
 #hex_root .team-section.team-won { outline: 2px solid var(--accent-1); outline-offset: 2px; }
-.hive-win {
+/* .winner-popup is the same pop-up for the other games (static/js/quizstage.js). */
+.hive-win, .winner-popup {
     position: fixed; inset: 0; z-index: 2500;
     display: flex; align-items: center; justify-content: center; padding: var(--s-4);
     background: color-mix(in srgb, var(--bg) 72%, transparent);
     animation: page-in var(--t-2) var(--ease) backwards;
 }
-.hive-win .winner-banner { width: min(92vw, 560px); margin: 0; }
+.hive-win .winner-banner, .winner-popup .winner-banner { width: min(92vw, 560px); margin: 0; }
 .hive-win .winner-score { display: flex; align-items: center; justify-content: center; gap: var(--s-2); flex-wrap: wrap; }
 .hive-win-swatch { width: 14px; height: 14px; border-radius: 50%; outline: 1px solid var(--line); }
-.hive-win .form-actions { margin-top: var(--s-4); flex-wrap: wrap; }
+.hive-win .form-actions, .winner-popup .form-actions { margin-top: var(--s-4); flex-wrap: wrap; }
 
 /* Depth without shadows: each cell gets a lit top and shaded bottom, plus an
    inner bevel (a smaller hexagon whose light runs the other way). Both sit
@@ -2106,7 +2215,9 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
 html.fit-stage, html.fit-stage body { overflow: hidden; }
 /* Screens that would need to shrink below 60% stay at 60% and scroll instead. */
 html.fit-stage.fit-scroll, html.fit-stage.fit-scroll body { overflow-x: hidden; overflow-y: auto; }
-html.fit-stage body.game > header { position: fixed; top: 0; inset-inline-end: 0; z-index: 1100; height: 0; padding: 0; background: none; }
+/* The 32px game bar (logo menu, game name, tools) stays; ui.js fits the stage
+   into the height left under it. */
+html.fit-stage body.game > header { z-index: 1100; }
 html.fit-stage body.game .section:has(> .status-container),
 html.fit-stage body.game .section:has(> .status-container) + br { display: none; }
 html.fit-stage body.game > .container {

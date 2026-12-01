@@ -78,8 +78,16 @@
 </head>
 <body class="game">
     <header class="game-header">
-        {# Small mark in the 32px game bar: decorative, so no accidental exits mid-game. #}
-        <span class="game-brand" aria-hidden="true"><img class="brand-mark" src="{{ url_for('static', filename='images/logo-mark.png') }}" width="256" height="241" alt=""></span>
+        {# The logo opens the game menu: the commands a game page used to keep
+           at the bottom (leaderboard, end or leave the game). A page fills it
+           with the game_menu block; on a page with no commands the logo is
+           only decorative. Behaviour: static/js/ui.js. #}
+        <div class="game-menu-wrap">
+            <button type="button" class="game-brand" data-game-menu-toggle aria-haspopup="true" aria-expanded="false" aria-controls="game-menu" aria-label="Game menu" title="Game menu"><img class="brand-mark" src="{{ url_for('static', filename='images/logo-mark.png') }}" width="256" height="241" alt=""></button>
+            <nav class="game-menu" id="game-menu" aria-label="Game menu" hidden>{% block game_menu %}{% endblock %}</nav>
+        </div>
+        {# The name of the game being played, in the centre of the bar. #}
+        <p class="game-name">{% block game_name %}{% endblock %}</p>
         <div class="header-tools">{% include "_header_tools.html" %}</div>
     </header>
     <div class="container" id="main">

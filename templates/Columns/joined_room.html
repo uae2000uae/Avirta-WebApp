@@ -6,6 +6,13 @@
     <script src="{{ url_for('static', filename='js/gametools.js') }}"></script>
 {% endblock %}
 
+{% block game_name %}{{ bi('Knowledge Columns', 'أعمدة المعرفة') }}{% endblock %}
+
+{# Leave Game lives in the logo menu of the top bar. #}
+{% block game_menu %}
+    <a href="{{ url_for('leave_game', room_id=room.room_id) }}" class="button">{{ bi('Leave Game', 'مغادرة اللعبة') }}</a>
+{% endblock %}
+
 {% block content %}
 <div class="page-section" data-room-id="{{ room.room_id }}" data-player-name="{{ player_name }}" data-is-host="{{ is_host|default('false')|lower }}">
   <div class="room-header">
@@ -71,9 +78,6 @@
     </div>
   </div>
 
-  <div class="game-actions">
-    <a href="{{ url_for('leave_game', room_id=room.room_id) }}" class="button">{{ bi('Leave Game', 'مغادرة اللعبة') }}</a>
-  </div>
 </div> <!-- End of page-section -->
 {% endblock %}
 

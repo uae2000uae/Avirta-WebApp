@@ -6,6 +6,14 @@
     <script src="{{ url_for('static', filename='js/gametools.js') }}"></script>
 {% endblock %}
 
+{% block game_name %}{{ bi('Knowledge Columns', 'أعمدة المعرفة') }}{% endblock %}
+
+{# Board commands live in the logo menu of the top bar. #}
+{% block game_menu %}
+    <a href="{{ url_for('leaderboard', room_id=room.room_id) }}" class="button">{{ bi('Leaderboard', 'عرض النتائج') }}</a>
+    {{ end_game_form(room.room_id) }}
+{% endblock %}
+
 {% block content %}
 <div class="page-section" data-room-id="{{ room.room_id }}" data-player-name="{{ player_name }}" data-is-host="{{ is_host|default('false')|lower }}" data-board-completed="{{ room.is_board_completed()|lower }}">
     <h1 class="text-center text-nomargin">{{ room.name }}</h1>
@@ -76,11 +84,6 @@
         </form>
       </div>
     {% endif %}
-  </div>
-
-  <div class="form-actions"> 
-    <a href="{{ url_for('leaderboard', room_id=room.room_id) }}" class="button">{{ bi('Leaderboard', 'عرض النتائج') }}</a>
-    {{ end_game_form(room.room_id) }}
   </div>
 
   {% if room.is_board_completed() %}
