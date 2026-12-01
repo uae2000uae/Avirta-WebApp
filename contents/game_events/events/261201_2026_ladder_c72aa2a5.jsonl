@@ -1,0 +1,6 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": false, "message": "Player 1 answered incorrectly"}, "timestamp": "2026-12-01T20:26:06.731765"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "Quads And Bikes", "points": 100, "message": "Player 1 got a 100-point question from Quads And Bikes"}, "timestamp": "2026-12-01T20:26:20.779177"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": false, "message": "Player 1 answered incorrectly"}, "timestamp": "2026-12-01T20:26:28.104482"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "كلمات قرآنية", "points": 100, "message": "Player 1 got a 100-point question from كلمات قرآنية"}, "timestamp": "2026-12-01T20:26:38.817587"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": true, "message": "Player 1 answered correctly: 100 points at risk"}, "timestamp": "2026-12-01T20:26:51.195839"}
+{"type": "score_changed", "data": {"player_name": "Player 1", "old_score": 0, "new_score": 100, "message": "Player 1 stopped climbing and banked 100 points"}, "timestamp": "2026-12-01T20:26:55.805653"}
