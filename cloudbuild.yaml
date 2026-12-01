@@ -48,7 +48,8 @@ steps:
         "--session-affinity",
         # Save live game rooms to Firestore (database "avirta-state") so a
         # redeploy or restart does not end games in progress.
-        "--update-env-vars=ROOM_STORE=firestore,FIRESTORE_DATABASE=avirta-state",
+        # GITHUB_REPO is where the app syncs its data (questions, usage, game logs).
+        "--update-env-vars=ROOM_STORE=firestore,FIRESTORE_DATABASE=avirta-state,GITHUB_REPO=uae2000uae/Avirta-WebApp",
         # SECRET_KEY signs session cookies; ADMIN_PASSWORD is the admin password
         # (admin access is password only).
         "--set-secrets=OPENAI_API_KEY=OPENAI_API_KEY:latest,GITHUB_TOKEN=GITHUB_TOKEN:latest,ANTHROPIC_API_KEY=ANTHROPIC_API_KEY:latest,SECRET_KEY=SECRET_KEY:latest,ADMIN_PASSWORD=ADMIN_PASSWORD:latest"
