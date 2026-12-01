@@ -1,0 +1,7 @@
+{"type": "game_started", "data": {"player_name": "Player 1", "message": "The Ladder | السلّم game started by Player 1", "categories": ["القرآن_الكريم"], "question_types": ["text", "multiple_choice", "true_false"], "players": ["Player 1", "Player 2"]}, "timestamp": "2026-12-01T21:05:03.899831"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "القرآن الكريم", "points": 100, "message": "Player 1 got a 100-point question from القرآن الكريم"}, "timestamp": "2026-12-01T21:05:11.539380"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": true, "message": "Player 1 answered correctly: 100 points at risk"}, "timestamp": "2026-12-01T21:05:32.830965"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "القرآن الكريم", "points": 200, "message": "Player 1 got a 200-point question from القرآن الكريم"}, "timestamp": "2026-12-01T21:05:37.198557"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": false, "message": "Player 1 answered incorrectly and lost 100 unbanked points"}, "timestamp": "2026-12-01T21:05:47.313501"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-01T21:05:52.426311"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "القرآن الكريم", "points": 300, "message": "Player 2 got a 300-point question from القرآن الكريم"}, "timestamp": "2026-12-01T21:05:54.457519"}
