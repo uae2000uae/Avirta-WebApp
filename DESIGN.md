@@ -37,7 +37,7 @@ Two themes, light first. The page follows the device until the visitor picks one
 | Brass | `grad-1`, `grad-2` (the gradient), `accent-1` (edges, focus), `accent-2` (checkbox accent), `on-accent` (text on brass) |
 | Washes | `tint`, `tint-2` |
 | Status | `success`, `danger`, `on-status`, `success-tint`, `danger-tint` |
-| Game | `tile`, `team-a` (Blue), `team-b` (Red), `confetti-1`, `confetti-2`, `sweep` |
+| Game | `tile`, `select`, `team-a` (Blue), `team-b` (Red), `confetti-1`, `confetti-2`, `sweep` |
 | Charts | `chart-1`, `chart-2` |
 | Brand | `logo-ink` (wordmark) |
 
@@ -100,6 +100,7 @@ One family: **Cairo**, which covers Latin and Arabic. Regular (400) for text, Bo
 | `danger-tint` | `rgba(180, 69, 59, 0.12)` | `rgba(217, 119, 108, 0.14)` | Background of error messages and form alerts; text on it stays text. |
 | `overlay` | `rgba(27, 39, 51, 0.45)` | `rgba(4, 8, 12, 0.62)` | Backdrop behind dialogs and the winner popup. |
 | `tile` | `--accent` | `--accent` | Unclaimed Hive cell: the primary button brass gradient (`grad-1` → `grad-2`), numbers in `on-accent`. |
+| `select` | `#ffd60a` | `#ffd60a` | The question being picked or played: a yellow border on a tapped Columns question and a yellow ring inside the open Hive cell. |
 | `team-a` | `#1f77b4` | `#1f77b4` | Hive Blue team: claimed cells, top and bottom edges, the team dot. Fixed in both themes (set in hex_game_room.py). |
 | `team-b` | `#d62728` | `#d62728` | Hive Red team: claimed cells, side edges, the team dot. Fixed in both themes. |
 | `confetti-1` | `#b07e2e` | `#d9b26a` | Win confetti, first colour. |
@@ -274,6 +275,7 @@ Source: `.badge`, `.ai-badge`, `.ai-stamp` in static/css/style.css.
 A Hive board cell: a hexagon with a point value, lit from the top-left for depth.
 
 - Unclaimed: `tile` (the primary button brass) with `on-accent` numbers. Claimed: `team-a` (Blue) or `team-b` (Red) with white numbers. Bold numbers.
+- The cell whose question is open: a `select` ring inside the hexagon. The team name box of the team whose turn it is: a 3px border in that team's colour, 2px out.
 - Depth uses gradient layers (a light top, a shaded bottom), never shadows. The current team's cells pulse with its edges; on a win the winner's colour holds.
 - Game geometry is frozen: change colours only.
 

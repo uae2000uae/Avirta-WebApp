@@ -65,6 +65,7 @@
     --danger-tint: rgb(180 69 59 / .12);
     --overlay: rgb(27 39 51 / .45);
     --tile: var(--accent);            /* unclaimed hive cell: the primary button brass */
+    --select: #ffd60a;                /* the question being picked or played: bright yellow */
     --confetti-1: #b07e2e;
     --confetti-2: #8f6220;
     --sweep: rgb(176 126 46 / .28);
@@ -1606,12 +1607,12 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
     background: var(--hairline) bottom / 100% 1px no-repeat, var(--raised);
 }
 .question-list { padding: var(--s-1) 3px; flex-direction: column; column-fill: auto; }
-.question-item { margin-bottom: var(--s-1); }
+.question-item { margin-bottom: 0; }
 /* Several questions at the same score share the row: equal side-by-side buttons. */
 .question-item.question-split { display: flex; }
 .question-item.question-split > .question-box { flex: 1 1 0; min-width: 0; }
-/* Tight sideways spacing; vertical spacing unchanged. */
-.question-box { padding: var(--s-1) 2px; background: transparent; outline: none; }
+/* Tight spacing: 4px between buttons, sideways and down. */
+.question-box { padding: 2px; background: transparent; outline: none; }
 /* Available questions use the primary (brass) colour; answered ones stay muted. */
 .question-button {
     width: 100%;
@@ -1634,9 +1635,11 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
     .category { min-width: 0; }
     .category-header-grid { height: auto; min-height: 40px; max-height: none; padding: 4px 2px; font-size: 10px; line-height: 1.2; overflow-wrap: break-word; hyphens: auto; }
     .question-list { padding: 3px 1px; }
-    .question-box { padding: 4px 1px; }
+    .question-box { padding: 2px 1px; }
     .question-button { font-size: 14px; }
 }
+/* The question just tapped: a yellow border while its page opens. */
+.question-button.is-picked, .question-button.is-picked:hover { outline: 3px solid var(--select); outline-offset: 0; }
 /* Double points: available questions turn green, in regular weight. */
 .question-button.doubled:not(:disabled) {
     color: var(--on-status);
@@ -1979,6 +1982,36 @@ html.fit-stage .quiz-page .info-text { margin: var(--s-1) 0; }
 .answer-actions .report-button { margin: 0; min-height: 40px; }
 .answer-actions .report-button:disabled { opacity: .5; cursor: default; }
 #report-modal { z-index: 1250; }
+/* Scores shown from a button: the scores page in a pop-up over the game
+   (ui.js, a[data-score-popup]). Same card as the answer pop-up; the table
+   scrolls inside so the card never leaves the screen. */
+.score-popup {
+    position: fixed; inset: 0; z-index: 1200;
+    display: flex; align-items: center; justify-content: center;
+    padding: var(--s-3);
+    background: var(--overlay);
+    animation: fade-in var(--t-2) var(--ease);
+}
+.score-card {
+    position: relative;
+    display: flex; flex-direction: column;
+    width: min(100%, 520px);
+    max-height: calc(100dvh - 2 * var(--s-3));
+    padding: var(--s-4) var(--s-4) var(--s-3);
+    border-radius: var(--r-6);
+    color: var(--text);
+    background: var(--hairline) top / 100% 1px no-repeat, var(--surface);
+    outline: 1px solid var(--line);
+    outline-offset: -1px;
+    animation: modal-in var(--t-3) var(--ease);
+}
+.score-card .leaderboard-section { display: flex; flex-direction: column; min-height: 0; margin: 0; }
+.score-card .leaderboard-header { flex-shrink: 0; padding-right: var(--s-5); }
+.score-card .leaderboard-display { min-height: 0; overflow-y: auto; }
+.score-card .winner-banner { margin-top: 0; }
+.score-card .form-actions { flex-shrink: 0; flex-wrap: wrap; }
+.score-card .score-close { position: absolute; top: var(--s-2); right: var(--s-3); }
+.modal.confirm-dialog { z-index: 1300; }   /* above any pop-up that opened it */
 .report-note { margin-top: var(--s-2) !important; }
 .result {
     margin-left: 15%;
@@ -2019,7 +2052,7 @@ html.fit-stage .quiz-page .info-text { margin: var(--s-1) 0; }
     padding: 0;
 }
 #hex_root .game-board-section { flex: 0 0 300px; width: 300px; height: 270px; transform: translateY(-20px); }
-#hex_root .team-color-bar { display: flex; width: 300px; margin: 10px auto 0; overflow: hidden; border-radius: 6px; transform: translateY(-10px); }
+#hex_root .team-color-bar { display: flex; gap: 8px; width: 300px; margin: 10px auto 0; transform: translateY(-10px); }
 #hex_root .team-section { flex: 1; margin: 0; padding: 8px 12px; font-size: 14px; font-weight: bold; text-align: center; color: #fff; }
 #hex_root .active-glow { animation: turn-pulse 1.6s var(--ease) infinite; }
 #hex_root .board {
@@ -2128,6 +2161,20 @@ html.fit-stage .quiz-page .info-text { margin: var(--s-1) 0; }
 #hex_root .cell[aria-disabled="false"] { color: var(--on-accent); }
 #hex_root .cell[aria-disabled="false"]:hover, #hex_root .cell[aria-disabled="false"]:active { background-image: linear-gradient(rgb(255 255 255 / .22), rgb(255 255 255 / .22)), var(--accent) !important; }
 #hex_root .cell:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+/* The cell whose question is open: a yellow ring inside the hexagon (an
+   outline would be cut off by the hexagon's clip-path). */
+#hex_root .cell.is-selected, #hex_root .cell.is-selected:hover, #hex_root .cell.is-selected:active { background: var(--select) !important; }
+#hex_root .cell.is-selected::after {
+    inset: 4px 3.5px;
+    background:
+        radial-gradient(120% 80% at 32% 14%, rgb(255 255 255 / .32), transparent 58%),
+        linear-gradient(180deg, transparent 40%, rgb(0 0 0 / .26)),
+        var(--tile);
+}
+/* Team name boxes: rounded each, and the team whose turn it is wears a
+   bright border in its own colour. */
+#hex_root .team-section { border-radius: 6px; }
+#hex_root .team-section.is-turn { outline: 3px solid var(--team, var(--accent-1)); outline-offset: 2px; }
 #hex_root .cell[aria-disabled="true"] { cursor: default; }
 @media (max-width: 700px) and (orientation: portrait) {
     #hex_root .game-container { flex-direction: column; align-items: center; }

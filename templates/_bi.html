@@ -11,9 +11,10 @@
 <span class="bi bi-stack"><span class="bi-en">{{ en }}</span><span class="bi-ar" lang="ar" dir="rtl">{{ ar }}</span></span>
 {%- endmacro %}
 
-{# Destructive "End Game" action: a POST form that ui.js confirms first. #}
+{# Destructive "End Game" action: a POST form that ui.js confirms first while
+   the game is still being played. Once it is over, it ends straight away. #}
 {% macro end_game_form(room_id, extra_class='button red-button') -%}
-<form action="{{ url_for('end_game', room_id=room_id) }}" method="post" class="inline-form"
+<form action="{{ url_for('end_game', room_id=room_id) }}" method="post" class="inline-form" data-confirm-unless-over
       data-confirm="End this game for everyone? The board and scores are cleared and this cannot be undone."
       data-confirm-ar="إنهاء هذه اللعبة للجميع؟ سيتم مسح اللوحة والنتائج ولا يمكن التراجع."
       data-confirm-ok="End Game" data-confirm-ok-ar="إنهاء اللعبة">

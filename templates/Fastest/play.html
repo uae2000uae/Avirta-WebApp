@@ -10,7 +10,7 @@
 
 {# Game commands live in the logo menu of the top bar. #}
 {% block game_menu %}
-    <a href="{{ url_for('fastest_leaderboard', room_id=room.room_id) }}" class="button">{{ bi('Leaderboard', 'عرض النتائج') }}</a>
+    <a href="{{ url_for('fastest_leaderboard', room_id=room.room_id) }}" class="button" data-score-popup>{{ bi('Leaderboard', 'عرض النتائج') }}</a>
     {{ end_game_form(room.room_id) }}
 {% endblock %}
 

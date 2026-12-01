@@ -303,9 +303,17 @@
     document.body.appendChild(wrap);
     no.focus();
   }
+  /* Once a game is over there is nothing left to lose: End Game goes straight
+   * through. Finished games say so with window.gameEnded (quizstage.js,
+   * livestatus.js), a finished board or final scores, or a won Hive. */
+  function gameIsOver() {
+    return window.gameEnded === true ||
+      !!document.querySelector('[data-board-completed="true"], [data-final="true"], #hex_root.hive-won');
+  }
   document.addEventListener('submit', function (e) {
     var form = e.target;
     if (!form || !form.hasAttribute || !form.hasAttribute('data-confirm') || form.dataset.confirmed) return;
+    if (form.hasAttribute('data-confirm-unless-over') && gameIsOver()) return;
     e.preventDefault();
     e.stopImmediatePropagation();
     confirmDialog(form, function () {
@@ -350,6 +358,79 @@
     setGameMenu(false);
     var toggle = document.querySelector('[data-game-menu-toggle]');
     if (toggle) toggle.focus();
+  });
+
+  /* ------------------------------------------------ score pop-up */
+  /* <a data-score-popup href="…leaderboard…"> opens the scores over the
+   * current page instead of leaving it. The scores page is fetched and its
+   * .leaderboard-section shown in a pop-up; its buttons (Play again, End Game,
+   * Next Question) keep working, and a link back to this page just closes it.
+   * If anything fails, the link opens the page as before. */
+  var scorePopupBusy = false;
+  function openScorePopup(link) {
+    if (scorePopupBusy) return;
+    scorePopupBusy = true;
+    var opener = document.activeElement;
+    fetch(link.href, { headers: { 'Accept': 'text/html' }, credentials: 'same-origin' })
+      .then(function (r) { if (!r.ok) throw new Error('scores'); return r.text(); })
+      .then(function (html) {
+        var doc = new DOMParser().parseFromString(html, 'text/html');
+        var section = doc.querySelector('.leaderboard-section');
+        if (!section) throw new Error('scores');
+        var overlay = document.createElement('div');
+        overlay.className = 'score-popup';
+        overlay.setAttribute('role', 'dialog');
+        overlay.setAttribute('aria-modal', 'true');
+        overlay.setAttribute('aria-label', 'Scores');
+        var card = document.createElement('div');
+        card.className = 'score-card';
+        var shut = document.createElement('button');
+        shut.type = 'button';
+        shut.className = 'close-modal score-close';
+        shut.setAttribute('aria-label', 'Close');
+        shut.innerHTML = '&times;';
+        card.appendChild(shut);
+        card.appendChild(document.importNode(section, true));
+        overlay.appendChild(card);
+        function close() {
+          overlay.remove();
+          document.removeEventListener('keydown', onKey);
+          if (opener && opener.focus && opener.isConnected) opener.focus();
+        }
+        function onKey(e) { if (e.key === 'Escape') close(); }
+        overlay.addEventListener('click', function (e) {
+          if (e.target === overlay || e.target.closest('.score-close')) { close(); return; }
+          var a = e.target.closest('a[href]');
+          // "Back to the board" from inside the pop-up: the board is right here.
+          if (a && a.pathname === location.pathname && !a.search) { e.preventDefault(); close(); }
+        });
+        document.addEventListener('keydown', onKey);
+        document.body.appendChild(overlay);
+        shut.focus();
+
+        // The same entrance as the scores page: rows settle, scores count up,
+        // and final scores celebrate once per room.
+        var rows = card.querySelectorAll('.leaderboard-table tbody tr');
+        cascade(rows);
+        setTimeout(function () { if (rows[0]) sweep(rows[0]); }, 200);
+        card.querySelectorAll('.leaderboard-table tbody tr td:last-child').forEach(countUp);
+        var points = card.querySelector('.winner-banner .winner-points');
+        if (points) setTimeout(function () { countUp(points); }, 300);
+        if (card.querySelector('[data-final="true"]') && store.once('avirta-win:' + new URL(link.href).pathname)) {
+          setTimeout(function () { sfx('win'); celebrate(); }, 250);
+        }
+      })
+      .catch(function () { location.href = link.href; })
+      .then(function () { scorePopupBusy = false; });
+  }
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest && e.target.closest('a[data-score-popup]');
+    if (!link || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    setGameMenu(false);
+    var modal = link.closest('.modal, .game-over-modal');   // e.g. the board's game-over pop-up
+    if (modal && modal.id === 'game-over-modal') modal.remove();
+    openScorePopup(link);
   });
 
   /* ------------------------------------------------- invite links */

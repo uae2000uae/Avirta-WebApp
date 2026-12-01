@@ -10,7 +10,7 @@
 
 {# Board commands live in the logo menu of the top bar. #}
 {% block game_menu %}
-    <a href="{{ url_for('leaderboard', room_id=room.room_id) }}" class="button">{{ bi('Leaderboard', 'عرض النتائج') }}</a>
+    <a href="{{ url_for('leaderboard', room_id=room.room_id) }}" class="button" data-score-popup>{{ bi('Leaderboard', 'عرض النتائج') }}</a>
     {{ end_game_form(room.room_id) }}
 {% endblock %}
 
@@ -92,7 +92,7 @@
       <i class="fas fa-trophy" aria-hidden="true"></i>
       <p class="game-over-title">{{ bi('All questions answered', 'تمت الإجابة على جميع الأسئلة') }}</p>
       <div class="form-actions">
-        <a href="{{ url_for('leaderboard', room_id=room.room_id) }}" class="button large">{{ bi('See the winner', 'عرض الفائز') }}</a>
+        <a href="{{ url_for('leaderboard', room_id=room.room_id) }}" class="button large" data-score-popup>{{ bi('See the winner', 'عرض الفائز') }}</a>
         {% if is_host %}
         <a href="{{ url_for('create_room', host=room.host, players=(room.players|reject('equalto', room.host)|join(','))) }}" class="button">{{ bi('Play again', 'العب مرة أخرى') }}</a>
         {% endif %}
@@ -113,6 +113,15 @@
     // Set all acting_player inputs to the current player
     actingPlayerInputs.forEach(input => {
       input.value = currentPlayer;
+    });
+
+    // The picked question gets a yellow border the moment it is tapped, while
+    // its page opens. Coming back with the browser's Back button clears it.
+    document.querySelectorAll('form.question-box').forEach(form => {
+      form.addEventListener('submit', () => form.querySelector('.question-button')?.classList.add('is-picked'));
+    });
+    window.addEventListener('pageshow', () => {
+      document.querySelectorAll('.question-button.is-picked').forEach(b => b.classList.remove('is-picked'));
     });
 
     // Visual feedback for the host - banner removed as per requirements
@@ -195,6 +204,7 @@ function showGameOverModal() {
     const leaderboardButton = document.createElement('a');
     leaderboardButton.href = "{{ url_for('leaderboard', room_id=room.room_id) }}";
     leaderboardButton.className = 'button';
+    leaderboardButton.dataset.scorePopup = '';   // opens over the board (ui.js)
     leaderboardButton.textContent = 'Go to Leaderboard | عرض النتائج';
 
     // Assemble the modal
