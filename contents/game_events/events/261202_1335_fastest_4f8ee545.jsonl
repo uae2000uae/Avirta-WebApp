@@ -1,0 +1,2 @@
+{"type": "game_started", "data": {"player_name": "Player 1", "message": "Who is the fastest game started by Player 1", "categories": ["jurassic_park", "الحرب_العالمية_الثانية", "القرآن_الكريم", "جغرافيا", "دول_عربية", "رياضة", "رياضيات"], "point_values": [200, 100], "question_types": ["text", "multiple_choice"], "players": ["Player 1"]}, "timestamp": "2026-12-02T13:35:16.056951"}
+{"type": "game_ended", "data": {"player_name": "Player 1", "message": "The game has been ended by the host (Player 1)"}, "timestamp": "2026-12-02T13:35:44.097652"}
