@@ -44,6 +44,18 @@ def read_number(form, option):
     return max(option['min'], min(option['max'], value))
 
 
+def read_option(form, option):
+    """One game setting from the create form, by its type: number (default), select (a
+    small number menu, min..max), choice or hidden."""
+    kind = option.get('type', 'number')
+    if kind == 'choice':
+        value = form.get(option['name'], option['default'])
+        return value if value in [choice[0] for choice in option['choices']] else option['default']
+    if kind == 'hidden':
+        return (form.get(option['name']) or '').strip()[:2000]
+    return read_number(form, option)
+
+
 def snapshot(room):
     """The parts of a room that game events are derived from."""
     return {
@@ -93,7 +105,7 @@ def record_events(room_id, room, before, add_game_event):
 
 
 def register_quiz_game_routes(app, room_cls, game_rooms, game_status_manager, question_uploader,
-                              add_game_event, admin_setup, options):
+                              add_game_event, admin_setup, options, availability_url=None):
     """Register the create / play / action routes of one quiz stage game.
 
     Args:
@@ -104,8 +116,16 @@ def register_quiz_game_routes(app, room_cls, game_rooms, game_status_manager, qu
         question_uploader: QuestionUploader instance for fetching questions.
         add_game_event (callable): Function to append a game event.
         admin_setup: AdminSetup instance to read game settings.
-        options (list): Game settings on the create form, each
-            {"name", "label", "min", "max", "default"}; passed to room_cls by name.
+            A small number menu is {"type": "select", "name", "label", "min", "max", "default"}.
+            For a game with its own content (Photo Wall) this is its store: anything
+            with ``questions``, ``load_questions``, ``remove_duplicate_questions`` and
+            ``get_questions_by_category``.
+        options (list): Game settings on the create form, passed to room_cls by name. Each is
+            a number {"name", "label", "min", "max", "default"}, a choice
+            {"type": "choice", "name", "label", "default", "choices": [(value, label), ...]}
+            or a hidden value {"type": "hidden", "name", "default"} filled from the page address.
+        availability_url (str): Address the create form asks which categories have enough
+            content. Default: the question bank's.
     """
     key = room_cls.GAME_KEY
     create_endpoint, play_endpoint, action_endpoint = f'{key}_create_room', f'{key}_play', f'{key}_action'
@@ -144,14 +164,13 @@ def register_quiz_game_routes(app, room_cls, game_rooms, game_status_manager, qu
             room = room_cls(room_id, room_name, host_name, selected, max_players=max_players,
                             question_types=question_types,
                             time_limit=settings.get('default_time_limit', 30),
-                            **{option['name']: read_number(request.form, option) for option in options})
+                            **{option['name']: read_option(request.form, option) for option in options})
             for name in request.form.getlist('additional_players'):
                 if name.strip() and not room.add_player(name.strip()) and len(room.players) >= max_players:
                     session['error_modal'] = f'Maximum number of players ({max_players}) reached. Some players were not added.'
                     break
 
-            _, enough_questions, error_details = room.create_board(
-                question_uploader, settings.get('questions_per_category', 10))
+            _, enough_questions, error_details = room.create_board(question_uploader, room.board_size(settings))
             if not enough_questions:
                 message = error_details.get('overall_message') or "Couldn't find enough questions of the selected criteria."
                 session['error_modal'] = message.replace('\n', '<br>')
@@ -179,6 +198,9 @@ def register_quiz_game_routes(app, room_cls, game_rooms, game_status_manager, qu
         return render_template('QuizStage/create_room.html', game_title=room_cls.GAME_TITLE,
                                create_endpoint=create_endpoint, options=options, categories=categories,
                                max_players=max_players, max_categories=max_categories,
+                               availability_url=availability_url,
+                               hidden_values={o['name']: read_option(request.args, o)
+                                              for o in options if o.get('type') == 'hidden'},
                                prefill_host=(request.args.get('host') or '').strip(),
                                prefill_players=prefill_players,
                                tag_groups=tag_groups, category_tags=category_tags)
@@ -194,28 +216,33 @@ def register_quiz_game_routes(app, room_cls, game_rooms, game_status_manager, qu
             return redirect(url_for('index'))
         is_host = room.is_host(player_name)
         return render_template('QuizStage/play.html', room=room, player_name=player_name, is_host=is_host,
-                               game_title=room_cls.GAME_TITLE, state=room.get_state(is_host),
+                               game_title=room_cls.GAME_TITLE, state=room.get_state(is_host, viewer=player_name),
                                action_url=url_for(action_endpoint),
                                play_again_url=url_for(
                                    create_endpoint, host=room.host,
-                                   players=','.join(p for p in room.players if p != room.host)))
+                                   players=','.join(p for p in room.players if p != room.host),
+                                   **room.play_again_args()))
 
     def run_action():
         room_id = request.form.get('room_id')
         room = find_room(room_id)
         if not room:
             return jsonify({'success': False, 'message': 'Game room not found.'}), 404
-        if not room.is_host(session.get('player_name')):
+        actor = session.get('player_name')
+        action_id = request.form.get('action')
+        is_host = room.is_host(actor)
+        # The host runs the game; a game may let its players do some things themselves.
+        if not is_host and not (actor in room.players and room.allows(actor, action_id)):
             return jsonify({'success': False, 'message': 'Only the host can run the game.'}), 403
 
         before = snapshot(room)
-        done = room.perform(request.form.get('action'), request.form.get('value'))
+        done = room.perform(action_id, request.form.get('value'), actor=actor)
         if done:
             record_events(room_id, room, before, add_game_event)
             game_status_manager.persist_game_room(room_id, room)
         return jsonify({'success': bool(done),
                         'message': '' if done else 'That move is not available right now.',
-                        'game_state': room.get_state(True)})
+                        'game_state': room.get_state(is_host, viewer=actor)})
 
     app.add_url_rule(f'/{key}/create_room', create_endpoint, create_room, methods=['GET', 'POST'])
     app.add_url_rule(f'/{key}/play/<room_id>', play_endpoint, play)

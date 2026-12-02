@@ -18,8 +18,7 @@
 {% block content %}
 <div class="page-section" data-room-id="{{ room.room_id }}" data-player-name="{{ player_name }}" data-is-host="{{ is_host|default('false')|lower }}" data-board-completed="{{ room.is_board_completed()|lower }}">
     <h1 class="text-center text-nomargin">{{ room.name }}</h1>
-	<p class="text-center"><strong>Host: </strong>{{ room.host }} | <strong>Room ID: </strong><span>{{ room.room_id }}</span>
-	  <button type="button" class="invite-btn" data-invite="{{ url_for('join_room', room=room.room_id, _external=True) }}" title="Copy a link that opens the join page with this Room ID filled in"><i class="fas fa-link" aria-hidden="true"></i> Copy invite link</button></p>
+	<p class="text-center"><strong>Host: </strong>{{ room.host }} | <strong>Room ID: </strong><span>{{ room.room_id }}</span></p>
 	<p class="visually-hidden" role="status" data-announce="It is {{ current_player }}'s turn."></p>
   <div class="section">
     {# The current turn card, with the Double Points tool outside it at the far right. #}
@@ -101,7 +100,7 @@
     </div>
   {% endif %}
 </div> <!-- End of game-room-section -->
-{{ qr_tab(url_for('join_room', room=room.room_id, _external=True)) }}
+{{ qr_tab(url_for('join_room', room=room.room_id, _external=True), room_id=room.room_id) }}
 {% if answer_result %}{% include "Columns/_answer_popup.html" %}{% endif %}
 {% endblock %}
 

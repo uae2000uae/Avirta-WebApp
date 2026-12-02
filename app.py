@@ -290,6 +290,13 @@ register_fastest_routes(app, game_rooms, game_status_manager, question_uploader,
 register_survival_routes(app, game_rooms, game_status_manager, question_uploader, add_game_event, admin_setup)
 register_ladder_routes(app, game_rooms, game_status_manager, question_uploader, add_game_event, admin_setup)
 
+# Photo Wall: the photo-based game. It plays from the photo card store, not the question bank.
+from contents.photowall.photowall import register_photowall_routes  # noqa: E402
+register_photowall_routes(app, game_rooms, game_status_manager, add_game_event, admin_setup)
+# Admin page that creates photo cards with the built-in AI (free photos, encyclopedia text).
+from contents.admin_controls.photo_routes import register_photo_card_routes  # noqa: E402
+register_photo_card_routes(app, admin_setup=admin_setup, request_sync=_request_github_sync)
+
 @app.route('/')
 def index():
     """Render the home page."""
@@ -411,7 +418,7 @@ def game_updates(room_id):
 
     # Turn-based quiz games (Survival, The Ladder) publish their whole stage here
     if hasattr(game_room, 'get_state'):
-        response_data['game_state'] = game_room.get_state(game_room.is_host(player_name))
+        response_data['game_state'] = game_room.get_state(game_room.is_host(player_name), viewer=player_name)
 
     # Add optional data if requested
     if player_events is not None:
@@ -564,6 +571,14 @@ def join_room():
 
         # Get the maximum number of players per room from admin settings
         max_players = admin_setup.game_settings.get('max_players_per_room', 10)
+
+        # A game where players answer on their own phones (Photo Wall) lets a player
+        # take the seat the host typed for them when creating the room.
+        claim_seat = getattr(game_room, 'seat_can_be_claimed', None)
+        if claim_seat and claim_seat(player_name):
+            session['room_id'] = room_id
+            session['player_name'] = player_name
+            return redirect(url_for('joined_room', room_id=room_id))
 
         # Check if the room is already at maximum capacity
         if len(game_room.players) >= max_players:
@@ -1206,6 +1221,10 @@ def report_question():
 
     # Get the question data from the question_uploader
     question_data = question_uploader.get_question(question_id)
+    if not question_data:
+        # Photo cards (ids P#######) live in their own store.
+        from questionmanagement.photo_cards import get_store as _photo_store
+        question_data = _photo_store().get_card(question_id)
 
     if not question_data:
         if wants_json:
@@ -1288,6 +1307,18 @@ def leaderboard(room_id):
         is_host=bool(session.get('player_name')) and game_room.is_host(session.get('player_name'))
     )
 
+class _ReportedContent:
+    """Looks a reported id up in the question bank, then in the photo cards (ids P#######)."""
+
+    @staticmethod
+    def get_question(question_id):
+        found = question_uploader.get_question(question_id)
+        if not found:
+            from questionmanagement.photo_cards import get_store as _photo_store
+            found = _photo_store().get_card(question_id)
+        return found
+
+
 @app.route('/reported_questions')
 def reported_questions():
     """View and manage reported questions."""
@@ -1305,7 +1336,7 @@ def reported_questions():
     reported_question_manager.load_reports()
 
     # Get reports, filtered by status if provided, and include question data from the original database
-    reports = reported_question_manager.get_all_reports(status, question_uploader)
+    reports = reported_question_manager.get_all_reports(status, _ReportedContent())
 
     return render_template(
         'reported_questions.html',

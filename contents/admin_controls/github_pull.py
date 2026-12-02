@@ -58,8 +58,13 @@ PULL_GLOBS = [
     "datastore/usage/*.json",
     "questionmanagement/reported_questions/*.json",
     "contents/category_tags.json",
+    "contents/photo_cards/state.json",
+    "contents/photo_cards/cards/*.json",
+    "contents/photo_cards/images/*",
 ]
 LEDGER_GLOB = "datastore/usage/usage_*.json"
+PHOTO_GLOB = "contents/photo_cards/images/*"
+MAX_PHOTOS_PER_PULL = 4       # photos are big: the rest come with the next pulls
 
 PULL_TIMEOUT = 8              # seconds per GitHub call; a game must not hang on GitHub
 DEFAULT_INTERVAL = 20         # seconds between two checks of GitHub
@@ -177,6 +182,7 @@ def _refresh_locked(gh, root: str) -> Dict[str, object]:
         remote = {e["path"]: e["sha"] for e in r.json().get("tree", [])
                   if e.get("type") == "blob" and _wanted(e.get("path", ""))}
 
+        photos_pulled = photos_waiting = 0
         for rel, sha in sorted(remote.items()):
             path = os.path.join(root, *rel.split("/"))
             local = _read(path)
@@ -195,6 +201,11 @@ def _refresh_locked(gh, root: str) -> Dict[str, object]:
                 out["merged"] = int(out["merged"]) + 1
                 continue
             if local is None or _blob_sha(local) == known:
+                if fnmatch.fnmatch(rel, PHOTO_GLOB):
+                    if photos_pulled >= MAX_PHOTOS_PER_PULL:
+                        photos_waiting += 1
+                        continue
+                    photos_pulled += 1
                 data = _fetch_blob(gh, sha)
                 _write(path, data)
                 github_sync.remember_remote_sha(rel, sha, root)
@@ -204,7 +215,8 @@ def _refresh_locked(gh, root: str) -> Dict[str, object]:
             out["conflicts"] = int(out["conflicts"]) + 1
             log.warning("GITHUB_PULL_CONFLICT %s changed here and on GitHub; keeping this server's copy", rel)
 
-        _last_head[root] = head
+        if not photos_waiting:        # with photos still to fetch, the next pull looks again
+            _last_head[root] = head
         out["message"] = (f"{out['pulled']} file(s) updated, {out['merged']} usage ledger(s) merged, "
                           f"{out['conflicts']} kept local, from {head[:7]}.")
         return out

@@ -46,6 +46,9 @@ SYNC_GLOBS = [
     "contents/admin_controls/game_settings.json",
     "contents/admin_controls/saved_api_settings.json",
     "contents/category_tags.json",
+    "contents/photo_cards/state.json",
+    "contents/photo_cards/cards/*.json",
+    "contents/photo_cards/images/*",
 ]
 NEVER_SYNC = {".local_ai_keys.json"}
 

@@ -1,0 +1,294 @@
+[
+ {
+  "id": "P0000013",
+  "points": 100,
+  "subject": "African bush elephant",
+  "type": "multiple_choice",
+  "question": "Which animal is shown in this photo?",
+  "options": [
+   "African bush elephant",
+   "Asian elephant",
+   "White rhinoceros",
+   "Hippopotamus"
+  ],
+  "correct_answer": "African bush elephant",
+  "acceptable_answers": [],
+  "explanation": "The African bush elephant has much larger ears than the Asian elephant.",
+  "hint": "It lives in sub-Saharan Africa.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It is the largest living land animal.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The African bush elephant is the largest living land animal.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 640,
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000013.jpg"
+  },
+  "source": {
+   "title": "African bush elephant",
+   "url": "https://en.wikipedia.org/wiki/African_bush_elephant"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:44"
+ },
+ {
+  "id": "P0000014",
+  "points": 200,
+  "subject": "Cheetah",
+  "type": "multiple_choice",
+  "question": "Which big cat is this?",
+  "options": [
+   "Cheetah",
+   "Leopard",
+   "Jaguar",
+   "Serval"
+  ],
+  "correct_answer": "Cheetah",
+  "acceptable_answers": [],
+  "explanation": "The cheetah has solid black spots and black \"tear marks\" running down its face.",
+  "hint": "It is the fastest land animal.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Like most cats, it can fully retract its claws.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "A cheetah's claws are only partly retractable, which gives it extra grip when sprinting.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 640,
+   "author": "AfricanConservation",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000014.jpg"
+  },
+  "source": {
+   "title": "Cheetah",
+   "url": "https://en.wikipedia.org/wiki/Cheetah"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:45"
+ },
+ {
+  "id": "P0000015",
+  "points": 300,
+  "subject": "Emperor penguin",
+  "type": "multiple_choice",
+  "question": "Which species of penguin is this?",
+  "options": [
+   "Emperor penguin",
+   "King penguin",
+   "Adélie penguin",
+   "Gentoo penguin"
+  ],
+  "correct_answer": "Emperor penguin",
+  "acceptable_answers": [],
+  "explanation": "The emperor penguin is the tallest and heaviest of all penguin species.",
+  "hint": "It is the tallest and heaviest of all penguins.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "On which continent does it breed?",
+   "options": [
+    "Antarctica",
+    "South America",
+    "Africa",
+    "Australia"
+   ],
+   "correct_answer": "Antarctica",
+   "acceptable_answers": [],
+   "explanation": "Emperor penguins breed on the sea ice of Antarctica during the winter.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 1541,
+   "author": "Ian Duffy from UK",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000015.jpg"
+  },
+  "source": {
+   "title": "Emperor penguin",
+   "url": "https://en.wikipedia.org/wiki/Emperor_penguin"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:48"
+ },
+ {
+  "id": "P0000016",
+  "points": 300,
+  "subject": "Arabian oryx",
+  "type": "multiple_choice",
+  "question": "Which antelope is this?",
+  "options": [
+   "Arabian oryx",
+   "Gemsbok",
+   "Addax",
+   "Scimitar oryx"
+  ],
+  "correct_answer": "Arabian oryx",
+  "acceptable_answers": [],
+  "explanation": "The Arabian oryx is a white antelope with long straight horns.",
+  "hint": "It is native to the Arabian Peninsula.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It died out in the wild in the 1970s and was later reintroduced.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was extinct in the wild by the early 1970s and was reintroduced from captive herds.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 827,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000016.jpg"
+  },
+  "source": {
+   "title": "Arabian oryx",
+   "url": "https://en.wikipedia.org/wiki/Arabian_oryx"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:49"
+ },
+ {
+  "id": "P0000017",
+  "points": 400,
+  "subject": "Okapi",
+  "type": "multiple_choice",
+  "question": "What is this animal?",
+  "options": [
+   "Okapi",
+   "Zebra",
+   "Bongo",
+   "Tapir"
+  ],
+  "correct_answer": "Okapi",
+  "acceptable_answers": [],
+  "explanation": "The okapi has striped legs like a zebra but is not related to it.",
+  "hint": "Its closest living relative is the giraffe.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country does it live in the wild?",
+   "options": [
+    "Democratic Republic of the Congo",
+    "Kenya",
+    "Madagascar",
+    "Brazil"
+   ],
+   "correct_answer": "Democratic Republic of the Congo",
+   "acceptable_answers": [],
+   "explanation": "The okapi lives only in the rainforests of the Democratic Republic of the Congo.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 641,
+   "author": "Daniel Jolivet",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000017.jpg"
+  },
+  "source": {
+   "title": "Okapi",
+   "url": "https://en.wikipedia.org/wiki/Okapi"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:51"
+ },
+ {
+  "id": "P0000018",
+  "points": 500,
+  "subject": "Axolotl",
+  "type": "multiple_choice",
+  "question": "What is this amphibian called?",
+  "options": [
+   "Axolotl",
+   "Olm",
+   "Hellbender",
+   "Mudpuppy"
+  ],
+  "correct_answer": "Axolotl",
+  "acceptable_answers": [],
+  "explanation": "The axolotl is a salamander famous for its feathery external gills.",
+  "hint": "It is native to lakes near Mexico City.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It normally keeps its gills and lives in water for its whole life.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The axolotl usually stays in its larval, water-living form as an adult.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 536,
+   "author": "LoKiLeCh",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Axolotl_ganz.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000018.jpg"
+  },
+  "source": {
+   "title": "Axolotl",
+   "url": "https://en.wikipedia.org/wiki/Axolotl"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:52"
+ }
+]

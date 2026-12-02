@@ -2,12 +2,22 @@
    its handle shows; a click pulls it out, and it slides back by itself once
    the pointer leaves it (ui.js, [data-qr-tab]). #}
 {% from "_bi.html" import bi_stack %}
-{% macro qr_tab(url, en='Scan to join', ar='امسح للانضمام') -%}
+{% macro qr_tab(url, en='Scan to join', ar='امسح للانضمام', room_id='') -%}
 <aside class="qr-tab" data-qr-tab aria-label="QR code">
   <button type="button" class="qr-handle" aria-expanded="false" aria-controls="qr-panel" title="Show the QR code | أظهر رمز QR">
-    <i class="fas fa-qrcode" aria-hidden="true"></i><span class="visually-hidden">Show the QR code</span>
+    {# A thin-line QR symbol: three outlined corner squares and a few dots. #}
+    <svg class="qr-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/>
+      <path d="M14 14h3M20 14v3M14 18v3M17.5 20.5h3"/>
+    </svg><span class="visually-hidden">Show the QR code</span>
   </button>
   <div class="qr-panel" id="qr-panel">
+    {# The Room ID, and beside it a button that copies the address the code
+       holds (ui.js, [data-invite]). No titles: the panel says what it is. #}
+    <p class="qr-room">
+      {% if room_id %}<span class="qr-room-id" aria-label="Room ID {{ room_id }}">{{ room_id }}</span>{% endif %}
+      <button type="button" class="icon-btn qr-copy" data-invite="{{ url }}" title="Copy this link | انسخ الرابط" aria-label="Copy this link"><i class="fas fa-link" aria-hidden="true"></i></button>
+    </p>
     {{ qr_svg(url) }}
     <p class="qr-caption">{{ bi_stack(en, ar) }}</p>
   </div>

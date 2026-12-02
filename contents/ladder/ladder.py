@@ -11,7 +11,7 @@ from contents.quiz_stage.quiz_routes import register_quiz_game_routes
 
 # Settings the host chooses on the create form (passed to LadderGameRoom by name).
 OPTIONS = [
-    {'name': 'rounds', 'label': 'Rounds (turns per player) | عدد الجولات', 'min': 1, 'max': 5, 'default': 3},
+    {'name': 'rounds', 'type': 'select', 'label': 'Rounds (turns per player)', 'min': 1, 'max': 5, 'default': 3},
 ]
 
 

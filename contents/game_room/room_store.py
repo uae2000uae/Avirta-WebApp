@@ -38,6 +38,7 @@ _ALLOWED = {
     "contents.fastest.fastest_game_room:FastestGameRoom",
     "contents.survival.survival_game_room:SurvivalGameRoom",
     "contents.ladder.ladder_game_room:LadderGameRoom",
+    "contents.photowall.photowall_game_room:PhotoWallRoom",
     "questionmanagement.question_manager:QuestionManager",
 }
 

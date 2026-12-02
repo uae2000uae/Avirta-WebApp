@@ -1,0 +1,279 @@
+"""
+Photo Card Store for Avirta
+
+A photo card is one photo with the questions asked about it: a main question,
+an optional bonus question and an optional text hint. Cards are kept apart
+from the question bank (contents/questions) because they only make sense with
+their photo, so the other games never pick them up.
+
+Storage (all under contents/photo_cards):
+    cards/<category_id>.json           a list of cards, one file per category
+    images/<card_id>_<hash>.<ext>      the photo of each card (named by the card's "photo.file")
+    state.json                         {"last_id": N}: the highest card number ever given out
+
+Adding content is just adding cards: drop a photo in images/ and a card in a
+category file (or use the AI photo generator, which does both). Categories
+are derived from the cards (PRJ-003): a category exists while it has a card.
+
+A card:
+    {
+      "id": "P0000001",                 # P + 7 digits, never reused
+      "category_id": "landmarks",
+      "points": 200,                    # 100..500, also the difficulty (PRJ-002)
+      "subject": "Eiffel Tower",        # what the photo shows (never sent to players)
+      "type": "multiple_choice",        # multiple_choice | true_false | text
+      "question": "...", "options": [...], "correct_answer": "...",
+      "acceptable_answers": [...], "explanation": "...",
+      "hint": "...",                    # optional text clue
+      "bonus": {"type", "question", "options", "correct_answer", "explanation", "points"},
+      "photo": {"file", "width", "height", "focus": [x, y],   # focus 0..1: where a zoomed view looks
+                "author", "license", "license_url", "source_url"},
+      "source": {"title", "url"},       # the encyclopedia article the questions come from
+      "language": "english", "active": true, "use_count": 0, "created_at": "..."
+    }
+
+The store offers the same reading methods as the question uploader
+(``questions``, ``load_questions``, ``get_questions_by_category``), so the
+central board creator (PRJ-012) builds photo boards with no special code.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import re
+import threading
+from datetime import datetime
+from typing import Any, Dict, List, Optional
+
+ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'contents', 'photo_cards')
+ID_PATTERN = re.compile(r'^P\d{7}$')
+IMAGE_TYPES = {'.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp'}
+QUESTION_TYPES = ('multiple_choice', 'true_false', 'text')
+POINT_VALUES = (100, 200, 300, 400, 500)
+
+
+def category_id_of(name: str) -> str:
+    """A file-safe category id from a display name: 'World Landmarks' -> 'world_landmarks'."""
+    cleaned = re.sub(r'[\\/:*?"<>|\s]+', '_', str(name or '').strip().lower())
+    return cleaned.strip('_.') or 'photos'
+
+
+def display_name(category_id: str) -> str:
+    return str(category_id or '').replace('_', ' ').title()
+
+
+def clean_question(data: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+    """A well-formed question (main or bonus) from loose data, or None if it cannot be used."""
+    if not isinstance(data, dict):
+        return None
+    qtype = data.get('type')
+    question = str(data.get('question') or '').strip()
+    answer = str(data.get('correct_answer') or '').strip()
+    if qtype not in QUESTION_TYPES or not question or not answer:
+        return None
+    options = [str(o).strip() for o in (data.get('options') or []) if str(o).strip()]
+    if qtype == 'multiple_choice':
+        if len(options) != 4 or len(set(options)) != 4 or answer not in options:
+            return None
+    elif qtype == 'true_false':
+        if answer not in ('True', 'False'):
+            return None
+        options = []
+    else:
+        options = []
+    return {
+        'type': qtype, 'question': question, 'options': options, 'correct_answer': answer,
+        'acceptable_answers': [str(a).strip() for a in (data.get('acceptable_answers') or []) if str(a).strip()],
+        'explanation': str(data.get('explanation') or '').strip(),
+    }
+
+
+def clean_points(value: Any, default: int = 300) -> int:
+    try:
+        points = int(value)
+    except (TypeError, ValueError):
+        return default
+    return points if points in POINT_VALUES else default
+
+
+class PhotoCardStore:
+    """Reads and writes photo cards. Safe to share between requests."""
+
+    def __init__(self, root: Optional[str] = None):
+        self.root = root or ROOT
+        self.cards_dir = os.path.join(self.root, 'cards')
+        self.images_dir = os.path.join(self.root, 'images')
+        self.questions: Dict[str, Dict[str, Any]] = {}   # card id -> card (name shared with the uploader)
+        self._lock = threading.RLock()
+        self.load_questions()
+
+    # -- reading -------------------------------------------------------------
+    def load_questions(self) -> int:
+        """(Re)load every card from disk and add the plays recorded in the usage ledgers."""
+        cards: Dict[str, Dict[str, Any]] = {}
+        if os.path.isdir(self.cards_dir):
+            for name in sorted(os.listdir(self.cards_dir)):
+                if not name.endswith('.json'):
+                    continue
+                try:
+                    with open(os.path.join(self.cards_dir, name), encoding='utf-8') as fh:
+                        items = json.load(fh)
+                except Exception:
+                    continue
+                for card in items if isinstance(items, list) else []:
+                    if isinstance(card, dict) and ID_PATTERN.match(str(card.get('id', ''))):
+                        card['category_id'] = name[:-5]
+                        cards[card['id']] = card
+        try:
+            from questionmanagement.usage_ledger import get_totals
+            totals = get_totals()
+        except Exception:
+            totals = {}
+        for card_id, card in cards.items():
+            card['use_count'] = int(card.get('use_count', 0) or 0) + int(totals.get(card_id, 0) or 0)
+        with self._lock:
+            self.questions = cards
+        return len(cards)
+
+    def remove_duplicate_questions(self) -> int:
+        return 0   # ids are unique by construction; kept for the uploader's interface
+
+    def get_card(self, card_id: str) -> Optional[Dict[str, Any]]:
+        return self.questions.get(card_id)
+
+    def get_question(self, card_id: str) -> Optional[Dict[str, Any]]:
+        return self.get_card(card_id)
+
+    def get_questions_by_category(self, category_id: str) -> List[Dict[str, Any]]:
+        """Playable cards of a category: active and with their photo on disk."""
+        return [c for c in self.questions.values()
+                if c.get('category_id') == category_id and c.get('active', True) and self.image_path(c['id'])]
+
+    def categories(self) -> Dict[str, Dict[str, Any]]:
+        """{category_id: {"name", "count"}} for categories that have playable cards."""
+        found: Dict[str, Dict[str, Any]] = {}
+        for card in self.questions.values():
+            if not card.get('active', True) or not self.image_path(card['id']):
+                continue
+            entry = found.setdefault(card['category_id'], {'name': display_name(card['category_id']), 'count': 0})
+            entry['count'] += 1
+        return dict(sorted(found.items(), key=lambda item: item[1]['name']))
+
+    def image_path(self, card_id: str) -> Optional[str]:
+        """Absolute path of a card's photo, or None when the card or the file is missing."""
+        card = self.questions.get(card_id)
+        name = os.path.basename(str(((card or {}).get('photo') or {}).get('file') or ''))
+        if not name or os.path.splitext(name)[1].lower() not in IMAGE_TYPES:
+            return None
+        path = os.path.join(self.images_dir, name)
+        return path if os.path.isfile(path) else None
+
+    # -- writing -------------------------------------------------------------
+    def _last_id(self) -> int:
+        try:
+            with open(os.path.join(self.root, 'state.json'), encoding='utf-8') as fh:
+                return int(json.load(fh).get('last_id', 0))
+        except Exception:
+            return 0
+
+    def next_id(self) -> str:
+        """The next card id. An id is never given out twice, even after its card is deleted,
+        so play counts recorded for an old card can never land on a new one."""
+        highest = max((int(card_id[1:]) for card_id in self.questions), default=0)
+        return f'P{max(highest, self._last_id()) + 1:07d}'
+
+    def add_card(self, category_id: str, card: Dict[str, Any], image: bytes, extension: str) -> Optional[str]:
+        """Save one new card with its photo. Returns the new id, or None if the card is not valid."""
+        extension = extension.lower() if extension.startswith('.') else f'.{extension.lower()}'
+        main = clean_question(card)
+        if not main or extension not in IMAGE_TYPES or not image:
+            return None
+        category_id = category_id_of(category_id)
+        with self._lock:
+            card_id = self.next_id()
+            photo = dict(card.get('photo') or {})
+            # The content hash keeps two servers that made the same id from overwriting each other's photo.
+            photo['file'] = f'{card_id}_{hashlib.sha1(image).hexdigest()[:8]}{extension}'
+            bonus = clean_question(card.get('bonus') or {})
+            if bonus:
+                bonus['points'] = clean_points((card.get('bonus') or {}).get('points'), 100)
+            record = {
+                'id': card_id, 'points': clean_points(card.get('points')),
+                'subject': str(card.get('subject') or '').strip(),
+                **main,
+                'hint': str(card.get('hint') or '').strip(),
+                'bonus': bonus, 'photo': photo,
+                'source': card.get('source') or {},
+                'language': str(card.get('language') or 'english'),
+                'active': True, 'use_count': 0,
+                'created_at': datetime.now().isoformat(timespec='seconds'),
+            }
+            os.makedirs(self.images_dir, exist_ok=True)
+            with open(os.path.join(self.images_dir, photo['file']), 'wb') as fh:
+                fh.write(image)
+            with open(os.path.join(self.root, 'state.json'), 'w', encoding='utf-8') as fh:
+                json.dump({'last_id': int(card_id[1:])}, fh)
+            self._write_category(category_id, extra=record)
+            record['category_id'] = category_id
+            self.questions[card_id] = record
+            return card_id
+
+    def delete_card(self, card_id: str) -> bool:
+        with self._lock:
+            card = self.questions.get(card_id)
+            if not card:
+                return False
+            path = self.image_path(card_id)
+            del self.questions[card_id]
+            self._write_category(card['category_id'])
+            if path:
+                try:
+                    os.remove(path)
+                except OSError:
+                    pass
+            return True
+
+    def _write_category(self, category_id: str, extra: Optional[Dict[str, Any]] = None) -> None:
+        """Rewrite one category file from memory (plus ``extra``). Play counts stay in the ledgers."""
+        try:
+            from questionmanagement.usage_ledger import get_totals
+            totals = get_totals()
+        except Exception:
+            totals = {}
+        cards = [c for c in self.questions.values() if c.get('category_id') == category_id]
+        if extra:
+            cards.append(extra)
+        rows = []
+        for card in sorted(cards, key=lambda c: c['id']):
+            row = {k: v for k, v in card.items() if k != 'category_id'}
+            row['use_count'] = max(0, int(row.get('use_count', 0) or 0) - int(totals.get(card['id'], 0) or 0))
+            rows.append(row)
+        os.makedirs(self.cards_dir, exist_ok=True)
+        path = os.path.join(self.cards_dir, f'{category_id}.json')
+        if not rows:
+            if os.path.exists(path):
+                os.remove(path)
+            return
+        with open(path, 'w', encoding='utf-8') as fh:
+            json.dump(rows, fh, ensure_ascii=False, indent=1)
+
+
+def record_use(card_id: str) -> None:
+    """Count one play of a card in this instance's usage ledger (never raises)."""
+    try:
+        from questionmanagement.usage_ledger import increment
+        increment(card_id, 1)
+    except Exception:
+        pass
+
+
+_store: Optional[PhotoCardStore] = None
+
+
+def get_store() -> PhotoCardStore:
+    """The shared store for the app."""
+    global _store
+    if _store is None:
+        _store = PhotoCardStore()
+    return _store

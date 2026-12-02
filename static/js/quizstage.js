@@ -82,15 +82,19 @@
     }
 
     // -- drawing ------------------------------------------------------------
+    /* The game card: the question count, and the game's own figures (Round,
+     * At risk...) as rows under Host and Question. */
     function drawChips() {
-      if (!changed('chips', state.chips)) return;
-      var box = byId('stage-chips');
-      box.replaceChildren();
+      if (!changed('chips', [state.chips, state.progress])) return;
+      byId('stage-progress').textContent = state.progress;      // "3 / 15"
+      var rows = byId('stage-chips');
+      rows.replaceChildren();
       state.chips.forEach(function (chip) {
-        var node = make('span', 'fastest-chip');
-        node.appendChild(make('strong', '', chip.label + ':'));
-        node.appendChild(document.createTextNode(' ' + chip.value));
-        box.appendChild(node);
+        var tr = make('tr');
+        tr.appendChild(make('th', 'info-en', chip.label, { scope: 'row' }));
+        tr.appendChild(make('td', '', chip.value, { dir: 'auto' }));
+        tr.appendChild(make('th', 'info-ar', chip.ar || '', { scope: 'row', lang: 'ar', dir: 'rtl' }));
+        rows.appendChild(tr);
       });
     }
 
@@ -134,22 +138,118 @@
         if (state.scoring && i === q.level) { bar.classList.add('level-points'); bar.textContent = q.points; }
         gauge.appendChild(bar);
       }
-      return gauge;
+      // A titled row, like Turn and Category above it: English | bars | Arabic.
+      var row = make('div', 'level-row');
+      row.appendChild(make('span', 'level-title info-en', 'Difficulty', { 'aria-hidden': 'true' }));
+      row.appendChild(gauge);
+      row.appendChild(make('span', 'level-title info-ar', 'الصعوبة', { lang: 'ar', dir: 'rtl', 'aria-hidden': 'true' }));
+      return row;
+    }
+
+    /* Photo Wall: the wall of face-down photo tiles, a column per category.
+     * It shows while a tile is being picked; a tile is a button for whoever
+     * may pick (the host, or in phones mode the player whose turn it is). */
+    function drawWall() {
+      var box = byId('stage-wall');
+      if (!box) return;
+      var show = !!state.wall && state.phase === 'ready';
+      if (!changed('wall', [show, state.wall, state.can_pick])) return;
+      box.hidden = !show;
+      box.replaceChildren();
+      if (!show) return;
+      var wall = make('div', 'photo-wall');
+      state.wall.forEach(function (group) {
+        // A column like Knowledge Columns: a card with the category title on top.
+        var column = make('div', 'photo-wall-column category');
+        column.appendChild(make('div', 'category-header-grid', group.category, { dir: 'auto', role: 'heading', 'aria-level': '3' }));
+        var tiles = make('div', 'photo-wall-tiles');
+        column.appendChild(tiles);
+        group.tiles.forEach(function (tile) {
+          var label = 'Photo ' + tile.number + ', difficulty ' + tile.level + ' of 5' + (tile.done ? ', done' : '');
+          var button = make('button', 'photo-tile' + (tile.done ? ' is-done' : ''), null,
+            { type: 'button', 'data-level': tile.level, 'aria-label': label });
+          button.appendChild(make('span', 'photo-tile-number', tile.number));
+          button.appendChild(make('span', 'photo-tile-note', tile.done ? tile.by : tile.points, { dir: 'auto' }));
+          button.disabled = tile.done || !state.can_pick;
+          button.addEventListener('click', function () { send('pick', tile.id); });
+          tiles.appendChild(button);
+        });
+        wall.appendChild(column);
+      });
+      box.appendChild(wall);
+    }
+
+    /* Photo Wall: the photo's zoom, hint and credit. The frame itself is built
+     * with the question; this only updates it, so zooming out never reloads
+     * the picture. The credit waits for the answer because it names the file. */
+    function drawPhoto() {
+      var photo = state.photo;
+      var frame = byId('stage-photo');
+      if (!photo || !frame) return;
+      if (!changed('photo', [photo, state.hint])) return;
+      var image = frame.querySelector('img');
+      image.style.transformOrigin = (photo.focus[0] * 100) + '% ' + (photo.focus[1] * 100) + '%';
+      image.style.transform = 'scale(' + photo.scale + ')';
+      var note = byId('stage-photo-note');
+      note.replaceChildren();
+      if (state.hint) {
+        var hint = make('p', 'status-message status-warning text-center', null, { dir: 'auto' });
+        hint.appendChild(bi('Hint | تلميح'));
+        hint.appendChild(document.createTextNode(': ' + state.hint));
+        note.appendChild(hint);
+      }
+      // The photo's source: an "!" in the corner of the photo that shows the
+      // credit when pointed at (or focused). It comes with the answer.
+      frame.querySelectorAll('.photo-info, .photo-info-tip').forEach(function (old) { old.remove(); });
+      if (photo.credit) {
+        var info = make('button', 'photo-info', null, { type: 'button', 'aria-label': 'Photo source', 'aria-describedby': 'stage-photo-credit' });
+        info.appendChild(icon('fas fa-exclamation'));
+        var tip = make('p', 'photo-info-tip', 'Photo: ' + photo.credit.author + ' · ' + photo.credit.license + ' · ', { id: 'stage-photo-credit', role: 'tooltip' });
+        tip.appendChild(make('a', '', 'source', { href: photo.credit.source_url, target: '_blank', rel: 'noopener noreferrer' }));
+        frame.appendChild(info);
+        frame.appendChild(tip);
+      }
+    }
+
+    /* Photo Wall: the question timer starts when the photo has loaded on the
+     * host's screen, so nobody loses time to a slow picture. */
+    function photoReady() {
+      if (isHost && state && state.timer_waiting) send('photo_ready');
     }
 
     function drawQuestion() {
       var q = state.question;
-      if (!changed('question', [state.phase, state.question_seq, q, isHost])) return;
+      // What a click on an answer does for this viewer. Games without player
+      // answers leave it out: there only the host records the answer.
+      var answerAction = state.answer_action !== undefined ? state.answer_action : (isHost ? 'choose' : null);
+      if (!changed('question', [state.phase, state.question_seq, q, isHost, answerAction, state.my_answer])) return;
       var box = byId('stage-question');
       box.replaceChildren();
       shownSeconds = null;
+      delete drawn.photo;
       if (!q) {
-        if (state.phase === 'ready') {
+        if (state.phase === 'ready' && !state.wall) {
           box.appendChild(makeBi('p', 'info-text', 'Get ready for your question | استعد للسؤال'));
+        } else if (state.phase === 'ready') {
+          box.appendChild(makeBi('p', 'info-text', state.can_pick
+            ? 'Pick a photo | اختر صورة'
+            : 'Waiting for a photo to be picked | بانتظار اختيار صورة'));
         }
         return;
       }
 
+      if (state.photo) {
+        var frame = make('div', 'photo-frame', null, { id: 'stage-photo' });
+        // The frame has the photo's own shape, so zooming crops the same part on every screen.
+        if (state.photo.width && state.photo.height) frame.style.aspectRatio = state.photo.width + ' / ' + state.photo.height;
+        var picture = make('img', '', null, { alt: 'The photo for this question', draggable: 'false' });
+        picture.addEventListener('load', photoReady);
+        picture.addEventListener('error', photoReady);            // a broken photo must not hold the game
+        picture.src = '/photowall/photo/' + encodeURIComponent(state.photo.card);
+        frame.appendChild(picture);
+        box.appendChild(frame);
+        box.appendChild(make('div', '', null, { id: 'stage-photo-note' }));
+      }
       box.appendChild(levelGauge(q));
       box.appendChild(make('div', 'question-text', q.text, { dir: 'auto' }));
 
@@ -163,11 +263,26 @@
             if (isAnswer) button.classList.add('correct');
             else if (choice.value === q.chosen) button.classList.add('incorrect');
           }
-          button.disabled = answered || !isHost;
-          button.addEventListener('click', function () { send('choose', choice.value); });
+          else if (state.my_answer !== undefined && state.my_answer !== null && choice.value === state.my_answer) button.classList.add('is-chosen');
+          button.disabled = answered || !answerAction;
+          button.addEventListener('click', function () { send(answerAction, choice.value); });
           options.appendChild(button);
         });
         box.appendChild(options);
+      } else if (q.typed) {
+        // A written answer from a player's own device.
+        var typed = make('form', 'typed-answer');
+        var field = make('input', '', null, { type: 'text', name: 'answer', autocomplete: 'off', 'aria-label': 'Your answer', placeholder: 'Your answer | إجابتك', dir: 'auto', maxlength: '120' });
+        typed.appendChild(field);
+        typed.appendChild(makeBi('button', 'button primary', 'Send | إرسال', { type: 'submit' }));
+        typed.addEventListener('submit', function (event) {
+          event.preventDefault();
+          if (field.value.trim()) send('answer', field.value.trim());
+        });
+        box.appendChild(typed);
+      }
+      if (state.phase === 'question' && state.my_answer) {
+        box.appendChild(makeBi('p', 'info-text', 'Answer sent. Waiting for the others | تم إرسال الإجابة'));
       }
 
       if (state.phase === 'question') {
@@ -194,7 +309,7 @@
       if (!changed('actions', state.actions)) return;
       var box = byId('stage-actions');
       box.replaceChildren();
-      var styles = { primary: 'button primary', success: 'button success-button', danger: 'button red-button' };
+      var styles = { primary: 'button primary', secondary: 'button secondary', success: 'button success-button', danger: 'button red-button' };
       state.actions.forEach(function (item) {
         var button = makeBi('button', styles[item.kind] || styles.primary, item.label, { type: 'button' });
         button.addEventListener('click', function () { send(item.id); });
@@ -217,6 +332,15 @@
         state.columns.forEach(function (column) { head.appendChild(makeBi('th', '', column.label)); });
       }
       if (!changed('scores', [state.players, state.current_player, state.phase])) return;
+      // Games with lives: the table's caption counts the players still in.
+      var table = byId('stage-scores').closest('table');
+      if (table.caption) table.deleteCaption();
+      if (state.columns.some(function (column) { return column.key === 'lives'; })) {
+        var still = state.players.filter(function (row) { return !row.out; }).length;
+        var caption = table.createCaption();
+        caption.appendChild(bi('Still in | باقون'));
+        caption.appendChild(document.createTextNode(': ' + still + ' / ' + state.players.length));
+      }
       var body = byId('stage-scores');
       body.replaceChildren();
       state.players.forEach(function (row) {
@@ -229,6 +353,7 @@
           if (column.key === 'name') {
             cell.appendChild(document.createTextNode(row.name + ' '));
             if (row.out) cell.appendChild(makeBi('span', 'badge red-badge', 'Out | خرج'));
+            if (row.answered) cell.appendChild(make('i', 'fas fa-check answered-mark', null, { title: 'Answered', 'aria-label': 'Answered' }));
           }
           tr.appendChild(cell);
         });
@@ -390,7 +515,7 @@
           timerSeq = state.question_seq;
         }
       }
-      drawChips(); drawTurn(); drawQuestion(); drawActions(); drawScores(); drawWinner();
+      drawChips(); drawTurn(); drawWall(); drawQuestion(); drawPhoto(); drawActions(); drawScores(); drawWinner();
 
       // The answer pop-up belongs to one judged answer: it goes when the game moves on.
       if (answerPopup && (state.phase !== 'answer' || !previous || state.question_seq !== previous.question_seq)) closeAnswerPopup();
@@ -410,6 +535,11 @@
       var node = byId('timer');
       if (!state || state.phase !== 'question' || !node) return;
       var seconds = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      if (state.timer_waiting) {                // the photo is still loading: the clock has not started
+        seconds = state.time_limit;
+        var loaded = document.querySelector('#stage-photo img');
+        if (loaded && loaded.complete) photoReady();              // in case the load event came too early
+      }
       if (seconds === shownSeconds) return;
       var first = shownSeconds === null;
       shownSeconds = seconds;
@@ -417,6 +547,7 @@
       node.classList.toggle('timer-pulsating', seconds <= 5 && seconds > 0);
       node.classList.toggle('error-text', seconds <= 5);
       if (first) return;
+      if (state.timer_waiting) return;
       if (seconds === 0) sfx('timerEnd');
       else sfx(seconds <= 5 ? 'timerTick' : 'timerLow');
       // Time is up: one second later the host's page reveals the answer by itself.
@@ -430,7 +561,10 @@
 
     // -- server ---------------------------------------------------------------
     function send(action, value) {
-      if (!isHost || busy) return;
+      // The host runs the game. A player may only do what the state offers them:
+      // send their own answer, or pick a tile on their turn (Photo Wall, phones mode).
+      var mine = (action === 'answer' && state.answer_action === 'answer') || (action === 'pick' && state.can_pick);
+      if (busy || !action || (!isHost && !mine)) return;
       busy = true;
       var body = new URLSearchParams({ room_id: roomId, action: action });
       if (value !== undefined) body.set('value', value);

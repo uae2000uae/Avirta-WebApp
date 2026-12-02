@@ -1,0 +1,299 @@
+[
+ {
+  "id": "P0000019",
+  "points": 100,
+  "subject": "Mona Lisa",
+  "type": "multiple_choice",
+  "question": "Who painted this portrait?",
+  "options": [
+   "Leonardo da Vinci",
+   "Michelangelo",
+   "Raphael",
+   "Sandro Botticelli"
+  ],
+  "correct_answer": "Leonardo da Vinci",
+  "acceptable_answers": [],
+  "explanation": "The Mona Lisa was painted by Leonardo da Vinci in the early 16th century.",
+  "hint": "The painter was also a scientist and inventor of the Italian Renaissance.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which museum is it displayed?",
+   "options": [
+    "The Louvre",
+    "The Uffizi",
+    "The Prado",
+    "The Rijksmuseum"
+   ],
+   "correct_answer": "The Louvre",
+   "acceptable_answers": [],
+   "explanation": "The Mona Lisa hangs in the Louvre in Paris.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 1431,
+   "author": "Leonardo da Vinci",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000019.jpg"
+  },
+  "source": {
+   "title": "Mona Lisa",
+   "url": "https://en.wikipedia.org/wiki/Mona_Lisa"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:54"
+ },
+ {
+  "id": "P0000020",
+  "points": 200,
+  "subject": "The Starry Night",
+  "type": "multiple_choice",
+  "question": "Who painted this night sky?",
+  "options": [
+   "Vincent van Gogh",
+   "Claude Monet",
+   "Paul Cézanne",
+   "Paul Gauguin"
+  ],
+  "correct_answer": "Vincent van Gogh",
+  "acceptable_answers": [],
+  "explanation": "The Starry Night was painted by Vincent van Gogh in June 1889.",
+  "hint": "He painted it in 1889 while staying at an asylum in Saint-Rémy-de-Provence.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which city is this painting kept today?",
+   "options": [
+    "New York",
+    "Amsterdam",
+    "Paris",
+    "London"
+   ],
+   "correct_answer": "New York",
+   "acceptable_answers": [],
+   "explanation": "It has been in the Museum of Modern Art in New York since 1941.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 760,
+   "author": "Vincent van Gogh",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000020.jpg"
+  },
+  "source": {
+   "title": "The Starry Night",
+   "url": "https://en.wikipedia.org/wiki/The_Starry_Night"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:56"
+ },
+ {
+  "id": "P0000021",
+  "points": 200,
+  "subject": "The Scream",
+  "type": "multiple_choice",
+  "question": "Who painted this picture?",
+  "options": [
+   "Edvard Munch",
+   "Gustav Klimt",
+   "Egon Schiele",
+   "Wassily Kandinsky"
+  ],
+  "correct_answer": "Edvard Munch",
+  "acceptable_answers": [],
+  "explanation": "It was painted by the Norwegian artist Edvard Munch in 1893.",
+  "hint": "The painter was Norwegian.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The artist made more than one version of this picture.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "points": 100,
+   "explanation": "Munch made several versions of The Scream in paint and pastel, and a lithograph."
+  },
+  "photo": {
+   "width": 960,
+   "height": 1191,
+   "author": "Edvard Munch",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000021.jpg"
+  },
+  "source": {
+   "title": "The Scream",
+   "url": "https://en.wikipedia.org/wiki/The_Scream"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:57"
+ },
+ {
+  "id": "P0000022",
+  "points": 300,
+  "subject": "Girl with a Pearl Earring",
+  "type": "multiple_choice",
+  "question": "Who painted this girl?",
+  "options": [
+   "Johannes Vermeer",
+   "Rembrandt",
+   "Frans Hals",
+   "Jan van Eyck"
+  ],
+  "correct_answer": "Johannes Vermeer",
+  "acceptable_answers": [],
+  "explanation": "Girl with a Pearl Earring was painted by Johannes Vermeer around 1665.",
+  "hint": "The Dutch painter worked in the city of Delft.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which city is this painting displayed?",
+   "options": [
+    "The Hague",
+    "Amsterdam",
+    "Delft",
+    "Rotterdam"
+   ],
+   "correct_answer": "The Hague",
+   "acceptable_answers": [],
+   "explanation": "It hangs in the Mauritshuis in The Hague.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 1137,
+   "author": "Johannes Vermeer",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000022.jpg"
+  },
+  "source": {
+   "title": "Girl with a Pearl Earring",
+   "url": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:59"
+ },
+ {
+  "id": "P0000023",
+  "points": 400,
+  "subject": "The Night Watch",
+  "type": "multiple_choice",
+  "question": "Who painted this group portrait?",
+  "options": [
+   "Rembrandt",
+   "Johannes Vermeer",
+   "Peter Paul Rubens",
+   "Anthony van Dyck"
+  ],
+  "correct_answer": "Rembrandt",
+  "acceptable_answers": [],
+  "explanation": "The Night Watch was painted by Rembrandt.",
+  "hint": "It hangs in the Rijksmuseum in Amsterdam.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This painting was completed in 1642.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Rembrandt completed The Night Watch in 1642.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 781,
+   "author": "Rembrandt",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000023.jpg"
+  },
+  "source": {
+   "title": "The Night Watch",
+   "url": "https://en.wikipedia.org/wiki/The_Night_Watch"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:54:00"
+ },
+ {
+  "id": "P0000024",
+  "points": 500,
+  "subject": "Las Meninas",
+  "type": "multiple_choice",
+  "question": "Who painted this scene of the Spanish royal court?",
+  "options": [
+   "Diego Velázquez",
+   "Francisco Goya",
+   "El Greco",
+   "Bartolomé Esteban Murillo"
+  ],
+  "correct_answer": "Diego Velázquez",
+  "acceptable_answers": [],
+  "explanation": "Las Meninas was painted by Diego Velázquez in 1656.",
+  "hint": "It hangs in the Prado Museum in Madrid.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The painter included himself in this picture.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Velázquez stands at the left of the picture, working at a large canvas.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 1105,
+   "author": "Diego Velázquez",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000024.jpg"
+  },
+  "source": {
+   "title": "Las Meninas",
+   "url": "https://en.wikipedia.org/wiki/Las_Meninas"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:54:02"
+ }
+]

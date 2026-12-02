@@ -127,5 +127,5 @@ class LadderGameRoom(QuizStageRoom):
                  'turns': f'{self.turns_taken.get(p, 0)} / {self.rounds}'} for p in ranked]
 
     def _chips(self):
-        return [{'label': 'Round', 'value': f'{self.current_round()} / {self.rounds}'},
-                {'label': 'At risk', 'value': self.pot}]
+        return [{'label': 'Round', 'ar': 'الجولة', 'value': f'{self.current_round()} / {self.rounds}'},
+                {'label': 'At risk', 'ar': 'في خطر', 'value': self.pot}]
