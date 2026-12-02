@@ -1,0 +1,3689 @@
+[
+ {
+  "id": "P0000176",
+  "points": 100,
+  "subject": "Aurora",
+  "type": "text",
+  "question": "What is this glowing light display in the night sky called?",
+  "options": [],
+  "correct_answer": "Aurora",
+  "acceptable_answers": [
+   "Northern lights",
+   "Aurora borealis",
+   "Polar lights",
+   "Southern lights"
+  ],
+  "explanation": "This is an aurora, the northern lights, seen mostly in skies near the Arctic and Antarctic.",
+  "hint": "People travel to Norway, Finland and Iceland in winter to see it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Auroras are caused by sunlight reflecting off the polar ice.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Auroras are caused by charged particles from the Sun striking gases high in Earth's atmosphere.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "W.carter",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Brastad_11.jpg",
+   "focus": [
+    0.6,
+    0.66
+   ],
+   "file": "P0000176_05fb0545.jpg"
+  },
+  "source": {
+   "title": "Aurora",
+   "url": "https://en.wikipedia.org/wiki/Aurora"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما اسم عرض الأضواء المتوهجة هذا في سماء الليل؟",
+   "options": [],
+   "correct_answer": "الشفق القطبي",
+   "acceptable_answers": [
+    "شفق قطبي",
+    "الشفق",
+    "الأضواء الشمالية",
+    "الفجر القطبي"
+   ],
+   "explanation": "هذا هو الشفق القطبي (الأضواء الشمالية)، ويُرى غالبًا في السماء قرب القطبين الشمالي والجنوبي.",
+   "hint": "يسافر الناس إلى النرويج وفنلندا وآيسلندا شتاءً لرؤيته.",
+   "bonus": {
+    "question": "ينتج الشفق القطبي عن انعكاس ضوء الشمس على الجليد القطبي.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "ينتج الشفق القطبي عن جسيمات مشحونة قادمة من الشمس تصطدم بالغازات في أعالي الغلاف الجوي."
+   }
+  }
+ },
+ {
+  "id": "P0000177",
+  "points": 100,
+  "subject": "Coral reef",
+  "type": "text",
+  "question": "What type of underwater habitat is shown in this photo?",
+  "options": [],
+  "correct_answer": "Coral reef",
+  "acceptable_answers": [
+   "Reef",
+   "Corals",
+   "Coral"
+  ],
+  "explanation": "This is a coral reef, an underwater structure built by corals that shelters huge numbers of fish.",
+  "hint": "Divers visit the Red Sea and the Great Barrier Reef to see it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What kind of living things are corals?",
+   "options": [
+    "Plants",
+    "Animals",
+    "Fungi",
+    "Rocks"
+   ],
+   "correct_answer": "Animals",
+   "acceptable_answers": [],
+   "explanation": "Corals are colonies of tiny animals called polyps, relatives of jellyfish and sea anemones.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Thomas Hubauer",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Coral_reef_near_Marsa_Alam.jpg",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "file": "P0000177_9c8c4e78.jpg"
+  },
+  "source": {
+   "title": "Coral reef",
+   "url": "https://en.wikipedia.org/wiki/Coral_reef"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما نوع البيئة البحرية الظاهرة في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "شعاب مرجانية",
+   "acceptable_answers": [
+    "الشعاب المرجانية",
+    "مرجان",
+    "المرجان",
+    "شعب مرجانية"
+   ],
+   "explanation": "هذه شعاب مرجانية، وهي بنية تحت الماء تبنيها المرجانيات وتأوي أعدادًا هائلة من الأسماك.",
+   "hint": "يقصدها الغواصون في البحر الأحمر والحاجز المرجاني العظيم.",
+   "bonus": {
+    "question": "إلى أي نوع من الكائنات الحية تنتمي المرجانيات؟",
+    "options": [
+     "النباتات",
+     "الحيوانات",
+     "الفطريات",
+     "الصخور"
+    ],
+    "correct_answer": "الحيوانات",
+    "acceptable_answers": [],
+    "explanation": "المرجانيات مستعمرات من حيوانات صغيرة تُسمّى البوليبات، وهي من أقارب قناديل البحر وشقائق النعمان البحرية."
+   }
+  }
+ },
+ {
+  "id": "P0000178",
+  "points": 100,
+  "subject": "Date palm",
+  "type": "multiple_choice",
+  "question": "Which tree is shown in this photo?",
+  "options": [
+   "Coconut palm",
+   "Date palm",
+   "Oil palm",
+   "Fan palm"
+  ],
+  "correct_answer": "Date palm",
+  "acceptable_answers": [],
+  "explanation": "The date palm bears heavy bunches of dates and has been grown in Arabia and North Africa for thousands of years.",
+  "hint": "Its sweet fruit is traditionally eaten to break the fast in Ramadan.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Date palms have separate male and female trees, and only the female trees bear dates.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The date palm is dioecious; farmers pollinate the female trees with pollen from male trees.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Lambespinhas",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Phoenix_dactylifera_(2).jpg",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "file": "P0000178_353fa147.jpg"
+  },
+  "source": {
+   "title": "Date palm",
+   "url": "https://en.wikipedia.org/wiki/Date_palm"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الشجرة الظاهرة في هذه الصورة؟",
+   "options": [
+    "نخلة جوز الهند",
+    "نخلة التمر",
+    "نخلة الزيت",
+    "النخلة المروحية"
+   ],
+   "correct_answer": "نخلة التمر",
+   "acceptable_answers": [
+    "النخلة",
+    "نخلة"
+   ],
+   "explanation": "تحمل نخلة التمر عذوقًا ثقيلة من التمر، وتُزرع في جزيرة العرب وشمال أفريقيا منذ آلاف السنين.",
+   "hint": "يُفطر الصائمون على ثمرها الحلو في رمضان تقليديًّا.",
+   "bonus": {
+    "question": "لنخيل التمر أشجار ذكور وأشجار إناث منفصلة، والإناث وحدها تحمل التمر.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "نخلة التمر ثنائية المسكن، ويلقّح المزارعون النخلات الإناث بلقاح الفحول."
+   }
+  }
+ },
+ {
+  "id": "P0000179",
+  "points": 100,
+  "subject": "Glacier",
+  "type": "multiple_choice",
+  "question": "What is this huge, slowly moving mass of ice flowing down a valley called?",
+  "options": [
+   "Iceberg",
+   "Glacier",
+   "Avalanche",
+   "Frozen lake"
+  ],
+  "correct_answer": "Glacier",
+  "acceptable_answers": [],
+  "explanation": "A glacier is a thick mass of ice, built up from snow over many years, that slowly flows downhill under its own weight.",
+  "hint": "It moves like a very slow river of ice.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Glaciers are made of frozen sea water.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Glaciers form from snow that piles up and is pressed into ice, so they are fresh water, not sea water.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 606,
+   "author": "N McQ",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Argentiere_glacier_neal_mcquaid.jpg",
+   "focus": [
+    0.6,
+    0.42
+   ],
+   "file": "P0000179_e04c25d6.jpg"
+  },
+  "source": {
+   "title": "Glacier",
+   "url": "https://en.wikipedia.org/wiki/Glacier"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ماذا تُسمّى هذه الكتلة الجليدية الضخمة التي تنساب ببطء في الوادي؟",
+   "options": [
+    "جبل جليدي",
+    "نهر جليدي",
+    "انهيار ثلجي",
+    "بحيرة متجمّدة"
+   ],
+   "correct_answer": "نهر جليدي",
+   "acceptable_answers": [
+    "النهر الجليدي",
+    "جليدية",
+    "مجلدة"
+   ],
+   "explanation": "النهر الجليدي كتلة سميكة من الجليد تراكمت من الثلج عبر سنوات طويلة، وتنساب ببطء نحو الأسفل بفعل وزنها.",
+   "hint": "يتحرّك كنهر بطيء جدًّا من الجليد.",
+   "bonus": {
+    "question": "تتكوّن الأنهار الجليدية من مياه البحر المتجمّدة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تتكوّن الأنهار الجليدية من الثلج المتراكم المضغوط حتى يصير جليدًا، فهي مياه عذبة لا مياه بحر."
+   }
+  }
+ },
+ {
+  "id": "P0000180",
+  "points": 100,
+  "subject": "Lightning",
+  "type": "text",
+  "question": "What natural phenomenon is shown in this night photo?",
+  "options": [],
+  "correct_answer": "Lightning",
+  "acceptable_answers": [
+   "Lightning bolt",
+   "Lightning strike",
+   "Thunderbolt"
+  ],
+  "explanation": "Lightning is a giant electrical discharge between a storm cloud and the ground, seen as a bright jagged streak.",
+  "hint": "A loud rumble usually follows it a few seconds later.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the name of the sound caused by lightning?",
+   "options": [
+    "Thunder",
+    "Sonic boom",
+    "Echo",
+    "Hail"
+   ],
+   "correct_answer": "Thunder",
+   "acceptable_answers": [],
+   "explanation": "Lightning heats the air so fast that it expands explosively, producing the sound of thunder.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "ForestWander",
+   "license": "CC BY-SA 3.0 us",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Night-sky-lighting-strike_-_West_Virginia_-_ForestWander.jpg",
+   "focus": [
+    0.56,
+    0.33
+   ],
+   "file": "P0000180_5d5aa889.jpg"
+  },
+  "source": {
+   "title": "Lightning",
+   "url": "https://en.wikipedia.org/wiki/Lightning"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الظاهرة الطبيعية الظاهرة في هذه الصورة الليلية؟",
+   "options": [],
+   "correct_answer": "البرق",
+   "acceptable_answers": [
+    "برق",
+    "صاعقة",
+    "الصاعقة"
+   ],
+   "explanation": "البرق تفريغ كهربائي هائل بين سحابة العاصفة والأرض يظهر خطًا متعرّجًا ساطعًا.",
+   "hint": "يتبعه عادةً صوت هدير عالٍ بعد ثوانٍ.",
+   "bonus": {
+    "question": "ما اسم الصوت الذي يسببه البرق؟",
+    "options": [
+     "الرعد",
+     "دويّ اختراق الصوت",
+     "الصدى",
+     "البَرَد"
+    ],
+    "correct_answer": "الرعد",
+    "acceptable_answers": [],
+    "explanation": "يسخّن البرق الهواء بسرعة كبيرة فيتمدد بعنف ويُحدث صوت الرعد."
+   }
+  }
+ },
+ {
+  "id": "P0000181",
+  "points": 100,
+  "subject": "Mount Fuji",
+  "type": "multiple_choice",
+  "question": "Which famous mountain is shown in this photo?",
+  "options": [
+   "Mount Kilimanjaro",
+   "Mount Fuji",
+   "Mount Etna",
+   "Mount Ararat"
+  ],
+  "correct_answer": "Mount Fuji",
+  "acceptable_answers": [],
+  "explanation": "Mount Fuji is the snow-capped, almost perfectly cone-shaped volcano that is the symbol of Japan.",
+  "hint": "It is the highest mountain in Japan.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What kind of mountain is Mount Fuji?",
+   "options": [
+    "A volcano",
+    "A fold mountain",
+    "A coral island",
+    "A sand dune"
+   ],
+   "correct_answer": "A volcano",
+   "acceptable_answers": [],
+   "explanation": "Mount Fuji is an active stratovolcano; it last erupted in 1707-1708.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 501,
+   "author": "Suicasmo",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000181_553cd28b.jpg"
+  },
+  "source": {
+   "title": "Mount Fuji",
+   "url": "https://en.wikipedia.org/wiki/Mount_Fuji"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الجبل الشهير الظاهر في هذه الصورة؟",
+   "options": [
+    "جبل كليمنجارو",
+    "جبل فوجي",
+    "جبل إتنا",
+    "جبل أرارات"
+   ],
+   "correct_answer": "جبل فوجي",
+   "acceptable_answers": [
+    "فوجي",
+    "فوجي ياما"
+   ],
+   "explanation": "جبل فوجي بركان مكسوّ بالثلج على شكل مخروط شبه مثالي، وهو رمز اليابان.",
+   "hint": "إنه أعلى جبل في اليابان.",
+   "bonus": {
+    "question": "ما نوع جبل فوجي؟",
+    "options": [
+     "بركان",
+     "جبل التوائي",
+     "جزيرة مرجانية",
+     "كثيب رملي"
+    ],
+    "correct_answer": "بركان",
+    "acceptable_answers": [],
+    "explanation": "جبل فوجي بركان طبقي نشط، وكان آخر ثوران له في عامَي 1707 و1708."
+   }
+  }
+ },
+ {
+  "id": "P0000182",
+  "points": 100,
+  "subject": "Oasis",
+  "type": "text",
+  "question": "What is a green, watered spot like this in the middle of a desert called?",
+  "options": [],
+  "correct_answer": "Oasis",
+  "acceptable_answers": [
+   "Desert oasis",
+   "Oases"
+  ],
+  "explanation": "An oasis is a fertile place in a desert where underground water reaches the surface, so palms and crops can grow.",
+  "hint": "Caravans crossing the desert stopped at such places for water.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Al-Ahsa in Saudi Arabia is one of the largest palm oases in the world.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Al-Ahsa Oasis has more than two million date palms and is a UNESCO World Heritage Site.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Luca Galuzzi ( Lucag )",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Libya_5391_Ubari_Lakes_Luca_Galuzzi_2007.jpg",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "file": "P0000182_3666b329.jpg"
+  },
+  "source": {
+   "title": "Oasis",
+   "url": "https://en.wikipedia.org/wiki/Oasis"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ماذا يُسمّى مكان أخضر فيه ماء مثل هذا وسط الصحراء؟",
+   "options": [],
+   "correct_answer": "واحة",
+   "acceptable_answers": [
+    "الواحة",
+    "واحات"
+   ],
+   "explanation": "الواحة مكان خصب في الصحراء تصل فيه المياه الجوفية إلى السطح فينمو النخيل والمحاصيل.",
+   "hint": "كانت القوافل التي تعبر الصحراء تتوقف عند مثل هذه الأماكن للتزوّد بالماء.",
+   "bonus": {
+    "question": "الأحساء في السعودية من أكبر واحات النخيل في العالم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تضم واحة الأحساء أكثر من مليونَي نخلة، وهي مدرجة في قائمة اليونسكو للتراث العالمي."
+   }
+  }
+ },
+ {
+  "id": "P0000183",
+  "points": 100,
+  "subject": "Rainbow",
+  "type": "multiple_choice",
+  "question": "Which weather phenomenon is shown in this photo?",
+  "options": [
+   "Halo",
+   "Aurora",
+   "Rainbow",
+   "Sun dog"
+  ],
+  "correct_answer": "Rainbow",
+  "acceptable_answers": [],
+  "explanation": "A rainbow is an arc of colours made when sunlight is refracted and reflected inside raindrops.",
+  "hint": "You see it when the sun shines on falling rain behind you.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In a double rainbow, the colours of the second, fainter bow appear in reverse order.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Light is reflected twice inside the drops for the secondary bow, so its red is on the inside instead of the outside.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 478,
+   "author": "Michal Klajban",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_double_rainbow_in_Akamas_Peninsula,_Cyprus.jpg",
+   "focus": [
+    0.5,
+    0.36
+   ],
+   "file": "P0000183_b853b5b9.jpg"
+  },
+  "source": {
+   "title": "Rainbow",
+   "url": "https://en.wikipedia.org/wiki/Rainbow"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الظاهرة الجوية الظاهرة في هذه الصورة؟",
+   "options": [
+    "الهالة",
+    "الشفق القطبي",
+    "قوس قزح",
+    "الشمس الكاذبة"
+   ],
+   "correct_answer": "قوس قزح",
+   "acceptable_answers": [
+    "قوس المطر"
+   ],
+   "explanation": "قوس قزح قوس من الألوان يتكوّن عندما ينكسر ضوء الشمس وينعكس داخل قطرات المطر.",
+   "hint": "تراه عندما تكون الشمس خلفك والمطر يتساقط أمامك.",
+   "bonus": {
+    "question": "في قوس قزح المزدوج تظهر ألوان القوس الثاني الأخفت بترتيب معكوس.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "ينعكس الضوء مرتين داخل القطرات في القوس الثانوي، فيكون اللون الأحمر في داخله بدلًا من خارجه."
+   }
+  }
+ },
+ {
+  "id": "P0000184",
+  "points": 100,
+  "subject": "Saguaro cactus",
+  "type": "text",
+  "question": "What kind of plant is shown in this photo?",
+  "options": [],
+  "correct_answer": "Cactus",
+  "acceptable_answers": [
+   "Saguaro",
+   "Saguaro cactus",
+   "Cacti"
+  ],
+  "explanation": "This is a saguaro, a giant tree-like cactus whose spiny ribbed stems store water in the desert.",
+  "hint": "It is covered in spines and stores water in its thick stems.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which desert does the saguaro cactus grow wild?",
+   "options": [
+    "Sahara",
+    "Sonoran Desert",
+    "Gobi",
+    "Atacama"
+   ],
+   "correct_answer": "Sonoran Desert",
+   "acceptable_answers": [],
+   "explanation": "The saguaro is native to the Sonoran Desert of Arizona and north-western Mexico.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Saguaro_01.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0000184_3f35e4df.jpg"
+  },
+  "source": {
+   "title": "Saguaro",
+   "url": "https://en.wikipedia.org/wiki/Saguaro"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما نوع النبات الظاهر في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "صبّار",
+   "acceptable_answers": [
+    "الصبار",
+    "صبار",
+    "صبار ساجوارو",
+    "ساجوارو"
+   ],
+   "explanation": "هذا صبّار الساجوارو، وهو صبّار عملاق يشبه الشجرة تخزّن سيقانه المضلّعة الشائكة الماء في الصحراء.",
+   "hint": "تغطيه الأشواك ويخزّن الماء في سيقانه السميكة.",
+   "bonus": {
+    "question": "في أي صحراء ينمو صبّار الساجوارو بريًّا؟",
+    "options": [
+     "الصحراء الكبرى",
+     "صحراء سونورا",
+     "صحراء غوبي",
+     "صحراء أتاكاما"
+    ],
+    "correct_answer": "صحراء سونورا",
+    "acceptable_answers": [],
+    "explanation": "موطن صبّار الساجوارو صحراء سونورا في ولاية أريزونا وشمال غرب المكسيك."
+   }
+  }
+ },
+ {
+  "id": "P0000185",
+  "points": 100,
+  "subject": "Sand dunes",
+  "type": "text",
+  "question": "What type of landscape is shown in this photo?",
+  "options": [],
+  "correct_answer": "Sand dunes",
+  "acceptable_answers": [
+   "Dunes",
+   "Desert",
+   "Sand desert",
+   "Dune desert"
+  ],
+  "explanation": "These are sand dunes, hills of sand piled up and shaped by the wind in a desert.",
+  "hint": "The wind builds and moves these hills grain by grain.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "This photo was taken in the largest sand desert of the Arabian Peninsula. What is it called?",
+   "options": [
+    "An Nafud",
+    "Rub' al Khali",
+    "Ad Dahna",
+    "Al Jafurah"
+   ],
+   "correct_answer": "Rub' al Khali",
+   "acceptable_answers": [],
+   "explanation": "The Rub' al Khali, the Empty Quarter, is the largest continuous sand desert and spans Saudi Arabia, Oman, the UAE and Yemen.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Krzysztof Ziarnek, Kenraiz",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ar-Rub%27_Al-Khali_(Oman)_kz03.jpg",
+   "focus": [
+    0.6,
+    0.42
+   ],
+   "file": "P0000185_f500bd43.jpg"
+  },
+  "source": {
+   "title": "Rub' al Khali",
+   "url": "https://en.wikipedia.org/wiki/Rub%27_al_Khali"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما نوع التضاريس الظاهرة في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "كثبان رملية",
+   "acceptable_answers": [
+    "الكثبان الرملية",
+    "كثبان",
+    "صحراء",
+    "الصحراء",
+    "عروق رملية"
+   ],
+   "explanation": "هذه كثبان رملية، وهي تلال من الرمل تكدّسها الرياح وتشكّلها في الصحراء.",
+   "hint": "تبني الرياح هذه التلال وتحرّكها حبةً حبة.",
+   "bonus": {
+    "question": "التُقطت هذه الصورة في أكبر صحراء رملية في جزيرة العرب. ما اسمها؟",
+    "options": [
+     "النفود الكبير",
+     "الربع الخالي",
+     "الدهناء",
+     "صحراء الجافورة"
+    ],
+    "correct_answer": "الربع الخالي",
+    "acceptable_answers": [],
+    "explanation": "الربع الخالي أكبر صحراء رملية متصلة، ويمتد في السعودية وعُمان والإمارات واليمن."
+   }
+  }
+ },
+ {
+  "id": "P0000186",
+  "points": 100,
+  "subject": "Snowflake",
+  "type": "multiple_choice",
+  "question": "What is shown in this close-up photo?",
+  "options": [
+   "Salt crystal",
+   "Hailstone",
+   "Snowflake",
+   "Frost on glass"
+  ],
+  "correct_answer": "Snowflake",
+  "acceptable_answers": [],
+  "explanation": "This is a single snowflake, an ice crystal that grew while falling through a cold cloud.",
+  "hint": "It melts within seconds on a warm hand.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Snowflakes usually have eight arms.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Snowflakes usually have six arms, because water molecules freeze into a hexagonal (six-sided) pattern.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Alexey Kljatov",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Snowflake_macro_photography_1.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "file": "P0000186_67acaad3.jpg"
+  },
+  "source": {
+   "title": "Snowflake",
+   "url": "https://en.wikipedia.org/wiki/Snowflake"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ماذا يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "بلورة ملح",
+    "حبة بَرَد",
+    "ندفة ثلج",
+    "صقيع على زجاج"
+   ],
+   "correct_answer": "ندفة ثلج",
+   "acceptable_answers": [],
+   "explanation": "هذه ندفة ثلج واحدة، وهي بلورة جليدية نمت أثناء سقوطها عبر سحابة باردة.",
+   "hint": "تذوب خلال ثوانٍ على يد دافئة.",
+   "bonus": {
+    "question": "لندف الثلج عادةً ثمانية أذرع.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لندف الثلج عادةً ستة أذرع، لأن جزيئات الماء تتجمّد في نمط سداسي."
+   }
+  }
+ },
+ {
+  "id": "P0000187",
+  "points": 100,
+  "subject": "Sunflower",
+  "type": "multiple_choice",
+  "question": "Which flower is shown in this photo?",
+  "options": [
+   "Marigold",
+   "Gerbera daisy",
+   "Black-eyed Susan",
+   "Sunflower"
+  ],
+  "correct_answer": "Sunflower",
+  "acceptable_answers": [],
+  "explanation": "The sunflower has a huge flower head with bright yellow petals around a brown disc that becomes the seeds.",
+  "hint": "Its seeds are a popular snack and are pressed for cooking oil.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Young sunflower plants turn their flower buds to follow the sun during the day.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "This sun-tracking (heliotropism) happens in young plants; mature flower heads usually stay facing east.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 928,
+   "author": "John Seb Barber",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Closeup_of_field_sunflower.jpg",
+   "focus": [
+    0.62,
+    0.42
+   ],
+   "file": "P0000187_e9e988e6.jpg"
+  },
+  "source": {
+   "title": "Common sunflower",
+   "url": "https://en.wikipedia.org/wiki/Common_sunflower"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الزهرة الظاهرة في هذه الصورة؟",
+   "options": [
+    "القطيفة",
+    "الجربيرا",
+    "سوزان ذات العيون السوداء",
+    "دوّار الشمس"
+   ],
+   "correct_answer": "دوّار الشمس",
+   "acceptable_answers": [
+    "عباد الشمس",
+    "زهرة الشمس"
+   ],
+   "explanation": "لدوّار الشمس رأس زهري ضخم ذو بتلات صفراء زاهية حول قرص بني تتكوّن فيه البذور.",
+   "hint": "بذوره تسلية شائعة ويُعصر منها زيت الطبخ.",
+   "bonus": {
+    "question": "تدير نباتات دوّار الشمس الصغيرة براعمها لتتبع الشمس خلال النهار.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يحدث تتبّع الشمس هذا في النباتات الصغيرة، أما الرؤوس الناضجة فتبقى غالبًا متجهة نحو الشرق."
+   }
+  }
+ },
+ {
+  "id": "P0000188",
+  "points": 100,
+  "subject": "Tornado",
+  "type": "multiple_choice",
+  "question": "Which weather phenomenon is shown in this photo?",
+  "options": [
+   "Hurricane",
+   "Dust devil",
+   "Tornado",
+   "Sandstorm"
+  ],
+  "correct_answer": "Tornado",
+  "acceptable_answers": [],
+  "explanation": "A tornado is a violently rotating column of air reaching from a thunderstorm cloud down to the ground.",
+  "hint": "It hangs from a thunderstorm cloud as a spinning funnel.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The region nicknamed \"Tornado Alley\" is in which country?",
+   "options": [
+    "Australia",
+    "United States",
+    "India",
+    "Brazil"
+   ],
+   "correct_answer": "United States",
+   "acceptable_answers": [],
+   "explanation": "Tornado Alley is the name for the US Great Plains, where tornadoes are especially frequent.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Justin Hobson. Original uploader was Justin1569 (Justin Hobson) at en.wikipedia",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:F5_tornado_funnel_cloud_Elie_Manitoba_2007.jpg",
+   "focus": [
+    0.5,
+    0.64
+   ],
+   "file": "P0000188_c472c11b.jpg"
+  },
+  "source": {
+   "title": "Tornado",
+   "url": "https://en.wikipedia.org/wiki/Tornado"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الظاهرة الجوية الظاهرة في هذه الصورة؟",
+   "options": [
+    "الإعصار المداري",
+    "الزوبعة الترابية",
+    "الإعصار القمعي (التورنادو)",
+    "العاصفة الرملية"
+   ],
+   "correct_answer": "الإعصار القمعي (التورنادو)",
+   "acceptable_answers": [
+    "تورنادو",
+    "التورنادو",
+    "إعصار قمعي"
+   ],
+   "explanation": "الإعصار القمعي عمود هواء يدور بعنف ويمتد من سحابة رعدية حتى سطح الأرض.",
+   "hint": "يتدلّى من سحابة رعدية على شكل قمع دوّار.",
+   "bonus": {
+    "question": "في أي دولة تقع المنطقة الملقبة بـ\"ممر الأعاصير\" (Tornado Alley)؟",
+    "options": [
+     "أستراليا",
+     "الولايات المتحدة",
+     "الهند",
+     "البرازيل"
+    ],
+    "correct_answer": "الولايات المتحدة",
+    "acceptable_answers": [],
+    "explanation": "ممر الأعاصير اسم يُطلق على السهول الكبرى في الولايات المتحدة حيث تكثر الأعاصير القمعية."
+   }
+  }
+ },
+ {
+  "id": "P0000189",
+  "points": 100,
+  "subject": "Tulip",
+  "type": "multiple_choice",
+  "question": "Which flower is shown in this photo?",
+  "options": [
+   "Poppy",
+   "Tulip",
+   "Crocus",
+   "Peony"
+  ],
+  "correct_answer": "Tulip",
+  "acceptable_answers": [],
+  "explanation": "Tulips grow from bulbs and have a cup-shaped flower of six petals on a single stem.",
+  "hint": "It grows from a bulb and has a cup-shaped bloom.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which country is world-famous for its huge fields of this flower?",
+   "options": [
+    "Belgium",
+    "Denmark",
+    "Netherlands",
+    "Switzerland"
+   ],
+   "correct_answer": "Netherlands",
+   "acceptable_answers": [],
+   "explanation": "The Netherlands is the world's best-known tulip grower, with colourful bulb fields every spring.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Colin Smith",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tulip_Flowers_-_geograph.org.uk_-_1859547.jpg",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "file": "P0000189_fce0415f.jpg"
+  },
+  "source": {
+   "title": "Tulip",
+   "url": "https://en.wikipedia.org/wiki/Tulip"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الزهرة الظاهرة في هذه الصورة؟",
+   "options": [
+    "الخشخاش",
+    "التوليب",
+    "الزعفران",
+    "الفاوانيا"
+   ],
+   "correct_answer": "التوليب",
+   "acceptable_answers": [
+    "توليب",
+    "زهرة التوليب",
+    "التيوليب",
+    "تيوليب"
+   ],
+   "explanation": "ينمو التوليب من بصلة، وله زهرة على شكل كأس من ست بتلات فوق ساق واحدة.",
+   "hint": "ينمو من بصلة وزهرته على شكل كأس.",
+   "bonus": {
+    "question": "أي دولة تشتهر عالميًّا بحقولها الواسعة من هذه الزهرة؟",
+    "options": [
+     "بلجيكا",
+     "الدنمارك",
+     "هولندا",
+     "سويسرا"
+    ],
+    "correct_answer": "هولندا",
+    "acceptable_answers": [],
+    "explanation": "هولندا أشهر بلد في زراعة التوليب، وتزدهر فيها حقول الأبصال الملوّنة كل ربيع."
+   }
+  }
+ },
+ {
+  "id": "P0000190",
+  "points": 100,
+  "subject": "Volcanic eruption",
+  "type": "multiple_choice",
+  "question": "What natural event is shown in this photo?",
+  "options": [
+   "Wildfire",
+   "Geyser",
+   "Volcanic eruption",
+   "Meteor impact"
+  ],
+  "correct_answer": "Volcanic eruption",
+  "acceptable_answers": [],
+  "explanation": "Glowing molten rock is pouring out of an opening in the ground: a volcano is erupting.",
+  "hint": "The red glow is molten rock from deep underground.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Molten rock is called lava while it is still underground.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Underground it is called magma; it is called lava once it reaches the surface.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:001_Volcano_eruption_of_Litli-Hr%C3%BAtur_in_Iceland_in_2023_Photo_by_Giles_Laurent.jpg",
+   "focus": [
+    0.48,
+    0.4
+   ],
+   "file": "P0000190_174c66b3.jpg"
+  },
+  "source": {
+   "title": "Lava",
+   "url": "https://en.wikipedia.org/wiki/Lava"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الحدث الطبيعي الظاهر في هذه الصورة؟",
+   "options": [
+    "حريق غابات",
+    "نافورة حارة",
+    "ثوران بركاني",
+    "ارتطام نيزك"
+   ],
+   "correct_answer": "ثوران بركاني",
+   "acceptable_answers": [],
+   "explanation": "صخور منصهرة متوهجة تتدفق من فتحة في الأرض: إنه بركان يثور.",
+   "hint": "الوهج الأحمر صخور منصهرة قادمة من باطن الأرض.",
+   "bonus": {
+    "question": "تُسمّى الصخور المنصهرة حممًا (لابة) وهي ما تزال في باطن الأرض.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تُسمّى في باطن الأرض صُهارة (ماغما)، وتُسمّى حممًا عندما تصل إلى السطح."
+   }
+  }
+ },
+ {
+  "id": "P0000191",
+  "points": 200,
+  "subject": "Amethyst",
+  "type": "multiple_choice",
+  "question": "Which purple gemstone forms the crystals in this photo?",
+  "options": [
+   "Ruby",
+   "Amethyst",
+   "Sapphire",
+   "Topaz"
+  ],
+  "correct_answer": "Amethyst",
+  "acceptable_answers": [],
+  "explanation": "Amethyst is the purple variety of quartz and often lines the inside of hollow rocks called geodes.",
+  "hint": "It is the traditional birthstone for February.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Amethyst is a purple variety of quartz.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Amethyst is quartz coloured purple by traces of iron and natural radiation.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "AmberLocket",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amethyst_Geode_from_Brazil.jpg",
+   "focus": [
+    0.42,
+    0.45
+   ],
+   "file": "P0000191_7b2310bf.jpg"
+  },
+  "source": {
+   "title": "Amethyst",
+   "url": "https://en.wikipedia.org/wiki/Amethyst"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الحجر الكريم البنفسجي الذي يكوّن البلورات في هذه الصورة؟",
+   "options": [
+    "الياقوت الأحمر",
+    "الجمشت (الأماثيست)",
+    "الياقوت الأزرق",
+    "التوباز"
+   ],
+   "correct_answer": "الجمشت (الأماثيست)",
+   "acceptable_answers": [
+    "الجمشت",
+    "جمشت",
+    "أماثيست",
+    "الأمثيست"
+   ],
+   "explanation": "الجمشت هو النوع البنفسجي من الكوارتز، وكثيرًا ما يبطّن داخل الصخور المجوّفة المسمّاة الجيودات.",
+   "hint": "هو حجر شهر فبراير التقليدي.",
+   "bonus": {
+    "question": "الجمشت نوع بنفسجي من الكوارتز.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الجمشت كوارتز يكتسب لونه البنفسجي من آثار الحديد والإشعاع الطبيعي."
+   }
+  }
+ },
+ {
+  "id": "P0000192",
+  "points": 200,
+  "subject": "Bamboo",
+  "type": "text",
+  "question": "Which plant forms this tall green forest?",
+  "options": [],
+  "correct_answer": "Bamboo",
+  "acceptable_answers": [
+   "Bamboo forest",
+   "Bamboo grove"
+  ],
+  "explanation": "These hollow, jointed green stems are bamboo, a giant grass and one of the fastest-growing plants on Earth.",
+  "hint": "Its hollow, jointed stems are used for scaffolding and furniture in Asia.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which animal eats almost nothing but this plant?",
+   "options": [
+    "Koala",
+    "Giant panda",
+    "Sloth",
+    "Red kangaroo"
+   ],
+   "correct_answer": "Giant panda",
+   "acceptable_answers": [],
+   "explanation": "Bamboo makes up about 99% of the giant panda's diet.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bamboo_Forest,_Arashiyama,_Kyoto,_Japan.jpg",
+   "focus": [
+    0.32,
+    0.5
+   ],
+   "file": "P0000192_7ff5b901.jpg"
+  },
+  "source": {
+   "title": "Bamboo",
+   "url": "https://en.wikipedia.org/wiki/Bamboo"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما النبات الذي يشكّل هذه الغابة الخضراء الطويلة؟",
+   "options": [],
+   "correct_answer": "الخيزران",
+   "acceptable_answers": [
+    "خيزران",
+    "البامبو",
+    "بامبو",
+    "القصب الهندي"
+   ],
+   "explanation": "هذه السيقان الخضراء المجوّفة ذات العُقد هي الخيزران (البامبو)، وهو عشب عملاق من أسرع النباتات نموًّا على الأرض.",
+   "hint": "تُستخدم سيقانه المجوّفة ذات العُقد في السقالات والأثاث في آسيا.",
+   "bonus": {
+    "question": "أي حيوان لا يكاد يأكل شيئًا سوى هذا النبات؟",
+    "options": [
+     "الكوالا",
+     "الباندا العملاقة",
+     "الكسلان",
+     "الكنغر الأحمر"
+    ],
+    "correct_answer": "الباندا العملاقة",
+    "acceptable_answers": [],
+    "explanation": "يشكّل الخيزران نحو 99% من غذاء الباندا العملاقة."
+   }
+  }
+ },
+ {
+  "id": "P0000193",
+  "points": 200,
+  "subject": "Baobab",
+  "type": "multiple_choice",
+  "question": "Which tree is shown in this photo?",
+  "options": [
+   "Acacia",
+   "Baobab",
+   "Banyan",
+   "Dragon tree"
+  ],
+  "correct_answer": "Baobab",
+  "acceptable_answers": [],
+  "explanation": "Baobabs have enormous, bottle-shaped trunks topped by a small crown of branches that look like roots.",
+  "hint": "It is sometimes called the 'upside-down tree'.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the baobab store in its huge trunk to survive the dry season?",
+   "options": [
+    "Salt",
+    "Water",
+    "Oil",
+    "Sand"
+   ],
+   "correct_answer": "Water",
+   "acceptable_answers": [],
+   "explanation": "The baobab's soft, fibrous trunk stores large amounts of water for the long dry season.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Adansonia_grandidieri04.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000193_17c156cc.jpg"
+  },
+  "source": {
+   "title": "Adansonia",
+   "url": "https://en.wikipedia.org/wiki/Adansonia"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الشجرة الظاهرة في هذه الصورة؟",
+   "options": [
+    "السنط (الأكاسيا)",
+    "الباوباب",
+    "التين البنغالي (البانيان)",
+    "شجرة التنين"
+   ],
+   "correct_answer": "الباوباب",
+   "acceptable_answers": [
+    "باوباب",
+    "التبلدي",
+    "شجرة التبلدي"
+   ],
+   "explanation": "للباوباب جذوع ضخمة على شكل زجاجة تعلوها أغصان قليلة تشبه الجذور.",
+   "hint": "تُلقّب أحيانًا بـ\"الشجرة المقلوبة\".",
+   "bonus": {
+    "question": "ماذا يخزّن الباوباب في جذعه الضخم ليصمد في موسم الجفاف؟",
+    "options": [
+     "الملح",
+     "الماء",
+     "الزيت",
+     "الرمل"
+    ],
+    "correct_answer": "الماء",
+    "acceptable_answers": [],
+    "explanation": "يخزّن جذع الباوباب الليفي الطري كميات كبيرة من الماء لموسم الجفاف الطويل."
+   }
+  }
+ },
+ {
+  "id": "P0000194",
+  "points": 200,
+  "subject": "Cherry blossom",
+  "type": "multiple_choice",
+  "question": "Which spring blossom is shown in this photo?",
+  "options": [
+   "Almond blossom",
+   "Cherry blossom",
+   "Magnolia",
+   "Orange blossom"
+  ],
+  "correct_answer": "Cherry blossom",
+  "acceptable_answers": [],
+  "explanation": "Clusters of pale pink, five-petalled flowers on bare branches are the cherry blossoms celebrated every spring in Japan.",
+  "hint": "Crowds in Japan hold picnics under these trees every spring.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the Japanese word for cherry blossom?",
+   "options": [
+    "Bonsai",
+    "Sakura",
+    "Ikebana",
+    "Origami"
+   ],
+   "correct_answer": "Sakura",
+   "acceptable_answers": [],
+   "explanation": "Sakura means cherry blossom; viewing them in spring is called hanami.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Motokoka",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aiga_Cherry_blossom_trees.jpg",
+   "focus": [
+    0.8,
+    0.32
+   ],
+   "file": "P0000194_7dceafa4.jpg"
+  },
+  "source": {
+   "title": "Cherry blossom",
+   "url": "https://en.wikipedia.org/wiki/Cherry_blossom"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما أزهار الربيع الظاهرة في هذه الصورة؟",
+   "options": [
+    "أزهار اللوز",
+    "أزهار الكرز",
+    "الماغنوليا",
+    "زهر البرتقال"
+   ],
+   "correct_answer": "أزهار الكرز",
+   "acceptable_answers": [
+    "الكرز",
+    "زهر الكرز",
+    "ساكورا"
+   ],
+   "explanation": "عناقيد الأزهار الوردية الفاتحة ذات البتلات الخمس على أغصان عارية هي أزهار الكرز التي يُحتفى بها كل ربيع في اليابان.",
+   "hint": "تقيم الحشود في اليابان نزهات تحت هذه الأشجار كل ربيع.",
+   "bonus": {
+    "question": "ما الكلمة اليابانية التي تعني زهر الكرز؟",
+    "options": [
+     "بونساي",
+     "ساكورا",
+     "إيكيبانا",
+     "أوريغامي"
+    ],
+    "correct_answer": "ساكورا",
+    "acceptable_answers": [],
+    "explanation": "ساكورا تعني زهر الكرز، ومشاهدتها في الربيع تُسمّى هانامي."
+   }
+  }
+ },
+ {
+  "id": "P0000195",
+  "points": 200,
+  "subject": "Fjord",
+  "type": "text",
+  "question": "What is a long, narrow inlet of the sea between steep cliffs, like this one, called?",
+  "options": [],
+  "correct_answer": "Fjord",
+  "acceptable_answers": [
+   "Fiord",
+   "A fjord"
+  ],
+  "explanation": "A fjord is a deep, narrow sea inlet with steep sides, carved by a glacier and later flooded by the sea.",
+  "hint": "The word comes from Norwegian.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The Musandam Peninsula, nicknamed the 'Norway of Arabia' for its fjord-like inlets, belongs to which country?",
+   "options": [
+    "United Arab Emirates",
+    "Oman",
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "correct_answer": "Oman",
+   "acceptable_answers": [],
+   "explanation": "Musandam is an exclave of Oman on the Strait of Hormuz, known for its deep khors (inlets) between mountains.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 575,
+   "author": "Ximonic (Simo Räsänen)",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Geirangerfjord_from_%C3%98rnesvingen,_2013_June.jpg",
+   "focus": [
+    0.55,
+    0.36
+   ],
+   "file": "P0000195_3426ded0.jpg"
+  },
+  "source": {
+   "title": "Fjord",
+   "url": "https://en.wikipedia.org/wiki/Fjord"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ماذا يُسمّى الخليج البحري الطويل الضيق بين منحدرات شاهقة مثل هذا؟",
+   "options": [],
+   "correct_answer": "فيورد",
+   "acceptable_answers": [
+    "الفيورد",
+    "فيورد بحري",
+    "مضيق جليدي",
+    "زقاق بحري"
+   ],
+   "explanation": "الفيورد خليج بحري عميق وضيق ذو جوانب شديدة الانحدار، حفره نهر جليدي ثم غمره البحر.",
+   "hint": "الكلمة أصلها نرويجي.",
+   "bonus": {
+    "question": "تُلقّب شبه جزيرة مسندم بـ\"نرويج العرب\" بسبب خلجانها الشبيهة بالفيوردات. إلى أي دولة تتبع؟",
+    "options": [
+     "الإمارات العربية المتحدة",
+     "عُمان",
+     "اليمن",
+     "السعودية"
+    ],
+    "correct_answer": "عُمان",
+    "acceptable_answers": [],
+    "explanation": "مسندم محافظة عُمانية منفصلة عن بقية البلاد على مضيق هرمز، وتشتهر بأخوارها العميقة بين الجبال."
+   }
+  }
+ },
+ {
+  "id": "P0000196",
+  "points": 200,
+  "subject": "Haboob (dust storm)",
+  "type": "multiple_choice",
+  "question": "Which weather event is shown in this photo?",
+  "options": [
+   "Wildfire smoke",
+   "Dust storm",
+   "Fog bank",
+   "Blizzard"
+  ],
+  "correct_answer": "Dust storm",
+  "acceptable_answers": [],
+  "explanation": "A towering wall of dust is rolling across the land: a dust storm, called a haboob when it is pushed by storm winds.",
+  "hint": "It is common in the Gulf and Sudan in summer and turns the sky orange.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The weather word 'haboob' comes from Arabic.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Haboob comes from the Arabic habub, meaning a strong, blowing wind.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Rawen Ab",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Haboob_dust_storm_in_Tozeur,_southern_Tunisia.jpg",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "file": "P0000196_c7482fee.jpg"
+  },
+  "source": {
+   "title": "Haboob",
+   "url": "https://en.wikipedia.org/wiki/Haboob"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الحدث الجوي الظاهر في هذه الصورة؟",
+   "options": [
+    "دخان حرائق الغابات",
+    "عاصفة ترابية",
+    "ضباب كثيف",
+    "عاصفة ثلجية"
+   ],
+   "correct_answer": "عاصفة ترابية",
+   "acceptable_answers": [
+    "عاصفة رملية",
+    "هبوب",
+    "غبار"
+   ],
+   "explanation": "جدار هائل من الغبار يتقدّم عبر الأرض: إنها عاصفة ترابية، وتُسمّى \"هبوبًا\" حين تدفعها رياح العواصف الرعدية.",
+   "hint": "تكثر في الخليج والسودان صيفًا وتحوّل السماء إلى اللون البرتقالي.",
+   "bonus": {
+    "question": "كلمة \"هبوب\" (haboob) المستخدمة في علم الأرصاد الجوية أصلها عربي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أُخذت الكلمة من العربية \"هبوب\" أي الريح الشديدة الهابّة."
+   }
+  }
+ },
+ {
+  "id": "P0000197",
+  "points": 200,
+  "subject": "Iceberg",
+  "type": "text",
+  "question": "What is this huge block of ice floating in the sea called?",
+  "options": [],
+  "correct_answer": "Iceberg",
+  "acceptable_answers": [
+   "Ice berg",
+   "Berg"
+  ],
+  "explanation": "An iceberg is a large piece of freshwater ice that has broken off a glacier or ice shelf and floats in the sea.",
+  "hint": "One of them sank the Titanic in 1912.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Roughly how much of an iceberg is hidden below the water?",
+   "options": [
+    "About 10%",
+    "About 25%",
+    "About 50%",
+    "About 90%"
+   ],
+   "correct_answer": "About 90%",
+   "acceptable_answers": [],
+   "explanation": "Ice is only slightly less dense than seawater, so about 90% of an iceberg floats below the surface.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "W. Bulach",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:.00_1008_Iceberg_in_Antarctica.jpg",
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "file": "P0000197_98e21d7a.jpg"
+  },
+  "source": {
+   "title": "Iceberg",
+   "url": "https://en.wikipedia.org/wiki/Iceberg"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ماذا يُسمّى هذا الجسم الجليدي الضخم الطافي في البحر؟",
+   "options": [],
+   "correct_answer": "جبل جليدي",
+   "acceptable_answers": [
+    "الجبل الجليدي",
+    "جبل جليد",
+    "جبل الجليد"
+   ],
+   "explanation": "الجبل الجليدي قطعة كبيرة من جليد الماء العذب انفصلت عن نهر جليدي أو جرف جليدي وتطفو في البحر.",
+   "hint": "أغرق أحدها سفينة تيتانيك عام 1912.",
+   "bonus": {
+    "question": "ما النسبة التقريبية لما يختفي من الجبل الجليدي تحت الماء؟",
+    "options": [
+     "نحو 10%",
+     "نحو 25%",
+     "نحو 50%",
+     "نحو 90%"
+    ],
+    "correct_answer": "نحو 90%",
+    "acceptable_answers": [],
+    "explanation": "كثافة الجليد أقل قليلًا فقط من كثافة ماء البحر، لذا يطفو نحو 90% من الجبل الجليدي تحت السطح."
+   }
+  }
+ },
+ {
+  "id": "P0000198",
+  "points": 200,
+  "subject": "Mount Kilimanjaro",
+  "type": "multiple_choice",
+  "question": "Which African mountain, its snowy summit rising above the clouds, is shown in this photo?",
+  "options": [
+   "Mount Kenya",
+   "Mount Kilimanjaro",
+   "Mount Elbrus",
+   "Mount Cameroon"
+  ],
+  "correct_answer": "Mount Kilimanjaro",
+  "acceptable_answers": [],
+  "explanation": "Kilimanjaro is the highest mountain in Africa, a dormant volcano with a broad snowy summit rising from the plains.",
+  "hint": "It is the highest mountain in Africa.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Mount Kilimanjaro is in Kenya.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Kilimanjaro is in Tanzania, close to the border with Kenya.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Daniel Msirikale",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kili_Peak-2.jpg",
+   "focus": [
+    0.43,
+    0.34
+   ],
+   "file": "P0000198_8f95f723.jpg"
+  },
+  "source": {
+   "title": "Mount Kilimanjaro",
+   "url": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الجبل الأفريقي الظاهر في هذه الصورة بقمته الثلجية المرتفعة فوق السحب؟",
+   "options": [
+    "جبل كينيا",
+    "جبل كليمنجارو",
+    "جبل إلبروس",
+    "جبل الكاميرون"
+   ],
+   "correct_answer": "جبل كليمنجارو",
+   "acceptable_answers": [
+    "كليمنجارو",
+    "كلمنجارو",
+    "كيليمانجارو"
+   ],
+   "explanation": "كليمنجارو أعلى جبل في أفريقيا، وهو بركان خامد ذو قمة عريضة مكسوة بالثلج ترتفع من السهول.",
+   "hint": "إنه أعلى جبل في أفريقيا.",
+   "bonus": {
+    "question": "يقع جبل كليمنجارو في كينيا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يقع كليمنجارو في تنزانيا قرب الحدود مع كينيا."
+   }
+  }
+ },
+ {
+  "id": "P0000199",
+  "points": 200,
+  "subject": "Sacred lotus",
+  "type": "multiple_choice",
+  "question": "Which water plant is shown in this photo?",
+  "options": [
+   "Water lily",
+   "Lotus",
+   "Water hyacinth",
+   "Magnolia"
+  ],
+  "correct_answer": "Lotus",
+  "acceptable_answers": [],
+  "explanation": "The sacred lotus holds its large pink flowers and round leaves high above the water, unlike the water lily whose leaves float flat.",
+  "hint": "It is a sacred symbol in Hinduism and Buddhism.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Water droplets roll off lotus leaves because the leaves repel water.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Tiny bumps and wax on lotus leaves repel water so drops roll off and carry dirt away: the 'lotus effect'.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "Prenn",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nelumbo_nucifera_01.JPG",
+   "focus": [
+    0.56,
+    0.4
+   ],
+   "file": "P0000199_80bedb2d.jpg"
+  },
+  "source": {
+   "title": "Nelumbo nucifera",
+   "url": "https://en.wikipedia.org/wiki/Nelumbo_nucifera"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما النبات المائي الظاهر في هذه الصورة؟",
+   "options": [
+    "زنبق الماء",
+    "اللوتس",
+    "ياسنت الماء (ورد النيل)",
+    "الماغنوليا"
+   ],
+   "correct_answer": "اللوتس",
+   "acceptable_answers": [
+    "لوتس",
+    "زهرة اللوتس"
+   ],
+   "explanation": "يرفع اللوتس المقدس أزهاره الوردية الكبيرة وأوراقه المستديرة عاليًا فوق الماء، بخلاف زنبق الماء الذي تطفو أوراقه على السطح.",
+   "hint": "إنه رمز مقدس في الهندوسية والبوذية.",
+   "bonus": {
+    "question": "تتدحرج قطرات الماء عن أوراق اللوتس لأن الأوراق تطرد الماء.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "نتوءات دقيقة وطبقة شمعية على أوراق اللوتس تطرد الماء فتتدحرج القطرات حاملة الأوساخ معها، وهذا ما يُسمّى \"تأثير اللوتس\"."
+   }
+  }
+ },
+ {
+  "id": "P0000200",
+  "points": 200,
+  "subject": "Mangrove",
+  "type": "text",
+  "question": "What type of tree grows in salty tidal water like this, standing on tangled stilt roots?",
+  "options": [],
+  "correct_answer": "Mangrove",
+  "acceptable_answers": [
+   "Mangroves",
+   "Mangrove tree",
+   "Grey mangrove"
+  ],
+  "explanation": "Mangroves are trees that grow in salty tidal water along tropical coasts, standing on tangled roots.",
+  "hint": "Abu Dhabi has a national park of these trees along its coast.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Mangrove trees can only grow in fresh water.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Mangroves are salt-tolerant and grow in the salty or brackish water of coasts and estuaries.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Dan Lundberg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mangrove_roots_at_low_tide.jpg",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "file": "P0000200_79b91879.jpg"
+  },
+  "source": {
+   "title": "Mangrove",
+   "url": "https://en.wikipedia.org/wiki/Mangrove"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما نوع الأشجار التي تنمو في مياه المد المالحة كهذه، قائمةً على جذور دعامية متشابكة؟",
+   "options": [],
+   "correct_answer": "القرم",
+   "acceptable_answers": [
+    "قرم",
+    "المانغروف",
+    "مانغروف",
+    "أشجار القرم",
+    "الشورى",
+    "المنغروف"
+   ],
+   "explanation": "أشجار القرم (المانغروف) تنمو في مياه المد المالحة على السواحل الدافئة، وتقف على جذور متشابكة.",
+   "hint": "في أبوظبي حديقة وطنية لهذه الأشجار على ساحلها.",
+   "bonus": {
+    "question": "لا تنمو أشجار القرم إلا في المياه العذبة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أشجار القرم تتحمّل الملوحة وتنمو في المياه المالحة أو قليلة الملوحة في السواحل ومصبّات الأنهار."
+   }
+  }
+ },
+ {
+  "id": "P0000201",
+  "points": 200,
+  "subject": "Matterhorn",
+  "type": "text",
+  "question": "Name this pyramid-shaped peak in the Alps, reflected in a mountain lake.",
+  "options": [],
+  "correct_answer": "Matterhorn",
+  "acceptable_answers": [
+   "The Matterhorn",
+   "Monte Cervino",
+   "Cervin"
+  ],
+  "explanation": "The Matterhorn, above Zermatt in Switzerland, is famous for its sharp, almost pyramid-shaped summit.",
+  "hint": "It rises above the Swiss resort of Zermatt.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The Matterhorn stands on the border between Switzerland and which country?",
+   "options": [
+    "Austria",
+    "Italy",
+    "France",
+    "Germany"
+   ],
+   "correct_answer": "Italy",
+   "acceptable_answers": [],
+   "explanation": "The Matterhorn lies on the Swiss-Italian border, between Zermatt and Breuil-Cervinia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 676,
+   "height": 1024,
+   "author": "Dirk Beyer",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Matterhorn_Riffelsee_2005-06-11.jpg",
+   "focus": [
+    0.5,
+    0.36
+   ],
+   "file": "P0000201_71b42672.jpg"
+  },
+  "source": {
+   "title": "Matterhorn",
+   "url": "https://en.wikipedia.org/wiki/Matterhorn"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما اسم هذه القمة الهرمية الشكل في جبال الألب المنعكسة في بحيرة جبلية؟",
+   "options": [],
+   "correct_answer": "ماترهورن",
+   "acceptable_answers": [
+    "جبل ماترهورن",
+    "الماترهورن",
+    "ماتيرهورن"
+   ],
+   "explanation": "جبل ماترهورن فوق بلدة زيرمات في سويسرا، ويشتهر بقمته الحادة الشبيهة بالهرم.",
+   "hint": "يرتفع فوق منتجع زيرمات السويسري.",
+   "bonus": {
+    "question": "يقع جبل ماترهورن على الحدود بين سويسرا وأي دولة؟",
+    "options": [
+     "النمسا",
+     "إيطاليا",
+     "فرنسا",
+     "ألمانيا"
+    ],
+    "correct_answer": "إيطاليا",
+    "acceptable_answers": [],
+    "explanation": "يقع ماترهورن على الحدود السويسرية الإيطالية بين زيرمات وبرويل-تشيرفينيا."
+   }
+  }
+ },
+ {
+  "id": "P0000202",
+  "points": 200,
+  "subject": "Mount Everest",
+  "type": "multiple_choice",
+  "question": "Which famous Himalayan mountain is shown in this photo?",
+  "options": [
+   "K2",
+   "Kangchenjunga",
+   "Mount Everest",
+   "Annapurna"
+  ],
+  "correct_answer": "Mount Everest",
+  "acceptable_answers": [],
+  "explanation": "Mount Everest, in the Himalayas on the Nepal-China border, is the highest mountain on Earth above sea level.",
+  "hint": "It is the highest mountain in the world.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who were the first climbers confirmed to reach the summit of Everest, in 1953?",
+   "options": [
+    "Edmund Hillary and Tenzing Norgay",
+    "George Mallory and Andrew Irvine",
+    "Reinhold Messner and Peter Habeler",
+    "Junko Tabei and Ang Tsering"
+   ],
+   "correct_answer": "Edmund Hillary and Tenzing Norgay",
+   "acceptable_answers": [],
+   "explanation": "New Zealander Edmund Hillary and Sherpa Tenzing Norgay reached the summit on 29 May 1953.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 557,
+   "author": "Mount_Everest_as_seen_from_Drukair2.jpg : shrimpo1967 derivative work: Papa Lima Whiskey 2 ( talk )",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg",
+   "focus": [
+    0.47,
+    0.36
+   ],
+   "file": "P0000202_5abb18ec.jpg"
+  },
+  "source": {
+   "title": "Mount Everest",
+   "url": "https://en.wikipedia.org/wiki/Mount_Everest"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما جبل الهيمالايا الشهير الظاهر في هذه الصورة؟",
+   "options": [
+    "كي 2",
+    "كانشنجونغا",
+    "جبل إيفرست",
+    "أنابورنا"
+   ],
+   "correct_answer": "جبل إيفرست",
+   "acceptable_answers": [
+    "إيفرست",
+    "ايفرست"
+   ],
+   "explanation": "جبل إيفرست في جبال الهيمالايا على الحدود بين نيبال والصين، وهو أعلى جبل على الأرض فوق مستوى سطح البحر.",
+   "hint": "إنه أعلى جبل في العالم.",
+   "bonus": {
+    "question": "من أول متسلقَين ثبت وصولهما إلى قمة إيفرست عام 1953؟",
+    "options": [
+     "إدموند هيلاري وتينزينغ نورغاي",
+     "جورج مالوري وأندرو إيرفين",
+     "راينهولد ميسنر وبيتر هابيلر",
+     "جونكو تابي وأنغ تسيرينغ"
+    ],
+    "correct_answer": "إدموند هيلاري وتينزينغ نورغاي",
+    "acceptable_answers": [],
+    "explanation": "وصل النيوزيلندي إدموند هيلاري والشيربا تينزينغ نورغاي إلى القمة في 29 مايو 1953."
+   }
+  }
+ },
+ {
+  "id": "P0000203",
+  "points": 200,
+  "subject": "Quartz",
+  "type": "multiple_choice",
+  "question": "Which common mineral forms these clear, six-sided crystals?",
+  "options": [
+   "Diamond",
+   "Halite (rock salt)",
+   "Quartz",
+   "Topaz"
+  ],
+  "correct_answer": "Quartz",
+  "acceptable_answers": [],
+  "explanation": "Quartz forms clear, six-sided pointed crystals and is one of the most common minerals in Earth's crust.",
+  "hint": "It is the main mineral in most sand and is used in watches.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Quartz is made mainly of iron and sulfur.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Quartz is made of silicon and oxygen (silica, SiO2); iron and sulfur make pyrite.",
+   "points": 100
+  },
+  "photo": {
+   "width": 832,
+   "height": 882,
+   "author": "Stephanie Clifford from Arlington, VA, USA",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Quartz_Crystal_Cluster_(2932215981).jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "file": "P0000203_97cad341.jpg"
+  },
+  "source": {
+   "title": "Quartz",
+   "url": "https://en.wikipedia.org/wiki/Quartz"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما المعدن الشائع الذي يكوّن هذه البلورات الشفافة السداسية الأوجه؟",
+   "options": [
+    "الألماس",
+    "الهاليت (الملح الصخري)",
+    "الكوارتز",
+    "التوباز"
+   ],
+   "correct_answer": "الكوارتز",
+   "acceptable_answers": [
+    "كوارتز",
+    "المرو"
+   ],
+   "explanation": "يكوّن الكوارتز بلورات شفافة مدبّبة سداسية الأوجه، وهو من أكثر المعادن شيوعًا في القشرة الأرضية.",
+   "hint": "هو المعدن الرئيسي في معظم الرمال ويُستخدم في الساعات.",
+   "bonus": {
+    "question": "يتكوّن الكوارتز أساسًا من الحديد والكبريت.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يتكوّن الكوارتز من السيليكون والأكسجين (السيليكا)، أما الحديد والكبريت فيكوّنان البيريت."
+   }
+  }
+ },
+ {
+  "id": "P0000204",
+  "points": 200,
+  "subject": "Venus flytrap",
+  "type": "text",
+  "question": "Name this meat-eating plant whose leaves snap shut on insects.",
+  "options": [],
+  "correct_answer": "Venus flytrap",
+  "acceptable_answers": [
+   "Flytrap",
+   "Venus fly trap",
+   "Dionaea"
+  ],
+  "explanation": "The Venus flytrap catches insects with hinged leaf traps that snap shut when trigger hairs inside are touched.",
+  "hint": "Its name includes the name of a planet.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In the wild, the Venus flytrap grows only in which country?",
+   "options": [
+    "Brazil",
+    "Indonesia",
+    "United States",
+    "Australia"
+   ],
+   "correct_answer": "United States",
+   "acceptable_answers": [],
+   "explanation": "It is native only to bogs in North and South Carolina in the United States.",
+   "points": 100
+  },
+  "photo": {
+   "width": 936,
+   "height": 1024,
+   "author": "Noah Elhardt",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Venus_Flytrap_showing_trigger_hairs.jpg",
+   "focus": [
+    0.6,
+    0.42
+   ],
+   "file": "P0000204_340ce103.jpg"
+  },
+  "source": {
+   "title": "Venus flytrap",
+   "url": "https://en.wikipedia.org/wiki/Venus_flytrap"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما اسم هذا النبات آكل اللحوم الذي تنطبق أوراقه على الحشرات؟",
+   "options": [],
+   "correct_answer": "خناق الذباب",
+   "acceptable_answers": [
+    "مصيدة فينوس",
+    "صائدة الذباب",
+    "مصيدة الذباب",
+    "فينوس"
+   ],
+   "explanation": "يصطاد خناق الذباب (مصيدة فينوس) الحشرات بأوراق مفصلية تنطبق عندما تُلمس شعيرات الاستشعار داخلها.",
+   "hint": "اسمه بالإنجليزية يتضمن اسم كوكب.",
+   "bonus": {
+    "question": "في أي دولة فقط ينمو خناق الذباب في البرية؟",
+    "options": [
+     "البرازيل",
+     "إندونيسيا",
+     "الولايات المتحدة",
+     "أستراليا"
+    ],
+    "correct_answer": "الولايات المتحدة",
+    "acceptable_answers": [],
+    "explanation": "موطنه الوحيد مستنقعات ولايتَي كارولاينا الشمالية والجنوبية في الولايات المتحدة."
+   }
+  }
+ },
+ {
+  "id": "P0000205",
+  "points": 200,
+  "subject": "Wadi",
+  "type": "text",
+  "question": "What Arabic word names a dry river valley like this, which fills with water only after heavy rain?",
+  "options": [],
+  "correct_answer": "Wadi",
+  "acceptable_answers": [
+   "Wady",
+   "Oued"
+  ],
+  "explanation": "A wadi is a dry riverbed or valley in the desert that carries water only after heavy rain.",
+  "hint": "Many valleys in Oman and Saudi Arabia have this word in their names.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the sudden rush of rainwater that can race down a wadi called?",
+   "options": [
+    "Tsunami",
+    "Flash flood",
+    "High tide",
+    "Monsoon"
+   ],
+   "correct_answer": "Flash flood",
+   "acceptable_answers": [],
+   "explanation": "Rain on bare desert ground runs off quickly and can turn a dry wadi into a dangerous flash flood within minutes.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 681,
+   "author": "albinfo",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wadi_Bani_Awf_3.jpg",
+   "focus": [
+    0.4,
+    0.62
+   ],
+   "file": "P0000205_5ea4ce3e.jpg"
+  },
+  "source": {
+   "title": "Wadi",
+   "url": "https://en.wikipedia.org/wiki/Wadi"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الكلمة العربية التي تسمّي واديًا جافًّا كهذا لا يجري فيه الماء إلا بعد الأمطار الغزيرة؟",
+   "options": [],
+   "correct_answer": "وادٍ",
+   "acceptable_answers": [
+    "وادي",
+    "الوادي",
+    "واد"
+   ],
+   "explanation": "الوادي مجرى نهري جاف في الصحراء لا يحمل الماء إلا بعد الأمطار الغزيرة.",
+   "hint": "تحمل أودية كثيرة في عُمان والسعودية هذه الكلمة في أسمائها.",
+   "bonus": {
+    "question": "ماذا يُسمّى اندفاع مياه الأمطار المفاجئ الذي قد يجري في الوادي؟",
+    "options": [
+     "تسونامي",
+     "سيل جارف",
+     "مدّ عالٍ",
+     "رياح موسمية"
+    ],
+    "correct_answer": "سيل جارف",
+    "acceptable_answers": [],
+    "explanation": "تجري مياه المطر بسرعة على أرض الصحراء الجرداء، فقد تحوّل الوادي الجاف إلى سيل خطير في دقائق."
+   }
+  }
+ },
+ {
+  "id": "P0000206",
+  "points": 300,
+  "subject": "Columnar basalt",
+  "type": "text",
+  "question": "Which dark volcanic rock forms these natural six-sided columns?",
+  "options": [],
+  "correct_answer": "Basalt",
+  "acceptable_answers": [
+   "Columnar basalt",
+   "Basalt columns",
+   "Lava rock"
+  ],
+  "explanation": "These are basalt columns: thick lava cooled and shrank, cracking into neat, mostly six-sided pillars.",
+  "hint": "It is the most common rock of the ocean floor and of Iceland.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Columns like these were cut by ancient stonemasons.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "They form naturally when a thick lava flow cools slowly and cracks into columns.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sinfon%C3%ADa_de_las_Piedras,_valle_de_Garni,_Armenia,_2016-10-02,_DD_33.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0000206_8ea9676f.jpg"
+  },
+  "source": {
+   "title": "Columnar jointing",
+   "url": "https://en.wikipedia.org/wiki/Columnar_jointing"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الصخر البركاني الداكن الذي يكوّن هذه الأعمدة الطبيعية السداسية الأوجه؟",
+   "options": [],
+   "correct_answer": "البازلت",
+   "acceptable_answers": [
+    "بازلت",
+    "أعمدة البازلت",
+    "البازلت العمودي"
+   ],
+   "explanation": "هذه أعمدة بازلتية: بردت الحمم السميكة وانكمشت فتشقّقت إلى أعمدة منتظمة سداسية الأوجه في الغالب.",
+   "hint": "هو أكثر الصخور شيوعًا في قاع المحيطات وفي آيسلندا.",
+   "bonus": {
+    "question": "نحت البنّاؤون القدماء أعمدة كهذه.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تتكوّن طبيعيًّا عندما يبرد تدفق حممي سميك ببطء ويتشقّق إلى أعمدة."
+   }
+  }
+ },
+ {
+  "id": "P0000207",
+  "points": 300,
+  "subject": "Desert rose",
+  "type": "multiple_choice",
+  "question": "What is this flower-shaped crystal cluster, found buried in desert sand, called?",
+  "options": [
+   "Geode",
+   "Desert rose",
+   "Fulgurite",
+   "Petrified wood"
+  ],
+  "correct_answer": "Desert rose",
+  "acceptable_answers": [],
+  "explanation": "A desert rose is a cluster of flat gypsum or baryte crystals, mixed with sand, that looks like the petals of a flower.",
+  "hint": "It is sold as a souvenir in Saudi Arabia, Qatar and the Sahara and named after a flower.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which mineral most often forms desert roses?",
+   "options": [
+    "Quartz",
+    "Gypsum",
+    "Pyrite",
+    "Mica"
+   ],
+   "correct_answer": "Gypsum",
+   "acceptable_answers": [],
+   "explanation": "Desert roses usually form from gypsum (sometimes baryte) crystallising as salty water evaporates in the sand.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 718,
+   "author": "Didier Descouens",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Roses_des_Sables_Tunisie.jpg",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "file": "P0000207_acdefdd4.jpg"
+  },
+  "source": {
+   "title": "Desert rose (crystal)",
+   "url": "https://en.wikipedia.org/wiki/Desert_rose_(crystal)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ماذا يُسمّى هذا العنقود البلوري الشبيه بالزهرة الذي يوجد مدفونًا في رمال الصحراء؟",
+   "options": [
+    "الجيود",
+    "وردة الصحراء",
+    "الفولغوريت",
+    "الخشب المتحجّر"
+   ],
+   "correct_answer": "وردة الصحراء",
+   "acceptable_answers": [
+    "وردة الرمال",
+    "زهرة الصحراء"
+   ],
+   "explanation": "وردة الصحراء عنقود من بلورات الجبس أو الباريت المسطحة الممزوجة بالرمل يشبه بتلات الزهرة.",
+   "hint": "تُباع تذكارًا في السعودية وقطر والصحراء الكبرى، وتحمل اسم زهرة.",
+   "bonus": {
+    "question": "أي معدن يكوّن وردة الصحراء في أغلب الأحيان؟",
+    "options": [
+     "الكوارتز",
+     "الجبس",
+     "البيريت",
+     "الميكا"
+    ],
+    "correct_answer": "الجبس",
+    "acceptable_answers": [],
+    "explanation": "تتكوّن وردة الصحراء غالبًا من الجبس (وأحيانًا الباريت) الذي يتبلور عند تبخّر الماء المالح في الرمل."
+   }
+  }
+ },
+ {
+  "id": "P0000208",
+  "points": 300,
+  "subject": "Frankincense tree",
+  "type": "multiple_choice",
+  "question": "This small, gnarled tree yields a fragrant resin that made southern Arabia rich in ancient times. Which tree is it?",
+  "options": [
+   "Myrrh tree",
+   "Frankincense tree",
+   "Ghaf tree",
+   "Sidr tree"
+  ],
+  "correct_answer": "Frankincense tree",
+  "acceptable_answers": [],
+  "explanation": "Boswellia sacra, the frankincense tree, yields an aromatic resin (luban) that has been traded from Oman and Yemen for thousands of years.",
+  "hint": "Its dried resin is burned as incense, called luban.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which region of Oman does this tree famously grow?",
+   "options": [
+    "Musandam",
+    "Al Batinah",
+    "Dhofar",
+    "Ad Dakhiliyah"
+   ],
+   "correct_answer": "Dhofar",
+   "acceptable_answers": [],
+   "explanation": "Frankincense trees grow in Dhofar, where the 'Land of Frankincense' sites are a UNESCO World Heritage Site.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 758,
+   "author": "Krzysztof Ziarnek, Kenraiz",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Boswellia_sacra_kz03.jpg",
+   "focus": [
+    0.66,
+    0.42
+   ],
+   "file": "P0000208_6bfd15d8.jpg"
+  },
+  "source": {
+   "title": "Boswellia sacra",
+   "url": "https://en.wikipedia.org/wiki/Boswellia_sacra"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "تعطي هذه الشجرة الصغيرة المعقّدة الأغصان راتنجًا عطريًّا جلب الثراء لجنوب جزيرة العرب في العصور القديمة. ما هذه الشجرة؟",
+   "options": [
+    "شجرة المرّ",
+    "شجرة اللبان",
+    "شجرة الغاف",
+    "شجرة السدر"
+   ],
+   "correct_answer": "شجرة اللبان",
+   "acceptable_answers": [
+    "اللبان",
+    "شجرة اللبان العُماني",
+    "شجرة البخور"
+   ],
+   "explanation": "شجرة اللبان (بوسويليا ساكرا) تعطي راتنجًا عطريًّا يُتاجر به من عُمان واليمن منذ آلاف السنين.",
+   "hint": "يُحرق راتنجها المجفّف بخورًا ويُسمّى اللبان.",
+   "bonus": {
+    "question": "في أي محافظة عُمانية تشتهر هذه الشجرة بالنمو؟",
+    "options": [
+     "مسندم",
+     "الباطنة",
+     "ظفار",
+     "الداخلية"
+    ],
+    "correct_answer": "ظفار",
+    "acceptable_answers": [],
+    "explanation": "تنمو أشجار اللبان في ظفار، حيث تُدرج مواقع \"أرض اللبان\" في قائمة اليونسكو للتراث العالمي."
+   }
+  }
+ },
+ {
+  "id": "P0000209",
+  "points": 300,
+  "subject": "Giant sequoia",
+  "type": "multiple_choice",
+  "question": "Which giant tree, with thick reddish bark, is shown in this photo?",
+  "options": [
+   "Cedar of Lebanon",
+   "Giant sequoia",
+   "Baobab",
+   "Eucalyptus"
+  ],
+  "correct_answer": "Giant sequoia",
+  "acceptable_answers": [],
+  "explanation": "Giant sequoias have massive trunks with thick, spongy reddish-brown bark and are among the largest trees on Earth.",
+  "hint": "The biggest one is named after a US Civil War general, Sherman.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which US state do giant sequoias grow naturally?",
+   "options": [
+    "Florida",
+    "Alaska",
+    "California",
+    "Texas"
+   ],
+   "correct_answer": "California",
+   "acceptable_answers": [],
+   "explanation": "Giant sequoias grow naturally only on the western slopes of the Sierra Nevada in California.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "donifirebg",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Giant_Sequoia_trunk_near_the_Giant_Forest_Visitor%27s_Center,_California.jpg",
+   "focus": [
+    0.28,
+    0.4
+   ],
+   "file": "P0000209_2bf2a184.jpg"
+  },
+  "source": {
+   "title": "Sequoiadendron giganteum",
+   "url": "https://en.wikipedia.org/wiki/Sequoiadendron_giganteum"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الشجرة العملاقة ذات اللحاء السميك المائل إلى الحمرة الظاهرة في هذه الصورة؟",
+   "options": [
+    "أرز لبنان",
+    "السيكويا العملاقة",
+    "الباوباب",
+    "الكينا"
+   ],
+   "correct_answer": "السيكويا العملاقة",
+   "acceptable_answers": [
+    "سيكويا",
+    "السيكويا",
+    "السكويا"
+   ],
+   "explanation": "للسيكويا العملاقة جذوع هائلة ذات لحاء سميك إسفنجي بني محمر، وهي من أضخم الأشجار على الأرض.",
+   "hint": "أكبرها يحمل اسم جنرال من الحرب الأهلية الأمريكية هو شيرمان.",
+   "bonus": {
+    "question": "في أي ولاية أمريكية تنمو السيكويا العملاقة طبيعيًّا؟",
+    "options": [
+     "فلوريدا",
+     "ألاسكا",
+     "كاليفورنيا",
+     "تكساس"
+    ],
+    "correct_answer": "كاليفورنيا",
+    "acceptable_answers": [],
+    "explanation": "تنمو السيكويا العملاقة طبيعيًّا فقط على المنحدرات الغربية لجبال سييرا نيفادا في كاليفورنيا."
+   }
+  }
+ },
+ {
+  "id": "P0000210",
+  "points": 300,
+  "subject": "Jebel Jais",
+  "type": "true_false",
+  "question": "This mountain is Jebel Jais, in the emirate of Ras Al Khaimah.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Jebel Jais is the rugged mountain of Ras Al Khaimah in the Hajar range; the UAE's highest point lies on its slopes.",
+  "hint": "Snow has occasionally fallen on this UAE mountain in winter.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Jebel Jais belongs to which mountain range?",
+   "options": [
+    "Atlas Mountains",
+    "Hajar Mountains",
+    "Zagros Mountains",
+    "Sarawat Mountains"
+   ],
+   "correct_answer": "Hajar Mountains",
+   "acceptable_answers": [],
+   "explanation": "Jebel Jais is part of the Hajar Mountains, which run through northern Oman and the eastern UAE.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Tashmetova808",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mountain_view_with_trees,_Jebel_Jais,_Ras_al_Khaimah,_UAE.jpg",
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "file": "P0000210_254b0c95.jpg"
+  },
+  "source": {
+   "title": "Jebel Jais",
+   "url": "https://en.wikipedia.org/wiki/Jebel_Jais"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "هذا الجبل هو جبل جيس في إمارة رأس الخيمة.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "جبل جيس هو الجبل الوعر في رأس الخيمة ضمن سلسلة جبال الحجر، وتقع على منحدراته أعلى نقطة في الإمارات.",
+   "hint": "تساقط الثلج أحيانًا على هذا الجبل الإماراتي في الشتاء.",
+   "bonus": {
+    "question": "إلى أي سلسلة جبلية ينتمي جبل جيس؟",
+    "options": [
+     "جبال الأطلس",
+     "جبال الحجر",
+     "جبال زاغروس",
+     "جبال السروات"
+    ],
+    "correct_answer": "جبال الحجر",
+    "acceptable_answers": [],
+    "explanation": "جبل جيس جزء من جبال الحجر التي تمتد عبر شمال عُمان وشرق الإمارات."
+   }
+  }
+ },
+ {
+  "id": "P0000211",
+  "points": 300,
+  "subject": "Rafflesia",
+  "type": "multiple_choice",
+  "question": "Which giant rainforest flower is shown in this photo?",
+  "options": [
+   "Titan arum",
+   "Rafflesia",
+   "Hibiscus",
+   "Red ginger"
+  ],
+  "correct_answer": "Rafflesia",
+  "acceptable_answers": [],
+  "explanation": "Rafflesia is a huge, fleshy red flower with white spots, a parasite with no leaves, found in the rainforests of Southeast Asia.",
+  "hint": "It is named after the founder of modern Singapore.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the Rafflesia flower smell like?",
+   "options": [
+    "Roses",
+    "Rotting meat",
+    "Honey",
+    "Lemon"
+   ],
+   "correct_answer": "Rotting meat",
+   "acceptable_answers": [],
+   "explanation": "Its smell of rotting flesh attracts the carrion flies that pollinate it, hence the name 'corpse flower'.",
+   "points": 100
+  },
+  "photo": {
+   "width": 996,
+   "height": 1024,
+   "author": "LukeTriton",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rafflesia_arnoldii,_Sumatra.jpg",
+   "focus": [
+    0.6,
+    0.42
+   ],
+   "file": "P0000211_9bced472.jpg"
+  },
+  "source": {
+   "title": "Rafflesia",
+   "url": "https://en.wikipedia.org/wiki/Rafflesia"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما زهرة الغابات المطيرة العملاقة الظاهرة في هذه الصورة؟",
+   "options": [
+    "زهرة الجثة العملاقة (تيتان أروم)",
+    "الرافليزيا",
+    "الكركديه",
+    "الزنجبيل الأحمر"
+   ],
+   "correct_answer": "الرافليزيا",
+   "acceptable_answers": [
+    "رافليزيا",
+    "رفليسيا"
+   ],
+   "explanation": "الرافليزيا زهرة ضخمة لحمية حمراء مرقطة بالأبيض، وهي نبات طفيلي بلا أوراق يعيش في غابات جنوب شرق آسيا المطيرة.",
+   "hint": "سُمّيت باسم مؤسس سنغافورة الحديثة.",
+   "bonus": {
+    "question": "بماذا تشبه رائحة زهرة الرافليزيا؟",
+    "options": [
+     "الورد",
+     "اللحم المتعفّن",
+     "العسل",
+     "الليمون"
+    ],
+    "correct_answer": "اللحم المتعفّن",
+    "acceptable_answers": [],
+    "explanation": "تجذب رائحتها الشبيهة باللحم المتعفّن الذباب الذي يلقّحها، ولذلك تُلقّب بـ\"زهرة الجثة\"."
+   }
+  }
+ },
+ {
+  "id": "P0000212",
+  "points": 300,
+  "subject": "Saffron crocus",
+  "type": "text",
+  "question": "Which costly spice is made from the red threads of this purple flower?",
+  "options": [],
+  "correct_answer": "Saffron",
+  "acceptable_answers": [
+   "Saffron crocus"
+  ],
+  "explanation": "Saffron is the dried red stigmas of the saffron crocus, picked by hand, which is why it is so expensive.",
+  "hint": "It colours rice yellow and flavours Arabic coffee and sweets.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which part of the flower is saffron?",
+   "options": [
+    "Petals",
+    "Stigmas",
+    "Roots",
+    "Seeds"
+   ],
+   "correct_answer": "Stigmas",
+   "acceptable_answers": [],
+   "explanation": "Each flower has three red stigmas, which are picked and dried to make saffron.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Steffen Bauer ( www.saatpilot.de )",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Crocus_sativus_(saffron_crocus),_group_of_open_purple_flowers_showing_the_long_red_stigmas_(SaatPilot).jpg",
+   "focus": [
+    0.72,
+    0.5
+   ],
+   "file": "P0000212_419295f1.jpg"
+  },
+  "source": {
+   "title": "Saffron",
+   "url": "https://en.wikipedia.org/wiki/Saffron"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما التابل الغالي الذي يُصنع من الخيوط الحمراء لهذه الزهرة البنفسجية؟",
+   "options": [],
+   "correct_answer": "الزعفران",
+   "acceptable_answers": [
+    "زعفران"
+   ],
+   "explanation": "الزعفران هو المياسم الحمراء المجففة لزهرة الزعفران، وتُقطف يدويًّا ولذلك هو باهظ الثمن.",
+   "hint": "يُلوّن الأرز بالأصفر ويُنكّه القهوة العربية والحلويات.",
+   "bonus": {
+    "question": "أي جزء من الزهرة هو الزعفران؟",
+    "options": [
+     "البتلات",
+     "المياسم",
+     "الجذور",
+     "البذور"
+    ],
+    "correct_answer": "المياسم",
+    "acceptable_answers": [],
+    "explanation": "في كل زهرة ثلاثة مياسم حمراء تُقطف وتُجفّف لصنع الزعفران."
+   }
+  }
+ },
+ {
+  "id": "P0000213",
+  "points": 300,
+  "subject": "Stalactites",
+  "type": "text",
+  "question": "What are the icicle-shaped rock formations hanging from this cave ceiling called?",
+  "options": [],
+  "correct_answer": "Stalactites",
+  "acceptable_answers": [
+   "Stalactite",
+   "Dripstones",
+   "Stalactites and stalagmites"
+  ],
+  "explanation": "Stalactites hang from cave ceilings; they grow drop by drop as dripping water leaves behind calcite.",
+  "hint": "Their name contains a 'c' for ceiling.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What are the matching formations that grow upward from the cave floor called?",
+   "options": [
+    "Geodes",
+    "Stalagmites",
+    "Fossils",
+    "Fulgurites"
+   ],
+   "correct_answer": "Stalagmites",
+   "acceptable_answers": [],
+   "explanation": "Stalagmites build up from the floor where the drips land; when one meets a stalactite they form a column.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tham_Lot_(cave),_Stalactites,_Ceiling,_Thailand.jpg",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "file": "P0000213_e232224d.jpg"
+  },
+  "source": {
+   "title": "Stalactite",
+   "url": "https://en.wikipedia.org/wiki/Stalactite"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ماذا تُسمّى التكوينات الصخرية الشبيهة بالمخاريط المتدلية من سقف هذا الكهف؟",
+   "options": [],
+   "correct_answer": "الهوابط",
+   "acceptable_answers": [
+    "هوابط",
+    "الصواعد والهوابط",
+    "الهوابط والصواعد",
+    "ستالاكتيت"
+   ],
+   "explanation": "الهوابط تتدلّى من أسقف الكهوف، وتنمو قطرةً قطرة حين يترك الماء المتساقط وراءه الكالسيت.",
+   "hint": "عكسها ينمو من أرض الكهف إلى الأعلى.",
+   "bonus": {
+    "question": "ماذا تُسمّى التكوينات المقابلة التي تنمو إلى الأعلى من أرض الكهف؟",
+    "options": [
+     "الجيودات",
+     "الصواعد",
+     "الأحافير",
+     "الفولغوريت"
+    ],
+    "correct_answer": "الصواعد",
+    "acceptable_answers": [],
+    "explanation": "تتراكم الصواعد من الأرض حيث تسقط القطرات، وإذا التقت بهابطة كوّنتا عمودًا."
+   }
+  }
+ },
+ {
+  "id": "P0000214",
+  "points": 300,
+  "subject": "Halo (sun halo)",
+  "type": "text",
+  "question": "What is this ring of light around the sun called?",
+  "options": [],
+  "correct_answer": "Halo",
+  "acceptable_answers": [
+   "Sun halo",
+   "Solar halo",
+   "22 degree halo",
+   "22° halo"
+  ],
+  "explanation": "This is a halo, a ring of light around the sun made by sunlight bending through ice crystals in high, thin clouds.",
+  "hint": "Saints in paintings often have one around their heads.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What in the sky forms a halo around the sun?",
+   "options": [
+    "Raindrops",
+    "Ice crystals",
+    "Desert dust",
+    "Smoke"
+   ],
+   "correct_answer": "Ice crystals",
+   "acceptable_answers": [],
+   "explanation": "Halos form when sunlight is refracted by tiny hexagonal ice crystals in high cirrus or cirrostratus clouds.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Brocken Inaglory",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sun_halo_22.jpg",
+   "focus": [
+    0.42,
+    0.45
+   ],
+   "file": "P0000214_91829290.jpg"
+  },
+  "source": {
+   "title": "22° halo",
+   "url": "https://en.wikipedia.org/wiki/22%C2%B0_halo"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ماذا تُسمّى هذه الحلقة من الضوء حول الشمس؟",
+   "options": [],
+   "correct_answer": "الهالة",
+   "acceptable_answers": [
+    "هالة",
+    "هالة الشمس",
+    "الهالة الشمسية",
+    "هالة 22 درجة"
+   ],
+   "explanation": "هذه هالة، وهي حلقة ضوئية حول الشمس يكوّنها انكسار ضوء الشمس في بلورات جليد داخل سحب رقيقة عالية.",
+   "hint": "تظهر في اللوحات حول رؤوس القديسين.",
+   "bonus": {
+    "question": "ما الذي يكوّن الهالة حول الشمس في السماء؟",
+    "options": [
+     "قطرات المطر",
+     "بلورات الجليد",
+     "الغبار الصحراوي",
+     "الدخان"
+    ],
+    "correct_answer": "بلورات الجليد",
+    "acceptable_answers": [],
+    "explanation": "تتكوّن الهالة عندما ينكسر ضوء الشمس في بلورات جليد سداسية صغيرة داخل السحب الرقيقة العالية."
+   }
+  }
+ },
+ {
+  "id": "P0000215",
+  "points": 300,
+  "subject": "Tundra",
+  "type": "true_false",
+  "question": "This cold Arctic landscape of low shrubs, mosses and lichens is called the taiga.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "It is tundra: cold, mostly treeless land of low plants over frozen ground. The taiga is the vast conifer forest that lies further south.",
+  "hint": "The landscape type with 'taiga' is full of pine and spruce trees.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the permanently frozen ground beneath the tundra called?",
+   "options": [
+    "Bedrock",
+    "Permafrost",
+    "Ice shelf",
+    "Sea ice"
+   ],
+   "correct_answer": "Permafrost",
+   "acceptable_answers": [],
+   "explanation": "Permafrost is ground that stays frozen for at least two years in a row; only a thin top layer thaws in summer.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Artem Abdukakharov",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arctic_tundra_in_fall_colors_Kola_Peninsula_Murmansk_Russia.jpg",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "file": "P0000215_949a6ae3.jpg"
+  },
+  "source": {
+   "title": "Tundra",
+   "url": "https://en.wikipedia.org/wiki/Tundra"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "يُسمّى هذا المشهد القطبي البارد من الشجيرات القصيرة والطحالب والأشنات التايغا.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "إنها التندرا: أرض باردة شبه خالية من الأشجار تنمو فيها نباتات قصيرة فوق تربة متجمّدة. أما التايغا فهي غابات الصنوبريات الشاسعة الواقعة جنوبها.",
+   "hint": "التايغا مليئة بأشجار الصنوبر والتنوب.",
+   "bonus": {
+    "question": "ماذا تُسمّى الأرض المتجمّدة دائمًا تحت التندرا؟",
+    "options": [
+     "الصخر الأساسي",
+     "التربة الصقيعية",
+     "الجرف الجليدي",
+     "الجليد البحري"
+    ],
+    "correct_answer": "التربة الصقيعية",
+    "acceptable_answers": [],
+    "explanation": "التربة الصقيعية أرض تبقى متجمّدة سنتين متتاليتين على الأقل، ولا تذوب منها صيفًا إلا طبقة سطحية رقيقة."
+   }
+  }
+ },
+ {
+  "id": "P0000216",
+  "points": 400,
+  "subject": "Dragon's blood tree",
+  "type": "multiple_choice",
+  "question": "This umbrella-shaped tree grows wild only on one island group in the Arabian Sea. Which tree is it?",
+  "options": [
+   "Umbrella thorn acacia",
+   "Dragon's blood tree",
+   "Baobab",
+   "Frankincense tree"
+  ],
+  "correct_answer": "Dragon's blood tree",
+  "acceptable_answers": [],
+  "explanation": "The dragon's blood tree (Dracaena cinnabari) of Socotra has a dense, upturned umbrella crown and red resin.",
+  "hint": "Its red resin has been used as a dye and medicine since ancient times.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The island of Socotra, home of this tree, belongs to which country?",
+   "options": [
+    "Oman",
+    "Yemen",
+    "Somalia",
+    "Djibouti"
+   ],
+   "correct_answer": "Yemen",
+   "acceptable_answers": [],
+   "explanation": "Socotra is part of Yemen and is a UNESCO World Heritage Site for its unique plants.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 769,
+   "author": "Alex38",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_1.jpg",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "file": "P0000216_3a90bd32.jpg"
+  },
+  "source": {
+   "title": "Dracaena cinnabari",
+   "url": "https://en.wikipedia.org/wiki/Dracaena_cinnabari"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "تنمو هذه الشجرة ذات الشكل المظلّي بريًّا في أرخبيل واحد فقط في بحر العرب. ما هذه الشجرة؟",
+   "options": [
+    "السمر المظلّي (الأكاسيا)",
+    "شجرة دم الأخوين",
+    "الباوباب",
+    "شجرة اللبان"
+   ],
+   "correct_answer": "شجرة دم الأخوين",
+   "acceptable_answers": [
+    "دم الأخوين",
+    "دم التنين",
+    "شجرة دم التنين"
+   ],
+   "explanation": "شجرة دم الأخوين (دراسينا سيناباري) في سقطرى لها تاج كثيف مقلوب كالمظلة وراتنج أحمر.",
+   "hint": "يُستخدم راتنجها الأحمر صبغةً ودواءً منذ القدم.",
+   "bonus": {
+    "question": "إلى أي دولة تتبع جزيرة سقطرى موطن هذه الشجرة؟",
+    "options": [
+     "عُمان",
+     "اليمن",
+     "الصومال",
+     "جيبوتي"
+    ],
+    "correct_answer": "اليمن",
+    "acceptable_answers": [],
+    "explanation": "سقطرى جزء من اليمن، وهي مدرجة في قائمة اليونسكو للتراث العالمي لنباتاتها الفريدة."
+   }
+  }
+ },
+ {
+  "id": "P0000217",
+  "points": 400,
+  "subject": "Ghaf tree",
+  "type": "multiple_choice",
+  "question": "Which hardy desert tree, the national tree of the UAE, is shown in this photo?",
+  "options": [
+   "Sidr",
+   "Samr",
+   "Ghaf",
+   "Arak"
+  ],
+  "correct_answer": "Ghaf",
+  "acceptable_answers": [],
+  "explanation": "The ghaf (Prosopis cineraria) is an evergreen desert tree whose very deep roots reach groundwater, so it stays green in the hottest summers.",
+  "hint": "Its very deep roots let it stay green through the desert summer.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Bahrain's famous 'Tree of Life', about 400 years old and standing alone in the desert, is a ghaf tree.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Tree of Life in Bahrain is a Prosopis cineraria (ghaf) that survives in the desert with no obvious water source.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "LRBurdak",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Prosopis_cineraria_-_Khejri.jpg",
+   "focus": [
+    0.45,
+    0.42
+   ],
+   "file": "P0000217_f0ce2682.jpg"
+  },
+  "source": {
+   "title": "Prosopis cineraria",
+   "url": "https://en.wikipedia.org/wiki/Prosopis_cineraria"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما الشجرة الصحراوية الصامدة، الشجرة الوطنية للإمارات، الظاهرة في هذه الصورة؟",
+   "options": [
+    "السدر",
+    "السمر",
+    "الغاف",
+    "الأراك"
+   ],
+   "correct_answer": "الغاف",
+   "acceptable_answers": [
+    "غاف",
+    "شجرة الغاف"
+   ],
+   "explanation": "الغاف (بروسوبس سينيراريا) شجرة صحراوية دائمة الخضرة تصل جذورها العميقة جدًّا إلى المياه الجوفية فتبقى خضراء في أشد أيام الصيف.",
+   "hint": "جذورها العميقة جدًّا تبقيها خضراء طوال صيف الصحراء.",
+   "bonus": {
+    "question": "\"شجرة الحياة\" الشهيرة في البحرين، التي يبلغ عمرها نحو 400 عام وتقف وحيدة في الصحراء، شجرة غاف.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "شجرة الحياة في البحرين شجرة غاف تعيش في الصحراء دون مصدر ماء ظاهر."
+   }
+  }
+ },
+ {
+  "id": "P0000218",
+  "points": 400,
+  "subject": "Lenticular cloud",
+  "type": "multiple_choice",
+  "question": "What type of cloud is shown in this photo?",
+  "options": [
+   "Cumulonimbus",
+   "Mammatus",
+   "Lenticular cloud",
+   "Cirrus"
+  ],
+  "correct_answer": "Lenticular cloud",
+  "acceptable_answers": [],
+  "explanation": "Lenticular clouds are smooth, lens- or saucer-shaped clouds that form where wind flows over mountains.",
+  "hint": "Its smooth saucer shape is often mistaken for a UFO.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Lenticular clouds usually form over flat, open sea.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "They usually form near mountains, where air flowing over the peaks rises in waves and cools.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Yaping Wu",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lenticular_cloud_over_Mount_Hood.jpg",
+   "focus": [
+    0.45,
+    0.32
+   ],
+   "file": "P0000218_14acd243.jpg"
+  },
+  "source": {
+   "title": "Lenticular cloud",
+   "url": "https://en.wikipedia.org/wiki/Lenticular_cloud"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما نوع السحاب الظاهر في هذه الصورة؟",
+   "options": [
+    "الركام المزني",
+    "السحب الثديية",
+    "السحب العدسية",
+    "السمحاق"
+   ],
+   "correct_answer": "السحب العدسية",
+   "acceptable_answers": [
+    "سحابة عدسية",
+    "السحاب العدسي"
+   ],
+   "explanation": "السحب العدسية سحب ناعمة على شكل عدسة أو صحن، تتكوّن حيث تمرّ الرياح فوق الجبال.",
+   "hint": "كثيرًا ما يُظنّ شكلها الصحني الناعم طبقًا طائرًا.",
+   "bonus": {
+    "question": "تتكوّن السحب العدسية عادةً فوق البحر المفتوح المنبسط.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تتكوّن عادةً قرب الجبال، حيث يرتفع الهواء العابر فوق القمم في موجات ويبرد."
+   }
+  }
+ },
+ {
+  "id": "P0000219",
+  "points": 400,
+  "subject": "Pyrite",
+  "type": "true_false",
+  "question": "These shiny, cube-shaped crystals are natural gold.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "They are pyrite (iron sulfide), which often grows as perfect brassy cubes; gold almost never forms cubes like these.",
+  "hint": "Natural gold is usually found as nuggets, flakes or grains.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is pyrite's famous nickname?",
+   "options": [
+    "Black gold",
+    "Fool's gold",
+    "White gold",
+    "Desert gold"
+   ],
+   "correct_answer": "Fool's gold",
+   "acceptable_answers": [],
+   "explanation": "Its metallic yellow shine looks like gold, which is why it is called fool's gold.",
+   "points": 100
+  },
+  "photo": {
+   "width": 805,
+   "height": 1024,
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pyrite_-_Huanzala_mine,_Huallanca,_Bolognesi,_Ancash,_Peru.jpg",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "file": "P0000219_e7e56857.jpg"
+  },
+  "source": {
+   "title": "Pyrite",
+   "url": "https://en.wikipedia.org/wiki/Pyrite"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "هذه البلورات اللامعة المكعّبة الشكل ذهب طبيعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "إنها بيريت (كبريتيد الحديد) الذي ينمو غالبًا في مكعبات نحاسية اللون مثالية، أما الذهب فنادرًا ما يتبلور هكذا.",
+   "hint": "يوجد الذهب الطبيعي عادةً على شكل كتل صغيرة أو رقائق أو حبيبات.",
+   "bonus": {
+    "question": "ما اللقب الشهير للبيريت؟",
+    "options": [
+     "الذهب الأسود",
+     "ذهب المغفلين",
+     "الذهب الأبيض",
+     "ذهب الصحراء"
+    ],
+    "correct_answer": "ذهب المغفلين",
+    "acceptable_answers": [],
+    "explanation": "لمعانه الأصفر المعدني يشبه الذهب، ولذلك يُسمّى ذهب المغفلين."
+   }
+  }
+ },
+ {
+  "id": "P0000220",
+  "points": 400,
+  "subject": "Welwitschia",
+  "type": "multiple_choice",
+  "question": "Which strange desert plant, whose broad leaves lie on the sand, is shown here with its cones?",
+  "options": [
+   "Agave",
+   "Welwitschia",
+   "Aloe vera",
+   "Yucca"
+  ],
+  "correct_answer": "Welwitschia",
+  "acceptable_answers": [],
+  "explanation": "Welwitschia of the Namib Desert grows just two strap-like leaves that keep growing and split into ragged strips.",
+  "hint": "It grows in the Namib Desert and can live for many centuries.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A Welwitschia plant grows only two leaves in its whole life.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It keeps the same two leaves all its life; they grow from the base and fray into many strips.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Hans Hillewaert",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Welwitschia_mirabilis_(female).jpg",
+   "focus": [
+    0.55,
+    0.38
+   ],
+   "file": "P0000220_ebae3004.jpg"
+  },
+  "source": {
+   "title": "Welwitschia",
+   "url": "https://en.wikipedia.org/wiki/Welwitschia"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما هذا النبات الصحراوي الغريب الذي تمتد أوراقه العريضة على الرمل، والظاهر هنا مع مخاريطه؟",
+   "options": [
+    "الأغاف",
+    "الولويتشيا",
+    "الصبّار الألوة (ألوفيرا)",
+    "اليوكا"
+   ],
+   "correct_answer": "الولويتشيا",
+   "acceptable_answers": [
+    "ولويتشيا",
+    "ويلويتشيا"
+   ],
+   "explanation": "تنبت الولويتشيا في صحراء ناميب ورقتين شريطيتين فقط تستمران في النمو وتتشقّقان إلى شرائط ممزّقة.",
+   "hint": "تنمو في صحراء ناميب ويمكن أن تعيش قرونًا عديدة.",
+   "bonus": {
+    "question": "لا تنمو لنبتة الولويتشيا سوى ورقتين طوال حياتها.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تحتفظ بالورقتين نفسيهما طوال حياتها، وتنموان من القاعدة وتتشقّقان إلى شرائط كثيرة."
+   }
+  }
+ },
+ {
+  "id": "P0000221",
+  "points": 500,
+  "subject": "Fairy circles",
+  "type": "multiple_choice",
+  "question": "What are these round bare patches, seen from the air in an African desert grassland, called?",
+  "options": [
+   "Crop circles",
+   "Fairy circles",
+   "Sinkholes",
+   "Meteor craters"
+  ],
+  "correct_answer": "Fairy circles",
+  "acceptable_answers": [],
+  "explanation": "Fairy circles are round patches of bare ground ringed by grass, found by the millions in the Namib Desert.",
+  "hint": "They are named after creatures from European folk tales.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country are these circles most famously found?",
+   "options": [
+    "Egypt",
+    "Namibia",
+    "Mongolia",
+    "Chile"
+   ],
+   "correct_answer": "Namibia",
+   "acceptable_answers": [],
+   "explanation": "Fairy circles are best known from the grasslands on the edge of the Namib Desert in Namibia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 678,
+   "author": "Olga Ernst & Hp.Baumeler",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Fairy_circles,_Namibia_(2017).jpg",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "file": "P0000221_b23d4246.jpg"
+  },
+  "source": {
+   "title": "Fairy circle (arid grass formation)",
+   "url": "https://en.wikipedia.org/wiki/Fairy_circle_(arid_grass_formation)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ماذا تُسمّى هذه البقع الدائرية الجرداء الظاهرة من الجو في أرض عشبية صحراوية أفريقية؟",
+   "options": [
+    "دوائر المحاصيل",
+    "دوائر الجنيات",
+    "الحفر الانهدامية",
+    "فوهات النيازك"
+   ],
+   "correct_answer": "دوائر الجنيات",
+   "acceptable_answers": [
+    "دوائر الجن",
+    "الدوائر الخيالية"
+   ],
+   "explanation": "دوائر الجنيات بقع دائرية من الأرض الجرداء تحيط بها الأعشاب، وتوجد بالملايين في صحراء ناميب.",
+   "hint": "سُمّيت باسم كائنات من الحكايات الشعبية الأوروبية.",
+   "bonus": {
+    "question": "في أي دولة تشتهر هذه الدوائر؟",
+    "options": [
+     "مصر",
+     "ناميبيا",
+     "منغوليا",
+     "تشيلي"
+    ],
+    "correct_answer": "ناميبيا",
+    "acceptable_answers": [],
+    "explanation": "تشتهر دوائر الجنيات في المراعي على أطراف صحراء ناميب في ناميبيا."
+   }
+  }
+ },
+ {
+  "id": "P0000222",
+  "points": 500,
+  "subject": "Jebel Shams",
+  "type": "true_false",
+  "question": "This peak above a deep canyon is Jebel Shams, the highest mountain in Saudi Arabia.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "Jebel Shams is the highest mountain in Oman, not Saudi Arabia; it rises above the deep Wadi Ghul canyon.",
+  "hint": "It is in the Hajar range, which runs through Oman and the UAE.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the deep canyon beside Jebel Shams often nicknamed?",
+   "options": [
+    "Grand Canyon of Africa",
+    "Grand Canyon of Arabia",
+    "Grand Canyon of Asia",
+    "Grand Canyon of the East"
+   ],
+   "correct_answer": "Grand Canyon of Arabia",
+   "acceptable_answers": [],
+   "explanation": "Wadi Ghul, beside Jebel Shams, is often called the 'Grand Canyon of Arabia'.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 681,
+   "author": "albinfo",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jebel_Shams_and_goat.jpg",
+   "focus": [
+    0.45,
+    0.42
+   ],
+   "file": "P0000222_41d53437.jpg"
+  },
+  "source": {
+   "title": "Jebel Shams",
+   "url": "https://en.wikipedia.org/wiki/Jebel_Shams"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "هذه القمة المطلّة على وادٍ عميق هي جبل شمس، أعلى جبل في السعودية.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "جبل شمس أعلى جبل في عُمان وليس في السعودية، ويرتفع فوق وادي غول العميق.",
+   "hint": "يقع في سلسلة جبال الحجر الممتدة عبر عُمان والإمارات.",
+   "bonus": {
+    "question": "بماذا يُلقّب الوادي العميق بجوار جبل شمس كثيرًا؟",
+    "options": [
+     "غراند كانيون أفريقيا",
+     "غراند كانيون العرب",
+     "غراند كانيون آسيا",
+     "غراند كانيون الشرق"
+    ],
+    "correct_answer": "غراند كانيون العرب",
+    "acceptable_answers": [],
+    "explanation": "وادي غول بجوار جبل شمس يُلقّب كثيرًا بـ\"غراند كانيون العرب\"."
+   }
+  }
+ },
+ {
+  "id": "P0000223",
+  "points": 500,
+  "subject": "K2",
+  "type": "multiple_choice",
+  "question": "Which giant peak of the Karakoram range is shown in this photo?",
+  "options": [
+   "Nanga Parbat",
+   "K2",
+   "Broad Peak",
+   "Mount Everest"
+  ],
+  "correct_answer": "K2",
+  "acceptable_answers": [],
+  "explanation": "K2, a steep pyramid of rock and ice in the Karakoram, is the second-highest mountain on Earth.",
+  "hint": "It is the second-highest mountain in the world.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "K2 stands on the border between China and which country?",
+   "options": [
+    "India",
+    "Pakistan",
+    "Nepal",
+    "Afghanistan"
+   ],
+   "correct_answer": "Pakistan",
+   "acceptable_answers": [],
+   "explanation": "K2 lies on the China-Pakistan border, between Xinjiang and Gilgit-Baltistan.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Svy123",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:K2_2006b.jpg",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "file": "P0000223_04533fef.jpg"
+  },
+  "source": {
+   "title": "K2",
+   "url": "https://en.wikipedia.org/wiki/K2"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما القمة العملاقة من سلسلة قراقرم الظاهرة في هذه الصورة؟",
+   "options": [
+    "نانغا باربات",
+    "كي 2",
+    "برود بيك",
+    "جبل إيفرست"
+   ],
+   "correct_answer": "كي 2",
+   "acceptable_answers": [
+    "K2",
+    "كيه 2",
+    "كي تو"
+   ],
+   "explanation": "كي 2 هرم شديد الانحدار من الصخر والجليد في سلسلة قراقرم، وهو ثاني أعلى جبل على الأرض.",
+   "hint": "إنه ثاني أعلى جبل في العالم.",
+   "bonus": {
+    "question": "يقع جبل كي 2 على الحدود بين الصين وأي دولة؟",
+    "options": [
+     "الهند",
+     "باكستان",
+     "نيبال",
+     "أفغانستان"
+    ],
+    "correct_answer": "باكستان",
+    "acceptable_answers": [],
+    "explanation": "يقع كي 2 على الحدود الصينية الباكستانية بين شينجيانغ وجلجت بلتستان."
+   }
+  }
+ },
+ {
+  "id": "P0000224",
+  "points": 500,
+  "subject": "Malachite",
+  "type": "multiple_choice",
+  "question": "Which green mineral, with bands of light and dark green, is shown?",
+  "options": [
+   "Jade",
+   "Malachite",
+   "Emerald",
+   "Turquoise"
+  ],
+  "correct_answer": "Malachite",
+  "acceptable_answers": [],
+  "explanation": "Malachite is a copper carbonate mineral known for its swirling bands of light and dark green.",
+  "hint": "Ancient Egyptians ground it into green eye paint.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Malachite is an ore of which metal?",
+   "options": [
+    "Iron",
+    "Copper",
+    "Gold",
+    "Aluminium"
+   ],
+   "correct_answer": "Copper",
+   "acceptable_answers": [],
+   "explanation": "Malachite is a copper carbonate and has been mined as a copper ore since ancient times.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 688,
+   "author": "Luc Viatour",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Malachite_Congo_2_Luc_Viatour.jpg",
+   "focus": [
+    0.58,
+    0.45
+   ],
+   "file": "P0000224_f3ac908f.jpg"
+  },
+  "source": {
+   "title": "Malachite",
+   "url": "https://en.wikipedia.org/wiki/Malachite"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما المعدن الأخضر ذو الأشرطة الخضراء الفاتحة والداكنة الظاهر في الصورة؟",
+   "options": [
+    "اليشم",
+    "الملكيت",
+    "الزمرد",
+    "الفيروز"
+   ],
+   "correct_answer": "الملكيت",
+   "acceptable_answers": [
+    "ملكيت",
+    "الدهنج",
+    "المالاكيت"
+   ],
+   "explanation": "الملكيت معدن من كربونات النحاس يشتهر بأشرطته المتموّجة من الأخضر الفاتح والداكن.",
+   "hint": "طحنه قدماء المصريين ليصنعوا منه كحلًا أخضر للعيون.",
+   "bonus": {
+    "question": "الملكيت خام لأي فلز؟",
+    "options": [
+     "الحديد",
+     "النحاس",
+     "الذهب",
+     "الألمنيوم"
+    ],
+    "correct_answer": "النحاس",
+    "acceptable_answers": [],
+    "explanation": "الملكيت كربونات نحاس، ويُستخرج خامًا للنحاس منذ العصور القديمة."
+   }
+  }
+ },
+ {
+  "id": "P0000225",
+  "points": 500,
+  "subject": "Noctilucent clouds",
+  "type": "multiple_choice",
+  "question": "Which rare, glowing clouds are shown in this twilight photo?",
+  "options": [
+   "Noctilucent clouds",
+   "Mammatus clouds",
+   "Contrails",
+   "Altocumulus clouds"
+  ],
+  "correct_answer": "Noctilucent clouds",
+  "acceptable_answers": [],
+  "explanation": "Noctilucent ('night-shining') clouds are thin, electric-blue clouds lit by the Sun long after sunset.",
+  "hint": "Their name means 'night-shining'.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Noctilucent clouds are the highest clouds in Earth's atmosphere.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "They form in the mesosphere, about 76 to 85 km up, far above ordinary weather clouds.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Matthias Süßen",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Noctilucent-clouds-msu-6817.jpg",
+   "focus": [
+    0.6,
+    0.3
+   ],
+   "file": "P0000225_6061a6df.jpg"
+  },
+  "source": {
+   "title": "Noctilucent cloud",
+   "url": "https://en.wikipedia.org/wiki/Noctilucent_cloud"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:31:58",
+  "ar": {
+   "question": "ما هذه السحب النادرة المتوهّجة الظاهرة في صورة الشفق هذه؟",
+   "options": [
+    "السحب الليلية المضيئة",
+    "السحب الثديية",
+    "خطوط تكاثف الطائرات",
+    "سحب الركام المتوسط"
+   ],
+   "correct_answer": "السحب الليلية المضيئة",
+   "acceptable_answers": [
+    "السحب المضيئة ليلا",
+    "سحب ليلية مضيئة"
+   ],
+   "explanation": "السحب الليلية المضيئة سحب رقيقة زرقاء متوهجة تضيئها الشمس بعد غروبها بوقت طويل.",
+   "hint": "اسمها يعني \"المضيئة في الليل\".",
+   "bonus": {
+    "question": "السحب الليلية المضيئة هي أعلى السحب في الغلاف الجوي للأرض.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تتكوّن في طبقة الميزوسفير على ارتفاع نحو 76 إلى 85 كم، فوق سحب الطقس العادية بكثير."
+   }
+  }
+ }
+]

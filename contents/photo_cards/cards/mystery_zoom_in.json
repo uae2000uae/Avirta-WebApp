@@ -1,0 +1,3726 @@
+[
+ {
+  "id": "P0000420",
+  "points": 100,
+  "subject": "Bubble wrap",
+  "type": "true_false",
+  "question": "This zoomed-in photo shows bubble wrap.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "True: rows of round, air-filled clear plastic bubbles are bubble wrap, used to protect fragile items.",
+  "hint": "Many people cannot resist popping it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "When bubble wrap was invented in 1957, what were its inventors originally trying to make?",
+   "options": [
+    "A raincoat",
+    "A shower curtain",
+    "Plastic wallpaper",
+    "A greenhouse cover"
+   ],
+   "correct_answer": "Plastic wallpaper",
+   "acceptable_answers": [],
+   "explanation": "Alfred Fielding and Marc Chavannes were trying to make a three-dimensional plastic wallpaper; it failed, but worked as packing material.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 742,
+   "author": "Mayang Adnin (mayang.com), uploaded by User Consequencefree on en.wikipedia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bubble_Wrap.jpg",
+   "focus": [
+    0.55,
+    0.414
+   ],
+   "file": "P0000420_1e149567.jpg"
+  },
+  "source": {
+   "title": "Bubble wrap",
+   "url": "https://en.wikipedia.org/wiki/Bubble_wrap"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "تُظهر هذه الصورة المقرّبة غلاف الفقاعات البلاستيكي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صحيح: صفوف الفقاعات البلاستيكية الشفافة المستديرة المملوءة بالهواء هي غلاف الفقاعات الذي يحمي الأشياء القابلة للكسر.",
+   "hint": "كثيرون لا يقاومون فرقعة فقاعاته.",
+   "bonus": {
+    "question": "عند اختراع غلاف الفقاعات عام 1957، ماذا كان مخترعاه يحاولان أن يصنعا في الأصل؟",
+    "options": [
+     "معطفًا واقيًا من المطر",
+     "ستارة حمّام",
+     "ورق جدران بلاستيكيًا",
+     "غطاء بيت زجاجي"
+    ],
+    "correct_answer": "ورق جدران بلاستيكيًا",
+    "acceptable_answers": [],
+    "explanation": "كان ألفريد فيلدينغ ومارك شافان يحاولان صنع ورق جدران بلاستيكي ثلاثي الأبعاد؛ فشلت الفكرة لكنها نجحت مادةً للتغليف."
+   }
+  }
+ },
+ {
+  "id": "P0000421",
+  "points": 100,
+  "subject": "Coffee beans",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Coffee beans",
+  "acceptable_answers": [
+   "Coffee",
+   "Coffee bean",
+   "Roasted coffee beans",
+   "Coffee seeds"
+  ],
+  "explanation": "Glossy brown oval beans, each with a wavy crease down the middle, are roasted coffee beans.",
+  "hint": "Ground and brewed, they make a morning drink.",
+  "bonus": {
+   "type": "text",
+   "question": "Coffee beans are the seeds of a red fruit. What is that fruit commonly called?",
+   "options": [],
+   "correct_answer": "Coffee cherry",
+   "acceptable_answers": [
+    "Cherry",
+    "Coffee cherries",
+    "Coffee berry"
+   ],
+   "explanation": "The fruit of the coffee plant is often called a coffee cherry; it usually holds two seeds, the coffee beans.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Alorin",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans_in_white_bowl.png",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "file": "P0000421_d456d86b.jpg"
+  },
+  "source": {
+   "title": "Coffee bean",
+   "url": "https://en.wikipedia.org/wiki/Coffee_bean"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "حبوب القهوة",
+   "acceptable_answers": [
+    "قهوة",
+    "بن",
+    "البن",
+    "حبوب البن",
+    "قهوة محمصة",
+    "حب القهوة"
+   ],
+   "explanation": "الحبوب البنية اللامعة البيضاوية التي يشق كلًّا منها خط متعرّج في الوسط هي حبوب قهوة محمّصة.",
+   "hint": "تُطحن وتُخمَّر لتصنع مشروبًا صباحيًا.",
+   "bonus": {
+    "question": "حبوب القهوة بذور ثمرة حمراء. ماذا تُسمّى هذه الثمرة عادةً؟",
+    "options": [],
+    "correct_answer": "كرز القهوة",
+    "acceptable_answers": [
+     "الكرز",
+     "كرزة القهوة",
+     "ثمرة الكرز"
+    ],
+    "explanation": "تُسمّى ثمرة نبات البن غالبًا «كرز القهوة»، وتحتوي عادةً على بذرتين هما حبتا القهوة."
+   }
+  }
+ },
+ {
+  "id": "P0000422",
+  "points": 100,
+  "subject": "Corn on the cob",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Chickpeas",
+   "Pearl necklace",
+   "Corn on the cob",
+   "Rice grains"
+  ],
+  "correct_answer": "Corn on the cob",
+  "acceptable_answers": [],
+  "explanation": "Neat rows of plump yellow and white kernels packed side by side are the typical look of an ear of corn.",
+  "hint": "It is often grilled and sold as a street snack.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country was maize (corn) first domesticated?",
+   "options": [
+    "Egypt",
+    "Mexico",
+    "China",
+    "India"
+   ],
+   "correct_answer": "Mexico",
+   "acceptable_answers": [],
+   "explanation": "Indigenous peoples in southern Mexico domesticated maize about 9,000 years ago.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "HaJunkiyada",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Fresh_Corn_on_the_Cob.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "file": "P0000422_5132c1c7.jpg"
+  },
+  "source": {
+   "title": "Maize",
+   "url": "https://en.wikipedia.org/wiki/Maize"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "حمّص",
+    "عقد لؤلؤ",
+    "كوز ذرة",
+    "حبوب أرز"
+   ],
+   "correct_answer": "كوز ذرة",
+   "acceptable_answers": [],
+   "explanation": "الصفوف المنتظمة من الحبات الصفراء والبيضاء المتلاصقة هي الشكل المعروف لكوز الذرة.",
+   "hint": "يُشوى غالبًا ويُباع وجبةً خفيفة في الشوارع.",
+   "bonus": {
+    "question": "في أي بلد استُزرعت الذرة لأول مرة؟",
+    "options": [
+     "مصر",
+     "المكسيك",
+     "الصين",
+     "الهند"
+    ],
+    "correct_answer": "المكسيك",
+    "acceptable_answers": [],
+    "explanation": "استزرعت الشعوب الأصلية في جنوب المكسيك الذرة قبل نحو 9000 عام."
+   }
+  }
+ },
+ {
+  "id": "P0000423",
+  "points": 100,
+  "subject": "Dates",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Dates",
+  "acceptable_answers": [
+   "Date",
+   "Date fruit",
+   "Dried dates",
+   "Tamr"
+  ],
+  "explanation": "Wrinkled, glossy brown oval fruits piled in a bowl are dried dates, the fruit of the date palm.",
+  "hint": "Traditionally eaten with Arabic coffee and to break the fast in Ramadan.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Dried dates contain about 20% sugar by mass.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False: dried dates contain about 63-64% sugar by mass.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 461,
+   "author": "Lebron jay",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bowl_of_Dates.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000423_de66f18b.jpg"
+  },
+  "source": {
+   "title": "Date palm",
+   "url": "https://en.wikipedia.org/wiki/Date_palm"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "تمر",
+   "acceptable_answers": [
+    "التمر",
+    "تمور",
+    "التمور",
+    "رطب",
+    "بلح",
+    "تمرات"
+   ],
+   "explanation": "الثمار البيضاوية البنية اللامعة المجعّدة المكوّمة في الوعاء هي التمر، ثمر نخلة التمر.",
+   "hint": "يؤكل تقليديًا مع القهوة العربية وعند الإفطار في رمضان.",
+   "bonus": {
+    "question": "يحتوي التمر المجفف على نحو 20% من وزنه سكرًا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ: يحتوي التمر المجفف على نحو 63-64% من وزنه سكرًا."
+   }
+  }
+ },
+ {
+  "id": "P0000424",
+  "points": 100,
+  "subject": "Giraffe",
+  "type": "true_false",
+  "question": "This zoomed-in photo shows leopards.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "False: the coat of large brown patches separated by pale lines, on long necks, belongs to giraffes in the savannah.",
+  "hint": "Look for the very long necks.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Giraffes feed mainly on the leaves of which trees?",
+   "options": [
+    "Palm trees",
+    "Acacia trees",
+    "Pine trees",
+    "Mangrove trees"
+   ],
+   "correct_answer": "Acacia trees",
+   "acceptable_answers": [],
+   "explanation": "Giraffes eat leaves, fruits and flowers of woody plants, mainly acacias, browsing at heights other grazers cannot reach.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Byrdyak",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Three_giraffes_01.jpg",
+   "focus": [
+    0.42,
+    0.72
+   ],
+   "file": "P0000424_89cd3ce2.jpg"
+  },
+  "source": {
+   "title": "Giraffe",
+   "url": "https://en.wikipedia.org/wiki/Giraffe"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "تُظهر هذه الصورة المقرّبة نمورًا مرقّطة.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "خطأ: الفراء ذو البقع البنية الكبيرة المفصولة بخطوط فاتحة، على أعناق طويلة، هو فراء زرافات في السافانا.",
+   "hint": "انظر إلى الأعناق الطويلة جدًا.",
+   "bonus": {
+    "question": "تتغذّى الزرافات أساسًا على أوراق أي أشجار؟",
+    "options": [
+     "النخيل",
+     "السنط (الأكاسيا)",
+     "الصنوبر",
+     "المانغروف (القرم)"
+    ],
+    "correct_answer": "السنط (الأكاسيا)",
+    "acceptable_answers": [],
+    "explanation": "تأكل الزرافات أوراق النباتات الخشبية وثمارها وأزهارها، وخاصة أشجار السنط، من ارتفاعات لا تبلغها الحيوانات الأخرى."
+   }
+  }
+ },
+ {
+  "id": "P0000425",
+  "points": 100,
+  "subject": "Henna",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Henna",
+  "acceptable_answers": [
+   "Henna design",
+   "Henna tattoo",
+   "Mehndi",
+   "Mehendi",
+   "Henna on hands"
+  ],
+  "explanation": "Dark paste piped in flowers and lattice patterns on the back of a hand is a henna design, popular at weddings and Eid.",
+  "hint": "Brides in the Gulf have their hands decorated with it before the wedding.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Henna dye is made from which part of the henna plant?",
+   "options": [
+    "Roots",
+    "Leaves",
+    "Flowers",
+    "Seeds"
+   ],
+   "correct_answer": "Leaves",
+   "acceptable_answers": [],
+   "explanation": "Henna is made from the dried, powdered leaves of the plant Lawsonia inermis.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Ishan Mittal",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Henna_drawing_on_dorsal_side_of_hands.jpg",
+   "focus": [
+    0.36,
+    0.5
+   ],
+   "file": "P0000425_0e203275.jpg"
+  },
+  "source": {
+   "title": "Henna",
+   "url": "https://en.wikipedia.org/wiki/Henna"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "حناء",
+   "acceptable_answers": [
+    "الحناء",
+    "حنا",
+    "الحنا",
+    "حنة",
+    "نقش حناء",
+    "نقش الحنة"
+   ],
+   "explanation": "العجينة الداكنة المرسومة على شكل زهور وشبكات على ظهر اليد هي نقش حناء، المنتشر في الأعراس والأعياد.",
+   "hint": "تُزيَّن بها يدا العروس في الخليج قبل الزفاف.",
+   "bonus": {
+    "question": "من أي جزء من النبات تُصنع صبغة الحناء؟",
+    "options": [
+     "الجذور",
+     "الأوراق",
+     "الأزهار",
+     "البذور"
+    ],
+    "correct_answer": "الأوراق",
+    "acceptable_answers": [],
+    "explanation": "تُصنع الحناء من أوراق نبات Lawsonia inermis المجففة والمطحونة."
+   }
+  }
+ },
+ {
+  "id": "P0000426",
+  "points": 100,
+  "subject": "Computer keyboard",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Calculator",
+   "TV remote control",
+   "Phone keypad",
+   "Computer keyboard"
+  ],
+  "correct_answer": "Computer keyboard",
+  "acceptable_answers": [],
+  "explanation": "Rows of black keys marked E, R, D and F in the familiar order belong to a laptop computer keyboard.",
+  "hint": "You type on it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The QWERTY key layout was first designed for which machine?",
+   "options": [
+    "Telegraph",
+    "Typewriter",
+    "Cash register",
+    "Piano"
+   ],
+   "correct_answer": "Typewriter",
+   "acceptable_answers": [],
+   "explanation": "QWERTY comes from the Sholes and Glidden typewriter sold by E. Remington and Sons from 1874.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "MichaelMaggs",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:QWERTY_keyboard.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "file": "P0000426_069f2a3b.jpg"
+  },
+  "source": {
+   "title": "QWERTY",
+   "url": "https://en.wikipedia.org/wiki/QWERTY"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "آلة حاسبة",
+    "جهاز تحكم بالتلفاز",
+    "لوحة أرقام هاتف",
+    "لوحة مفاتيح حاسوب"
+   ],
+   "correct_answer": "لوحة مفاتيح حاسوب",
+   "acceptable_answers": [],
+   "explanation": "صفوف المفاتيح السوداء التي تحمل الحروف E وR وD وF بترتيبها المعروف هي لوحة مفاتيح حاسوب محمول.",
+   "hint": "تكتب عليها.",
+   "bonus": {
+    "question": "صُمّم ترتيب المفاتيح QWERTY أول مرة لأي آلة؟",
+    "options": [
+     "التلغراف",
+     "الآلة الكاتبة",
+     "آلة تسجيل النقد",
+     "البيانو"
+    ],
+    "correct_answer": "الآلة الكاتبة",
+    "acceptable_answers": [],
+    "explanation": "يعود ترتيب QWERTY إلى آلة شولز وغليدن الكاتبة التي باعتها شركة ريمنغتون منذ عام 1874."
+   }
+  }
+ },
+ {
+  "id": "P0000427",
+  "points": 100,
+  "subject": "Misbaha (prayer beads)",
+  "type": "true_false",
+  "question": "This zoomed-in photo shows a misbaha (prayer beads).",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "True: the string of polished round beads ending in a tassel is a misbaha, used to count prayers of praise.",
+  "hint": "It is often turned bead by bead in the hand.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In Turkish, prayer beads like the misbaha are called a 'tespih'.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The misbaha is known as tasbih in many countries and as tespih in Turkish.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "لا روسا",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Misbaha_00_(12).JPG",
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "file": "P0000427_a97db806.jpg"
+  },
+  "source": {
+   "title": "Misbaha",
+   "url": "https://en.wikipedia.org/wiki/Misbaha"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "تُظهر هذه الصورة المقرّبة مسبحة.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صحيح: سلسلة الخرز المصقول المستدير المنتهية بشُرّابة هي مسبحة تُستخدم لعدّ التسبيح.",
+   "hint": "تُدار في اليد حبةً بعد حبة.",
+   "bonus": {
+    "question": "تُسمّى المسبحة في اللغة التركية «تيسبيه» (tespih).",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تُعرف المسبحة باسم «تسبيح» في بلدان كثيرة، وباسم «تيسبيه» (tespih) في التركية."
+   }
+  }
+ },
+ {
+  "id": "P0000428",
+  "points": 100,
+  "subject": "Orange",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Orange",
+  "acceptable_answers": [
+   "Oranges",
+   "An orange",
+   "Sweet orange",
+   "Orange peel"
+  ],
+  "explanation": "Bright dimpled peel with a small green stem scar belongs to an orange, shown whole, halved and as a segment.",
+  "hint": "A citrus fruit squeezed for a popular breakfast juice.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The sweet orange is a hybrid of the pomelo and the lemon.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False: the sweet orange is a hybrid of the pomelo and the mandarin orange.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+   "focus": [
+    0.26,
+    0.5
+   ],
+   "file": "P0000428_7606182c.jpg"
+  },
+  "source": {
+   "title": "Orange (fruit)",
+   "url": "https://en.wikipedia.org/wiki/Orange_(fruit)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "برتقال",
+   "acceptable_answers": [
+    "برتقالة",
+    "البرتقال",
+    "برتقال حلو",
+    "ليمون حلو",
+    "قشر البرتقال"
+   ],
+   "explanation": "القشرة الزاهية المنقّطة بمسامّ صغيرة مع أثر العنق الأخضر هي قشرة برتقالة، تظهر كاملة ومقطوعة وفصًّا منفصلًا.",
+   "hint": "فاكهة حمضية يُعصر منها عصير شهير على الفطور.",
+   "bonus": {
+    "question": "البرتقال الحلو هجين بين البوملي والليمون.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ: البرتقال الحلو هجين بين البوملي واليوسفي (الماندرين)."
+   }
+  }
+ },
+ {
+  "id": "P0000429",
+  "points": 100,
+  "subject": "Colored pencils",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Colored pencils",
+   "Crayons",
+   "Felt-tip markers",
+   "Chalk sticks"
+  ],
+  "correct_answer": "Colored pencils",
+  "acceptable_answers": [],
+  "explanation": "Sharpened wooden tips with green, black and purple cores lined up side by side are colored pencils.",
+  "hint": "Children use them to fill in colouring books.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Unlike graphite pencils, the cores of colored pencils contain pigment mixed with what?",
+   "options": [
+    "Lead metal",
+    "Charcoal",
+    "Wax or oil",
+    "Glass powder"
+   ],
+   "correct_answer": "Wax or oil",
+   "acceptable_answers": [],
+   "explanation": "Colored pencil cores contain wax or oil with pigments, additives and binding agents, unlike graphite and charcoal pencils.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Buntstifte_--_2021_--_9148.jpg",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "file": "P0000429_6a7b8608.jpg"
+  },
+  "source": {
+   "title": "Colored pencil",
+   "url": "https://en.wikipedia.org/wiki/Colored_pencil"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "أقلام تلوين خشبية",
+    "أقلام شمع",
+    "أقلام تحديد (ماركر)",
+    "أصابع طباشير"
+   ],
+   "correct_answer": "أقلام تلوين خشبية",
+   "acceptable_answers": [],
+   "explanation": "الأطراف الخشبية المبرية ذات الأقلام الخضراء والسوداء والبنفسجية المصطفّة جنبًا إلى جنب هي أقلام تلوين خشبية.",
+   "hint": "يستخدمها الأطفال لتلوين كتب الرسم.",
+   "bonus": {
+    "question": "على عكس أقلام الرصاص الغرافيتية، يحتوي لبّ أقلام التلوين على صبغة ممزوجة بماذا؟",
+    "options": [
+     "معدن الرصاص",
+     "الفحم",
+     "الشمع أو الزيت",
+     "مسحوق الزجاج"
+    ],
+    "correct_answer": "الشمع أو الزيت",
+    "acceptable_answers": [],
+    "explanation": "يحتوي لبّ أقلام التلوين على شمع أو زيت مع الأصباغ والمواد الرابطة، بخلاف أقلام الغرافيت والفحم."
+   }
+  }
+ },
+ {
+  "id": "P0000430",
+  "points": 100,
+  "subject": "Pomegranate",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Pomegranate",
+  "acceptable_answers": [
+   "Pomegranate seeds",
+   "Pomegranate arils",
+   "Pomegranates"
+  ],
+  "explanation": "These shiny ruby-red seed sacs packed together are the arils inside an opened pomegranate.",
+  "hint": "A round fruit with a crown-shaped top, full of juicy red seeds.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Where did the pomegranate originally come from?",
+   "options": [
+    "Iran and nearby regions",
+    "South America",
+    "Australia",
+    "West Africa"
+   ],
+   "correct_answer": "Iran and nearby regions",
+   "acceptable_answers": [],
+   "explanation": "The pomegranate originated in the region from the Caucasus and the Iranian plateau and was domesticated there about 5,000 years ago.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Anton Croos",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:An_opened_pomegranate.JPG",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "file": "P0000430_75afe075.jpg"
+  },
+  "source": {
+   "title": "Pomegranate",
+   "url": "https://en.wikipedia.org/wiki/Pomegranate"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "رمان",
+   "acceptable_answers": [
+    "الرمان",
+    "رمانة",
+    "حب الرمان",
+    "حبوب الرمان"
+   ],
+   "explanation": "هذه الحبات الحمراء اللامعة المتراصّة هي حبوب الرمان داخل ثمرة مفتوحة.",
+   "hint": "ثمرة مستديرة لها طرف يشبه التاج، مليئة بحبوب حمراء عصيرية.",
+   "bonus": {
+    "question": "من أين جاء الرمان في الأصل؟",
+    "options": [
+     "إيران والمناطق المجاورة",
+     "أمريكا الجنوبية",
+     "أستراليا",
+     "غرب أفريقيا"
+    ],
+    "correct_answer": "إيران والمناطق المجاورة",
+    "acceptable_answers": [],
+    "explanation": "نشأ الرمان في المنطقة الممتدة من القوقاز إلى الهضبة الإيرانية، واستُزرع هناك قبل نحو 5000 عام."
+   }
+  }
+ },
+ {
+  "id": "P0000431",
+  "points": 100,
+  "subject": "Strawberry",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Strawberry",
+  "acceptable_answers": [
+   "Strawberries",
+   "A strawberry"
+  ],
+  "explanation": "Shiny red skin dotted with tiny yellow 'seeds' sitting in little dimples is the surface of a strawberry.",
+  "hint": "A small red fruit often dipped in chocolate.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which plant family does the strawberry belong to?",
+   "options": [
+    "Grass family",
+    "Palm family",
+    "Citrus family",
+    "Rose family"
+   ],
+   "correct_answer": "Rose family",
+   "acceptable_answers": [],
+   "explanation": "Strawberries (genus Fragaria) belong to the rose family, Rosaceae.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 633,
+   "author": "Joselodos",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Strawberry_on_white_background.jpg",
+   "focus": [
+    0.42,
+    0.55
+   ],
+   "file": "P0000431_2faea764.jpg"
+  },
+  "source": {
+   "title": "Strawberry",
+   "url": "https://en.wikipedia.org/wiki/Strawberry"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "فراولة",
+   "acceptable_answers": [
+    "الفراولة",
+    "فريز",
+    "توت أرضي",
+    "فراوله"
+   ],
+   "explanation": "القشرة الحمراء اللامعة المنقّطة ببذور صفراء صغيرة داخل نُقر دقيقة هي سطح ثمرة الفراولة.",
+   "hint": "ثمرة حمراء صغيرة تُغمس كثيرًا في الشوكولاتة.",
+   "bonus": {
+    "question": "إلى أي فصيلة نباتية تنتمي الفراولة؟",
+    "options": [
+     "الفصيلة النجيلية",
+     "الفصيلة النخيلية",
+     "الفصيلة الحمضية",
+     "الفصيلة الوردية"
+    ],
+    "correct_answer": "الفصيلة الوردية",
+    "acceptable_answers": [],
+    "explanation": "تنتمي الفراولة (جنس Fragaria) إلى الفصيلة الوردية."
+   }
+  }
+ },
+ {
+  "id": "P0000432",
+  "points": 100,
+  "subject": "Tennis ball",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Tennis ball",
+   "Lemon",
+   "Lime",
+   "Green apple"
+  ],
+  "correct_answer": "Tennis ball",
+  "acceptable_answers": [],
+  "explanation": "A fuzzy fluorescent-yellow surface crossed by a curving white seam is a tennis ball.",
+  "hint": "It is hit over a net with a racket.",
+  "bonus": {
+   "type": "text",
+   "question": "Which fibrous material covers a tennis ball and makes it fuzzy?",
+   "options": [],
+   "correct_answer": "Felt",
+   "acceptable_answers": [
+    "Wool felt",
+    "Felt cloth"
+   ],
+   "explanation": "Tennis balls are covered in a fibrous felt, which changes how they fly through the air.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Christian \" VisualBeo \" Horvat",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tennisball.jpg",
+   "focus": [
+    0.21,
+    0.33
+   ],
+   "file": "P0000432_78666706.jpg"
+  },
+  "source": {
+   "title": "Tennis ball",
+   "url": "https://en.wikipedia.org/wiki/Tennis_ball"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "كرة تنس",
+    "ليمونة",
+    "ليمونة خضراء",
+    "تفاحة خضراء"
+   ],
+   "correct_answer": "كرة تنس",
+   "acceptable_answers": [],
+   "explanation": "السطح الأصفر الفسفوري المغطّى بالزغب والذي يقطعه خط أبيض منحنٍ هو كرة تنس.",
+   "hint": "تُضرب فوق شبكة بمضرب.",
+   "bonus": {
+    "question": "ما المادة الليفية التي تغطي كرة التنس وتجعل سطحها زغبيًا؟",
+    "options": [],
+    "correct_answer": "اللباد",
+    "acceptable_answers": [
+     "لباد",
+     "الجوخ",
+     "جوخ",
+     "الصوف المضغوط",
+     "اللبّاد"
+    ],
+    "explanation": "تُغطّى كرات التنس بطبقة من اللباد الليفي، وهو يغيّر طريقة طيرانها في الهواء."
+   }
+  }
+ },
+ {
+  "id": "P0000433",
+  "points": 100,
+  "subject": "Watermelon",
+  "type": "true_false",
+  "question": "This zoomed-in photo shows a slice of papaya.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "False: the red flesh with flat black seeds and a green-white rind is a slice of watermelon.",
+  "hint": "Think of a big striped green fruit eaten in summer.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The modern watermelon was first domesticated in Sudan.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Watermelons were domesticated in Sudan and were grown in Egypt by 2000 BCE.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 686,
+   "author": "Harsha K R",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sliced_Watermelon.jpg",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "file": "P0000433_abc67de6.jpg"
+  },
+  "source": {
+   "title": "Watermelon",
+   "url": "https://en.wikipedia.org/wiki/Watermelon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "تُظهر هذه الصورة المقرّبة شريحة من البابايا.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "خطأ: اللب الأحمر ذو البذور السوداء المسطحة والقشرة الخضراء والبيضاء هو شريحة بطيخ أحمر.",
+   "hint": "فكّر في فاكهة صيفية كبيرة مخططة باللون الأخضر.",
+   "bonus": {
+    "question": "استُزرع البطيخ الأحمر الحديث لأول مرة في السودان.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "استُزرع البطيخ في السودان، وكان يُزرع في مصر بحلول عام 2000 قبل الميلاد."
+   }
+  }
+ },
+ {
+  "id": "P0000434",
+  "points": 100,
+  "subject": "Zebra",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Zebra",
+  "acceptable_answers": [
+   "Zebras",
+   "Plains zebra",
+   "Zebra stripes",
+   "Zebra skin"
+  ],
+  "explanation": "Bold black-and-white stripes running over the body and legs belong to a zebra, here plains zebras in Africa.",
+  "hint": "A striped wild relative of the horse.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which big cat is a main predator of plains zebras?",
+   "options": [
+    "Tiger",
+    "Jaguar",
+    "Lion",
+    "Snow leopard"
+   ],
+   "correct_answer": "Lion",
+   "acceptable_answers": [],
+   "explanation": "Plains zebras are preyed upon mainly by lions and spotted hyenas.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Burchell%27s_zebra_(Equus_quagga_burchellii)_females_head_to_tail.jpg",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "file": "P0000434_b69a99c4.jpg"
+  },
+  "source": {
+   "title": "Plains zebra",
+   "url": "https://en.wikipedia.org/wiki/Plains_zebra"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "حمار وحشي",
+   "acceptable_answers": [
+    "الحمار الوحشي",
+    "زيبرا",
+    "حمير وحشية",
+    "جلد الحمار الوحشي"
+   ],
+   "explanation": "الخطوط السوداء والبيضاء العريضة على الجسم والأرجل هي خطوط الحمار الوحشي، وهنا حمير وحشية سهلية في أفريقيا.",
+   "hint": "قريب بري مخطط للحصان.",
+   "bonus": {
+    "question": "أي من السنوريات الكبيرة من أبرز مفترسي الحمار الوحشي السهلي؟",
+    "options": [
+     "النمر البنغالي",
+     "اليغور",
+     "الأسد",
+     "نمر الثلوج"
+    ],
+    "correct_answer": "الأسد",
+    "acceptable_answers": [],
+    "explanation": "تفترس الأسودُ والضباعُ المرقطة الحمارَ الوحشي السهلي بالدرجة الأولى."
+   }
+  }
+ },
+ {
+  "id": "P0000435",
+  "points": 200,
+  "subject": "Broccoli",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Broccoli",
+  "acceptable_answers": [
+   "Broccoli head",
+   "Brocoli",
+   "Brocolli"
+  ],
+  "explanation": "Thousands of tiny dark-green flower buds packed into a bumpy dome are the head of a broccoli.",
+  "hint": "A green vegetable that looks like a small tree.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Broccoli belongs to the same plant family as which vegetable?",
+   "options": [
+    "Potato",
+    "Carrot",
+    "Onion",
+    "Cabbage"
+   ],
+   "correct_answer": "Cabbage",
+   "acceptable_answers": [],
+   "explanation": "Broccoli is a cultivar of Brassica oleracea in the cabbage family, Brassicaceae.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Brassica Observer",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Broccoli_spoilage_day_03_(2026-11-12)_-_02.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "file": "P0000435_5a5883a5.jpg"
+  },
+  "source": {
+   "title": "Broccoli",
+   "url": "https://en.wikipedia.org/wiki/Broccoli"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "بروكلي",
+   "acceptable_answers": [
+    "البروكلي",
+    "بروكولي",
+    "قرنبيط أخضر",
+    "بركلي"
+   ],
+   "explanation": "آلاف البراعم الزهرية الخضراء الداكنة الصغيرة المتراصّة في قبة متعرّجة هي رأس بروكلي.",
+   "hint": "خضار أخضر يشبه شجرة صغيرة.",
+   "bonus": {
+    "question": "ينتمي البروكلي إلى الفصيلة النباتية نفسها التي ينتمي إليها أي من هذه الخضار؟",
+    "options": [
+     "البطاطس",
+     "الجزر",
+     "البصل",
+     "الملفوف"
+    ],
+    "correct_answer": "الملفوف",
+    "acceptable_answers": [],
+    "explanation": "البروكلي صنف من نوع Brassica oleracea في الفصيلة الكرنبية، فصيلة الملفوف."
+   }
+  }
+ },
+ {
+  "id": "P0000436",
+  "points": 200,
+  "subject": "Green cardamom",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Cardamom",
+  "acceptable_answers": [
+   "Cardamom pods",
+   "Green cardamom",
+   "Cardamon",
+   "Elaichi"
+  ],
+  "explanation": "Small pale-green, spindle-shaped pods with ridged papery shells are green cardamom, the spice that flavours Arabic coffee.",
+  "hint": "Gulf hosts add it to Arabic coffee for its strong aroma.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Cardamom belongs to the same plant family as which spice?",
+   "options": [
+    "Black pepper",
+    "Ginger",
+    "Cinnamon",
+    "Cloves"
+   ],
+   "correct_answer": "Ginger",
+   "acceptable_answers": [],
+   "explanation": "Cardamom comes from plants of the ginger family, Zingiberaceae.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Misterneedlemouse",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Green_Cardamom_Pods.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0000436_945c6a2a.jpg"
+  },
+  "source": {
+   "title": "Cardamom",
+   "url": "https://en.wikipedia.org/wiki/Cardamom"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "هيل",
+   "acceptable_answers": [
+    "الهيل",
+    "حبهان",
+    "الحبهان",
+    "هال",
+    "الهال",
+    "حب الهيل"
+   ],
+   "explanation": "القرون الصغيرة الخضراء الفاتحة المغزلية ذات القشرة الرقيقة المضلّعة هي الهيل الأخضر، التابل الذي تُنكَّه به القهوة العربية.",
+   "hint": "يضيفه أهل الخليج إلى القهوة العربية لرائحته القوية.",
+   "bonus": {
+    "question": "ينتمي الهيل إلى الفصيلة النباتية نفسها التي ينتمي إليها أي تابل؟",
+    "options": [
+     "الفلفل الأسود",
+     "الزنجبيل",
+     "القرفة",
+     "القرنفل"
+    ],
+    "correct_answer": "الزنجبيل",
+    "acceptable_answers": [],
+    "explanation": "يأتي الهيل من نباتات الفصيلة الزنجبيلية."
+   }
+  }
+ },
+ {
+  "id": "P0000437",
+  "points": 200,
+  "subject": "Cauliflower",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Popcorn",
+   "White coral",
+   "Cauliflower",
+   "Cotton balls"
+  ],
+  "correct_answer": "Cauliflower",
+  "acceptable_answers": [],
+  "explanation": "Tight, creamy-white clusters of bumpy florets forming one big head are a cauliflower.",
+  "hint": "A white vegetable often fried or roasted, served with tahini.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Cauliflower and broccoli are varieties of the same plant species.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Both are cultivar groups of the same species, Brassica oleracea.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 714,
+   "author": "Rjcastillo",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Brassica_oleracea_var._botrytis_(Coliflor).jpg",
+   "focus": [
+    0.58,
+    0.4
+   ],
+   "file": "P0000437_a3853c51.jpg"
+  },
+  "source": {
+   "title": "Cauliflower",
+   "url": "https://en.wikipedia.org/wiki/Cauliflower"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "فشار",
+    "مرجان أبيض",
+    "قرنبيط",
+    "كرات قطن"
+   ],
+   "correct_answer": "قرنبيط",
+   "acceptable_answers": [],
+   "explanation": "العناقيد البيضاء الكريمية المتراصّة من الزهيرات المتكتّلة التي تشكّل رأسًا واحدًا كبيرًا هي القرنبيط (الزهرة).",
+   "hint": "خضار أبيض يُقلى أو يُشوى غالبًا ويُقدّم مع الطحينة.",
+   "bonus": {
+    "question": "القرنبيط والبروكلي صنفان من النوع النباتي نفسه.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كلاهما مجموعة أصناف من النوع نفسه Brassica oleracea."
+   }
+  }
+ },
+ {
+  "id": "P0000438",
+  "points": 200,
+  "subject": "Chickpeas",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Hazelnuts",
+   "Chickpeas",
+   "Peanuts",
+   "White beans"
+  ],
+  "correct_answer": "Chickpeas",
+  "acceptable_answers": [],
+  "explanation": "Round, beige seeds with a little beak-like bump and wrinkled skin are dried chickpeas.",
+  "hint": "Mashed with tahini, they make hummus.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The oldest archaeological evidence of chickpea farming was found in which country?",
+   "options": [
+    "Syria",
+    "Mexico",
+    "China",
+    "Peru"
+   ],
+   "correct_answer": "Syria",
+   "acceptable_answers": [],
+   "explanation": "The chickpea is one of the earliest cultivated legumes; its oldest archaeological evidence was found in Syria.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "AlixSaz",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ordinary_chickpeas_in_a_ceramic_bowl.jpg",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "file": "P0000438_fae0d5d6.jpg"
+  },
+  "source": {
+   "title": "Chickpea",
+   "url": "https://en.wikipedia.org/wiki/Chickpea"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "بندق",
+    "حمّص",
+    "فول سوداني",
+    "فاصوليا بيضاء"
+   ],
+   "correct_answer": "حمّص",
+   "acceptable_answers": [],
+   "explanation": "البذور المستديرة البيج ذات النتوء الصغير الشبيه بالمنقار والقشرة المجعّدة هي حبوب الحمّص المجفّفة.",
+   "hint": "إذا هُرست مع الطحينة صارت طبقًا شهيرًا.",
+   "bonus": {
+    "question": "في أي بلد عُثر على أقدم دليل أثري على زراعة الحمّص؟",
+    "options": [
+     "سوريا",
+     "المكسيك",
+     "الصين",
+     "البيرو"
+    ],
+    "correct_answer": "سوريا",
+    "acceptable_answers": [],
+    "explanation": "الحمّص من أقدم البقوليات المزروعة، وعُثر على أقدم دليل أثري عليه في سوريا."
+   }
+  }
+ },
+ {
+  "id": "P0000439",
+  "points": 200,
+  "subject": "Cinnamon",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Cinnamon",
+  "acceptable_answers": [
+   "Cinnamon stick",
+   "Cinnamon sticks",
+   "Cinnamon bark",
+   "Cassia"
+  ],
+  "explanation": "Thin layers of brown bark rolled up into a quill are a stick of cinnamon, shown next to ground cinnamon and dried cinnamon flowers.",
+  "hint": "A sweet, warm spice used in tea, rice dishes and desserts.",
+  "bonus": {
+   "type": "text",
+   "question": "'Ceylon cinnamon', called 'true cinnamon', is named after the old name of which country?",
+   "options": [],
+   "correct_answer": "Sri Lanka",
+   "acceptable_answers": [
+    "Srilanka",
+    "Ceylon"
+   ],
+   "explanation": "Cinnamomum verum is called Ceylon cinnamon because it comes from Sri Lanka, formerly called Ceylon.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 587,
+   "author": "Simon A. Eugster",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cinnamomum_verum_spices.jpg",
+   "focus": [
+    0.3,
+    0.7
+   ],
+   "file": "P0000439_2d463471.jpg"
+  },
+  "source": {
+   "title": "Cinnamon",
+   "url": "https://en.wikipedia.org/wiki/Cinnamon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "قرفة",
+   "acceptable_answers": [
+    "القرفة",
+    "دارسين",
+    "الدارسين",
+    "عود قرفة",
+    "أعواد القرفة",
+    "قرفة عيدان"
+   ],
+   "explanation": "طبقات رقيقة من اللحاء البني الملفوف على بعضها هي عود قرفة، ويظهر بجانبه قرفة مطحونة وأزهار قرفة مجففة.",
+   "hint": "تابل دافئ حلو الرائحة يُضاف إلى الشاي والأرز والحلويات.",
+   "bonus": {
+    "question": "تُسمّى «القرفة السيلانية» أو القرفة الحقيقية على اسم أي دولة باسمها القديم؟",
+    "options": [],
+    "correct_answer": "سريلانكا",
+    "acceptable_answers": [
+     "سيريلانكا",
+     "سيلان",
+     "سري لانكا"
+    ],
+    "explanation": "تُسمّى Cinnamomum verum القرفة السيلانية لأنها من سريلانكا، التي كانت تُعرف باسم سيلان."
+   }
+  }
+ },
+ {
+  "id": "P0000440",
+  "points": 200,
+  "subject": "Croissant",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Croissant",
+   "Samosa",
+   "Bread roll",
+   "Spring roll"
+  ],
+  "correct_answer": "Croissant",
+  "acceptable_answers": [],
+  "explanation": "Thin, golden, flaky layers of buttery baked dough rolled into a curved pastry make a croissant.",
+  "hint": "A buttery French breakfast pastry.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The croissant is named after its shape. Which shape?",
+   "options": [
+    "Star",
+    "Crescent",
+    "Wheel",
+    "Fish"
+   ],
+   "correct_answer": "Crescent",
+   "acceptable_answers": [],
+   "explanation": "Croissant means crescent in French, and the pastry is named for its crescent shape.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Maffeth.opiana",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Croissant_3.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "file": "P0000440_7b517077.jpg"
+  },
+  "source": {
+   "title": "Croissant",
+   "url": "https://en.wikipedia.org/wiki/Croissant"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "كرواسون",
+    "سمبوسة",
+    "خبز صامولي",
+    "سبرنغ رول"
+   ],
+   "correct_answer": "كرواسون",
+   "acceptable_answers": [],
+   "explanation": "الطبقات الذهبية الرقيقة المتقشّرة من عجين مخبوز بالزبدة الملفوف في شكل منحنٍ هي الكرواسون.",
+   "hint": "معجّنات فرنسية بالزبدة تؤكل على الفطور.",
+   "bonus": {
+    "question": "سُمّي الكرواسون نسبةً إلى شكله. ما هذا الشكل؟",
+    "options": [
+     "نجمة",
+     "هلال",
+     "عجلة",
+     "سمكة"
+    ],
+    "correct_answer": "هلال",
+    "acceptable_answers": [],
+    "explanation": "كلمة croissant تعني الهلال بالفرنسية، وسُمّيت هذه المعجّنات بذلك لشكلها الهلالي."
+   }
+  }
+ },
+ {
+  "id": "P0000441",
+  "points": 200,
+  "subject": "Dragon fruit",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Dragon fruit",
+  "acceptable_answers": [
+   "Pitaya",
+   "Pitahaya",
+   "Dragonfruit"
+  ],
+  "explanation": "White flesh dotted with tiny black seeds inside a bright pink skin is a cut dragon fruit.",
+  "hint": "A tropical fruit with bright pink, scaly-looking skin.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Dragon fruit grows on which kind of plant?",
+   "options": [
+    "Cactus",
+    "Palm tree",
+    "Banana plant",
+    "Grapevine"
+   ],
+   "correct_answer": "Cactus",
+   "acceptable_answers": [],
+   "explanation": "Dragon fruit is the fruit of climbing cacti of the genus Selenicereus.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Indrajit Das",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dragon_Fruit_01.jpg",
+   "focus": [
+    0.8,
+    0.55
+   ],
+   "file": "P0000441_875bc149.jpg"
+  },
+  "source": {
+   "title": "Dragon fruit",
+   "url": "https://en.wikipedia.org/wiki/Dragon_fruit"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "فاكهة التنين",
+   "acceptable_answers": [
+    "دراغون فروت",
+    "بيتايا",
+    "فاكهة الدراغون",
+    "فاكهه التنين"
+   ],
+   "explanation": "اللب الأبيض المنقّط ببذور سوداء صغيرة داخل قشرة وردية زاهية هو ثمرة فاكهة التنين مقطوعة.",
+   "hint": "فاكهة استوائية قشرتها وردية زاهية تبدو كأنها حراشف.",
+   "bonus": {
+    "question": "على أي نوع من النباتات تنمو فاكهة التنين؟",
+    "options": [
+     "الصبّار",
+     "النخيل",
+     "الموز",
+     "الكرمة"
+    ],
+    "correct_answer": "الصبّار",
+    "acceptable_answers": [],
+    "explanation": "فاكهة التنين هي ثمرة نباتات صبّار متسلّقة من جنس Selenicereus."
+   }
+  }
+ },
+ {
+  "id": "P0000442",
+  "points": 200,
+  "subject": "Honeycomb",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Honeycomb",
+  "acceptable_answers": [
+   "Honey comb",
+   "Comb honey",
+   "Beeswax comb",
+   "Honey"
+  ],
+  "explanation": "Rows of waxy cells dripping with golden honey are a slab of honeycomb taken from a bees' nest.",
+  "hint": "Bees build it and fill it with something sweet.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What shape are the cells of a honeycomb?",
+   "options": [
+    "Square",
+    "Triangle",
+    "Hexagon",
+    "Circle"
+   ],
+   "correct_answer": "Hexagon",
+   "acceptable_answers": [],
+   "explanation": "Honey bees build honeycomb as a mass of hexagonal cells made of beeswax.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Vraj Acharya",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fresh_honeycomb_dripping_honey_India.jpg",
+   "focus": [
+    0.3,
+    0.3
+   ],
+   "file": "P0000442_450bf474.jpg"
+  },
+  "source": {
+   "title": "Honeycomb",
+   "url": "https://en.wikipedia.org/wiki/Honeycomb"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "قرص العسل",
+   "acceptable_answers": [
+    "شمع العسل",
+    "خلية العسل",
+    "شهد",
+    "الشهد",
+    "عسل",
+    "قرص شمع"
+   ],
+   "explanation": "صفوف الخلايا الشمعية التي يقطر منها العسل الذهبي هي قطعة من قرص العسل أُخذت من خلية النحل.",
+   "hint": "يبنيه النحل ويملؤه بشيء حلو.",
+   "bonus": {
+    "question": "ما شكل خلايا قرص العسل؟",
+    "options": [
+     "مربع",
+     "مثلث",
+     "سداسي",
+     "دائرة"
+    ],
+    "correct_answer": "سداسي",
+    "acceptable_answers": [],
+    "explanation": "يبني نحل العسل أقراصه من خلايا سداسية الشكل مصنوعة من شمع العسل."
+   }
+  }
+ },
+ {
+  "id": "P0000443",
+  "points": 200,
+  "subject": "Kiwifruit",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Kiwi",
+  "acceptable_answers": [
+   "Kiwifruit",
+   "Kiwi fruit",
+   "Kiwis",
+   "Chinese gooseberry"
+  ],
+  "explanation": "The thin, fuzzy light-brown skin covers a kiwifruit, whose green flesh with tiny black seeds shows when it is cut.",
+  "hint": "Cut it open and you find bright green flesh with tiny black seeds.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Kiwifruit is native to which country?",
+   "options": [
+    "New Zealand",
+    "Australia",
+    "China",
+    "Brazil"
+   ],
+   "correct_answer": "China",
+   "acceptable_answers": [],
+   "explanation": "Kiwifruit is native to central and eastern China; it was first grown commercially in New Zealand in the early 20th century.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 699,
+   "author": "Luc Viatour",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kiwi_(Actinidia_chinensis)_1_Luc_Viatour.jpg",
+   "focus": [
+    0.78,
+    0.32
+   ],
+   "file": "P0000443_ac2ebdb0.jpg"
+  },
+  "source": {
+   "title": "Kiwifruit",
+   "url": "https://en.wikipedia.org/wiki/Kiwifruit"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "كيوي",
+   "acceptable_answers": [
+    "الكيوي",
+    "فاكهة الكيوي",
+    "كيوي فروت"
+   ],
+   "explanation": "القشرة البنية الرقيقة المغطاة بالزغب تغلّف ثمرة الكيوي، ولُبّها أخضر فيه بذور سوداء صغيرة.",
+   "hint": "إذا قطعتها وجدت لُبًّا أخضر زاهيًا فيه بذور سوداء صغيرة.",
+   "bonus": {
+    "question": "ما الموطن الأصلي لفاكهة الكيوي؟",
+    "options": [
+     "نيوزيلندا",
+     "أستراليا",
+     "الصين",
+     "البرازيل"
+    ],
+    "correct_answer": "الصين",
+    "acceptable_answers": [],
+    "explanation": "موطن الكيوي الأصلي وسط الصين وشرقها، وبدأت زراعته التجارية في نيوزيلندا أوائل القرن العشرين."
+   }
+  }
+ },
+ {
+  "id": "P0000444",
+  "points": 200,
+  "subject": "Pine cone",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Pine cone",
+   "Pineapple skin",
+   "Artichoke",
+   "Crocodile skin"
+  ],
+  "correct_answer": "Pine cone",
+  "acceptable_answers": [],
+  "explanation": "Hard, woody, diamond-shaped scales spiralling around a core make up a pine cone lying on fallen pine needles.",
+  "hint": "It falls from a tall evergreen tree with needle-like leaves.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The woody pine cone is the male cone, which produces pollen.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False: the woody cone is the female cone, which produces seeds; the pollen-making male cone is small and short-lived.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 666,
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_pine_cone.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "file": "P0000444_0edab5cf.jpg"
+  },
+  "source": {
+   "title": "Cone (botany)",
+   "url": "https://en.wikipedia.org/wiki/Cone_(botany)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "كوز صنوبر",
+    "قشرة أناناس",
+    "خرشوف",
+    "جلد تمساح"
+   ],
+   "correct_answer": "كوز صنوبر",
+   "acceptable_answers": [],
+   "explanation": "الحراشف الخشبية الصلبة المعيّنة الشكل الملتفّة حول محور هي كوز صنوبر ملقى على إبر الصنوبر المتساقطة.",
+   "hint": "يسقط من شجرة دائمة الخضرة طويلة أوراقها إبرية.",
+   "bonus": {
+    "question": "كوز الصنوبر الخشبي هو المخروط الذكري الذي ينتج حبوب اللقاح.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ: الكوز الخشبي هو المخروط الأنثوي الذي ينتج البذور، أما المخروط الذكري المنتج للّقاح فصغير وقصير العمر."
+   }
+  }
+ },
+ {
+  "id": "P0000445",
+  "points": 200,
+  "subject": "Python skin",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Python (snake)",
+  "acceptable_answers": [
+   "Python",
+   "Snake",
+   "Snake skin",
+   "Python skin",
+   "Burmese python"
+  ],
+  "explanation": "Smooth scaly skin with large brown blotches outlined in dark edges, coiled in loops, belongs to a python.",
+  "hint": "A large constricting reptile with no legs.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Pythons kill their prey with a venomous bite.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False: pythons are non-venomous; they kill prey by coiling around it and constricting it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 690,
+   "author": "Garst, Warren, 1922-2016, photographer",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Python_coiled_in_grass_-_DPLA_-_17cd5cb5b11e13001c066941267547b5.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "file": "P0000445_c1ffa028.jpg"
+  },
+  "source": {
+   "title": "Burmese python",
+   "url": "https://en.wikipedia.org/wiki/Burmese_python"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "ثعبان أصلة (بايثون)",
+   "acceptable_answers": [
+    "أصلة",
+    "الأصلة",
+    "بايثون",
+    "ثعبان",
+    "أفعى",
+    "جلد ثعبان",
+    "حية",
+    "جلد أفعى"
+   ],
+   "explanation": "الجلد الأملس المغطّى بحراشف وبقع بنية كبيرة محاطة بحواف داكنة، والملتف في حلقات، هو جلد ثعبان أصلة (بايثون).",
+   "hint": "زاحف كبير بلا أرجل يعصر فريسته.",
+   "bonus": {
+    "question": "تقتل ثعابين الأصلة فرائسها بلدغة سامة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ: ثعابين الأصلة غير سامة، وتقتل فرائسها بالالتفاف حولها وعصرها."
+   }
+  }
+ },
+ {
+  "id": "P0000446",
+  "points": 200,
+  "subject": "Saffron",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Dried rose petals",
+   "Chili threads",
+   "Saffron",
+   "Red sumac"
+  ],
+  "correct_answer": "Saffron",
+  "acceptable_answers": [],
+  "explanation": "These thin, dark-red threads with yellow-orange tips are dried saffron, the costly spice used in Gulf coffee, rice and sweets.",
+  "hint": "A pinch of it turns rice golden yellow.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which part of the crocus flower are saffron 'threads'?",
+   "options": [
+    "Stigmas",
+    "Petals",
+    "Roots",
+    "Leaves"
+   ],
+   "correct_answer": "Stigmas",
+   "acceptable_answers": [],
+   "explanation": "Saffron threads are the dried crimson stigmas and styles of the saffron crocus flower.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 686,
+   "author": "Hubertl",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Safran-Weinviertel_Niederreiter_2_Gramm_8285.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000446_3aa23c22.jpg"
+  },
+  "source": {
+   "title": "Saffron",
+   "url": "https://en.wikipedia.org/wiki/Saffron"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "بتلات ورد مجففة",
+    "خيوط الفلفل الحار",
+    "زعفران",
+    "سماق أحمر"
+   ],
+   "correct_answer": "زعفران",
+   "acceptable_answers": [],
+   "explanation": "هذه الخيوط الرفيعة الحمراء الداكنة ذات الأطراف الصفراء هي الزعفران المجفف، التابل الغالي الذي يُضاف إلى القهوة العربية والأرز والحلويات.",
+   "hint": "رشة صغيرة منه تُلوّن الأرز بالأصفر الذهبي.",
+   "bonus": {
+    "question": "أي جزء من زهرة الزعفران تمثّله خيوط الزعفران؟",
+    "options": [
+     "المياسم",
+     "البتلات",
+     "الجذور",
+     "الأوراق"
+    ],
+    "correct_answer": "المياسم",
+    "acceptable_answers": [],
+    "explanation": "خيوط الزعفران هي مياسم زهرة الزعفران وأقلامها الحمراء بعد تجفيفها."
+   }
+  }
+ },
+ {
+  "id": "P0000447",
+  "points": 200,
+  "subject": "Sea urchin",
+  "type": "true_false",
+  "question": "This zoomed-in photo shows a porcupine.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "False: the round ball of long black spines held in a hand is a sea urchin, a spiny sea animal.",
+  "hint": "Swimmers try not to step on it on rocky shores.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What do sea urchins mainly feed on?",
+   "options": [
+    "Small fish",
+    "Shrimp",
+    "Algae",
+    "Jellyfish"
+   ],
+   "correct_answer": "Algae",
+   "acceptable_answers": [],
+   "explanation": "Sea urchins feed mainly on algae, crawling slowly over the seabed on their tube feet.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "FroyAgta",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Black_sea_urchin.jpg",
+   "focus": [
+    0.45,
+    0.62
+   ],
+   "file": "P0000447_25a6e60d.jpg"
+  },
+  "source": {
+   "title": "Sea urchin",
+   "url": "https://en.wikipedia.org/wiki/Sea_urchin"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "تُظهر هذه الصورة المقرّبة حيوان النيص (الشيهم).",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "خطأ: الكرة المستديرة المغطّاة بأشواك سوداء طويلة والمحمولة في اليد هي قنفذ البحر، وهو حيوان بحري شوكي.",
+   "hint": "يحرص السبّاحون على ألّا يدوسوا عليه عند الشواطئ الصخرية.",
+   "bonus": {
+    "question": "على ماذا يتغذّى قنفذ البحر في الأساس؟",
+    "options": [
+     "الأسماك الصغيرة",
+     "الروبيان",
+     "الطحالب",
+     "قناديل البحر"
+    ],
+    "correct_answer": "الطحالب",
+    "acceptable_answers": [],
+    "explanation": "يتغذّى قنفذ البحر أساسًا على الطحالب، ويزحف ببطء على قاع البحر بأقدامه الأنبوبية."
+   }
+  }
+ },
+ {
+  "id": "P0000448",
+  "points": 200,
+  "subject": "Star anise",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Star anise",
+  "acceptable_answers": [
+   "Star aniseed",
+   "Badian",
+   "Chinese star anise",
+   "Anise star"
+  ],
+  "explanation": "Woody brown pods shaped like eight-pointed stars, each point holding a shiny seed, are star anise.",
+  "hint": "A spice with a liquorice-like taste, used in biryani and spiced tea.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Until 2012, much of the world's star anise crop was used to make which flu medicine?",
+   "options": [
+    "Aspirin",
+    "Tamiflu",
+    "Penicillin",
+    "Paracetamol"
+   ],
+   "correct_answer": "Tamiflu",
+   "acceptable_answers": [],
+   "explanation": "Roche used up to 90% of the world's star anise crop to make oseltamivir (Tamiflu) until it switched to modified E. coli in 2012.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Sanjay Acharya",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dried_Star_Anise_Fruit_Seeds.jpg",
+   "focus": [
+    0.58,
+    0.42
+   ],
+   "file": "P0000448_59e0a001.jpg"
+  },
+  "source": {
+   "title": "Illicium verum",
+   "url": "https://en.wikipedia.org/wiki/Illicium_verum"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "يانسون نجمي",
+   "acceptable_answers": [
+    "اليانسون النجمي",
+    "باديان",
+    "الباديان",
+    "نجمة اليانسون",
+    "ينسون نجمي",
+    "يانسون",
+    "اليانسون"
+   ],
+   "explanation": "القرون البنية الخشبية التي تشبه نجومًا ثمانية الرؤوس، في كل رأس منها بذرة لامعة، هي اليانسون النجمي.",
+   "hint": "تابل طعمه يشبه عرق السوس، يُضاف إلى البرياني والشاي المبهّر.",
+   "bonus": {
+    "question": "حتى عام 2012، استُخدم جزء كبير من محصول اليانسون النجمي العالمي لصنع أي دواء للإنفلونزا؟",
+    "options": [
+     "الأسبرين",
+     "التاميفلو",
+     "البنسلين",
+     "الباراسيتامول"
+    ],
+    "correct_answer": "التاميفلو",
+    "acceptable_answers": [],
+    "explanation": "استخدمت شركة روش ما يصل إلى 90% من محصول اليانسون النجمي العالمي لصنع دواء أوسيلتاميفير (تاميفلو) حتى تحوّلت عام 2012 إلى بكتيريا معدّلة وراثيًا."
+   }
+  }
+ },
+ {
+  "id": "P0000449",
+  "points": 200,
+  "subject": "Walnut",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Walnut",
+  "acceptable_answers": [
+   "Walnuts",
+   "Walnut kernel",
+   "Walnut seed"
+  ],
+  "explanation": "A wrinkled, brain-like brown kernel standing between two halves of a hard shell is a walnut.",
+  "hint": "Its kernel is often said to look like a tiny brain.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The most commonly eaten walnut, Juglans regia, is called the English walnut or the ... walnut?",
+   "options": [
+    "Indian",
+    "Persian",
+    "Egyptian",
+    "Chinese"
+   ],
+   "correct_answer": "Persian",
+   "acceptable_answers": [],
+   "explanation": "Most walnuts eaten come from the Persian or English walnut, Juglans regia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 593,
+   "author": "Potkettle",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Whole_walnut_kernel_and_shell.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "file": "P0000449_ebc18a21.jpg"
+  },
+  "source": {
+   "title": "Walnut",
+   "url": "https://en.wikipedia.org/wiki/Walnut"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "جوز",
+   "acceptable_answers": [
+    "الجوز",
+    "عين الجمل",
+    "جوزة",
+    "لب الجوز",
+    "جوز عين الجمل"
+   ],
+   "explanation": "اللبّ البني المجعّد الشبيه بالدماغ القائم بين نصفي قشرة صلبة هو حبة جوز (عين الجمل).",
+   "hint": "يُقال كثيرًا إن لبّه يشبه دماغًا صغيرًا.",
+   "bonus": {
+    "question": "الجوز الأكثر أكلًا (Juglans regia) يُسمّى الجوز الإنجليزي أو الجوز ...؟",
+    "options": [
+     "الهندي",
+     "الفارسي",
+     "المصري",
+     "الصيني"
+    ],
+    "correct_answer": "الفارسي",
+    "acceptable_answers": [],
+    "explanation": "معظم الجوز الذي يؤكل من نوع الجوز الفارسي أو الإنجليزي Juglans regia."
+   }
+  }
+ },
+ {
+  "id": "P0000450",
+  "points": 300,
+  "subject": "Artichoke",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Cabbage",
+   "Green rose",
+   "Lettuce",
+   "Artichoke"
+  ],
+  "correct_answer": "Artichoke",
+  "acceptable_answers": [],
+  "explanation": "Tough, overlapping green bracts spiralling around a pale purple centre form the head of a globe artichoke.",
+  "hint": "Cooks peel off its leaves to reach the tender heart.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which part of the artichoke plant do we eat?",
+   "options": [
+    "The root",
+    "The seed pod",
+    "The stem only",
+    "The flower bud"
+   ],
+   "correct_answer": "The flower bud",
+   "acceptable_answers": [],
+   "explanation": "The edible artichoke is the plant's flower bud, eaten before the flowers bloom; the plant is a variety of thistle.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1000,
+   "height": 883,
+   "author": "Keagiles",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Artichoke_ready_to_cook.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "file": "P0000450_c88ed41a.jpg"
+  },
+  "source": {
+   "title": "Artichoke",
+   "url": "https://en.wikipedia.org/wiki/Artichoke"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "ملفوف",
+    "وردة خضراء",
+    "خس",
+    "خرشوف (أرضي شوكي)"
+   ],
+   "correct_answer": "خرشوف (أرضي شوكي)",
+   "acceptable_answers": [],
+   "explanation": "القنابات الخضراء القاسية المتراكبة الملتفّة حول مركز بنفسجي فاتح تشكّل رأس الخرشوف (الأرضي شوكي).",
+   "hint": "ينزع الطهاة أوراقه ليصلوا إلى قلبه الطري.",
+   "bonus": {
+    "question": "أي جزء من نبات الخرشوف نأكله؟",
+    "options": [
+     "الجذر",
+     "قرن البذور",
+     "الساق فقط",
+     "البرعم الزهري"
+    ],
+    "correct_answer": "البرعم الزهري",
+    "acceptable_answers": [],
+    "explanation": "الخرشوف الذي نأكله هو البرعم الزهري للنبات قبل أن تتفتّح أزهاره، والنبات صنف من الشوك."
+   }
+  }
+ },
+ {
+  "id": "P0000451",
+  "points": 300,
+  "subject": "Avocado",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Avocado",
+  "acceptable_answers": [
+   "Avocados",
+   "Hass avocado",
+   "Avocado skin",
+   "Avocado pear"
+  ],
+  "explanation": "Dark, pebbly, purplish-brown skin covers a ripe Hass avocado, whose cut half shows green-gold flesh and a big seed.",
+  "hint": "Its creamy green flesh is mashed to make guacamole.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Botanically, the avocado fruit is a large berry with a single seed.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The avocado's fruit is botanically a large berry containing one large seed.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Avocado_Hass_-_single_and_halved.jpg",
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "file": "P0000451_b77e5a66.jpg"
+  },
+  "source": {
+   "title": "Avocado",
+   "url": "https://en.wikipedia.org/wiki/Avocado"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "أفوكادو",
+   "acceptable_answers": [
+    "الأفوكادو",
+    "افوكادو",
+    "أفوكاتو",
+    "زبدية",
+    "قشر الأفوكادو"
+   ],
+   "explanation": "القشرة الداكنة المحبّبة ذات اللون البني المائل إلى البنفسجي تغطّي ثمرة أفوكادو ناضجة من صنف هاس، ويظهر نصفها المقطوع بلُبّ أخضر ذهبي وبذرة كبيرة.",
+   "hint": "يُهرس لُبّه الأخضر الكريمي لصنع الغواكامولي.",
+   "bonus": {
+    "question": "ثمرة الأفوكادو من الناحية النباتية عنبة كبيرة ذات بذرة واحدة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "ثمرة الأفوكادو نباتيًا عنبة (توتة) كبيرة تحتوي على بذرة واحدة كبيرة."
+   }
+  }
+ },
+ {
+  "id": "P0000452",
+  "points": 300,
+  "subject": "Baklava",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Samosa",
+   "Baklava",
+   "Fried wonton",
+   "Apple turnover"
+  ],
+  "correct_answer": "Baklava",
+  "acceptable_answers": [],
+  "explanation": "Golden triangles of thin, layered pastry glazed with syrup, served with other sweet nut pastries, are pieces of baklava.",
+  "hint": "Paper-thin layers of dough, chopped nuts and syrup or honey.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Baklava is made from layers of which type of pastry?",
+   "options": [
+    "Shortcrust",
+    "Choux",
+    "Brioche",
+    "Filo"
+   ],
+   "correct_answer": "Filo",
+   "acceptable_answers": [],
+   "explanation": "Baklava is a layered dessert made of filo pastry filled with chopped nuts and sweetened with syrup or honey.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 872,
+   "author": "Chitrapa",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Baklava_displayed_on_a_white_plate.jpg",
+   "focus": [
+    0.75,
+    0.65
+   ],
+   "file": "P0000452_1e745fa4.jpg"
+  },
+  "source": {
+   "title": "Baklava",
+   "url": "https://en.wikipedia.org/wiki/Baklava"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "سمبوسة",
+    "بقلاوة",
+    "ونتون مقلي",
+    "فطيرة تفاح"
+   ],
+   "correct_answer": "بقلاوة",
+   "acceptable_answers": [],
+   "explanation": "المثلثات الذهبية من العجين الرقيق المتعدّد الطبقات والمغطّى بالقطر، مع معجّنات حلوة أخرى بالمكسرات، هي قطع من البقلاوة.",
+   "hint": "طبقات رقيقة جدًا من العجين مع مكسرات مفرومة وقطر أو عسل.",
+   "bonus": {
+    "question": "من أي نوع من العجين تُصنع طبقات البقلاوة؟",
+    "options": [
+     "عجينة التارت الهشّة",
+     "عجينة الشو",
+     "عجينة البريوش",
+     "عجينة الفيلو (الرقاق)"
+    ],
+    "correct_answer": "عجينة الفيلو (الرقاق)",
+    "acceptable_answers": [],
+    "explanation": "البقلاوة حلوى من طبقات عجينة الفيلو (الرقاق) محشوة بالمكسرات المفرومة ومحلّاة بالقطر أو العسل."
+   }
+  }
+ },
+ {
+  "id": "P0000453",
+  "points": 300,
+  "subject": "Camel",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Camel",
+  "acceptable_answers": [
+   "Dromedary",
+   "Arabian camel",
+   "Camels",
+   "Camel fur",
+   "Camel calf"
+  ],
+  "explanation": "Shaggy sandy-brown hair over a big body and long knobbly legs belongs to a dromedary camel, here with its calf in the desert.",
+  "hint": "Called the 'ship of the desert'.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The dromedary's hump is made mainly of what?",
+   "options": [
+    "Water",
+    "Muscle",
+    "Bone",
+    "Fat"
+   ],
+   "correct_answer": "Fat",
+   "acceptable_answers": [],
+   "explanation": "The hump is made of fat bound together by fibrous tissue, not stored water.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Manojkiri photography",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arabian_Camel_in_Kuwait.jpg",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "file": "P0000453_e0d0f5b7.jpg"
+  },
+  "source": {
+   "title": "Dromedary",
+   "url": "https://en.wikipedia.org/wiki/Dromedary"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "جمل",
+   "acceptable_answers": [
+    "الجمل",
+    "ناقة",
+    "الناقة",
+    "بعير",
+    "إبل",
+    "الإبل",
+    "جمل عربي",
+    "وبر الجمل",
+    "حوار"
+   ],
+   "explanation": "الوبر البني الرملي الكثيف على جسم ضخم وأرجل طويلة معقودة هو وبر ناقة عربية (جمل وحيد السنام) مع صغيرها في الصحراء.",
+   "hint": "يُلقّب بسفينة الصحراء.",
+   "bonus": {
+    "question": "مِمَّ يتكوّن سنام الجمل العربي في الأساس؟",
+    "options": [
+     "الماء",
+     "العضلات",
+     "العظام",
+     "الدهن"
+    ],
+    "correct_answer": "الدهن",
+    "acceptable_answers": [],
+    "explanation": "يتكوّن السنام من دهن تربطه أنسجة ليفية، وليس من ماء مخزّن."
+   }
+  }
+ },
+ {
+  "id": "P0000454",
+  "points": 300,
+  "subject": "Cloves",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Black peppercorns",
+   "Cloves",
+   "Cumin seeds",
+   "Juniper berries"
+  ],
+  "correct_answer": "Cloves",
+  "acceptable_answers": [],
+  "explanation": "Small dark-brown spikes, each topped by a round bud with four little points, are whole cloves.",
+  "hint": "A nail-shaped spice with a strong, numbing taste, used in rice dishes and spiced coffee.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Clove trees are native to which islands?",
+   "options": [
+    "Canary Islands",
+    "Maldives",
+    "Galápagos Islands",
+    "Maluku (Spice) Islands"
+   ],
+   "correct_answer": "Maluku (Spice) Islands",
+   "acceptable_answers": [],
+   "explanation": "Cloves are the flower buds of Syzygium aromaticum, native to the Maluku Islands (Moluccas) of Indonesia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 710,
+   "author": "Jacek Halicki",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2023_Go%C5%BAdziki.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0000454_48be0d29.jpg"
+  },
+  "source": {
+   "title": "Clove",
+   "url": "https://en.wikipedia.org/wiki/Clove"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "حبوب فلفل أسود",
+    "قرنفل",
+    "بذور كمّون",
+    "توت العرعر"
+   ],
+   "correct_answer": "قرنفل",
+   "acceptable_answers": [],
+   "explanation": "الأعواد البنية الداكنة الصغيرة التي يعلو كلًّا منها برعم مستدير بأربعة رؤوس صغيرة هي القرنفل.",
+   "hint": "تابل على شكل مسمار له طعم قوي مخدّر قليلًا، يُضاف إلى الأرز والقهوة المبهّرة.",
+   "bonus": {
+    "question": "ما موطن أشجار القرنفل الأصلي؟",
+    "options": [
+     "جزر الكناري",
+     "جزر المالديف",
+     "جزر غالاباغوس",
+     "جزر الملوك (جزر التوابل)"
+    ],
+    "correct_answer": "جزر الملوك (جزر التوابل)",
+    "acceptable_answers": [],
+    "explanation": "القرنفل براعم زهرية لشجرة Syzygium aromaticum، وموطنها الأصلي جزر الملوك في إندونيسيا."
+   }
+  }
+ },
+ {
+  "id": "P0000455",
+  "points": 300,
+  "subject": "Fish scales",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Sequined fabric",
+   "Snake skin",
+   "Fish scales",
+   "Crumpled foil"
+  ],
+  "correct_answer": "Fish scales",
+  "acceptable_answers": [],
+  "explanation": "Rows of small, shiny, overlapping silver plates ending in a blue-grey tail fin are the scales of a fish.",
+  "hint": "Its owner was swimming in a river only hours before.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The placoid scales of sharks and rays are structurally similar to what?",
+   "options": [
+    "Feathers",
+    "Hair",
+    "Teeth",
+    "Fingernails"
+   ],
+   "correct_answer": "Teeth",
+   "acceptable_answers": [],
+   "explanation": "Shark and ray scales, called dermal denticles, are structurally homologous with vertebrate teeth.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "USFWSAlaska",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Silver_scales_(35821584865).jpg",
+   "focus": [
+    0.45,
+    0.68
+   ],
+   "file": "P0000455_09ae6363.jpg"
+  },
+  "source": {
+   "title": "Fish scale",
+   "url": "https://en.wikipedia.org/wiki/Fish_scale"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "قماش مطرّز بالترتر",
+    "جلد ثعبان",
+    "قشور سمكة",
+    "ورق ألمنيوم مجعّد"
+   ],
+   "correct_answer": "قشور سمكة",
+   "acceptable_answers": [],
+   "explanation": "الصفوف من الصفائح الفضية الصغيرة اللامعة المتراكبة التي تنتهي بزعنفة ذيل رمادية زرقاء هي قشور سمكة.",
+   "hint": "كان صاحبها يسبح في النهر قبل ساعات فقط.",
+   "bonus": {
+    "question": "تشبه قشور أسماك القرش والراي في بنيتها أي شيء؟",
+    "options": [
+     "الريش",
+     "الشعر",
+     "الأسنان",
+     "الأظافر"
+    ],
+    "correct_answer": "الأسنان",
+    "acceptable_answers": [],
+    "explanation": "قشور القرش والراي، وتُسمّى الأسنان الجلدية، مماثلة في بنيتها لأسنان الفقاريات."
+   }
+  }
+ },
+ {
+  "id": "P0000456",
+  "points": 300,
+  "subject": "Kunafa",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Hash browns",
+   "Fried noodles",
+   "Kunafa",
+   "Shredded coconut"
+  ],
+  "correct_answer": "Kunafa",
+  "acceptable_answers": [],
+  "explanation": "Fine golden threads of baked pastry pressed into a round tray are kunafa, the Arab dessert layered with cheese and soaked in syrup.",
+  "hint": "An Arab dessert of spun pastry and cheese, popular in Ramadan.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The popular cheese kunafa 'Nabulsiyeh' originated in which Palestinian city?",
+   "options": [
+    "Jaffa",
+    "Hebron",
+    "Nablus",
+    "Gaza"
+   ],
+   "correct_answer": "Nablus",
+   "acceptable_answers": [],
+   "explanation": "Knafeh Nabulsiyeh, the most common variant in Jordan and Palestine, originated in the city of Nablus.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 771,
+   "author": "Gpkp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kunafa,_Bangalore_(2025)_03.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000456_b7b38bab.jpg"
+  },
+  "source": {
+   "title": "Knafeh",
+   "url": "https://en.wikipedia.org/wiki/Knafeh"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "بطاطس مبشورة مقلية",
+    "نودلز مقلية",
+    "كنافة",
+    "جوز هند مبشور"
+   ],
+   "correct_answer": "كنافة",
+   "acceptable_answers": [],
+   "explanation": "الخيوط الذهبية الرفيعة من العجين المخبوز والمضغوطة في صينية مستديرة هي الكنافة، الحلوى العربية المحشوة بالجبن والمسقية بالقطر.",
+   "hint": "حلوى عربية من العجين المبروم والجبن، تشتهر في رمضان.",
+   "bonus": {
+    "question": "في أي مدينة فلسطينية نشأت الكنافة «النابلسية» الشهيرة بالجبن؟",
+    "options": [
+     "يافا",
+     "الخليل",
+     "نابلس",
+     "غزة"
+    ],
+    "correct_answer": "نابلس",
+    "acceptable_answers": [],
+    "explanation": "نشأت الكنافة النابلسية، أشهر أنواع الكنافة في الأردن وفلسطين، في مدينة نابلس."
+   }
+  }
+ },
+ {
+  "id": "P0000457",
+  "points": 300,
+  "subject": "Okra",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Okra",
+   "Green beans",
+   "Green chili peppers",
+   "Snow peas"
+  ],
+  "correct_answer": "Okra",
+  "acceptable_answers": [],
+  "explanation": "Ridged, slightly fuzzy green pods with pointed tips and a cap at the stem end are okra, used in the stew bamya.",
+  "hint": "Cooked with tomato and meat, it makes a well-known Arab stew; it turns slimy when cut.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In some English-speaking countries, okra is called lady's ... what?",
+   "options": [
+    "Slippers",
+    "Gloves",
+    "Fingers",
+    "Hats"
+   ],
+   "correct_answer": "Fingers",
+   "acceptable_answers": [],
+   "explanation": "Okra (Abelmoschus esculentus) is known in some English-speaking countries as lady's fingers.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "ArionStar",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Quiabo.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "file": "P0000457_06b4c785.jpg"
+  },
+  "source": {
+   "title": "Okra",
+   "url": "https://en.wikipedia.org/wiki/Okra"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "بامية",
+    "فاصوليا خضراء",
+    "فلفل أخضر حار",
+    "بازلاء سكرية"
+   ],
+   "correct_answer": "بامية",
+   "acceptable_answers": [],
+   "explanation": "القرون الخضراء المضلّعة الزغبية قليلًا ذات الأطراف المدببة والقمع عند الساق هي البامية.",
+   "hint": "تُطبخ مع الطماطم واللحم في يخنة عربية معروفة، وتصبح لزجة عند تقطيعها.",
+   "bonus": {
+    "question": "في بعض البلدان الناطقة بالإنجليزية تُسمّى البامية «... السيدة». ما الكلمة الناقصة؟",
+    "options": [
+     "خُفّ",
+     "قفّازات",
+     "أصابع",
+     "قبّعات"
+    ],
+    "correct_answer": "أصابع",
+    "acceptable_answers": [],
+    "explanation": "تُعرف البامية في بعض البلدان الناطقة بالإنجليزية باسم lady's fingers أي «أصابع السيدة»."
+   }
+  }
+ },
+ {
+  "id": "P0000458",
+  "points": 300,
+  "subject": "Red onion",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Red onion",
+  "acceptable_answers": [
+   "Onion",
+   "Purple onion",
+   "Red onions",
+   "Cut onion"
+  ],
+  "explanation": "White layers edged with purple, stacked in curved rings around a pale core, are the inside of a red onion cut in half.",
+  "hint": "Cutting it often makes people's eyes water.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Compared with white or yellow onions, red onions usually taste ...?",
+   "options": [
+    "Sweeter",
+    "Saltier",
+    "More bitter",
+    "More sour"
+   ],
+   "correct_answer": "Sweeter",
+   "acceptable_answers": [],
+   "explanation": "Red onions are sweeter than white or yellow onions because they have low levels of pyruvic acid and sulfur compounds.",
+   "points": 100
+  },
+  "photo": {
+   "width": 623,
+   "height": 1024,
+   "author": "Amada44",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Red_onion_cut.jpg",
+   "focus": [
+    0.55,
+    0.65
+   ],
+   "file": "P0000458_25e6ad98.jpg"
+  },
+  "source": {
+   "title": "Red onion",
+   "url": "https://en.wikipedia.org/wiki/Red_onion"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "بصل أحمر",
+   "acceptable_answers": [
+    "بصل",
+    "البصل",
+    "بصلة",
+    "البصل الأحمر",
+    "بصل بنفسجي",
+    "بصلة حمراء"
+   ],
+   "explanation": "الطبقات البيضاء ذات الحواف البنفسجية المتراصّة في حلقات منحنية حول قلب شاحب هي داخل بصلة حمراء مقطوعة نصفين.",
+   "hint": "تقطيعه يجعل العيون تدمع غالبًا.",
+   "bonus": {
+    "question": "مقارنةً بالبصل الأبيض أو الأصفر، يكون طعم البصل الأحمر عادةً ...؟",
+    "options": [
+     "أحلى",
+     "أكثر ملوحة",
+     "أكثر مرارة",
+     "أكثر حموضة"
+    ],
+    "correct_answer": "أحلى",
+    "acceptable_answers": [],
+    "explanation": "البصل الأحمر أحلى من الأبيض والأصفر لقلّة حمض البيروفيك ومركّبات الكبريت فيه."
+   }
+  }
+ },
+ {
+  "id": "P0000459",
+  "points": 300,
+  "subject": "Sugar cubes",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Sugar cubes",
+  "acceptable_answers": [
+   "Sugar cube",
+   "Sugar",
+   "Sugar lumps",
+   "Cube sugar"
+  ],
+  "explanation": "Small white cubes with a sparkling, grainy surface are sugar cubes, made of pressed sugar granules.",
+  "hint": "Some people drop one or two into their tea.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which century were sugar cubes invented?",
+   "options": [
+    "16th century",
+    "17th century",
+    "19th century",
+    "20th century"
+   ],
+   "correct_answer": "19th century",
+   "acceptable_answers": [],
+   "explanation": "Sugar cubes were invented in the early 19th century, because hard sugarloaves were difficult to break into even pieces.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 640,
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:W%C3%BCrfelzucker_--_2018_--_3564.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "file": "P0000459_3ed36abb.jpg"
+  },
+  "source": {
+   "title": "Sugar cube",
+   "url": "https://en.wikipedia.org/wiki/Sugar_cube"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "مكعبات سكر",
+   "acceptable_answers": [
+    "سكر مكعبات",
+    "مكعبات السكر",
+    "سكر",
+    "مكعب سكر",
+    "قوالب سكر",
+    "سكر قوالب"
+   ],
+   "explanation": "المكعبات البيضاء الصغيرة ذات السطح الحبيبي اللامع هي مكعبات سكر مصنوعة من حبيبات السكر المضغوطة.",
+   "hint": "يضع بعض الناس واحدًا أو اثنين منها في الشاي.",
+   "bonus": {
+    "question": "في أي قرن اختُرعت مكعبات السكر؟",
+    "options": [
+     "القرن السادس عشر",
+     "القرن السابع عشر",
+     "القرن التاسع عشر",
+     "القرن العشرون"
+    ],
+    "correct_answer": "القرن التاسع عشر",
+    "acceptable_answers": [],
+    "explanation": "اختُرعت مكعبات السكر في أوائل القرن التاسع عشر لصعوبة تكسير أقماع السكر الصلبة إلى قطع متساوية."
+   }
+  }
+ },
+ {
+  "id": "P0000460",
+  "points": 400,
+  "subject": "Dallah (Arabic coffee pot)",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Incense burner",
+   "Dallah",
+   "Brass tray",
+   "Lantern"
+  ],
+  "correct_answer": "Dallah",
+  "acceptable_answers": [],
+  "explanation": "The engraved metal body with a long beak-like spout and a tall lid belongs to a dallah, the Arabic coffee pot.",
+  "hint": "Hosts pour from it into small handle-less cups.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The dallah appears on the national flags of the Gulf countries.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False: the dallah is a symbol of Gulf identity shown in public artworks and on coins, not on national flags.",
+   "points": 100
+  },
+  "photo": {
+   "width": 686,
+   "height": 1024,
+   "author": "Bluehillies",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arabic_dallah_(coffee_pot).jpg",
+   "focus": [
+    0.68,
+    0.63
+   ],
+   "file": "P0000460_45c747ae.jpg"
+  },
+  "source": {
+   "title": "Dallah (coffee pot)",
+   "url": "https://en.wikipedia.org/wiki/Dallah_(coffee_pot)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "مبخرة",
+    "دلة",
+    "صينية نحاس",
+    "فانوس"
+   ],
+   "correct_answer": "دلة",
+   "acceptable_answers": [],
+   "explanation": "الجسم المعدني المنقوش ذو الصنبور الطويل الشبيه بالمنقار والغطاء العالي هو دلة القهوة العربية.",
+   "hint": "يصبّ منها المضيف في فناجين صغيرة بلا مقابض.",
+   "bonus": {
+    "question": "تظهر الدلة على الأعلام الوطنية لدول الخليج.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ: الدلة رمز للهوية الخليجية يظهر في المجسمات الفنية العامة وعلى العملات المعدنية، لا على الأعلام الوطنية."
+   }
+  }
+ },
+ {
+  "id": "P0000461",
+  "points": 400,
+  "subject": "Loofah",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Loofah",
+  "acceptable_answers": [
+   "Luffa",
+   "Loofa",
+   "Loofah sponge",
+   "Luffa gourd",
+   "Sponge gourd"
+  ],
+  "explanation": "A tangled net of tough plant fibres inside a dried, ridged fruit is a loofah, the source of the natural bath sponge.",
+  "hint": "Once dried and peeled, it is used to scrub the skin in the bath.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The loofah plant belongs to which plant family?",
+   "options": [
+    "Gourd family",
+    "Palm family",
+    "Rose family",
+    "Grass family"
+   ],
+   "correct_answer": "Gourd family",
+   "acceptable_answers": [],
+   "explanation": "Luffa is a genus of vines in the pumpkin, squash and gourd family, Cucurbitaceae.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Fumikas Sagisavas",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Loofah_sponge_(2).jpg",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "file": "P0000461_3513ed9b.jpg"
+  },
+  "source": {
+   "title": "Luffa",
+   "url": "https://en.wikipedia.org/wiki/Luffa"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "ليفة (لوف)",
+   "acceptable_answers": [
+    "ليفة",
+    "الليفة",
+    "لوف",
+    "اللوف",
+    "ليف",
+    "قرع الليف",
+    "ليفة طبيعية",
+    "لوفة"
+   ],
+   "explanation": "الشبكة المتشابكة من الألياف النباتية القوية داخل ثمرة مجففة مضلّعة هي اللوف، مصدر الليفة الطبيعية للاستحمام.",
+   "hint": "بعد تجفيفها وتقشيرها تُستخدم لفرك الجسم عند الاستحمام.",
+   "bonus": {
+    "question": "إلى أي فصيلة نباتية ينتمي نبات اللوف؟",
+    "options": [
+     "الفصيلة القرعية",
+     "الفصيلة النخيلية",
+     "الفصيلة الوردية",
+     "الفصيلة النجيلية"
+    ],
+    "correct_answer": "الفصيلة القرعية",
+    "acceptable_answers": [],
+    "explanation": "اللوف جنس من النباتات المتسلّقة في فصيلة القرع والكوسا واليقطين (القرعية)."
+   }
+  }
+ },
+ {
+  "id": "P0000462",
+  "points": 400,
+  "subject": "Pangolin",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Armadillo",
+   "Pangolin",
+   "Anteater",
+   "Tortoise"
+  ],
+  "correct_answer": "Pangolin",
+  "acceptable_answers": [],
+  "explanation": "Overlapping grey-brown scales covering the back and a long tail belong to a pangolin, here climbing in a tree.",
+  "hint": "A shy mammal that eats insects with a very long tongue.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Pangolin scales are made of keratin, the same material as human what?",
+   "options": [
+    "Bones",
+    "Teeth",
+    "Muscles",
+    "Fingernails"
+   ],
+   "correct_answer": "Fingernails",
+   "acceptable_answers": [],
+   "explanation": "Pangolins are covered in large protective scales of keratin, the protein that also makes up our nails and hair.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Frendi Apen Irawan",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Trenggiling_Sunda_Sunda_Pangolin_Manis_javanica.jpg",
+   "focus": [
+    0.72,
+    0.5
+   ],
+   "file": "P0000462_6ac7dcd8.jpg"
+  },
+  "source": {
+   "title": "Pangolin",
+   "url": "https://en.wikipedia.org/wiki/Pangolin"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "مدرّع (أرماديلو)",
+    "آكل النمل الحرشفي (البنغول)",
+    "آكل النمل",
+    "سلحفاة"
+   ],
+   "correct_answer": "آكل النمل الحرشفي (البنغول)",
+   "acceptable_answers": [],
+   "explanation": "الحراشف الرمادية البنية المتراكبة التي تغطّي الظهر والذيل الطويل هي حراشف البنغول، وهو هنا يتسلّق شجرة.",
+   "hint": "ثديي خجول يتغذّى على الحشرات بلسانه الطويل جدًا.",
+   "bonus": {
+    "question": "حراشف البنغول مصنوعة من الكيراتين، وهي المادة نفسها التي تتكوّن منها أي أجزاء في جسم الإنسان؟",
+    "options": [
+     "العظام",
+     "الأسنان",
+     "العضلات",
+     "الأظافر"
+    ],
+    "correct_answer": "الأظافر",
+    "acceptable_answers": [],
+    "explanation": "يكسو البنغولَ حراشفُ واقية كبيرة من الكيراتين، وهو البروتين الذي تتكوّن منه أظافرنا وشعرنا."
+   }
+  }
+ },
+ {
+  "id": "P0000463",
+  "points": 400,
+  "subject": "Bath sponge",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Swiss cheese",
+   "Pumice stone",
+   "Bath sponge",
+   "Honeycomb toffee"
+  ],
+  "correct_answer": "Bath sponge",
+  "acceptable_answers": [],
+  "explanation": "Soft yellow material riddled with round holes of many sizes, shaped into a hand-sized block, is a bath sponge.",
+  "hint": "It soaks up water and is used for washing.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Household sponges were originally made from what?",
+   "options": [
+    "Sea sponges",
+    "Tree bark",
+    "Cotton",
+    "Rubber trees"
+   ],
+   "correct_answer": "Sea sponges",
+   "acceptable_answers": [],
+   "explanation": "Sponges were originally made from natural sea sponges; today most are made from synthetic materials.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Johan",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sponge-viscose.jpg",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "file": "P0000463_51cef31a.jpg"
+  },
+  "source": {
+   "title": "Sponge (tool)",
+   "url": "https://en.wikipedia.org/wiki/Sponge_(tool)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "جبن سويسري",
+    "حجر الخفّاف",
+    "إسفنجة استحمام",
+    "حلوى قرص العسل"
+   ],
+   "correct_answer": "إسفنجة استحمام",
+   "acceptable_answers": [],
+   "explanation": "المادة الصفراء الطرية المليئة بثقوب مستديرة مختلفة الأحجام والمشكّلة في قطعة بحجم الكف هي إسفنجة استحمام.",
+   "hint": "تمتص الماء وتُستخدم في الغسل.",
+   "bonus": {
+    "question": "من أي شيء كانت الإسفنجات المنزلية تُصنع في الأصل؟",
+    "options": [
+     "الإسفنج البحري",
+     "لحاء الأشجار",
+     "القطن",
+     "أشجار المطاط"
+    ],
+    "correct_answer": "الإسفنج البحري",
+    "acceptable_answers": [],
+    "explanation": "كانت الإسفنجات تُصنع في الأصل من الإسفنج البحري الطبيعي، ومعظمها اليوم من مواد صناعية."
+   }
+  }
+ },
+ {
+  "id": "P0000464",
+  "points": 400,
+  "subject": "Sunflower seed head",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Lotus seed pod",
+   "Pine cone",
+   "Artichoke",
+   "Sunflower head"
+  ],
+  "correct_answer": "Sunflower head",
+  "acceptable_answers": [],
+  "explanation": "Seeds packed in crossing spiral rows inside a ring of pointed bracts form a dried sunflower head.",
+  "hint": "Before it dried, this big flower head was bright yellow; its seeds are a popular snack.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Where was the common sunflower first domesticated?",
+   "options": [
+    "The Americas",
+    "Africa",
+    "Australia",
+    "East Asia"
+   ],
+   "correct_answer": "The Americas",
+   "acceptable_answers": [],
+   "explanation": "The common sunflower was first domesticated in the Americas.",
+   "points": 100
+  },
+  "photo": {
+   "width": 900,
+   "height": 711,
+   "author": "Besser, Jerome F",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:(Close-up_of_sunflower_head.)_-_DPLA_-_4e94c89af31d8637ee2ff3fd9d310cd7.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0000464_82198c52.jpg"
+  },
+  "source": {
+   "title": "Common sunflower",
+   "url": "https://en.wikipedia.org/wiki/Common_sunflower"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "قرن بذور اللوتس",
+    "كوز صنوبر",
+    "خرشوف",
+    "قرص دوار الشمس"
+   ],
+   "correct_answer": "قرص دوار الشمس",
+   "acceptable_answers": [],
+   "explanation": "البذور المتراصّة في صفوف حلزونية متقاطعة داخل حلقة من الأوراق المدببة تشكّل قرص زهرة دوار الشمس بعد جفافه.",
+   "hint": "قبل أن يجف كان رأس هذه الزهرة الكبيرة أصفر زاهيًا، وبذوره تسلية شائعة.",
+   "bonus": {
+    "question": "أين استُزرع دوار الشمس الشائع لأول مرة؟",
+    "options": [
+     "الأمريكيتان",
+     "أفريقيا",
+     "أستراليا",
+     "شرق آسيا"
+    ],
+    "correct_answer": "الأمريكيتان",
+    "acceptable_answers": [],
+    "explanation": "استُزرع دوار الشمس الشائع أول مرة في الأمريكيتين."
+   }
+  }
+ },
+ {
+  "id": "P0000465",
+  "points": 500,
+  "subject": "Agarwood (oud)",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Sandalwood",
+   "Cinnamon bark",
+   "Driftwood",
+   "Oud (agarwood)"
+  ],
+  "correct_answer": "Oud (agarwood)",
+  "acceptable_answers": [],
+  "explanation": "Dark streaks of resin running through pale chips of wood mark agarwood, the fragrant oud burned as incense.",
+  "hint": "In the Gulf, chips of it are burned in a mabkhara to perfume clothes and homes.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Agarwood's fragrant resin forms after Aquilaria trees are infected by what?",
+   "options": [
+    "Termites",
+    "Lightning strikes",
+    "Sea water",
+    "A mould (fungus)"
+   ],
+   "correct_answer": "A mould (fungus)",
+   "acceptable_answers": [],
+   "explanation": "The tree secretes the fragrant resin to fight an infection by a mould, Phaeoacremonium parasitica.",
+   "points": 100
+  },
+  "photo": {
+   "width": 876,
+   "height": 567,
+   "author": "Hafizmuar at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Agarwood_top_grade.jpg",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "file": "P0000465_0bb4c3c7.jpg"
+  },
+  "source": {
+   "title": "Agarwood",
+   "url": "https://en.wikipedia.org/wiki/Agarwood"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "خشب الصندل",
+    "لحاء القرفة",
+    "خشب طافٍ من البحر",
+    "العود (خشب العود)"
+   ],
+   "correct_answer": "العود (خشب العود)",
+   "acceptable_answers": [],
+   "explanation": "العروق الداكنة من الراتنج التي تتخلّل رقائق الخشب الفاتحة هي علامة خشب العود العطري الذي يُحرق بخورًا.",
+   "hint": "في الخليج تُحرق رقائقه في المبخرة لتعطير الملابس والبيوت.",
+   "bonus": {
+    "question": "يتكوّن راتنج العود العطري بعد أن تُصاب أشجار الأكويلاريا بماذا؟",
+    "options": [
+     "النمل الأبيض",
+     "صواعق البرق",
+     "مياه البحر",
+     "عفن (فطر)"
+    ],
+    "correct_answer": "عفن (فطر)",
+    "acceptable_answers": [],
+    "explanation": "تفرز الشجرة الراتنج العطري لمقاومة إصابتها بنوع من العفن يُسمّى Phaeoacremonium parasitica."
+   }
+  }
+ },
+ {
+  "id": "P0000466",
+  "points": 500,
+  "subject": "Saker falcon feathers",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Falcon",
+  "acceptable_answers": [
+   "Saker falcon",
+   "Saker",
+   "Falcon feathers",
+   "Falcon's feathers"
+  ],
+  "explanation": "Creamy white feathers streaked with brown teardrop marks cover the chest of a saker falcon, the falcon prized in Arab falconry.",
+  "hint": "A bird of prey prized in Gulf hunting traditions.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Besides the UAE and Mongolia, the saker falcon is the national bird of which European country?",
+   "options": [
+    "Hungary",
+    "Spain",
+    "Norway",
+    "Greece"
+   ],
+   "correct_answer": "Hungary",
+   "acceptable_answers": [],
+   "explanation": "The saker falcon is the national bird of Hungary, the United Arab Emirates and Mongolia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 689,
+   "author": "Quartl",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Falco_cherrug_cherrug_qtl1.jpg",
+   "focus": [
+    0.35,
+    0.7
+   ],
+   "file": "P0000466_598b5f01.jpg"
+  },
+  "source": {
+   "title": "Saker falcon",
+   "url": "https://en.wikipedia.org/wiki/Saker_falcon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "صقر",
+   "acceptable_answers": [
+    "الصقر",
+    "صقر حر",
+    "حر",
+    "الحر",
+    "ريش صقر",
+    "ريش الصقر",
+    "صقر الغزال"
+   ],
+   "explanation": "الريش الأبيض الكريمي المخطّط بعلامات بنية على شكل دموع يغطّي صدر صقر حر، الصقر الذي يعتز به الصقّارون العرب.",
+   "hint": "طائر جارح له مكانة كبيرة في تقاليد القنص في الخليج.",
+   "bonus": {
+    "question": "إلى جانب الإمارات ومنغوليا، الصقر الحر هو الطائر الوطني لأي دولة أوروبية؟",
+    "options": [
+     "المجر",
+     "إسبانيا",
+     "النرويج",
+     "اليونان"
+    ],
+    "correct_answer": "المجر",
+    "acceptable_answers": [],
+    "explanation": "الصقر الحر هو الطائر الوطني للمجر والإمارات العربية المتحدة ومنغوليا."
+   }
+  }
+ },
+ {
+  "id": "P0000467",
+  "points": 500,
+  "subject": "Frankincense",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Frankincense",
+  "acceptable_answers": [
+   "Frankincense resin",
+   "Olibanum",
+   "Luban",
+   "Incense",
+   "Boswellia resin"
+  ],
+  "explanation": "Pale, translucent lumps of dried tree sap piled together are frankincense, an aromatic resin burned as incense.",
+  "hint": "It is burned on charcoal for its scent; Oman's Dhofar region is famous for it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The word 'frankincense' comes from Old French meaning 'high-quality incense'.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Frankincense comes from the Old French 'franc encens', meaning high-quality incense.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 710,
+   "author": "No machine-readable author provided. Gaius Cornelius assumed (based on copyright claims).",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Frankincense.JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000467_7d34e921.jpg"
+  },
+  "source": {
+   "title": "Frankincense",
+   "url": "https://en.wikipedia.org/wiki/Frankincense"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "لبان",
+   "acceptable_answers": [
+    "اللبان",
+    "لبان ظفاري",
+    "اللبان الظفاري",
+    "لبان ذكر",
+    "بخور اللبان",
+    "كندر",
+    "بخور"
+   ],
+   "explanation": "الكتل الشاحبة الشفافة من عصارة الشجر المجففة المكوّمة معًا هي اللبان، الراتنج العطري الذي يُحرق بخورًا.",
+   "hint": "يُحرق على الجمر لرائحته، وتشتهر به منطقة ظفار في عُمان.",
+   "bonus": {
+    "question": "كلمة frankincense (اللبان بالإنجليزية) مأخوذة من الفرنسية القديمة وتعني «البخور العالي الجودة».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الكلمة مأخوذة من الفرنسية القديمة «franc encens» أي البخور العالي الجودة."
+   }
+  }
+ },
+ {
+  "id": "P0000468",
+  "points": 500,
+  "subject": "Lychee",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Lychee",
+  "acceptable_answers": [
+   "Litchi",
+   "Lichee",
+   "Lychees",
+   "Lychee skin"
+  ],
+  "explanation": "A rough pink-red shell with tiny bumps and points covers a lychee, shown with its white flesh and shiny brown seed.",
+  "hint": "Peel off its rough shell to find sweet, juicy white flesh around a dark seed.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The aroma of lychee is often compared to which flower?",
+   "options": [
+    "Tulip",
+    "Rose",
+    "Lily",
+    "Lavender"
+   ],
+   "correct_answer": "Rose",
+   "acceptable_answers": [],
+   "explanation": "Lychees have a sweet, mildly tart taste and a floral aroma often described as rose-like.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lychee_fruits_and_seed.jpg",
+   "focus": [
+    0.27,
+    0.5
+   ],
+   "file": "P0000468_21418fbc.jpg"
+  },
+  "source": {
+   "title": "Lychee",
+   "url": "https://en.wikipedia.org/wiki/Lychee"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "ليتشي",
+   "acceptable_answers": [
+    "الليتشي",
+    "ليتشى",
+    "قشر الليتشي",
+    "ليتشي صيني"
+   ],
+   "explanation": "القشرة الحمراء الفاتحة الخشنة ذات النتوءات والرؤوس الصغيرة تغطّي ثمرة الليتشي، وتظهر معها لُبّها الأبيض وبذرتها البنية اللامعة.",
+   "hint": "انزع قشرتها الخشنة لتجد لُبًّا أبيض حلوًا عصيريًا حول بذرة داكنة.",
+   "bonus": {
+    "question": "تُشبَّه رائحة الليتشي غالبًا برائحة أي زهرة؟",
+    "options": [
+     "التوليب",
+     "الورد",
+     "الزنبق",
+     "الخزامى"
+    ],
+    "correct_answer": "الورد",
+    "acceptable_answers": [],
+    "explanation": "لليتشي طعم حلو مائل للحموضة قليلًا ورائحة زهرية تُوصف غالبًا بأنها تشبه الورد."
+   }
+  }
+ },
+ {
+  "id": "P0000469",
+  "points": 500,
+  "subject": "Peacock feather",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Peacock feather",
+  "acceptable_answers": [
+   "Peacock feathers",
+   "Peacock",
+   "Peafowl feather",
+   "Peacock tail"
+  ],
+  "explanation": "Long bronze-green feather strands around a blue and gold eyespot belong to the tail train of a peacock.",
+  "hint": "It comes from a bird that fans out a spectacular tail to show off.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Despite its long train, the male Indian peafowl is able to fly.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The peacock can fly despite its long train; it flies up into tall trees to roost.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 726,
+   "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Peacock_feathers._(8315379513).jpg",
+   "focus": [
+    0.72,
+    0.5
+   ],
+   "file": "P0000469_ac45d101.jpg"
+  },
+  "source": {
+   "title": "Indian peafowl",
+   "url": "https://en.wikipedia.org/wiki/Indian_peafowl"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:46:31",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "ريش الطاووس",
+   "acceptable_answers": [
+    "ريشة طاووس",
+    "طاووس",
+    "ريش طاووس",
+    "ذيل الطاووس",
+    "الطاووس"
+   ],
+   "explanation": "الخيوط الريشية البرونزية الخضراء الطويلة حول عين زرقاء وذهبية هي من ريش ذيل الطاووس.",
+   "hint": "من طائر ينشر ذيلًا مبهرًا ليتباهى به.",
+   "bonus": {
+    "question": "يستطيع ذكر الطاووس الهندي الطيران رغم ذيله الطويل.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يستطيع الطاووس الطيران رغم ذيله الطويل، ويطير إلى الأشجار العالية ليبيت فيها."
+   }
+  }
+ }
+]

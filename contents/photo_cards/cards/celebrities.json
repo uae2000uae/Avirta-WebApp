@@ -1,0 +1,3552 @@
+[
+ {
+  "id": "P0000570",
+  "points": 100,
+  "subject": "Abdel Halim Hafez",
+  "type": "text",
+  "question": "Who is this Egyptian singer?",
+  "options": [],
+  "correct_answer": "Abdel Halim Hafez",
+  "acceptable_answers": [
+   "Abdel Halim",
+   "Abdelhalim Hafez",
+   "Abd al-Halim Hafiz",
+   "Abdul Halim Hafez"
+  ],
+  "explanation": "This is Abdel Halim Hafez, one of the greatest Egyptian singers of his era, who also starred in films.",
+  "hint": "He was a singer and film actor whose records sold more than 80 million copies.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This singer was given the nickname \"The Brown-Skinned Nightingale\" (el-Andaleeb el-Asmar).",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "As his fame grew he was nicknamed el-Andaleeb el-Asmar, the Brown-Skinned Nightingale.",
+   "points": 100
+  },
+  "photo": {
+   "width": 662,
+   "height": 1024,
+   "author": "maoed",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A.Hafez.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000570_f758dd4e.jpg"
+  },
+  "source": {
+   "title": "Abdel Halim Hafez",
+   "url": "https://en.wikipedia.org/wiki/Abdel_Halim_Hafez"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا المطرب المصري؟",
+   "options": [],
+   "correct_answer": "عبد الحليم حافظ",
+   "acceptable_answers": [
+    "عبد الحليم",
+    "عبدالحليم حافظ",
+    "عبدالحليم"
+   ],
+   "explanation": "هذا عبد الحليم حافظ، من أعظم المطربين المصريين في عصره، وقد قام أيضًا ببطولة أفلام.",
+   "hint": "مطرب وممثل سينمائي بيعت أسطواناته بأكثر من 80 مليون نسخة.",
+   "bonus": {
+    "question": "لُقّب هذا المطرب بـ«العندليب الأسمر».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "مع تزايد شهرته لُقّب بالعندليب الأسمر."
+   }
+  }
+ },
+ {
+  "id": "P0000571",
+  "points": 100,
+  "subject": "Adel Emam",
+  "type": "multiple_choice",
+  "question": "Who is this actor?",
+  "options": [
+   "Adel Emam",
+   "Mohamed Henedy",
+   "Yehia El-Fakharany",
+   "Nour El-Sherif"
+  ],
+  "correct_answer": "Adel Emam",
+  "acceptable_answers": [],
+  "explanation": "This is Adel Emam, the Egyptian actor who became one of the leading comedy stars of Arab cinema and theatre.",
+  "hint": "He has appeared in more than 100 films, mostly comedies.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This actor holds a bachelor's degree in Agriculture from Cairo University.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Before his acting fame he graduated in Agriculture from Cairo University.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "daly3d abd",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Adel_Imam_2009.jpg",
+   "focus": [
+    0.55,
+    0.22
+   ],
+   "file": "P0000571_6e027e26.jpg"
+  },
+  "source": {
+   "title": "Adel Emam",
+   "url": "https://en.wikipedia.org/wiki/Adel_Emam"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا الممثل؟",
+   "options": [
+    "عادل إمام",
+    "محمد هنيدي",
+    "يحيى الفخراني",
+    "نور الشريف"
+   ],
+   "correct_answer": "عادل إمام",
+   "acceptable_answers": [],
+   "explanation": "هذا عادل إمام، الممثل المصري الذي أصبح من أبرز نجوم الكوميديا في السينما والمسرح العربي.",
+   "hint": "ظهر في أكثر من 100 فيلم معظمها كوميدية.",
+   "bonus": {
+    "question": "يحمل هذا الممثل شهادة البكالوريوس في الزراعة من جامعة القاهرة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تخرّج في كلية الزراعة بجامعة القاهرة قبل شهرته في التمثيل."
+   }
+  }
+ },
+ {
+  "id": "P0000572",
+  "points": 100,
+  "subject": "Bruce Lee",
+  "type": "text",
+  "question": "Who is this martial artist and actor?",
+  "options": [],
+  "correct_answer": "Bruce Lee",
+  "acceptable_answers": [
+   "Lee"
+  ],
+  "explanation": "This is Bruce Lee, the martial artist regarded as the first global Chinese film star.",
+  "hint": "He founded the martial arts philosophy Jeet Kune Do.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This actor was born in Hong Kong.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He was born in San Francisco, in the United States, and raised in Hong Kong.",
+   "points": 100
+  },
+  "photo": {
+   "width": 821,
+   "height": 1024,
+   "author": "National General Pictures (original photo); uploaded by User:999real , cropped by User:Wabbuh",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bruce_Lee_as_Chen_Zhen_(4x5_cropped).jpg",
+   "focus": [
+    0.47,
+    0.27
+   ],
+   "file": "P0000572_79c43b49.jpg"
+  },
+  "source": {
+   "title": "Bruce Lee",
+   "url": "https://en.wikipedia.org/wiki/Bruce_Lee"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا الفنان القتالي والممثل؟",
+   "options": [],
+   "correct_answer": "بروس لي",
+   "acceptable_answers": [
+    "بروسلي",
+    "بروس"
+   ],
+   "explanation": "هذا بروس لي، الفنان القتالي الذي يُعدّ أول نجم سينمائي صيني عالمي.",
+   "hint": "أسّس فلسفة الفنون القتالية المعروفة باسم جيت كون دو.",
+   "bonus": {
+    "question": "وُلد هذا الممثل في هونغ كونغ.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "وُلد في سان فرانسيسكو بالولايات المتحدة ونشأ في هونغ كونغ."
+   }
+  }
+ },
+ {
+  "id": "P0000573",
+  "points": 100,
+  "subject": "Albert Einstein",
+  "type": "text",
+  "question": "Who is this scientist?",
+  "options": [],
+  "correct_answer": "Albert Einstein",
+  "acceptable_answers": [
+   "Einstein"
+  ],
+  "explanation": "Albert Einstein was the German-born physicist best known for the theory of relativity.",
+  "hint": "His most famous equation is E = mc².",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year did this scientist receive the Nobel Prize in Physics?",
+   "options": [
+    "1905",
+    "1915",
+    "1921",
+    "1930"
+   ],
+   "correct_answer": "1921",
+   "acceptable_answers": [],
+   "explanation": "He received the 1921 Nobel Prize in Physics, mainly for explaining the photoelectric effect.",
+   "points": 100
+  },
+  "photo": {
+   "width": 827,
+   "height": 1024,
+   "author": "Oren Jack Turner",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000573_48e35523.jpg"
+  },
+  "source": {
+   "title": "Albert Einstein",
+   "url": "https://en.wikipedia.org/wiki/Albert_Einstein"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا العالِم؟",
+   "options": [],
+   "correct_answer": "ألبرت أينشتاين",
+   "acceptable_answers": [
+    "أينشتاين",
+    "اينشتاين",
+    "آينشتاين",
+    "ألبرت آينشتاين",
+    "البرت اينشتاين"
+   ],
+   "explanation": "ألبرت أينشتاين عالم فيزياء ألماني المولد اشتهر بالنظرية النسبية.",
+   "hint": "أشهر معادلاته هي E = mc².",
+   "bonus": {
+    "question": "في أي عام نال هذا العالِم جائزة نوبل في الفيزياء؟",
+    "options": [
+     "1905",
+     "1915",
+     "1921",
+     "1930"
+    ],
+    "correct_answer": "1921",
+    "acceptable_answers": [],
+    "explanation": "نال جائزة نوبل في الفيزياء لعام 1921، وذلك أساسًا لتفسيره الظاهرة الكهروضوئية."
+   }
+  }
+ },
+ {
+  "id": "P0000574",
+  "points": 100,
+  "subject": "Fairuz",
+  "type": "text",
+  "question": "Who is this singer?",
+  "options": [],
+  "correct_answer": "Fairuz",
+  "acceptable_answers": [
+   "Fairouz",
+   "Fayrouz",
+   "Feyrouz"
+  ],
+  "explanation": "This is Fairuz, the Lebanese singer seen as a symbol of modern Lebanon.",
+  "hint": "Her first major hit, \"Itab\", was released in 1952.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This singer gave her first live performance at the Baalbeck International Festival in 1977.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Her first live performance at the Baalbeck International Festival was in the summer of 1957.",
+   "points": 100
+  },
+  "photo": {
+   "width": 700,
+   "height": 787,
+   "author": "photographer unknown, published by AP",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fairuz_1971.jpg",
+   "focus": [
+    0.4,
+    0.37
+   ],
+   "file": "P0000574_09ee8682.jpg"
+  },
+  "source": {
+   "title": "Fairuz",
+   "url": "https://en.wikipedia.org/wiki/Fairuz"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذه المطربة؟",
+   "options": [],
+   "correct_answer": "فيروز",
+   "acceptable_answers": [
+    "فيروزة",
+    "السيدة فيروز"
+   ],
+   "explanation": "هذه فيروز، المطربة اللبنانية التي تُعدّ رمزًا للبنان الحديث.",
+   "hint": "صدرت أولى أغانيها الناجحة الكبرى «عتاب» عام 1952.",
+   "bonus": {
+    "question": "قدّمت هذه المطربة أول حفل حيّ لها في مهرجانات بعلبك الدولية عام 1977.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان أول حفل حيّ لها في مهرجانات بعلبك الدولية في صيف عام 1957."
+   }
+  }
+ },
+ {
+  "id": "P0000575",
+  "points": 100,
+  "subject": "Jackie Chan",
+  "type": "multiple_choice",
+  "question": "Who is this action star?",
+  "options": [
+   "Jackie Chan",
+   "Jet Li",
+   "Chow Yun-fat",
+   "Sammo Hung"
+  ],
+  "correct_answer": "Jackie Chan",
+  "acceptable_answers": [],
+  "explanation": "This is Jackie Chan, the Hong Kong actor famous for comic, acrobatic fight scenes and doing his own stunts.",
+  "hint": "He usually performs his own stunts.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which 1978 action comedy was one of this actor's early hits?",
+   "options": [
+    "Drunken Master",
+    "Enter the Dragon",
+    "Crouching Tiger, Hidden Dragon",
+    "Hero"
+   ],
+   "correct_answer": "Drunken Master",
+   "acceptable_answers": [],
+   "explanation": "His breakthrough came in 1978 with Snake in the Eagle's Shadow and Drunken Master.",
+   "points": 100
+  },
+  "photo": {
+   "width": 678,
+   "height": 904,
+   "author": "Segolene Liger",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jackie_Chan_(3x4_cropped).jpg",
+   "focus": [
+    0.48,
+    0.27
+   ],
+   "file": "P0000575_41b5bc46.jpg"
+  },
+  "source": {
+   "title": "Jackie Chan",
+   "url": "https://en.wikipedia.org/wiki/Jackie_Chan"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من نجم أفلام الحركة هذا؟",
+   "options": [
+    "جاكي شان",
+    "جت لي",
+    "تشاو يون فات",
+    "سامو هونغ"
+   ],
+   "correct_answer": "جاكي شان",
+   "acceptable_answers": [],
+   "explanation": "هذا جاكي شان، ممثل هونغ كونغ المشهور بمشاهد القتال الكوميدية البهلوانية وتأدية حركاته الخطرة بنفسه.",
+   "hint": "يؤدي عادةً مشاهده الخطرة بنفسه.",
+   "bonus": {
+    "question": "أي فيلم حركة كوميدي صدر عام 1978 كان من أوائل نجاحات هذا الممثل؟",
+    "options": [
+     "المعلم السكران (Drunken Master)",
+     "دخول التنين (Enter the Dragon)",
+     "النمر الرابض والتنين الخفي",
+     "البطل (Hero)"
+    ],
+    "correct_answer": "المعلم السكران (Drunken Master)",
+    "acceptable_answers": [],
+    "explanation": "جاء نجاحه الكبير عام 1978 بفيلمي الأفعى في ظل النسر والمعلم السكران."
+   }
+  }
+ },
+ {
+  "id": "P0000576",
+  "points": 100,
+  "subject": "Kylian Mbappé",
+  "type": "multiple_choice",
+  "question": "Who is this footballer?",
+  "options": [
+   "Kylian Mbappé",
+   "Ousmane Dembélé",
+   "Marcus Thuram",
+   "Randal Kolo Muani"
+  ],
+  "correct_answer": "Kylian Mbappé",
+  "acceptable_answers": [],
+  "explanation": "This is Kylian Mbappé, the French forward known for his pace, dribbling and finishing.",
+  "hint": "He was born in Paris in 1998 and began his senior career at Monaco.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This player joined Paris Saint-Germain in 2017, at the age of 18.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He signed for PSG in 2017 at 18, in a deal that became worth €180 million.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.24
+   ],
+   "file": "P0000576_646a3ed7.jpg"
+  },
+  "source": {
+   "title": "Kylian Mbappé",
+   "url": "https://en.wikipedia.org/wiki/Kylian_Mbappé"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا اللاعب؟",
+   "options": [
+    "كيليان مبابي",
+    "عثمان ديمبيلي",
+    "ماركوس تورام",
+    "راندال كولو مواني"
+   ],
+   "correct_answer": "كيليان مبابي",
+   "acceptable_answers": [],
+   "explanation": "هذا كيليان مبابي، المهاجم الفرنسي المعروف بسرعته ومراوغاته ودقته في التسجيل.",
+   "hint": "وُلد في باريس عام 1998 وبدأ مسيرته مع الكبار في موناكو.",
+   "bonus": {
+    "question": "انضم هذا اللاعب إلى باريس سان جيرمان عام 2017 وهو في الثامنة عشرة من عمره.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "وقّع لباريس سان جيرمان عام 2017 في سن 18 بصفقة بلغت قيمتها 180 مليون يورو."
+   }
+  }
+ },
+ {
+  "id": "P0000577",
+  "points": 100,
+  "subject": "Lionel Messi",
+  "type": "multiple_choice",
+  "question": "Who is this footballer?",
+  "options": [
+   "Lionel Messi",
+   "Ángel Di María",
+   "Sergio Agüero",
+   "Paulo Dybala"
+  ],
+  "correct_answer": "Lionel Messi",
+  "acceptable_answers": [],
+  "explanation": "This is Lionel Messi, the Argentine forward widely regarded as one of the greatest players in history.",
+  "hint": "He captained Argentina to the 2022 World Cup title.",
+  "bonus": {
+   "type": "text",
+   "question": "For which club did this player make his professional debut in 2004?",
+   "options": [],
+   "correct_answer": "Barcelona",
+   "acceptable_answers": [
+    "FC Barcelona",
+    "Barca",
+    "Barça"
+   ],
+   "explanation": "He made his debut for Barcelona at 17 and stayed there until 2021.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+   "focus": [
+    0.5,
+    0.27
+   ],
+   "file": "P0000577_ce76c47d.jpg"
+  },
+  "source": {
+   "title": "Lionel Messi",
+   "url": "https://en.wikipedia.org/wiki/Lionel_Messi"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا اللاعب؟",
+   "options": [
+    "ليونيل ميسي",
+    "أنخيل دي ماريا",
+    "سيرجيو أغويرو",
+    "باولو ديبالا"
+   ],
+   "correct_answer": "ليونيل ميسي",
+   "acceptable_answers": [],
+   "explanation": "هذا ليونيل ميسي، المهاجم الأرجنتيني الذي يُعدّ من أعظم اللاعبين في التاريخ.",
+   "hint": "قاد الأرجنتين بشارة القيادة إلى لقب كأس العالم 2022.",
+   "bonus": {
+    "question": "مع أي نادٍ بدأ هذا اللاعب مسيرته الاحترافية عام 2004؟",
+    "options": [],
+    "correct_answer": "برشلونة",
+    "acceptable_answers": [
+     "نادي برشلونة",
+     "برشلونه",
+     "البارسا"
+    ],
+    "explanation": "ظهر لأول مرة مع برشلونة في سن 17 وبقي فيه حتى عام 2021."
+   }
+  }
+ },
+ {
+  "id": "P0000578",
+  "points": 100,
+  "subject": "Michael Jackson",
+  "type": "text",
+  "question": "Who is this singer?",
+  "options": [],
+  "correct_answer": "Michael Jackson",
+  "acceptable_answers": [
+   "Jackson",
+   "MJ"
+  ],
+  "explanation": "This is Michael Jackson, the American singer and dancer dubbed the King of Pop.",
+  "hint": "He popularised the moonwalk dance move.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which 1982 album by this singer includes the songs \"Billie Jean\" and \"Beat It\"?",
+   "options": [
+    "Thriller",
+    "Bad",
+    "Off the Wall",
+    "Dangerous"
+   ],
+   "correct_answer": "Thriller",
+   "acceptable_answers": [],
+   "explanation": "Both songs are on Thriller (1982), one of the best-selling albums ever made.",
+   "points": 100
+  },
+  "photo": {
+   "width": 770,
+   "height": 1024,
+   "author": "Matthew Rolston; Distributed by Epic Records",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg",
+   "focus": [
+    0.55,
+    0.22
+   ],
+   "file": "P0000578_0990b355.jpg"
+  },
+  "source": {
+   "title": "Michael Jackson",
+   "url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا المغني؟",
+   "options": [],
+   "correct_answer": "مايكل جاكسون",
+   "acceptable_answers": [
+    "مايكل جاكسن",
+    "جاكسون",
+    "مايكل"
+   ],
+   "explanation": "هذا مايكل جاكسون، المغني والراقص الأمريكي الملقب بملك البوب.",
+   "hint": "اشتهر بحركة الرقص المعروفة بالمشية القمرية (مون ووك).",
+   "bonus": {
+    "question": "أي ألبوم لهذا المغني صدر عام 1982 ويضم أغنيتي «بيلي جين» و«بيت إت»؟",
+    "options": [
+     "Thriller (ثريلر)",
+     "Bad (باد)",
+     "Off the Wall (أوف ذا وول)",
+     "Dangerous (دينجيرس)"
+    ],
+    "correct_answer": "Thriller (ثريلر)",
+    "acceptable_answers": [],
+    "explanation": "الأغنيتان من ألبوم Thriller الصادر عام 1982، وهو من أكثر الألبومات مبيعًا في التاريخ."
+   }
+  }
+ },
+ {
+  "id": "P0000579",
+  "points": 100,
+  "subject": "Morgan Freeman",
+  "type": "multiple_choice",
+  "question": "Who is this actor?",
+  "options": [
+   "Morgan Freeman",
+   "Denzel Washington",
+   "Samuel L. Jackson",
+   "Danny Glover"
+  ],
+  "correct_answer": "Morgan Freeman",
+  "acceptable_answers": [],
+  "explanation": "This is Morgan Freeman, the American actor, producer and narrator whose career spans six decades.",
+  "hint": "He was Oscar-nominated for The Shawshank Redemption (1994).",
+  "bonus": {
+   "type": "true_false",
+   "question": "This actor won the Academy Award for Best Supporting Actor for Million Dollar Baby (2004).",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He won Best Supporting Actor for playing a former boxer in Clint Eastwood's Million Dollar Baby.",
+   "points": 100
+  },
+  "photo": {
+   "width": 767,
+   "height": 1024,
+   "author": "U.S. Secretary of Defense",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_(cropped).jpg",
+   "focus": [
+    0.53,
+    0.37
+   ],
+   "file": "P0000579_42a9f5ea.jpg"
+  },
+  "source": {
+   "title": "Morgan Freeman",
+   "url": "https://en.wikipedia.org/wiki/Morgan_Freeman"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا الممثل؟",
+   "options": [
+    "مورغان فريمان",
+    "دينزل واشنطن",
+    "صامويل إل جاكسون",
+    "داني غلوفر"
+   ],
+   "correct_answer": "مورغان فريمان",
+   "acceptable_answers": [],
+   "explanation": "هذا مورغان فريمان، الممثل والمنتج والراوي الأمريكي الذي تمتد مسيرته ستة عقود.",
+   "hint": "رُشّح للأوسكار عن فيلم الخلاص من شاوشانك (1994).",
+   "bonus": {
+    "question": "فاز هذا الممثل بجائزة الأوسكار لأفضل ممثل مساعد عن فيلم فتاة المليون دولار (2004).",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "فاز بجائزة أفضل ممثل مساعد عن دوره ملاكمًا سابقًا في فيلم فتاة المليون دولار لكلينت إيستوود."
+   }
+  }
+ },
+ {
+  "id": "P0000580",
+  "points": 100,
+  "subject": "Cristiano Ronaldo",
+  "type": "multiple_choice",
+  "question": "Who is this footballer?",
+  "options": [
+   "Cristiano Ronaldo",
+   "Ricardo Quaresma",
+   "Bernardo Silva",
+   "João Félix"
+  ],
+  "correct_answer": "Cristiano Ronaldo",
+  "acceptable_answers": [],
+  "explanation": "This is Cristiano Ronaldo, the Portuguese forward nicknamed CR7.",
+  "hint": "His famous nickname combines his initials with his shirt number.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which English club did this player join from Sporting CP in 2003?",
+   "options": [
+    "Manchester United",
+    "Chelsea",
+    "Arsenal",
+    "Liverpool"
+   ],
+   "correct_answer": "Manchester United",
+   "acceptable_answers": [],
+   "explanation": "He signed for Manchester United in 2003 and won three Premier League titles there.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.24
+   ],
+   "file": "P0000580_f99bbe5e.jpg"
+  },
+  "source": {
+   "title": "Cristiano Ronaldo",
+   "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا اللاعب؟",
+   "options": [
+    "كريستيانو رونالدو",
+    "ريكاردو كواريزما",
+    "برناردو سيلفا",
+    "جواو فيليكس"
+   ],
+   "correct_answer": "كريستيانو رونالدو",
+   "acceptable_answers": [],
+   "explanation": "هذا كريستيانو رونالدو، المهاجم البرتغالي الملقب بـ CR7.",
+   "hint": "لقبه الشهير يجمع الحرفين الأولين من اسمه ورقم قميصه.",
+   "bonus": {
+    "question": "إلى أي نادٍ إنجليزي انتقل هذا اللاعب من سبورتنغ لشبونة عام 2003؟",
+    "options": [
+     "مانشستر يونايتد",
+     "تشيلسي",
+     "آرسنال",
+     "ليفربول"
+    ],
+    "correct_answer": "مانشستر يونايتد",
+    "acceptable_answers": [],
+    "explanation": "انضم إلى مانشستر يونايتد عام 2003 وفاز معه بثلاثة ألقاب للدوري الإنجليزي."
+   }
+  }
+ },
+ {
+  "id": "P0000581",
+  "points": 100,
+  "subject": "Rowan Atkinson",
+  "type": "text",
+  "question": "Who is this comic actor?",
+  "options": [],
+  "correct_answer": "Rowan Atkinson",
+  "acceptable_answers": [
+   "Atkinson",
+   "Mr. Bean",
+   "Mr Bean"
+  ],
+  "explanation": "This is Rowan Atkinson, the English comedian who won international fame as Mr. Bean.",
+  "hint": "He played a famous, almost silent comic character in a 1990s sitcom.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which historical sitcom (1983-1989) did this actor play the title role?",
+   "options": [
+    "Blackadder",
+    "Fawlty Towers",
+    "Only Fools and Horses",
+    "Red Dwarf"
+   ],
+   "correct_answer": "Blackadder",
+   "acceptable_answers": [],
+   "explanation": "He played the title role in Blackadder from 1983 to 1989, before Mr. Bean.",
+   "points": 100
+  },
+  "photo": {
+   "width": 765,
+   "height": 931,
+   "author": "Eva Rinaldi",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rowan_Atkinson,_2011.jpg",
+   "focus": [
+    0.47,
+    0.35
+   ],
+   "file": "P0000581_dff28b7e.jpg"
+  },
+  "source": {
+   "title": "Rowan Atkinson",
+   "url": "https://en.wikipedia.org/wiki/Rowan_Atkinson"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا الممثل الكوميدي؟",
+   "options": [],
+   "correct_answer": "روان أتكينسون",
+   "acceptable_answers": [
+    "أتكينسون",
+    "مستر بين",
+    "مستر بن",
+    "روان اتكنسون"
+   ],
+   "explanation": "هذا روان أتكينسون، الممثل الكوميدي الإنجليزي الذي نال شهرة عالمية بشخصية مستر بين.",
+   "hint": "أدّى شخصية كوميدية شهيرة لا تكاد تتكلم في مسلسل من التسعينيات.",
+   "bonus": {
+    "question": "في أي مسلسل كوميدي تاريخي (1983-1989) أدّى هذا الممثل دور البطولة الذي يحمل المسلسل اسمه؟",
+    "options": [
+     "بلاك أدر",
+     "فولتي تاورز",
+     "أونلي فولز آند هورسز",
+     "ريد دوارف"
+    ],
+    "correct_answer": "بلاك أدر",
+    "acceptable_answers": [],
+    "explanation": "أدّى دور البطولة في مسلسل بلاك أدر من 1983 إلى 1989، قبل مستر بين."
+   }
+  }
+ },
+ {
+  "id": "P0000582",
+  "points": 100,
+  "subject": "Mohamed Salah",
+  "type": "multiple_choice",
+  "question": "Who is this footballer?",
+  "options": [
+   "Mohamed Salah",
+   "Riyad Mahrez",
+   "Achraf Hakimi",
+   "Sadio Mané"
+  ],
+  "correct_answer": "Mohamed Salah",
+  "acceptable_answers": [],
+  "explanation": "This is Mohamed Salah, the Egyptian forward famous for his years at Liverpool.",
+  "hint": "He moved to Liverpool in 2017.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Before joining Liverpool, this player played in Italy for Roma.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He played for Fiorentina on loan and then Roma before moving to Liverpool in 2017.",
+   "points": 100
+  },
+  "photo": {
+   "width": 707,
+   "height": 1024,
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.32
+   ],
+   "file": "P0000582_fff1a5fc.jpg"
+  },
+  "source": {
+   "title": "Mohamed Salah",
+   "url": "https://en.wikipedia.org/wiki/Mohamed_Salah"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا اللاعب؟",
+   "options": [
+    "محمد صلاح",
+    "رياض محرز",
+    "أشرف حكيمي",
+    "ساديو ماني"
+   ],
+   "correct_answer": "محمد صلاح",
+   "acceptable_answers": [],
+   "explanation": "هذا محمد صلاح، المهاجم المصري المشهور بسنواته مع ليفربول.",
+   "hint": "انتقل إلى ليفربول عام 2017.",
+   "bonus": {
+    "question": "لعب هذا اللاعب في إيطاليا مع نادي روما قبل انضمامه إلى ليفربول.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "لعب لفيورنتينا معارًا ثم لروما قبل انتقاله إلى ليفربول عام 2017."
+   }
+  }
+ },
+ {
+  "id": "P0000583",
+  "points": 100,
+  "subject": "Tom Cruise",
+  "type": "text",
+  "question": "Who is this Hollywood actor?",
+  "options": [],
+  "correct_answer": "Tom Cruise",
+  "acceptable_answers": [
+   "Cruise"
+  ],
+  "explanation": "This is Tom Cruise, the American actor and producer famous for action roles in which he often performs his own stunts.",
+  "hint": "He played the pilot Maverick in Top Gun (1986).",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which film series does this actor play the secret agent Ethan Hunt?",
+   "options": [
+    "Mission: Impossible",
+    "James Bond",
+    "Jason Bourne",
+    "Jack Ryan"
+   ],
+   "correct_answer": "Mission: Impossible",
+   "acceptable_answers": [],
+   "explanation": "He has played Ethan Hunt in the Mission: Impossible films since 1996.",
+   "points": 100
+  },
+  "photo": {
+   "width": 819,
+   "height": 1024,
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000583_a75c0f91.jpg"
+  },
+  "source": {
+   "title": "Tom Cruise",
+   "url": "https://en.wikipedia.org/wiki/Tom_Cruise"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا الممثل الهوليوودي؟",
+   "options": [],
+   "correct_answer": "توم كروز",
+   "acceptable_answers": [
+    "كروز",
+    "توم كروس"
+   ],
+   "explanation": "هذا توم كروز، الممثل والمنتج الأمريكي المشهور بأدوار الحركة التي يؤدي فيها كثيرًا من مشاهده الخطرة بنفسه.",
+   "hint": "أدّى دور الطيار مافريك في فيلم توب غن (1986).",
+   "bonus": {
+    "question": "في أي سلسلة أفلام يؤدي هذا الممثل دور العميل السري إيثان هانت؟",
+    "options": [
+     "المهمة المستحيلة",
+     "جيمس بوند",
+     "جيسون بورن",
+     "جاك رايان"
+    ],
+    "correct_answer": "المهمة المستحيلة",
+    "acceptable_answers": [],
+    "explanation": "يؤدي دور إيثان هانت في أفلام المهمة المستحيلة منذ عام 1996."
+   }
+  }
+ },
+ {
+  "id": "P0000584",
+  "points": 100,
+  "subject": "Umm Kulthum",
+  "type": "multiple_choice",
+  "question": "Who is this singer?",
+  "options": [
+   "Umm Kulthum",
+   "Fairuz",
+   "Warda Al-Jazairia",
+   "Shadia"
+  ],
+  "correct_answer": "Umm Kulthum",
+  "acceptable_answers": [],
+  "explanation": "This is Umm Kulthum, the Egyptian singer widely regarded as the Arab world's greatest singer of the 20th century; here she stands in front of the Sphinx.",
+  "hint": "Her dark glasses became part of her famous image.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What honorific title was this singer given?",
+   "options": [
+    "Star of the East",
+    "Neighbour of the Moon",
+    "Voice of the Earth",
+    "Brown-Skinned Nightingale"
+   ],
+   "correct_answer": "Star of the East",
+   "acceptable_answers": [],
+   "explanation": "Umm Kulthum was called Kawkab al-Sharq, the Star of the East.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 792,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Umm_Kulthum_1969.jpg",
+   "focus": [
+    0.43,
+    0.42
+   ],
+   "file": "P0000584_16e6b857.jpg"
+  },
+  "source": {
+   "title": "Umm Kulthum",
+   "url": "https://en.wikipedia.org/wiki/Umm_Kulthum"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذه المطربة؟",
+   "options": [
+    "أم كلثوم",
+    "فيروز",
+    "وردة الجزائرية",
+    "شادية"
+   ],
+   "correct_answer": "أم كلثوم",
+   "acceptable_answers": [],
+   "explanation": "هذه أم كلثوم، المطربة المصرية التي تُعدّ أعظم مطربي العالم العربي في القرن العشرين، وتقف هنا أمام تمثال أبي الهول.",
+   "hint": "أصبحت نظارتها الداكنة جزءًا من صورتها الشهيرة.",
+   "bonus": {
+    "question": "ما اللقب الذي أُطلق على هذه المطربة؟",
+    "options": [
+     "كوكب الشرق",
+     "جارة القمر",
+     "صوت الأرض",
+     "العندليب الأسمر"
+    ],
+    "correct_answer": "كوكب الشرق",
+    "acceptable_answers": [],
+    "explanation": "لُقّبت أم كلثوم بكوكب الشرق."
+   }
+  }
+ },
+ {
+  "id": "P0000585",
+  "points": 200,
+  "subject": "Audrey Hepburn",
+  "type": "multiple_choice",
+  "question": "Who is this Hollywood actress?",
+  "options": [
+   "Audrey Hepburn",
+   "Elizabeth Taylor",
+   "Grace Kelly",
+   "Vivien Leigh"
+  ],
+  "correct_answer": "Audrey Hepburn",
+  "acceptable_answers": [],
+  "explanation": "This is Audrey Hepburn, the British actress and humanitarian who became a film and fashion icon of Hollywood's Golden Age.",
+  "hint": "She was born in Brussels and studied ballet as a girl.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This actress won competitive Academy, Emmy, Grammy and Tony Awards.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "She won competitive Academy, Emmy, Grammy and Tony Awards during her career.",
+   "points": 100
+  },
+  "photo": {
+   "width": 741,
+   "height": 1024,
+   "author": "Bud Fraker (1916-2002) [1]",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:AudreyKHepburn.jpg",
+   "focus": [
+    0.47,
+    0.27
+   ],
+   "file": "P0000585_3300df87.jpg"
+  },
+  "source": {
+   "title": "Audrey Hepburn",
+   "url": "https://en.wikipedia.org/wiki/Audrey_Hepburn"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذه الممثلة الهوليوودية؟",
+   "options": [
+    "أودري هيبورن",
+    "إليزابيث تايلور",
+    "غريس كيلي",
+    "فيفيان لي"
+   ],
+   "correct_answer": "أودري هيبورن",
+   "acceptable_answers": [],
+   "explanation": "هذه أودري هيبورن، الممثلة البريطانية والناشطة الإنسانية التي أصبحت أيقونة للسينما والأزياء في العصر الذهبي لهوليوود.",
+   "hint": "وُلدت في بروكسل ودرست الباليه في صغرها.",
+   "bonus": {
+    "question": "فازت هذه الممثلة بجوائز الأوسكار والإيمي والغرامي والتوني.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "هي من القلائل الذين فازوا بهذه الجوائز الأربع جميعًا."
+   }
+  }
+ },
+ {
+  "id": "P0000586",
+  "points": 200,
+  "subject": "Leonardo DiCaprio",
+  "type": "text",
+  "question": "Who is this Hollywood actor?",
+  "options": [],
+  "correct_answer": "Leonardo DiCaprio",
+  "acceptable_answers": [
+   "DiCaprio",
+   "Leonardo Di Caprio",
+   "Leo DiCaprio"
+  ],
+  "explanation": "This is Leonardo DiCaprio, the American actor who became a worldwide star with Titanic (1997).",
+  "hint": "He played Jack in Titanic (1997).",
+  "bonus": {
+   "type": "true_false",
+   "question": "This actor won his Academy Award for Best Actor for Titanic.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He won the Academy Award for Best Actor for The Revenant (2015).",
+   "points": 100
+  },
+  "photo": {
+   "width": 663,
+   "height": 921,
+   "author": "Raph_PH",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg",
+   "focus": [
+    0.47,
+    0.37
+   ],
+   "file": "P0000586_7a993e82.jpg"
+  },
+  "source": {
+   "title": "Leonardo DiCaprio",
+   "url": "https://en.wikipedia.org/wiki/Leonardo_DiCaprio"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا الممثل الهوليوودي؟",
+   "options": [],
+   "correct_answer": "ليوناردو دي كابريو",
+   "acceptable_answers": [
+    "دي كابريو",
+    "دى كابريو",
+    "ليوناردو دي كابريو",
+    "ليو دي كابريو"
+   ],
+   "explanation": "هذا ليوناردو دي كابريو، الممثل الأمريكي الذي أصبح نجمًا عالميًا بفيلم تايتانيك (1997).",
+   "hint": "أدّى دور جاك في فيلم تايتانيك (1997).",
+   "bonus": {
+    "question": "فاز هذا الممثل بجائزة الأوسكار لأفضل ممثل عن فيلم تايتانيك.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "فاز بجائزة الأوسكار لأفضل ممثل عن فيلم العائد (The Revenant) عام 2015."
+   }
+  }
+ },
+ {
+  "id": "P0000587",
+  "points": 200,
+  "subject": "Elvis Presley",
+  "type": "multiple_choice",
+  "question": "Who is this singer and actor?",
+  "options": [
+   "Elvis Presley",
+   "Frank Sinatra",
+   "Buddy Holly",
+   "Johnny Cash"
+  ],
+  "correct_answer": "Elvis Presley",
+  "acceptable_answers": [],
+  "explanation": "This is Elvis Presley, the American singer and actor, in a publicity photo for his film Jailhouse Rock.",
+  "hint": "He began his music career in 1954 at Sun Records in Memphis.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which nickname was this singer given?",
+   "options": [
+    "The King of Rock and Roll",
+    "The King of Pop",
+    "Ol' Blue Eyes",
+    "The Boss"
+   ],
+   "correct_answer": "The King of Rock and Roll",
+   "acceptable_answers": [],
+   "explanation": "Elvis Presley is referred to as the \"King of Rock and Roll\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 794,
+   "height": 1024,
+   "author": "Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg",
+   "focus": [
+    0.5,
+    0.18
+   ],
+   "file": "P0000587_ec89e9fa.jpg"
+  },
+  "source": {
+   "title": "Elvis Presley",
+   "url": "https://en.wikipedia.org/wiki/Elvis_Presley"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا المغني والممثل؟",
+   "options": [
+    "إلفيس بريسلي",
+    "فرانك سيناترا",
+    "بادي هولي",
+    "جوني كاش"
+   ],
+   "correct_answer": "إلفيس بريسلي",
+   "acceptable_answers": [],
+   "explanation": "هذا إلفيس بريسلي، المغني والممثل الأمريكي، في صورة دعائية لفيلمه «جيلهاوس روك».",
+   "hint": "بدأ مسيرته الموسيقية عام 1954 في شركة صن ريكوردز في ممفيس.",
+   "bonus": {
+    "question": "بأي لقب عُرف هذا المغني؟",
+    "options": [
+     "ملك الروك آند رول",
+     "ملك البوب",
+     "صاحب العيون الزرقاء",
+     "الزعيم (ذا بوس)"
+    ],
+    "correct_answer": "ملك الروك آند رول",
+    "acceptable_answers": [],
+    "explanation": "يُلقّب إلفيس بريسلي بـ«ملك الروك آند رول»."
+   }
+  }
+ },
+ {
+  "id": "P0000588",
+  "points": 200,
+  "subject": "Roger Federer",
+  "type": "multiple_choice",
+  "question": "Who is this tennis player?",
+  "options": [
+   "Roger Federer",
+   "Rafael Nadal",
+   "Novak Djokovic",
+   "Andy Murray"
+  ],
+  "correct_answer": "Roger Federer",
+  "acceptable_answers": [],
+  "explanation": "This is Roger Federer, the Swiss player who won 20 major men's singles titles.",
+  "hint": "He is a Swiss former player, born in 1981.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This player won the Wimbledon men's singles title five times.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He won the Wimbledon men's singles title eight times.",
+   "points": 100
+  },
+  "photo": {
+   "width": 740,
+   "height": 1024,
+   "author": "Tatiana from Moscow, Russia",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Roger_Federer_2015_(cropped).jpg",
+   "focus": [
+    0.48,
+    0.45
+   ],
+   "file": "P0000588_1cf057bb.jpg"
+  },
+  "source": {
+   "title": "Roger Federer",
+   "url": "https://en.wikipedia.org/wiki/Roger_Federer"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من لاعب التنس هذا؟",
+   "options": [
+    "روجر فيدرر",
+    "رافائيل نادال",
+    "نوفاك ديوكوفيتش",
+    "آندي موراي"
+   ],
+   "correct_answer": "روجر فيدرر",
+   "acceptable_answers": [],
+   "explanation": "هذا روجر فيدرر، اللاعب السويسري الذي فاز بـ20 لقبًا في البطولات الكبرى لفردي الرجال.",
+   "hint": "لاعب سويسري معتزل وُلد عام 1981.",
+   "bonus": {
+    "question": "فاز هذا اللاعب بلقب فردي الرجال في بطولة ويمبلدون خمس مرات.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "فاز بلقب فردي الرجال في ويمبلدون ثماني مرات."
+   }
+  }
+ },
+ {
+  "id": "P0000589",
+  "points": 200,
+  "subject": "Mohamed Hamaki",
+  "type": "text",
+  "question": "Who is this Egyptian singer?",
+  "options": [],
+  "correct_answer": "Mohamed Hamaki",
+  "acceptable_answers": [
+   "Hamaki",
+   "Mohamed El Hamaki",
+   "Mohammed Hamaki"
+  ],
+  "explanation": "This is Mohamed Hamaki, the Egyptian pop singer born in 1975.",
+  "hint": "In 2010 he won the MTV Europe Music Awards prize for Best Arabia Act.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This singer was a coach on the first season of The Voice Ahla Sawt.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He was a coach on the fifth season of The Voice Ahla Sawt, in 2019.",
+   "points": 100
+  },
+  "photo": {
+   "width": 681,
+   "height": 767,
+   "author": "Lalla plus",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mohamed_Hamaki_2.jpg",
+   "focus": [
+    0.48,
+    0.38
+   ],
+   "file": "P0000589_bb738d08.jpg"
+  },
+  "source": {
+   "title": "Mohamed Hamaki",
+   "url": "https://en.wikipedia.org/wiki/Mohamed_Hamaki"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا المطرب المصري؟",
+   "options": [],
+   "correct_answer": "محمد حماقي",
+   "acceptable_answers": [
+    "حماقي",
+    "محمد الحماقي"
+   ],
+   "explanation": "هذا محمد حماقي، مطرب البوب المصري المولود عام 1975.",
+   "hint": "فاز عام 2010 بجائزة أفضل فنان عربي من جوائز MTV الأوروبية للموسيقى.",
+   "bonus": {
+    "question": "كان هذا المطرب مدرّبًا في الموسم الأول من برنامج ذا فويس أحلى صوت.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان مدرّبًا في الموسم الخامس من ذا فويس أحلى صوت عام 2019."
+   }
+  }
+ },
+ {
+  "id": "P0000590",
+  "points": 200,
+  "subject": "Kadim Al Sahir",
+  "type": "text",
+  "question": "Who is this singer?",
+  "options": [],
+  "correct_answer": "Kadim Al Sahir",
+  "acceptable_answers": [
+   "Kadim",
+   "Kazem Al Saher",
+   "Kazem",
+   "Kathem Al Saher",
+   "Kadim Al-Sahir"
+  ],
+  "explanation": "This is Kadim Al Sahir, the Iraqi singer and composer, one of the most famous singers in the Arab world.",
+  "hint": "He is an Iraqi singer and composer; one of his hits is \"Ana Wa Layla\".",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What nickname is this singer known by?",
+   "options": [
+    "The Caesar",
+    "The Nightingale",
+    "The Voice of the Earth",
+    "The Artist of the Arabs"
+   ],
+   "correct_answer": "The Caesar",
+   "acceptable_answers": [],
+   "explanation": "Kadim Al Sahir is dubbed \"The Caesar\" (Al-Qaisar).",
+   "points": 100
+  },
+  "photo": {
+   "width": 819,
+   "height": 1024,
+   "author": "Khalidalbusaidi",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kadim_Al_Sahir_-_Photo_Khalid_Al-Busaidi.jpg",
+   "focus": [
+    0.63,
+    0.28
+   ],
+   "file": "P0000590_df19ed60.jpg"
+  },
+  "source": {
+   "title": "Kadim Al Sahir",
+   "url": "https://en.wikipedia.org/wiki/Kadim_Al_Sahir"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا المطرب؟",
+   "options": [],
+   "correct_answer": "كاظم الساهر",
+   "acceptable_answers": [
+    "كاظم",
+    "كاظم الساهر العراقي"
+   ],
+   "explanation": "هذا كاظم الساهر، المطرب والملحن العراقي ومن أشهر المطربين في العالم العربي.",
+   "hint": "مطرب وملحن عراقي، ومن أغانيه الشهيرة «أنا وليلى».",
+   "bonus": {
+    "question": "بأي لقب يُعرف هذا المطرب؟",
+    "options": [
+     "القيصر",
+     "العندليب",
+     "صوت الأرض",
+     "فنان العرب"
+    ],
+    "correct_answer": "القيصر",
+    "acceptable_answers": [],
+    "explanation": "يُلقّب كاظم الساهر بـ«القيصر»."
+   }
+  }
+ },
+ {
+  "id": "P0000591",
+  "points": 200,
+  "subject": "Riyad Mahrez",
+  "type": "multiple_choice",
+  "question": "Who is this footballer?",
+  "options": [
+   "Riyad Mahrez",
+   "Islam Slimani",
+   "Youcef Belaïli",
+   "Hakim Ziyech"
+  ],
+  "correct_answer": "Riyad Mahrez",
+  "acceptable_answers": [],
+  "explanation": "This is Riyad Mahrez, the Algeria winger regarded as one of the best African players of all time.",
+  "hint": "He joined Leicester City in 2014.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This player turned professional in 2009 with Le Havre.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He turned professional in 2009 with Quimper and moved to Le Havre a season later.",
+   "points": 100
+  },
+  "photo": {
+   "width": 563,
+   "height": 1024,
+   "author": "Jeanpierrekepseu",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mahrez_2021.jpg",
+   "focus": [
+    0.42,
+    0.28
+   ],
+   "file": "P0000591_0431b045.jpg"
+  },
+  "source": {
+   "title": "Riyad Mahrez",
+   "url": "https://en.wikipedia.org/wiki/Riyad_Mahrez"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا اللاعب؟",
+   "options": [
+    "رياض محرز",
+    "إسلام سليماني",
+    "يوسف بلايلي",
+    "حكيم زياش"
+   ],
+   "correct_answer": "رياض محرز",
+   "acceptable_answers": [],
+   "explanation": "هذا رياض محرز، جناح منتخب الجزائر الذي يُعدّ من أفضل اللاعبين الأفارقة على الإطلاق.",
+   "hint": "انضم إلى ليستر سيتي عام 2014.",
+   "bonus": {
+    "question": "بدأ هذا اللاعب مسيرته الاحترافية عام 2009 مع نادي لوهافر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "بدأ الاحتراف عام 2009 مع نادي كيمبر ثم انتقل إلى لوهافر بعد موسم واحد."
+   }
+  }
+ },
+ {
+  "id": "P0000592",
+  "points": 200,
+  "subject": "Marilyn Monroe",
+  "type": "multiple_choice",
+  "question": "Who is this Hollywood star?",
+  "options": [
+   "Marilyn Monroe",
+   "Jayne Mansfield",
+   "Doris Day",
+   "Kim Novak"
+  ],
+  "correct_answer": "Marilyn Monroe",
+  "acceptable_answers": [],
+  "explanation": "This is Marilyn Monroe, the American actress and model who was one of Hollywood's biggest stars of the 1950s.",
+  "hint": "She was a top-billed film star of the 1950s, often in comic roles.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This actress was born in New York City.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "She was born Norma Jeane Mortenson in Los Angeles.",
+   "points": 100
+  },
+  "photo": {
+   "width": 697,
+   "height": 1024,
+   "author": "Bert Parry",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Monroecirca1953.jpg",
+   "focus": [
+    0.4,
+    0.28
+   ],
+   "file": "P0000592_355c8760.jpg"
+  },
+  "source": {
+   "title": "Marilyn Monroe",
+   "url": "https://en.wikipedia.org/wiki/Marilyn_Monroe"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من نجمة هوليوود هذه؟",
+   "options": [
+    "مارلين مونرو",
+    "جين مانسفيلد",
+    "دوريس داي",
+    "كيم نوفاك"
+   ],
+   "correct_answer": "مارلين مونرو",
+   "acceptable_answers": [],
+   "explanation": "هذه مارلين مونرو، الممثلة وعارضة الأزياء الأمريكية التي كانت من أكبر نجمات هوليوود في الخمسينيات.",
+   "hint": "كانت نجمة سينمائية من الصف الأول في الخمسينيات، وغالبًا في أدوار كوميدية.",
+   "bonus": {
+    "question": "وُلدت هذه الممثلة في مدينة نيويورك.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "وُلدت باسم نورما جين مورتنسون في لوس أنجلوس."
+   }
+  }
+ },
+ {
+  "id": "P0000593",
+  "points": 200,
+  "subject": "Rafael Nadal",
+  "type": "text",
+  "question": "Who is this tennis legend?",
+  "options": [],
+  "correct_answer": "Rafael Nadal",
+  "acceptable_answers": [
+   "Nadal",
+   "Rafa Nadal",
+   "Rafa"
+  ],
+  "explanation": "This is Rafael Nadal, the Spanish former player who won 22 major singles titles.",
+  "hint": "He won the French Open 14 times.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This player won two Olympic gold medals.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Nadal won two Olympic gold medals and completed the career Golden Slam in singles.",
+   "points": 100
+  },
+  "photo": {
+   "width": 760,
+   "height": 1024,
+   "author": "Barcex",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_en_2024_(cropped).jpg",
+   "focus": [
+    0.48,
+    0.33
+   ],
+   "file": "P0000593_b61c24a9.jpg"
+  },
+  "source": {
+   "title": "Rafael Nadal",
+   "url": "https://en.wikipedia.org/wiki/Rafael_Nadal"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من أسطورة التنس هذا؟",
+   "options": [],
+   "correct_answer": "رافائيل نادال",
+   "acceptable_answers": [
+    "نادال",
+    "رافا نادال",
+    "رافاييل نادال",
+    "رافا"
+   ],
+   "explanation": "هذا رافائيل نادال، اللاعب الإسباني المعتزل الذي فاز بـ22 لقبًا في البطولات الكبرى للفردي.",
+   "hint": "فاز بلقب بطولة فرنسا المفتوحة 14 مرة.",
+   "bonus": {
+    "question": "فاز هذا اللاعب بميداليتين ذهبيتين أولمبيتين.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "فاز نادال بذهبيتين أولمبيتين وأكمل الغراند سلام الذهبي في مسيرته في الفردي."
+   }
+  }
+ },
+ {
+  "id": "P0000594",
+  "points": 200,
+  "subject": "Nancy Ajram",
+  "type": "multiple_choice",
+  "question": "Who is this singer?",
+  "options": [
+   "Nancy Ajram",
+   "Elissa",
+   "Haifa Wehbe",
+   "Myriam Fares"
+  ],
+  "correct_answer": "Nancy Ajram",
+  "acceptable_answers": [],
+  "explanation": "This is Nancy Ajram, the Lebanese pop singer who began performing as a child.",
+  "hint": "She is a Lebanese singer born in 1983 who released her first album at 15.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which hit single brought this singer her big breakthrough?",
+   "options": [
+    "Akhasmak Ah",
+    "Habibi Ya Nour El Ein",
+    "Ana Wa Layla",
+    "Tamally Maak"
+   ],
+   "correct_answer": "Akhasmak Ah",
+   "acceptable_answers": [],
+   "explanation": "Her breakthrough came with \"Akhasmak Ah\", composed by Mohamed Saad; the other songs belong to Amr Diab and Kadim Al Sahir.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Diana Farroukh",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nancy_Ajram_signing_ceremony.jpg",
+   "focus": [
+    0.58,
+    0.4
+   ],
+   "file": "P0000594_30ce2c19.jpg"
+  },
+  "source": {
+   "title": "Nancy Ajram",
+   "url": "https://en.wikipedia.org/wiki/Nancy_Ajram"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذه المطربة؟",
+   "options": [
+    "نانسي عجرم",
+    "إليسا",
+    "هيفاء وهبي",
+    "ميريام فارس"
+   ],
+   "correct_answer": "نانسي عجرم",
+   "acceptable_answers": [],
+   "explanation": "هذه نانسي عجرم، مطربة البوب اللبنانية التي بدأت الغناء منذ طفولتها.",
+   "hint": "مطربة لبنانية وُلدت عام 1983 وأصدرت أول ألبوم لها في سن 15.",
+   "bonus": {
+    "question": "أي أغنية حقّقت لهذه المطربة انطلاقتها الكبرى؟",
+    "options": [
+     "أخاصمك آه",
+     "حبيبي يا نور العين",
+     "أنا وليلى",
+     "تملّي معاك"
+    ],
+    "correct_answer": "أخاصمك آه",
+    "acceptable_answers": [],
+    "explanation": "جاءت انطلاقتها الكبرى مع أغنية «أخاصمك آه» من ألحان محمد سعد، أما الأغاني الأخرى فهي لعمرو دياب وكاظم الساهر."
+   }
+  }
+ },
+ {
+  "id": "P0000595",
+  "points": 200,
+  "subject": "Neymar",
+  "type": "true_false",
+  "question": "This Brazilian forward made his professional debut with Corinthians in 2009.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is Neymar, who made his professional debut with Santos in 2009, not Corinthians.",
+  "hint": "He became a teenage sensation in Brazil before moving to Europe in 2013.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "With which two players did he form Barcelona's famous \"MSN\" attacking trio?",
+   "options": [
+    "Messi and Suárez",
+    "Messi and Xavi",
+    "Suárez and Iniesta",
+    "Messi and Ibrahimović"
+   ],
+   "correct_answer": "Messi and Suárez",
+   "acceptable_answers": [],
+   "explanation": "MSN stood for Messi, Suárez and Neymar, who helped Barcelona win the treble in 2014-15.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
+   "focus": [
+    0.48,
+    0.33
+   ],
+   "file": "P0000595_8522308b.jpg"
+  },
+  "source": {
+   "title": "Neymar",
+   "url": "https://en.wikipedia.org/wiki/Neymar"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "بدأ هذا المهاجم البرازيلي مسيرته الاحترافية مع نادي كورينثيانز عام 2009.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذا نيمار، وقد بدأ مسيرته الاحترافية مع نادي سانتوس عام 2009 وليس كورينثيانز.",
+   "hint": "أصبح ظاهرة كروية في البرازيل وهو مراهق قبل انتقاله إلى أوروبا عام 2013.",
+   "bonus": {
+    "question": "مع أي لاعبَين شكّل ثلاثي الهجوم الشهير «MSN» في برشلونة؟",
+    "options": [
+     "ميسي وسواريز",
+     "ميسي وتشافي",
+     "سواريز وإنييستا",
+     "ميسي وإبراهيموفيتش"
+    ],
+    "correct_answer": "ميسي وسواريز",
+    "acceptable_answers": [],
+    "explanation": "يرمز MSN إلى ميسي وسواريز ونيمار، وقد ساعد الثلاثي برشلونة على الفوز بالثلاثية في موسم 2014-2015."
+   }
+  }
+ },
+ {
+  "id": "P0000596",
+  "points": 200,
+  "subject": "Omar Sharif",
+  "type": "multiple_choice",
+  "question": "Who is this actor?",
+  "options": [
+   "Omar Sharif",
+   "Rushdy Abaza",
+   "Ahmed Mazhar",
+   "Kamal El Shennawy"
+  ],
+  "correct_answer": "Omar Sharif",
+  "acceptable_answers": [],
+  "explanation": "This is Omar Sharif, the Egyptian actor described as the first Egyptian and Arab to conquer Hollywood.",
+  "hint": "He played opposite Peter O'Toole in a famous 1962 desert epic.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which 1965 David Lean film did this actor play the title role?",
+   "options": [
+    "Doctor Zhivago",
+    "Lawrence of Arabia",
+    "Ben-Hur",
+    "The Ten Commandments"
+   ],
+   "correct_answer": "Doctor Zhivago",
+   "acceptable_answers": [],
+   "explanation": "He played the title role in Doctor Zhivago (1965) and won a Golden Globe for it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "David Morris from Hull, England",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Omar_Sharif_(4826069671).jpg",
+   "focus": [
+    0.51,
+    0.5
+   ],
+   "file": "P0000596_f41f0507.jpg"
+  },
+  "source": {
+   "title": "Omar Sharif",
+   "url": "https://en.wikipedia.org/wiki/Omar_Sharif"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا الممثل؟",
+   "options": [
+    "عمر الشريف",
+    "رشدي أباظة",
+    "أحمد مظهر",
+    "كمال الشناوي"
+   ],
+   "correct_answer": "عمر الشريف",
+   "acceptable_answers": [],
+   "explanation": "هذا عمر الشريف، الممثل المصري الذي وُصف بأنه أول مصري وعربي يغزو هوليوود.",
+   "hint": "شارك بيتر أوتول بطولة ملحمة صحراوية شهيرة عام 1962.",
+   "bonus": {
+    "question": "في أي فيلم للمخرج ديفيد لين عام 1965 أدّى هذا الممثل دور البطولة الذي يحمل الفيلم اسمه؟",
+    "options": [
+     "دكتور جيفاغو",
+     "لورنس العرب",
+     "بن هور",
+     "الوصايا العشر"
+    ],
+    "correct_answer": "دكتور جيفاغو",
+    "acceptable_answers": [],
+    "explanation": "أدّى دور البطولة في فيلم دكتور جيفاغو (1965) ونال عنه جائزة غولدن غلوب."
+   }
+  }
+ },
+ {
+  "id": "P0000597",
+  "points": 200,
+  "subject": "Ronaldinho",
+  "type": "text",
+  "question": "Who is this Brazilian football star?",
+  "options": [],
+  "correct_answer": "Ronaldinho",
+  "acceptable_answers": [
+   "Ronaldinho Gaúcho",
+   "Ronaldinho Gaucho",
+   "Ronaldo de Assis Moreira"
+  ],
+  "explanation": "This is Ronaldinho, the Brazilian playmaker famous for his dribbling, tricks and free kicks.",
+  "hint": "He was nicknamed \"O Bruxo\" (The Wizard).",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which club did this player join from Paris Saint-Germain in 2003?",
+   "options": [
+    "Barcelona",
+    "Real Madrid",
+    "AC Milan",
+    "Chelsea"
+   ],
+   "correct_answer": "Barcelona",
+   "acceptable_answers": [],
+   "explanation": "He signed for Barcelona in 2003 and won the La Liga and Champions League double with them.",
+   "points": 100
+  },
+  "photo": {
+   "width": 843,
+   "height": 1024,
+   "author": "Web Summit",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2019_-_Press_conferences_-_Day_1_ENX_6950_(49019873887)_(cropped).jpg",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "file": "P0000597_180445ef.jpg"
+  },
+  "source": {
+   "title": "Ronaldinho",
+   "url": "https://en.wikipedia.org/wiki/Ronaldinho"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من نجم كرة القدم البرازيلي هذا؟",
+   "options": [],
+   "correct_answer": "رونالدينيو",
+   "acceptable_answers": [
+    "رونالدينهو",
+    "رونالدينيو غاوتشو",
+    "رونالدينو"
+   ],
+   "explanation": "هذا رونالدينيو، صانع الألعاب البرازيلي المشهور بمراوغاته وحركاته الفنية وضرباته الحرة.",
+   "hint": "لُقّب بـ«الساحر».",
+   "bonus": {
+    "question": "إلى أي نادٍ انتقل هذا اللاعب من باريس سان جيرمان عام 2003؟",
+    "options": [
+     "برشلونة",
+     "ريال مدريد",
+     "ميلان",
+     "تشيلسي"
+    ],
+    "correct_answer": "برشلونة",
+    "acceptable_answers": [],
+    "explanation": "انضم إلى برشلونة عام 2003 وفاز معه بثنائية الدوري الإسباني ودوري أبطال أوروبا."
+   }
+  }
+ },
+ {
+  "id": "P0000598",
+  "points": 200,
+  "subject": "Steve Jobs",
+  "type": "multiple_choice",
+  "question": "Who is this technology pioneer?",
+  "options": [
+   "Steve Jobs",
+   "Steve Wozniak",
+   "Bill Gates",
+   "Tim Cook"
+  ],
+  "correct_answer": "Steve Jobs",
+  "acceptable_answers": [],
+  "explanation": "This is Steve Jobs, the American businessman and inventor who was a pioneer of the personal computer revolution.",
+  "hint": "He bought the animation studio Pixar in 1986 and became its chairman.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which company did this man co-found with Steve Wozniak in 1976?",
+   "options": [
+    "Apple",
+    "Microsoft",
+    "Intel",
+    "IBM"
+   ],
+   "correct_answer": "Apple",
+   "acceptable_answers": [],
+   "explanation": "Jobs and Wozniak co-founded Apple Computer Company in 1976.",
+   "points": 100
+  },
+  "photo": {
+   "width": 769,
+   "height": 1024,
+   "author": "Matthew Yohe",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_Headshot_2010_(cropped_6).jpg",
+   "focus": [
+    0.48,
+    0.42
+   ],
+   "file": "P0000598_5a98c8a3.jpg"
+  },
+  "source": {
+   "title": "Steve Jobs",
+   "url": "https://en.wikipedia.org/wiki/Steve_Jobs"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من رائد التكنولوجيا هذا؟",
+   "options": [
+    "ستيف جوبز",
+    "ستيف وزنياك",
+    "بيل غيتس",
+    "تيم كوك"
+   ],
+   "correct_answer": "ستيف جوبز",
+   "acceptable_answers": [],
+   "explanation": "هذا ستيف جوبز، رجل الأعمال والمخترع الأمريكي الذي كان من رواد ثورة الحاسوب الشخصي.",
+   "hint": "اشترى استوديو الرسوم المتحركة بيكسار عام 1986 وأصبح رئيسه.",
+   "bonus": {
+    "question": "أي شركة شارك هذا الرجل في تأسيسها مع ستيف وزنياك عام 1976؟",
+    "options": [
+     "آبل",
+     "مايكروسوفت",
+     "إنتل",
+     "آي بي إم"
+    ],
+    "correct_answer": "آبل",
+    "acceptable_answers": [],
+    "explanation": "أسّس جوبز ووزنياك شركة آبل للحواسيب عام 1976."
+   }
+  }
+ },
+ {
+  "id": "P0000599",
+  "points": 200,
+  "subject": "Yousra",
+  "type": "multiple_choice",
+  "question": "Who is this Egyptian actress?",
+  "options": [
+   "Yousra",
+   "Laila Elwi",
+   "Ilham Shaheen",
+   "Nabila Ebeid"
+  ],
+  "correct_answer": "Yousra",
+  "acceptable_answers": [],
+  "explanation": "This is Yousra, the Egyptian actress regarded as a prominent figure in the Middle East entertainment industry.",
+  "hint": "She is an Egyptian actress born in 1955 and known by a single stage name.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This actress's birth name is Sivin Hafez Nesim.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Yousra is her stage name; she was born Sivin Hafez Nesim on 10 March 1955.",
+   "points": 100
+  },
+  "photo": {
+   "width": 542,
+   "height": 806,
+   "author": "daly3d abd",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Youssra_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "file": "P0000599_bc21fdf2.jpg"
+  },
+  "source": {
+   "title": "Yousra",
+   "url": "https://en.wikipedia.org/wiki/Yousra"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذه الممثلة المصرية؟",
+   "options": [
+    "يسرا",
+    "ليلى علوي",
+    "إلهام شاهين",
+    "نبيلة عبيد"
+   ],
+   "correct_answer": "يسرا",
+   "acceptable_answers": [],
+   "explanation": "هذه يسرا، الممثلة المصرية التي تُعدّ من أبرز الوجوه في صناعة الترفيه في الشرق الأوسط.",
+   "hint": "ممثلة مصرية وُلدت عام 1955 وتُعرف باسم فني واحد.",
+   "bonus": {
+    "question": "اسم هذه الممثلة عند الولادة هو سيفين حافظ نسيم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يسرا اسمها الفني، وقد وُلدت باسم سيفين حافظ نسيم في 10 مارس 1955."
+   }
+  }
+ },
+ {
+  "id": "P0000600",
+  "points": 300,
+  "subject": "Ahmed Zaki",
+  "type": "multiple_choice",
+  "question": "Who is this Egyptian actor?",
+  "options": [
+   "Ahmed Zaki",
+   "Nour El-Sherif",
+   "Mahmoud Abdel Aziz",
+   "Hussein Fahmy"
+  ],
+  "correct_answer": "Ahmed Zaki",
+  "acceptable_answers": [],
+  "explanation": "This is Ahmed Zaki, regarded as one of the greatest film actors in the history of Egyptian cinema.",
+  "hint": "He was famous for his on-screen intensity and his skill at playing real people.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This actor's first film role was in Kaboria (1990).",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "His first film role was in Abnaa Al-Samt (1974); Kaboria came much later.",
+   "points": 100
+  },
+  "photo": {
+   "width": 675,
+   "height": 1024,
+   "author": "Production Company",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ahmed_Zaki_(1979).jpg",
+   "focus": [
+    0.55,
+    0.42
+   ],
+   "file": "P0000600_2cdab4c5.jpg"
+  },
+  "source": {
+   "title": "Ahmed Zaki (actor)",
+   "url": "https://en.wikipedia.org/wiki/Ahmed_Zaki_(actor)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا الممثل المصري؟",
+   "options": [
+    "أحمد زكي",
+    "نور الشريف",
+    "محمود عبد العزيز",
+    "حسين فهمي"
+   ],
+   "correct_answer": "أحمد زكي",
+   "acceptable_answers": [],
+   "explanation": "هذا أحمد زكي، الذي يُعدّ من أعظم ممثلي السينما في تاريخ مصر.",
+   "hint": "اشتهر بأدائه القوي وبراعته في تقمّص الشخصيات الحقيقية.",
+   "bonus": {
+    "question": "كان أول دور سينمائي لهذا الممثل في فيلم كابوريا (1990).",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان أول أدواره السينمائية في فيلم أبناء الصمت (1974)، أما كابوريا فجاء بعد ذلك بكثير."
+   }
+  }
+ },
+ {
+  "id": "P0000601",
+  "points": 300,
+  "subject": "Charlie Chaplin",
+  "type": "multiple_choice",
+  "question": "Which silent-film star is shown here without his famous costume?",
+  "options": [
+   "Charlie Chaplin",
+   "Buster Keaton",
+   "Harold Lloyd",
+   "Rudolph Valentino"
+  ],
+  "correct_answer": "Charlie Chaplin",
+  "acceptable_answers": [],
+  "explanation": "This is a portrait of Charlie Chaplin, the English comic actor and filmmaker of the silent-film era.",
+  "hint": "He wrote, directed and starred in his own comedies.",
+  "bonus": {
+   "type": "text",
+   "question": "What was the name of this actor's famous screen character with a bowler hat and cane?",
+   "options": [],
+   "correct_answer": "The Tramp",
+   "acceptable_answers": [
+    "Tramp",
+    "The Little Tramp",
+    "Little Tramp"
+   ],
+   "explanation": "His screen persona, the Tramp, made him a worldwide icon.",
+   "points": 100
+  },
+  "photo": {
+   "width": 719,
+   "height": 1024,
+   "author": "Strauss-Peyton Studio",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg",
+   "focus": [
+    0.42,
+    0.38
+   ],
+   "file": "P0000601_7b515acf.jpg"
+  },
+  "source": {
+   "title": "Charlie Chaplin",
+   "url": "https://en.wikipedia.org/wiki/Charlie_Chaplin"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "أي نجم من نجوم السينما الصامتة يظهر هنا من دون زيّه الشهير؟",
+   "options": [
+    "تشارلي تشابلن",
+    "باستر كيتون",
+    "هارولد لويد",
+    "رودولف فالنتينو"
+   ],
+   "correct_answer": "تشارلي تشابلن",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة لتشارلي تشابلن، الممثل الكوميدي وصانع الأفلام الإنجليزي في عصر السينما الصامتة.",
+   "hint": "كان يكتب أفلامه الكوميدية ويخرجها ويمثّل فيها.",
+   "bonus": {
+    "question": "ما اسم شخصيته الشهيرة على الشاشة التي ترتدي القبعة المستديرة وتحمل العصا؟",
+    "options": [],
+    "correct_answer": "المتشرد",
+    "acceptable_answers": [
+     "الصعلوك",
+     "شارلو"
+    ],
+    "explanation": "جعلته شخصية المتشرد أيقونة عالمية."
+   }
+  }
+ },
+ {
+  "id": "P0000602",
+  "points": 300,
+  "subject": "Thomas Edison",
+  "type": "multiple_choice",
+  "question": "Which famous inventor is this?",
+  "options": [
+   "Thomas Edison",
+   "Nikola Tesla",
+   "Alexander Graham Bell",
+   "Henry Ford"
+  ],
+  "correct_answer": "Thomas Edison",
+  "acceptable_answers": [],
+  "explanation": "This is Thomas Edison, the American inventor known for the incandescent light bulb, the phonograph and early motion pictures.",
+  "hint": "He is famous for his work on the electric light bulb and the phonograph.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This inventor registered fewer than 100 patents in the United States.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Edison registered 1,093 patents in the United States.",
+   "points": 100
+  },
+  "photo": {
+   "width": 800,
+   "height": 1024,
+   "author": "Louis Bachrach, Bachrach Studios , restored by Michel Vuijlsteke",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg",
+   "focus": [
+    0.55,
+    0.2
+   ],
+   "file": "P0000602_125d830e.jpg"
+  },
+  "source": {
+   "title": "Thomas Edison",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Edison"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "أي مخترع شهير هذا؟",
+   "options": [
+    "توماس إديسون",
+    "نيكولا تسلا",
+    "ألكسندر غراهام بيل",
+    "هنري فورد"
+   ],
+   "correct_answer": "توماس إديسون",
+   "acceptable_answers": [],
+   "explanation": "هذا توماس إديسون، المخترع الأمريكي المعروف بالمصباح الكهربائي المتوهج والفونوغراف وبدايات الصور المتحركة.",
+   "hint": "اشتهر بأعماله على المصباح الكهربائي والفونوغراف.",
+   "bonus": {
+    "question": "سجّل هذا المخترع أقل من 100 براءة اختراع في الولايات المتحدة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "سجّل إديسون 1093 براءة اختراع في الولايات المتحدة."
+   }
+  }
+ },
+ {
+  "id": "P0000603",
+  "points": 300,
+  "subject": "Faten Hamama",
+  "type": "multiple_choice",
+  "question": "Who is this Egyptian actress?",
+  "options": [
+   "Faten Hamama",
+   "Soad Hosny",
+   "Shadia",
+   "Mervat Amin"
+  ],
+  "correct_answer": "Faten Hamama",
+  "acceptable_answers": [],
+  "explanation": "This is Faten Hamama, the Egyptian actress revered as an icon of Egyptian cinema.",
+  "hint": "She made her screen debut in 1939, when she was only seven years old.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In 1996, how many of her films were included in the list of the top 100 Egyptian films by critics of the Cairo International Film Festival?",
+   "options": [
+    "2",
+    "5",
+    "9",
+    "15"
+   ],
+   "correct_answer": "9",
+   "acceptable_answers": [],
+   "explanation": "Nine films she starred in were included in the 1996 list of the top 100 Egyptian films.",
+   "points": 100
+  },
+  "photo": {
+   "width": 729,
+   "height": 1024,
+   "author": "Press",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Faten_Hamama_(1965).jpg",
+   "focus": [
+    0.55,
+    0.38
+   ],
+   "file": "P0000603_c3df9ad2.jpg"
+  },
+  "source": {
+   "title": "Faten Hamama",
+   "url": "https://en.wikipedia.org/wiki/Faten_Hamama"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذه الممثلة المصرية؟",
+   "options": [
+    "فاتن حمامة",
+    "سعاد حسني",
+    "شادية",
+    "ميرفت أمين"
+   ],
+   "correct_answer": "فاتن حمامة",
+   "acceptable_answers": [],
+   "explanation": "هذه فاتن حمامة، الممثلة المصرية التي تُعدّ أيقونة السينما المصرية.",
+   "hint": "ظهرت على الشاشة لأول مرة عام 1939 وعمرها سبع سنوات فقط.",
+   "bonus": {
+    "question": "في عام 1996، كم فيلمًا من أفلامها أُدرج في قائمة أفضل 100 فيلم مصري التي وضعها نقاد مهرجان القاهرة السينمائي الدولي؟",
+    "options": [
+     "2",
+     "5",
+     "9",
+     "15"
+    ],
+    "correct_answer": "9",
+    "acceptable_answers": [],
+    "explanation": "أُدرجت تسعة أفلام من بطولتها في قائمة أفضل 100 فيلم مصري عام 1996."
+   }
+  }
+ },
+ {
+  "id": "P0000604",
+  "points": 300,
+  "subject": "Freddie Mercury",
+  "type": "multiple_choice",
+  "question": "Which rock singer is shown here on stage?",
+  "options": [
+   "Freddie Mercury",
+   "Mick Jagger",
+   "Robert Plant",
+   "Steven Tyler"
+  ],
+  "correct_answer": "Freddie Mercury",
+  "acceptable_answers": [],
+  "explanation": "This is Freddie Mercury, the British singer famous for his four-octave voice and theatrical stage style, seen here in 1977.",
+  "hint": "He was born in Zanzibar in 1946.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "This singer was the lead vocalist of which band?",
+   "options": [
+    "Queen",
+    "The Rolling Stones",
+    "Led Zeppelin",
+    "Aerosmith"
+   ],
+   "correct_answer": "Queen",
+   "acceptable_answers": [],
+   "explanation": "He was the lead singer and pianist of Queen, which he formed in 1970.",
+   "points": 100
+  },
+  "photo": {
+   "width": 690,
+   "height": 1024,
+   "author": "Carl Lender",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977.jpg",
+   "focus": [
+    0.47,
+    0.22
+   ],
+   "file": "P0000604_77d3779d.jpg"
+  },
+  "source": {
+   "title": "Freddie Mercury",
+   "url": "https://en.wikipedia.org/wiki/Freddie_Mercury"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "أي مغنّي روك يظهر هنا على المسرح؟",
+   "options": [
+    "فريدي ميركوري",
+    "ميك جاغر",
+    "روبرت بلانت",
+    "ستيفن تايلر"
+   ],
+   "correct_answer": "فريدي ميركوري",
+   "acceptable_answers": [],
+   "explanation": "هذا فريدي ميركوري، المغني البريطاني المشهور بصوته الممتد على أربعة أوكتافات وأسلوبه المسرحي، في صورة من عام 1977.",
+   "hint": "وُلد في زنجبار عام 1946.",
+   "bonus": {
+    "question": "كان هذا المغني المطرب الرئيسي لأي فرقة؟",
+    "options": [
+     "كوين",
+     "ذا رولينغ ستونز",
+     "ليد زيبلين",
+     "إيروسميث"
+    ],
+    "correct_answer": "كوين",
+    "acceptable_answers": [],
+    "explanation": "كان المغني الرئيسي وعازف البيانو في فرقة كوين التي أسسها عام 1970."
+   }
+  }
+ },
+ {
+  "id": "P0000605",
+  "points": 300,
+  "subject": "Naguib Mahfouz",
+  "type": "true_false",
+  "question": "This Egyptian novelist won the Nobel Prize in Literature.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This is Naguib Mahfouz, the Egyptian novelist who won the Nobel Prize in Literature.",
+  "hint": "His most famous works include a trilogy of novels set in Cairo.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year did this writer win the Nobel Prize in Literature?",
+   "options": [
+    "1978",
+    "1988",
+    "1994",
+    "2001"
+   ],
+   "correct_answer": "1988",
+   "acceptable_answers": [],
+   "explanation": "Naguib Mahfouz won the Nobel Prize in Literature in 1988.",
+   "points": 100
+  },
+  "photo": {
+   "width": 734,
+   "height": 1024,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Naguib_Mahfouz_HR.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000605_f1db8477.jpg"
+  },
+  "source": {
+   "title": "Naguib Mahfouz",
+   "url": "https://en.wikipedia.org/wiki/Naguib_Mahfouz"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "فاز هذا الروائي المصري بجائزة نوبل في الأدب.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذا نجيب محفوظ، الروائي المصري الحائز على جائزة نوبل في الأدب.",
+   "hint": "من أشهر أعماله ثلاثية روائية تدور أحداثها في القاهرة.",
+   "bonus": {
+    "question": "في أي عام فاز هذا الكاتب بجائزة نوبل في الأدب؟",
+    "options": [
+     "1978",
+     "1988",
+     "1994",
+     "2001"
+    ],
+    "correct_answer": "1988",
+    "acceptable_answers": [],
+    "explanation": "فاز نجيب محفوظ بجائزة نوبل في الأدب عام 1988."
+   }
+  }
+ },
+ {
+  "id": "P0000606",
+  "points": 300,
+  "subject": "Majed Abdullah",
+  "type": "multiple_choice",
+  "question": "Who is this Saudi footballer?",
+  "options": [
+   "Majed Abdullah",
+   "Sami Al-Jaber",
+   "Yasser Al-Qahtani",
+   "Saeed Al-Owairan"
+  ],
+  "correct_answer": "Majed Abdullah",
+  "acceptable_answers": [],
+  "explanation": "This is Majed Abdullah, the Saudi striker who spent his whole club career at Al-Nassr and is one of Asia's greatest goal scorers.",
+  "hint": "He scored in the final when Saudi Arabia won the 1984 Asian Cup.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What nickname was this footballer often given?",
+   "options": [
+    "The Arabian Pelé",
+    "The Desert Fox",
+    "The Egyptian King",
+    "The Golden Boy"
+   ],
+   "correct_answer": "The Arabian Pelé",
+   "acceptable_answers": [],
+   "explanation": "He was often called \"The Arabian Pelé\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 740,
+   "height": 1024,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Majed_Abdullah_during_his_playing_days.jpg",
+   "focus": [
+    0.47,
+    0.2
+   ],
+   "file": "P0000606_e32a983f.jpg"
+  },
+  "source": {
+   "title": "Majed Abdullah",
+   "url": "https://en.wikipedia.org/wiki/Majed_Abdullah"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا اللاعب السعودي؟",
+   "options": [
+    "ماجد عبد الله",
+    "سامي الجابر",
+    "ياسر القحطاني",
+    "سعيد العويران"
+   ],
+   "correct_answer": "ماجد عبد الله",
+   "acceptable_answers": [],
+   "explanation": "هذا ماجد عبد الله، المهاجم السعودي الذي قضى مسيرته كلها مع نادي النصر ويُعدّ من أعظم هدّافي آسيا.",
+   "hint": "سجّل في النهائي عندما فازت السعودية بكأس آسيا 1984.",
+   "bonus": {
+    "question": "ما اللقب الذي كثيرًا ما أُطلق على هذا اللاعب؟",
+    "options": [
+     "بيليه العرب",
+     "ثعلب الصحراء",
+     "الملك المصري",
+     "الفتى الذهبي"
+    ],
+    "correct_answer": "بيليه العرب",
+    "acceptable_answers": [],
+    "explanation": "كان يُلقّب كثيرًا بـ«بيليه العرب»."
+   }
+  }
+ },
+ {
+  "id": "P0000607",
+  "points": 300,
+  "subject": "Marie Curie",
+  "type": "multiple_choice",
+  "question": "Which famous scientist is this?",
+  "options": [
+   "Marie Curie",
+   "Ada Lovelace",
+   "Florence Nightingale",
+   "Rosalind Franklin"
+  ],
+  "correct_answer": "Marie Curie",
+  "acceptable_answers": [],
+  "explanation": "This is Marie Curie, the Polish-born French scientist famous for her research on radioactivity and the first woman to win a Nobel Prize.",
+  "hint": "She discovered the elements polonium and radium.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which two fields did this scientist win Nobel Prizes?",
+   "options": [
+    "Physics and Chemistry",
+    "Physics and Medicine",
+    "Chemistry and Peace",
+    "Chemistry and Medicine"
+   ],
+   "correct_answer": "Physics and Chemistry",
+   "acceptable_answers": [],
+   "explanation": "She shared the 1903 Nobel Prize in Physics and won the 1911 Nobel Prize in Chemistry.",
+   "points": 100
+  },
+  "photo": {
+   "width": 754,
+   "height": 1024,
+   "author": "Henri Manuel",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "file": "P0000607_33b6907f.jpg"
+  },
+  "source": {
+   "title": "Marie Curie",
+   "url": "https://en.wikipedia.org/wiki/Marie_Curie"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "أي عالِمة شهيرة هذه؟",
+   "options": [
+    "ماري كوري",
+    "آدا لوفليس",
+    "فلورنس نايتينغيل",
+    "روزاليند فرانكلين"
+   ],
+   "correct_answer": "ماري كوري",
+   "acceptable_answers": [],
+   "explanation": "هذه ماري كوري، العالِمة البولندية المولد الفرنسية الجنسية المشهورة بأبحاثها في النشاط الإشعاعي وأول امرأة تفوز بجائزة نوبل.",
+   "hint": "اكتشفت عنصري البولونيوم والراديوم.",
+   "bonus": {
+    "question": "في أي مجالين فازت هذه العالِمة بجائزتي نوبل؟",
+    "options": [
+     "الفيزياء والكيمياء",
+     "الفيزياء والطب",
+     "الكيمياء والسلام",
+     "الكيمياء والطب"
+    ],
+    "correct_answer": "الفيزياء والكيمياء",
+    "acceptable_answers": [],
+    "explanation": "تقاسمت جائزة نوبل في الفيزياء عام 1903 وفازت بجائزة نوبل في الكيمياء عام 1911."
+   }
+  }
+ },
+ {
+  "id": "P0000608",
+  "points": 300,
+  "subject": "Ons Jabeur",
+  "type": "multiple_choice",
+  "question": "Who is this tennis player?",
+  "options": [
+   "Ons Jabeur",
+   "Mayar Sherif",
+   "Simona Halep",
+   "Caroline Garcia"
+  ],
+  "correct_answer": "Ons Jabeur",
+  "acceptable_answers": [],
+  "explanation": "This is Ons Jabeur, the Tunisian player who became the first African and Arab woman to reach a major singles final.",
+  "hint": "She is a Tunisian player who reached the Wimbledon final in 2022.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In June 2022 this player reached world No. 2 in the WTA rankings.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "She reached world No. 2 in June 2022, a landmark for African and Arab tennis.",
+   "points": 100
+  },
+  "photo": {
+   "width": 721,
+   "height": 1024,
+   "author": "Hameltion",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ons_Jabeur_(2024_DC_Open)_08_(cropped).jpg",
+   "focus": [
+    0.42,
+    0.42
+   ],
+   "file": "P0000608_1c7f4807.jpg"
+  },
+  "source": {
+   "title": "Ons Jabeur",
+   "url": "https://en.wikipedia.org/wiki/Ons_Jabeur"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذه لاعبة التنس؟",
+   "options": [
+    "أنس جابر",
+    "ميار شريف",
+    "سيمونا هاليب",
+    "كارولين غارسيا"
+   ],
+   "correct_answer": "أنس جابر",
+   "acceptable_answers": [],
+   "explanation": "هذه أنس جابر، اللاعبة التونسية التي أصبحت أول امرأة أفريقية وعربية تبلغ نهائي إحدى البطولات الكبرى في الفردي.",
+   "hint": "لاعبة تونسية بلغت نهائي ويمبلدون عام 2022.",
+   "bonus": {
+    "question": "في يونيو 2022 وصلت هذه اللاعبة إلى المركز الثاني عالميًا في تصنيف رابطة لاعبات التنس المحترفات.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "بلغت المركز الثاني عالميًا في يونيو 2022، وهو إنجاز تاريخي للتنس الأفريقي والعربي."
+   }
+  }
+ },
+ {
+  "id": "P0000609",
+  "points": 300,
+  "subject": "Nikola Tesla",
+  "type": "true_false",
+  "question": "This inventor is known for his contributions to the alternating current (AC) electricity supply system.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This is Nikola Tesla, the Serbian-American engineer and inventor known for his work on the modern AC electricity supply system.",
+  "hint": "He was a Serbian-American engineer who once worked for Edison.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year did this inventor migrate to the United States?",
+   "options": [
+    "1870",
+    "1884",
+    "1899",
+    "1910"
+   ],
+   "correct_answer": "1884",
+   "acceptable_answers": [],
+   "explanation": "Tesla migrated to the United States in 1884 and later became a naturalised citizen.",
+   "points": 100
+  },
+  "photo": {
+   "width": 764,
+   "height": 1024,
+   "author": "Napoleon Sarony",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg",
+   "focus": [
+    0.4,
+    0.38
+   ],
+   "file": "P0000609_c6df1bdc.jpg"
+  },
+  "source": {
+   "title": "Nikola Tesla",
+   "url": "https://en.wikipedia.org/wiki/Nikola_Tesla"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "يُعرف هذا المخترع بإسهاماته في تصميم نظام إمداد الكهرباء بالتيار المتردد.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذا نيكولا تسلا، المهندس والمخترع الصربي الأمريكي المعروف بعمله على نظام إمداد الكهرباء الحديث بالتيار المتردد.",
+   "hint": "مهندس صربي أمريكي عمل فترة لدى إديسون.",
+   "bonus": {
+    "question": "في أي عام هاجر هذا المخترع إلى الولايات المتحدة؟",
+    "options": [
+     "1870",
+     "1884",
+     "1899",
+     "1910"
+    ],
+    "correct_answer": "1884",
+    "acceptable_answers": [],
+    "explanation": "هاجر تسلا إلى الولايات المتحدة عام 1884 ثم حصل على جنسيتها."
+   }
+  }
+ },
+ {
+  "id": "P0000610",
+  "points": 400,
+  "subject": "Assala",
+  "type": "multiple_choice",
+  "question": "Who is this singer?",
+  "options": [
+   "Assala",
+   "Ahlam",
+   "Angham",
+   "Latifa"
+  ],
+  "correct_answer": "Assala",
+  "acceptable_answers": [],
+  "explanation": "This is Assala Nasri, the singer known as the \"Megastar\" and regarded as one of the most powerful voices in the Arab world.",
+  "hint": "Her father, Mustafa Nasri, was a well-known singer and composer.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which city was this singer born?",
+   "options": [
+    "Damascus",
+    "Aleppo",
+    "Beirut",
+    "Cairo"
+   ],
+   "correct_answer": "Damascus",
+   "acceptable_answers": [],
+   "explanation": "Assala was born in Damascus, Syria, into a musical family.",
+   "points": 100
+  },
+  "photo": {
+   "width": 569,
+   "height": 668,
+   "author": "abdullah al sihati",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Asalah_Nasri.jpg",
+   "focus": [
+    0.6,
+    0.2
+   ],
+   "file": "P0000610_6ee037f9.jpg"
+  },
+  "source": {
+   "title": "Assala",
+   "url": "https://en.wikipedia.org/wiki/Assala"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذه المطربة؟",
+   "options": [
+    "أصالة",
+    "أحلام",
+    "أنغام",
+    "لطيفة"
+   ],
+   "correct_answer": "أصالة",
+   "acceptable_answers": [],
+   "explanation": "هذه أصالة نصري، المطربة الملقبة بـ«الميغاستار» والتي تُعدّ من أقوى الأصوات في العالم العربي.",
+   "hint": "كان والدها مصطفى نصري مطربًا وملحنًا معروفًا.",
+   "bonus": {
+    "question": "في أي مدينة وُلدت هذه المطربة؟",
+    "options": [
+     "دمشق",
+     "حلب",
+     "بيروت",
+     "القاهرة"
+    ],
+    "correct_answer": "دمشق",
+    "acceptable_answers": [],
+    "explanation": "وُلدت أصالة في دمشق بسوريا لعائلة موسيقية."
+   }
+  }
+ },
+ {
+  "id": "P0000611",
+  "points": 400,
+  "subject": "Hicham El Guerrouj",
+  "type": "true_false",
+  "question": "This runner won Olympic gold in both the 1500 m and the 5000 m at the 2000 Sydney Olympics.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is Hicham El Guerrouj, who won both the 1500 m and the 5000 m at the 2004 Athens Olympics, not in Sydney in 2000.",
+  "hint": "He is one of the greatest middle-distance runners of all time, born in 1974.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which country did this runner represent?",
+   "options": [
+    "Morocco",
+    "Algeria",
+    "Tunisia",
+    "Kenya"
+   ],
+   "correct_answer": "Morocco",
+   "acceptable_answers": [],
+   "explanation": "Hicham El Guerrouj is a Moroccan middle-distance runner.",
+   "points": 100
+  },
+  "photo": {
+   "width": 576,
+   "height": 968,
+   "author": "Sebastien from Montreal, Canada",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hicham_El_Guerrouj_cropped.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000611_83d81478.jpg"
+  },
+  "source": {
+   "title": "Hicham El Guerrouj",
+   "url": "https://en.wikipedia.org/wiki/Hicham_El_Guerrouj"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "فاز هذا العدّاء بذهبيتي سباقي 1500 متر و5000 متر في أولمبياد سيدني 2000.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذا هشام الكروج، وقد فاز بذهبيتي 1500 متر و5000 متر في أولمبياد أثينا 2004 وليس في سيدني 2000.",
+   "hint": "من أعظم عدّائي المسافات المتوسطة على الإطلاق، وُلد عام 1974.",
+   "bonus": {
+    "question": "أي دولة مثّلها هذا العدّاء؟",
+    "options": [
+     "المغرب",
+     "الجزائر",
+     "تونس",
+     "كينيا"
+    ],
+    "correct_answer": "المغرب",
+    "acceptable_answers": [],
+    "explanation": "هشام الكروج عدّاء مغربي في سباقات المسافات المتوسطة."
+   }
+  }
+ },
+ {
+  "id": "P0000612",
+  "points": 400,
+  "subject": "Farid al-Atrash",
+  "type": "multiple_choice",
+  "question": "Who is this singer and composer?",
+  "options": [
+   "Farid al-Atrash",
+   "Mohammed Abdel Wahab",
+   "Mohamed Fawzi",
+   "Abdel Halim Hafez"
+  ],
+  "correct_answer": "Farid al-Atrash",
+  "acceptable_answers": [],
+  "explanation": "This is Farid al-Atrash, the Syrian-Egyptian singer, composer and actor who recorded about 500 songs and starred in 31 films.",
+  "hint": "He was born in Syria and moved to Egypt with his mother at the age of nine.",
+  "bonus": {
+   "type": "text",
+   "question": "On which musical instrument was this artist such a virtuoso that he was called its \"King\"?",
+   "options": [],
+   "correct_answer": "Oud",
+   "acceptable_answers": [
+    "The oud",
+    "Arabic oud",
+    "Lute"
+   ],
+   "explanation": "He was celebrated for his virtuosity on the Arabic oud and was called \"King of the Oud\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 600,
+   "height": 710,
+   "author": "Cyrus243",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:6464hoss.jpg",
+   "focus": [
+    0.45,
+    0.38
+   ],
+   "file": "P0000612_64f135b0.jpg"
+  },
+  "source": {
+   "title": "Farid al-Atrash",
+   "url": "https://en.wikipedia.org/wiki/Farid_al-Atrash"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا المطرب والملحن؟",
+   "options": [
+    "فريد الأطرش",
+    "محمد عبد الوهاب",
+    "محمد فوزي",
+    "عبد الحليم حافظ"
+   ],
+   "correct_answer": "فريد الأطرش",
+   "acceptable_answers": [],
+   "explanation": "هذا فريد الأطرش، المطرب والملحن والممثل السوري المصري الذي سجّل نحو 500 أغنية وقام ببطولة 31 فيلمًا.",
+   "hint": "وُلد في سوريا وانتقل إلى مصر مع والدته في التاسعة من عمره.",
+   "bonus": {
+    "question": "ما الآلة الموسيقية التي برع فيها هذا الفنان حتى لُقّب بملكها؟",
+    "options": [],
+    "correct_answer": "العود",
+    "acceptable_answers": [
+     "آلة العود",
+     "عود"
+    ],
+    "explanation": "اشتهر ببراعته في العزف على العود ولُقّب بـ«ملك العود»."
+   }
+  }
+ },
+ {
+  "id": "P0000613",
+  "points": 400,
+  "subject": "Yuri Gagarin",
+  "type": "text",
+  "question": "Who is this Soviet cosmonaut?",
+  "options": [],
+  "correct_answer": "Yuri Gagarin",
+  "acceptable_answers": [
+   "Gagarin",
+   "Yuri Alekseyevich Gagarin"
+  ],
+  "explanation": "This is Yuri Gagarin, the Soviet pilot and cosmonaut who became the first person to travel into outer space.",
+  "hint": "His spacecraft, Vostok 1, completed one orbit of the Earth in 108 minutes.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year did this cosmonaut make the first crewed spaceflight?",
+   "options": [
+    "1957",
+    "1961",
+    "1965",
+    "1969"
+   ],
+   "correct_answer": "1961",
+   "acceptable_answers": [],
+   "explanation": "Gagarin orbited the Earth aboard Vostok 1 on 12 April 1961.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Александр Моклецов / СовИнформБюро",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_with_awards_(cropped)_2.jpg",
+   "focus": [
+    0.5,
+    0.27
+   ],
+   "file": "P0000613_a7afa5d6.jpg"
+  },
+  "source": {
+   "title": "Yuri Gagarin",
+   "url": "https://en.wikipedia.org/wiki/Yuri_Gagarin"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من رائد الفضاء السوفيتي هذا؟",
+   "options": [],
+   "correct_answer": "يوري غاغارين",
+   "acceptable_answers": [
+    "غاغارين",
+    "يوري جاجارين",
+    "جاجارين",
+    "يوري غاجارين"
+   ],
+   "explanation": "هذا يوري غاغارين، الطيار ورائد الفضاء السوفيتي الذي أصبح أول إنسان يسافر إلى الفضاء الخارجي.",
+   "hint": "أكملت مركبته فوستوك 1 دورة واحدة حول الأرض في 108 دقائق.",
+   "bonus": {
+    "question": "في أي عام قام رائد الفضاء هذا بأول رحلة فضائية مأهولة؟",
+    "options": [
+     "1957",
+     "1961",
+     "1965",
+     "1969"
+    ],
+    "correct_answer": "1961",
+    "acceptable_answers": [],
+    "explanation": "دار غاغارين حول الأرض على متن فوستوك 1 في 12 أبريل 1961."
+   }
+  }
+ },
+ {
+  "id": "P0000614",
+  "points": 400,
+  "subject": "Ahmed Zewail",
+  "type": "multiple_choice",
+  "question": "Which Egyptian scientist is this?",
+  "options": [
+   "Ahmed Zewail",
+   "Farouk El-Baz",
+   "Magdi Yacoub",
+   "Mostafa El-Sayed"
+  ],
+  "correct_answer": "Ahmed Zewail",
+  "acceptable_answers": [],
+  "explanation": "This is Ahmed Zewail, the Egyptian-American chemist at Caltech known as the \"Father of Femtochemistry\".",
+  "hint": "He is known as the \"Father of Femtochemistry\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "This scientist won the Nobel Prize in Chemistry in 1999.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He won the 1999 Nobel Prize in Chemistry, the first Egyptian and Arab to win a Nobel Prize in a science.",
+   "points": 100
+  },
+  "photo": {
+   "width": 752,
+   "height": 1024,
+   "author": "Douglas A. Lockard",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ahmed_Zewail_HD2009_Othmer_Gold_Medal_portrait.JPG",
+   "focus": [
+    0.48,
+    0.24
+   ],
+   "file": "P0000614_4a4430aa.jpg"
+  },
+  "source": {
+   "title": "Ahmed Zewail",
+   "url": "https://en.wikipedia.org/wiki/Ahmed_Zewail"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا العالِم المصري؟",
+   "options": [
+    "أحمد زويل",
+    "فاروق الباز",
+    "مجدي يعقوب",
+    "مصطفى السيد"
+   ],
+   "correct_answer": "أحمد زويل",
+   "acceptable_answers": [],
+   "explanation": "هذا أحمد زويل، الكيميائي المصري الأمريكي في معهد كالتك والملقّب بـ«أبي كيمياء الفيمتو».",
+   "hint": "يُلقّب بـ«أبي كيمياء الفيمتو».",
+   "bonus": {
+    "question": "فاز هذا العالِم بجائزة نوبل في الكيمياء عام 1999.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "فاز بجائزة نوبل في الكيمياء عام 1999، وكان أول مصري وعربي يفوز بجائزة نوبل في مجال علمي."
+   }
+  }
+ },
+ {
+  "id": "P0000615",
+  "points": 500,
+  "subject": "Agatha Christie",
+  "type": "multiple_choice",
+  "question": "Which famous writer is this?",
+  "options": [
+   "Agatha Christie",
+   "Enid Blyton",
+   "Virginia Woolf",
+   "Daphne du Maurier"
+  ],
+  "correct_answer": "Agatha Christie",
+  "acceptable_answers": [],
+  "explanation": "This is Agatha Christie, the English author of 66 detective novels whose books have sold more than two billion copies.",
+  "hint": "She is known as the \"Queen of Crime\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "This writer created the detective Sherlock Holmes.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Sherlock Holmes was created by Arthur Conan Doyle; her detectives were Hercule Poirot and Miss Marple.",
+   "points": 100
+  },
+  "photo": {
+   "width": 722,
+   "height": 1024,
+   "author": "Joop van Bilsen for Anefo",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Agatha_Christie_in_Nederland_(detectiveschrijfster),_bij_aankomst_op_Schiphol_me,_Bestanddeelnr_916-8898_(cropped).jpg",
+   "focus": [
+    0.58,
+    0.4
+   ],
+   "file": "P0000615_6700112a.jpg"
+  },
+  "source": {
+   "title": "Agatha Christie",
+   "url": "https://en.wikipedia.org/wiki/Agatha_Christie"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "أي كاتبة شهيرة هذه؟",
+   "options": [
+    "أجاثا كريستي",
+    "إنيد بلايتون",
+    "فرجينيا وولف",
+    "دافني دو مورييه"
+   ],
+   "correct_answer": "أجاثا كريستي",
+   "acceptable_answers": [],
+   "explanation": "هذه أجاثا كريستي، الكاتبة الإنجليزية صاحبة 66 رواية بوليسية التي بيع من كتبها أكثر من ملياري نسخة.",
+   "hint": "تُلقّب بـ«ملكة الجريمة».",
+   "bonus": {
+    "question": "هذه الكاتبة هي التي ابتكرت شخصية المحقق شيرلوك هولمز.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "ابتكر شيرلوك هولمز الكاتب آرثر كونان دويل، أما محققاها فهما هيركيول بوارو والآنسة ماربل."
+   }
+  }
+ },
+ {
+  "id": "P0000616",
+  "points": 500,
+  "subject": "Anthony Quinn",
+  "type": "multiple_choice",
+  "question": "Who is this Hollywood actor?",
+  "options": [
+   "Anthony Quinn",
+   "Kirk Douglas",
+   "Gregory Peck",
+   "Yul Brynner"
+  ],
+  "correct_answer": "Anthony Quinn",
+  "acceptable_answers": [],
+  "explanation": "This is Anthony Quinn, the Mexican-American actor who won two Academy Awards and starred in Lion of the Desert (1980).",
+  "hint": "He starred in the 1980 film Lion of the Desert and was born in Mexico.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "For which 1964 film, in which he played the title character, was this actor nominated for the Best Actor Oscar?",
+   "options": [
+    "Zorba the Greek",
+    "Ben-Hur",
+    "Spartacus",
+    "El Cid"
+   ],
+   "correct_answer": "Zorba the Greek",
+   "acceptable_answers": [],
+   "explanation": "He was nominated for Best Actor for Zorba the Greek (1964).",
+   "points": 100
+  },
+  "photo": {
+   "width": 767,
+   "height": 1024,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_Quinn_around_the_1960s.jpg",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "file": "P0000616_5718c44d.jpg"
+  },
+  "source": {
+   "title": "Anthony Quinn",
+   "url": "https://en.wikipedia.org/wiki/Anthony_Quinn"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا الممثل الهوليوودي؟",
+   "options": [
+    "أنتوني كوين",
+    "كيرك دوغلاس",
+    "غريغوري بيك",
+    "يول براينر"
+   ],
+   "correct_answer": "أنتوني كوين",
+   "acceptable_answers": [],
+   "explanation": "هذا أنتوني كوين، الممثل المكسيكي الأمريكي الذي فاز بجائزتي أوسكار وقام ببطولة فيلم أسد الصحراء (1980).",
+   "hint": "قام ببطولة فيلم أسد الصحراء عام 1980، ووُلد في المكسيك.",
+   "bonus": {
+    "question": "عن أي فيلم صدر عام 1964 ولعب فيه الشخصية التي يحمل الفيلم اسمها رُشّح هذا الممثل لأوسكار أفضل ممثل؟",
+    "options": [
+     "زوربا اليوناني",
+     "بن هور",
+     "سبارتاكوس",
+     "السيد (El Cid)"
+    ],
+    "correct_answer": "زوربا اليوناني",
+    "acceptable_answers": [],
+    "explanation": "رُشّح لجائزة أوسكار أفضل ممثل عن فيلم زوربا اليوناني (1964)."
+   }
+  }
+ },
+ {
+  "id": "P0000617",
+  "points": 500,
+  "subject": "Dalida",
+  "type": "true_false",
+  "question": "This singer recorded the song \"Helwa ya baladi\".",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This is Dalida, the Italian-French singer whose songs include \"Helwa ya baladi\" and \"Salma ya salama\".",
+  "hint": "She was an Italian-born French singer and actress who sold more than 140 million records.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which song gave this singer her first success, in 1956?",
+   "options": [
+    "Bambino",
+    "Paroles, paroles",
+    "Gigi l'amoroso",
+    "Salma ya salama"
+   ],
+   "correct_answer": "Bambino",
+   "acceptable_answers": [],
+   "explanation": "After signing with Barclay in 1956 she had her first success as a singer with \"Bambino\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 801,
+   "height": 1024,
+   "author": "Brown/Rouget/DALLE",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dalida19673_(cropped_1).jpg",
+   "focus": [
+    0.42,
+    0.38
+   ],
+   "file": "P0000617_328b0add.jpg"
+  },
+  "source": {
+   "title": "Dalida",
+   "url": "https://en.wikipedia.org/wiki/Dalida"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "سجّلت هذه المطربة أغنية «حلوة يا بلدي».",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذه داليدا، المطربة الإيطالية الفرنسية التي من أغانيها «حلوة يا بلدي» و«سالمة يا سلامة».",
+   "hint": "مطربة وممثلة فرنسية من أصل إيطالي باعت أكثر من 140 مليون أسطوانة.",
+   "bonus": {
+    "question": "أي أغنية حقّقت لهذه المطربة أول نجاح لها عام 1956؟",
+    "options": [
+     "بامبينو",
+     "بارول بارول",
+     "جيجي لاموروزو",
+     "سالمة يا سلامة"
+    ],
+    "correct_answer": "بامبينو",
+    "acceptable_answers": [],
+    "explanation": "بعد توقيعها مع شركة باركلي عام 1956 حقّقت أول نجاح لها كمطربة بأغنية «بامبينو»."
+   }
+  }
+ },
+ {
+  "id": "P0000618",
+  "points": 500,
+  "subject": "Ernest Hemingway",
+  "type": "multiple_choice",
+  "question": "Which American writer is this, shown at his typewriter?",
+  "options": [
+   "Ernest Hemingway",
+   "John Steinbeck",
+   "F. Scott Fitzgerald",
+   "William Faulkner"
+  ],
+  "correct_answer": "Ernest Hemingway",
+  "acceptable_answers": [],
+  "explanation": "This is Ernest Hemingway, the American novelist known for his economical, understated style.",
+  "hint": "He was awarded the 1954 Nobel Prize in Literature.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which 1952 novella by this writer won the Pulitzer Prize for Fiction?",
+   "options": [
+    "The Old Man and the Sea",
+    "The Great Gatsby",
+    "Of Mice and Men",
+    "Moby-Dick"
+   ],
+   "correct_answer": "The Old Man and the Sea",
+   "acceptable_answers": [],
+   "explanation": "The Old Man and the Sea (1952) won the Pulitzer Prize for Fiction.",
+   "points": 100
+  },
+  "photo": {
+   "width": 820,
+   "height": 1024,
+   "author": "Lloyd Arnold",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:ErnestHemingway.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "file": "P0000618_9b870b6e.jpg"
+  },
+  "source": {
+   "title": "Ernest Hemingway",
+   "url": "https://en.wikipedia.org/wiki/Ernest_Hemingway"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "أي كاتب أمريكي هذا، ويظهر أمام آلته الكاتبة؟",
+   "options": [
+    "إرنست همينغوي",
+    "جون شتاينبك",
+    "فرانسيس سكوت فيتزجيرالد",
+    "ويليام فوكنر"
+   ],
+   "correct_answer": "إرنست همينغوي",
+   "acceptable_answers": [],
+   "explanation": "هذا إرنست همينغوي، الروائي الأمريكي المعروف بأسلوبه المقتضب البسيط.",
+   "hint": "نال جائزة نوبل في الأدب عام 1954.",
+   "bonus": {
+    "question": "أي رواية قصيرة لهذا الكاتب صدرت عام 1952 وفازت بجائزة بوليتزر للأدب الروائي؟",
+    "options": [
+     "العجوز والبحر",
+     "غاتسبي العظيم",
+     "عن الفئران والرجال",
+     "موبي ديك"
+    ],
+    "correct_answer": "العجوز والبحر",
+    "acceptable_answers": [],
+    "explanation": "فازت رواية العجوز والبحر (1952) بجائزة بوليتزر للأدب الروائي."
+   }
+  }
+ },
+ {
+  "id": "P0000619",
+  "points": 500,
+  "subject": "Alfred Hitchcock",
+  "type": "text",
+  "question": "Who is this famous film director?",
+  "options": [],
+  "correct_answer": "Alfred Hitchcock",
+  "acceptable_answers": [
+   "Hitchcock",
+   "Alfred Hitchcok"
+  ],
+  "explanation": "This is Alfred Hitchcock, the English filmmaker who directed over 50 feature films and shaped the thriller genre.",
+  "hint": "He was known as the \"Master of Suspense\" and often made cameo appearances in his own films.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This director won the Academy Award for Best Director.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Despite five nominations, Hitchcock never won the Oscar for Best Director.",
+   "points": 100
+  },
+  "photo": {
+   "width": 808,
+   "height": 973,
+   "author": "Ante Brkan",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hitchcock,_Alfred_02.jpg",
+   "focus": [
+    0.42,
+    0.32
+   ],
+   "file": "P0000619_686d56ef.jpg"
+  },
+  "source": {
+   "title": "Alfred Hitchcock",
+   "url": "https://en.wikipedia.org/wiki/Alfred_Hitchcock"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:50:11",
+  "ar": {
+   "question": "من هذا المخرج السينمائي الشهير؟",
+   "options": [],
+   "correct_answer": "ألفريد هيتشكوك",
+   "acceptable_answers": [
+    "هيتشكوك",
+    "هتشكوك",
+    "ألفريد هتشكوك",
+    "الفريد هيتشكوك"
+   ],
+   "explanation": "هذا ألفريد هيتشكوك، المخرج الإنجليزي الذي أخرج أكثر من 50 فيلمًا روائيًا وأسهم في تشكيل نوع أفلام الإثارة.",
+   "hint": "لُقّب بـ«سيد التشويق» وكان يظهر كثيرًا ظهورًا قصيرًا في أفلامه.",
+   "bonus": {
+    "question": "فاز هذا المخرج بجائزة الأوسكار لأفضل مخرج.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "رغم ترشيحه خمس مرات، لم يفز هيتشكوك قط بأوسكار أفضل مخرج."
+   }
+  }
+ }
+]

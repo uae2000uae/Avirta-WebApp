@@ -1,0 +1,3592 @@
+[
+ {
+  "id": "P0000470",
+  "points": 100,
+  "subject": "American football",
+  "type": "multiple_choice",
+  "question": "Which sport uses this helmet with a face mask and this pointed ball?",
+  "options": [
+   "American football",
+   "Rugby",
+   "Ice hockey",
+   "Baseball"
+  ],
+  "correct_answer": "American football",
+  "acceptable_answers": [],
+  "explanation": "American football players wear hard helmets with face masks, and the ball is pointed at both ends.",
+  "hint": "Its biggest league is the NFL in the United States.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the name of the NFL's annual championship game?",
+   "options": [],
+   "correct_answer": "Super Bowl",
+   "acceptable_answers": [
+    "The Super Bowl"
+   ],
+   "explanation": "The Super Bowl is the NFL's annual championship game and one of the most-watched TV events in the United States.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 624,
+   "author": "George Chernilevsky",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vinnytsia_Wolves_helmet_2016_G2.jpg",
+   "focus": [
+    0.42,
+    0.42
+   ],
+   "file": "P0000470_33894f0d.jpg"
+  },
+  "source": {
+   "title": "Super Bowl",
+   "url": "https://en.wikipedia.org/wiki/Super_Bowl"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:37",
+  "ar": {
+   "question": "أي رياضة تُستخدم فيها هذه الخوذة ذات الواقي الأمامي وهذه الكرة المدببة؟",
+   "options": [
+    "كرة القدم الأمريكية",
+    "الرغبي",
+    "هوكي الجليد",
+    "البيسبول"
+   ],
+   "correct_answer": "كرة القدم الأمريكية",
+   "acceptable_answers": [],
+   "explanation": "يرتدي لاعبو كرة القدم الأمريكية خوذات صلبة بواقٍ للوجه، والكرة مدببة من الطرفين.",
+   "hint": "أكبر دوري لها هو دوري NFL في الولايات المتحدة.",
+   "bonus": {
+    "question": "ما اسم المباراة النهائية السنوية لدوري NFL؟",
+    "options": [],
+    "correct_answer": "السوبر بول",
+    "acceptable_answers": [
+     "سوبر بول",
+     "Super Bowl"
+    ],
+    "explanation": "السوبر بول هي المباراة النهائية السنوية لدوري NFL ومن أكثر البرامج مشاهدة في الولايات المتحدة."
+   }
+  }
+ },
+ {
+  "id": "P0000471",
+  "points": 100,
+  "subject": "Badminton shuttlecock",
+  "type": "text",
+  "question": "Which racket sport is played with this feathered object instead of a ball?",
+  "options": [],
+  "correct_answer": "Badminton",
+  "acceptable_answers": [
+   "Badmington"
+  ],
+  "explanation": "Badminton is played by hitting a projectile of feathers fixed in a cork base over a high net.",
+  "hint": "It is played over a high net, usually indoors, and has been Olympic since 1992.",
+  "bonus": {
+   "type": "text",
+   "question": "What is this feathered object called?",
+   "options": [],
+   "correct_answer": "Shuttlecock",
+   "acceptable_answers": [
+    "Shuttle",
+    "Birdie"
+   ],
+   "explanation": "The shuttlecock, also called a shuttle or birdie, has 16 overlapping feathers in a cork base.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 686,
+   "author": "Ivan Radic",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Badminton_shuttlecock_close-up_(47541589452).jpg",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "file": "P0000471_24d17b33.jpg"
+  },
+  "source": {
+   "title": "Shuttlecock",
+   "url": "https://en.wikipedia.org/wiki/Shuttlecock"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:37",
+  "ar": {
+   "question": "أي رياضة مضرب تُلعب بهذه القطعة ذات الريش بدلًا من الكرة؟",
+   "options": [],
+   "correct_answer": "الريشة الطائرة",
+   "acceptable_answers": [
+    "البادمنتون",
+    "بادمنتون",
+    "الريشة"
+   ],
+   "explanation": "تُلعب الريشة الطائرة بضرب قطعة من الريش وقاعدة من الفلّين فوق شبكة عالية.",
+   "hint": "تُلعب فوق شبكة عالية، غالبًا في صالة مغلقة، وهي أولمبية منذ 1992.",
+   "bonus": {
+    "question": "ما الاسم الإنجليزي الشائع لهذه القطعة ذات الريش؟",
+    "options": [],
+    "correct_answer": "شاتلكوك",
+    "acceptable_answers": [
+     "Shuttlecock",
+     "شاتل",
+     "بيردي",
+     "الريشة"
+    ],
+    "explanation": "تُسمّى «شاتلكوك» أو «شاتل» أو «بيردي»، وفيها 16 ريشة متداخلة مثبتة في قاعدة من الفلّين."
+   }
+  }
+ },
+ {
+  "id": "P0000472",
+  "points": 100,
+  "subject": "Basketball",
+  "type": "multiple_choice",
+  "question": "Which sport is this player playing?",
+  "options": [
+   "Basketball",
+   "Volleyball",
+   "Handball",
+   "Rugby"
+  ],
+  "correct_answer": "Basketball",
+  "acceptable_answers": [],
+  "explanation": "In basketball players score by putting the ball through a hoop with a net, 3.05 m (10 ft) above the floor.",
+  "hint": "A shot from far out is worth three points.",
+  "bonus": {
+   "type": "text",
+   "question": "How many players does each team have on the court at one time in basketball?",
+   "options": [],
+   "correct_answer": "5",
+   "acceptable_answers": [
+    "five"
+   ],
+   "explanation": "Each basketball team has five players on the court at a time.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Kikaputv",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:To_the_hoop_Mchemba.jpg",
+   "focus": [
+    0.62,
+    0.3
+   ],
+   "file": "P0000472_777185cb.jpg"
+  },
+  "source": {
+   "title": "Basketball",
+   "url": "https://en.wikipedia.org/wiki/Basketball"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:37",
+  "ar": {
+   "question": "ما الرياضة التي يمارسها هذا اللاعب؟",
+   "options": [
+    "كرة السلة",
+    "الكرة الطائرة",
+    "كرة اليد",
+    "الرغبي"
+   ],
+   "correct_answer": "كرة السلة",
+   "acceptable_answers": [],
+   "explanation": "في كرة السلة يسجّل اللاعبون بإدخال الكرة في حلقة ذات شبكة على ارتفاع 3.05 م (10 أقدام) فوق الأرض.",
+   "hint": "التسديدة من مسافة بعيدة تُحتسب بثلاث نقاط.",
+   "bonus": {
+    "question": "كم لاعبًا لكل فريق في الملعب في الوقت نفسه في كرة السلة؟",
+    "options": [],
+    "correct_answer": "5",
+    "acceptable_answers": [
+     "خمسة"
+    ],
+    "explanation": "لكل فريق في كرة السلة خمسة لاعبين في الملعب في الوقت نفسه."
+   }
+  }
+ },
+ {
+  "id": "P0000473",
+  "points": 100,
+  "subject": "Boxing gloves",
+  "type": "multiple_choice",
+  "question": "Which combat sport uses gloves like these?",
+  "options": [
+   "Boxing",
+   "Fencing",
+   "Judo",
+   "Wrestling"
+  ],
+  "correct_answer": "Boxing",
+  "acceptable_answers": [],
+  "explanation": "Padded gloves protect the hands and soften punches in boxing; their weight is given in ounces (oz).",
+  "hint": "Fighters wear them in a ring with ropes.",
+  "bonus": {
+   "type": "text",
+   "question": "A knocked-down boxer must get up before the referee counts to which number?",
+   "options": [],
+   "correct_answer": "10",
+   "acceptable_answers": [
+    "ten"
+   ],
+   "explanation": "A boxer who cannot rise before the count of ten loses by knockout.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 802,
+   "author": "I would appreciate being notified if you use my work outside Wikimedia. Do not copy this image illegally by ignoring the",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Boxing_gloves_Bail_10-OZ_(1).jpg",
+   "focus": [
+    0.3,
+    0.3
+   ],
+   "file": "P0000473_45dfb4fc.jpg"
+  },
+  "source": {
+   "title": "Boxing glove",
+   "url": "https://en.wikipedia.org/wiki/Boxing_glove"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:37",
+  "ar": {
+   "question": "أي رياضة قتالية تُستخدم فيها قفازات مثل هذه؟",
+   "options": [
+    "الملاكمة",
+    "المبارزة",
+    "الجودو",
+    "المصارعة"
+   ],
+   "correct_answer": "الملاكمة",
+   "acceptable_answers": [],
+   "explanation": "تحمي القفازات المبطّنة اليدين وتخفف قوة اللكمات في الملاكمة، ويُقاس وزنها بالأونصة.",
+   "hint": "يرتديها المتنافسون في حلبة محاطة بالحبال.",
+   "bonus": {
+    "question": "يجب على الملاكم الذي سقط أن ينهض قبل أن يصل الحكم في العدّ إلى أي رقم؟",
+    "options": [],
+    "correct_answer": "10",
+    "acceptable_answers": [
+     "عشرة"
+    ],
+    "explanation": "الملاكم الذي لا ينهض قبل العدّ إلى عشرة يخسر بالضربة القاضية."
+   }
+  }
+ },
+ {
+  "id": "P0000474",
+  "points": 100,
+  "subject": "Camel racing",
+  "type": "multiple_choice",
+  "question": "Which sport is shown in this photo?",
+  "options": [
+   "Camel racing",
+   "Horse racing",
+   "Polo",
+   "Rodeo"
+  ],
+  "correct_answer": "Camel racing",
+  "acceptable_answers": [],
+  "explanation": "Camel racing is a heritage sport of the Arabian Peninsula; racing camels can sprint at up to 65 km/h.",
+  "hint": "It is a traditional desert sport of the Gulf.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In the UAE and Qatar, child jockeys in camel races have been replaced by remote-controlled robot jockeys.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "After bans on child jockeys, small remote-controlled robot jockeys now ride the camels.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Lightartistdxb",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DSC_5340_Camel_race_2.jpg",
+   "focus": [
+    0.66,
+    0.55
+   ],
+   "file": "P0000474_615cbd18.jpg"
+  },
+  "source": {
+   "title": "Camel racing",
+   "url": "https://en.wikipedia.org/wiki/Camel_racing"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:37",
+  "ar": {
+   "question": "ما الرياضة الظاهرة في هذه الصورة؟",
+   "options": [
+    "سباق الهجن",
+    "سباق الخيل",
+    "البولو",
+    "الروديو"
+   ],
+   "correct_answer": "سباق الهجن",
+   "acceptable_answers": [
+    "سباق الإبل",
+    "سباق الجمال",
+    "الهجن"
+   ],
+   "explanation": "سباق الهجن رياضة تراثية في شبه الجزيرة العربية، وتصل سرعة الهجن في السباق إلى 65 كم/ساعة.",
+   "hint": "رياضة صحراوية تقليدية في الخليج.",
+   "bonus": {
+    "question": "في الإمارات وقطر حلّ الراكب الآلي (الروبوت) المتحكَّم به عن بُعد محلّ الأطفال في سباقات الهجن.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "بعد حظر استخدام الأطفال، صار الهجن يُركب بروبوتات صغيرة يُتحكَّم بها عن بُعد."
+   }
+  }
+ },
+ {
+  "id": "P0000475",
+  "points": 100,
+  "subject": "Cricket",
+  "type": "multiple_choice",
+  "question": "Which sport is being played on this field?",
+  "options": [
+   "Cricket",
+   "Baseball",
+   "Croquet",
+   "Softball"
+  ],
+  "correct_answer": "Cricket",
+  "acceptable_answers": [],
+  "explanation": "In cricket the bowler delivers the ball from one end of the pitch and the batter tries to hit it with a flat wooden bat.",
+  "hint": "It is hugely popular in India, Pakistan and England.",
+  "bonus": {
+   "type": "text",
+   "question": "What are the three upright wooden sticks at each end of the pitch called?",
+   "options": [],
+   "correct_answer": "Stumps",
+   "acceptable_answers": [
+    "Wicket",
+    "The stumps"
+   ],
+   "explanation": "The three stumps topped by two bails form the wicket; knocking the bails off can get the batter out.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 444,
+   "author": "Prescott Pym on Flickr",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pollock_to_Hussey.jpg",
+   "focus": [
+    0.72,
+    0.45
+   ],
+   "file": "P0000475_4486649f.jpg"
+  },
+  "source": {
+   "title": "Cricket",
+   "url": "https://en.wikipedia.org/wiki/Cricket"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:37",
+  "ar": {
+   "question": "ما الرياضة التي تُلعب في هذا الملعب؟",
+   "options": [
+    "الكريكت",
+    "البيسبول",
+    "الكروكيه",
+    "السوفتبول"
+   ],
+   "correct_answer": "الكريكت",
+   "acceptable_answers": [
+    "كريكيت",
+    "الكريكيت"
+   ],
+   "explanation": "في الكريكت يرمي الرامي الكرة من أحد طرفي الأرضية، ويحاول الضارب ضربها بمضرب خشبي مسطح.",
+   "hint": "تحظى بشعبية هائلة في الهند وباكستان وإنجلترا.",
+   "bonus": {
+    "question": "ما اسم العصي الخشبية الثلاث القائمة عند كل طرف من أرضية الملعب؟",
+    "options": [],
+    "correct_answer": "الستامبز",
+    "acceptable_answers": [
+     "الأوتاد",
+     "الويكت",
+     "ستمب"
+    ],
+    "explanation": "تشكّل الأوتاد الثلاثة (الستامبز) مع العارضتين فوقها الويكت، وإسقاط العارضتين قد يُخرج الضارب."
+   }
+  }
+ },
+ {
+  "id": "P0000476",
+  "points": 100,
+  "subject": "Formula One",
+  "type": "multiple_choice",
+  "question": "Which motor racing series is shown in this race start?",
+  "options": [
+   "Formula One",
+   "NASCAR",
+   "World Rally Championship",
+   "MotoGP"
+  ],
+  "correct_answer": "Formula One",
+  "acceptable_answers": [
+   "F1"
+  ],
+  "explanation": "Formula One cars are single-seaters with open wheels and large front and rear wings.",
+  "hint": "It is often shortened to a letter and a number.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The first Formula One Grand Prix in the Middle East was held in Bahrain in 2004.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The 2004 Bahrain Grand Prix at the Bahrain International Circuit was the first F1 race in the Middle East.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 512,
+   "author": "Morio",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2015_Malaysian_GP_opening_lap.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "file": "P0000476_45bf93a3.jpg"
+  },
+  "source": {
+   "title": "Bahrain International Circuit",
+   "url": "https://en.wikipedia.org/wiki/Bahrain_International_Circuit"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:37",
+  "ar": {
+   "question": "ما سلسلة سباقات السيارات الظاهرة في انطلاقة هذا السباق؟",
+   "options": [
+    "الفورمولا 1",
+    "ناسكار",
+    "بطولة العالم للراليات",
+    "موتو جي بي"
+   ],
+   "correct_answer": "الفورمولا 1",
+   "acceptable_answers": [
+    "فورمولا 1",
+    "فورمولا ون"
+   ],
+   "explanation": "سيارات الفورمولا 1 أحادية المقعد بعجلات مكشوفة وأجنحة كبيرة في الأمام والخلف.",
+   "hint": "تُختصر غالبًا بحرف ورقم.",
+   "bonus": {
+    "question": "أقيم أول سباق جائزة كبرى للفورمولا 1 في الشرق الأوسط في البحرين عام 2004.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان سباق جائزة البحرين الكبرى 2004 على حلبة البحرين الدولية أول سباق فورمولا 1 في الشرق الأوسط."
+   }
+  }
+ },
+ {
+  "id": "P0000477",
+  "points": 100,
+  "subject": "Golf",
+  "type": "text",
+  "question": "Which sport uses this dimpled ball and club?",
+  "options": [],
+  "correct_answer": "Golf",
+  "acceptable_answers": [
+   "Golfing"
+  ],
+  "explanation": "Golf balls have dimples that help them fly farther; the club shown is a driver, used for long first shots.",
+  "hint": "It is played on a course, usually with 18 holes.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the small peg that holds the ball up off the grass called?",
+   "options": [],
+   "correct_answer": "Tee",
+   "acceptable_answers": [
+    "Golf tee"
+   ],
+   "explanation": "A tee raises the ball for the first shot on each hole, called the tee shot.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Stefanschenkon",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Golf_ball_on_tee.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000477_c9cd453c.jpg"
+  },
+  "source": {
+   "title": "Golf ball",
+   "url": "https://en.wikipedia.org/wiki/Golf_ball"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:37",
+  "ar": {
+   "question": "أي رياضة تستخدم هذه الكرة ذات النقرات وهذا المضرب؟",
+   "options": [],
+   "correct_answer": "الغولف",
+   "acceptable_answers": [
+    "الجولف",
+    "غولف",
+    "جولف"
+   ],
+   "explanation": "في كرة الغولف نقرات صغيرة تساعدها على الطيران أبعد، والمضرب الظاهر هو «الدرايفر» المستخدم في الضربات الطويلة الأولى.",
+   "hint": "تُلعب في ملعب واسع، عادة من 18 حفرة.",
+   "bonus": {
+    "question": "ما اسم الوتد الصغير الذي يرفع الكرة عن العشب؟",
+    "options": [],
+    "correct_answer": "التي",
+    "acceptable_answers": [
+     "تي",
+     "المِرفع",
+     "الوتد"
+    ],
+    "explanation": "يرفع الوتد (التي) الكرة في الضربة الأولى من كل حفرة."
+   }
+  }
+ },
+ {
+  "id": "P0000478",
+  "points": 100,
+  "subject": "Olympic rings",
+  "type": "true_false",
+  "question": "These five interlocking rings are the symbol of the FIFA World Cup.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "The five interlocking rings are the symbol of the Olympic Games, not of the FIFA World Cup.",
+  "hint": "Think of the biggest multi-sport event in the world.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "These rings hung on the Eiffel Tower for the Summer Olympics held in Paris in which year?",
+   "options": [
+    "2024",
+    "2016",
+    "2020",
+    "2012"
+   ],
+   "correct_answer": "2024",
+   "acceptable_answers": [],
+   "explanation": "Paris hosted the Summer Olympics in 2024, and the rings were mounted on the Eiffel Tower.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Ibex73",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Olympic_rings_on_the_Eiffel_Tower_2024_(21).jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "file": "P0000478_479cb17d.jpg"
+  },
+  "source": {
+   "title": "Olympic symbols",
+   "url": "https://en.wikipedia.org/wiki/Olympic_symbols"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:37",
+  "ar": {
+   "question": "هذه الحلقات الخمس المتشابكة هي شعار كأس العالم لكرة القدم.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "الحلقات الخمس المتشابكة هي شعار الألعاب الأولمبية، وليست شعار كأس العالم لكرة القدم.",
+   "hint": "فكّر في أكبر حدث رياضي متعدد الألعاب في العالم.",
+   "bonus": {
+    "question": "عُلّقت هذه الحلقات على برج إيفل للألعاب الأولمبية الصيفية في باريس في أي عام؟",
+    "options": [
+     "2024",
+     "2016",
+     "2020",
+     "2012"
+    ],
+    "correct_answer": "2024",
+    "acceptable_answers": [],
+    "explanation": "استضافت باريس الألعاب الأولمبية الصيفية عام 2024، وعُلّقت الحلقات على برج إيفل."
+   }
+  }
+ },
+ {
+  "id": "P0000479",
+  "points": 100,
+  "subject": "Rowing eight",
+  "type": "true_false",
+  "question": "In a rowing boat like this one, the rowers sit facing the direction in which the boat is moving.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "Rowers sit with their backs to the direction of travel and pull the oars toward them; only the steering crew member faces forward.",
+  "hint": "Look at which way the rowers face and which way the boat's bow points.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the crew member at the stern, who steers and directs the eight rowers, called?",
+   "options": [],
+   "correct_answer": "Cox",
+   "acceptable_answers": [
+    "Coxswain"
+   ],
+   "explanation": "The cox (coxswain) steers the boat and calls the rhythm; an 'eight' carries eight rowers plus the cox.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Unknown",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Harvard_Rowing_Crew_at_Henley_2004_-2.JPG",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "file": "P0000479_e9efa5be.jpg"
+  },
+  "source": {
+   "title": "Coxswain (rowing)",
+   "url": "https://en.wikipedia.org/wiki/Coxswain_(rowing)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "في قارب تجديف مثل هذا، يجلس المجدّفون ووجوههم نحو الاتجاه الذي يتحرك فيه القارب.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "يجلس المجدّفون وظهورهم نحو اتجاه الحركة ويسحبون المجاديف نحوهم، ولا يواجه الأمام إلا فرد الطاقم الذي يوجّه القارب.",
+   "hint": "انظر إلى أي اتجاه ينظر المجدّفون وإلى أين تتجه مقدمة القارب.",
+   "bonus": {
+    "question": "ما اسم فرد الطاقم الجالس في المؤخرة، الذي يوجّه القارب ويقود المجدّفين الثمانية؟",
+    "options": [],
+    "correct_answer": "قائد الدفة",
+    "acceptable_answers": [
+     "الكوكس",
+     "الدفّة",
+     "موجّه القارب",
+     "Cox"
+    ],
+    "explanation": "قائد الدفة (الكوكس) يوجّه القارب ويضبط الإيقاع، والقارب الثماني يحمل ثمانية مجدّفين إضافة إليه."
+   }
+  }
+ },
+ {
+  "id": "P0000480",
+  "points": 100,
+  "subject": "Falconry",
+  "type": "multiple_choice",
+  "question": "Which Gulf heritage sport uses a trained bird like this one, resting on its owner's perch?",
+  "options": [
+   "Falconry",
+   "Pigeon racing",
+   "Camel racing",
+   "Horse racing"
+  ],
+  "correct_answer": "Falconry",
+  "acceptable_answers": [],
+  "explanation": "In falconry a trained bird of prey hunts game for its owner, a centuries-old tradition of the Arabian desert.",
+  "hint": "The bird is carried on a gloved hand or a perch, and its head is often covered by a hood.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "This falcon, photographed in Qatar, belongs to a species prized by Gulf falconers. Which one?",
+   "options": [
+    "Saker falcon",
+    "Kestrel",
+    "Gyrfalcon",
+    "Barn owl"
+   ],
+   "correct_answer": "Saker falcon",
+   "acceptable_answers": [],
+   "explanation": "The saker falcon (al-hurr) is the traditional favourite of falconers in the Arabian Peninsula.",
+   "points": 100
+  },
+  "photo": {
+   "width": 729,
+   "height": 1024,
+   "author": "Flickr user Qatari",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Falco_cherrug_Qatar.jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "file": "P0000480_83f725c7.jpg"
+  },
+  "source": {
+   "title": "Falconry",
+   "url": "https://en.wikipedia.org/wiki/Falconry"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "أي رياضة تراثية خليجية يُستخدم فيها طائر مدرَّب مثل هذا، يقف على وَكْر صاحبه؟",
+   "options": [
+    "الصيد بالصقور",
+    "سباق الحمام",
+    "سباق الهجن",
+    "سباق الخيل"
+   ],
+   "correct_answer": "الصيد بالصقور",
+   "acceptable_answers": [
+    "الصقارة",
+    "القنص"
+   ],
+   "explanation": "في القنص بالصقور يصطاد طائر جارح مدرَّب الطرائد لصاحبه، وهو تقليد عريق في صحراء الجزيرة العربية.",
+   "hint": "يُحمل الطائر على يد مكسوّة بقفاز أو على وَكْر، ويُغطّى رأسه غالبًا بالبرقع.",
+   "bonus": {
+    "question": "هذا الصقر، المصوَّر في قطر، من نوع يفضّله الصقّارون في الخليج. ما هو؟",
+    "options": [
+     "الصقر الحر",
+     "العوسق",
+     "الصقر الحوري (الجير)",
+     "البومة البيضاء"
+    ],
+    "correct_answer": "الصقر الحر",
+    "acceptable_answers": [],
+    "explanation": "الصقر الحر هو المفضّل تقليديًا لدى الصقّارين في الجزيرة العربية."
+   }
+  }
+ },
+ {
+  "id": "P0000481",
+  "points": 100,
+  "subject": "Ski jumping",
+  "type": "true_false",
+  "question": "This athlete is competing in ski jumping, a sport of the Winter Olympic Games.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Ski jumpers speed down a steep ramp and fly as far as possible; ski jumping has been at every Winter Olympics since 1924.",
+  "hint": "Look at how the athlete is flying through the air on skis.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the flying technique with the ski tips spread wide apart called?",
+   "options": [
+    "V-style",
+    "Parallel style",
+    "Snowplough",
+    "Slalom"
+   ],
+   "correct_answer": "V-style",
+   "acceptable_answers": [],
+   "explanation": "The V-style, with the skis spread in a V, became standard in the early 1990s because it gives more lift.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Ailura",
+   "license": "CC BY-SA 3.0 at",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:20170205_Ski_Jumping_World_Cup_Ladies_Hinzenbach_8255.jpg",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "file": "P0000481_a1cbb61c.jpg"
+  },
+  "source": {
+   "title": "Ski jumping",
+   "url": "https://en.wikipedia.org/wiki/Ski_jumping"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "هذه الرياضية تتنافس في القفز التزلجي، وهي رياضة من رياضات الألعاب الأولمبية الشتوية.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "ينطلق المتزلجون على منحدر شديد ويطيرون لأبعد مسافة ممكنة، والقفز التزلجي حاضر في كل الألعاب الأولمبية الشتوية منذ 1924.",
+   "hint": "انظر كيف تطير الرياضية في الهواء على زلاجتيها.",
+   "bonus": {
+    "question": "ما اسم أسلوب الطيران الذي تتباعد فيه مقدمتا الزلاجتين؟",
+    "options": [
+     "أسلوب V",
+     "الأسلوب المتوازي",
+     "أسلوب المحراث",
+     "التعرّج (سلالوم)"
+    ],
+    "correct_answer": "أسلوب V",
+    "acceptable_answers": [],
+    "explanation": "أصبح أسلوب V، بفتح الزلاجتين على شكل حرف V، هو المعتمد منذ أوائل التسعينيات لأنه يمنح رفعًا أكبر."
+   }
+  }
+ },
+ {
+  "id": "P0000482",
+  "points": 100,
+  "subject": "Sumo",
+  "type": "multiple_choice",
+  "question": "Which sport are these two wrestlers about to start?",
+  "options": [
+   "Sumo",
+   "Judo",
+   "Greco-Roman wrestling",
+   "Kabaddi"
+  ],
+  "correct_answer": "Sumo",
+  "acceptable_answers": [],
+  "explanation": "In sumo, a wrestler wins by forcing his opponent out of the ring or making him touch the ground with anything but the soles of his feet.",
+  "hint": "It is Japan's traditional national sport, and the wrestlers wear a belt called a mawashi.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Sumo bouts are fought in a square ring surrounded by ropes.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Sumo is fought in a circular ring, the dohyō, marked by rice-straw bales, as seen in the photo.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 724,
+   "author": "davidgsteadman",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sumo_wrestlers_2010-01-14.jpg",
+   "focus": [
+    0.62,
+    0.4
+   ],
+   "file": "P0000482_79c06f49.jpg"
+  },
+  "source": {
+   "title": "Sumo",
+   "url": "https://en.wikipedia.org/wiki/Sumo"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما الرياضة التي يستعد هذان المصارعان لبدئها؟",
+   "options": [
+    "السومو",
+    "الجودو",
+    "المصارعة الرومانية",
+    "الكبادي"
+   ],
+   "correct_answer": "السومو",
+   "acceptable_answers": [
+    "سومو"
+   ],
+   "explanation": "في السومو يفوز المصارع بإخراج خصمه من الحلبة أو بجعله يلمس الأرض بأي جزء غير باطن قدميه.",
+   "hint": "رياضة اليابان التقليدية، ويرتدي المصارعون حزامًا يُسمّى «ماواشي».",
+   "bonus": {
+    "question": "تُقام نزالات السومو في حلبة مربعة محاطة بالحبال.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تُقام في حلبة دائرية تُسمّى «دوهيو» محددة بحزم من قش الأرز، كما يظهر في الصورة."
+   }
+  }
+ },
+ {
+  "id": "P0000483",
+  "points": 100,
+  "subject": "Table tennis",
+  "type": "text",
+  "question": "Which sport uses this small rubber-covered bat and light plastic ball?",
+  "options": [],
+  "correct_answer": "Table tennis",
+  "acceptable_answers": [
+   "Ping pong",
+   "Ping-pong"
+  ],
+  "explanation": "Table tennis is played on a table divided by a low net, with bats covered in rubber and a light 40 mm ball.",
+  "hint": "It is also known by a name that imitates the sound of the ball.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many points are needed to win a game in modern table tennis (with a two-point lead)?",
+   "options": [
+    "11",
+    "21",
+    "15",
+    "7"
+   ],
+   "correct_answer": "11",
+   "acceptable_answers": [],
+   "explanation": "Since 2001 a game is won by the first player to reach 11 points with a lead of at least two; before that it was 21.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Santeri Viinamäki",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Table_tennis_bat_and_ball.jpg",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "file": "P0000483_8860b7ff.jpg"
+  },
+  "source": {
+   "title": "Table tennis",
+   "url": "https://en.wikipedia.org/wiki/Table_tennis"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "أي رياضة يُستخدم فيها هذا المضرب الصغير المغطّى بالمطاط وهذه الكرة البلاستيكية الخفيفة؟",
+   "options": [],
+   "correct_answer": "تنس الطاولة",
+   "acceptable_answers": [
+    "بينغ بونغ",
+    "كرة الطاولة"
+   ],
+   "explanation": "يُلعب تنس الطاولة على طاولة تقسمها شبكة منخفضة، بمضارب مغطاة بالمطاط وكرة خفيفة قطرها 40 مم.",
+   "hint": "تُعرف أيضًا باسم يحاكي صوت الكرة.",
+   "bonus": {
+    "question": "كم نقطة يحتاجها اللاعب للفوز بالشوط في تنس الطاولة الحديث (بفارق نقطتين)؟",
+    "options": [
+     "11",
+     "21",
+     "15",
+     "7"
+    ],
+    "correct_answer": "11",
+    "acceptable_answers": [],
+    "explanation": "منذ عام 2001 يفوز بالشوط أول من يصل إلى 11 نقطة بفارق نقطتين على الأقل، وكانت قبل ذلك 21."
+   }
+  }
+ },
+ {
+  "id": "P0000484",
+  "points": 100,
+  "subject": "FIFA World Cup Trophy",
+  "type": "multiple_choice",
+  "question": "Which famous trophy is this?",
+  "options": [
+   "FIFA World Cup Trophy",
+   "UEFA Champions League Trophy",
+   "Copa América Trophy",
+   "AFC Asian Cup Trophy"
+  ],
+  "correct_answer": "FIFA World Cup Trophy",
+  "acceptable_answers": [],
+  "explanation": "The FIFA World Cup Trophy, awarded since 1974, shows two figures holding up the Earth and is made of 18-carat gold.",
+  "hint": "It is lifted by the winners of football's biggest tournament, held every four years.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The green bands at the base of the trophy are made of which stone?",
+   "options": [
+    "Malachite",
+    "Emerald",
+    "Jade",
+    "Turquoise"
+   ],
+   "correct_answer": "Malachite",
+   "acceptable_answers": [],
+   "explanation": "The base has two layers of malachite, a green mineral.",
+   "points": 100
+  },
+  "photo": {
+   "width": 723,
+   "height": 980,
+   "author": "Djuradj Vujcic",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000484_f36ba11e.jpg"
+  },
+  "source": {
+   "title": "FIFA World Cup Trophy",
+   "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup_Trophy"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما هذه الكأس الشهيرة؟",
+   "options": [
+    "كأس العالم لكرة القدم",
+    "كأس دوري أبطال أوروبا",
+    "كأس كوبا أمريكا",
+    "كأس آسيا"
+   ],
+   "correct_answer": "كأس العالم لكرة القدم",
+   "acceptable_answers": [
+    "كأس العالم"
+   ],
+   "explanation": "كأس العالم لكرة القدم تُمنح منذ عام 1974، وتُظهر شخصين يرفعان الكرة الأرضية، وهي مصنوعة من ذهب عيار 18.",
+   "hint": "يرفعها الفائز بأكبر بطولة لكرة القدم، التي تُقام كل أربع سنوات.",
+   "bonus": {
+    "question": "من أي حجر صُنعت الحلقتان الخضراوان في قاعدة الكأس؟",
+    "options": [
+     "الملكيت",
+     "الزمرد",
+     "اليشم",
+     "الفيروز"
+    ],
+    "correct_answer": "الملكيت",
+    "acceptable_answers": [],
+    "explanation": "في القاعدة طبقتان من الملكيت، وهو معدن أخضر اللون."
+   }
+  }
+ },
+ {
+  "id": "P0000485",
+  "points": 200,
+  "subject": "Butterfly stroke",
+  "type": "multiple_choice",
+  "question": "Which swimming stroke is this swimmer using?",
+  "options": [
+   "Butterfly",
+   "Breaststroke",
+   "Freestyle",
+   "Backstroke"
+  ],
+  "correct_answer": "Butterfly",
+  "acceptable_answers": [],
+  "explanation": "In butterfly both arms sweep forward over the water at the same time while the legs kick together.",
+  "hint": "It is named after a flying insect.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Butterfly is the oldest of the four competitive swimming strokes.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Butterfly is the newest competitive stroke: it grew out of breaststroke and was first swum in 1933.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Isiwal",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:40._Schwimmzonen-_und_Mastersmeeting_Enns_2017_100m_Butterfly-9318.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000485_d9b848a3.jpg"
+  },
+  "source": {
+   "title": "Butterfly stroke",
+   "url": "https://en.wikipedia.org/wiki/Butterfly_stroke"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما أسلوب السباحة الذي يستخدمه هذا السبّاح؟",
+   "options": [
+    "الفراشة",
+    "الصدر",
+    "الحرة",
+    "الظهر"
+   ],
+   "correct_answer": "الفراشة",
+   "acceptable_answers": [],
+   "explanation": "في سباحة الفراشة يندفع الذراعان معًا فوق الماء في الوقت نفسه بينما تركل الساقان معًا.",
+   "hint": "سُمّي باسم حشرة طائرة.",
+   "bonus": {
+    "question": "سباحة الفراشة هي أقدم أساليب السباحة الأربعة في المنافسات.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "الفراشة أحدث أساليب المنافسة: تطورت من سباحة الصدر وسُبحت أول مرة عام 1933."
+   }
+  }
+ },
+ {
+  "id": "P0000486",
+  "points": 200,
+  "subject": "Camp Nou",
+  "type": "text",
+  "question": "The seats of this stadium spell out the motto of the club that plays here. Which club is it?",
+  "options": [],
+  "correct_answer": "FC Barcelona",
+  "acceptable_answers": [
+   "Barcelona",
+   "Barça",
+   "Barca"
+  ],
+  "explanation": "'Més que un club' (Catalan for 'More than a club') is the motto of FC Barcelona, written in the stands of its home ground.",
+  "hint": "The motto is in Catalan, and the seats are in the club's blue and claret colours.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the name of this stadium?",
+   "options": [],
+   "correct_answer": "Camp Nou",
+   "acceptable_answers": [
+    "Nou Camp",
+    "Spotify Camp Nou"
+   ],
+   "explanation": "Camp Nou ('New Field') has been FC Barcelona's home since it opened in 1957.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 770,
+   "author": "Oh-Barcelona.com from Barcelona, Spain",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial.jpg",
+   "focus": [
+    0.45,
+    0.43
+   ],
+   "file": "P0000486_bf28c084.jpg"
+  },
+  "source": {
+   "title": "Camp Nou",
+   "url": "https://en.wikipedia.org/wiki/Camp_Nou"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "تكتب مقاعد هذا الملعب شعار النادي الذي يلعب فيه. ما هذا النادي؟",
+   "options": [],
+   "correct_answer": "برشلونة",
+   "acceptable_answers": [
+    "نادي برشلونة",
+    "برشلونه",
+    "البارسا"
+   ],
+   "explanation": "عبارة «Més que un club» تعني بالكتالونية «أكثر من مجرد نادٍ»، وهي شعار نادي برشلونة المكتوب في مدرجات ملعبه.",
+   "hint": "الشعار مكتوب بالكتالونية، والمقاعد بلوني النادي الأزرق والعنابي.",
+   "bonus": {
+    "question": "ما اسم هذا الملعب؟",
+    "options": [],
+    "correct_answer": "كامب نو",
+    "acceptable_answers": [
+     "الكامب نو",
+     "ملعب كامب نو"
+    ],
+    "explanation": "كامب نو (أي «الملعب الجديد») هو ملعب برشلونة منذ افتتاحه عام 1957."
+   }
+  }
+ },
+ {
+  "id": "P0000487",
+  "points": 200,
+  "subject": "Fencing",
+  "type": "text",
+  "question": "Which Olympic sport are these two athletes practising, with masks and thin blades?",
+  "options": [],
+  "correct_answer": "Fencing",
+  "acceptable_answers": [],
+  "explanation": "Fencing is a combat sport with blades; touches are recorded electrically through the wires attached to the fencers.",
+  "hint": "It has been in every modern Summer Olympics since 1896.",
+  "bonus": {
+   "type": "text",
+   "question": "Foil and épée are two of the three fencing weapons. What is the third?",
+   "options": [],
+   "correct_answer": "Sabre",
+   "acceptable_answers": [
+    "Saber"
+   ],
+   "explanation": "The three weapons of modern fencing are the foil, the épée and the sabre.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 748,
+   "author": "George E. Koronaios",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Parrying_in_Epee_fencing_during_a_bout_at_Athenaikos_Fencing_Club.jpg",
+   "focus": [
+    0.45,
+    0.42
+   ],
+   "file": "P0000487_5f5d68c4.jpg"
+  },
+  "source": {
+   "title": "Fencing",
+   "url": "https://en.wikipedia.org/wiki/Fencing"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما الرياضة الأولمبية التي يتدرّب عليها هذان الرياضيان بالأقنعة والأنصال الرفيعة؟",
+   "options": [],
+   "correct_answer": "المبارزة",
+   "acceptable_answers": [
+    "المبارزة بالسيف",
+    "مبارزة",
+    "السلاح"
+   ],
+   "explanation": "المبارزة رياضة قتالية بالأنصال، وتُسجَّل اللمسات كهربائيًا عبر الأسلاك المتصلة بالمتبارزين.",
+   "hint": "حاضرة في كل الألعاب الأولمبية الصيفية الحديثة منذ عام 1896.",
+   "bonus": {
+    "question": "الشيش (الفلوريه) وسيف المبارزة (الإيبيه) هما سلاحان من أسلحة المبارزة الثلاثة. ما السلاح الثالث؟",
+    "options": [],
+    "correct_answer": "السابر",
+    "acceptable_answers": [
+     "سابر",
+     "سيف السابر"
+    ],
+    "explanation": "أسلحة المبارزة الحديثة الثلاثة هي الشيش (الفلوريه) والإيبيه والسابر."
+   }
+  }
+ },
+ {
+  "id": "P0000488",
+  "points": 200,
+  "subject": "Classic football (soccer ball)",
+  "type": "text",
+  "question": "A classic football like this is stitched from white hexagons and black pentagons. How many black pentagons does it have?",
+  "options": [],
+  "correct_answer": "12",
+  "acceptable_answers": [
+   "twelve"
+  ],
+  "explanation": "The classic ball is a truncated icosahedron: 12 black pentagons and 20 white hexagons, 32 panels in all.",
+  "hint": "The same number as the months in a year.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A 32-panel black-and-white ball named the Telstar was the official ball of the 1970 FIFA World Cup.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Telstar, used at the 1970 World Cup in Mexico, had the 32-panel black-and-white design so it showed well on black-and-white TV.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Speedrunz",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Soccer_ball_on_grass.jpg",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "file": "P0000488_277f9694.jpg"
+  },
+  "source": {
+   "title": "Ball (association football)",
+   "url": "https://en.wikipedia.org/wiki/Ball_(association_football)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "تُخاط كرة القدم الكلاسيكية مثل هذه من سداسيات بيضاء وخماسيات سوداء. كم عدد الخماسيات السوداء فيها؟",
+   "options": [],
+   "correct_answer": "12",
+   "acceptable_answers": [
+    "اثنا عشر",
+    "اثنتا عشرة"
+   ],
+   "explanation": "الكرة الكلاسيكية مجسم عشروني مبتور: 12 خماسيًا أسود و20 سداسيًا أبيض، أي 32 قطعة.",
+   "hint": "العدد نفسه لأشهر السنة.",
+   "bonus": {
+    "question": "كانت كرة «تلستار» ذات القطع الـ32 البيضاء والسوداء الكرة الرسمية لكأس العالم 1970.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "استُخدمت كرة تلستار في كأس العالم 1970 بالمكسيك، وصُممت بقطعها الـ32 البيضاء والسوداء لتظهر بوضوح على التلفاز غير الملوّن."
+   }
+  }
+ },
+ {
+  "id": "P0000489",
+  "points": 200,
+  "subject": "Ice hockey puck",
+  "type": "text",
+  "question": "In ice hockey, what is this hard black rubber disc called?",
+  "options": [],
+  "correct_answer": "Puck",
+  "acceptable_answers": [
+   "Hockey puck"
+  ],
+  "explanation": "Ice hockey is played with a vulcanised rubber puck instead of a ball, shot with a stick like the one shown.",
+  "hint": "Its name is four letters long and starts with P.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many players does each ice hockey team normally have on the ice, including the goaltender?",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "11"
+   ],
+   "correct_answer": "6",
+   "acceptable_answers": [],
+   "explanation": "Each team normally has six players on the ice: five skaters and one goaltender.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Santeri Viinamäki",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ice_hockey_stick_and_puck_20170120.jpg",
+   "focus": [
+    0.52,
+    0.5
+   ],
+   "file": "P0000489_bdd050e1.jpg"
+  },
+  "source": {
+   "title": "Hockey puck",
+   "url": "https://en.wikipedia.org/wiki/Hockey_puck"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "في هوكي الجليد، ما اسم هذه القطعة المطاطية السوداء الصلبة؟",
+   "options": [],
+   "correct_answer": "الباك",
+   "acceptable_answers": [
+    "القرص",
+    "قرص الهوكي",
+    "باك"
+   ],
+   "explanation": "تُلعب هوكي الجليد بقرص مطاطي صلب يُسمّى «الباك» بدلًا من الكرة، ويُضرب بعصا مثل الظاهرة في الصورة.",
+   "hint": "يُعرف بالإنجليزية باسم من أربعة حروف يبدأ بحرف P.",
+   "bonus": {
+    "question": "كم لاعبًا لكل فريق هوكي جليد على الجليد عادةً، بمن فيهم حارس المرمى؟",
+    "options": [
+     "6",
+     "5",
+     "7",
+     "11"
+    ],
+    "correct_answer": "6",
+    "acceptable_answers": [],
+    "explanation": "لكل فريق عادةً ستة لاعبين على الجليد: خمسة متزلجين وحارس مرمى."
+   }
+  }
+ },
+ {
+  "id": "P0000490",
+  "points": 200,
+  "subject": "Judo",
+  "type": "multiple_choice",
+  "question": "Which martial art is shown, with one athlete throwing the other onto the mat?",
+  "options": [
+   "Judo",
+   "Karate",
+   "Taekwondo",
+   "Sumo"
+  ],
+  "correct_answer": "Judo",
+  "acceptable_answers": [],
+  "explanation": "Judo is a martial art of throws and holds; a clean throw that lands the opponent on the back scores ippon and wins the bout.",
+  "hint": "Its name means 'the gentle way'.",
+  "bonus": {
+   "type": "text",
+   "question": "In which country was judo created?",
+   "options": [],
+   "correct_answer": "Japan",
+   "acceptable_answers": [],
+   "explanation": "Judo was created in Japan by Kano Jigoro in 1882.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Schnuffel2002",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Judo_throw.jpg",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "file": "P0000490_b638a56f.jpg"
+  },
+  "source": {
+   "title": "Judo",
+   "url": "https://en.wikipedia.org/wiki/Judo"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما فن القتال الظاهر هنا، حيث يطرح أحد اللاعبَين الآخر على البساط؟",
+   "options": [
+    "الجودو",
+    "الكاراتيه",
+    "التايكوندو",
+    "السومو"
+   ],
+   "correct_answer": "الجودو",
+   "acceptable_answers": [],
+   "explanation": "الجودو فن قتالي يعتمد على الرميات والإمساك، والرمية النظيفة التي تُسقط الخصم على ظهره تُسمّى «إيبون» وتحسم النزال.",
+   "hint": "معنى اسمه «الطريق اللطيف».",
+   "bonus": {
+    "question": "في أي بلد نشأت رياضة الجودو؟",
+    "options": [],
+    "correct_answer": "اليابان",
+    "acceptable_answers": [],
+    "explanation": "أسس كانو جيغورو رياضة الجودو في اليابان عام 1882."
+   }
+  }
+ },
+ {
+  "id": "P0000491",
+  "points": 200,
+  "subject": "Lusail Stadium",
+  "type": "multiple_choice",
+  "question": "This golden stadium hosted the final of the 2022 FIFA World Cup. What is its name?",
+  "options": [
+   "Lusail Stadium",
+   "Al Bayt Stadium",
+   "Education City Stadium",
+   "Stadium 974"
+  ],
+  "correct_answer": "Lusail Stadium",
+  "acceptable_answers": [],
+  "explanation": "Lusail Stadium, the largest of the 2022 World Cup stadiums, opened in September 2022 and hosted the final that December.",
+  "hint": "It stands about 20 km north of Doha.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which team won the 2022 World Cup final played here?",
+   "options": [
+    "Argentina",
+    "France",
+    "Croatia",
+    "Morocco"
+   ],
+   "correct_answer": "Argentina",
+   "acceptable_answers": [],
+   "explanation": "Argentina beat France on penalties in the final on 18 December 2022.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Djawed_vlog",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Lusail_Stadium_during_the_daytime.png",
+   "focus": [
+    0.46,
+    0.57
+   ],
+   "file": "P0000491_d6ce12fd.jpg"
+  },
+  "source": {
+   "title": "Lusail Stadium",
+   "url": "https://en.wikipedia.org/wiki/Lusail_Stadium"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "استضاف هذا الملعب الذهبي نهائي كأس العالم 2022. ما اسمه؟",
+   "options": [
+    "استاد لوسيل",
+    "استاد البيت",
+    "استاد المدينة التعليمية",
+    "استاد 974"
+   ],
+   "correct_answer": "استاد لوسيل",
+   "acceptable_answers": [
+    "لوسيل"
+   ],
+   "explanation": "استاد لوسيل أكبر ملاعب كأس العالم 2022، افتُتح في سبتمبر 2022 واستضاف النهائي في ديسمبر من العام نفسه.",
+   "hint": "يقع على بُعد نحو 20 كم شمال الدوحة.",
+   "bonus": {
+    "question": "أي منتخب فاز بنهائي كأس العالم 2022 الذي أقيم هنا؟",
+    "options": [
+     "الأرجنتين",
+     "فرنسا",
+     "كرواتيا",
+     "المغرب"
+    ],
+    "correct_answer": "الأرجنتين",
+    "acceptable_answers": [],
+    "explanation": "فازت الأرجنتين على فرنسا بركلات الترجيح في النهائي يوم 18 ديسمبر 2022."
+   }
+  }
+ },
+ {
+  "id": "P0000492",
+  "points": 200,
+  "subject": "Olympic flame lighting",
+  "type": "text",
+  "question": "The flame for every Olympic Games is lit in this way, using the sun's rays and a curved mirror. In which country is this ceremony held?",
+  "options": [],
+  "correct_answer": "Greece",
+  "acceptable_answers": [
+   "Hellas"
+  ],
+  "explanation": "The Olympic flame is lit at ancient Olympia, birthplace of the ancient Games, by a performer acting as high priestess.",
+  "hint": "The ancient Olympic Games began in this country.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The first modern Olympic torch relay was held for the 1896 Athens Games.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The first modern torch relay was held for the 1936 Berlin Games.",
+   "points": 100
+  },
+  "photo": {
+   "width": 965,
+   "height": 586,
+   "author": "Waerfelu",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Olympic_Torch_2010.jpg",
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "file": "P0000492_43580918.jpg"
+  },
+  "source": {
+   "title": "Olympic flame",
+   "url": "https://en.wikipedia.org/wiki/Olympic_flame"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "تُوقد شعلة كل دورة ألعاب أولمبية بهذه الطريقة باستخدام أشعة الشمس ومرآة مقعّرة. في أي بلد تُقام هذه المراسم؟",
+   "options": [],
+   "correct_answer": "اليونان",
+   "acceptable_answers": [
+    "يونان",
+    "بلاد الإغريق"
+   ],
+   "explanation": "تُوقد الشعلة الأولمبية في أولمبيا القديمة، مهد الألعاب القديمة، على يد ممثلة تؤدي دور الكاهنة الكبرى.",
+   "hint": "بدأت الألعاب الأولمبية القديمة في هذا البلد.",
+   "bonus": {
+    "question": "أقيم أول تتابع حديث للشعلة الأولمبية لدورة أثينا عام 1896.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أقيم أول تتابع حديث للشعلة في دورة برلين عام 1936."
+   }
+  }
+ },
+ {
+  "id": "P0000493",
+  "points": 200,
+  "subject": "Padel",
+  "type": "multiple_choice",
+  "question": "Which racket sport, now very popular in the Gulf, is played on these enclosed courts with glass walls?",
+  "options": [
+   "Padel",
+   "Squash",
+   "Tennis",
+   "Badminton"
+  ],
+  "correct_answer": "Padel",
+  "acceptable_answers": [],
+  "explanation": "Padel is usually played in doubles on an enclosed court, and the ball may be played off the glass walls, as in squash.",
+  "hint": "It mixes tennis and squash and uses solid rackets without strings.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country was padel invented, in 1969?",
+   "options": [
+    "Mexico",
+    "Spain",
+    "Argentina",
+    "Sweden"
+   ],
+   "correct_answer": "Mexico",
+   "acceptable_answers": [],
+   "explanation": "Padel was invented by Enrique Corcuera in Acapulco, Mexico, in 1969.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Nenad Stojković",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Multiple_Paddle_tennis_players_engage_in_a_lively_match_on_blue_courts_surrounded_by_lush_greenery.jpg",
+   "focus": [
+    0.62,
+    0.55
+   ],
+   "file": "P0000493_b61b4c2c.jpg"
+  },
+  "source": {
+   "title": "Padel (sport)",
+   "url": "https://en.wikipedia.org/wiki/Padel_(sport)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما رياضة المضرب، الشائعة جدًا اليوم في الخليج، التي تُلعب في هذه الملاعب المغلقة ذات الجدران الزجاجية؟",
+   "options": [
+    "البادل",
+    "الإسكواش",
+    "التنس",
+    "الريشة الطائرة"
+   ],
+   "correct_answer": "البادل",
+   "acceptable_answers": [
+    "بادل"
+   ],
+   "explanation": "يُلعب البادل عادةً بنظام الزوجي في ملعب مغلق، ويجوز لعب الكرة بعد ارتدادها عن الجدران الزجاجية كما في الإسكواش.",
+   "hint": "تجمع بين التنس والإسكواش، ومضاربها مصمتة بلا أوتار.",
+   "bonus": {
+    "question": "في أي بلد اختُرعت رياضة البادل عام 1969؟",
+    "options": [
+     "المكسيك",
+     "إسبانيا",
+     "الأرجنتين",
+     "السويد"
+    ],
+    "correct_answer": "المكسيك",
+    "acceptable_answers": [],
+    "explanation": "اخترع إنريكي كوركويرا البادل في أكابولكو بالمكسيك عام 1969."
+   }
+  }
+ },
+ {
+  "id": "P0000494",
+  "points": 200,
+  "subject": "Rugby union scrum",
+  "type": "multiple_choice",
+  "question": "Which sport is being played here?",
+  "options": [
+   "Rugby union",
+   "American football",
+   "Gaelic football",
+   "Australian rules football"
+  ],
+  "correct_answer": "Rugby union",
+  "acceptable_answers": [
+   "Rugby"
+  ],
+  "explanation": "This is rugby union: the forwards of both teams bind together and push while the ball is fed in between them.",
+  "hint": "The oval ball may only be passed backwards.",
+  "bonus": {
+   "type": "text",
+   "question": "What is this pushing formation of the two teams' forwards called?",
+   "options": [],
+   "correct_answer": "Scrum",
+   "acceptable_answers": [
+    "Scrummage"
+   ],
+   "explanation": "A scrum restarts play after minor infringements; the two packs push to win the ball.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 675,
+   "author": "Gabinho",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CSA_Steaua_Bucure%C8%99ti_-_Timi%C8%99oara_Saracens_Rugby_Scrum_2017.jpg",
+   "focus": [
+    0.55,
+    0.62
+   ],
+   "file": "P0000494_44aa1e9f.jpg"
+  },
+  "source": {
+   "title": "Scrum (rugby union)",
+   "url": "https://en.wikipedia.org/wiki/Scrum_(rugby_union)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما الرياضة التي تُلعب هنا؟",
+   "options": [
+    "الرغبي",
+    "كرة القدم الأمريكية",
+    "كرة القدم الغيلية",
+    "كرة القدم الأسترالية"
+   ],
+   "correct_answer": "الرغبي",
+   "acceptable_answers": [
+    "الركبي",
+    "رغبي"
+   ],
+   "explanation": "هذه رياضة الرغبي: يتشابك مهاجمو الفريقين ويتدافعون بينما تُدخَل الكرة بينهم.",
+   "hint": "لا يجوز تمرير الكرة البيضاوية إلا إلى الخلف.",
+   "bonus": {
+    "question": "ما اسم هذا التشكيل الذي يتدافع فيه مهاجمو الفريقين؟",
+    "options": [],
+    "correct_answer": "السكرم",
+    "acceptable_answers": [
+     "سكرم",
+     "المِلَمّة",
+     "الاشتباك"
+    ],
+    "explanation": "يُستأنف اللعب بالسكرم بعد المخالفات البسيطة، ويتدافع الفريقان للفوز بالكرة."
+   }
+  }
+ },
+ {
+  "id": "P0000495",
+  "points": 200,
+  "subject": "Show jumping",
+  "type": "multiple_choice",
+  "question": "Which equestrian sport is shown here?",
+  "options": [
+   "Show jumping",
+   "Dressage",
+   "Polo",
+   "Horse racing"
+  ],
+  "correct_answer": "Show jumping",
+  "acceptable_answers": [],
+  "explanation": "In show jumping, horse and rider must clear a course of fences without knocking them down, within a time limit.",
+  "hint": "The rider tries to get over every obstacle cleanly.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In show jumping, knocking down a fence costs ten penalty points (faults).",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Knocking down a fence costs four faults, not ten.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 678,
+   "author": "Clément Bucco-Lechat",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2013_Longines_Global_Champions_-_Lausanne_-_14-09-2013_-_Juan_Carlos_Garcia_et_Blue_Boy_v._Berkenbroeck.jpg",
+   "focus": [
+    0.4,
+    0.35
+   ],
+   "file": "P0000495_10cea05b.jpg"
+  },
+  "source": {
+   "title": "Show jumping",
+   "url": "https://en.wikipedia.org/wiki/Show_jumping"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما رياضة الفروسية الظاهرة هنا؟",
+   "options": [
+    "قفز الحواجز",
+    "الترويض",
+    "البولو",
+    "سباق الخيل"
+   ],
+   "correct_answer": "قفز الحواجز",
+   "acceptable_answers": [],
+   "explanation": "في قفز الحواجز يجب على الحصان والفارس اجتياز مسار من الحواجز دون إسقاطها وضمن زمن محدد.",
+   "hint": "يحاول الفارس اجتياز كل عائق دون أن يلمسه.",
+   "bonus": {
+    "question": "في قفز الحواجز، يُكلّف إسقاط الحاجز عشر نقاط جزاء.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "إسقاط الحاجز يُكلّف أربع نقاط جزاء وليس عشرًا."
+   }
+  }
+ },
+ {
+  "id": "P0000496",
+  "points": 200,
+  "subject": "Snooker",
+  "type": "text",
+  "question": "Which cue sport is set up on this table, with red balls in a triangle and six coloured balls on their spots?",
+  "options": [],
+  "correct_answer": "Snooker",
+  "acceptable_answers": [],
+  "explanation": "Snooker starts with red balls racked in a triangle and six colours on fixed spots; players pot a red, then a colour, in turn.",
+  "hint": "The black ball, worth 7 points, is the most valuable.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many red balls are on the table at the start of a standard frame?",
+   "options": [
+    "15",
+    "10",
+    "21",
+    "9"
+   ],
+   "correct_answer": "15",
+   "acceptable_answers": [],
+   "explanation": "A standard snooker frame starts with 15 reds, six colours and the white cue ball.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "barfisch",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Snooker_Table_Start_Positions.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "file": "P0000496_dac5ab5a.jpg"
+  },
+  "source": {
+   "title": "Snooker",
+   "url": "https://en.wikipedia.org/wiki/Snooker"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما رياضة العصا (البلياردو) المجهّزة على هذه الطاولة، بكرات حمراء في مثلث وست كرات ملونة في مواضعها؟",
+   "options": [],
+   "correct_answer": "السنوكر",
+   "acceptable_answers": [
+    "سنوكر"
+   ],
+   "explanation": "يبدأ السنوكر بكرات حمراء مرصوصة في مثلث وست كرات ملونة في مواضع ثابتة، ويُدخل اللاعب كرة حمراء ثم ملونة بالتناوب.",
+   "hint": "الكرة السوداء أعلى الكرات قيمة، 7 نقاط.",
+   "bonus": {
+    "question": "كم كرة حمراء على الطاولة في بداية الإطار العادي؟",
+    "options": [
+     "15",
+     "10",
+     "21",
+     "9"
+    ],
+    "correct_answer": "15",
+    "acceptable_answers": [],
+    "explanation": "يبدأ إطار السنوكر العادي بـ15 كرة حمراء وست كرات ملونة والكرة البيضاء."
+   }
+  }
+ },
+ {
+  "id": "P0000497",
+  "points": 200,
+  "subject": "Tennis serve",
+  "type": "text",
+  "question": "This tennis player has just tossed the ball up. Which shot, used to start every point, is he about to hit?",
+  "options": [],
+  "correct_answer": "Serve",
+  "acceptable_answers": [
+   "Service",
+   "Serving"
+  ],
+  "explanation": "Every point in tennis starts with a serve, hit from behind the baseline after tossing the ball into the air.",
+  "hint": "The fastest ones by top players go faster than 200 km/h.",
+  "bonus": {
+   "type": "text",
+   "question": "What is a serve called that the receiver cannot even touch with the racket?",
+   "options": [],
+   "correct_answer": "Ace",
+   "acceptable_answers": [],
+   "explanation": "A legal serve that the receiver fails to touch wins the point and is called an ace.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Spiralz",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tim_Henman_Wimbledon_2005_1.jpg",
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "file": "P0000497_94ec1020.jpg"
+  },
+  "source": {
+   "title": "Serve (tennis)",
+   "url": "https://en.wikipedia.org/wiki/Serve_(tennis)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "رمى لاعب التنس هذا الكرة إلى الأعلى للتو. ما الضربة التي تبدأ بها كل نقطة والتي يستعد لتنفيذها؟",
+   "options": [],
+   "correct_answer": "الإرسال",
+   "acceptable_answers": [
+    "ضربة الإرسال",
+    "إرسال"
+   ],
+   "explanation": "تبدأ كل نقطة في التنس بضربة إرسال تُنفّذ من خلف خط القاعدة بعد رمي الكرة في الهواء.",
+   "hint": "تتجاوز سرعتها لدى كبار اللاعبين 200 كم/ساعة.",
+   "bonus": {
+    "question": "ما اسم الإرسال الذي لا يستطيع المستقبِل حتى لمسه بالمضرب؟",
+    "options": [],
+    "correct_answer": "إرسال ساحق",
+    "acceptable_answers": [
+     "آس",
+     "ace",
+     "الإرسال الساحق"
+    ],
+    "explanation": "الإرسال الصحيح الذي لا يلمسه المستقبِل يكسب النقطة ويُسمّى «آس» أو الإرسال الساحق."
+   }
+  }
+ },
+ {
+  "id": "P0000498",
+  "points": 200,
+  "subject": "Water polo",
+  "type": "text",
+  "question": "Which team sport, played with floating goals at each end of a pool, is this winning team celebrating?",
+  "options": [],
+  "correct_answer": "Water polo",
+  "acceptable_answers": [
+   "Waterpolo"
+  ],
+  "explanation": "Water polo is played in a pool by two teams who swim, pass and throw the ball into the opponents' goal.",
+  "hint": "It has been an Olympic team sport since 1900.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many players does each team have in the water, including the goalkeeper?",
+   "options": [
+    "7",
+    "6",
+    "5",
+    "11"
+   ],
+   "correct_answer": "7",
+   "acceptable_answers": [],
+   "explanation": "Each team has seven players in the water: six field players and a goalkeeper.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Voltmetro",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kazan_2015_-_Water_polo_-_Men_-_Gold_medal_match_-_215.JPG",
+   "focus": [
+    0.55,
+    0.62
+   ],
+   "file": "P0000498_98dbadff.jpg"
+  },
+  "source": {
+   "title": "Water polo",
+   "url": "https://en.wikipedia.org/wiki/Water_polo"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما الرياضة الجماعية التي تُلعب بمرميين عائمين في طرفي المسبح، والتي يحتفل هذا الفريق بالفوز فيها؟",
+   "options": [],
+   "correct_answer": "كرة الماء",
+   "acceptable_answers": [
+    "البولو المائي",
+    "كره الماء"
+   ],
+   "explanation": "تُلعب كرة الماء في مسبح بين فريقين يسبح لاعبوهما ويمررون الكرة ويقذفونها في مرمى الخصم.",
+   "hint": "رياضة جماعية أولمبية منذ عام 1900.",
+   "bonus": {
+    "question": "كم لاعبًا لكل فريق في الماء، بمن فيهم حارس المرمى؟",
+    "options": [
+     "7",
+     "6",
+     "5",
+     "11"
+    ],
+    "correct_answer": "7",
+    "acceptable_answers": [],
+    "explanation": "لكل فريق سبعة لاعبين في الماء: ستة لاعبين وحارس مرمى."
+   }
+  }
+ },
+ {
+  "id": "P0000499",
+  "points": 200,
+  "subject": "Wembley Stadium",
+  "type": "multiple_choice",
+  "question": "Which stadium is shown in this photo?",
+  "options": [
+   "Wembley Stadium",
+   "Emirates Stadium",
+   "Old Trafford",
+   "Allianz Arena"
+  ],
+  "correct_answer": "Wembley Stadium",
+  "acceptable_answers": [],
+  "explanation": "Wembley Stadium, opened in 2007 on the site of the old Wembley, is known for the huge white arch above its roof.",
+  "hint": "Its giant white arch can be seen from far across the city.",
+  "bonus": {
+   "type": "text",
+   "question": "Which country's national football team plays most of its home matches at this stadium?",
+   "options": [],
+   "correct_answer": "England",
+   "acceptable_answers": [],
+   "explanation": "Wembley is England's national stadium and also hosts the FA Cup Final.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 767,
+   "author": "Arne Müseler",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:London_Wembley.jpg",
+   "focus": [
+    0.5,
+    0.38
+   ],
+   "file": "P0000499_5be6c6ff.jpg"
+  },
+  "source": {
+   "title": "Wembley Stadium",
+   "url": "https://en.wikipedia.org/wiki/Wembley_Stadium"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما الملعب الظاهر في هذه الصورة؟",
+   "options": [
+    "ملعب ويمبلي",
+    "ملعب الإمارات",
+    "ملعب أولد ترافورد",
+    "ملعب أليانز أرينا"
+   ],
+   "correct_answer": "ملعب ويمبلي",
+   "acceptable_answers": [
+    "ويمبلي"
+   ],
+   "explanation": "افتُتح ملعب ويمبلي عام 2007 مكان ويمبلي القديم، ويشتهر بقوسه الأبيض الضخم فوق السقف.",
+   "hint": "يُرى قوسه الأبيض العملاق من مسافات بعيدة في المدينة.",
+   "bonus": {
+    "question": "أي منتخب وطني لكرة القدم يلعب معظم مبارياته على أرضه في هذا الملعب؟",
+    "options": [],
+    "correct_answer": "إنجلترا",
+    "acceptable_answers": [
+     "منتخب إنجلترا",
+     "انجلترا"
+    ],
+    "explanation": "ويمبلي هو الملعب الوطني لإنجلترا، ويستضيف أيضًا نهائي كأس الاتحاد الإنجليزي."
+   }
+  }
+ },
+ {
+  "id": "P0000500",
+  "points": 300,
+  "subject": "Al Bayt Stadium",
+  "type": "multiple_choice",
+  "question": "This stadium in Al Khor, designed like a traditional Bedouin tent, hosted the opening match of the 2022 FIFA World Cup. What is its name?",
+  "options": [
+   "Al Bayt Stadium",
+   "Al Thumama Stadium",
+   "Ahmad bin Ali Stadium",
+   "Al Janoub Stadium"
+  ],
+  "correct_answer": "Al Bayt Stadium",
+  "acceptable_answers": [
+   "Al Bayt"
+  ],
+  "explanation": "Al Bayt Stadium is named after 'bayt al sha'ar', the tents of the nomadic people of Qatar and the Gulf.",
+  "hint": "Its stands are lined with red, black and white woven patterns.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which team did hosts Qatar play in that opening match?",
+   "options": [
+    "Ecuador",
+    "Senegal",
+    "Netherlands",
+    "Argentina"
+   ],
+   "correct_answer": "Ecuador",
+   "acceptable_answers": [],
+   "explanation": "Ecuador beat Qatar 2–0 in the opening match on 20 November 2022.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 794,
+   "author": "Kabhi2011",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Al_Bayt_Stadium.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "file": "P0000500_1b669248.jpg"
+  },
+  "source": {
+   "title": "Al Bayt Stadium",
+   "url": "https://en.wikipedia.org/wiki/Al_Bayt_Stadium"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "هذا الملعب في الخور، المصمّم على شكل خيمة بدوية تقليدية، استضاف المباراة الافتتاحية لكأس العالم 2022. ما اسمه؟",
+   "options": [
+    "استاد البيت",
+    "استاد الثمامة",
+    "استاد أحمد بن علي",
+    "استاد الجنوب"
+   ],
+   "correct_answer": "استاد البيت",
+   "acceptable_answers": [
+    "البيت"
+   ],
+   "explanation": "استمد استاد البيت اسمه من «بيت الشَّعر»، خيمة البدو في قطر والخليج.",
+   "hint": "تزيّن مدرجاته نقوش منسوجة بالأحمر والأسود والأبيض.",
+   "bonus": {
+    "question": "أي منتخب واجه قطر المضيفة في تلك المباراة الافتتاحية؟",
+    "options": [
+     "الإكوادور",
+     "السنغال",
+     "هولندا",
+     "الأرجنتين"
+    ],
+    "correct_answer": "الإكوادور",
+    "acceptable_answers": [],
+    "explanation": "فازت الإكوادور على قطر 2–0 في المباراة الافتتاحية يوم 20 نوفمبر 2022."
+   }
+  }
+ },
+ {
+  "id": "P0000501",
+  "points": 300,
+  "subject": "Baseball pitcher",
+  "type": "multiple_choice",
+  "question": "This baseball player has just thrown the ball from the raised mound in the middle of the field. What is his position?",
+  "options": [
+   "Pitcher",
+   "Catcher",
+   "Shortstop",
+   "Outfielder"
+  ],
+  "correct_answer": "Pitcher",
+  "acceptable_answers": [],
+  "explanation": "The pitcher throws the ball from the pitcher's mound toward home plate, where the batter tries to hit it.",
+  "hint": "His throws are aimed at the batter and caught behind him.",
+  "bonus": {
+   "type": "text",
+   "question": "In baseball, how many strikes put a batter out?",
+   "options": [],
+   "correct_answer": "3",
+   "acceptable_answers": [
+    "three"
+   ],
+   "explanation": "Three strikes and the batter is out: a strikeout.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "EricEnfermero",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Winona_State_baseball_pitcher_Mike_Wasilik_2014.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000501_0cef2f8d.jpg"
+  },
+  "source": {
+   "title": "Pitcher",
+   "url": "https://en.wikipedia.org/wiki/Pitcher"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "أطلق لاعب البيسبول هذا الكرة للتو من التلّة المرتفعة في وسط الملعب. ما مركزه؟",
+   "options": [
+    "الرامي",
+    "الماسك",
+    "لاعب الوسط القصير",
+    "لاعب الميدان الخارجي"
+   ],
+   "correct_answer": "الرامي",
+   "acceptable_answers": [
+    "بيتشر"
+   ],
+   "explanation": "يرمي الرامي الكرة من تلّة الرمي نحو القاعدة الرئيسية، حيث يحاول الضارب ضربها.",
+   "hint": "رمياته موجّهة إلى الضارب وتُلتقط خلفه.",
+   "bonus": {
+    "question": "في البيسبول، كم ضربة فاشلة (سترايك) تُخرج الضارب؟",
+    "options": [],
+    "correct_answer": "3",
+    "acceptable_answers": [
+     "ثلاث",
+     "ثلاثة"
+    ],
+    "explanation": "ثلاث ضربات فاشلة ويخرج الضارب، وهذا ما يُسمّى «سترايك آوت»."
+   }
+  }
+ },
+ {
+  "id": "P0000502",
+  "points": 300,
+  "subject": "Wimbledon Centre Court",
+  "type": "multiple_choice",
+  "question": "Which famous tennis court is shown in the middle of this photo?",
+  "options": [
+   "Wimbledon Centre Court",
+   "Court Philippe-Chatrier",
+   "Arthur Ashe Stadium",
+   "Rod Laver Arena"
+  ],
+  "correct_answer": "Wimbledon Centre Court",
+  "acceptable_answers": [
+   "Centre Court",
+   "Wimbledon"
+  ],
+  "explanation": "Centre Court is the main court of the Wimbledon Championships in London, the Grand Slam played on grass.",
+  "hint": "Look at the surface: it is the Grand Slam played on grass.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A retractable roof was installed over this court in 2009.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The retractable roof, installed in 2009, lets play continue in the rain and into the evening.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 766,
+   "author": "Arne Müseler from Salzburg, AT",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:London_Centre_Court_Wimbledon_(53284151591).jpg",
+   "focus": [
+    0.52,
+    0.47
+   ],
+   "file": "P0000502_51d1911d.jpg"
+  },
+  "source": {
+   "title": "Centre Court",
+   "url": "https://en.wikipedia.org/wiki/Centre_Court"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما ملعب التنس الشهير الظاهر في وسط هذه الصورة؟",
+   "options": [
+    "الملعب الرئيسي في ويمبلدون",
+    "ملعب فيليب شاترييه",
+    "ملعب آرثر آش",
+    "ملعب رود لايفر"
+   ],
+   "correct_answer": "الملعب الرئيسي في ويمبلدون",
+   "acceptable_answers": [
+    "ويمبلدون",
+    "سنتر كورت"
+   ],
+   "explanation": "الملعب الرئيسي (سنتر كورت) هو أهم ملاعب بطولة ويمبلدون في لندن، البطولة الكبرى التي تُلعب على العشب.",
+   "hint": "انظر إلى الأرضية: إنها البطولة الكبرى التي تُلعب على العشب.",
+   "bonus": {
+    "question": "رُكّب سقف متحرك فوق هذا الملعب عام 2009.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "السقف المتحرك الذي رُكّب عام 2009 يسمح باستمرار اللعب تحت المطر وفي المساء."
+   }
+  }
+ },
+ {
+  "id": "P0000503",
+  "points": 300,
+  "subject": "Khalifa International Stadium",
+  "type": "true_false",
+  "question": "This stadium in Al Rayyan near Doha first opened in 1976.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "The stadium opened in 1976; it was renovated in 2005 for the 2006 Asian Games and again, fully roofed, for the 2022 World Cup.",
+  "hint": "It is one of the oldest major stadiums in Qatar.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the name of this stadium, named after a former Emir of Qatar?",
+   "options": [],
+   "correct_answer": "Khalifa International Stadium",
+   "acceptable_answers": [
+    "Khalifa Stadium",
+    "Khalifa"
+   ],
+   "explanation": "Khalifa International Stadium is named after Emir Khalifa bin Hamad Al Thani and is home of Qatar's national team.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Kevorkmail",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Khalifa_Stadium,_Doha,_Brazil_vs_Argentina_(2010).jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000503_5ed14945.jpg"
+  },
+  "source": {
+   "title": "Khalifa International Stadium",
+   "url": "https://en.wikipedia.org/wiki/Khalifa_International_Stadium"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "افتُتح هذا الملعب في الريان قرب الدوحة لأول مرة عام 1976.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "افتُتح الملعب عام 1976، ثم جُدّد لدورة الألعاب الآسيوية 2006، وجُدّد مجددًا وسُقّف بالكامل لكأس العالم 2022.",
+   "hint": "من أقدم الملاعب الكبرى في قطر.",
+   "bonus": {
+    "question": "ما اسم هذا الملعب الذي يحمل اسم أمير سابق لقطر؟",
+    "options": [],
+    "correct_answer": "استاد خليفة الدولي",
+    "acceptable_answers": [
+     "استاد خليفة",
+     "ملعب خليفة",
+     "خليفة"
+    ],
+    "explanation": "استاد خليفة الدولي سُمّي باسم الأمير خليفة بن حمد آل ثاني، وهو ملعب منتخب قطر."
+   }
+  }
+ },
+ {
+  "id": "P0000504",
+  "points": 300,
+  "subject": "Maracanã Stadium",
+  "type": "multiple_choice",
+  "question": "Which famous football stadium is shown in this photo?",
+  "options": [
+   "Maracanã",
+   "Estadio Azteca",
+   "Estadio Monumental",
+   "Camp Nou"
+  ],
+  "correct_answer": "Maracanã",
+  "acceptable_answers": [],
+  "explanation": "The Maracanã opened in 1950 for the FIFA World Cup, where Uruguay beat Brazil 2–1 in the deciding game.",
+  "hint": "It is Brazil's most famous football stadium.",
+  "bonus": {
+   "type": "text",
+   "question": "In which city is this stadium?",
+   "options": [],
+   "correct_answer": "Rio de Janeiro",
+   "acceptable_answers": [
+    "Rio"
+   ],
+   "explanation": "The Maracanã stands in the Maracanã neighbourhood of Rio de Janeiro.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Arne Müseler",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Maracana_2022.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000504_527d68ab.jpg"
+  },
+  "source": {
+   "title": "Maracanã Stadium",
+   "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما ملعب كرة القدم الشهير الظاهر في هذه الصورة؟",
+   "options": [
+    "ماراكانا",
+    "استاد أزتيكا",
+    "استاد مونومنتال",
+    "كامب نو"
+   ],
+   "correct_answer": "ماراكانا",
+   "acceptable_answers": [
+    "ملعب ماراكانا"
+   ],
+   "explanation": "افتُتح ملعب ماراكانا عام 1950 لكأس العالم، وفيه فازت الأوروغواي على البرازيل 2–1 في المباراة الحاسمة.",
+   "hint": "أشهر ملعب لكرة القدم في البرازيل.",
+   "bonus": {
+    "question": "في أي مدينة يقع هذا الملعب؟",
+    "options": [],
+    "correct_answer": "ريو دي جانيرو",
+    "acceptable_answers": [
+     "ريو"
+    ],
+    "explanation": "يقع ملعب ماراكانا في حي ماراكانا بمدينة ريو دي جانيرو."
+   }
+  }
+ },
+ {
+  "id": "P0000505",
+  "points": 300,
+  "subject": "Muhammad Ali",
+  "type": "multiple_choice",
+  "question": "Which boxing legend is shown in this 1967 portrait?",
+  "options": [
+   "Muhammad Ali",
+   "Joe Frazier",
+   "George Foreman",
+   "Floyd Patterson"
+  ],
+  "correct_answer": "Muhammad Ali",
+  "acceptable_answers": [],
+  "explanation": "Muhammad Ali won Olympic gold in 1960 and became the world heavyweight boxing champion three times.",
+  "hint": "He promised to 'float like a butterfly, sting like a bee'.",
+  "bonus": {
+   "type": "text",
+   "question": "Under what name was this boxer born?",
+   "options": [],
+   "correct_answer": "Cassius Clay",
+   "acceptable_answers": [
+    "Cassius Marcellus Clay",
+    "Clay"
+   ],
+   "explanation": "He was born Cassius Marcellus Clay Jr. in 1942 and changed his name in 1964.",
+   "points": 100
+  },
+  "photo": {
+   "width": 818,
+   "height": 1024,
+   "author": "Ira Rosenberg",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "file": "P0000505_d3096052.jpg"
+  },
+  "source": {
+   "title": "Muhammad Ali",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "من أسطورة الملاكمة الظاهر في هذه الصورة الملتقطة عام 1967؟",
+   "options": [
+    "محمد علي",
+    "جو فريزر",
+    "جورج فورمان",
+    "فلويد باترسون"
+   ],
+   "correct_answer": "محمد علي",
+   "acceptable_answers": [
+    "محمد علي كلاي"
+   ],
+   "explanation": "فاز محمد علي بذهبية الألعاب الأولمبية عام 1960، وأصبح بطل العالم للوزن الثقيل في الملاكمة ثلاث مرات.",
+   "hint": "قال إنه «يحلّق كالفراشة ويلسع كالنحلة».",
+   "bonus": {
+    "question": "ما الاسم الذي وُلد به هذا الملاكم؟",
+    "options": [],
+    "correct_answer": "كاسيوس كلاي",
+    "acceptable_answers": [
+     "كاسيوس مارسيلوس كلاي",
+     "كلاي"
+    ],
+    "explanation": "وُلد باسم كاسيوس مارسيلوس كلاي الابن عام 1942، وغيّر اسمه عام 1964."
+   }
+  }
+ },
+ {
+  "id": "P0000506",
+  "points": 300,
+  "subject": "Pelé",
+  "type": "multiple_choice",
+  "question": "This photo shows a goal in the 1958 World Cup final, scored by a 17-year-old Brazilian who became a legend. Who is he?",
+  "options": [
+   "Pelé",
+   "Garrincha",
+   "Vavá",
+   "Didi"
+  ],
+  "correct_answer": "Pelé",
+  "acceptable_answers": [],
+  "explanation": "Pelé, aged 17, scored twice as Brazil beat the hosts Sweden 5–2 in the 1958 final.",
+  "hint": "He wore the number 10 shirt and was nicknamed 'O Rei' (The King).",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many FIFA World Cups did he win as a player?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "correct_answer": "3",
+   "acceptable_answers": [],
+   "explanation": "Pelé won the World Cup in 1958, 1962 and 1970, the first player to win three.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 448,
+   "author": "Scanpix",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_goal_1958_WC_final.jpg",
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "file": "P0000506_8edbad97.jpg"
+  },
+  "source": {
+   "title": "Pelé",
+   "url": "https://en.wikipedia.org/wiki/Pel%C3%A9"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "تُظهر هذه الصورة هدفًا في نهائي كأس العالم 1958 سجّله برازيلي في السابعة عشرة صار أسطورة. من هو؟",
+   "options": [
+    "بيليه",
+    "غارينشا",
+    "فافا",
+    "ديدي"
+   ],
+   "correct_answer": "بيليه",
+   "acceptable_answers": [],
+   "explanation": "سجّل بيليه، وعمره 17 عامًا، هدفين حين فازت البرازيل على السويد المضيفة 5–2 في نهائي 1958.",
+   "hint": "ارتدى القميص رقم 10 ولُقّب بـ«الملك».",
+   "bonus": {
+    "question": "كم مرة فاز بكأس العالم لاعبًا؟",
+    "options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "correct_answer": "3",
+    "acceptable_answers": [],
+    "explanation": "فاز بيليه بكأس العالم أعوام 1958 و1962 و1970، وهو أول لاعب يفوز بها ثلاث مرات."
+   }
+  }
+ },
+ {
+  "id": "P0000507",
+  "points": 300,
+  "subject": "Usain Bolt",
+  "type": "multiple_choice",
+  "question": "This sprinter is regarded as one of the greatest of all time. Who is he?",
+  "options": [
+   "Usain Bolt",
+   "Yohan Blake",
+   "Asafa Powell",
+   "Justin Gatlin"
+  ],
+  "correct_answer": "Usain Bolt",
+  "acceptable_answers": [],
+  "explanation": "Usain Bolt of Jamaica won the Olympic 100 m and 200 m at three Games in a row.",
+  "hint": "He celebrated his wins with a 'lightning' pose, pointing to the sky.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "At which Olympic Games did he win his first 100 m gold medal?",
+   "options": [
+    "Beijing 2008",
+    "Athens 2004",
+    "London 2012",
+    "Rio 2016"
+   ],
+   "correct_answer": "Beijing 2008",
+   "acceptable_answers": [],
+   "explanation": "Bolt won his first Olympic 100 m title at Beijing 2008, then again in London 2012 and Rio 2016.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 679,
+   "author": "Neil",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Usain_Bolt_(9391717499).jpg",
+   "focus": [
+    0.25,
+    0.4
+   ],
+   "file": "P0000507_1b3aab76.jpg"
+  },
+  "source": {
+   "title": "Usain Bolt",
+   "url": "https://en.wikipedia.org/wiki/Usain_Bolt"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "يُعدّ هذا العدّاء من أعظم العدّائين في التاريخ. من هو؟",
+   "options": [
+    "يوسين بولت",
+    "يوهان بليك",
+    "أسافا باول",
+    "جاستن غاتلين"
+   ],
+   "correct_answer": "يوسين بولت",
+   "acceptable_answers": [
+    "بولت",
+    "أوسين بولت"
+   ],
+   "explanation": "فاز الجامايكي يوسين بولت بسباقي 100 م و200 م الأولمبيين في ثلاث دورات متتالية.",
+   "hint": "كان يحتفل بفوزه بوضعية «البرق» مشيرًا إلى السماء.",
+   "bonus": {
+    "question": "في أي دورة أولمبية فاز بأول ذهبية له في سباق 100 م؟",
+    "options": [
+     "بكين 2008",
+     "أثينا 2004",
+     "لندن 2012",
+     "ريو 2016"
+    ],
+    "correct_answer": "بكين 2008",
+    "acceptable_answers": [],
+    "explanation": "فاز بولت بأول لقب أولمبي في 100 م في بكين 2008، ثم في لندن 2012 وريو 2016."
+   }
+  }
+ },
+ {
+  "id": "P0000508",
+  "points": 300,
+  "subject": "Weightlifting snatch",
+  "type": "multiple_choice",
+  "question": "In Olympic weightlifting, which lift takes the bar from the floor to straight arms overhead in one single movement, as here?",
+  "options": [
+   "Snatch",
+   "Clean and jerk",
+   "Deadlift",
+   "Bench press"
+  ],
+  "correct_answer": "Snatch",
+  "acceptable_answers": [],
+  "explanation": "In the snatch the lifter pulls the bar overhead in one movement, dropping into a deep squat under it before standing up.",
+  "hint": "The other Olympic lift is done in two movements.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A weightlifting competition result is the total of the best snatch and the best clean and jerk.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Each lifter has three attempts at each lift, and the best of each are added for the total.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Isiwal",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sargis_Martirosjan_snatch-4593.jpg",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "file": "P0000508_dbd6eb25.jpg"
+  },
+  "source": {
+   "title": "Olympic weightlifting",
+   "url": "https://en.wikipedia.org/wiki/Olympic_weightlifting"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "في رفع الأثقال الأولمبي، ما الرفعة التي يُرفع فيها الثقل من الأرض حتى امتداد الذراعين فوق الرأس بحركة واحدة، كما هنا؟",
+   "options": [
+    "الخطف",
+    "النتر",
+    "الرفعة الميتة",
+    "ضغط الصدر"
+   ],
+   "correct_answer": "الخطف",
+   "acceptable_answers": [],
+   "explanation": "في رفعة الخطف يسحب الرباع الثقل فوق رأسه بحركة واحدة، ويهبط في قرفصاء عميقة تحته ثم ينهض.",
+   "hint": "الرفعة الأولمبية الأخرى تُؤدّى بحركتين.",
+   "bonus": {
+    "question": "نتيجة الرباع في المنافسة هي مجموع أفضل رفعة خطف وأفضل رفعة نتر.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "لكل رباع ثلاث محاولات في كل رفعة، وتُجمع أفضل محاولة من كل منهما."
+   }
+  }
+ },
+ {
+  "id": "P0000509",
+  "points": 300,
+  "subject": "Yas Marina Circuit",
+  "type": "multiple_choice",
+  "question": "Which Formula One circuit, built beside a marina, is shown in this photo?",
+  "options": [
+   "Yas Marina Circuit",
+   "Bahrain International Circuit",
+   "Jeddah Corniche Circuit",
+   "Lusail International Circuit"
+  ],
+  "correct_answer": "Yas Marina Circuit",
+  "acceptable_answers": [
+   "Yas Marina"
+  ],
+  "explanation": "Yas Marina Circuit on Yas Island, Abu Dhabi, was designed by Hermann Tilke and hosts the Abu Dhabi Grand Prix.",
+  "hint": "It is on an island in the capital of the UAE.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This circuit hosted its first Formula One Grand Prix in 2004.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Its first Formula One race was the 2009 Abu Dhabi Grand Prix; 2004 was Bahrain's first race.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "Abdul Awaes",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yas_Marina_Circuit,_Abu_Dhabi.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "file": "P0000509_5c822de8.jpg"
+  },
+  "source": {
+   "title": "Yas Marina Circuit",
+   "url": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما حلبة الفورمولا 1 المبنية بجوار مرسى للقوارب الظاهرة في هذه الصورة؟",
+   "options": [
+    "حلبة مرسى ياس",
+    "حلبة البحرين الدولية",
+    "حلبة كورنيش جدة",
+    "حلبة لوسيل الدولية"
+   ],
+   "correct_answer": "حلبة مرسى ياس",
+   "acceptable_answers": [
+    "مرسى ياس",
+    "حلبة ياس"
+   ],
+   "explanation": "حلبة مرسى ياس في جزيرة ياس بأبوظبي صمّمها هيرمان تيلكه، وتستضيف سباق جائزة أبوظبي الكبرى.",
+   "hint": "تقع على جزيرة في عاصمة الإمارات.",
+   "bonus": {
+    "question": "استضافت هذه الحلبة أول سباق جائزة كبرى للفورمولا 1 عام 2004.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أول سباق فورمولا 1 فيها كان جائزة أبوظبي الكبرى عام 2009، أما 2004 فكان عام أول سباق في البحرين."
+   }
+  }
+ },
+ {
+  "id": "P0000510",
+  "points": 400,
+  "subject": "Mutaz Essa Barshim",
+  "type": "multiple_choice",
+  "question": "This Qatari athlete agreed to share the Olympic high jump gold medal at the Tokyo 2020 Games. Who is he?",
+  "options": [
+   "Mutaz Essa Barshim",
+   "Abderrahman Samba",
+   "Nasser Al-Attiyah",
+   "Fares El-Bakh"
+  ],
+  "correct_answer": "Mutaz Essa Barshim",
+  "acceptable_answers": [
+   "Barshim",
+   "Mutaz Barshim"
+  ],
+  "explanation": "Mutaz Essa Barshim, a high jumper from Doha, shared the Tokyo 2020 Olympic title after a tie in the final.",
+  "hint": "He was born in Doha in 1991 and has also won world titles in his event.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "With which Italian high jumper did he share that Olympic gold?",
+   "options": [
+    "Gianmarco Tamberi",
+    "Marco Fassinotti",
+    "Silvano Chesani",
+    "Stefano Sottile"
+   ],
+   "correct_answer": "Gianmarco Tamberi",
+   "acceptable_answers": [],
+   "explanation": "Barshim and Gianmarco Tamberi both cleared 2.37 m and chose to share the gold instead of a jump-off.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 674,
+   "author": "Doha Stadium Plus Qatar from Doha, Qatar",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mutaz_Essa_Barshim_2014b.jpg",
+   "focus": [
+    0.42,
+    0.25
+   ],
+   "file": "P0000510_78a80276.jpg"
+  },
+  "source": {
+   "title": "Mutaz Essa Barshim",
+   "url": "https://en.wikipedia.org/wiki/Mutaz_Essa_Barshim"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "قبِل هذا الرياضي القطري تقاسم ذهبية الوثب العالي في أولمبياد طوكيو 2020. من هو؟",
+   "options": [
+    "معتز برشم",
+    "عبد الرحمن سامبا",
+    "ناصر العطية",
+    "فارس إبراهيم"
+   ],
+   "correct_answer": "معتز برشم",
+   "acceptable_answers": [
+    "برشم",
+    "معتز عيسى برشم"
+   ],
+   "explanation": "تقاسم معتز عيسى برشم، لاعب الوثب العالي من الدوحة، اللقب الأولمبي في طوكيو 2020 بعد تعادل في النهائي.",
+   "hint": "وُلد في الدوحة عام 1991، وفاز أيضًا بألقاب عالمية في مسابقته.",
+   "bonus": {
+    "question": "مع أي لاعب وثب عالٍ إيطالي تقاسم تلك الذهبية الأولمبية؟",
+    "options": [
+     "جانماركو تامبيري",
+     "ماركو فاسينوتي",
+     "سيلفانو كيزاني",
+     "ستيفانو سوتيلي"
+    ],
+    "correct_answer": "جانماركو تامبيري",
+    "acceptable_answers": [],
+    "explanation": "اجتاز برشم وتامبيري ارتفاع 2.37 م، واختارا تقاسم الذهبية بدلًا من جولة فاصلة."
+   }
+  }
+ },
+ {
+  "id": "P0000511",
+  "points": 400,
+  "subject": "Dhow sailing race",
+  "type": "text",
+  "question": "Traditional wooden sailing boats are racing here, a heritage sport in the Gulf and East Africa. What are these boats called?",
+  "options": [],
+  "correct_answer": "Dhow",
+  "acceptable_answers": [
+   "Dhows"
+  ],
+  "explanation": "Dhows are traditional sailing vessels of the Arabian Sea and Indian Ocean; dhow races are held today as heritage sport events.",
+  "hint": "Gulf pearl divers and traders sailed in these boats for centuries.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The triangular sail typical of these boats is called a lateen sail.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Dhows traditionally carry one or more triangular lateen sails.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 701,
+   "author": "Henrik Bennetsen",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dhow_race_(12964955).jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000511_f712730e.jpg"
+  },
+  "source": {
+   "title": "Dhow",
+   "url": "https://en.wikipedia.org/wiki/Dhow"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "تتسابق هنا قوارب شراعية خشبية تقليدية في رياضة تراثية بالخليج وشرق إفريقيا. ما اسم هذه القوارب؟",
+   "options": [],
+   "correct_answer": "المحامل",
+   "acceptable_answers": [
+    "الداو",
+    "السفن الشراعية التقليدية",
+    "المحمل",
+    "الأبوام",
+    "الجالبوت"
+   ],
+   "explanation": "المحامل (الداو) سفن شراعية تقليدية في بحر العرب والمحيط الهندي، وتُقام سباقاتها اليوم فعاليات رياضية تراثية.",
+   "hint": "أبحر بها الغواصون على اللؤلؤ والتجار في الخليج قرونًا طويلة.",
+   "bonus": {
+    "question": "يُسمّى الشراع المثلث المميز لهذه القوارب «الشراع اللاتيني».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تحمل المحامل تقليديًا شراعًا مثلثًا أو أكثر يُسمّى الشراع اللاتيني."
+   }
+  }
+ },
+ {
+  "id": "P0000512",
+  "points": 400,
+  "subject": "Kabaddi",
+  "type": "text",
+  "question": "This contact team sport from South Asia was played at the 2006 Asian Games in Doha. What is it called?",
+  "options": [],
+  "correct_answer": "Kabaddi",
+  "acceptable_answers": [
+   "Kabadi"
+  ],
+  "explanation": "In kabaddi a single raider enters the opponents' half, tries to tag defenders and get back without being tackled, all in one breath.",
+  "hint": "The attacking player must keep chanting the game's name while raiding.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "This sport is the national sport of which country?",
+   "options": [
+    "Bangladesh",
+    "Thailand",
+    "Indonesia",
+    "Mongolia"
+   ],
+   "correct_answer": "Bangladesh",
+   "acceptable_answers": [],
+   "explanation": "Kabaddi is the national sport of Bangladesh and is hugely popular in India and Pakistan.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Doha 2006",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_Kabaddi_match_at_2006_Asian_Games.jpg",
+   "focus": [
+    0.42,
+    0.62
+   ],
+   "file": "P0000512_c0216c03.jpg"
+  },
+  "source": {
+   "title": "Kabaddi",
+   "url": "https://en.wikipedia.org/wiki/Kabaddi"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "أقيمت هذه الرياضة الجماعية الالتحامية القادمة من جنوب آسيا في دورة الألعاب الآسيوية 2006 في الدوحة. ما اسمها؟",
+   "options": [],
+   "correct_answer": "الكبادي",
+   "acceptable_answers": [
+    "كبادي",
+    "الكابادي"
+   ],
+   "explanation": "في الكبادي يدخل مهاجم واحد نصف الخصم ويحاول لمس المدافعين ثم العودة دون أن يُمسك به، وكل ذلك في نفَس واحد.",
+   "hint": "يجب على المهاجم أن يردد اسم اللعبة باستمرار أثناء هجومه.",
+   "bonus": {
+    "question": "هذه الرياضة هي الرياضة الوطنية لأي بلد؟",
+    "options": [
+     "بنغلاديش",
+     "تايلاند",
+     "إندونيسيا",
+     "منغوليا"
+    ],
+    "correct_answer": "بنغلاديش",
+    "acceptable_answers": [],
+    "explanation": "الكبادي هي الرياضة الوطنية لبنغلاديش، وتحظى بشعبية كبيرة في الهند وباكستان."
+   }
+  }
+ },
+ {
+  "id": "P0000513",
+  "points": 400,
+  "subject": "Meydan Racecourse",
+  "type": "multiple_choice",
+  "question": "This huge curved grandstand belongs to the racecourse that hosts the Dubai World Cup horse race. What is it called?",
+  "options": [
+   "Meydan Racecourse",
+   "Ascot Racecourse",
+   "Longchamp Racecourse",
+   "King Abdulaziz Racetrack"
+  ],
+  "correct_answer": "Meydan Racecourse",
+  "acceptable_answers": [
+   "Meydan"
+  ],
+  "explanation": "Meydan Racecourse in Nad Al Sheba, Dubai, has a grandstand over a kilometre long and hosts the Dubai World Cup every spring.",
+  "hint": "It is in Dubai, in the Nad Al Sheba area.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This racecourse opened in 1996.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Meydan opened in 2010, replacing the old Nad Al Sheba racecourse; the Dubai World Cup itself was first run in 1996.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Sakena",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meydan_dubai.jpg",
+   "focus": [
+    0.35,
+    0.4
+   ],
+   "file": "P0000513_2cbba42e.jpg"
+  },
+  "source": {
+   "title": "Meydan Racecourse",
+   "url": "https://en.wikipedia.org/wiki/Meydan_Racecourse"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "هذه المنصة المنحنية الضخمة تتبع ميدان السباق الذي يستضيف سباق كأس دبي العالمي للخيول. ما اسمه؟",
+   "options": [
+    "مضمار ميدان",
+    "مضمار أسكوت",
+    "مضمار لونشان",
+    "ميدان الملك عبد العزيز للفروسية"
+   ],
+   "correct_answer": "مضمار ميدان",
+   "acceptable_answers": [
+    "ميدان",
+    "ميدان دبي"
+   ],
+   "explanation": "يقع مضمار ميدان في ند الشبا بدبي، وتمتد منصته لأكثر من كيلومتر، ويستضيف كأس دبي العالمي كل ربيع.",
+   "hint": "يقع في دبي، في منطقة ند الشبا.",
+   "bonus": {
+    "question": "افتُتح هذا المضمار عام 1996.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "افتُتح مضمار ميدان عام 2010 بديلًا عن مضمار ند الشبا القديم، أما كأس دبي العالمي فأقيم أول مرة عام 1996."
+   }
+  }
+ },
+ {
+  "id": "P0000514",
+  "points": 400,
+  "subject": "Sepak takraw",
+  "type": "multiple_choice",
+  "question": "Which Southeast Asian sport is this, a bit like volleyball but played with the feet, knees and head?",
+  "options": [
+   "Sepak takraw",
+   "Footvolley",
+   "Jianzi",
+   "Kabaddi"
+  ],
+  "correct_answer": "Sepak takraw",
+  "acceptable_answers": [],
+  "explanation": "In sepak takraw, teams of three kick a small woven ball over a net, using acrobatic overhead kicks like this one.",
+  "hint": "Its name joins a Malay word for 'kick' and a Thai word for the woven ball.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Traditionally, what is the ball used in this sport woven from?",
+   "options": [
+    "Rattan",
+    "Leather",
+    "Rubber",
+    "Cotton"
+   ],
+   "correct_answer": "Rattan",
+   "acceptable_answers": [],
+   "explanation": "The traditional ball is hand-woven from rattan; modern balls are often synthetic.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 769,
+   "author": "dbgg1979 from Cebu City, Philippines",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sepak_Takraw_(3828519859)_(cropped).jpg",
+   "focus": [
+    0.45,
+    0.25
+   ],
+   "file": "P0000514_feef38c7.jpg"
+  },
+  "source": {
+   "title": "Sepak takraw",
+   "url": "https://en.wikipedia.org/wiki/Sepak_takraw"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما رياضة جنوب شرق آسيا هذه، الشبيهة بالكرة الطائرة لكنها تُلعب بالقدمين والركبتين والرأس؟",
+   "options": [
+    "سيباك تاكرو",
+    "كرة القدم الشاطئية الطائرة",
+    "جيانزي",
+    "الكبادي"
+   ],
+   "correct_answer": "سيباك تاكرو",
+   "acceptable_answers": [
+    "سيباكتاكرو"
+   ],
+   "explanation": "في سيباك تاكرو يركل فريقان من ثلاثة لاعبين كرة صغيرة مجدولة فوق الشبكة، بركلات علوية بهلوانية مثل هذه.",
+   "hint": "اسمها يجمع كلمة ملايوية تعني «ركل» وكلمة تايلاندية تعني الكرة المجدولة.",
+   "bonus": {
+    "question": "تقليديًا، من أي مادة تُجدل الكرة المستخدمة في هذه الرياضة؟",
+    "options": [
+     "الروطان (الخيزران)",
+     "الجلد",
+     "المطاط",
+     "القطن"
+    ],
+    "correct_answer": "الروطان (الخيزران)",
+    "acceptable_answers": [],
+    "explanation": "تُجدل الكرة التقليدية يدويًا من الروطان، أما الكرات الحديثة فغالبًا صناعية."
+   }
+  }
+ },
+ {
+  "id": "P0000515",
+  "points": 500,
+  "subject": "Archery in Bhutan",
+  "type": "text",
+  "question": "This narrow wooden target stands at an archery ground in Thimphu. Archery is the national sport of which Himalayan kingdom?",
+  "options": [],
+  "correct_answer": "Bhutan",
+  "acceptable_answers": [
+   "Kingdom of Bhutan"
+  ],
+  "explanation": "Archery is Bhutan's national sport; teams shoot at small painted targets set very far apart, with song and dance between rounds.",
+  "hint": "This small kingdom lies between India and China and measures 'Gross National Happiness'.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Traditional targets here are set much farther apart than the 70 m used at the Olympics. About how far?",
+   "options": [
+    "145 m",
+    "90 m",
+    "300 m",
+    "50 m"
+   ],
+   "correct_answer": "145 m",
+   "acceptable_answers": [],
+   "explanation": "In traditional Bhutanese archery the two targets stand about 145 metres apart.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Changlimithang_Archery_Ground,_Thimphu_07.jpg",
+   "focus": [
+    0.56,
+    0.45
+   ],
+   "file": "P0000515_2bb3163b.jpg"
+  },
+  "source": {
+   "title": "Archery in Bhutan",
+   "url": "https://en.wikipedia.org/wiki/Archery_in_Bhutan"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "يقف هذا الهدف الخشبي الضيق في ساحة رماية بالسهام في تيمفو. الرماية بالسهام هي الرياضة الوطنية لأي مملكة في جبال الهيمالايا؟",
+   "options": [],
+   "correct_answer": "بوتان",
+   "acceptable_answers": [
+    "مملكة بوتان",
+    "بهوتان"
+   ],
+   "explanation": "الرماية بالسهام هي الرياضة الوطنية لبوتان، وتتبارى الفرق على أهداف صغيرة ملونة متباعدة جدًا، مع الغناء والرقص بين الجولات.",
+   "hint": "مملكة صغيرة بين الهند والصين تقيس «السعادة الوطنية الإجمالية».",
+   "bonus": {
+    "question": "تُوضع الأهداف التقليدية هنا متباعدة أكثر بكثير من مسافة 70 م المعتمدة في الأولمبياد. كم تبلغ المسافة تقريبًا؟",
+    "options": [
+     "145 م",
+     "90 م",
+     "300 م",
+     "50 م"
+    ],
+    "correct_answer": "145 م",
+    "acceptable_answers": [],
+    "explanation": "في الرماية البوتانية التقليدية يبعد الهدفان نحو 145 مترًا أحدهما عن الآخر."
+   }
+  }
+ },
+ {
+  "id": "P0000516",
+  "points": 500,
+  "subject": "Hurling",
+  "type": "multiple_choice",
+  "question": "Which fast field sport is being played here, with a flat wooden stick and a small ball?",
+  "options": [
+   "Hurling",
+   "Field hockey",
+   "Lacrosse",
+   "Cricket"
+  ],
+  "correct_answer": "Hurling",
+  "acceptable_answers": [],
+  "explanation": "Hurling is an ancient Gaelic game in which players strike a small ball (sliotar) with a flat wooden stick and may carry it on the stick.",
+  "hint": "It is an ancient Irish game, said to be one of the fastest field sports in the world.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the flat wooden stick used in this sport called in English?",
+   "options": [],
+   "correct_answer": "Hurley",
+   "acceptable_answers": [
+    "Camán",
+    "Caman"
+   ],
+   "explanation": "The stick is called a hurley (camán in Irish), traditionally made of ash wood.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 709,
+   "author": "Sheila1988",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hurling_game,_Cusack_Park,_Ennis.jpg",
+   "focus": [
+    0.4,
+    0.75
+   ],
+   "file": "P0000516_7c287061.jpg"
+  },
+  "source": {
+   "title": "Hurling",
+   "url": "https://en.wikipedia.org/wiki/Hurling"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما الرياضة الميدانية السريعة التي تُلعب هنا بعصا خشبية مسطحة وكرة صغيرة؟",
+   "options": [
+    "الهيرلنغ",
+    "هوكي الميدان",
+    "اللاكروس",
+    "الكريكت"
+   ],
+   "correct_answer": "الهيرلنغ",
+   "acceptable_answers": [
+    "هيرلنغ",
+    "الهيرلينغ"
+   ],
+   "explanation": "الهيرلنغ لعبة غيلية قديمة يضرب فيها اللاعبون كرة صغيرة بعصا خشبية مسطحة، ويجوز لهم حملها على العصا.",
+   "hint": "لعبة أيرلندية قديمة تُعدّ من أسرع الرياضات الميدانية في العالم.",
+   "bonus": {
+    "question": "ما الاسم الإنجليزي للعصا الخشبية المسطحة المستخدمة في هذه الرياضة؟",
+    "options": [],
+    "correct_answer": "هيرلي",
+    "acceptable_answers": [
+     "Hurley",
+     "كامان"
+    ],
+    "explanation": "تُسمّى العصا «هيرلي» (وبالأيرلندية «كامان»)، وتُصنع تقليديًا من خشب الدردار."
+   }
+  }
+ },
+ {
+  "id": "P0000517",
+  "points": 500,
+  "subject": "Jai alai",
+  "type": "text",
+  "question": "In this sport, players hurl a ball against the front wall at high speed using a long curved wicker basket strapped to the hand. What is it called?",
+  "options": [],
+  "correct_answer": "Jai alai",
+  "acceptable_answers": [
+   "Cesta punta",
+   "Zesta-punta",
+   "Basque pelota",
+   "Pelota"
+  ],
+  "explanation": "Jai alai is a variant of Basque pelota played on a walled court called a fronton, with a basket-glove called a xistera.",
+  "hint": "It comes from the Basque Country of Spain and France, and is also played in Florida.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The name of this sport means 'strong wall' in the Basque language.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "In Basque the name means 'merry festival' or 'joyful party'.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Jesus Abizanda from Barbastro, Huesca, Spain",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jai_alai_court.jpg",
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "file": "P0000517_3c1e3155.jpg"
+  },
+  "source": {
+   "title": "Jai alai",
+   "url": "https://en.wikipedia.org/wiki/Jai_alai"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "في هذه الرياضة يقذف اللاعبون كرة نحو الجدار الأمامي بسرعة عالية بسلة طويلة منحنية من الخوص مربوطة باليد. ما اسمها؟",
+   "options": [],
+   "correct_answer": "هاي ألاي",
+   "acceptable_answers": [
+    "جاي ألاي",
+    "سيستا بونتا",
+    "البيلوتا الباسكية",
+    "بيلوتا"
+   ],
+   "explanation": "الهاي ألاي نوع من البيلوتا الباسكية يُلعب في ملعب ذي جدران يُسمّى «فرونتون» بقفاز على شكل سلة يُسمّى «شيستيرا».",
+   "hint": "أصلها من إقليم الباسك في إسبانيا وفرنسا، وتُلعب أيضًا في فلوريدا.",
+   "bonus": {
+    "question": "اسم هذه الرياضة يعني «الجدار القوي» بلغة الباسك.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يعني اسمها بلغة الباسك «المهرجان البهيج» أو «الحفلة السعيدة»."
+   }
+  }
+ },
+ {
+  "id": "P0000518",
+  "points": 500,
+  "subject": "Lord's Cricket Ground",
+  "type": "multiple_choice",
+  "question": "Which famous cricket ground, called the 'Home of Cricket', has this red-brick pavilion?",
+  "options": [
+   "Lord's",
+   "The Oval",
+   "Melbourne Cricket Ground",
+   "Eden Gardens"
+  ],
+  "correct_answer": "Lord's",
+  "acceptable_answers": [
+   "Lord's Cricket Ground"
+  ],
+  "explanation": "Lord's in St John's Wood, London, is known as the Home of Cricket; its pavilion is a listed historic building.",
+  "hint": "It is in the St John's Wood area of London.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The pavilion shown in this photo was built in the 1950s.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Lord's Pavilion was built in 1889–1890 to a design by Thomas Verity.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "PaddyBriggs",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Pavilion_-_Lord%27s_Cricket_Ground.JPG",
+   "focus": [
+    0.3,
+    0.4
+   ],
+   "file": "P0000518_dad4bad5.jpg"
+  },
+  "source": {
+   "title": "Lord's",
+   "url": "https://en.wikipedia.org/wiki/Lord%27s"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "ما ملعب الكريكت الشهير الملقّب بـ«موطن الكريكت» الذي يضم هذا الجناح المبني بالطوب الأحمر؟",
+   "options": [
+    "لوردز",
+    "ذا أوفال",
+    "ملعب ملبورن للكريكت",
+    "إيدن غاردنز"
+   ],
+   "correct_answer": "لوردز",
+   "acceptable_answers": [
+    "ملعب لوردز"
+   ],
+   "explanation": "ملعب لوردز في حي سانت جونز وود بلندن يُعرف بموطن الكريكت، وجناحه مبنى تاريخي محمي.",
+   "hint": "يقع في حي سانت جونز وود بلندن.",
+   "bonus": {
+    "question": "بُني الجناح الظاهر في هذه الصورة في خمسينيات القرن العشرين.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "بُني جناح لوردز بين 1889 و1890 بتصميم المعماري توماس فيريتي."
+   }
+  }
+ },
+ {
+  "id": "P0000519",
+  "points": 500,
+  "subject": "Nawal El Moutawakel",
+  "type": "multiple_choice",
+  "question": "This Moroccan athlete won the first-ever women's Olympic 400 m hurdles, in 1984, becoming Morocco's first Olympic champion. Who is she?",
+  "options": [
+   "Nawal El Moutawakel",
+   "Hassiba Boulmerka",
+   "Nezha Bidouane",
+   "Ghada Shouaa"
+  ],
+  "correct_answer": "Nawal El Moutawakel",
+  "acceptable_answers": [
+   "El Moutawakel",
+   "Nawal"
+  ],
+  "explanation": "Nawal El Moutawakel won the 400 m hurdles at the 1984 Los Angeles Olympics, the first Olympic medal won by an Arab African Muslim woman.",
+  "hint": "She won in about 54 seconds at the Los Angeles Games, aged 22.",
+  "bonus": {
+   "type": "true_false",
+   "question": "She was chosen as a member of the International Olympic Committee in 1998.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "She joined the IOC in 1998 and later served as an IOC Vice-President (2012–2016).",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 790,
+   "author": "Doha Stadium Plus Qatar from Doha, Qatar",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nawal_El_Moutawakel_2012.jpg",
+   "focus": [
+    0.48,
+    0.25
+   ],
+   "file": "P0000519_9ef60caf.jpg"
+  },
+  "source": {
+   "title": "Nawal El Moutawakel",
+   "url": "https://en.wikipedia.org/wiki/Nawal_El_Moutawakel"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:38",
+  "ar": {
+   "question": "فازت هذه الرياضية المغربية بأول سباق أولمبي لـ400 م حواجز للسيدات عام 1984، فصارت أول بطلة أولمبية في تاريخ المغرب. من هي؟",
+   "options": [
+    "نوال المتوكل",
+    "حسيبة بولمرقة",
+    "نزهة بدوان",
+    "غادة شعاع"
+   ],
+   "correct_answer": "نوال المتوكل",
+   "acceptable_answers": [
+    "المتوكل",
+    "نوال"
+   ],
+   "explanation": "فازت نوال المتوكل بسباق 400 م حواجز في أولمبياد لوس أنجلوس 1984، وهي أول ميدالية أولمبية تفوز بها امرأة عربية إفريقية مسلمة.",
+   "hint": "فازت بزمن يقارب 54 ثانية في أولمبياد لوس أنجلوس، وعمرها 22 عامًا.",
+   "bonus": {
+    "question": "اختيرت عضوًا في اللجنة الأولمبية الدولية عام 1998.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "انضمت إلى اللجنة الأولمبية الدولية عام 1998، ثم شغلت منصب نائبة الرئيس بين 2012 و2016."
+   }
+  }
+ }
+]

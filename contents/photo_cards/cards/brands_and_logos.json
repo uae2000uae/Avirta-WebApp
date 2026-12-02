@@ -1,0 +1,3601 @@
+[
+ {
+  "id": "P0000320",
+  "points": 100,
+  "subject": "ADNOC headquarters",
+  "type": "multiple_choice",
+  "question": "Which national oil company has its headquarters in this Abu Dhabi tower, lit here in the UAE flag colours?",
+  "options": [
+   "ADNOC",
+   "Saudi Aramco",
+   "ENOC",
+   "QatarEnergy"
+  ],
+  "correct_answer": "ADNOC",
+  "acceptable_answers": [
+   "Abu Dhabi National Oil Company"
+  ],
+  "explanation": "This slab-shaped tower in Abu Dhabi is the head office of ADNOC, the Abu Dhabi National Oil Company.",
+  "hint": "The company's name starts with the name of the city.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who founded ADNOC in 1971?",
+   "options": [
+    "Sheikh Zayed bin Sultan Al Nahyan",
+    "Sheikh Rashid bin Saeed Al Maktoum",
+    "Sheikh Khalifa bin Zayed Al Nahyan",
+    "Sheikh Saqr bin Mohammed Al Qasimi"
+   ],
+   "correct_answer": "Sheikh Zayed bin Sultan Al Nahyan",
+   "acceptable_answers": [],
+   "explanation": "ADNOC was established in 1971 by Sheikh Zayed bin Sultan Al Nahyan.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Bahaa aldien",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_ADNOC_Tower.jpg",
+   "focus": [
+    0.29,
+    0.47
+   ],
+   "file": "P0000320_d6788723.jpg"
+  },
+  "source": {
+   "title": "ADNOC",
+   "url": "https://en.wikipedia.org/wiki/ADNOC"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أي شركة نفط وطنية يقع مقرها في برج أبوظبي هذا، المضاء هنا بألوان علم الإمارات؟",
+   "options": [
+    "أدنوك",
+    "أرامكو السعودية",
+    "إينوك",
+    "قطر للطاقة"
+   ],
+   "correct_answer": "أدنوك",
+   "acceptable_answers": [
+    "شركة بترول أبوظبي الوطنية",
+    "أدنوك"
+   ],
+   "explanation": "هذا البرج المسطّح في أبوظبي هو المقر الرئيسي لأدنوك، شركة بترول أبوظبي الوطنية.",
+   "hint": "يبدأ اسم الشركة الكامل باسم المدينة.",
+   "bonus": {
+    "question": "من أسس أدنوك عام 1971؟",
+    "options": [
+     "الشيخ زايد بن سلطان آل نهيان",
+     "الشيخ راشد بن سعيد آل مكتوم",
+     "الشيخ خليفة بن زايد آل نهيان",
+     "الشيخ صقر بن محمد القاسمي"
+    ],
+    "correct_answer": "الشيخ زايد بن سلطان آل نهيان",
+    "acceptable_answers": [],
+    "explanation": "تأسست أدنوك عام 1971 على يد الشيخ زايد بن سلطان آل نهيان."
+   }
+  }
+ },
+ {
+  "id": "P0000321",
+  "points": 100,
+  "subject": "Amazon smile logo",
+  "type": "multiple_choice",
+  "question": "Which online shopping company's logo has this orange curved arrow?",
+  "options": [
+   "Amazon",
+   "eBay",
+   "Noon",
+   "AliExpress"
+  ],
+  "correct_answer": "Amazon",
+  "acceptable_answers": [],
+  "explanation": "The orange arrow that looks like a smile, under a lower-case 'a', is the logo of Amazon.",
+  "hint": "The arrow under the letter looks like a smile.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What did Amazon sell when Jeff Bezos started it in 1994?",
+   "options": [
+    "Books",
+    "Shoes",
+    "Music CDs",
+    "Toys"
+   ],
+   "correct_answer": "Books",
+   "acceptable_answers": [],
+   "explanation": "Jeff Bezos founded the company in 1994 (first called Cadabra) as an online bookstore.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Amazon.com, Inc.",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_icon.svg",
+   "focus": [
+    0.78,
+    0.78
+   ],
+   "file": "P0000321_24865d0d.jpg"
+  },
+  "source": {
+   "title": "Amazon (company)",
+   "url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "شعار أي شركة تسوّق إلكتروني يحمل هذا السهم البرتقالي المنحني؟",
+   "options": [
+    "أمازون",
+    "إيباي",
+    "نون",
+    "علي إكسبريس"
+   ],
+   "correct_answer": "أمازون",
+   "acceptable_answers": [],
+   "explanation": "السهم البرتقالي الذي يشبه الابتسامة تحت حرف a صغير هو شعار أمازون.",
+   "hint": "السهم تحت الحرف يشبه ابتسامة.",
+   "bonus": {
+    "question": "ماذا كانت أمازون تبيع عندما أسسها جيف بيزوس عام 1994؟",
+    "options": [
+     "الكتب",
+     "الأحذية",
+     "أقراص الموسيقى",
+     "الألعاب"
+    ],
+    "correct_answer": "الكتب",
+    "acceptable_answers": [],
+    "explanation": "أسس جيف بيزوس الشركة عام 1994 (وكان اسمها أولًا «كادابرا») متجرًا إلكترونيًا لبيع الكتب."
+   }
+  }
+ },
+ {
+  "id": "P0000322",
+  "points": 100,
+  "subject": "Apple logo",
+  "type": "multiple_choice",
+  "question": "Which company's logo is this?",
+  "options": [
+   "Apple",
+   "Samsung",
+   "Microsoft",
+   "Huawei"
+  ],
+  "correct_answer": "Apple",
+  "acceptable_answers": [],
+  "explanation": "The bitten apple with a leaf is the logo of Apple, the maker of the iPhone and the Mac.",
+  "hint": "Its logo is a fruit with a bite taken out of it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Apple was founded in 1976.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Steve Jobs, Steve Wozniak and Ronald Wayne founded Apple Computer Company in 1976.",
+   "points": 100
+  },
+  "photo": {
+   "width": 833,
+   "height": 1024,
+   "author": "Original: Rob Janoff",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "file": "P0000322_d4e83e5c.jpg"
+  },
+  "source": {
+   "title": "Apple Inc.",
+   "url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "شعار أي شركة هذا؟",
+   "options": [
+    "آبل",
+    "سامسونج",
+    "مايكروسوفت",
+    "هواوي"
+   ],
+   "correct_answer": "آبل",
+   "acceptable_answers": [
+    "أبل"
+   ],
+   "explanation": "التفاحة المقضومة مع ورقة هي شعار شركة آبل صانعة آيفون وماك.",
+   "hint": "شعارها فاكهة مقضوم منها جزء.",
+   "bonus": {
+    "question": "تأسست شركة آبل عام 1976.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أسس ستيف جوبز وستيف وزنياك ورونالد وين شركة آبل للحواسيب عام 1976."
+   }
+  }
+ },
+ {
+  "id": "P0000323",
+  "points": 100,
+  "subject": "Careem",
+  "type": "multiple_choice",
+  "question": "This Dubai-based app started in 2012 offering which service?",
+  "options": [
+   "Booking car rides",
+   "Food delivery",
+   "Mobile banking",
+   "Flight booking"
+  ],
+  "correct_answer": "Booking car rides",
+  "acceptable_answers": [],
+  "explanation": "Careem began in 2012 as a car-booking service for companies and grew into a ride-hailing app across the Middle East.",
+  "hint": "You open the app when you need to get somewhere.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which company completed its purchase of Careem in January 2020?",
+   "options": [
+    "Uber",
+    "Amazon",
+    "Google",
+    "Lyft"
+   ],
+   "correct_answer": "Uber",
+   "acceptable_answers": [],
+   "explanation": "Uber acquired Careem for US$3.1 billion, completing the deal in January 2020.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 209,
+   "author": "Careem",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Careem_Logo.svg",
+   "focus": [
+    0.2,
+    0.45
+   ],
+   "file": "P0000323_78707bf9.jpg"
+  },
+  "source": {
+   "title": "Careem",
+   "url": "https://en.wikipedia.org/wiki/Careem"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "بدأ هذا التطبيق الذي يتخذ من دبي مقرًا له عام 2012 بتقديم أي خدمة؟",
+   "options": [
+    "حجز مشاوير السيارات",
+    "توصيل الطعام",
+    "الخدمات المصرفية",
+    "حجز الطيران"
+   ],
+   "correct_answer": "حجز مشاوير السيارات",
+   "acceptable_answers": [],
+   "explanation": "بدأت كريم عام 2012 خدمةً لحجز السيارات للشركات، ثم أصبحت تطبيقًا لطلب السيارات في أنحاء الشرق الأوسط.",
+   "hint": "تفتح التطبيق عندما تحتاج إلى الذهاب إلى مكان ما.",
+   "bonus": {
+    "question": "أي شركة أتمّت شراء كريم في يناير 2020؟",
+    "options": [
+     "أوبر",
+     "أمازون",
+     "جوجل",
+     "ليفت"
+    ],
+    "correct_answer": "أوبر",
+    "acceptable_answers": [],
+    "explanation": "استحوذت أوبر على كريم مقابل 3.1 مليار دولار، وأتمّت الصفقة في يناير 2020."
+   }
+  }
+ },
+ {
+  "id": "P0000324",
+  "points": 100,
+  "subject": "Facebook logo",
+  "type": "text",
+  "question": "Which social network's logo is this?",
+  "options": [],
+  "correct_answer": "Facebook",
+  "acceptable_answers": [
+   "FB"
+  ],
+  "explanation": "A white lower-case 'f' in a blue circle is the logo of Facebook.",
+  "hint": "Its app icon is a single white letter on blue.",
+  "bonus": {
+   "type": "text",
+   "question": "Mark Zuckerberg launched Facebook in 2004 with fellow students of which university?",
+   "options": [],
+   "correct_answer": "Harvard",
+   "acceptable_answers": [
+    "Harvard University",
+    "Harvard College"
+   ],
+   "explanation": "Facebook was founded in 2004 by Mark Zuckerberg and his Harvard College roommates.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Facebook, Inc.",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Facebook_f_logo_(2019).svg",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "file": "P0000324_ea4fbd22.jpg"
+  },
+  "source": {
+   "title": "Facebook",
+   "url": "https://en.wikipedia.org/wiki/Facebook"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "شعار أي شبكة تواصل اجتماعي هذا؟",
+   "options": [],
+   "correct_answer": "فيسبوك",
+   "acceptable_answers": [
+    "فيس بوك",
+    "Facebook"
+   ],
+   "explanation": "حرف f الصغير الأبيض داخل دائرة زرقاء هو شعار فيسبوك.",
+   "hint": "أيقونة تطبيقها حرف واحد أبيض على خلفية زرقاء.",
+   "bonus": {
+    "question": "أطلق مارك زوكربيرغ فيسبوك عام 2004 مع زملاء له في أي جامعة؟",
+    "options": [],
+    "correct_answer": "هارفارد",
+    "acceptable_answers": [
+     "جامعة هارفارد",
+     "Harvard"
+    ],
+    "explanation": "أسس مارك زوكربيرغ فيسبوك عام 2004 مع زملائه في السكن بكلية هارفارد."
+   }
+  }
+ },
+ {
+  "id": "P0000325",
+  "points": 100,
+  "subject": "Ferrari prancing horse",
+  "type": "multiple_choice",
+  "question": "Which Italian car maker's badge shows this black prancing horse?",
+  "options": [
+   "Ferrari",
+   "Lamborghini",
+   "Maserati",
+   "Porsche"
+  ],
+  "correct_answer": "Ferrari",
+  "acceptable_answers": [],
+  "explanation": "The black prancing horse on a yellow shield with the letters SF (Scuderia Ferrari) is the badge of Ferrari.",
+  "hint": "Its red racing cars are famous in Formula One.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The yellow background of this badge is the colour of Modena, Enzo Ferrari's home town.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Enzo Ferrari added a canary-yellow background, the colour of his home town Modena, to the prancing horse.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 835,
+   "author": "Calreyn88",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ferrari_California_Badge.jpg",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "file": "P0000325_929f4d17.jpg"
+  },
+  "source": {
+   "title": "Ferrari",
+   "url": "https://en.wikipedia.org/wiki/Ferrari"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "شعار أي شركة سيارات إيطالية يظهر فيه هذا الحصان الأسود الواثب؟",
+   "options": [
+    "فيراري",
+    "لامبورغيني",
+    "مازيراتي",
+    "بورشه"
+   ],
+   "correct_answer": "فيراري",
+   "acceptable_answers": [],
+   "explanation": "الحصان الأسود الواثب على درع أصفر مع الحرفين SF (سكوديريا فيراري) هو شعار فيراري.",
+   "hint": "سياراتها الحمراء مشهورة في سباقات الفورمولا 1.",
+   "bonus": {
+    "question": "الخلفية الصفراء لهذا الشعار هي لون مدينة مودينا، مسقط رأس إنزو فيراري.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أضاف إنزو فيراري إلى الحصان الواثب خلفية صفراء بلون مدينته مودينا."
+   }
+  }
+ },
+ {
+  "id": "P0000326",
+  "points": 100,
+  "subject": "LEGO bricks",
+  "type": "text",
+  "question": "Which company makes these plastic toy bricks?",
+  "options": [],
+  "correct_answer": "LEGO",
+  "acceptable_answers": [
+   "Lego",
+   "The Lego Group"
+  ],
+  "explanation": "Interlocking plastic bricks with round studs on top are the famous toys made by LEGO.",
+  "hint": "Children build houses, cars and spaceships with them.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country is the LEGO company based?",
+   "options": [
+    "Denmark",
+    "Sweden",
+    "Germany",
+    "Netherlands"
+   ],
+   "correct_answer": "Denmark",
+   "acceptable_answers": [],
+   "explanation": "LEGO is based in Billund, Denmark; its name comes from the Danish 'leg godt', meaning 'play well'.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 686,
+   "author": "Alan Chia",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lego_Color_Bricks.jpg",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "file": "P0000326_dfe07f64.jpg"
+  },
+  "source": {
+   "title": "Lego",
+   "url": "https://en.wikipedia.org/wiki/Lego"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أي شركة تصنع هذه المكعبات البلاستيكية؟",
+   "options": [],
+   "correct_answer": "ليغو",
+   "acceptable_answers": [
+    "ليجو",
+    "LEGO"
+   ],
+   "explanation": "المكعبات البلاستيكية المتداخلة ذات النتوءات المستديرة هي الألعاب الشهيرة التي تصنعها شركة ليغو.",
+   "hint": "يبني بها الأطفال البيوت والسيارات وسفن الفضاء.",
+   "bonus": {
+    "question": "في أي دولة يقع مقر شركة ليغو؟",
+    "options": [
+     "الدنمارك",
+     "السويد",
+     "ألمانيا",
+     "هولندا"
+    ],
+    "correct_answer": "الدنمارك",
+    "acceptable_answers": [],
+    "explanation": "يقع مقر ليغو في بلدة بيلوند بالدنمارك، واسمها مأخوذ من العبارة الدنماركية «leg godt» أي «العب جيدًا»."
+   }
+  }
+ },
+ {
+  "id": "P0000327",
+  "points": 100,
+  "subject": "Mastercard logo",
+  "type": "multiple_choice",
+  "question": "Which payment card company's logo is this?",
+  "options": [
+   "Mastercard",
+   "Visa",
+   "American Express",
+   "PayPal"
+  ],
+  "correct_answer": "Mastercard",
+  "acceptable_answers": [],
+  "explanation": "Two overlapping circles, one red and one yellow, form the logo of Mastercard.",
+  "hint": "Look for two overlapping circles on the back of many bank cards.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Before 1979, what was Mastercard's brand called?",
+   "options": [
+    "Master Charge",
+    "BankAmericard",
+    "Diners Club",
+    "Charge Plus"
+   ],
+   "correct_answer": "Master Charge",
+   "acceptable_answers": [],
+   "explanation": "In 1979 'Master Charge: The Interbank Card' was renamed MasterCard; BankAmericard was the old name of Visa.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 796,
+   "author": "Mastercard Inc. and Pentagram Design",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mastercard-logo.svg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000327_c032a5a1.jpg"
+  },
+  "source": {
+   "title": "Mastercard",
+   "url": "https://en.wikipedia.org/wiki/Mastercard"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "شعار أي شركة بطاقات دفع هذا؟",
+   "options": [
+    "ماستركارد",
+    "فيزا",
+    "أمريكان إكسبريس",
+    "باي بال"
+   ],
+   "correct_answer": "ماستركارد",
+   "acceptable_answers": [],
+   "explanation": "الدائرتان المتداخلتان الحمراء والصفراء هما شعار ماستركارد.",
+   "hint": "ابحث عن دائرتين متداخلتين على كثير من البطاقات البنكية.",
+   "bonus": {
+    "question": "ما اسم علامة ماستركارد التجارية قبل عام 1979؟",
+    "options": [
+     "ماستر تشارج",
+     "بنك أمريكارد",
+     "داينرز كلوب",
+     "تشارج بلس"
+    ],
+    "correct_answer": "ماستر تشارج",
+    "acceptable_answers": [],
+    "explanation": "في عام 1979 تغيّر اسم «ماستر تشارج» إلى ماستركارد، أما «بنك أمريكارد» فهو الاسم القديم لفيزا."
+   }
+  }
+ },
+ {
+  "id": "P0000328",
+  "points": 100,
+  "subject": "Nike Swoosh",
+  "type": "multiple_choice",
+  "question": "Which sportswear brand's logo is this curved shape?",
+  "options": [
+   "Nike",
+   "Puma",
+   "Reebok",
+   "Under Armour"
+  ],
+  "correct_answer": "Nike",
+  "acceptable_answers": [],
+  "explanation": "The curved tick-like 'Swoosh' is the logo of the American sportswear company Nike.",
+  "hint": "The logo is often called a 'swoosh' or a tick.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The company is named after a goddess of victory from which mythology?",
+   "options": [
+    "Greek",
+    "Roman",
+    "Norse",
+    "Egyptian"
+   ],
+   "correct_answer": "Greek",
+   "acceptable_answers": [],
+   "explanation": "Nike takes its name from Nike, the Greek goddess of victory.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 366,
+   "author": "Carolyn Davidson , Nike",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg",
+   "focus": [
+    0.2,
+    0.55
+   ],
+   "file": "P0000328_faa21307.jpg"
+  },
+  "source": {
+   "title": "Nike, Inc.",
+   "url": "https://en.wikipedia.org/wiki/Nike,_Inc."
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "شعار أي علامة رياضية هذا الشكل المنحني؟",
+   "options": [
+    "نايكي",
+    "بوما",
+    "ريبوك",
+    "أندر آرمور"
+   ],
+   "correct_answer": "نايكي",
+   "acceptable_answers": [
+    "نايك"
+   ],
+   "explanation": "علامة «سووش» المنحنية الشبيهة بإشارة الصح هي شعار شركة نايكي الأمريكية للملابس الرياضية.",
+   "hint": "يشبه الشعار إشارة الصح.",
+   "bonus": {
+    "question": "سُمّيت الشركة باسم إلهة النصر في أي أساطير؟",
+    "options": [
+     "الإغريقية",
+     "الرومانية",
+     "الإسكندنافية",
+     "المصرية"
+    ],
+    "correct_answer": "الإغريقية",
+    "acceptable_answers": [],
+    "explanation": "اسم نايكي مأخوذ من «نايكي» إلهة النصر عند الإغريق."
+   }
+  }
+ },
+ {
+  "id": "P0000329",
+  "points": 100,
+  "subject": "Pepsi globe",
+  "type": "text",
+  "question": "Which soft drink brand uses this red, white and blue globe as its logo?",
+  "options": [],
+  "correct_answer": "Pepsi",
+  "acceptable_answers": [
+   "Pepsi-Cola",
+   "Pepsi Cola"
+  ],
+  "explanation": "The red, white and blue globe is the logo of Pepsi, the cola made by PepsiCo.",
+  "hint": "It is the great rival of Coca-Cola.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Under what name was this drink first sold in 1893?",
+   "options": [
+    "Brad's Drink",
+    "Doctor's Tonic",
+    "Carolina Cola",
+    "Pharmacy Fizz"
+   ],
+   "correct_answer": "Brad's Drink",
+   "acceptable_answers": [],
+   "explanation": "Pharmacist Caleb Bradham created 'Brad's Drink' in New Bern, North Carolina, in 1893 and renamed it Pepsi-Cola in 1898.",
+   "points": 100
+  },
+  "photo": {
+   "width": 754,
+   "height": 1024,
+   "author": "PepsiCo",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pepsi_logo_2014.svg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000329_9790be08.jpg"
+  },
+  "source": {
+   "title": "Pepsi",
+   "url": "https://en.wikipedia.org/wiki/Pepsi"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أي علامة مشروبات غازية تستخدم هذه الكرة الحمراء والبيضاء والزرقاء شعارًا لها؟",
+   "options": [],
+   "correct_answer": "بيبسي",
+   "acceptable_answers": [
+    "بيبسي كولا",
+    "Pepsi"
+   ],
+   "explanation": "الكرة الحمراء والبيضاء والزرقاء هي شعار بيبسي، مشروب الكولا الذي تنتجه شركة بيبسيكو.",
+   "hint": "هي المنافس الأكبر لكوكاكولا.",
+   "bonus": {
+    "question": "بأي اسم بيع هذا المشروب أول مرة عام 1893؟",
+    "options": [
+     "مشروب براد",
+     "منشّط الطبيب",
+     "كولا كارولاينا",
+     "فوّار الصيدلية"
+    ],
+    "correct_answer": "مشروب براد",
+    "acceptable_answers": [],
+    "explanation": "ابتكر الصيدلي كاليب برادهام «مشروب براد» في مدينة نيو برن بولاية كارولاينا الشمالية عام 1893، ثم غيّر اسمه إلى بيبسي كولا عام 1898."
+   }
+  }
+ },
+ {
+  "id": "P0000330",
+  "points": 100,
+  "subject": "Qatar Airways oryx",
+  "type": "multiple_choice",
+  "question": "Which airline has this animal on the tails of its aircraft?",
+  "options": [
+   "Qatar Airways",
+   "Gulf Air",
+   "Etihad Airways",
+   "Oman Air"
+  ],
+  "correct_answer": "Qatar Airways",
+  "acceptable_answers": [],
+  "explanation": "The burgundy tail with a long-horned animal is the mark of Qatar Airways.",
+  "hint": "The animal is the national animal of the airline's home country.",
+  "bonus": {
+   "type": "text",
+   "question": "Which animal is shown in this airline's logo?",
+   "options": [],
+   "correct_answer": "Arabian oryx",
+   "acceptable_answers": [
+    "Oryx",
+    "Arabian Oryx"
+   ],
+   "explanation": "Qatar Airways uses the Arabian oryx, the national animal of Qatar, as its logo.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Aeroprints.com",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A7-BCB_Boeing_788_QATAR_Tail_(12992463765).jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000330_56e27cc3.jpg"
+  },
+  "source": {
+   "title": "Qatar Airways",
+   "url": "https://en.wikipedia.org/wiki/Qatar_Airways"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أي شركة طيران تضع هذا الحيوان على ذيول طائراتها؟",
+   "options": [
+    "الخطوط الجوية القطرية",
+    "طيران الخليج",
+    "الاتحاد للطيران",
+    "الطيران العُماني"
+   ],
+   "correct_answer": "الخطوط الجوية القطرية",
+   "acceptable_answers": [
+    "القطرية"
+   ],
+   "explanation": "الذيل العنابي الذي يحمل حيوانًا طويل القرنين هو علامة الخطوط الجوية القطرية.",
+   "hint": "الحيوان هو الحيوان الوطني لبلد الشركة.",
+   "bonus": {
+    "question": "ما الحيوان الظاهر في شعار هذه الشركة؟",
+    "options": [],
+    "correct_answer": "المها العربي",
+    "acceptable_answers": [
+     "المها",
+     "المهاة",
+     "المها العربية"
+    ],
+    "explanation": "تتخذ الخطوط الجوية القطرية المها العربي، الحيوان الوطني لقطر، شعارًا لها."
+   }
+  }
+ },
+ {
+  "id": "P0000331",
+  "points": 100,
+  "subject": "Saudia tail logo",
+  "type": "multiple_choice",
+  "question": "Which airline has this palm tree and crossed swords on its tail?",
+  "options": [
+   "Saudia",
+   "Gulf Air",
+   "Oman Air",
+   "Kuwait Airways"
+  ],
+  "correct_answer": "Saudia",
+  "acceptable_answers": [
+   "Saudi Arabian Airlines"
+  ],
+  "explanation": "The palm tree over two crossed swords comes from the emblem of Saudi Arabia and marks the tail of Saudia, the Saudi national airline.",
+  "hint": "The palm and swords appear in a Gulf kingdom's national emblem.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year was Saudia founded (as Saudi Arabian Airlines)?",
+   "options": [
+    "1945",
+    "1965",
+    "1975",
+    "1985"
+   ],
+   "correct_answer": "1945",
+   "acceptable_answers": [],
+   "explanation": "Saudia was founded as Saudi Arabian Airlines in September 1945; scheduled flights began in 1947.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Ken Fielding",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:F-WWYG(1454_HZ-AQI)_A330-343E_Saudia_TLS_26SEP13_(9957661973).jpg",
+   "focus": [
+    0.82,
+    0.38
+   ],
+   "file": "P0000331_49fe5741.jpg"
+  },
+  "source": {
+   "title": "Saudia",
+   "url": "https://en.wikipedia.org/wiki/Saudia"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أي شركة طيران تضع هذه النخلة والسيفين المتقاطعين على ذيل طائراتها؟",
+   "options": [
+    "السعودية",
+    "طيران الخليج",
+    "الطيران العُماني",
+    "الخطوط الجوية الكويتية"
+   ],
+   "correct_answer": "السعودية",
+   "acceptable_answers": [
+    "الخطوط السعودية",
+    "الخطوط الجوية العربية السعودية"
+   ],
+   "explanation": "النخلة فوق سيفين متقاطعين مأخوذة من شعار المملكة العربية السعودية، وهي علامة ذيل طائرات «السعودية» الناقل الوطني للمملكة.",
+   "hint": "النخلة والسيفان في الشعار الوطني لمملكة خليجية.",
+   "bonus": {
+    "question": "في أي عام تأسست الخطوط السعودية (باسم الخطوط الجوية العربية السعودية)؟",
+    "options": [
+     "1945",
+     "1965",
+     "1975",
+     "1985"
+    ],
+    "correct_answer": "1945",
+    "acceptable_answers": [],
+    "explanation": "تأسست الخطوط الجوية العربية السعودية في سبتمبر 1945، وبدأت رحلاتها المنتظمة عام 1947."
+   }
+  }
+ },
+ {
+  "id": "P0000332",
+  "points": 100,
+  "subject": "Shell pecten",
+  "type": "text",
+  "question": "Which oil company's logo is shown on this sign?",
+  "options": [],
+  "correct_answer": "Shell",
+  "acceptable_answers": [
+   "Royal Dutch Shell",
+   "Shell plc"
+  ],
+  "explanation": "The red and yellow scallop shell, called the 'pecten', is the logo of the oil and gas company Shell.",
+  "hint": "It is a British oil company with Dutch roots, famous for its red and yellow petrol stations.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Shell name goes back to a family business that sold seashells.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "In 1833 Marcus Samuel Sr. founded an import business selling seashells to collectors in London; his sons later founded the Shell oil business.",
+   "points": 100
+  },
+  "photo": {
+   "width": 666,
+   "height": 1024,
+   "author": "Bahnfrend",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shell_sign,_Leonora,_2018_(01).jpg",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "file": "P0000332_49f9de07.jpg"
+  },
+  "source": {
+   "title": "Shell plc",
+   "url": "https://en.wikipedia.org/wiki/Shell_plc"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "شعار أي شركة نفط يظهر على هذه اللافتة؟",
+   "options": [],
+   "correct_answer": "شل",
+   "acceptable_answers": [
+    "Shell",
+    "رويال دتش شل"
+   ],
+   "explanation": "الصدفة الحمراء والصفراء المسماة «بكتن» هي شعار شركة النفط والغاز شل.",
+   "hint": "شركة نفط بريطانية ذات جذور هولندية، تشتهر محطاتها باللونين الأحمر والأصفر.",
+   "bonus": {
+    "question": "يعود اسم شل إلى تجارة عائلية كانت تبيع الأصداف البحرية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "في عام 1833 أسس ماركوس صموئيل الأب تجارة لاستيراد الأصداف البحرية وبيعها لهواة جمعها في لندن، ثم أسس أبناؤه تجارة شل النفطية."
+   }
+  }
+ },
+ {
+  "id": "P0000333",
+  "points": 100,
+  "subject": "Toyota emblem",
+  "type": "multiple_choice",
+  "question": "Which car maker's badge is this?",
+  "options": [
+   "Toyota",
+   "Lexus",
+   "Hyundai",
+   "Kia"
+  ],
+  "correct_answer": "Toyota",
+  "acceptable_answers": [],
+  "explanation": "Three overlapping ovals form the badge of the Japanese car maker Toyota, used since 1989.",
+  "hint": "A Japanese maker of the Land Cruiser, Camry and Hilux.",
+  "bonus": {
+   "type": "text",
+   "question": "The founding family's surname differs from the brand name by one letter. What is it?",
+   "options": [],
+   "correct_answer": "Toyoda",
+   "acceptable_answers": [],
+   "explanation": "Kiichiro Toyoda founded the company in 1937; its cars were first sold as 'Toyoda' before the name was changed to Toyota.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 685,
+   "author": "Atharv Chandel",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_Emblem_on_the_front_Grill_of_Toyota_Fortuner.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000333_e65708a8.jpg"
+  },
+  "source": {
+   "title": "Toyota",
+   "url": "https://en.wikipedia.org/wiki/Toyota"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "شعار أي شركة سيارات هذا؟",
+   "options": [
+    "تويوتا",
+    "لكزس",
+    "هيونداي",
+    "كيا"
+   ],
+   "correct_answer": "تويوتا",
+   "acceptable_answers": [],
+   "explanation": "ثلاثة أشكال بيضاوية متداخلة تشكّل شعار شركة تويوتا اليابانية، المستخدم منذ عام 1989.",
+   "hint": "شركة يابانية تصنع لاندكروزر وكامري وهايلوكس.",
+   "bonus": {
+    "question": "يختلف اسم عائلة المؤسسين عن اسم العلامة بحرف واحد. ما هو؟",
+    "options": [],
+    "correct_answer": "تويودا",
+    "acceptable_answers": [
+     "Toyoda"
+    ],
+    "explanation": "أسس كيتشيرو تويودا الشركة عام 1937، وبيعت سياراتها أولًا باسم «تويودا» ثم تغيّر الاسم إلى تويوتا."
+   }
+  }
+ },
+ {
+  "id": "P0000334",
+  "points": 100,
+  "subject": "WhatsApp icon",
+  "type": "multiple_choice",
+  "question": "Which messaging app's icon is this?",
+  "options": [
+   "WhatsApp",
+   "Telegram",
+   "Viber",
+   "Signal"
+  ],
+  "correct_answer": "WhatsApp",
+  "acceptable_answers": [],
+  "explanation": "A white telephone handset inside a green speech bubble is the icon of WhatsApp.",
+  "hint": "Its icon is green with a white phone handset.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which company agreed to buy WhatsApp in 2014 for about 19 billion US dollars?",
+   "options": [
+    "Facebook",
+    "Google",
+    "Microsoft",
+    "Apple"
+   ],
+   "correct_answer": "Facebook",
+   "acceptable_answers": [],
+   "explanation": "In 2014 Facebook agreed to acquire WhatsApp, founded in 2009 by Brian Acton and Jan Koum, for US$19 billion.",
+   "points": 100
+  },
+  "photo": {
+   "width": 662,
+   "height": 664,
+   "author": "BossFunkeHarry",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:WhatsApp_icon.png",
+   "focus": [
+    0.45,
+    0.42
+   ],
+   "file": "P0000334_ce91be09.jpg"
+  },
+  "source": {
+   "title": "WhatsApp",
+   "url": "https://en.wikipedia.org/wiki/WhatsApp"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أيقونة أي تطبيق مراسلة هذه؟",
+   "options": [
+    "واتساب",
+    "تيليجرام",
+    "فايبر",
+    "سيجنال"
+   ],
+   "correct_answer": "واتساب",
+   "acceptable_answers": [],
+   "explanation": "سماعة الهاتف البيضاء داخل فقاعة كلام خضراء هي أيقونة تطبيق واتساب.",
+   "hint": "أيقونته خضراء فيها سماعة هاتف بيضاء.",
+   "bonus": {
+    "question": "أي شركة اتفقت عام 2014 على شراء واتساب بنحو 19 مليار دولار؟",
+    "options": [
+     "فيسبوك",
+     "جوجل",
+     "مايكروسوفت",
+     "آبل"
+    ],
+    "correct_answer": "فيسبوك",
+    "acceptable_answers": [],
+    "explanation": "في عام 2014 اتفقت فيسبوك على الاستحواذ على واتساب، التي أسسها بريان أكتون وجان كوم عام 2009، مقابل 19 مليار دولار."
+   }
+  }
+ },
+ {
+  "id": "P0000335",
+  "points": 200,
+  "subject": "Adidas logo",
+  "type": "multiple_choice",
+  "question": "Which sportswear brand uses these slanted stripes as its logo?",
+  "options": [
+   "Adidas",
+   "Kappa",
+   "Umbro",
+   "Reebok"
+  ],
+  "correct_answer": "Adidas",
+  "acceptable_answers": [],
+  "explanation": "Three slanted stripes form the logo of the German sportswear company Adidas; the three stripes are its identity mark.",
+  "hint": "Count the stripes: the brand is famous for having three.",
+  "bonus": {
+   "type": "text",
+   "question": "The founder's brother Rudolf Dassler started a rival sportswear brand. What is it called?",
+   "options": [],
+   "correct_answer": "Puma",
+   "acceptable_answers": [],
+   "explanation": "After the Dassler brothers split, Rudolf founded a firm first called Ruda and later renamed Puma, in the same town of Herzogenaurach.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 706,
+   "author": "Adidas",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Adidas_Logo.svg",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "file": "P0000335_d3e4e329.jpg"
+  },
+  "source": {
+   "title": "Adidas",
+   "url": "https://en.wikipedia.org/wiki/Adidas"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أي علامة رياضية تستخدم هذه الخطوط المائلة شعارًا لها؟",
+   "options": [
+    "أديداس",
+    "كابا",
+    "أمبرو",
+    "ريبوك"
+   ],
+   "correct_answer": "أديداس",
+   "acceptable_answers": [
+    "اديداس"
+   ],
+   "explanation": "الخطوط الثلاثة المائلة هي شعار شركة أديداس الألمانية للملابس الرياضية، وهي علامتها المميزة.",
+   "hint": "عُدّ الخطوط: العلامة مشهورة بثلاثة منها.",
+   "bonus": {
+    "question": "أسس رودولف داسلر شقيق مؤسس الشركة علامة رياضية منافسة. ما اسمها؟",
+    "options": [],
+    "correct_answer": "بوما",
+    "acceptable_answers": [
+     "Puma"
+    ],
+    "explanation": "بعد انفصال الأخوين داسلر أسس رودولف شركة سمّاها أولًا «رودا» ثم غيّر اسمها إلى بوما، في مدينة هيرتسوغيناوراخ نفسها."
+   }
+  }
+ },
+ {
+  "id": "P0000336",
+  "points": 200,
+  "subject": "BMW logo",
+  "type": "multiple_choice",
+  "question": "Which car maker's badge has these blue and white quarters?",
+  "options": [
+   "BMW",
+   "Audi",
+   "Volkswagen",
+   "Mercedes-Benz"
+  ],
+  "correct_answer": "BMW",
+  "acceptable_answers": [],
+  "explanation": "The round badge split into blue and white quarters belongs to the German car maker BMW.",
+  "hint": "A German maker of luxury cars and motorcycles.",
+  "bonus": {
+   "type": "text",
+   "question": "In which German city does BMW have its headquarters?",
+   "options": [],
+   "correct_answer": "Munich",
+   "acceptable_answers": [
+    "München",
+    "Muenchen"
+   ],
+   "explanation": "BMW (Bayerische Motoren Werke, Bavarian Motor Works) is headquartered in Munich.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "BMW",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BMW.svg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "file": "P0000336_3ba27c8a.jpg"
+  },
+  "source": {
+   "title": "BMW",
+   "url": "https://en.wikipedia.org/wiki/BMW"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "شعار أي شركة سيارات يحمل هذه الأرباع الزرقاء والبيضاء؟",
+   "options": [
+    "بي إم دبليو",
+    "أودي",
+    "فولكس فاغن",
+    "مرسيدس-بنز"
+   ],
+   "correct_answer": "بي إم دبليو",
+   "acceptable_answers": [
+    "BMW"
+   ],
+   "explanation": "الشعار الدائري المقسوم إلى أرباع زرقاء وبيضاء هو شعار شركة السيارات الألمانية بي إم دبليو.",
+   "hint": "شركة ألمانية تصنع السيارات الفاخرة والدراجات النارية.",
+   "bonus": {
+    "question": "في أي مدينة ألمانية يقع المقر الرئيسي لشركة بي إم دبليو؟",
+    "options": [],
+    "correct_answer": "ميونخ",
+    "acceptable_answers": [
+     "ميونيخ",
+     "Munich"
+    ],
+    "explanation": "يقع مقر بي إم دبليو (مصانع محركات بافاريا) في مدينة ميونخ."
+   }
+  }
+ },
+ {
+  "id": "P0000337",
+  "points": 200,
+  "subject": "Chevrolet bowtie",
+  "type": "multiple_choice",
+  "question": "Which American car brand uses this gold cross-shaped badge?",
+  "options": [
+   "Chevrolet",
+   "Ford",
+   "Cadillac",
+   "Dodge"
+  ],
+  "correct_answer": "Chevrolet",
+  "acceptable_answers": [],
+  "explanation": "The gold 'bowtie' badge has marked Chevrolet cars since 1914.",
+  "hint": "Its badge is nicknamed the 'bowtie'; it makes the Tahoe and the Camaro.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Chevrolet was founded in 1950.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Chevrolet was founded in 1911 by the Swiss-born racing driver Louis Chevrolet and William C. Durant.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 537,
+   "author": "Diego HC ; converted to svg by FireDragonValo",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chevrolet-logo.svg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "file": "P0000337_4577fafe.jpg"
+  },
+  "source": {
+   "title": "Chevrolet",
+   "url": "https://en.wikipedia.org/wiki/Chevrolet"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أي علامة سيارات أمريكية تستخدم هذا الشعار الذهبي الشبيه بالصليب؟",
+   "options": [
+    "شيفروليه",
+    "فورد",
+    "كاديلاك",
+    "دودج"
+   ],
+   "correct_answer": "شيفروليه",
+   "acceptable_answers": [
+    "شفروليه",
+    "شفر"
+   ],
+   "explanation": "شعار «ربطة العنق» الذهبي يميّز سيارات شيفروليه منذ عام 1914.",
+   "hint": "يُلقَّب شعارها بـ«ربطة العنق»، ومن سياراتها تاهو وكمارو.",
+   "bonus": {
+    "question": "تأسست شركة شيفروليه عام 1950.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تأسست شيفروليه عام 1911 على يد سائق السباقات السويسري المولد لوي شيفروليه وويليام دورانت."
+   }
+  }
+ },
+ {
+  "id": "P0000338",
+  "points": 200,
+  "subject": "EgyptAir Horus",
+  "type": "true_false",
+  "question": "The head on this airline's tail is the ancient Egyptian god Anubis.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "False: EgyptAir's logo is Horus, the falcon-headed sky god of ancient Egypt; Anubis has the head of a jackal.",
+  "hint": "Look at the beak: the god is shown as a bird of prey.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "EgyptAir began in 1932. Which airline alliance did it join in 2008?",
+   "options": [
+    "Star Alliance",
+    "Oneworld",
+    "SkyTeam",
+    "Vanilla Alliance"
+   ],
+   "correct_answer": "Star Alliance",
+   "acceptable_answers": [],
+   "explanation": "EgyptAir, founded in 1932 as Misr Airlines, joined Star Alliance in 2008 as the first carrier from an Arab country.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Md Shaifuzzaman Ayon",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SU-GEV_-_Boeing_787-9_Dreamliner_-_EgyptAir_-_MSN_65087_-_VGHS.jpg",
+   "focus": [
+    0.2,
+    0.3
+   ],
+   "file": "P0000338_14aee9d4.jpg"
+  },
+  "source": {
+   "title": "EgyptAir",
+   "url": "https://en.wikipedia.org/wiki/EgyptAir"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "الرأس المرسوم على ذيل طائرات هذه الشركة هو الإله المصري القديم أنوبيس.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "خطأ: شعار مصر للطيران هو حورس، إله السماء المصري القديم ذو رأس الصقر، أما أنوبيس فرأسه رأس ابن آوى.",
+   "hint": "انظر إلى المنقار: يظهر الإله في صورة طائر جارح.",
+   "bonus": {
+    "question": "بدأت مصر للطيران عام 1932. إلى أي تحالف طيران انضمت عام 2008؟",
+    "options": [
+     "ستار ألاينس",
+     "ون ورلد",
+     "سكاي تيم",
+     "فانيلا ألاينس"
+    ],
+    "correct_answer": "ستار ألاينس",
+    "acceptable_answers": [],
+    "explanation": "انضمت مصر للطيران، التي بدأت عام 1932، إلى تحالف ستار ألاينس عام 2008، وكانت أول شركة طيران من دولة عربية تنضم إليه."
+   }
+  }
+ },
+ {
+  "id": "P0000339",
+  "points": 200,
+  "subject": "Emirates tail livery",
+  "type": "multiple_choice",
+  "question": "Which airline paints its tail fins like this?",
+  "options": [
+   "Emirates",
+   "Etihad Airways",
+   "flydubai",
+   "Air Arabia"
+  ],
+  "correct_answer": "Emirates",
+  "acceptable_answers": [],
+  "explanation": "Emirates paints a section of the UAE flag - green, white, black and red - on the tail fins of its aircraft.",
+  "hint": "The tail shows the colours of a national flag.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Emirates was founded in 1995.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Emirates was founded in 1985, not 1995; its hub is Dubai International Airport.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1017,
+   "height": 1024,
+   "author": "Craig Sunter from Manchester, UK",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Airbus_A380_(Emirates)_(5651291768).jpg",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "file": "P0000339_a22b707e.jpg"
+  },
+  "source": {
+   "title": "Emirates (airline)",
+   "url": "https://en.wikipedia.org/wiki/Emirates_(airline)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أي شركة طيران تطلي ذيول طائراتها بهذا الشكل؟",
+   "options": [
+    "طيران الإمارات",
+    "الاتحاد للطيران",
+    "فلاي دبي",
+    "العربية للطيران"
+   ],
+   "correct_answer": "طيران الإمارات",
+   "acceptable_answers": [],
+   "explanation": "تطلي طيران الإمارات ذيول طائراتها بجزء من علم الإمارات: الأخضر والأبيض والأسود والأحمر.",
+   "hint": "يحمل الذيل ألوان علم دولة.",
+   "bonus": {
+    "question": "تأسست طيران الإمارات عام 1995.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تأسست طيران الإمارات عام 1985 لا عام 1995، ومركزها مطار دبي الدولي."
+   }
+  }
+ },
+ {
+  "id": "P0000340",
+  "points": 200,
+  "subject": "Etihad Airways tail emblem",
+  "type": "text",
+  "question": "This airline's tail carries a national emblem. Which bird is shown in it?",
+  "options": [],
+  "correct_answer": "Falcon",
+  "acceptable_answers": [
+   "Golden falcon",
+   "Hawk"
+  ],
+  "explanation": "The tail of this Etihad Airways aircraft shows the emblem of the United Arab Emirates: a golden falcon with the UAE flag on its chest.",
+  "hint": "It is the bird of the traditional Gulf hunting sport.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year was Etihad Airways founded?",
+   "options": [
+    "2003",
+    "1985",
+    "1993",
+    "2010"
+   ],
+   "correct_answer": "2003",
+   "acceptable_answers": [],
+   "explanation": "Etihad Airways was founded in Abu Dhabi in July 2003; 'Etihad' means 'union' in Arabic.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Aeroprints.com",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A6-EII_Airbus_A320_Etihad_Tail_(7955209826).jpg",
+   "focus": [
+    0.69,
+    0.4
+   ],
+   "file": "P0000340_1b7c9c77.jpg"
+  },
+  "source": {
+   "title": "Emblem of the United Arab Emirates",
+   "url": "https://en.wikipedia.org/wiki/Emblem_of_the_United_Arab_Emirates"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "يحمل ذيل طائرة هذه الشركة شعارًا وطنيًا. ما الطائر الظاهر فيه؟",
+   "options": [],
+   "correct_answer": "الصقر",
+   "acceptable_answers": [
+    "صقر",
+    "الصقر الذهبي"
+   ],
+   "explanation": "يحمل ذيل طائرة الاتحاد للطيران هذه شعار دولة الإمارات العربية المتحدة: صقر ذهبي على صدره علم الدولة.",
+   "hint": "هو طائر رياضة الصيد التقليدية في الخليج.",
+   "bonus": {
+    "question": "في أي عام تأسست الاتحاد للطيران؟",
+    "options": [
+     "2003",
+     "1985",
+     "1993",
+     "2010"
+    ],
+    "correct_answer": "2003",
+    "acceptable_answers": [],
+    "explanation": "تأسست الاتحاد للطيران في أبوظبي في يوليو 2003."
+   }
+  }
+ },
+ {
+  "id": "P0000341",
+  "points": 200,
+  "subject": "Gulf Air falcon",
+  "type": "true_false",
+  "question": "The airline with this golden falcon on its tail is the national airline of Oman.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "False: the golden falcon is the emblem of Gulf Air, the national airline of Bahrain, based at Bahrain International Airport.",
+  "hint": "Look at the small red-and-white flag near the tail.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Abu Dhabi, once a co-owner of Gulf Air, left it to focus on which airline of its own?",
+   "options": [
+    "Etihad Airways",
+    "Emirates",
+    "Air Arabia",
+    "flydubai"
+   ],
+   "correct_answer": "Etihad Airways",
+   "acceptable_answers": [],
+   "explanation": "Gulf Air was once shared by Bahrain, Qatar, Abu Dhabi and Oman; Abu Dhabi left to concentrate on Etihad, and Bahrain is now the sole owner.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Md Shaifuzzaman Ayon",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A9C-FB_-_Boeing_787-9_Dreamliner_-_Gulf_Air_-_39997_-_VGHS.jpg",
+   "focus": [
+    0.17,
+    0.4
+   ],
+   "file": "P0000341_a563edd5.jpg"
+  },
+  "source": {
+   "title": "Gulf Air",
+   "url": "https://en.wikipedia.org/wiki/Gulf_Air"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "شركة الطيران التي تضع هذا الصقر الذهبي على ذيل طائراتها هي الناقل الوطني لسلطنة عُمان.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "خطأ: الصقر الذهبي شعار طيران الخليج، الناقل الوطني لمملكة البحرين ومركزها مطار البحرين الدولي.",
+   "hint": "انظر إلى العلم الأحمر والأبيض الصغير قرب الذيل.",
+   "bonus": {
+    "question": "انسحبت أبوظبي، التي كانت من مالكي طيران الخليج، منها لتركّز على أي شركة طيران خاصة بها؟",
+    "options": [
+     "الاتحاد للطيران",
+     "طيران الإمارات",
+     "العربية للطيران",
+     "فلاي دبي"
+    ],
+    "correct_answer": "الاتحاد للطيران",
+    "acceptable_answers": [],
+    "explanation": "كانت طيران الخليج مملوكة للبحرين وقطر وأبوظبي وعُمان، ثم انسحبت أبوظبي لتركّز على الاتحاد، وأصبحت البحرين المالك الوحيد."
+   }
+  }
+ },
+ {
+  "id": "P0000342",
+  "points": 200,
+  "subject": "Honda logo",
+  "type": "multiple_choice",
+  "question": "Which car and motorcycle maker uses this red letter as its badge?",
+  "options": [
+   "Honda",
+   "Hyundai",
+   "Hummer",
+   "Hino"
+  ],
+  "correct_answer": "Honda",
+  "acceptable_answers": [],
+  "explanation": "The upright H that widens at the top, inside a rounded square, is the badge of the Japanese maker Honda.",
+  "hint": "A Japanese maker of the Civic and the Accord.",
+  "bonus": {
+   "type": "text",
+   "question": "The company is named after its founder. What was his first name?",
+   "options": [],
+   "correct_answer": "Soichiro",
+   "acceptable_answers": [
+    "Soichiro Honda",
+    "Souichiro"
+   ],
+   "explanation": "Soichiro Honda founded the company in Japan in 1946; its first products were motorised bicycles.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 992,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Honda.svg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000342_752f30c3.jpg"
+  },
+  "source": {
+   "title": "Honda",
+   "url": "https://en.wikipedia.org/wiki/Honda"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أي شركة سيارات ودراجات نارية تستخدم هذا الحرف الأحمر شعارًا لها؟",
+   "options": [
+    "هوندا",
+    "هيونداي",
+    "هامر",
+    "هينو"
+   ],
+   "correct_answer": "هوندا",
+   "acceptable_answers": [],
+   "explanation": "حرف H المنتصب الذي يتّسع من أعلى داخل مربع مستدير الزوايا هو شعار شركة هوندا اليابانية.",
+   "hint": "شركة يابانية تصنع سيارتي سيفيك وأكورد.",
+   "bonus": {
+    "question": "سُمّيت الشركة باسم مؤسسها. ما اسمه الأول؟",
+    "options": [],
+    "correct_answer": "سويتشيرو",
+    "acceptable_answers": [
+     "سويشيرو",
+     "سويتشيرو هوندا",
+     "Soichiro"
+    ],
+    "explanation": "أسس سويتشيرو هوندا الشركة في اليابان عام 1946، وكانت أولى منتجاتها دراجات هوائية بمحركات."
+   }
+  }
+ },
+ {
+  "id": "P0000343",
+  "points": 200,
+  "subject": "Jaguar Leaper mascot",
+  "type": "multiple_choice",
+  "question": "Which car maker put this leaping cat on the bonnets of its cars?",
+  "options": [
+   "Jaguar",
+   "Peugeot",
+   "Lamborghini",
+   "Alfa Romeo"
+  ],
+  "correct_answer": "Jaguar",
+  "acceptable_answers": [],
+  "explanation": "The chrome leaping cat, known as 'the Leaper', is the bonnet mascot of the British car maker Jaguar.",
+  "hint": "The maker is named after the big cat it shows.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Jaguar began in 1922 as a company that made what?",
+   "options": [
+    "Motorcycle sidecars",
+    "Bicycles",
+    "Tractors",
+    "Aircraft engines"
+   ],
+   "correct_answer": "Motorcycle sidecars",
+   "acceptable_answers": [],
+   "explanation": "William Lyons and William Walmsley founded the Swallow Sidecar Company in Blackpool, England, in 1922; it later became Jaguar.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "SG2012",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jaguar_Mk_II_Mascot_%22Jaguar_Leaper%22_(1964)_-_8904900869.jpg",
+   "focus": [
+    0.6,
+    0.22
+   ],
+   "file": "P0000343_f878ad84.jpg"
+  },
+  "source": {
+   "title": "Jaguar Cars",
+   "url": "https://en.wikipedia.org/wiki/Jaguar_Cars"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أي شركة سيارات وضعت هذا القط القافز على مقدمة سياراتها؟",
+   "options": [
+    "جاغوار",
+    "بيجو",
+    "لامبورغيني",
+    "ألفا روميو"
+   ],
+   "correct_answer": "جاغوار",
+   "acceptable_answers": [
+    "جاكوار"
+   ],
+   "explanation": "القط الكرومي القافز المعروف باسم «القافز» هو تميمة مقدمة سيارات جاغوار البريطانية.",
+   "hint": "تحمل الشركة اسم القط الكبير الذي يظهر في التميمة.",
+   "bonus": {
+    "question": "بدأت جاغوار عام 1922 شركةً تصنع ماذا؟",
+    "options": [
+     "عربات جانبية للدراجات النارية",
+     "دراجات هوائية",
+     "جرارات زراعية",
+     "محركات طائرات"
+    ],
+    "correct_answer": "عربات جانبية للدراجات النارية",
+    "acceptable_answers": [],
+    "explanation": "أسس ويليام ليونز وويليام والمزلي شركة «سوالو سايدكار» في بلاكبول بإنجلترا عام 1922، ثم أصبحت جاغوار."
+   }
+  }
+ },
+ {
+  "id": "P0000344",
+  "points": 200,
+  "subject": "KFC Colonel Sanders",
+  "type": "text",
+  "question": "The founder of this chicken chain appears on its signs. By which title was Harland Sanders known?",
+  "options": [],
+  "correct_answer": "Colonel",
+  "acceptable_answers": [
+   "Colonel Sanders",
+   "The Colonel"
+  ],
+  "explanation": "Harland Sanders, founder of Kentucky Fried Chicken (KFC), was known as 'Colonel Sanders', and his face is the chain's logo.",
+  "hint": "It is a military-style honorary title.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many herbs and spices are said to be in KFC's secret 'Original Recipe'?",
+   "options": [
+    "11",
+    "7",
+    "15",
+    "21"
+   ],
+   "correct_answer": "11",
+   "acceptable_answers": [],
+   "explanation": "Sanders finalised his 'Original Recipe' of 11 herbs and spices in 1940; the exact recipe is a trade secret.",
+   "points": 100
+  },
+  "photo": {
+   "width": 747,
+   "height": 1024,
+   "author": "Brent Moore from Smyrna, TN, USA",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:KFC_signs_-_Old_and_New.jpg",
+   "focus": [
+    0.33,
+    0.4
+   ],
+   "file": "P0000344_3cb317d0.jpg"
+  },
+  "source": {
+   "title": "KFC",
+   "url": "https://en.wikipedia.org/wiki/KFC"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "يظهر مؤسس سلسلة الدجاج هذه على لافتاتها. بأي لقب عُرف هارلاند ساندرز؟",
+   "options": [],
+   "correct_answer": "الكولونيل",
+   "acceptable_answers": [
+    "العقيد",
+    "كولونيل ساندرز",
+    "الكولونيل ساندرز"
+   ],
+   "explanation": "عُرف هارلاند ساندرز مؤسس دجاج كنتاكي (KFC) باسم «الكولونيل ساندرز»، ووجهه هو شعار السلسلة.",
+   "hint": "لقب فخري ذو طابع عسكري.",
+   "bonus": {
+    "question": "كم عدد الأعشاب والتوابل في «الوصفة الأصلية» السرية لدجاج كنتاكي؟",
+    "options": [
+     "11",
+     "7",
+     "15",
+     "21"
+    ],
+    "correct_answer": "11",
+    "acceptable_answers": [],
+    "explanation": "أنهى ساندرز وصفته الأصلية المكوّنة من 11 نوعًا من الأعشاب والتوابل عام 1940، ولا تزال تفاصيلها سرًّا تجاريًا."
+   }
+  }
+ },
+ {
+  "id": "P0000345",
+  "points": 200,
+  "subject": "Middle East Airlines cedar",
+  "type": "multiple_choice",
+  "question": "Which Arab airline has this tree on its tail?",
+  "options": [
+   "Middle East Airlines",
+   "Royal Jordanian",
+   "Syrian Air",
+   "EgyptAir"
+  ],
+  "correct_answer": "Middle East Airlines",
+  "acceptable_answers": [
+   "MEA"
+  ],
+  "explanation": "The green cedar between red stripes, as on Lebanon's flag, marks Middle East Airlines (MEA), the national airline of Lebanon.",
+  "hint": "The same tree is in the middle of a national flag.",
+  "bonus": {
+   "type": "text",
+   "question": "Middle East Airlines' main hub is the airport of which capital city?",
+   "options": [],
+   "correct_answer": "Beirut",
+   "acceptable_answers": [],
+   "explanation": "MEA, founded in 1945, is based at Beirut-Rafic Hariri International Airport.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Aeroprints.com",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:OD-MED_Airbus_A330_MEA_Tail_(12255163995).jpg",
+   "focus": [
+    0.36,
+    0.33
+   ],
+   "file": "P0000345_538143ab.jpg"
+  },
+  "source": {
+   "title": "Middle East Airlines",
+   "url": "https://en.wikipedia.org/wiki/Middle_East_Airlines"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أي شركة طيران عربية تضع هذه الشجرة على ذيل طائراتها؟",
+   "options": [
+    "طيران الشرق الأوسط",
+    "الملكية الأردنية",
+    "السورية للطيران",
+    "مصر للطيران"
+   ],
+   "correct_answer": "طيران الشرق الأوسط",
+   "acceptable_answers": [
+    "الميدل إيست",
+    "MEA"
+   ],
+   "explanation": "شجرة الأرز الخضراء بين خطين أحمرين، كما في علم لبنان، هي علامة طيران الشرق الأوسط، الناقل الوطني اللبناني.",
+   "hint": "الشجرة نفسها تتوسط علم دولة.",
+   "bonus": {
+    "question": "مركز طيران الشرق الأوسط الرئيسي هو مطار أي عاصمة؟",
+    "options": [],
+    "correct_answer": "بيروت",
+    "acceptable_answers": [],
+    "explanation": "تتخذ طيران الشرق الأوسط، التي تأسست عام 1945، من مطار رفيق الحريري الدولي في بيروت مقرًا لها."
+   }
+  }
+ },
+ {
+  "id": "P0000346",
+  "points": 200,
+  "subject": "Michelin Man",
+  "type": "multiple_choice",
+  "question": "In which country was the tyre company of this famous mascot founded in 1889?",
+  "options": [
+   "France",
+   "Germany",
+   "Italy",
+   "United States"
+  ],
+  "correct_answer": "France",
+  "acceptable_answers": [],
+  "explanation": "The brothers André and Édouard Michelin founded Michelin in 1889; it is based in Clermont-Ferrand, France.",
+  "hint": "Its headquarters are in Clermont-Ferrand.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the official name of the Michelin Man?",
+   "options": [
+    "Bibendum",
+    "Michelino",
+    "Pneumo",
+    "Gommo"
+   ],
+   "correct_answer": "Bibendum",
+   "acceptable_answers": [],
+   "explanation": "The mascot, a figure made of stacked white tyres, is called Bibendum; he was introduced in 1894 and drawn by O'Galop.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "GPS 56 from New Zealand",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Michelin_Man_(9740646936).jpg",
+   "focus": [
+    0.48,
+    0.45
+   ],
+   "file": "P0000346_d049b579.jpg"
+  },
+  "source": {
+   "title": "Michelin",
+   "url": "https://en.wikipedia.org/wiki/Michelin"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "في أي دولة تأسست شركة الإطارات صاحبة هذه التميمة الشهيرة عام 1889؟",
+   "options": [
+    "فرنسا",
+    "ألمانيا",
+    "إيطاليا",
+    "الولايات المتحدة"
+   ],
+   "correct_answer": "فرنسا",
+   "acceptable_answers": [],
+   "explanation": "أسس الأخوان أندريه وإدوار ميشلان شركة ميشلان عام 1889، ومقرها في كليرمون فيران بفرنسا.",
+   "hint": "يقع مقرها في مدينة كليرمون فيران.",
+   "bonus": {
+    "question": "ما الاسم الرسمي لرجل ميشلان؟",
+    "options": [
+     "بيبندوم",
+     "ميشلينو",
+     "بنيومو",
+     "غومو"
+    ],
+    "correct_answer": "بيبندوم",
+    "acceptable_answers": [],
+    "explanation": "اسم التميمة المكوّنة من إطارات بيضاء متراصة هو «بيبندوم»، وقد ظهرت عام 1894 بريشة الرسام أوغالوب."
+   }
+  }
+ },
+ {
+  "id": "P0000347",
+  "points": 200,
+  "subject": "Mitsubishi logo",
+  "type": "multiple_choice",
+  "question": "Which company's logo is made of these red diamond shapes?",
+  "options": [
+   "Mitsubishi",
+   "Renault",
+   "Subaru",
+   "Mazda"
+  ],
+  "correct_answer": "Mitsubishi",
+  "acceptable_answers": [],
+  "explanation": "Three red diamonds meeting at one point form the logo of the Japanese Mitsubishi group, known in the Gulf for its cars.",
+  "hint": "It is a Japanese group whose cars include the Pajero and the Lancer.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Mitsubishi group was founded in 1870.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Iwasaki Yataro founded Mitsubishi in Japan in 1870.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 884,
+   "author": "Mitsubishi",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_logo.svg",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "file": "P0000347_6cb69ed1.jpg"
+  },
+  "source": {
+   "title": "Mitsubishi",
+   "url": "https://en.wikipedia.org/wiki/Mitsubishi"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أي شركة شعارها مكوّن من هذه الأشكال الماسية الحمراء؟",
+   "options": [
+    "ميتسوبيشي",
+    "رينو",
+    "سوبارو",
+    "مازدا"
+   ],
+   "correct_answer": "ميتسوبيشي",
+   "acceptable_answers": [
+    "متسوبيشي"
+   ],
+   "explanation": "ثلاث ماسات حمراء تلتقي في نقطة واحدة هي شعار مجموعة ميتسوبيشي اليابانية المعروفة في الخليج بسياراتها.",
+   "hint": "مجموعة يابانية من سياراتها باجيرو ولانسر.",
+   "bonus": {
+    "question": "تأسست مجموعة ميتسوبيشي عام 1870.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أسس إيواساكي ياتارو ميتسوبيشي في اليابان عام 1870."
+   }
+  }
+ },
+ {
+  "id": "P0000348",
+  "points": 200,
+  "subject": "Qantas Flying Kangaroo",
+  "type": "multiple_choice",
+  "question": "Which airline has this animal on its tail?",
+  "options": [
+   "Qantas",
+   "Virgin Australia",
+   "Air New Zealand",
+   "South African Airways"
+  ],
+  "correct_answer": "Qantas",
+  "acceptable_answers": [],
+  "explanation": "The white kangaroo on a red tail is the 'Flying Kangaroo' of Qantas, the national airline of Australia.",
+  "hint": "The animal is a famous symbol of Australia.",
+  "bonus": {
+   "type": "text",
+   "question": "QANTAS is an acronym of the airline's original name. Which Australian state does the Q stand for?",
+   "options": [],
+   "correct_answer": "Queensland",
+   "acceptable_answers": [],
+   "explanation": "QANTAS stands for Queensland And Northern Territory Aerial Services; it was founded in Winton, Queensland, in 1920.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 628,
+   "author": "Sheba_Also 43,000 photos",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:QANTAS_new_tail-01%2B_(1274312515).jpg",
+   "focus": [
+    0.19,
+    0.36
+   ],
+   "file": "P0000348_c1ed35c5.jpg"
+  },
+  "source": {
+   "title": "Qantas",
+   "url": "https://en.wikipedia.org/wiki/Qantas"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أي شركة طيران تضع هذا الحيوان على ذيل طائراتها؟",
+   "options": [
+    "كانتاس",
+    "فيرجن أستراليا",
+    "طيران نيوزيلندا",
+    "الخطوط الجوية الجنوب أفريقية"
+   ],
+   "correct_answer": "كانتاس",
+   "acceptable_answers": [],
+   "explanation": "الكنغر الأبيض على الذيل الأحمر هو «الكنغر الطائر» شعار كانتاس، شركة الطيران الوطنية الأسترالية.",
+   "hint": "الحيوان رمز شهير لأستراليا.",
+   "bonus": {
+    "question": "اسم QANTAS اختصار لاسم الشركة الأصلي. أي ولاية أسترالية يرمز إليها حرف Q؟",
+    "options": [],
+    "correct_answer": "كوينزلاند",
+    "acceptable_answers": [
+     "Queensland",
+     "كوينزلند"
+    ],
+    "explanation": "يعني اسم QANTAS «خدمات كوينزلاند والإقليم الشمالي الجوية»، وقد تأسست الشركة في وينتون بولاية كوينزلاند عام 1920."
+   }
+  }
+ },
+ {
+  "id": "P0000349",
+  "points": 200,
+  "subject": "Royal Jordanian crown",
+  "type": "multiple_choice",
+  "question": "Which Arab airline has a crown on the tails of its aircraft?",
+  "options": [
+   "Royal Jordanian",
+   "Royal Air Maroc",
+   "Gulf Air",
+   "Saudia"
+  ],
+  "correct_answer": "Royal Jordanian",
+  "acceptable_answers": [],
+  "explanation": "A golden crown on the tail is the emblem of Royal Jordanian, the national airline of Jordan.",
+  "hint": "Look at the small flag painted near the tail.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "When it was founded in 1963, the airline was named 'Alia' after whom?",
+   "options": [
+    "King Hussein's eldest daughter",
+    "King Hussein's mother",
+    "A desert city",
+    "The first pilot"
+   ],
+   "correct_answer": "King Hussein's eldest daughter",
+   "acceptable_answers": [],
+   "explanation": "Royal Jordanian was founded by royal decree in 1963 as Alia, named after Princess Alia, King Hussein's eldest child.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Ken Fielding",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:F-GTAF_A321-211_Royal_Jordanian_Al_FRA_31JUL05_(5893954187).jpg",
+   "focus": [
+    0.82,
+    0.38
+   ],
+   "file": "P0000349_b0d792ae.jpg"
+  },
+  "source": {
+   "title": "Royal Jordanian",
+   "url": "https://en.wikipedia.org/wiki/Royal_Jordanian"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أي شركة طيران عربية تضع تاجًا على ذيول طائراتها؟",
+   "options": [
+    "الملكية الأردنية",
+    "الخطوط الملكية المغربية",
+    "طيران الخليج",
+    "السعودية"
+   ],
+   "correct_answer": "الملكية الأردنية",
+   "acceptable_answers": [],
+   "explanation": "التاج على الذيل هو شعار الملكية الأردنية، الناقل الوطني للأردن.",
+   "hint": "انظر إلى العلم الصغير المرسوم قرب الذيل.",
+   "bonus": {
+    "question": "عند تأسيسها عام 1963 سُمّيت الشركة «عالية» نسبةً إلى من؟",
+    "options": [
+     "كبرى بنات الملك حسين",
+     "والدة الملك حسين",
+     "مدينة صحراوية",
+     "أول طيار فيها"
+    ],
+    "correct_answer": "كبرى بنات الملك حسين",
+    "acceptable_answers": [],
+    "explanation": "تأسست الملكية الأردنية بمرسوم ملكي عام 1963 باسم «عالية» نسبةً إلى الأميرة عالية، كبرى أبناء الملك حسين."
+   }
+  }
+ },
+ {
+  "id": "P0000350",
+  "points": 300,
+  "subject": "Saudi Aramco (Ithra building)",
+  "type": "multiple_choice",
+  "question": "This cultural centre, Ithra, in Dhahran was built by which Saudi company?",
+  "options": [
+   "Saudi Aramco",
+   "SABIC",
+   "Saudia",
+   "Almarai"
+  ],
+  "correct_answer": "Saudi Aramco",
+  "acceptable_answers": [
+   "Aramco"
+  ],
+  "explanation": "The King Abdulaziz Center for World Culture (Ithra) was built by Saudi Aramco, the oil company headquartered in Dhahran.",
+  "hint": "The company's name began as short for 'Arabian American Oil Company'.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year did King Salman open this centre?",
+   "options": [
+    "2016",
+    "2006",
+    "2010",
+    "2020"
+   ],
+   "correct_answer": "2016",
+   "acceptable_answers": [],
+   "explanation": "King Salman bin Abdulaziz inaugurated the centre on 1 December 2016; it was designed by the Norwegian firm Snøhetta.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Ashashyou",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:ARAMCO_2.jpg",
+   "focus": [
+    0.44,
+    0.47
+   ],
+   "file": "P0000350_97ba282f.jpg"
+  },
+  "source": {
+   "title": "King Abdulaziz Center for World Culture",
+   "url": "https://en.wikipedia.org/wiki/King_Abdulaziz_Center_for_World_Culture"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أي شركة سعودية بنت مركز «إثراء» الثقافي هذا في الظهران؟",
+   "options": [
+    "أرامكو السعودية",
+    "سابك",
+    "الخطوط السعودية",
+    "المراعي"
+   ],
+   "correct_answer": "أرامكو السعودية",
+   "acceptable_answers": [
+    "أرامكو"
+   ],
+   "explanation": "بنت أرامكو السعودية، شركة النفط التي يقع مقرها في الظهران، مركز الملك عبدالعزيز الثقافي العالمي (إثراء).",
+   "hint": "بدأ اسم الشركة اختصارًا لـ«شركة الزيت العربية الأمريكية».",
+   "bonus": {
+    "question": "في أي عام افتتح الملك سلمان هذا المركز؟",
+    "options": [
+     "2016",
+     "2006",
+     "2010",
+     "2020"
+    ],
+    "correct_answer": "2016",
+    "acceptable_answers": [],
+    "explanation": "افتتح الملك سلمان بن عبدالعزيز المركز في 1 ديسمبر 2016، وصمّمته شركة سنوهيتا النرويجية."
+   }
+  }
+ },
+ {
+  "id": "P0000351",
+  "points": 300,
+  "subject": "Audi four rings",
+  "type": "true_false",
+  "question": "The four rings of this car maker's logo stand for four car companies that joined together.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "In 1932 Audi, DKW, Horch and Wanderer merged into Auto Union; each ring stands for one of them, and the rings are now Audi's logo.",
+  "hint": "It is a German maker whose cars carry these linked rings side by side.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The name Audi is the Latin translation of its founder's surname, Horch. What does it mean?",
+   "options": [
+    "Listen",
+    "Speed",
+    "Power",
+    "Light"
+   ],
+   "correct_answer": "Listen",
+   "acceptable_answers": [],
+   "explanation": "August Horch's surname means 'listen' in German, and 'audi' means 'listen!' in Latin.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 362,
+   "author": "Strichpunkt / KMS Team",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Audi-Logo_2016.svg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "file": "P0000351_e840cef8.jpg"
+  },
+  "source": {
+   "title": "Audi",
+   "url": "https://en.wikipedia.org/wiki/Audi"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "ترمز الحلقات الأربع في شعار شركة السيارات هذه إلى أربع شركات سيارات اتحدت معًا.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "في عام 1932 اندمجت أودي وديكيه دبليو وهورش وفاندرر في شركة «أوتو يونيون»، وترمز كل حلقة إلى واحدة منها، وأصبحت الحلقات شعار أودي.",
+   "hint": "شركة ألمانية تحمل سياراتها هذه الحلقات المتشابكة جنبًا إلى جنب.",
+   "bonus": {
+    "question": "اسم أودي هو الترجمة اللاتينية لاسم عائلة مؤسسها «هورش». ما معناه؟",
+    "options": [
+     "استمع",
+     "سرعة",
+     "قوة",
+     "ضوء"
+    ],
+    "correct_answer": "استمع",
+    "acceptable_answers": [],
+    "explanation": "يعني اسم أوغست هورش «استمع» بالألمانية، وكلمة «أودي» تعني «استمع» باللاتينية."
+   }
+  }
+ },
+ {
+  "id": "P0000352",
+  "points": 300,
+  "subject": "Coca-Cola contour bottle",
+  "type": "multiple_choice",
+  "question": "In which decade was this soft drink's famous ribbed 'contour' glass bottle introduced?",
+  "options": [
+   "1910s",
+   "1890s",
+   "1930s",
+   "1950s"
+  ],
+  "correct_answer": "1910s",
+  "acceptable_answers": [],
+  "explanation": "The Coca-Cola contour bottle was designed in 1915 and reached the market in 1916.",
+  "hint": "It was designed during the First World War.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The bottle's designer took the curved, ribbed shape from a picture of what?",
+   "options": [
+    "A cocoa pod",
+    "A cola nut",
+    "A woman's dress",
+    "A wave"
+   ],
+   "correct_answer": "A cocoa pod",
+   "acceptable_answers": [],
+   "explanation": "Earl R. Dean of the Root Glass Company based the shape on an encyclopedia picture of a gourd-shaped cocoa pod.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Oleg Yunakov",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Coca-Cola_glass_bottle.jpg",
+   "focus": [
+    0.5,
+    0.8
+   ],
+   "file": "P0000352_4707edd0.jpg"
+  },
+  "source": {
+   "title": "Contour bottle",
+   "url": "https://en.wikipedia.org/wiki/Contour_bottle"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "في أي عقد ظهرت زجاجة هذا المشروب الغازي الشهيرة المضلّعة ذات الانحناءات؟",
+   "options": [
+    "1910-1919",
+    "1890-1899",
+    "1930-1939",
+    "1950-1959"
+   ],
+   "correct_answer": "1910-1919",
+   "acceptable_answers": [],
+   "explanation": "صُمّمت زجاجة كوكاكولا المنحنية عام 1915 وطُرحت في الأسواق عام 1916.",
+   "hint": "صُمّمت في أثناء الحرب العالمية الأولى.",
+   "bonus": {
+    "question": "أخذ مصمم الزجاجة شكلها المنحني المضلّع من صورة لأي شيء؟",
+    "options": [
+     "ثمرة الكاكاو",
+     "جوزة الكولا",
+     "فستان امرأة",
+     "موجة"
+    ],
+    "correct_answer": "ثمرة الكاكاو",
+    "acceptable_answers": [],
+    "explanation": "استوحى إيرل دين من شركة روت للزجاج الشكل من صورة في موسوعة لثمرة كاكاو تشبه القرعة."
+   }
+  }
+ },
+ {
+  "id": "P0000353",
+  "points": 300,
+  "subject": "Converse Chuck Taylor All Star",
+  "type": "multiple_choice",
+  "question": "These classic canvas sneakers carry the name of Chuck Taylor. Which sport did he play?",
+  "options": [
+   "Basketball",
+   "Tennis",
+   "Baseball",
+   "Football"
+  ],
+  "correct_answer": "Basketball",
+  "acceptable_answers": [],
+  "explanation": "The Converse All Star became the 'Chuck Taylor All Star' after the basketball player and Converse salesman Chuck Taylor; his signature was added to the ankle patch.",
+  "hint": "The shoe was first made for a court sport played with a hoop.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which sportswear company bought Converse in 2003?",
+   "options": [
+    "Nike",
+    "Adidas",
+    "Puma",
+    "Reebok"
+   ],
+   "correct_answer": "Nike",
+   "acceptable_answers": [],
+   "explanation": "In July 2003 Nike paid US$309 million to acquire Converse, founded in 1908.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Rachmaninoff",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Converse_All_Star_low_top_red.jpg",
+   "focus": [
+    0.3,
+    0.62
+   ],
+   "file": "P0000353_4cbccfda.jpg"
+  },
+  "source": {
+   "title": "Converse (shoe company)",
+   "url": "https://en.wikipedia.org/wiki/Converse_(shoe_company)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "تحمل هذه الأحذية القماشية الكلاسيكية اسم تشاك تايلور. أي رياضة كان يلعب؟",
+   "options": [
+    "كرة السلة",
+    "التنس",
+    "البيسبول",
+    "كرة القدم"
+   ],
+   "correct_answer": "كرة السلة",
+   "acceptable_answers": [],
+   "explanation": "صار حذاء كونفرس «أول ستار» يُعرف باسم «تشاك تايلور أول ستار» نسبةً إلى لاعب كرة السلة ومندوب مبيعات كونفرس تشاك تايلور، بعد إضافة توقيعه إلى رقعة الكاحل.",
+   "hint": "صُنع الحذاء أولًا لرياضة تُلعب في ملعب فيه سلة معلّقة.",
+   "bonus": {
+    "question": "أي شركة ملابس رياضية اشترت كونفرس عام 2003؟",
+    "options": [
+     "نايكي",
+     "أديداس",
+     "بوما",
+     "ريبوك"
+    ],
+    "correct_answer": "نايكي",
+    "acceptable_answers": [],
+    "explanation": "في يوليو 2003 دفعت نايكي 309 ملايين دولار للاستحواذ على كونفرس التي تأسست عام 1908."
+   }
+  }
+ },
+ {
+  "id": "P0000354",
+  "points": 300,
+  "subject": "Lacoste crocodile",
+  "type": "multiple_choice",
+  "question": "This crocodile statue stands outside a shop of which French fashion brand?",
+  "options": [
+   "Lacoste",
+   "Chanel",
+   "Hermès",
+   "Louis Vuitton"
+  ],
+  "correct_answer": "Lacoste",
+  "acceptable_answers": [],
+  "explanation": "The crocodile is the emblem of Lacoste, the French brand founded in 1933 and famous for its polo shirts with a small green crocodile.",
+  "hint": "Its polo shirts carry a small green reptile on the chest.",
+  "bonus": {
+   "type": "text",
+   "question": "The brand's founder René Lacoste was nicknamed 'the Crocodile'. In which sport was he a champion?",
+   "options": [],
+   "correct_answer": "Tennis",
+   "acceptable_answers": [],
+   "explanation": "René Lacoste was a French tennis champion; a journalist nicknamed him 'the Crocodile' in 1923, and the animal became his emblem.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Philafrenzy",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lacoste_shop,_Duke_Street_3.jpg",
+   "focus": [
+    0.7,
+    0.75
+   ],
+   "file": "P0000354_f1ec786c.jpg"
+  },
+  "source": {
+   "title": "Lacoste",
+   "url": "https://en.wikipedia.org/wiki/Lacoste"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "يقف تمثال التمساح هذا أمام متجر لأي علامة أزياء فرنسية؟",
+   "options": [
+    "لاكوست",
+    "شانيل",
+    "هيرميس",
+    "لويس فويتون"
+   ],
+   "correct_answer": "لاكوست",
+   "acceptable_answers": [],
+   "explanation": "التمساح هو شعار لاكوست، العلامة الفرنسية التي تأسست عام 1933 واشتهرت بقمصان البولو التي يزيّنها تمساح أخضر صغير.",
+   "hint": "تحمل قمصان البولو الخاصة بها زاحفًا أخضر صغيرًا على الصدر.",
+   "bonus": {
+    "question": "لُقّب مؤسس العلامة رينيه لاكوست بـ«التمساح». في أي رياضة كان بطلًا؟",
+    "options": [],
+    "correct_answer": "التنس",
+    "acceptable_answers": [
+     "كرة المضرب",
+     "تنس"
+    ],
+    "explanation": "كان رينيه لاكوست بطل تنس فرنسيًا، ولقّبه صحفي بـ«التمساح» عام 1923، فصار الحيوان شعارًا له."
+   }
+  }
+ },
+ {
+  "id": "P0000355",
+  "points": 300,
+  "subject": "Lamborghini bull",
+  "type": "multiple_choice",
+  "question": "Before he built sports cars with this bull badge, the founder's company was known for making what?",
+  "options": [
+   "Tractors",
+   "Motorcycles",
+   "Aircraft engines",
+   "Bicycles"
+  ],
+  "correct_answer": "Tractors",
+  "acceptable_answers": [],
+  "explanation": "Ferruccio Lamborghini was already an established maker of tractors, boilers and air conditioners when he founded his car company in 1963.",
+  "hint": "The machines were used on farms.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The founder chose a raging bull after visiting a famous bull breeder's ranch in which country?",
+   "options": [
+    "Spain",
+    "Mexico",
+    "Portugal",
+    "Italy"
+   ],
+   "correct_answer": "Spain",
+   "acceptable_answers": [],
+   "explanation": "In 1962 Ferruccio Lamborghini visited the ranch of bull breeder Don Eduardo Miura in Seville, Spain.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 877,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2015_Lamborghini_Aventador_LP700-4_Pirelli_Edition_6.5_Badge.jpg",
+   "focus": [
+    0.47,
+    0.52
+   ],
+   "file": "P0000355_cc0f751a.jpg"
+  },
+  "source": {
+   "title": "Lamborghini",
+   "url": "https://en.wikipedia.org/wiki/Lamborghini"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "قبل أن يصنع مؤسس هذه الشركة السيارات الرياضية التي تحمل شعار الثور، بماذا اشتهرت شركته؟",
+   "options": [
+    "الجرارات الزراعية",
+    "الدراجات النارية",
+    "محركات الطائرات",
+    "الدراجات الهوائية"
+   ],
+   "correct_answer": "الجرارات الزراعية",
+   "acceptable_answers": [],
+   "explanation": "كان فيروتشيو لامبورغيني صانعًا معروفًا للجرارات والغلايات ومكيّفات الهواء قبل أن يؤسس شركة السيارات عام 1963.",
+   "hint": "كانت تُستخدم هذه الآلات في المزارع.",
+   "bonus": {
+    "question": "اختار المؤسس الثور الهائج بعد زيارة مزرعة مربٍّ شهير للثيران في أي دولة؟",
+    "options": [
+     "إسبانيا",
+     "المكسيك",
+     "البرتغال",
+     "إيطاليا"
+    ],
+    "correct_answer": "إسبانيا",
+    "acceptable_answers": [],
+    "explanation": "في عام 1962 زار فيروتشيو لامبورغيني مزرعة مربي الثيران دون إدواردو ميورا في إشبيلية بإسبانيا."
+   }
+  }
+ },
+ {
+  "id": "P0000356",
+  "points": 300,
+  "subject": "Lufthansa crane",
+  "type": "true_false",
+  "question": "The bird in this German airline's logo is a crane.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "True: Lufthansa's logo is a stylised crane in flight inside a circle.",
+  "hint": "It is a long-necked bird with long legs.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year was the crane logo first created by Otto Firle?",
+   "options": [
+    "1918",
+    "1955",
+    "1970",
+    "1990"
+   ],
+   "correct_answer": "1918",
+   "acceptable_answers": [],
+   "explanation": "Otto Firle first drew the encircled flying crane in 1918; it was redesigned in 1963.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Aeroprints.com",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:D-ABVH_Boeing_747_Lufthansa_Tail_(8634801352).jpg",
+   "focus": [
+    0.47,
+    0.4
+   ],
+   "file": "P0000356_2ab8fc68.jpg"
+  },
+  "source": {
+   "title": "Lufthansa",
+   "url": "https://en.wikipedia.org/wiki/Lufthansa"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "الطائر في شعار شركة الطيران الألمانية هذه هو طائر الكركي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صحيح: شعار لوفتهانزا طائر كركي محلّق مرسوم داخل دائرة.",
+   "hint": "طائر طويل العنق والساقين.",
+   "bonus": {
+    "question": "في أي عام رسم أوتو فيرله شعار طائر الكركي أول مرة؟",
+    "options": [
+     "1918",
+     "1955",
+     "1970",
+     "1990"
+    ],
+    "correct_answer": "1918",
+    "acceptable_answers": [],
+    "explanation": "رسم أوتو فيرله طائر الكركي المحلّق داخل دائرة أول مرة عام 1918، ثم أُعيد تصميمه عام 1963."
+   }
+  }
+ },
+ {
+  "id": "P0000357",
+  "points": 300,
+  "subject": "McDonald's golden arch",
+  "type": "multiple_choice",
+  "question": "Two brothers opened the first restaurant of the chain with this golden arch in 1940. In which US state?",
+  "options": [
+   "California",
+   "Texas",
+   "Illinois",
+   "New York"
+  ],
+  "correct_answer": "California",
+  "acceptable_answers": [],
+  "explanation": "Richard and Maurice McDonald opened their first restaurant in San Bernardino, California, on 15 May 1940.",
+  "hint": "The city was San Bernardino, on the US west coast.",
+  "bonus": {
+   "type": "text",
+   "question": "Which businessman joined in 1955 as franchise agent and turned McDonald's into a worldwide chain?",
+   "options": [],
+   "correct_answer": "Ray Kroc",
+   "acceptable_answers": [
+    "Kroc"
+   ],
+   "explanation": "Ray Kroc became the McDonald brothers' franchise agent in 1955 and bought their stake in 1961.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Tony Webster from Laramie, Wyoming, United States",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:McDonald%27s_Restaurant_-_Single_Golden_Arch_Sign_(52689334105).jpg",
+   "focus": [
+    0.48,
+    0.2
+   ],
+   "file": "P0000357_ca8c4388.jpg"
+  },
+  "source": {
+   "title": "McDonald's",
+   "url": "https://en.wikipedia.org/wiki/McDonald%27s"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "افتتح شقيقان أول مطعم لسلسلة هذا القوس الذهبي عام 1940. في أي ولاية أمريكية؟",
+   "options": [
+    "كاليفورنيا",
+    "تكساس",
+    "إلينوي",
+    "نيويورك"
+   ],
+   "correct_answer": "كاليفورنيا",
+   "acceptable_answers": [],
+   "explanation": "افتتح ريتشارد وموريس ماكدونالد أول مطعم لهما في سان برناردينو بولاية كاليفورنيا في 15 مايو 1940.",
+   "hint": "المدينة هي سان برناردينو على الساحل الغربي للولايات المتحدة.",
+   "bonus": {
+    "question": "أي رجل أعمال انضم عام 1955 وكيلًا للامتياز وحوّل ماكدونالدز إلى سلسلة عالمية؟",
+    "options": [],
+    "correct_answer": "راي كروك",
+    "acceptable_answers": [
+     "كروك",
+     "Ray Kroc"
+    ],
+    "explanation": "أصبح راي كروك وكيل الامتياز للأخوين ماكدونالد عام 1955، واشترى حصتهما عام 1961."
+   }
+  }
+ },
+ {
+  "id": "P0000358",
+  "points": 300,
+  "subject": "Mercedes-Benz star",
+  "type": "true_false",
+  "question": "The three points of this car maker's star stand for the company's three founders.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "False: the three points of the Mercedes-Benz star stand for engines on land, on water and in the air, not for founders.",
+  "hint": "Daimler engines were meant to move people in different places.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Whose first name became the brand name Mercedes?",
+   "options": [
+    "The daughter of a car dealer",
+    "The wife of Karl Benz",
+    "A Spanish queen",
+    "A racing driver"
+   ],
+   "correct_answer": "The daughter of a car dealer",
+   "acceptable_answers": [],
+   "explanation": "Emil Jellinek, who sold Daimler cars, named the 1901 Mercedes 35 hp after his daughter Mercedes Jellinek.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 741,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_logo_2.svg",
+   "focus": [
+    0.5,
+    0.33
+   ],
+   "file": "P0000358_9735a9bb.jpg"
+  },
+  "source": {
+   "title": "Daimler-Motoren-Gesellschaft",
+   "url": "https://en.wikipedia.org/wiki/Daimler-Motoren-Gesellschaft"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "ترمز رؤوس النجمة الثلاثة في شعار شركة السيارات هذه إلى مؤسسي الشركة الثلاثة.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "خطأ: ترمز رؤوس نجمة مرسيدس-بنز الثلاثة إلى المحركات في البر والبحر والجو، لا إلى مؤسسين.",
+   "hint": "صُمّمت محركات دايملر لتنقل الناس في أماكن مختلفة.",
+   "bonus": {
+    "question": "اسم من الأول أصبح اسم العلامة مرسيدس؟",
+    "options": [
+     "ابنة تاجر سيارات",
+     "زوجة كارل بنز",
+     "ملكة إسبانية",
+     "سائق سباقات"
+    ],
+    "correct_answer": "ابنة تاجر سيارات",
+    "acceptable_answers": [],
+    "explanation": "أطلق إميل يلينك، وكان يبيع سيارات دايملر، اسم ابنته مرسيدس يلينك على سيارة «مرسيدس 35 حصانًا» عام 1901."
+   }
+  }
+ },
+ {
+  "id": "P0000359",
+  "points": 300,
+  "subject": "Volkswagen Wolfsburg crest",
+  "type": "text",
+  "question": "Old Volkswagen Beetles carried this crest of the German city where the company is based. Which city?",
+  "options": [],
+  "correct_answer": "Wolfsburg",
+  "acceptable_answers": [
+   "Wolfsburg, Germany"
+  ],
+  "explanation": "The crest shows a wolf on a castle above the river: the arms of Wolfsburg, Volkswagen's home city, fitted on Beetle bonnets in the 1950s.",
+  "hint": "Look at the animal standing on the castle.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the name Volkswagen mean in English?",
+   "options": [
+    "People's car",
+    "Fast wagon",
+    "German motor",
+    "Good drive"
+   ],
+   "correct_answer": "People's car",
+   "acceptable_answers": [],
+   "explanation": "Volkswagen comes from the German words for 'people' and 'wagon', meaning 'people's car'.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "User Hasse A on sv.wikipedia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_emblem.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "file": "P0000359_c026d1f2.jpg"
+  },
+  "source": {
+   "title": "Volkswagen",
+   "url": "https://en.wikipedia.org/wiki/Volkswagen"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "حملت سيارات فولكس فاغن بيتل القديمة شعار المدينة الألمانية التي يقع فيها مقر الشركة. ما هذه المدينة؟",
+   "options": [],
+   "correct_answer": "فولفسبورغ",
+   "acceptable_answers": [
+    "فولفسبورج",
+    "Wolfsburg"
+   ],
+   "explanation": "يُظهر الشعار ذئبًا فوق قلعة أعلى نهر، وهو شعار مدينة فولفسبورغ مقر فولكس فاغن، وقد وُضع على مقدمة سيارات بيتل في الخمسينيات.",
+   "hint": "انظر إلى الحيوان الواقف فوق القلعة.",
+   "bonus": {
+    "question": "ما معنى اسم فولكس فاغن؟",
+    "options": [
+     "سيارة الشعب",
+     "العربة السريعة",
+     "المحرك الألماني",
+     "القيادة الجيدة"
+    ],
+    "correct_answer": "سيارة الشعب",
+    "acceptable_answers": [],
+    "explanation": "اسم فولكس فاغن مأخوذ من الكلمتين الألمانيتين «الشعب» و«العربة»، أي «سيارة الشعب»."
+   }
+  }
+ },
+ {
+  "id": "P0000360",
+  "points": 400,
+  "subject": "Intel logo",
+  "type": "text",
+  "question": "This chip maker's name is a short form of two English words. What are they?",
+  "options": [],
+  "correct_answer": "Integrated Electronics",
+  "acceptable_answers": [
+   "Integrated electronics"
+  ],
+  "explanation": "Intel's founders first called their new company NM Electronics, then renamed it Intel, short for 'Integrated Electronics'.",
+  "hint": "The first word starts with 'Int' and describes a kind of circuit.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Intel was founded in 1988 by Gordon Moore and Robert Noyce.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Gordon Moore and Robert Noyce founded Intel in 1968, not 1988, in Mountain View, California.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 676,
+   "author": "The original uploader was VD64992 at English Wikipedia .",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Intel_logo_(2006-2020).svg",
+   "focus": [
+    0.3,
+    0.72
+   ],
+   "file": "P0000360_37d2aad7.jpg"
+  },
+  "source": {
+   "title": "Intel",
+   "url": "https://en.wikipedia.org/wiki/Intel"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "اسم شركة الرقائق هذه اختصار لكلمتين إنجليزيتين. ما هما؟",
+   "options": [],
+   "correct_answer": "Integrated Electronics",
+   "acceptable_answers": [
+    "الإلكترونيات المتكاملة",
+    "إلكترونيات متكاملة",
+    "انتغريتد إلكترونيكس"
+   ],
+   "explanation": "سمّى مؤسسو إنتل شركتهم أولًا «NM Electronics» ثم غيّروا اسمها إلى إنتل، اختصارًا لعبارة «Integrated Electronics» أي الإلكترونيات المتكاملة.",
+   "hint": "الكلمة الأولى تبدأ بـ«Int» وتصف نوعًا من الدوائر.",
+   "bonus": {
+    "question": "تأسست إنتل عام 1988 على يد غوردون مور وروبرت نويس.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أسس غوردون مور وروبرت نويس شركة إنتل عام 1968 لا عام 1988، في ماونتن فيو بكاليفورنيا."
+   }
+  }
+ },
+ {
+  "id": "P0000361",
+  "points": 400,
+  "subject": "Nissan logo",
+  "type": "text",
+  "question": "Until the early 1980s this Japanese car maker sold its cars abroad under another brand name. What was it?",
+  "options": [],
+  "correct_answer": "Datsun",
+  "acceptable_answers": [
+   "Datsun cars"
+  ],
+  "explanation": "From 1958 Nissan's exported cars were badged Datsun; Nissan replaced the name with its own between 1981 and 1986.",
+  "hint": "The name comes from an older car called DAT.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The old DAT car name was made of what?",
+   "options": [
+    "Three partners' initials",
+    "A Tokyo district",
+    "A Japanese word for 'fast'",
+    "A racing team"
+   ],
+   "correct_answer": "Three partners' initials",
+   "acceptable_answers": [],
+   "explanation": "The 1914 DAT car took its name from the initials of three partners: Den, Aoyama and Takeuchi.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 857,
+   "author": "Nissan Motor Corporation",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nissan_2020_logo.svg",
+   "focus": [
+    0.25,
+    0.4
+   ],
+   "file": "P0000361_cac81691.jpg"
+  },
+  "source": {
+   "title": "Datsun",
+   "url": "https://en.wikipedia.org/wiki/Datsun"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "حتى أوائل الثمانينيات كانت شركة السيارات اليابانية هذه تبيع سياراتها في الخارج باسم آخر. ما هو؟",
+   "options": [],
+   "correct_answer": "داتسون",
+   "acceptable_answers": [
+    "Datsun",
+    "داتسن"
+   ],
+   "explanation": "منذ عام 1958 حملت سيارات نيسان المصدّرة اسم داتسون، ثم استبدلت نيسان به اسمها بين عامي 1981 و1986.",
+   "hint": "الاسم مأخوذ من سيارة أقدم اسمها DAT.",
+   "bonus": {
+    "question": "مِمَّ تكوّن اسم سيارة DAT القديمة؟",
+    "options": [
+     "الأحرف الأولى لثلاثة شركاء",
+     "اسم حي في طوكيو",
+     "كلمة يابانية تعني «سريع»",
+     "اسم فريق سباقات"
+    ],
+    "correct_answer": "الأحرف الأولى لثلاثة شركاء",
+    "acceptable_answers": [],
+    "explanation": "أُخذ اسم سيارة DAT عام 1914 من الأحرف الأولى لأسماء ثلاثة شركاء: دين وأوياما وتاكيوتشي."
+   }
+  }
+ },
+ {
+  "id": "P0000362",
+  "points": 400,
+  "subject": "Opel Blitz logo",
+  "type": "text",
+  "question": "Before it built cars, this German company with the lightning-bolt logo was founded in 1862 to make what?",
+  "options": [],
+  "correct_answer": "Sewing machines",
+  "acceptable_answers": [
+   "Sewing machine"
+  ],
+  "explanation": "Adam Opel founded the company in Rüsselsheim in 1862 to make sewing machines; bicycles followed, and the first Opel car in 1899.",
+  "hint": "The product was used by tailors at home and in workshops.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The bolt comes from the Opel 'Blitz' truck. What does 'Blitz' mean in German?",
+   "options": [
+    "Lightning",
+    "Speed",
+    "Thunder",
+    "Arrow"
+   ],
+   "correct_answer": "Lightning",
+   "acceptable_answers": [],
+   "explanation": "'Blitz' is German for lightning; the success of the Opel Blitz truck inspired the logo's bolt.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 833,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Opel-Logo_2017.svg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000362_2241be48.jpg"
+  },
+  "source": {
+   "title": "Opel",
+   "url": "https://en.wikipedia.org/wiki/Opel"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "قبل أن تصنع السيارات، تأسست هذه الشركة الألمانية ذات شعار البرق عام 1862 لصناعة ماذا؟",
+   "options": [],
+   "correct_answer": "ماكينات الخياطة",
+   "acceptable_answers": [
+    "آلات الخياطة",
+    "مكائن الخياطة"
+   ],
+   "explanation": "أسس آدم أوبل الشركة في روسلسهايم عام 1862 لصناعة ماكينات الخياطة، ثم الدراجات، وصُنعت أول سيارة أوبل عام 1899.",
+   "hint": "كان الخياطون يستخدمون هذا المنتج في البيوت والورش.",
+   "bonus": {
+    "question": "البرق مأخوذ من شاحنة «أوبل بليتز». ما معنى كلمة «بليتز» بالألمانية؟",
+    "options": [
+     "البرق",
+     "السرعة",
+     "الرعد",
+     "السهم"
+    ],
+    "correct_answer": "البرق",
+    "acceptable_answers": [],
+    "explanation": "كلمة «بليتز» تعني البرق بالألمانية، وقد ألهم نجاح شاحنة أوبل بليتز شكل البرق في الشعار."
+   }
+  }
+ },
+ {
+  "id": "P0000363",
+  "points": 400,
+  "subject": "Red Bull",
+  "type": "text",
+  "question": "This Austrian energy drink was adapted from an energy drink of which Asian country?",
+  "options": [],
+  "correct_answer": "Thailand",
+  "acceptable_answers": [
+   "Thai"
+  ],
+  "explanation": "Austrian Dietrich Mateschitz found the Thai drink Krating Daeng ('red gaur') and, with its maker Chaleo Yoovidhya, adapted it as Red Bull.",
+  "hint": "The original drink's name means 'red gaur', a wild bull of Southeast Asia.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year was Red Bull first launched in Austria?",
+   "options": [
+    "1987",
+    "1967",
+    "1977",
+    "1997"
+   ],
+   "correct_answer": "1987",
+   "acceptable_answers": [],
+   "explanation": "Red Bull was first launched in Austria on 1 April 1987.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Oto Zapletal",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Red_Bull_energy_drinks.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "file": "P0000363_79c06478.jpg"
+  },
+  "source": {
+   "title": "Red Bull",
+   "url": "https://en.wikipedia.org/wiki/Red_Bull"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "اقتُبس مشروب الطاقة النمساوي هذا من مشروب طاقة في أي دولة آسيوية؟",
+   "options": [],
+   "correct_answer": "تايلاند",
+   "acceptable_answers": [
+    "تايلند"
+   ],
+   "explanation": "وجد النمساوي ديتريش ماتيشيتز المشروب التايلاندي «كراتينغ دينغ» (الثور الأحمر) وطوّره مع صانعه تشاليو يوفيديا باسم ريد بُل.",
+   "hint": "اسم المشروب الأصلي يعني «الثور البري الأحمر»، وهو ثور بري في جنوب شرق آسيا.",
+   "bonus": {
+    "question": "في أي عام طُرح ريد بُل أول مرة في النمسا؟",
+    "options": [
+     "1987",
+     "1967",
+     "1977",
+     "1997"
+    ],
+    "correct_answer": "1987",
+    "acceptable_answers": [],
+    "explanation": "طُرح ريد بُل أول مرة في النمسا في 1 أبريل 1987."
+   }
+  }
+ },
+ {
+  "id": "P0000364",
+  "points": 400,
+  "subject": "Vimto",
+  "type": "text",
+  "question": "This fruit drink, a favourite at Ramadan iftar tables in the Gulf, was first made in 1908 in which country?",
+  "options": [],
+  "correct_answer": "England",
+  "acceptable_answers": [
+   "United Kingdom",
+   "UK",
+   "Britain",
+   "Great Britain"
+  ],
+  "explanation": "Vimto was created in 1908 in Manchester, England, by John Noel Nichols, a wholesaler of herbs, spices and medicines.",
+  "hint": "It was invented in a big northern city famous for its football clubs.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Under what name was Vimto first sold?",
+   "options": [
+    "Vim Tonic",
+    "Vita Mix",
+    "Victory Tonic",
+    "Vimo Cola"
+   ],
+   "correct_answer": "Vim Tonic",
+   "acceptable_answers": [],
+   "explanation": "John Noel Nichols first sold the drink as 'Vim Tonic' and shortened the name to Vimto in 1912.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "GreaterPonce665",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vimto_Can.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "file": "P0000364_9d828ee3.jpg"
+  },
+  "source": {
+   "title": "Vimto",
+   "url": "https://en.wikipedia.org/wiki/Vimto"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "صُنع هذا المشروب، المحبوب على موائد إفطار رمضان في الخليج، أول مرة عام 1908 في أي دولة؟",
+   "options": [],
+   "correct_answer": "إنجلترا",
+   "acceptable_answers": [
+    "بريطانيا",
+    "المملكة المتحدة",
+    "انجلترا"
+   ],
+   "explanation": "ابتكر جون نويل نيكولز، تاجر الأعشاب والتوابل والأدوية، مشروب فيمتو عام 1908 في مدينة مانشستر بإنجلترا.",
+   "hint": "ابتُكر في مدينة كبيرة في الشمال تشتهر بأندية كرة القدم.",
+   "bonus": {
+    "question": "بأي اسم بيع فيمتو أول مرة؟",
+    "options": [
+     "فيم تونيك",
+     "فيتا ميكس",
+     "فيكتوري تونيك",
+     "فيمو كولا"
+    ],
+    "correct_answer": "فيم تونيك",
+    "acceptable_answers": [],
+    "explanation": "باع جون نويل نيكولز المشروب أولًا باسم «فيم تونيك» ثم اختصره إلى فيمتو عام 1912."
+   }
+  }
+ },
+ {
+  "id": "P0000365",
+  "points": 500,
+  "subject": "Alfa Romeo badge",
+  "type": "text",
+  "question": "The serpent on this Italian car badge was the emblem of which noble family that ruled Milan?",
+  "options": [],
+  "correct_answer": "Visconti",
+  "acceptable_answers": [
+   "The Visconti",
+   "Visconti family"
+  ],
+  "explanation": "Alfa Romeo's badge joins two symbols of Milan: the red cross of the city and the 'biscione' serpent of the Visconti family, rulers of Milan in the 14th century.",
+  "hint": "The family ruled Milan in the 14th century; its name begins with 'Vis'.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Alfa Romeo was founded in Milan in 1910.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The company was founded in Milan on 24 June 1910 as A.L.F.A.; Nicola Romeo's name was added in 1920.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "János Tamás",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Oldtimer_Show_2008_-_016_-_Alfa_Romeo_GTV_1966_(emblem).jpg",
+   "focus": [
+    0.49,
+    0.3
+   ],
+   "file": "P0000365_2b49c0c8.jpg"
+  },
+  "source": {
+   "title": "Alfa Romeo",
+   "url": "https://en.wikipedia.org/wiki/Alfa_Romeo"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "كانت الأفعى على شعار السيارة الإيطالية هذا رمزًا لأي عائلة نبيلة حكمت ميلانو؟",
+   "options": [],
+   "correct_answer": "فيسكونتي",
+   "acceptable_answers": [
+    "آل فيسكونتي",
+    "عائلة فيسكونتي",
+    "Visconti"
+   ],
+   "explanation": "يجمع شعار ألفا روميو رمزين لميلانو: الصليب الأحمر للمدينة وأفعى «بيشوني» شعار عائلة فيسكونتي التي حكمت ميلانو في القرن الرابع عشر.",
+   "hint": "حكمت العائلة ميلانو في القرن الرابع عشر، ويبدأ اسمها بـ«فيس».",
+   "bonus": {
+    "question": "تأسست ألفا روميو في ميلانو عام 1910.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تأسست الشركة في ميلانو في 24 يونيو 1910 باسم A.L.F.A.، وأُضيف اسم نيكولا روميو عام 1920."
+   }
+  }
+ },
+ {
+  "id": "P0000366",
+  "points": 500,
+  "subject": "IKEA",
+  "type": "text",
+  "question": "The letters I and K in this Swedish furniture store's name are the initials of its founder. What was his name?",
+  "options": [],
+  "correct_answer": "Ingvar Kamprad",
+  "acceptable_answers": [
+   "Kamprad"
+  ],
+  "explanation": "IKEA stands for Ingvar Kamprad, Elmtaryd (the farm where he was born) and Agunnaryd (the village where he grew up).",
+  "hint": "The E and A stand for the farm and the village where he grew up in Sweden.",
+  "bonus": {
+   "type": "true_false",
+   "question": "IKEA was founded in 1943.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Ingvar Kamprad founded IKEA in Sweden in 1943, first as a mail-order business.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 678,
+   "author": "Ben MacLeod",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:IKEA_Halifax_2019.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "file": "P0000366_74fa7ebd.jpg"
+  },
+  "source": {
+   "title": "IKEA",
+   "url": "https://en.wikipedia.org/wiki/IKEA"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "الحرفان I وK في اسم متجر الأثاث السويدي هذا هما الحرفان الأولان من اسم مؤسسه. ما اسمه؟",
+   "options": [],
+   "correct_answer": "إنغفار كامبراد",
+   "acceptable_answers": [
+    "كامبراد",
+    "انغفار كامبراد",
+    "Ingvar Kamprad"
+   ],
+   "explanation": "يرمز اسم إيكيا إلى إنغفار كامبراد وإلمتاريد (المزرعة التي وُلد فيها) وأغوناريد (القرية التي نشأ فيها).",
+   "hint": "يرمز الحرفان E وA إلى المزرعة والقرية اللتين نشأ فيهما في السويد.",
+   "bonus": {
+    "question": "تأسست إيكيا عام 1943.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أسس إنغفار كامبراد إيكيا في السويد عام 1943، وبدأت شركةً للبيع بالبريد."
+   }
+  }
+ },
+ {
+  "id": "P0000367",
+  "points": 500,
+  "subject": "Renault 1972 logo",
+  "type": "text",
+  "question": "This car maker's diamond logo was redesigned in 1972 by a famous op-art painter. Who was he?",
+  "options": [],
+  "correct_answer": "Victor Vasarely",
+  "acceptable_answers": [
+   "Vasarely"
+  ],
+  "explanation": "In 1972 Renault asked the Hungarian-French op-art pioneer Victor Vasarely, working with his son Yvaral, to redraw its diamond; the logo was used until 1992.",
+  "hint": "A Hungarian-born French painter, the father of op art (optical illusion art).",
+  "bonus": {
+   "type": "true_false",
+   "question": "Renault was founded by Louis Renault and his brothers in 1899.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Louis, Marcel and Fernand Renault founded Société Renault Frères on 25 February 1899.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Renault_Logo_1972.svg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000367_7298f91c.jpg"
+  },
+  "source": {
+   "title": "Renault",
+   "url": "https://en.wikipedia.org/wiki/Renault"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "أعاد رسّام شهير من رواد فن الخداع البصري تصميم شعار المعين لشركة السيارات هذه عام 1972. من هو؟",
+   "options": [],
+   "correct_answer": "فيكتور فازاريلي",
+   "acceptable_answers": [
+    "فازاريلي",
+    "Vasarely"
+   ],
+   "explanation": "في عام 1972 كلّفت رينو الفنان المجري الفرنسي فيكتور فازاريلي رائد فن الخداع البصري، مع ابنه إيفارال، بإعادة رسم شعار المعين، واستُخدم حتى عام 1992.",
+   "hint": "رسّام فرنسي مجري الأصل، يُعدّ أبا فن الخداع البصري (أوب آرت).",
+   "bonus": {
+    "question": "أسس لويس رينو وإخوته شركة رينو عام 1899.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أسس لويس ومارسيل وفرنان رينو شركة «رينو إخوان» في 25 فبراير 1899."
+   }
+  }
+ },
+ {
+  "id": "P0000368",
+  "points": 500,
+  "subject": "Starbucks",
+  "type": "text",
+  "question": "This coffee chain is named after Starbuck, a character in which famous novel?",
+  "options": [],
+  "correct_answer": "Moby-Dick",
+  "acceptable_answers": [
+   "Moby Dick"
+  ],
+  "explanation": "The founders took the name from Starbuck, the chief mate of the whaling ship in Herman Melville's novel Moby-Dick.",
+  "hint": "It is Herman Melville's novel about hunting a white whale.",
+  "bonus": {
+   "type": "text",
+   "question": "In which US city did Starbucks open its first store in 1971?",
+   "options": [],
+   "correct_answer": "Seattle",
+   "acceptable_answers": [],
+   "explanation": "Starbucks opened on 30 March 1971 at Pike Place Market in Seattle, Washington.",
+   "points": 100
+  },
+  "photo": {
+   "width": 576,
+   "height": 1024,
+   "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International . ( Want to use this image? ) Or",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Starbucks_tall_cup,_Hillegersberg,_Rotterdam_(2021)_01.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000368_ced1f89e.jpg"
+  },
+  "source": {
+   "title": "Starbucks",
+   "url": "https://en.wikipedia.org/wiki/Starbucks"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "سُمّيت سلسلة المقاهي هذه باسم «ستاربك»، وهو شخصية في أي رواية شهيرة؟",
+   "options": [],
+   "correct_answer": "موبي ديك",
+   "acceptable_answers": [
+    "Moby-Dick",
+    "موبي دك"
+   ],
+   "explanation": "أخذ المؤسسون الاسم من «ستاربك» مساعد قبطان سفينة صيد الحيتان في رواية «موبي ديك» لهرمان ملفيل.",
+   "hint": "رواية هرمان ملفيل عن مطاردة حوت أبيض.",
+   "bonus": {
+    "question": "في أي مدينة أمريكية افتتحت ستاربكس أول متجر لها عام 1971؟",
+    "options": [],
+    "correct_answer": "سياتل",
+    "acceptable_answers": [
+     "Seattle"
+    ],
+    "explanation": "افتُتحت ستاربكس في 30 مارس 1971 في سوق بايك بليس في سياتل بولاية واشنطن."
+   }
+  }
+ },
+ {
+  "id": "P0000369",
+  "points": 500,
+  "subject": "Toblerone",
+  "type": "text",
+  "question": "This chocolate's name joins its creator's surname, Tobler, with the Italian word for which sweet?",
+  "options": [],
+  "correct_answer": "Nougat",
+  "acceptable_answers": [
+   "Torrone"
+  ],
+  "explanation": "Toblerone combines Tobler, the surname of Theodor Tobler, with 'torrone', Italian for nougat; the bar was created in Bern in 1908.",
+  "hint": "The chocolate has small pieces of this honey-and-almond sweet inside.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "An outline of which animal, the symbol of Bern, is hidden in the mountain on Toblerone packs?",
+   "options": [
+    "A bear",
+    "A goat",
+    "A lion",
+    "An eagle"
+   ],
+   "correct_answer": "A bear",
+   "acceptable_answers": [],
+   "explanation": "The mountain on the packaging hides the outline of a bear, the symbol of Bern, the city where Toblerone was created.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Fumikas Sagisavas",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Toblerone_chocolate.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000369_f986982d.jpg"
+  },
+  "source": {
+   "title": "Toblerone",
+   "url": "https://en.wikipedia.org/wiki/Toblerone"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:24:44",
+  "ar": {
+   "question": "يجمع اسم هذه الشوكولاتة بين لقب مبتكرها «توبلر» والكلمة الإيطالية لأي حلوى؟",
+   "options": [],
+   "correct_answer": "النوغا",
+   "acceptable_answers": [
+    "نوجا",
+    "نوغا",
+    "تورّوني",
+    "Nougat"
+   ],
+   "explanation": "يجمع اسم توبليرون بين لقب تيودور توبلر وكلمة «تورّوني» الإيطالية التي تعني النوغا، وقد ابتُكرت في برن عام 1908.",
+   "hint": "في الشوكولاتة قطع صغيرة من هذه الحلوى المصنوعة من العسل واللوز.",
+   "bonus": {
+    "question": "أي حيوان، وهو رمز مدينة برن، يختبئ رسمه في الجبل على عبوات توبليرون؟",
+    "options": [
+     "دب",
+     "ماعز",
+     "أسد",
+     "نسر"
+    ],
+    "correct_answer": "دب",
+    "acceptable_answers": [],
+    "explanation": "يخفي الجبل المرسوم على العبوة شكل دب، رمز مدينة برن التي ابتُكرت فيها توبليرون."
+   }
+  }
+ }
+]

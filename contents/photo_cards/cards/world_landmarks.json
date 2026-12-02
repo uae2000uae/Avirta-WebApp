@@ -44,7 +44,27 @@
   "language": "english",
   "active": true,
   "use_count": 0,
-  "created_at": "2026-12-02T01:53:27"
+  "created_at": "2026-12-02T01:53:27",
+  "ar": {
+   "question": "في أي مدينة يقف هذا البرج؟",
+   "options": [
+    "باريس",
+    "ليون",
+    "بروكسل",
+    "مرسيليا"
+   ],
+   "correct_answer": "باريس",
+   "acceptable_answers": [],
+   "explanation": "يقف برج إيفل في ساحة شان دو مارس بباريس، وقد افتُتح عام 1889.",
+   "hint": "بُني من أجل المعرض العالمي لعام 1889.",
+   "bonus": {
+    "question": "سُمّي هذا البرج باسم المهندس الذي بنته شركته.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "سُمّي باسم غوستاف إيفل الذي صممته شركته وبنته."
+   }
+  }
  },
  {
   "id": "P0000002",
@@ -96,7 +116,32 @@
   "language": "english",
   "active": true,
   "use_count": 0,
-  "created_at": "2026-12-02T01:53:28"
+  "created_at": "2026-12-02T01:53:28",
+  "ar": {
+   "question": "ما اسم هذا المدرج القديم؟",
+   "options": [
+    "الكولوسيوم",
+    "البارثينون",
+    "البانثيون",
+    "سيرك ماكسيموس"
+   ],
+   "correct_answer": "الكولوسيوم",
+   "acceptable_answers": [],
+   "explanation": "الكولوسيوم في روما هو أكبر مدرج قديم شُيّد على الإطلاق.",
+   "hint": "يقع في وسط روما.",
+   "bonus": {
+    "question": "في عهد أي إمبراطور روماني بدأ بناؤه؟",
+    "options": [
+     "فسبازيان",
+     "نيرون",
+     "أغسطس",
+     "هادريان"
+    ],
+    "correct_answer": "فسبازيان",
+    "acceptable_answers": [],
+    "explanation": "بدأ بناؤه في عهد فسبازيان نحو عام 72 م واكتمل في عهد ابنه تيتوس."
+   }
+  }
  },
  {
   "id": "P0000003",
@@ -148,7 +193,32 @@
   "language": "english",
   "active": true,
   "use_count": 0,
-  "created_at": "2026-12-02T01:53:29"
+  "created_at": "2026-12-02T01:53:29",
+  "ar": {
+   "question": "في أي مدينة هندية يقع هذا الضريح؟",
+   "options": [
+    "أغرا",
+    "دلهي",
+    "جايبور",
+    "مومباي"
+   ],
+   "correct_answer": "أغرا",
+   "acceptable_answers": [],
+   "explanation": "يقع تاج محل على ضفة نهر يامونا في أغرا.",
+   "hint": "بناه إمبراطور مغولي تخليدًا لذكرى زوجته.",
+   "bonus": {
+    "question": "أي إمبراطور مغولي أمر ببنائه؟",
+    "options": [
+     "شاه جهان",
+     "أكبر",
+     "أورنكزيب",
+     "بابر"
+    ],
+    "correct_answer": "شاه جهان",
+    "acceptable_answers": [],
+    "explanation": "بناه شاه جهان تخليدًا لذكرى زوجته ممتاز محل."
+   }
+  }
  },
  {
   "id": "P0000004",
@@ -200,7 +270,32 @@
   "language": "english",
   "active": true,
   "use_count": 0,
-  "created_at": "2026-12-02T01:53:31"
+  "created_at": "2026-12-02T01:53:31",
+  "ar": {
+   "question": "أي حضارة بنت هذه القلعة الجبلية؟",
+   "options": [
+    "الإنكا",
+    "المايا",
+    "الأزتك",
+    "الأولمك"
+   ],
+   "correct_answer": "الإنكا",
+   "acceptable_answers": [],
+   "explanation": "ماتشو بيتشو قلعة من حضارة الإنكا تعود إلى القرن الخامس عشر.",
+   "hint": "لفت المستكشف هيرام بينغهام انتباه العالم إليها عام 1911.",
+   "bonus": {
+    "question": "في أي بلد تقع؟",
+    "options": [
+     "بيرو",
+     "بوليفيا",
+     "الإكوادور",
+     "تشيلي"
+    ],
+    "correct_answer": "بيرو",
+    "acceptable_answers": [],
+    "explanation": "تقع ماتشو بيتشو في جبال الأنديز في بيرو، فوق وادي أوروبامبا."
+   }
+  }
  },
  {
   "id": "P0000005",
@@ -247,7 +342,27 @@
   "language": "english",
   "active": true,
   "use_count": 0,
-  "created_at": "2026-12-02T01:53:33"
+  "created_at": "2026-12-02T01:53:33",
+  "ar": {
+   "question": "في أي بلد يقع مجمع المعابد هذا؟",
+   "options": [
+    "كمبوديا",
+    "تايلاند",
+    "فيتنام",
+    "ميانمار"
+   ],
+   "correct_answer": "كمبوديا",
+   "acceptable_answers": [],
+   "explanation": "يقع أنغكور وات قرب مدينة سيام ريب في كمبوديا.",
+   "hint": "يظهر على العلم الوطني للبلد.",
+   "bonus": {
+    "question": "بُني في الأصل معبدًا هندوسيًا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "بُني في القرن الثاني عشر معبدًا للإله الهندوسي فيشنو، ثم صار بوذيًا لاحقًا."
+   }
+  }
  },
  {
   "id": "P0000006",
@@ -299,6 +414,3261 @@
   "language": "english",
   "active": true,
   "use_count": 0,
-  "created_at": "2026-12-02T01:53:34"
+  "created_at": "2026-12-02T01:53:34",
+  "ar": {
+   "question": "أي ملك أمر ببناء هذه القلعة؟",
+   "options": [
+    "لودفيغ الثاني ملك بافاريا",
+    "فريدريك الأكبر",
+    "فيلهلم الثاني",
+    "ماكسيميليان الأول"
+   ],
+   "correct_answer": "لودفيغ الثاني ملك بافاريا",
+   "acceptable_answers": [],
+   "explanation": "أمر الملك لودفيغ الثاني ملك بافاريا ببناء قلعة نويشفانشتاين.",
+   "hint": "كثيرًا ما يُلقّب بالملك الخيالي.",
+   "bonus": {
+    "question": "في أي قرن بُنيت؟",
+    "options": [
+     "القرن 19",
+     "القرن 16",
+     "القرن 17",
+     "القرن 18"
+    ],
+    "correct_answer": "القرن 19",
+    "acceptable_answers": [],
+    "explanation": "بدأ بناؤها عام 1869."
+   }
+  }
+ },
+ {
+  "id": "P0000031",
+  "points": 100,
+  "subject": "Big Ben (Elizabeth Tower)",
+  "type": "text",
+  "question": "By what famous name is this clock tower in London known?",
+  "options": [],
+  "correct_answer": "Big Ben",
+  "acceptable_answers": [
+   "Elizabeth Tower",
+   "Big Ben tower"
+  ],
+  "explanation": "The clock tower at the north end of the Palace of Westminster is popularly called Big Ben; since 2012 its official name is the Elizabeth Tower.",
+  "hint": "It stands at the north end of the Palace of Westminster.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Strictly speaking, the name Big Ben belongs to the great bell inside the tower.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Big Ben is the nickname of the Great Bell of the clock; the name was later extended to the tower.",
+   "points": 100
+  },
+  "photo": {
+   "width": 671,
+   "height": 1024,
+   "author": "David Smith",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Big_Ben_Clock_Tower_-_geograph.org.uk_-_3836639.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "file": "P0000031_e9c49378.jpg"
+  },
+  "source": {
+   "title": "Big Ben",
+   "url": "https://en.wikipedia.org/wiki/Big_Ben"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T05:06:32",
+  "ar": {
+   "question": "بأي اسم شهير يُعرف برج الساعة هذا في لندن؟",
+   "options": [],
+   "correct_answer": "بيغ بن",
+   "acceptable_answers": [
+    "بج بن",
+    "بيج بن",
+    "ساعة بيغ بن",
+    "برج إليزابيث"
+   ],
+   "explanation": "برج الساعة في الطرف الشمالي من قصر وستمنستر يُعرف شعبيًا باسم بيغ بن، واسمه الرسمي منذ 2012 برج إليزابيث.",
+   "hint": "يقف في الطرف الشمالي من قصر وستمنستر.",
+   "bonus": {
+    "question": "اسم بيغ بن في الأصل هو اسم الجرس الكبير داخل البرج.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "بيغ بن هو لقب الجرس الكبير في الساعة، ثم أُطلق الاسم على البرج كله."
+   }
+  }
+ },
+ {
+  "id": "P0000032",
+  "points": 100,
+  "subject": "Christ the Redeemer",
+  "type": "multiple_choice",
+  "question": "Which landmark is shown in this photo?",
+  "options": [
+   "Christ the Redeemer",
+   "Cristo Rei",
+   "Christ of the Abyss",
+   "Christ of Vung Tau"
+  ],
+  "correct_answer": "Christ the Redeemer",
+  "acceptable_answers": [],
+  "explanation": "The Art Deco statue of Jesus with outstretched arms overlooking Rio de Janeiro is Christ the Redeemer.",
+  "hint": "It overlooks Rio de Janeiro from a mountain top.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Christ the Redeemer stands on top of Sugarloaf Mountain.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The statue stands on the peak of Corcovado mountain, not Sugarloaf Mountain.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Rustyboy20",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Christ_Redeemer.jpg",
+   "focus": [
+    0.5,
+    0.33
+   ],
+   "file": "P0000032_795bd7b4.jpg"
+  },
+  "source": {
+   "title": "Christ the Redeemer (statue)",
+   "url": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T05:06:32",
+  "ar": {
+   "question": "ما المعلم الظاهر في هذه الصورة؟",
+   "options": [
+    "تمثال المسيح الفادي",
+    "تمثال كريستو ري",
+    "تمثال مسيح الأعماق",
+    "تمثال مسيح فونغ تاو"
+   ],
+   "correct_answer": "تمثال المسيح الفادي",
+   "acceptable_answers": [
+    "المسيح الفادي",
+    "كريستو ريدينتور"
+   ],
+   "explanation": "تمثال المسيح ذو الذراعين الممدودتين المطل على ريو دي جانيرو بطراز آرت ديكو هو تمثال المسيح الفادي.",
+   "hint": "يطل على ريو دي جانيرو من قمة جبل.",
+   "bonus": {
+    "question": "يقف تمثال المسيح الفادي على قمة جبل السكر (باو دي أسوكار).",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يقف التمثال على قمة جبل كوركوفادو، لا على جبل السكر."
+   }
+  }
+ },
+ {
+  "id": "P0000033",
+  "points": 100,
+  "subject": "Golden Gate Bridge",
+  "type": "text",
+  "question": "What is the name of this bridge?",
+  "options": [],
+  "correct_answer": "Golden Gate Bridge",
+  "acceptable_answers": [
+   "Golden Gate"
+  ],
+  "explanation": "The red suspension bridge across the Golden Gate strait in California is the Golden Gate Bridge.",
+  "hint": "It is painted red-orange and spans a strait in California.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The Golden Gate Bridge links Marin County to which city?",
+   "options": [
+    "Los Angeles",
+    "San Francisco",
+    "San Diego",
+    "Seattle"
+   ],
+   "correct_answer": "San Francisco",
+   "acceptable_answers": [],
+   "explanation": "The bridge links San Francisco, at the northern tip of its peninsula, to Marin County.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "No machine-readable author provided. Jiang assumed (based on copyright claims).",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_(5860).JPG",
+   "focus": [
+    0.78,
+    0.55
+   ],
+   "file": "P0000033_d8df1bea.jpg"
+  },
+  "source": {
+   "title": "Golden Gate Bridge",
+   "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T05:06:32",
+  "ar": {
+   "question": "ما اسم هذا الجسر؟",
+   "options": [],
+   "correct_answer": "جسر البوابة الذهبية",
+   "acceptable_answers": [
+    "البوابة الذهبية",
+    "جسر غولدن غيت",
+    "غولدن غيت",
+    "جولدن جيت"
+   ],
+   "explanation": "الجسر المعلّق الأحمر فوق مضيق البوابة الذهبية في كاليفورنيا هو جسر البوابة الذهبية.",
+   "hint": "لونه أحمر برتقالي ويعبر مضيقًا في كاليفورنيا.",
+   "bonus": {
+    "question": "يربط جسر البوابة الذهبية مقاطعة مارين بأي مدينة؟",
+    "options": [
+     "لوس أنجلوس",
+     "سان فرانسيسكو",
+     "سان دييغو",
+     "سياتل"
+    ],
+    "correct_answer": "سان فرانسيسكو",
+    "acceptable_answers": [],
+    "explanation": "يربط الجسر مدينة سان فرانسيسكو عند الطرف الشمالي لشبه جزيرتها بمقاطعة مارين."
+   }
+  }
+ },
+ {
+  "id": "P0000034",
+  "points": 100,
+  "subject": "Great Pyramid of Giza",
+  "type": "multiple_choice",
+  "question": "Which landmark is shown in this photo?",
+  "options": [
+   "Pyramid of Djoser",
+   "Pyramid of the Sun",
+   "Great Pyramid of Giza",
+   "Pyramid of Cestius"
+  ],
+  "correct_answer": "Great Pyramid of Giza",
+  "acceptable_answers": [],
+  "explanation": "This is the Great Pyramid of Giza, the largest of the Egyptian pyramids, on the Giza plateau near Cairo.",
+  "hint": "It is the only one of the Seven Wonders of the Ancient World still largely standing.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The Great Pyramid of Giza was built as the tomb of which pharaoh?",
+   "options": [
+    "Tutankhamun",
+    "Ramesses II",
+    "Khafre",
+    "Khufu"
+   ],
+   "correct_answer": "Khufu",
+   "acceptable_answers": [],
+   "explanation": "It was the tomb of Khufu (Cheops) of the Fourth Dynasty, built around 2600 BC.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "David Stanley from Nanaimo, Canada",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Khufu_(8591303876).jpg",
+   "focus": [
+    0.45,
+    0.25
+   ],
+   "file": "P0000034_3ddd1e3d.jpg"
+  },
+  "source": {
+   "title": "Great Pyramid of Giza",
+   "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T05:06:32",
+  "ar": {
+   "question": "ما المعلم الظاهر في هذه الصورة؟",
+   "options": [
+    "هرم زوسر",
+    "هرم الشمس",
+    "الهرم الأكبر في الجيزة",
+    "هرم سيستيوس"
+   ],
+   "correct_answer": "الهرم الأكبر في الجيزة",
+   "acceptable_answers": [
+    "الهرم الأكبر",
+    "هرم خوفو"
+   ],
+   "explanation": "هذا هو الهرم الأكبر في الجيزة، أكبر الأهرامات المصرية، على هضبة الجيزة قرب القاهرة.",
+   "hint": "هو الوحيد من عجائب الدنيا السبع القديمة الذي ما زال قائمًا إلى حد كبير.",
+   "bonus": {
+    "question": "بُني الهرم الأكبر في الجيزة مقبرةً لأي فرعون؟",
+    "options": [
+     "توت عنخ آمون",
+     "رمسيس الثاني",
+     "خفرع",
+     "خوفو"
+    ],
+    "correct_answer": "خوفو",
+    "acceptable_answers": [],
+    "explanation": "كان مقبرة للفرعون خوفو من الأسرة الرابعة، وبُني نحو عام 2600 قبل الميلاد."
+   }
+  }
+ },
+ {
+  "id": "P0000035",
+  "points": 100,
+  "subject": "Great Wall of China",
+  "type": "multiple_choice",
+  "question": "Which landmark is shown in this photo?",
+  "options": [
+   "Hadrian's Wall",
+   "Great Wall of China",
+   "Walls of Constantinople",
+   "Walls of Kumbhalgarh"
+  ],
+  "correct_answer": "Great Wall of China",
+  "acceptable_answers": [],
+  "explanation": "This is the Great Wall of China, seen at its Mutianyu section.",
+  "hint": "It winds over the mountains north of Beijing.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Mutianyu section of the Great Wall lies within the city limits of Beijing.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Mutianyu is in Beijing's Huairou District, about 70 km northeast of the city centre.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Ahazan",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Great_wall_of_china-mutianyu_4.JPG",
+   "focus": [
+    0.48,
+    0.27
+   ],
+   "file": "P0000035_372497de.jpg"
+  },
+  "source": {
+   "title": "Mutianyu",
+   "url": "https://en.wikipedia.org/wiki/Mutianyu"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T05:06:32",
+  "ar": {
+   "question": "ما المعلم الظاهر في هذه الصورة؟",
+   "options": [
+    "سور هادريان",
+    "سور الصين العظيم",
+    "أسوار القسطنطينية",
+    "أسوار كومبهالغار"
+   ],
+   "correct_answer": "سور الصين العظيم",
+   "acceptable_answers": [
+    "سور الصين"
+   ],
+   "explanation": "هذا سور الصين العظيم، ويظهر هنا قسم موتيانيو منه.",
+   "hint": "يتلوّى فوق الجبال شمال بكين.",
+   "bonus": {
+    "question": "يقع قسم موتيانيو من سور الصين العظيم داخل حدود مدينة بكين.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يقع موتيانيو في حي هوايرو التابع لبكين، على بعد نحو 70 كم شمال شرق وسط المدينة."
+   }
+  }
+ },
+ {
+  "id": "P0000036",
+  "points": 100,
+  "subject": "Leaning Tower of Pisa",
+  "type": "true_false",
+  "question": "This famous tower stands in the Italian city of Florence.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is the Leaning Tower of Pisa, which stands in Pisa's Cathedral Square, not in Florence.",
+  "hint": "Look at the angle of the tower.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was the Leaning Tower of Pisa built to be?",
+   "options": [
+    "A lighthouse",
+    "A bell tower",
+    "A watchtower",
+    "A minaret"
+   ],
+   "correct_answer": "A bell tower",
+   "acceptable_answers": [],
+   "explanation": "It is the campanile, the freestanding bell tower, of Pisa Cathedral.",
+   "points": 100
+  },
+  "photo": {
+   "width": 555,
+   "height": 740,
+   "author": "Alkarex Malin äger",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leaning_tower_of_pisa_2.jpg",
+   "focus": [
+    0.68,
+    0.45
+   ],
+   "file": "P0000036_d513f548.jpg"
+  },
+  "source": {
+   "title": "Leaning Tower of Pisa",
+   "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T05:06:32",
+  "ar": {
+   "question": "يقع هذا البرج الشهير في مدينة فلورنسا الإيطالية.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذا برج بيزا المائل، ويقع في ساحة الكاتدرائية في مدينة بيزا لا في فلورنسا.",
+   "hint": "انظر إلى ميل البرج.",
+   "bonus": {
+    "question": "لأي غرض بُني برج بيزا المائل؟",
+    "options": [
+     "منارة للسفن",
+     "برج أجراس",
+     "برج مراقبة",
+     "مئذنة"
+    ],
+    "correct_answer": "برج أجراس",
+    "acceptable_answers": [],
+    "explanation": "هو برج الأجراس المستقل التابع لكاتدرائية بيزا."
+   }
+  }
+ },
+ {
+  "id": "P0000037",
+  "points": 100,
+  "subject": "Statue of Liberty",
+  "type": "multiple_choice",
+  "question": "Which landmark is shown in this photo?",
+  "options": [
+   "Christ the Redeemer",
+   "The Motherland Calls",
+   "Statue of Liberty",
+   "Statue of Unity"
+  ],
+  "correct_answer": "Statue of Liberty",
+  "acceptable_answers": [],
+  "explanation": "The Statue of Liberty is the copper statue of a crowned woman holding a torch on Liberty Island in New York Harbor.",
+  "hint": "She holds a torch above her head in New York Harbor.",
+  "bonus": {
+   "type": "text",
+   "question": "Which country gave the Statue of Liberty to the United States as a gift?",
+   "options": [],
+   "correct_answer": "France",
+   "acceptable_answers": [],
+   "explanation": "The statue was a gift from the people of France, designed by the French sculptor Bartholdi and dedicated in 1886.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 917,
+   "author": "Paasikivi",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Statue_of_Liberty_2016_08.jpg",
+   "focus": [
+    0.52,
+    0.27
+   ],
+   "file": "P0000037_0cf8d8d3.jpg"
+  },
+  "source": {
+   "title": "Statue of Liberty",
+   "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T05:06:32",
+  "ar": {
+   "question": "ما المعلم الظاهر في هذه الصورة؟",
+   "options": [
+    "تمثال المسيح الفادي",
+    "تمثال الوطن الأم ينادي",
+    "تمثال الحرية",
+    "تمثال الوحدة"
+   ],
+   "correct_answer": "تمثال الحرية",
+   "acceptable_answers": [],
+   "explanation": "تمثال الحرية تمثال نحاسي لامرأة تلبس تاجًا وترفع شعلة، يقف في جزيرة الحرية بميناء نيويورك.",
+   "hint": "ترفع شعلة فوق رأسها في ميناء نيويورك.",
+   "bonus": {
+    "question": "أي دولة أهدت تمثال الحرية إلى الولايات المتحدة؟",
+    "options": [],
+    "correct_answer": "فرنسا",
+    "acceptable_answers": [],
+    "explanation": "كان التمثال هدية من شعب فرنسا، صممه النحات الفرنسي بارتولدي ودُشّن عام 1886."
+   }
+  }
+ },
+ {
+  "id": "P0000038",
+  "points": 100,
+  "subject": "Sydney Opera House",
+  "type": "multiple_choice",
+  "question": "Which building is shown in this photo?",
+  "options": [
+   "Sydney Opera House",
+   "Oslo Opera House",
+   "Walt Disney Concert Hall",
+   "Lotus Temple"
+  ],
+  "correct_answer": "Sydney Opera House",
+  "acceptable_answers": [],
+  "explanation": "The white sail-like shells on Bennelong Point in Sydney Harbour belong to the Sydney Opera House.",
+  "hint": "It stands on a harbour in Australia.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Sydney Opera House was formally opened by Queen Elizabeth II in 1993.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Queen Elizabeth II formally opened it on 20 October 1973, not 1993.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Ank Kumar",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House,_Sydney_(Ank_Kumar,_Infosys_Limited)_02.jpg",
+   "focus": [
+    0.42,
+    0.66
+   ],
+   "file": "P0000038_1b3d39e2.jpg"
+  },
+  "source": {
+   "title": "Sydney Opera House",
+   "url": "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T05:06:32",
+  "ar": {
+   "question": "ما المبنى الظاهر في هذه الصورة؟",
+   "options": [
+    "دار أوبرا سيدني",
+    "دار أوبرا أوسلو",
+    "قاعة والت ديزني للحفلات",
+    "معبد اللوتس"
+   ],
+   "correct_answer": "دار أوبرا سيدني",
+   "acceptable_answers": [
+    "أوبرا سيدني"
+   ],
+   "explanation": "الأصداف البيضاء التي تشبه الأشرعة على رأس بينيلونغ في ميناء سيدني هي دار أوبرا سيدني.",
+   "hint": "تقع على ميناء في أستراليا.",
+   "bonus": {
+    "question": "افتتحت الملكة إليزابيث الثانية دار أوبرا سيدني رسميًا عام 1993.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "افتتحتها الملكة إليزابيث الثانية رسميًا في 20 أكتوبر 1973، لا عام 1993."
+   }
+  }
+ },
+ {
+  "id": "P0000089",
+  "points": 100,
+  "subject": "Grand Canyon",
+  "type": "multiple_choice",
+  "question": "Which natural wonder is shown in this photo?",
+  "options": [
+   "Bryce Canyon",
+   "Grand Canyon",
+   "Fish River Canyon",
+   "Antelope Canyon"
+  ],
+  "correct_answer": "Grand Canyon",
+  "acceptable_answers": [],
+  "explanation": "The deep, layered red-rock gorge in Arizona is the Grand Canyon.",
+  "hint": "It is a huge gorge in the US state of Arizona.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which river carved the Grand Canyon?",
+   "options": [
+    "Colorado River",
+    "Rio Grande",
+    "Mississippi River",
+    "Missouri River"
+   ],
+   "correct_answer": "Colorado River",
+   "acceptable_answers": [],
+   "explanation": "The Colorado River and its tributaries cut the canyon through layer after layer of rock.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Escobedodora9876",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_South_Rim_July_2022.jpg",
+   "focus": [
+    0.55,
+    0.66
+   ],
+   "file": "P0000089_60199837.jpg"
+  },
+  "source": {
+   "title": "Grand Canyon",
+   "url": "https://en.wikipedia.org/wiki/Grand_Canyon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما الأعجوبة الطبيعية الظاهرة في هذه الصورة؟",
+   "options": [
+    "وادي برايس",
+    "الأخدود العظيم",
+    "وادي نهر فيش",
+    "وادي الظبي"
+   ],
+   "correct_answer": "الأخدود العظيم",
+   "acceptable_answers": [
+    "جراند كانيون",
+    "غراند كانيون",
+    "الوادي العظيم"
+   ],
+   "explanation": "هذا الوادي العميق ذو الطبقات الصخرية الحمراء في ولاية أريزونا هو الأخدود العظيم (غراند كانيون).",
+   "hint": "هو وادٍ ضخم في ولاية أريزونا الأمريكية.",
+   "bonus": {
+    "question": "أي نهر نحت الأخدود العظيم؟",
+    "options": [
+     "نهر كولورادو",
+     "نهر ريو غراندي",
+     "نهر المسيسيبي",
+     "نهر ميزوري"
+    ],
+    "correct_answer": "نهر كولورادو",
+    "acceptable_answers": [],
+    "explanation": "نحت نهر كولورادو وروافده الوادي عبر طبقات الصخور طبقة بعد أخرى."
+   }
+  }
+ },
+ {
+  "id": "P0000090",
+  "points": 100,
+  "subject": "Mount Rushmore",
+  "type": "true_false",
+  "question": "The faces carved into this mountain are of four presidents of the United States.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Mount Rushmore shows Washington, Jefferson, Theodore Roosevelt and Lincoln, each face about 18 m tall.",
+  "hint": "One of the faces is George Washington.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which US state is Mount Rushmore?",
+   "options": [
+    "Colorado",
+    "Montana",
+    "Texas",
+    "South Dakota"
+   ],
+   "correct_answer": "South Dakota",
+   "acceptable_answers": [],
+   "explanation": "Mount Rushmore is in the Black Hills near Keystone, South Dakota.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 696,
+   "author": "Thomas Wolf , www.foto-tw.de",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Rushmore_detail_view_(100MP).jpg",
+   "focus": [
+    0.45,
+    0.42
+   ],
+   "file": "P0000090_07cccccf.jpg"
+  },
+  "source": {
+   "title": "Mount Rushmore",
+   "url": "https://en.wikipedia.org/wiki/Mount_Rushmore"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "الوجوه المنحوتة في هذا الجبل هي وجوه أربعة من رؤساء الولايات المتحدة.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "يُظهر جبل رشمور وجوه واشنطن وجيفرسون وثيودور روزفلت ولينكولن، وطول كل وجه نحو 18 مترًا.",
+   "hint": "أحد هذه الوجوه هو جورج واشنطن.",
+   "bonus": {
+    "question": "في أي ولاية أمريكية يقع جبل رشمور؟",
+    "options": [
+     "كولورادو",
+     "مونتانا",
+     "تكساس",
+     "داكوتا الجنوبية"
+    ],
+    "correct_answer": "داكوتا الجنوبية",
+    "acceptable_answers": [],
+    "explanation": "يقع جبل رشمور في تلال بلاك هيلز قرب بلدة كيستون في ولاية داكوتا الجنوبية."
+   }
+  }
+ },
+ {
+  "id": "P0000091",
+  "points": 100,
+  "subject": "Niagara Falls",
+  "type": "text",
+  "question": "What is the name of these famous waterfalls?",
+  "options": [],
+  "correct_answer": "Niagara Falls",
+  "acceptable_answers": [
+   "Niagara",
+   "Horseshoe Falls"
+  ],
+  "explanation": "This curved wall of water is the Horseshoe Falls, the largest of the three Niagara Falls on the Niagara River.",
+  "hint": "They lie on the border of two North American countries.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Niagara Falls lies on the border between the United States and which country?",
+   "options": [
+    "Mexico",
+    "Canada",
+    "Cuba",
+    "Greenland"
+   ],
+   "correct_answer": "Canada",
+   "acceptable_answers": [],
+   "explanation": "The falls span the border between the Canadian province of Ontario and the US state of New York.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Tanbir Ahmed",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Horseshoe_Falls_from_helicopter.jpg",
+   "focus": [
+    0.3,
+    0.42
+   ],
+   "file": "P0000091_3ef003cc.jpg"
+  },
+  "source": {
+   "title": "Niagara Falls",
+   "url": "https://en.wikipedia.org/wiki/Niagara_Falls"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما اسم هذه الشلالات الشهيرة؟",
+   "options": [],
+   "correct_answer": "شلالات نياغرا",
+   "acceptable_answers": [
+    "نياغرا",
+    "نياجرا",
+    "شلالات نياجرا",
+    "شلال حدوة الحصان"
+   ],
+   "explanation": "هذا الجدار المقوّس من الماء هو شلال حدوة الحصان، أكبر شلالات نياغرا الثلاثة على نهر نياغرا.",
+   "hint": "تقع على الحدود بين دولتين في أمريكا الشمالية.",
+   "bonus": {
+    "question": "تقع شلالات نياغرا على الحدود بين الولايات المتحدة وأي دولة؟",
+    "options": [
+     "المكسيك",
+     "كندا",
+     "كوبا",
+     "غرينلاند"
+    ],
+    "correct_answer": "كندا",
+    "acceptable_answers": [],
+    "explanation": "تمتد الشلالات على الحدود بين مقاطعة أونتاريو الكندية وولاية نيويورك الأمريكية."
+   }
+  }
+ },
+ {
+  "id": "P0000092",
+  "points": 100,
+  "subject": "Sagrada Família",
+  "type": "multiple_choice",
+  "question": "Which church is shown in this photo?",
+  "options": [
+   "Cologne Cathedral",
+   "Milan Cathedral",
+   "Seville Cathedral",
+   "Sagrada Família"
+  ],
+  "correct_answer": "Sagrada Família",
+  "acceptable_answers": [],
+  "explanation": "The tall, richly sculpted spires belong to the Sagrada Família, the basilica in Barcelona whose construction began in 1882.",
+  "hint": "It is in Barcelona; its construction began in 1882.",
+  "bonus": {
+   "type": "text",
+   "question": "Which architect is famous for designing the Sagrada Família?",
+   "options": [],
+   "correct_answer": "Antoni Gaudí",
+   "acceptable_answers": [
+    "Gaudí",
+    "Gaudi",
+    "Antoni Gaudi"
+   ],
+   "explanation": "Antoni Gaudí took over the project in 1883 and devoted the rest of his life to it; he is buried in its crypt.",
+   "points": 100
+  },
+  "photo": {
+   "width": 703,
+   "height": 1024,
+   "author": "Canaan",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SF_maig_2_cropped.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "file": "P0000092_1c2418bd.jpg"
+  },
+  "source": {
+   "title": "Sagrada Família",
+   "url": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما الكنيسة الظاهرة في هذه الصورة؟",
+   "options": [
+    "كاتدرائية كولونيا",
+    "كاتدرائية ميلانو",
+    "كاتدرائية إشبيلية",
+    "ساغرادا فاميليا"
+   ],
+   "correct_answer": "ساغرادا فاميليا",
+   "acceptable_answers": [
+    "العائلة المقدسة",
+    "كنيسة العائلة المقدسة",
+    "ساجرادا فاميليا"
+   ],
+   "explanation": "الأبراج الشاهقة الغنية بالنحت هي أبراج ساغرادا فاميليا، الكنيسة في برشلونة التي بدأ بناؤها عام 1882.",
+   "hint": "تقع في برشلونة، وبدأ بناؤها عام 1882.",
+   "bonus": {
+    "question": "أي مهندس معماري اشتهر بتصميم ساغرادا فاميليا؟",
+    "options": [],
+    "correct_answer": "أنطوني غاودي",
+    "acceptable_answers": [
+     "غاودي",
+     "جاودي",
+     "أنطونيو غاودي"
+    ],
+    "explanation": "تولّى أنطوني غاودي المشروع عام 1883 وكرّس له بقية حياته، ودُفن في سردابها."
+   }
+  }
+ },
+ {
+  "id": "P0000093",
+  "points": 100,
+  "subject": "Stonehenge",
+  "type": "text",
+  "question": "What is the name of this prehistoric stone monument?",
+  "options": [],
+  "correct_answer": "Stonehenge",
+  "acceptable_answers": [
+   "Stone Henge"
+  ],
+  "explanation": "Stonehenge is the ring of huge standing stones topped by lintels on Salisbury Plain in England.",
+  "hint": "It stands on a plain in southern England.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Stonehenge stands in the English county of Wiltshire.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It is on Salisbury Plain in Wiltshire, about 3 km west of Amesbury.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Phil Champion",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Stonehenge_-_geograph.org.uk_-_3277358.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "file": "P0000093_d161b3e3.jpg"
+  },
+  "source": {
+   "title": "Stonehenge",
+   "url": "https://en.wikipedia.org/wiki/Stonehenge"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما اسم هذا النصب الحجري من عصور ما قبل التاريخ؟",
+   "options": [],
+   "correct_answer": "ستونهنج",
+   "acceptable_answers": [
+    "ستونهينج",
+    "ستون هنج",
+    "ستونهنغ"
+   ],
+   "explanation": "ستونهنج دائرة من الحجارة الضخمة القائمة تعلوها حجارة أفقية في سهل سالزبري بإنجلترا.",
+   "hint": "يقع في سهل جنوب إنجلترا.",
+   "bonus": {
+    "question": "يقع ستونهنج في مقاطعة ويلتشير الإنجليزية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يقع في سهل سالزبري بمقاطعة ويلتشير، على بعد نحو 3 كم غرب بلدة إيمزبري."
+   }
+  }
+ },
+ {
+  "id": "P0000094",
+  "points": 100,
+  "subject": "Tower Bridge",
+  "type": "multiple_choice",
+  "question": "Which bridge is shown in this photo?",
+  "options": [
+   "Tower Bridge",
+   "Charles Bridge",
+   "London Bridge",
+   "Chain Bridge"
+  ],
+  "correct_answer": "Tower Bridge",
+  "acceptable_answers": [],
+  "explanation": "The bridge with two towers joined by high walkways over the River Thames is Tower Bridge in London.",
+  "hint": "It crosses the Thames next to an old royal fortress.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Tower Bridge was opened in 1894.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was built between 1886 and 1894 and opened on 30 June 1894.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 555,
+   "author": "Ввласенко",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:View_of_the_Tower_Bridge_from_the_Thames_from_northwest._London.jpg",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "file": "P0000094_64c180ef.jpg"
+  },
+  "source": {
+   "title": "Tower Bridge",
+   "url": "https://en.wikipedia.org/wiki/Tower_Bridge"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما الجسر الظاهر في هذه الصورة؟",
+   "options": [
+    "جسر البرج",
+    "جسر تشارلز",
+    "جسر لندن",
+    "جسر السلسلة"
+   ],
+   "correct_answer": "جسر البرج",
+   "acceptable_answers": [
+    "تاور بريدج"
+   ],
+   "explanation": "الجسر ذو البرجين المتصلين بممرين علويين فوق نهر التايمز هو جسر البرج في لندن.",
+   "hint": "يعبر نهر التايمز بجوار قلعة ملكية قديمة.",
+   "bonus": {
+    "question": "افتُتح جسر البرج عام 1894.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "بُني بين عامي 1886 و1894 وافتُتح في 30 يونيو 1894."
+   }
+  }
+ },
+ {
+  "id": "P0000095",
+  "points": 200,
+  "subject": "Arc de Triomphe",
+  "type": "multiple_choice",
+  "question": "Which monument is shown in this photo?",
+  "options": [
+   "Arch of Constantine",
+   "India Gate",
+   "Washington Square Arch",
+   "Arc de Triomphe"
+  ],
+  "correct_answer": "Arc de Triomphe",
+  "acceptable_answers": [],
+  "explanation": "This is the Arc de Triomphe at the western end of the Champs-Élysées in Paris.",
+  "hint": "It stands at the top of Paris's most famous avenue.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Tomb of the Unknown Soldier from the First World War lies beneath the Arc de Triomphe.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Beneath its vault lies the Tomb of the Unknown Soldier, marked by an eternal flame.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "ZeusUpsistos",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000095_1aba6969.jpg"
+  },
+  "source": {
+   "title": "Arc de Triomphe",
+   "url": "https://en.wikipedia.org/wiki/Arc_de_Triomphe"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما النصب الظاهر في هذه الصورة؟",
+   "options": [
+    "قوس قسطنطين",
+    "بوابة الهند",
+    "قوس ساحة واشنطن",
+    "قوس النصر"
+   ],
+   "correct_answer": "قوس النصر",
+   "acceptable_answers": [
+    "قوس النصر في باريس"
+   ],
+   "explanation": "هذا قوس النصر في الطرف الغربي من جادة الشانزليزيه في باريس.",
+   "hint": "يقف في أعلى أشهر جادة في باريس.",
+   "bonus": {
+    "question": "يقع قبر الجندي المجهول من الحرب العالمية الأولى تحت قوس النصر.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تحت قبة القوس يقع قبر الجندي المجهول، وتعلوه شعلة دائمة."
+   }
+  }
+ },
+ {
+  "id": "P0000096",
+  "points": 200,
+  "subject": "Brandenburg Gate",
+  "type": "text",
+  "question": "What is the name of this gate?",
+  "options": [],
+  "correct_answer": "Brandenburg Gate",
+  "acceptable_answers": [
+   "Brandenburger Tor",
+   "Brandenburg"
+  ],
+  "explanation": "This neoclassical gate with a chariot on top is the Brandenburg Gate in Berlin, built 1788-1791.",
+  "hint": "It is the best-known landmark of the German capital.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which Prussian king ordered the Brandenburg Gate to be built?",
+   "options": [
+    "Frederick the Great",
+    "Frederick William II",
+    "Wilhelm I",
+    "Frederick William IV"
+   ],
+   "correct_answer": "Frederick William II",
+   "acceptable_answers": [],
+   "explanation": "King Frederick William II of Prussia had it built in 1788-1791 to designs by Carl Gotthard Langhans.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Thomas Wolf , www.foto-tw.de",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg",
+   "focus": [
+    0.5,
+    0.32
+   ],
+   "file": "P0000096_666042ef.jpg"
+  },
+  "source": {
+   "title": "Brandenburg Gate",
+   "url": "https://en.wikipedia.org/wiki/Brandenburg_Gate"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما اسم هذه البوابة؟",
+   "options": [],
+   "correct_answer": "بوابة براندنبورغ",
+   "acceptable_answers": [
+    "براندنبورغ",
+    "بوابة براندنبورج",
+    "براندنبورج"
+   ],
+   "explanation": "هذه البوابة الكلاسيكية الحديثة التي تعلوها عربة هي بوابة براندنبورغ في برلين، بُنيت بين 1788 و1791.",
+   "hint": "هي أشهر معالم العاصمة الألمانية.",
+   "bonus": {
+    "question": "أي ملك بروسي أمر ببناء بوابة براندنبورغ؟",
+    "options": [
+     "فريدريك الكبير",
+     "فريدريك فيلهلم الثاني",
+     "فيلهلم الأول",
+     "فريدريك فيلهلم الرابع"
+    ],
+    "correct_answer": "فريدريك فيلهلم الثاني",
+    "acceptable_answers": [],
+    "explanation": "بناها ملك بروسيا فريدريك فيلهلم الثاني بين 1788 و1791 وفق تصميم كارل غوتهارد لانغهانس."
+   }
+  }
+ },
+ {
+  "id": "P0000097",
+  "points": 200,
+  "subject": "Chichen Itza",
+  "type": "text",
+  "question": "This step pyramid stands in a famous ancient Maya city. What is the name of the site?",
+  "options": [],
+  "correct_answer": "Chichen Itza",
+  "acceptable_answers": [
+   "Chichén Itzá",
+   "Chichen"
+  ],
+  "explanation": "The stepped pyramid called El Castillo is the centrepiece of Chichen Itza, one of the largest cities of the Maya.",
+  "hint": "Its main pyramid is known as El Castillo, 'the Castle'.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country is Chichen Itza?",
+   "options": [
+    "Peru",
+    "Guatemala",
+    "Mexico",
+    "Honduras"
+   ],
+   "correct_answer": "Mexico",
+   "acceptable_answers": [],
+   "explanation": "Chichen Itza is in Tinúm Municipality in the state of Yucatán, Mexico.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 545,
+   "author": "Daniel Schwen",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "file": "P0000097_8e0c78a9.jpg"
+  },
+  "source": {
+   "title": "Chichen Itza",
+   "url": "https://en.wikipedia.org/wiki/Chichen_Itza"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "يقف هذا الهرم المدرّج في مدينة شهيرة لحضارة المايا القديمة. ما اسم هذا الموقع؟",
+   "options": [],
+   "correct_answer": "تشيتشن إيتزا",
+   "acceptable_answers": [
+    "تشيتشن إيتسا",
+    "شيشن إيتزا",
+    "تشيتشين إيتزا"
+   ],
+   "explanation": "الهرم المدرّج المسمّى إل كاستيو هو قلب تشيتشن إيتزا، إحدى أكبر مدن حضارة المايا.",
+   "hint": "يُعرف هرمها الرئيسي باسم إل كاستيو أي «القلعة».",
+   "bonus": {
+    "question": "في أي دولة تقع تشيتشن إيتزا؟",
+    "options": [
+     "بيرو",
+     "غواتيمالا",
+     "المكسيك",
+     "هندوراس"
+    ],
+    "correct_answer": "المكسيك",
+    "acceptable_answers": [],
+    "explanation": "تقع تشيتشن إيتزا في بلدية تينوم بولاية يوكاتان في المكسيك."
+   }
+  }
+ },
+ {
+  "id": "P0000098",
+  "points": 200,
+  "subject": "CN Tower",
+  "type": "multiple_choice",
+  "question": "Which tower is shown in this photo?",
+  "options": [
+   "Space Needle",
+   "Ostankino Tower",
+   "Sky Tower",
+   "CN Tower"
+  ],
+  "correct_answer": "CN Tower",
+  "acceptable_answers": [],
+  "explanation": "This slender tower with a pod near the top is the CN Tower, completed in 1976.",
+  "hint": "Its initials come from the Canadian railway company that built it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which city is the CN Tower?",
+   "options": [
+    "Toronto",
+    "Vancouver",
+    "Montreal",
+    "Ottawa"
+   ],
+   "correct_answer": "Toronto",
+   "acceptable_answers": [],
+   "explanation": "The CN Tower stands in downtown Toronto, Ontario.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Fabian Roudra Baroi",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CN_Tower_at_Toronto_04.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0000098_70242091.jpg"
+  },
+  "source": {
+   "title": "CN Tower",
+   "url": "https://en.wikipedia.org/wiki/CN_Tower"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما البرج الظاهر في هذه الصورة؟",
+   "options": [
+    "برج سبيس نيدل",
+    "برج أوستانكينو",
+    "برج سكاي تاور",
+    "برج سي إن"
+   ],
+   "correct_answer": "برج سي إن",
+   "acceptable_answers": [
+    "سي إن تاور",
+    "برج CN"
+   ],
+   "explanation": "هذا البرج النحيل ذو الكبسولة قرب قمته هو برج سي إن، الذي اكتمل عام 1976.",
+   "hint": "الحرفان في اسمه مأخوذان من شركة السكك الحديدية الكندية التي بنته.",
+   "bonus": {
+    "question": "في أي مدينة يقع برج سي إن؟",
+    "options": [
+     "تورونتو",
+     "فانكوفر",
+     "مونتريال",
+     "أوتاوا"
+    ],
+    "correct_answer": "تورونتو",
+    "acceptable_answers": [],
+    "explanation": "يقع برج سي إن في وسط مدينة تورونتو بمقاطعة أونتاريو."
+   }
+  }
+ },
+ {
+  "id": "P0000099",
+  "points": 200,
+  "subject": "Empire State Building",
+  "type": "text",
+  "question": "What is the name of this skyscraper?",
+  "options": [],
+  "correct_answer": "Empire State Building",
+  "acceptable_answers": [
+   "Empire State"
+  ],
+  "explanation": "This Art Deco tower with a tall spire in Manhattan is the Empire State Building.",
+  "hint": "Its name comes from the nickname of New York State.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Empire State Building was completed in 1951.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was built between 1930 and 1931, so it was completed in 1931.",
+   "points": 100
+  },
+  "photo": {
+   "width": 682,
+   "height": 1024,
+   "author": "Sam Valadi",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg",
+   "focus": [
+    0.5,
+    0.27
+   ],
+   "file": "P0000099_e0ef6481.jpg"
+  },
+  "source": {
+   "title": "Empire State Building",
+   "url": "https://en.wikipedia.org/wiki/Empire_State_Building"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما اسم ناطحة السحاب هذه؟",
+   "options": [],
+   "correct_answer": "مبنى إمباير ستيت",
+   "acceptable_answers": [
+    "إمباير ستيت",
+    "امباير ستيت"
+   ],
+   "explanation": "هذا البرج المبني بطراز آرت ديكو ذو البرج المدبّب في مانهاتن هو مبنى إمباير ستيت.",
+   "hint": "اسمه مأخوذ من لقب ولاية نيويورك.",
+   "bonus": {
+    "question": "اكتمل بناء مبنى إمباير ستيت عام 1951.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "بُني بين عامي 1930 و1931، أي اكتمل عام 1931."
+   }
+  }
+ },
+ {
+  "id": "P0000100",
+  "points": 200,
+  "subject": "Forbidden City",
+  "type": "multiple_choice",
+  "question": "Which palace is shown in this photo?",
+  "options": [
+   "Forbidden City",
+   "Summer Palace",
+   "Gyeongbokgung Palace",
+   "Hue Imperial City"
+  ],
+  "correct_answer": "Forbidden City",
+  "acceptable_answers": [],
+  "explanation": "These yellow-roofed halls are the Forbidden City, the imperial palace in the centre of Beijing.",
+  "hint": "Chinese emperors lived here for about 500 years.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Forbidden City was the palace of Chinese emperors from the Ming dynasty until the end of the Qing dynasty.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Ming and Qing emperors lived there; it was the centre of imperial power from 1420 to 1924.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 649,
+   "author": "Gisling",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony.JPG",
+   "focus": [
+    0.49,
+    0.38
+   ],
+   "file": "P0000100_366f6227.jpg"
+  },
+  "source": {
+   "title": "Forbidden City",
+   "url": "https://en.wikipedia.org/wiki/Forbidden_City"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما القصر الظاهر في هذه الصورة؟",
+   "options": [
+    "المدينة المحرمة",
+    "القصر الصيفي",
+    "قصر غيونغ بوك غونغ",
+    "المدينة الإمبراطورية في هوي"
+   ],
+   "correct_answer": "المدينة المحرمة",
+   "acceptable_answers": [
+    "المدينة المحرّمة"
+   ],
+   "explanation": "هذه القاعات ذات الأسقف الصفراء هي المدينة المحرمة، القصر الإمبراطوري في وسط بكين.",
+   "hint": "عاش فيه أباطرة الصين نحو 500 عام.",
+   "bonus": {
+    "question": "كانت المدينة المحرمة قصر أباطرة الصين منذ أسرة مينغ حتى نهاية أسرة تشينغ.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "عاش فيها أباطرة مينغ وتشينغ، وكانت مركز السلطة الإمبراطورية من 1420 إلى 1924."
+   }
+  }
+ },
+ {
+  "id": "P0000101",
+  "points": 200,
+  "subject": "Hagia Sophia",
+  "type": "multiple_choice",
+  "question": "Which historic building in Istanbul is shown in this photo?",
+  "options": [
+   "Süleymaniye Mosque",
+   "Hagia Sophia",
+   "Blue Mosque",
+   "New Mosque"
+  ],
+  "correct_answer": "Hagia Sophia",
+  "acceptable_answers": [],
+  "explanation": "The great dome and four minarets belong to Hagia Sophia, completed in AD 537 as the cathedral of Constantinople.",
+  "hint": "It was a church for over 900 years before becoming a mosque in 1453.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which Byzantine emperor built the present Hagia Sophia?",
+   "options": [
+    "Constantine the Great",
+    "Theodosius II",
+    "Basil II",
+    "Justinian I"
+   ],
+   "correct_answer": "Justinian I",
+   "acceptable_answers": [],
+   "explanation": "Emperor Justinian I built it between 532 and 537.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 619,
+   "author": "Adli Wahid",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
+   "focus": [
+    0.52,
+    0.45
+   ],
+   "file": "P0000101_c71cdb6a.jpg"
+  },
+  "source": {
+   "title": "Hagia Sophia",
+   "url": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما المبنى التاريخي في إسطنبول الظاهر في هذه الصورة؟",
+   "options": [
+    "جامع السليمانية",
+    "آيا صوفيا",
+    "الجامع الأزرق",
+    "الجامع الجديد"
+   ],
+   "correct_answer": "آيا صوفيا",
+   "acceptable_answers": [
+    "أيا صوفيا",
+    "جامع آيا صوفيا"
+   ],
+   "explanation": "القبة الكبيرة والمآذن الأربع لآيا صوفيا التي اكتمل بناؤها عام 537 كاتدرائيةً للقسطنطينية.",
+   "hint": "كانت كنيسة لأكثر من 900 عام قبل أن تصبح مسجدًا عام 1453.",
+   "bonus": {
+    "question": "أي إمبراطور بيزنطي بنى آيا صوفيا الحالية؟",
+    "options": [
+     "قسطنطين الأكبر",
+     "ثيودوسيوس الثاني",
+     "باسيل الثاني",
+     "جستنيان الأول"
+    ],
+    "correct_answer": "جستنيان الأول",
+    "acceptable_answers": [],
+    "explanation": "بناها الإمبراطور جستنيان الأول بين عامي 532 و537."
+   }
+  }
+ },
+ {
+  "id": "P0000102",
+  "points": 200,
+  "subject": "Notre-Dame de Paris",
+  "type": "true_false",
+  "question": "This cathedral stands on an island in the River Seine.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This is Notre-Dame de Paris, which stands on the Île de la Cité, an island in the Seine.",
+  "hint": "It is the most famous Gothic cathedral in Paris.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which century did construction of Notre-Dame de Paris begin?",
+   "options": [
+    "10th century",
+    "12th century",
+    "14th century",
+    "16th century"
+   ],
+   "correct_answer": "12th century",
+   "acceptable_answers": [],
+   "explanation": "Construction began in 1163 under Bishop Maurice de Sully and was largely complete by 1260.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 676,
+   "author": "Ali Sabbagh",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg",
+   "focus": [
+    0.45,
+    0.52
+   ],
+   "file": "P0000102_228b8956.jpg"
+  },
+  "source": {
+   "title": "Notre-Dame de Paris",
+   "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "تقع هذه الكاتدرائية على جزيرة في نهر السين.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذه كاتدرائية نوتردام في باريس، وتقع على جزيرة إيل دو لا سيتيه في نهر السين.",
+   "hint": "هي أشهر كاتدرائية قوطية في باريس.",
+   "bonus": {
+    "question": "في أي قرن بدأ بناء كاتدرائية نوتردام في باريس؟",
+    "options": [
+     "القرن العاشر",
+     "القرن الثاني عشر",
+     "القرن الرابع عشر",
+     "القرن السادس عشر"
+    ],
+    "correct_answer": "القرن الثاني عشر",
+    "acceptable_answers": [],
+    "explanation": "بدأ البناء عام 1163 في عهد الأسقف موريس دو سولي واكتمل معظمه بحلول 1260."
+   }
+  }
+ },
+ {
+  "id": "P0000103",
+  "points": 200,
+  "subject": "Parthenon",
+  "type": "multiple_choice",
+  "question": "Which ancient temple is shown in this photo?",
+  "options": [
+   "Parthenon",
+   "Pantheon",
+   "Temple of Hephaestus",
+   "Temple of Poseidon at Sounion"
+  ],
+  "correct_answer": "Parthenon",
+  "acceptable_answers": [],
+  "explanation": "This temple with rows of columns on the Acropolis of Athens is the Parthenon.",
+  "hint": "It was a temple of the goddess Athena.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which century BC was the Parthenon built?",
+   "options": [
+    "7th century BC",
+    "5th century BC",
+    "3rd century BC",
+    "1st century BC"
+   ],
+   "correct_answer": "5th century BC",
+   "acceptable_answers": [],
+   "explanation": "Construction started in 447 BC and the temple was completed in 438 BC, in the 5th century BC.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 720,
+   "author": "Steve Swayne",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+   "focus": [
+    0.6,
+    0.38
+   ],
+   "file": "P0000103_8e50d715.jpg"
+  },
+  "source": {
+   "title": "Parthenon",
+   "url": "https://en.wikipedia.org/wiki/Parthenon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما المعبد القديم الظاهر في هذه الصورة؟",
+   "options": [
+    "البارثينون",
+    "البانثيون",
+    "معبد هيفايستوس",
+    "معبد بوسيدون في سونيون"
+   ],
+   "correct_answer": "البارثينون",
+   "acceptable_answers": [
+    "بارثينون"
+   ],
+   "explanation": "هذا المعبد ذو صفوف الأعمدة على أكروبوليس أثينا هو البارثينون.",
+   "hint": "كان معبدًا للإلهة أثينا.",
+   "bonus": {
+    "question": "في أي قرن قبل الميلاد بُني البارثينون؟",
+    "options": [
+     "القرن السابع قبل الميلاد",
+     "القرن الخامس قبل الميلاد",
+     "القرن الثالث قبل الميلاد",
+     "القرن الأول قبل الميلاد"
+    ],
+    "correct_answer": "القرن الخامس قبل الميلاد",
+    "acceptable_answers": [],
+    "explanation": "بدأ بناؤه عام 447 قبل الميلاد واكتمل عام 438 قبل الميلاد، أي في القرن الخامس قبل الميلاد."
+   }
+  }
+ },
+ {
+  "id": "P0000104",
+  "points": 200,
+  "subject": "Petronas Towers",
+  "type": "multiple_choice",
+  "question": "Which twin skyscrapers are shown in this photo?",
+  "options": [
+   "Petronas Towers",
+   "Emirates Towers",
+   "Kingdom Centre",
+   "Taipei 101"
+  ],
+  "correct_answer": "Petronas Towers",
+  "acceptable_answers": [],
+  "explanation": "These linked twin towers of steel and glass are the Petronas Towers, 88 storeys each.",
+  "hint": "They are joined by a skybridge.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which city do the Petronas Towers stand?",
+   "options": [
+    "Singapore",
+    "Jakarta",
+    "Bangkok",
+    "Kuala Lumpur"
+   ],
+   "correct_answer": "Kuala Lumpur",
+   "acceptable_answers": [],
+   "explanation": "The Petronas Twin Towers are a landmark of Kuala Lumpur, Malaysia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Wee Hong",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Petronas_Twin_Towers_(230715-1406).jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000104_3f62bd4f.jpg"
+  },
+  "source": {
+   "title": "Petronas Towers",
+   "url": "https://en.wikipedia.org/wiki/Petronas_Towers"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما ناطحتا السحاب التوأم الظاهرتان في هذه الصورة؟",
+   "options": [
+    "برجا بتروناس",
+    "أبراج الإمارات",
+    "مركز المملكة",
+    "برج تايبيه 101"
+   ],
+   "correct_answer": "برجا بتروناس",
+   "acceptable_answers": [
+    "أبراج بتروناس",
+    "بتروناس"
+   ],
+   "explanation": "هذان البرجان التوأم المتصلان من الفولاذ والزجاج هما برجا بتروناس، ولكل منهما 88 طابقًا.",
+   "hint": "يربطهما جسر علوي.",
+   "bonus": {
+    "question": "في أي مدينة يقع برجا بتروناس؟",
+    "options": [
+     "سنغافورة",
+     "جاكرتا",
+     "بانكوك",
+     "كوالالمبور"
+    ],
+    "correct_answer": "كوالالمبور",
+    "acceptable_answers": [],
+    "explanation": "برجا بتروناس التوأم من أبرز معالم كوالالمبور في ماليزيا."
+   }
+  }
+ },
+ {
+  "id": "P0000105",
+  "points": 200,
+  "subject": "Saint Basil's Cathedral",
+  "type": "multiple_choice",
+  "question": "Which church is shown in this photo?",
+  "options": [
+   "Church of the Savior on Spilled Blood",
+   "Saint Basil's Cathedral",
+   "Cathedral of Christ the Saviour",
+   "Kazan Cathedral"
+  ],
+  "correct_answer": "Saint Basil's Cathedral",
+  "acceptable_answers": [],
+  "explanation": "The colourful onion domes on Red Square in Moscow belong to Saint Basil's Cathedral.",
+  "hint": "It stands on Red Square.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which tsar ordered Saint Basil's Cathedral to be built?",
+   "options": [
+    "Peter the Great",
+    "Nicholas II",
+    "Ivan the Terrible",
+    "Alexander I"
+   ],
+   "correct_answer": "Ivan the Terrible",
+   "acceptable_answers": [],
+   "explanation": "Ivan the Terrible had it built in 1555-1561 to mark the capture of Kazan and Astrakhan.",
+   "points": 100
+  },
+  "photo": {
+   "width": 923,
+   "height": 1024,
+   "author": "Tsy1980",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_in_Moscow.jpg",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "file": "P0000105_ebc0d193.jpg"
+  },
+  "source": {
+   "title": "Saint Basil's Cathedral",
+   "url": "https://en.wikipedia.org/wiki/Saint_Basil%27s_Cathedral"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما الكنيسة الظاهرة في هذه الصورة؟",
+   "options": [
+    "كنيسة المخلّص على الدم المسفوك",
+    "كاتدرائية القديس باسيل",
+    "كاتدرائية المسيح المخلّص",
+    "كاتدرائية قازان"
+   ],
+   "correct_answer": "كاتدرائية القديس باسيل",
+   "acceptable_answers": [
+    "القديس باسيل",
+    "كاتدرائية فاسيلي"
+   ],
+   "explanation": "القباب البصلية الملوّنة في الساحة الحمراء بموسكو هي قباب كاتدرائية القديس باسيل.",
+   "hint": "تقع في الساحة الحمراء.",
+   "bonus": {
+    "question": "أي قيصر أمر ببناء كاتدرائية القديس باسيل؟",
+    "options": [
+     "بطرس الأكبر",
+     "نيقولا الثاني",
+     "إيفان الرهيب",
+     "ألكسندر الأول"
+    ],
+    "correct_answer": "إيفان الرهيب",
+    "acceptable_answers": [],
+    "explanation": "أمر إيفان الرهيب ببنائها بين 1555 و1561 احتفالًا بالاستيلاء على قازان وأستراخان."
+   }
+  }
+ },
+ {
+  "id": "P0000106",
+  "points": 200,
+  "subject": "Uluru",
+  "type": "text",
+  "question": "What is the name of this huge red sandstone rock in the Australian outback?",
+  "options": [],
+  "correct_answer": "Uluru",
+  "acceptable_answers": [
+   "Ayers Rock",
+   "Ayer's Rock"
+  ],
+  "explanation": "Uluru, also called Ayers Rock, is a giant sandstone monolith in central Australia, sacred to the local Aboriginal people.",
+  "hint": "It rises from the flat desert near the centre of Australia.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Uluru is in Australia's Northern Territory.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Uluru lies in the southern part of the Northern Territory, in Uluru-Kata Tjuta National Park.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Ek2030372672",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:ULURU.jpg",
+   "focus": [
+    0.52,
+    0.66
+   ],
+   "file": "P0000106_01be249d.jpg"
+  },
+  "source": {
+   "title": "Uluru",
+   "url": "https://en.wikipedia.org/wiki/Uluru"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما اسم هذه الصخرة الرملية الحمراء الضخمة في المناطق النائية من أستراليا؟",
+   "options": [],
+   "correct_answer": "أولورو",
+   "acceptable_answers": [
+    "صخرة آيرز",
+    "صخرة أيرز",
+    "اولورو"
+   ],
+   "explanation": "أولورو، وتُسمّى أيضًا صخرة آيرز، كتلة صخرية رملية عملاقة في وسط أستراليا، مقدسة لدى السكان الأصليين.",
+   "hint": "ترتفع من الصحراء المنبسطة قرب وسط أستراليا.",
+   "bonus": {
+    "question": "تقع أولورو في الإقليم الشمالي في أستراليا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تقع أولورو في جنوب الإقليم الشمالي، داخل منتزه أولورو-كاتا تجوتا الوطني."
+   }
+  }
+ },
+ {
+  "id": "P0000107",
+  "points": 200,
+  "subject": "Victoria Falls",
+  "type": "multiple_choice",
+  "question": "Which waterfall is shown in this photo?",
+  "options": [
+   "Victoria Falls",
+   "Angel Falls",
+   "Iguazu Falls",
+   "Kaieteur Falls"
+  ],
+  "correct_answer": "Victoria Falls",
+  "acceptable_answers": [],
+  "explanation": "This long curtain of water plunging into a narrow gorge is Victoria Falls on the border of Zambia and Zimbabwe.",
+  "hint": "It lies on the border of Zambia and Zimbabwe.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Victoria Falls is on the Nile River.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Victoria Falls is on the Zambezi River, not the Nile.",
+   "points": 100
+  },
+  "photo": {
+   "width": 659,
+   "height": 1024,
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg",
+   "focus": [
+    0.5,
+    0.47
+   ],
+   "file": "P0000107_93d9c12d.jpg"
+  },
+  "source": {
+   "title": "Victoria Falls",
+   "url": "https://en.wikipedia.org/wiki/Victoria_Falls"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما الشلال الظاهر في هذه الصورة؟",
+   "options": [
+    "شلالات فيكتوريا",
+    "شلال أنجل",
+    "شلالات إجوازو",
+    "شلال كايتور"
+   ],
+   "correct_answer": "شلالات فيكتوريا",
+   "acceptable_answers": [
+    "فيكتوريا",
+    "شلال فيكتوريا"
+   ],
+   "explanation": "هذا الستار الطويل من الماء الذي يهوي في وادٍ ضيق هو شلالات فيكتوريا على حدود زامبيا وزيمبابوي.",
+   "hint": "تقع على الحدود بين زامبيا وزيمبابوي.",
+   "bonus": {
+    "question": "تقع شلالات فيكتوريا على نهر النيل.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تقع شلالات فيكتوريا على نهر زامبيزي، لا على نهر النيل."
+   }
+  }
+ },
+ {
+  "id": "P0000108",
+  "points": 300,
+  "subject": "Alhambra",
+  "type": "multiple_choice",
+  "question": "Which palace is shown in this photo?",
+  "options": [
+   "Alcázar of Seville",
+   "Alhambra",
+   "Topkapı Palace",
+   "Aljafería Palace"
+  ],
+  "correct_answer": "Alhambra",
+  "acceptable_answers": [],
+  "explanation": "This is the Alhambra, the palace and fortress complex of the Nasrid rulers, begun in 1238.",
+  "hint": "It was built by the last Muslim dynasty of al-Andalus.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which Spanish city is the Alhambra?",
+   "options": [
+    "Seville",
+    "Córdoba",
+    "Toledo",
+    "Granada"
+   ],
+   "correct_answer": "Granada",
+   "acceptable_answers": [],
+   "explanation": "The Alhambra stands on a hill above the city of Granada in Andalusia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Jebulon",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg",
+   "focus": [
+    0.33,
+    0.48
+   ],
+   "file": "P0000108_e6666916.jpg"
+  },
+  "source": {
+   "title": "Alhambra",
+   "url": "https://en.wikipedia.org/wiki/Alhambra"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما القصر الظاهر في هذه الصورة؟",
+   "options": [
+    "قصر إشبيلية (ألكازار)",
+    "قصر الحمراء",
+    "قصر طوب قابي",
+    "قصر الجعفرية"
+   ],
+   "correct_answer": "قصر الحمراء",
+   "acceptable_answers": [
+    "الحمراء"
+   ],
+   "explanation": "هذا قصر الحمراء، مجمع القصور والقلعة الذي بدأ بناءه حكام بني نصر عام 1238.",
+   "hint": "بنته آخر سلالة مسلمة حكمت الأندلس.",
+   "bonus": {
+    "question": "في أي مدينة إسبانية يقع قصر الحمراء؟",
+    "options": [
+     "إشبيلية",
+     "قرطبة",
+     "طليطلة",
+     "غرناطة"
+    ],
+    "correct_answer": "غرناطة",
+    "acceptable_answers": [],
+    "explanation": "يقف قصر الحمراء على تلة تطل على مدينة غرناطة في الأندلس."
+   }
+  }
+ },
+ {
+  "id": "P0000109",
+  "points": 300,
+  "subject": "Atomium",
+  "type": "multiple_choice",
+  "question": "Which landmark is shown in this photo?",
+  "options": [
+   "Unisphere",
+   "Atomium",
+   "Montreal Biosphere",
+   "Tower of the Sun"
+  ],
+  "correct_answer": "Atomium",
+  "acceptable_answers": [],
+  "explanation": "The nine giant steel-clad spheres joined by tubes form the Atomium in Brussels.",
+  "hint": "It is made of nine giant steel-clad spheres.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Atomium was built for the 1958 World's Fair in Brussels.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was built for Expo 58, the 1958 Brussels World's Fair.",
+   "points": 100
+  },
+  "photo": {
+   "width": 813,
+   "height": 1024,
+   "author": "Trougnouf (Benoit Brummer)",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Atomium_during_civil_twilight_(DSCF1135).jpg",
+   "focus": [
+    0.5,
+    0.32
+   ],
+   "file": "P0000109_0f18feb3.jpg"
+  },
+  "source": {
+   "title": "Atomium",
+   "url": "https://en.wikipedia.org/wiki/Atomium"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما المعلم الظاهر في هذه الصورة؟",
+   "options": [
+    "يونيسفير",
+    "أتوميوم",
+    "القبة الحيوية في مونتريال",
+    "برج الشمس"
+   ],
+   "correct_answer": "أتوميوم",
+   "acceptable_answers": [
+    "الأتوميوم",
+    "اتوميوم"
+   ],
+   "explanation": "الكرات التسع العملاقة المكسوّة بالفولاذ والمتصلة بالأنابيب هي الأتوميوم في بروكسل.",
+   "hint": "يتكوّن من تسع كرات عملاقة مكسوّة بالفولاذ.",
+   "bonus": {
+    "question": "بُني الأتوميوم لمعرض بروكسل العالمي عام 1958.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "بُني لمعرض إكسبو 58، معرض بروكسل العالمي عام 1958."
+   }
+  }
+ },
+ {
+  "id": "P0000110",
+  "points": 300,
+  "subject": "Sultan Ahmed Mosque (Blue Mosque)",
+  "type": "text",
+  "question": "By what popular name is this Ottoman mosque in Istanbul known?",
+  "options": [],
+  "correct_answer": "Blue Mosque",
+  "acceptable_answers": [
+   "Sultan Ahmed Mosque",
+   "Sultanahmet Mosque",
+   "Sultan Ahmet Mosque"
+  ],
+  "explanation": "This Ottoman mosque with six minarets is popularly called the Blue Mosque after the blue Iznik tiles inside.",
+  "hint": "Its nickname is a colour, taken from the tiles inside.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Blue Mosque was built during the rule of Sultan Suleiman the Magnificent.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was built between 1609 and 1617 during the rule of Sultan Ahmed I, whose name it carries.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 863,
+   "author": "Pedro Szekely from Los Angeles, USA",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Istanbul_(34223582516)_(cropped).jpg",
+   "focus": [
+    0.52,
+    0.45
+   ],
+   "file": "P0000110_15f91a25.jpg"
+  },
+  "source": {
+   "title": "Blue Mosque",
+   "url": "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "بأي اسم شائع يُعرف هذا الجامع العثماني في إسطنبول؟",
+   "options": [],
+   "correct_answer": "الجامع الأزرق",
+   "acceptable_answers": [
+    "المسجد الأزرق",
+    "جامع السلطان أحمد",
+    "مسجد السلطان أحمد"
+   ],
+   "explanation": "هذا الجامع العثماني ذو المآذن الست يُسمّى شعبيًا الجامع الأزرق نسبةً إلى بلاط إزنيك الأزرق في داخله.",
+   "hint": "لقبه اسم لون مأخوذ من البلاط في داخله.",
+   "bonus": {
+    "question": "بُني الجامع الأزرق في عهد السلطان سليمان القانوني.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "بُني بين عامي 1609 و1617 في عهد السلطان أحمد الأول الذي يحمل اسمه."
+   }
+  }
+ },
+ {
+  "id": "P0000111",
+  "points": 300,
+  "subject": "Iguazu Falls",
+  "type": "multiple_choice",
+  "question": "Which waterfalls are shown in this photo?",
+  "options": [
+   "Iguazu Falls",
+   "Victoria Falls",
+   "Kaieteur Falls",
+   "Angel Falls"
+  ],
+  "correct_answer": "Iguazu Falls",
+  "acceptable_answers": [],
+  "explanation": "These are the Iguazu Falls, a long chain of waterfalls on the Iguazu River in South America.",
+  "hint": "They lie on the border of two South American countries.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Iguazu Falls lies on the border between Argentina and which country?",
+   "options": [
+    "Chile",
+    "Uruguay",
+    "Paraguay",
+    "Brazil"
+   ],
+   "correct_answer": "Brazil",
+   "acceptable_answers": [],
+   "explanation": "The falls divide the Argentine province of Misiones from the Brazilian state of Paraná.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 911,
+   "author": "Martin St-Amant ( S23678 )",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Iguazu_D%C3%A9cembre_2007_-_Panorama_8.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000111_680cfa6a.jpg"
+  },
+  "source": {
+   "title": "Iguazu Falls",
+   "url": "https://en.wikipedia.org/wiki/Iguazu_Falls"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما الشلالات الظاهرة في هذه الصورة؟",
+   "options": [
+    "شلالات إجوازو",
+    "شلالات فيكتوريا",
+    "شلال كايتور",
+    "شلال أنجل"
+   ],
+   "correct_answer": "شلالات إجوازو",
+   "acceptable_answers": [
+    "إجوازو",
+    "إيغوازو",
+    "شلالات إيغواسو",
+    "إيجواسو"
+   ],
+   "explanation": "هذه شلالات إجوازو، سلسلة طويلة من الشلالات على نهر إجوازو في أمريكا الجنوبية.",
+   "hint": "تقع على الحدود بين دولتين في أمريكا الجنوبية.",
+   "bonus": {
+    "question": "تقع شلالات إجوازو على الحدود بين الأرجنتين وأي دولة؟",
+    "options": [
+     "تشيلي",
+     "الأوروغواي",
+     "الباراغواي",
+     "البرازيل"
+    ],
+    "correct_answer": "البرازيل",
+    "acceptable_answers": [],
+    "explanation": "تفصل الشلالات بين مقاطعة ميسيونس الأرجنتينية وولاية بارانا البرازيلية."
+   }
+  }
+ },
+ {
+  "id": "P0000112",
+  "points": 300,
+  "subject": "Kinkaku-ji",
+  "type": "multiple_choice",
+  "question": "Which Japanese temple is shown in this photo?",
+  "options": [
+   "Ginkaku-ji",
+   "Kiyomizu-dera",
+   "Byōdō-in",
+   "Kinkaku-ji"
+  ],
+  "correct_answer": "Kinkaku-ji",
+  "acceptable_answers": [],
+  "explanation": "This pavilion beside a pond, its top two floors coated in gold leaf, is Kinkaku-ji, the Temple of the Golden Pavilion.",
+  "hint": "Its top two floors are coated in gold leaf.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which Japanese city is Kinkaku-ji?",
+   "options": [
+    "Kyoto",
+    "Tokyo",
+    "Osaka",
+    "Hiroshima"
+   ],
+   "correct_answer": "Kyoto",
+   "acceptable_answers": [],
+   "explanation": "Kinkaku-ji is a Zen Buddhist temple in Kyoto.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Nacaru",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg",
+   "focus": [
+    0.5,
+    0.47
+   ],
+   "file": "P0000112_84a8ddb7.jpg"
+  },
+  "source": {
+   "title": "Kinkaku-ji",
+   "url": "https://en.wikipedia.org/wiki/Kinkaku-ji"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما المعبد الياباني الظاهر في هذه الصورة؟",
+   "options": [
+    "غينكاكو-جي",
+    "كيوميزو-ديرا",
+    "بيودو-إن",
+    "كينكاكو-جي"
+   ],
+   "correct_answer": "كينكاكو-جي",
+   "acceptable_answers": [
+    "الجناح الذهبي",
+    "معبد الجناح الذهبي"
+   ],
+   "explanation": "هذا الجناح المطل على البركة، المغطى طابقاه العلويان بأوراق الذهب، هو كينكاكو-جي، معبد الجناح الذهبي.",
+   "hint": "طابقاه العلويان مغطّيان بأوراق الذهب.",
+   "bonus": {
+    "question": "في أي مدينة يابانية يقع كينكاكو-جي؟",
+    "options": [
+     "كيوتو",
+     "طوكيو",
+     "أوساكا",
+     "هيروشيما"
+    ],
+    "correct_answer": "كيوتو",
+    "acceptable_answers": [],
+    "explanation": "كينكاكو-جي معبد بوذي من مذهب زِن في مدينة كيوتو."
+   }
+  }
+ },
+ {
+  "id": "P0000113",
+  "points": 300,
+  "subject": "Moai of Easter Island",
+  "type": "text",
+  "question": "On which island do these giant carved stone figures stand?",
+  "options": [],
+  "correct_answer": "Easter Island",
+  "acceptable_answers": [
+   "Rapa Nui",
+   "Isla de Pascua"
+  ],
+  "explanation": "These are moai, the monolithic human figures carved by the Rapa Nui people on Easter Island in the Pacific.",
+  "hint": "It is a remote island in the south-eastern Pacific Ocean.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Easter Island belongs to which country?",
+   "options": [
+    "Peru",
+    "New Zealand",
+    "Chile",
+    "Ecuador"
+   ],
+   "correct_answer": "Chile",
+   "acceptable_answers": [],
+   "explanation": "Easter Island is a special territory of Chile.",
+   "points": 100
+  },
+  "photo": {
+   "width": 800,
+   "height": 600,
+   "author": "Ian Sewell",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:AhuTongariki.JPG",
+   "focus": [
+    0.35,
+    0.47
+   ],
+   "file": "P0000113_992e5ee9.jpg"
+  },
+  "source": {
+   "title": "Moai",
+   "url": "https://en.wikipedia.org/wiki/Moai"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "على أي جزيرة تقف هذه التماثيل الحجرية العملاقة المنحوتة؟",
+   "options": [],
+   "correct_answer": "جزيرة القيامة",
+   "acceptable_answers": [
+    "جزيرة الفصح",
+    "رابا نوي",
+    "جزيرة إيستر"
+   ],
+   "explanation": "هذه تماثيل مواي، وهي تماثيل بشرية من كتلة حجرية واحدة نحتها شعب رابا نوي في جزيرة القيامة بالمحيط الهادئ.",
+   "hint": "هي جزيرة نائية في جنوب شرق المحيط الهادئ.",
+   "bonus": {
+    "question": "تتبع جزيرة القيامة أي دولة؟",
+    "options": [
+     "بيرو",
+     "نيوزيلندا",
+     "تشيلي",
+     "الإكوادور"
+    ],
+    "correct_answer": "تشيلي",
+    "acceptable_answers": [],
+    "explanation": "جزيرة القيامة إقليم خاص تابع لتشيلي."
+   }
+  }
+ },
+ {
+  "id": "P0000114",
+  "points": 300,
+  "subject": "Mont-Saint-Michel",
+  "type": "true_false",
+  "question": "This tidal island crowned by an abbey lies off the coast of Italy.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is Mont-Saint-Michel, a tidal island with a medieval abbey off the coast of France.",
+  "hint": "At high tide the sea surrounds it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Mont-Saint-Michel lies off the coast of which French region?",
+   "options": [
+    "Provence",
+    "Normandy",
+    "Alsace",
+    "Burgundy"
+   ],
+   "correct_answer": "Normandy",
+   "acceptable_answers": [],
+   "explanation": "Mont-Saint-Michel is a tidal island in Normandy, near the mouth of the Couesnon River.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Amaustan",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_vu_du_ciel.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000114_a90762ba.jpg"
+  },
+  "source": {
+   "title": "Mont-Saint-Michel",
+   "url": "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "تقع هذه الجزيرة المدّية التي يعلوها دير قبالة سواحل إيطاليا.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه مون سان ميشيل، جزيرة مدّية يعلوها دير من العصور الوسطى قبالة ساحل فرنسا.",
+   "hint": "يحيط بها البحر وقت المدّ.",
+   "bonus": {
+    "question": "تقع مون سان ميشيل قبالة ساحل أي منطقة فرنسية؟",
+    "options": [
+     "بروفانس",
+     "نورماندي",
+     "الألزاس",
+     "بورغونيا"
+    ],
+    "correct_answer": "نورماندي",
+    "acceptable_answers": [],
+    "explanation": "مون سان ميشيل جزيرة مدّية في نورماندي قرب مصب نهر كويسنون."
+   }
+  }
+ },
+ {
+  "id": "P0000115",
+  "points": 300,
+  "subject": "Potala Palace",
+  "type": "multiple_choice",
+  "question": "Which palace is shown in this photo?",
+  "options": [
+   "Punakha Dzong",
+   "Leh Palace",
+   "Potala Palace",
+   "Jokhang Temple"
+  ],
+  "correct_answer": "Potala Palace",
+  "acceptable_answers": [],
+  "explanation": "The white and red palace rising up a hillside is the Potala Palace, the former winter palace of the Dalai Lamas.",
+  "hint": "It was the winter home of the Dalai Lamas.",
+  "bonus": {
+   "type": "text",
+   "question": "In which city is the Potala Palace?",
+   "options": [],
+   "correct_answer": "Lhasa",
+   "acceptable_answers": [],
+   "explanation": "The Potala Palace stands on Red Hill in the centre of Lhasa, Tibet.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Ondřej Žváček",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Potala.jpg",
+   "focus": [
+    0.45,
+    0.2
+   ],
+   "file": "P0000115_a346d5ee.jpg"
+  },
+  "source": {
+   "title": "Potala Palace",
+   "url": "https://en.wikipedia.org/wiki/Potala_Palace"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما القصر الظاهر في هذه الصورة؟",
+   "options": [
+    "قلعة بوناخا",
+    "قصر ليه",
+    "قصر بوتالا",
+    "معبد جوكانغ"
+   ],
+   "correct_answer": "قصر بوتالا",
+   "acceptable_answers": [
+    "بوتالا"
+   ],
+   "explanation": "القصر الأبيض والأحمر الصاعد على سفح التلة هو قصر بوتالا، القصر الشتوي السابق للدالاي لاما.",
+   "hint": "كان المقر الشتوي للدالاي لاما.",
+   "bonus": {
+    "question": "في أي مدينة يقع قصر بوتالا؟",
+    "options": [],
+    "correct_answer": "لاسا",
+    "acceptable_answers": [
+     "لهاسا"
+    ],
+    "explanation": "يقف قصر بوتالا على التلة الحمراء في وسط مدينة لاسا في التبت."
+   }
+  }
+ },
+ {
+  "id": "P0000116",
+  "points": 300,
+  "subject": "St. Peter's Basilica",
+  "type": "multiple_choice",
+  "question": "Which church is shown in this photo?",
+  "options": [
+   "St Paul's Cathedral",
+   "Les Invalides",
+   "St. Peter's Basilica",
+   "Florence Cathedral"
+  ],
+  "correct_answer": "St. Peter's Basilica",
+  "acceptable_answers": [],
+  "explanation": "This great domed Renaissance church is St. Peter's Basilica in Vatican City.",
+  "hint": "It stands in Vatican City, an independent state inside Rome.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which century was the present St. Peter's Basilica completed?",
+   "options": [
+    "15th century",
+    "16th century",
+    "17th century",
+    "18th century"
+   ],
+   "correct_answer": "17th century",
+   "acceptable_answers": [],
+   "explanation": "Construction began in 1506 and was completed in 1626, in the 17th century.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 534,
+   "author": "Alvesgaspar",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "file": "P0000116_b677e69d.jpg"
+  },
+  "source": {
+   "title": "St. Peter's Basilica",
+   "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما الكنيسة الظاهرة في هذه الصورة؟",
+   "options": [
+    "كاتدرائية القديس بولس",
+    "قصر الأنفاليد",
+    "كاتدرائية القديس بطرس",
+    "كاتدرائية فلورنسا"
+   ],
+   "correct_answer": "كاتدرائية القديس بطرس",
+   "acceptable_answers": [
+    "بازيليكا القديس بطرس",
+    "كنيسة القديس بطرس"
+   ],
+   "explanation": "هذه الكنيسة الكبيرة ذات القبة من عصر النهضة هي كاتدرائية القديس بطرس في مدينة الفاتيكان.",
+   "hint": "تقع في مدينة الفاتيكان، الدولة المستقلة داخل روما.",
+   "bonus": {
+    "question": "في أي قرن اكتمل بناء كاتدرائية القديس بطرس الحالية؟",
+    "options": [
+     "القرن الخامس عشر",
+     "القرن السادس عشر",
+     "القرن السابع عشر",
+     "القرن الثامن عشر"
+    ],
+    "correct_answer": "القرن السابع عشر",
+    "acceptable_answers": [],
+    "explanation": "بدأ البناء عام 1506 واكتمل عام 1626، أي في القرن السابع عشر."
+   }
+  }
+ },
+ {
+  "id": "P0000117",
+  "points": 400,
+  "subject": "Borobudur",
+  "type": "multiple_choice",
+  "question": "Which Buddhist monument is shown in this photo?",
+  "options": [
+   "Prambanan",
+   "Borobudur",
+   "Bagan",
+   "Wat Arun"
+  ],
+  "correct_answer": "Borobudur",
+  "acceptable_answers": [],
+  "explanation": "The bell-shaped stupas on stepped stone terraces belong to Borobudur, a 9th-century Buddhist temple.",
+  "hint": "Its top platforms hold 72 perforated, bell-shaped stupas.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country is Borobudur?",
+   "options": [
+    "Thailand",
+    "Cambodia",
+    "Indonesia",
+    "Myanmar"
+   ],
+   "correct_answer": "Indonesia",
+   "acceptable_answers": [],
+   "explanation": "Borobudur is in Magelang Regency, Central Java, Indonesia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Heri nugroho",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pradaksina.jpg",
+   "focus": [
+    0.5,
+    0.27
+   ],
+   "file": "P0000117_db2866a8.jpg"
+  },
+  "source": {
+   "title": "Borobudur",
+   "url": "https://en.wikipedia.org/wiki/Borobudur"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما النصب البوذي الظاهر في هذه الصورة؟",
+   "options": [
+    "برامبانان",
+    "بوروبودور",
+    "باغان",
+    "وات أرون"
+   ],
+   "correct_answer": "بوروبودور",
+   "acceptable_answers": [
+    "بوروبدور"
+   ],
+   "explanation": "القباب الجرسية على المصاطب الحجرية المدرّجة هي معبد بوروبودور البوذي من القرن التاسع.",
+   "hint": "تحمل منصاته العليا 72 قبة جرسية مثقّبة.",
+   "bonus": {
+    "question": "في أي دولة يقع بوروبودور؟",
+    "options": [
+     "تايلاند",
+     "كمبوديا",
+     "إندونيسيا",
+     "ميانمار"
+    ],
+    "correct_answer": "إندونيسيا",
+    "acceptable_answers": [],
+    "explanation": "يقع بوروبودور في منطقة ماغيلانغ بجاوة الوسطى في إندونيسيا."
+   }
+  }
+ },
+ {
+  "id": "P0000118",
+  "points": 400,
+  "subject": "Church of Saint George, Lalibela",
+  "type": "multiple_choice",
+  "question": "Which landmark, carved down into solid rock, is shown in this photo?",
+  "options": [
+   "Kailasa Temple, Ellora",
+   "Church of Saint George, Lalibela",
+   "Abu Simbel",
+   "Göreme Open-Air Museum"
+  ],
+  "correct_answer": "Church of Saint George, Lalibela",
+  "acceptable_answers": [],
+  "explanation": "This church carved down into a single block of rock is the Church of Saint George in Lalibela.",
+  "hint": "It is one of eleven churches cut from solid rock in the same town.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country is the rock-hewn Church of Saint George?",
+   "options": [
+    "Egypt",
+    "Sudan",
+    "Eritrea",
+    "Ethiopia"
+   ],
+   "correct_answer": "Ethiopia",
+   "acceptable_answers": [],
+   "explanation": "It is one of the rock-hewn churches of Lalibela in the Amhara Region of Ethiopia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 887,
+   "author": "Sailko",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lalibela,_san_giorgio,_esterno_24.jpg",
+   "focus": [
+    0.55,
+    0.42
+   ],
+   "file": "P0000118_76e5f4a7.jpg"
+  },
+  "source": {
+   "title": "Church of Saint George, Lalibela",
+   "url": "https://en.wikipedia.org/wiki/Church_of_Saint_George,_Lalibela"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما المعلم المنحوت في الصخر الصلد إلى الأسفل الظاهر في هذه الصورة؟",
+   "options": [
+    "معبد كايلاسا في إلورا",
+    "كنيسة القديس جرجس في لاليبيلا",
+    "معبد أبو سمبل",
+    "متحف غوريمة المفتوح"
+   ],
+   "correct_answer": "كنيسة القديس جرجس في لاليبيلا",
+   "acceptable_answers": [
+    "كنيسة القديس جورج",
+    "لاليبيلا"
+   ],
+   "explanation": "هذه الكنيسة المنحوتة إلى الأسفل في كتلة صخرية واحدة هي كنيسة القديس جرجس في لاليبيلا.",
+   "hint": "هي واحدة من إحدى عشرة كنيسة منحوتة في الصخر الصلد في البلدة نفسها.",
+   "bonus": {
+    "question": "في أي دولة تقع كنيسة القديس جرجس المنحوتة في الصخر؟",
+    "options": [
+     "مصر",
+     "السودان",
+     "إريتريا",
+     "إثيوبيا"
+    ],
+    "correct_answer": "إثيوبيا",
+    "acceptable_answers": [],
+    "explanation": "هي إحدى كنائس لاليبيلا المنحوتة في الصخر في إقليم أمهرة بإثيوبيا."
+   }
+  }
+ },
+ {
+  "id": "P0000119",
+  "points": 400,
+  "subject": "Golden Temple",
+  "type": "multiple_choice",
+  "question": "Which temple is shown in this photo?",
+  "options": [
+   "Golden Temple",
+   "Akshardham",
+   "Lotus Temple",
+   "Meenakshi Temple"
+  ],
+  "correct_answer": "Golden Temple",
+  "acceptable_answers": [],
+  "explanation": "The gilded temple in the middle of a holy pool is the Golden Temple, the holiest site of Sikhism.",
+  "hint": "It is the most important place of worship for Sikhs.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which Indian city is the Golden Temple?",
+   "options": [
+    "Amritsar",
+    "New Delhi",
+    "Jaipur",
+    "Mumbai"
+   ],
+   "correct_answer": "Amritsar",
+   "acceptable_answers": [],
+   "explanation": "The Golden Temple stands in Amritsar in the state of Punjab, India.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Shagil Kannur",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Golden_Temple_of_Amrithsar_7.jpg",
+   "focus": [
+    0.45,
+    0.3
+   ],
+   "file": "P0000119_6b057160.jpg"
+  },
+  "source": {
+   "title": "Golden Temple",
+   "url": "https://en.wikipedia.org/wiki/Golden_Temple"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما المعبد الظاهر في هذه الصورة؟",
+   "options": [
+    "المعبد الذهبي",
+    "معبد أكشاردهام",
+    "معبد اللوتس",
+    "معبد ميناكشي"
+   ],
+   "correct_answer": "المعبد الذهبي",
+   "acceptable_answers": [],
+   "explanation": "المعبد المذهّب وسط البركة المقدسة هو المعبد الذهبي، أقدس مواقع السيخ.",
+   "hint": "هو أهم مكان عبادة لدى السيخ.",
+   "bonus": {
+    "question": "في أي مدينة هندية يقع المعبد الذهبي؟",
+    "options": [
+     "أمريتسار",
+     "نيودلهي",
+     "جايبور",
+     "مومباي"
+    ],
+    "correct_answer": "أمريتسار",
+    "acceptable_answers": [],
+    "explanation": "يقع المعبد الذهبي في مدينة أمريتسار بولاية البنجاب في الهند."
+   }
+  }
+ },
+ {
+  "id": "P0000120",
+  "points": 400,
+  "subject": "Great Mosque of Djenné",
+  "type": "text",
+  "question": "What is the name of this famous mud-brick mosque in West Africa?",
+  "options": [],
+  "correct_answer": "Great Mosque of Djenné",
+  "acceptable_answers": [
+   "Djenné Mosque",
+   "Djenne Mosque",
+   "Great Mosque of Djenne",
+   "Djenné",
+   "Djenne"
+  ],
+  "explanation": "This is the Great Mosque of Djenné, built of sun-dried mud bricks with wooden beams sticking out of the walls.",
+  "hint": "It is named after the town where it stands.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country is the Great Mosque of Djenné?",
+   "options": [
+    "Niger",
+    "Senegal",
+    "Mali",
+    "Burkina Faso"
+   ],
+   "correct_answer": "Mali",
+   "acceptable_answers": [],
+   "explanation": "The mosque stands in the town of Djenné in Mali.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 681,
+   "author": "Ruud Zwart",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg",
+   "focus": [
+    0.42,
+    0.3
+   ],
+   "file": "P0000120_b43498a2.jpg"
+  },
+  "source": {
+   "title": "Great Mosque of Djenné",
+   "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما اسم هذا الجامع الطيني الشهير في غرب أفريقيا؟",
+   "options": [],
+   "correct_answer": "جامع جينيه الكبير",
+   "acceptable_answers": [
+    "جامع جينيه",
+    "مسجد جينيه",
+    "مسجد جيني",
+    "جينيه",
+    "جيني"
+   ],
+   "explanation": "هذا جامع جينيه الكبير، المبني من الطوب الطيني المجفف بالشمس وتبرز من جدرانه عوارض خشبية.",
+   "hint": "سُمّي باسم البلدة التي يقع فيها.",
+   "bonus": {
+    "question": "في أي دولة يقع جامع جينيه الكبير؟",
+    "options": [
+     "النيجر",
+     "السنغال",
+     "مالي",
+     "بوركينا فاسو"
+    ],
+    "correct_answer": "مالي",
+    "acceptable_answers": [],
+    "explanation": "يقع الجامع في بلدة جينيه في مالي."
+   }
+  }
+ },
+ {
+  "id": "P0000121",
+  "points": 500,
+  "subject": "Great Zimbabwe",
+  "type": "multiple_choice",
+  "question": "Which ancient stone city is shown in this photo?",
+  "options": [
+   "Great Zimbabwe",
+   "Aksum",
+   "Kilwa Kisiwani",
+   "Mapungubwe"
+  ],
+  "correct_answer": "Great Zimbabwe",
+  "acceptable_answers": [],
+  "explanation": "These curving stone walls belong to Great Zimbabwe, a medieval city first settled by ancestral Shona people.",
+  "hint": "It was the capital of a medieval kingdom in southern Africa.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The high walls of Great Zimbabwe's Great Enclosure were built with mortar.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "They are dry-stone walls, built without any mortar.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Andrew Moore from Johannesburg, South Africa",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Conical_Tower_-_Great_Enclosure_III_(33736918448).jpg",
+   "focus": [
+    0.38,
+    0.38
+   ],
+   "file": "P0000121_c1dd4dae.jpg"
+  },
+  "source": {
+   "title": "Great Zimbabwe",
+   "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما المدينة الحجرية القديمة الظاهرة في هذه الصورة؟",
+   "options": [
+    "زيمبابوي العظمى",
+    "أكسوم",
+    "كيلوا كيسيواني",
+    "مابونغوبوي"
+   ],
+   "correct_answer": "زيمبابوي العظمى",
+   "acceptable_answers": [
+    "زيمبابوي الكبرى"
+   ],
+   "explanation": "هذه الأسوار الحجرية المنحنية تعود إلى زيمبابوي العظمى، مدينة من العصور الوسطى استوطنها أسلاف شعب الشونا.",
+   "hint": "كانت عاصمة مملكة في الجنوب الأفريقي في العصور الوسطى.",
+   "bonus": {
+    "question": "بُنيت الأسوار العالية للحرم الكبير في زيمبابوي العظمى باستخدام الملاط.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "هي أسوار من الحجر الجاف، بُنيت دون أي ملاط."
+   }
+  }
+ },
+ {
+  "id": "P0000122",
+  "points": 500,
+  "subject": "Hallgrímskirkja",
+  "type": "multiple_choice",
+  "question": "Which church is shown in this photo?",
+  "options": [
+   "Grundtvig's Church",
+   "Hallgrímskirkja",
+   "Arctic Cathedral",
+   "Nidaros Cathedral"
+  ],
+  "correct_answer": "Hallgrímskirkja",
+  "acceptable_answers": [],
+  "explanation": "This is Hallgrímskirkja, the Lutheran church in Reykjavík known for its tall, stepped tower, completed in 1986.",
+  "hint": "It stands in Reykjavík and was completed in 1986.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Hallgrímskirkja is named after which kind of person?",
+   "options": [
+    "A Viking explorer",
+    "A king of Iceland",
+    "A poet and clergyman",
+    "The church's architect"
+   ],
+   "correct_answer": "A poet and clergyman",
+   "acceptable_answers": [],
+   "explanation": "It is named after Hallgrímur Pétursson (1614-1674), an Icelandic poet and cleric who wrote the Passion Hymns.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 899,
+   "author": "Steinninn",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hallgrimskirkja_mai_2026.jpg",
+   "focus": [
+    0.42,
+    0.3
+   ],
+   "file": "P0000122_94fb69de.jpg"
+  },
+  "source": {
+   "title": "Hallgrímskirkja",
+   "url": "https://en.wikipedia.org/wiki/Hallgr%C3%ADmskirkja"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما الكنيسة الظاهرة في هذه الصورة؟",
+   "options": [
+    "كنيسة غروندتفيغ",
+    "هالغريمسكيركيا",
+    "كاتدرائية القطب الشمالي",
+    "كاتدرائية نيداروس"
+   ],
+   "correct_answer": "هالغريمسكيركيا",
+   "acceptable_answers": [
+    "كنيسة هالغريمسكيركيا"
+   ],
+   "explanation": "هذه كنيسة هالغريمسكيركيا اللوثرية في ريكيافيك، المعروفة ببرجها المدرّج الشاهق، واكتمل بناؤها عام 1986.",
+   "hint": "تقع في ريكيافيك واكتمل بناؤها عام 1986.",
+   "bonus": {
+    "question": "سُمّيت كنيسة هالغريمسكيركيا على اسم أي نوع من الأشخاص؟",
+    "options": [
+     "مستكشف من الفايكنغ",
+     "ملك لآيسلندا",
+     "شاعر ورجل دين",
+     "مهندس الكنيسة المعماري"
+    ],
+    "correct_answer": "شاعر ورجل دين",
+    "acceptable_answers": [],
+    "explanation": "سُمّيت على اسم هالغريمور بيتورسون (1614-1674)، الشاعر ورجل الدين الآيسلندي مؤلف ترانيم الآلام."
+   }
+  }
+ },
+ {
+  "id": "P0000123",
+  "points": 500,
+  "subject": "Shwedagon Pagoda",
+  "type": "multiple_choice",
+  "question": "Which golden Buddhist monument is shown in this photo?",
+  "options": [
+   "Wat Arun",
+   "Boudhanath Stupa",
+   "Wat Phra That Doi Suthep",
+   "Shwedagon Pagoda"
+  ],
+  "correct_answer": "Shwedagon Pagoda",
+  "acceptable_answers": [],
+  "explanation": "This gilded stupa is the Shwedagon Pagoda, the most sacred Buddhist pagoda in Myanmar.",
+  "hint": "Its huge stupa is covered in gold and stands on a hill.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which city is the Shwedagon Pagoda?",
+   "options": [
+    "Mandalay",
+    "Bangkok",
+    "Yangon",
+    "Vientiane"
+   ],
+   "correct_answer": "Yangon",
+   "acceptable_answers": [],
+   "explanation": "The Shwedagon Pagoda stands on Singuttara Hill in Yangon, Myanmar.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 658,
+   "author": "Bjørn Christian Tørrissen",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shwedagon_Pagoda_2017.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000123_47ba67b9.jpg"
+  },
+  "source": {
+   "title": "Shwedagon Pagoda",
+   "url": "https://en.wikipedia.org/wiki/Shwedagon_Pagoda"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما النصب البوذي الذهبي الظاهر في هذه الصورة؟",
+   "options": [
+    "وات أرون",
+    "ستوبا بوداناث",
+    "وات فرا ذات دوي سوتيب",
+    "معبد شويداغون"
+   ],
+   "correct_answer": "معبد شويداغون",
+   "acceptable_answers": [
+    "شويداغون",
+    "باغودا شويداغون",
+    "شويداجون"
+   ],
+   "explanation": "هذه الستوبا المذهّبة هي معبد شويداغون، أقدس المعابد البوذية في ميانمار.",
+   "hint": "ستوبته الضخمة مغطاة بالذهب وتقف على تلة.",
+   "bonus": {
+    "question": "في أي مدينة يقع معبد شويداغون؟",
+    "options": [
+     "ماندالاي",
+     "بانكوك",
+     "يانغون",
+     "فيينتيان"
+    ],
+    "correct_answer": "يانغون",
+    "acceptable_answers": [],
+    "explanation": "يقف معبد شويداغون على تلة سينغوتارا في يانغون بميانمار."
+   }
+  }
+ },
+ {
+  "id": "P0000124",
+  "points": 500,
+  "subject": "Sigiriya",
+  "type": "text",
+  "question": "What is the name of this ancient rock fortress, built on top of a huge granite rock?",
+  "options": [],
+  "correct_answer": "Sigiriya",
+  "acceptable_answers": [
+   "Lion Rock",
+   "Sigiri",
+   "Sigiriya Rock"
+  ],
+  "explanation": "Sigiriya, or Lion Rock, is an ancient fortress and palace built on top of a tall granite rock.",
+  "hint": "A 5th-century king built his palace on its summit.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country is Sigiriya?",
+   "options": [
+    "India",
+    "Sri Lanka",
+    "Thailand",
+    "Myanmar"
+   ],
+   "correct_answer": "Sri Lanka",
+   "acceptable_answers": [],
+   "explanation": "Sigiriya is in the Matale District of Sri Lanka's Central Province.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 575,
+   "author": "dronepicr",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sigiriya_Luftbild_(29781064900).jpg",
+   "focus": [
+    0.57,
+    0.45
+   ],
+   "file": "P0000124_70511ab9.jpg"
+  },
+  "source": {
+   "title": "Sigiriya",
+   "url": "https://en.wikipedia.org/wiki/Sigiriya"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:23:17",
+  "ar": {
+   "question": "ما اسم هذه القلعة الصخرية القديمة المبنية فوق صخرة غرانيتية ضخمة؟",
+   "options": [],
+   "correct_answer": "سيجيريا",
+   "acceptable_answers": [
+    "سيغيريا",
+    "صخرة الأسد",
+    "سيجريا"
+   ],
+   "explanation": "سيجيريا أو صخرة الأسد قلعة وقصر قديمان بُنيا فوق صخرة غرانيتية شاهقة.",
+   "hint": "بنى ملك في القرن الخامس قصره على قمتها.",
+   "bonus": {
+    "question": "في أي دولة تقع سيجيريا؟",
+    "options": [
+     "الهند",
+     "سريلانكا",
+     "تايلاند",
+     "ميانمار"
+    ],
+    "correct_answer": "سريلانكا",
+    "acceptable_answers": [],
+    "explanation": "تقع سيجيريا في منطقة ماتالي بالمقاطعة الوسطى في سريلانكا."
+   }
+  }
  }
 ]

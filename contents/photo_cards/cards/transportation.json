@@ -1,0 +1,3433 @@
+[
+ {
+  "id": "P0000270",
+  "points": 100,
+  "subject": "Airbus A380",
+  "type": "multiple_choice",
+  "question": "Which giant airliner, with two full-length passenger decks, is shown in this photo?",
+  "options": [
+   "Airbus A380",
+   "Boeing 747",
+   "Boeing 777",
+   "Airbus A350"
+  ],
+  "correct_answer": "Airbus A380",
+  "acceptable_answers": [],
+  "explanation": "Two rows of windows along the whole fuselage mark the Airbus A380, the only full-length double-deck jet airliner.",
+  "hint": "It first carried passengers in 2007, with Singapore Airlines.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Airbus A380 has two engines.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The A380 is a four-engined airliner (a quadjet).",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Julian Herzog ( Website )",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Emirates_Airbus_A380-861_A6-EER_MUC_2015_04.jpg",
+   "focus": [
+    0.3,
+    0.42
+   ],
+   "file": "P0000270_a38e5394.jpg"
+  },
+  "source": {
+   "title": "Airbus A380",
+   "url": "https://en.wikipedia.org/wiki/Airbus_A380"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما الطائرة العملاقة ذات الطابقين الكاملين للركاب الظاهرة في هذه الصورة؟",
+   "options": [
+    "إيرباص A380",
+    "بوينغ 747",
+    "بوينغ 777",
+    "إيرباص A350"
+   ],
+   "correct_answer": "إيرباص A380",
+   "acceptable_answers": [
+    "A380",
+    "ايرباص 380"
+   ],
+   "explanation": "صفّا النوافذ على طول جسم الطائرة كله يميزان إيرباص A380، طائرة الركاب النفاثة الوحيدة ذات الطابقين الكاملين.",
+   "hint": "نقلت الركاب أول مرة عام 2007 مع الخطوط الجوية السنغافورية.",
+   "bonus": {
+    "question": "لطائرة إيرباص A380 محركان.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "إيرباص A380 طائرة بأربعة محركات."
+   }
+  }
+ },
+ {
+  "id": "P0000271",
+  "points": 100,
+  "subject": "San Francisco cable car",
+  "type": "multiple_choice",
+  "question": "What is this famous kind of San Francisco streetcar, pulled along by a moving steel rope under the street, called?",
+  "options": [
+   "Cable car",
+   "Monorail",
+   "Trolleybus",
+   "Funicular"
+  ],
+  "correct_answer": "Cable car",
+  "acceptable_answers": [],
+  "explanation": "San Francisco's cable cars grip a steel cable that runs constantly in a slot under the street, which pulls them up the city's steep hills.",
+  "hint": "The steel rope that pulls it gives it its name.",
+  "bonus": {
+   "type": "true_false",
+   "question": "San Francisco's cable cars began running in the 1870s.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The first line, on Clay Street, opened in 1873.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 570,
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:San_Francisco_(California,_USA),_Cable_Car_--_2012_--_4180.jpg",
+   "focus": [
+    0.57,
+    0.6
+   ],
+   "file": "P0000271_9d34ba06.jpg"
+  },
+  "source": {
+   "title": "San Francisco cable car system",
+   "url": "https://en.wikipedia.org/wiki/San_Francisco_cable_car_system"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما اسم هذا النوع الشهير من عربات الشوارع في سان فرانسيسكو، الذي يجرّه حبل فولاذي متحرك تحت الشارع؟",
+   "options": [
+    "عربة الكابل (كيبل كار)",
+    "القطار الأحادي (مونوريل)",
+    "الحافلة الكهربائية (ترولي باص)",
+    "القطار الجبلي المائل (فونيكولار)"
+   ],
+   "correct_answer": "عربة الكابل (كيبل كار)",
+   "acceptable_answers": [],
+   "explanation": "تمسك عربات الكابل في سان فرانسيسكو بحبل فولاذي يدور باستمرار في مجرى تحت الشارع، فيجرّها صعودًا على تلال المدينة الشديدة الانحدار.",
+   "hint": "الحبل الفولاذي الذي يجرّها هو مصدر اسمها.",
+   "bonus": {
+    "question": "بدأت عربات الكابل في سان فرانسيسكو العمل في سبعينيات القرن التاسع عشر.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "افتُتح أول خط، في شارع كلاي، عام 1873."
+   }
+  }
+ },
+ {
+  "id": "P0000272",
+  "points": 100,
+  "subject": "Concorde",
+  "type": "multiple_choice",
+  "question": "Which famous supersonic airliner is shown in this photo?",
+  "options": [
+   "Concorde",
+   "Tupolev Tu-144",
+   "Boeing 2707",
+   "Lockheed L-2000"
+  ],
+  "correct_answer": "Concorde",
+  "acceptable_answers": [],
+  "explanation": "The slim delta-wing body and the nose that droops down for take-off and landing belong to Concorde, the Anglo-French supersonic airliner.",
+  "hint": "It cruised at twice the speed of sound.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Concorde made its last passenger flights in 2003.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Air France and British Airways retired Concorde in 2003.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 591,
+   "author": "Spaceaero2",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Concorde_1_94-9-5_kix_(cropped).jpg",
+   "focus": [
+    0.82,
+    0.45
+   ],
+   "file": "P0000272_8311c716.jpg"
+  },
+  "source": {
+   "title": "Concorde",
+   "url": "https://en.wikipedia.org/wiki/Concorde"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما الطائرة الأسرع من الصوت الشهيرة الظاهرة في هذه الصورة؟",
+   "options": [
+    "كونكورد",
+    "توبوليف تو-144",
+    "بوينغ 2707",
+    "لوكهيد L-2000"
+   ],
+   "correct_answer": "كونكورد",
+   "acceptable_answers": [
+    "الكونكورد"
+   ],
+   "explanation": "الجسم النحيل والجناح المثلث والأنف الذي ينخفض عند الإقلاع والهبوط تميز الكونكورد، الطائرة البريطانية الفرنسية الأسرع من الصوت.",
+   "hint": "كانت تطير بضعف سرعة الصوت.",
+   "bonus": {
+    "question": "قامت الكونكورد بآخر رحلاتها للركاب عام 2003.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أوقفت الخطوط الجوية الفرنسية والبريطانية تشغيل الكونكورد عام 2003."
+   }
+  }
+ },
+ {
+  "id": "P0000273",
+  "points": 100,
+  "subject": "Container ship",
+  "type": "true_false",
+  "question": "Ships like this carry goods in standard-size steel boxes that can be lifted straight onto lorries and trains.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This is a container ship: its cargo travels in standard shipping containers, which are moved between ships, trucks and trains without unpacking.",
+  "hint": "Look at the coloured boxes stacked on deck.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What are the giant machines on the quay that lift the boxes on and off the ship?",
+   "options": [
+    "Cranes",
+    "Forklifts",
+    "Conveyor belts",
+    "Elevators"
+   ],
+   "correct_answer": "Cranes",
+   "acceptable_answers": [],
+   "explanation": "Huge container (gantry) cranes on the quay lift each container on or off the ship.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Calistemon",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Container_ship_Express_Black_Sea_in_Fremantle_Harbour,_April_2026_01.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0000273_d9ce26fe.jpg"
+  },
+  "source": {
+   "title": "Container ship",
+   "url": "https://en.wikipedia.org/wiki/Container_ship"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "تنقل سفن مثل هذه البضائع في صناديق فولاذية بمقاسات موحدة يمكن رفعها مباشرة إلى الشاحنات والقطارات.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذه سفينة حاويات: تُنقل حمولتها في حاويات شحن موحدة تنتقل بين السفن والشاحنات والقطارات من دون تفريغها.",
+   "hint": "انظر إلى الصناديق الملونة المكدسة على السطح.",
+   "bonus": {
+    "question": "ما الآلات العملاقة على الرصيف التي ترفع الصناديق إلى السفينة ومنها؟",
+    "options": [
+     "الرافعات",
+     "الرافعات الشوكية",
+     "السيور الناقلة",
+     "المصاعد"
+    ],
+    "correct_answer": "الرافعات",
+    "acceptable_answers": [],
+    "explanation": "ترفع رافعات الحاويات (الجسرية) الضخمة على الرصيف كل حاوية إلى السفينة أو منها."
+   }
+  }
+ },
+ {
+  "id": "P0000274",
+  "points": 100,
+  "subject": "Dubai Metro",
+  "type": "multiple_choice",
+  "question": "In which city does this elevated metro run beside a row of skyscrapers?",
+  "options": [
+   "Dubai",
+   "Doha",
+   "Riyadh",
+   "Singapore"
+  ],
+  "correct_answer": "Dubai",
+  "acceptable_answers": [],
+  "explanation": "This is a Dubai Metro Red Line train on the elevated track along Sheikh Zayed Road, next to the Emirates Towers.",
+  "hint": "The city hosted the Expo 2020 world fair.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Dubai Metro trains are driven by a driver sitting in a front cab.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Dubai Metro is fully automated and driverless, so passengers can sit right at the front window.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 749,
+   "author": "Tim Adams",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:5018_Dubai_Metro_in_Dubai_UAE.png",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "file": "P0000274_2ae25d0b.jpg"
+  },
+  "source": {
+   "title": "Dubai Metro",
+   "url": "https://en.wikipedia.org/wiki/Dubai_Metro"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "في أي مدينة يسير هذا المترو المرتفع بجانب صف من ناطحات السحاب؟",
+   "options": [
+    "دبي",
+    "الدوحة",
+    "الرياض",
+    "سنغافورة"
+   ],
+   "correct_answer": "دبي",
+   "acceptable_answers": [],
+   "explanation": "هذا قطار من الخط الأحمر لمترو دبي على المسار المرتفع بمحاذاة شارع الشيخ زايد، بجوار أبراج الإمارات.",
+   "hint": "استضافت المدينة معرض إكسبو 2020 العالمي.",
+   "bonus": {
+    "question": "يقود قطارات مترو دبي سائق يجلس في مقصورة أمامية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "مترو دبي آلي بالكامل ومن دون سائق، ولذلك يستطيع الركاب الجلوس عند النافذة الأمامية مباشرة."
+   }
+  }
+ },
+ {
+  "id": "P0000275",
+  "points": 100,
+  "subject": "Venetian gondola",
+  "type": "text",
+  "question": "What is the name of this traditional black rowing boat?",
+  "options": [],
+  "correct_answer": "Gondola",
+  "acceptable_answers": [
+   "Venetian gondola",
+   "Gondolas"
+  ],
+  "explanation": "The long, flat-bottomed black boat steered by a standing oarsman in a striped shirt is a gondola, the classic boat of Venice.",
+  "hint": "Its oarsman wears a straw hat and is famous for singing.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A gondolier rows his gondola with two oars.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "A gondolier uses a single oar on one side; the hull is built slightly lopsided so the boat still goes straight.",
+   "points": 100
+  },
+  "photo": {
+   "width": 788,
+   "height": 1024,
+   "author": "Saffron Blaze",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Venice_Gondola_Grand_Canal.jpg",
+   "focus": [
+    0.45,
+    0.72
+   ],
+   "file": "P0000275_fd1a80a1.jpg"
+  },
+  "source": {
+   "title": "Gondola",
+   "url": "https://en.wikipedia.org/wiki/Gondola"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما اسم قارب التجديف الأسود التقليدي هذا؟",
+   "options": [],
+   "correct_answer": "الجندول",
+   "acceptable_answers": [
+    "جندول",
+    "غندول",
+    "الغندول",
+    "جندولا"
+   ],
+   "explanation": "القارب الأسود الطويل ذو القاع المسطح الذي يقوده مجدّف واقف بقميص مخطط هو الجندول، القارب الشهير في البندقية.",
+   "hint": "يرتدي مجدّفه قبعة من القش ويشتهر بالغناء.",
+   "bonus": {
+    "question": "يجدّف سائق الجندول بمجدافين.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يستخدم سائق الجندول مجدافًا واحدًا على جانب واحد، ويُصنع هيكل القارب مائلًا قليلًا ليسير مستقيمًا."
+   }
+  }
+ },
+ {
+  "id": "P0000276",
+  "points": 100,
+  "subject": "Helicopter",
+  "type": "text",
+  "question": "What kind of aircraft, with long spinning blades on its roof, is landing in this park?",
+  "options": [],
+  "correct_answer": "Helicopter",
+  "acceptable_answers": [
+   "Air ambulance",
+   "Rescue helicopter",
+   "Chopper"
+  ],
+  "explanation": "It is a helicopter, which can hover and land in small spaces; this yellow one is an air ambulance.",
+  "hint": "It can hover in one place and land without a runway.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The small rotor or fan at a helicopter's tail is what lifts it into the air.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The big main rotor provides the lift; the tail rotor or fan stops the body from spinning round.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "D-Kuru",
+   "license": "CC BY-SA 3.0 at",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hovering_%C3%96AMTC_helicopter_PNr%C2%B00020.jpg",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "file": "P0000276_6f51e791.jpg"
+  },
+  "source": {
+   "title": "Helicopter",
+   "url": "https://en.wikipedia.org/wiki/Helicopter"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما نوع الطائرة ذات الشفرات الطويلة الدوّارة فوق سقفها التي تهبط في هذه الحديقة؟",
+   "options": [],
+   "correct_answer": "مروحية",
+   "acceptable_answers": [
+    "هليكوبتر",
+    "طائرة عمودية",
+    "الهليكوبتر",
+    "طائرة إسعاف"
+   ],
+   "explanation": "إنها مروحية (هليكوبتر) تستطيع التحويم والهبوط في أماكن صغيرة، وهذه الصفراء طائرة إسعاف.",
+   "hint": "تستطيع أن تحوم في مكان واحد وتهبط من دون مدرج.",
+   "bonus": {
+    "question": "الدوّار أو المروحة الصغيرة في ذيل المروحية هي التي ترفعها في الهواء.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "الدوّار الرئيسي الكبير هو الذي يرفعها، أما دوّار الذيل أو مروحته فيمنع جسمها من الدوران."
+   }
+  }
+ },
+ {
+  "id": "P0000277",
+  "points": 100,
+  "subject": "Hot air balloon",
+  "type": "true_false",
+  "question": "A hot air balloon like this one rises because the heated air inside it is lighter than the cooler air outside.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "A burner heats the air in the envelope; hot air is less dense than the surrounding cool air, so the balloon floats upwards.",
+  "hint": "Think of why smoke and steam go up.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "This balloon is flying over Cappadocia, famous for its 'fairy chimney' rocks. In which country is it?",
+   "options": [
+    "Turkey",
+    "Greece",
+    "Morocco",
+    "Iran"
+   ],
+   "correct_answer": "Turkey",
+   "acceptable_answers": [],
+   "explanation": "Cappadocia is a region in central Turkey (Türkiye), where dozens of balloons fly over the rock formations at dawn.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "MusikAnimal",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hot_air_balloon_over_Cappadocia,_Turkey.JPG",
+   "focus": [
+    0.46,
+    0.7
+   ],
+   "file": "P0000277_8db83f16.jpg"
+  },
+  "source": {
+   "title": "Hot air balloon",
+   "url": "https://en.wikipedia.org/wiki/Hot_air_balloon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "يرتفع منطاد الهواء الساخن مثل هذا لأن الهواء المسخَّن داخله أخف من الهواء الأبرد خارجه.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "يسخّن موقد الهواء داخل البالون، والهواء الساخن أقل كثافة من الهواء البارد المحيط، فيطفو المنطاد إلى أعلى.",
+   "hint": "فكّر في سبب صعود الدخان والبخار.",
+   "bonus": {
+    "question": "يحلّق هذا المنطاد فوق كابادوكيا الشهيرة بصخور «مداخن الجنيات». في أي دولة تقع؟",
+    "options": [
+     "تركيا",
+     "اليونان",
+     "المغرب",
+     "إيران"
+    ],
+    "correct_answer": "تركيا",
+    "acceptable_answers": [],
+    "explanation": "كابادوكيا منطقة في وسط تركيا، تحلّق فيها عشرات المناطيد فوق التكوينات الصخرية عند الفجر."
+   }
+  }
+ },
+ {
+  "id": "P0000278",
+  "points": 100,
+  "subject": "Hovercraft (SR.N4)",
+  "type": "true_false",
+  "question": "This vehicle rides on a cushion of air, so it can travel over both water and flat land.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "It is a hovercraft: big fans blow air under a flexible skirt, lifting the craft so it can cross water, beaches and mud.",
+  "hint": "Look at the spray around the bottom of the craft.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Large car-carrying hovercraft like this one ran across which stretch of water from 1968 to 2000?",
+   "options": [
+    "English Channel",
+    "Strait of Gibraltar",
+    "Bosphorus",
+    "Strait of Hormuz"
+   ],
+   "correct_answer": "English Channel",
+   "acceptable_answers": [],
+   "explanation": "SR.N4 hovercraft carried cars and passengers between England and France across the English Channel from 1968 to 2000.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 658,
+   "author": "Andrew Berridge",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SRN4_Hovercraft_Mountbatten_Class.jpg",
+   "focus": [
+    0.6,
+    0.32
+   ],
+   "file": "P0000278_d664ccce.jpg"
+  },
+  "source": {
+   "title": "SR.N4",
+   "url": "https://en.wikipedia.org/wiki/SR.N4"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "تسير هذه المركبة على وسادة من الهواء، فتستطيع التنقل فوق الماء وفوق اليابسة المستوية.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "إنها حوامة (هوفركرافت): تنفخ مراوح كبيرة الهواء تحت تنورة مرنة فترفع المركبة لتعبر الماء والشواطئ والطين.",
+   "hint": "انظر إلى الرذاذ حول أسفل المركبة.",
+   "bonus": {
+    "question": "عبرت حوامات كبيرة تحمل السيارات مثل هذه أي مسطح مائي بين عامي 1968 و2000؟",
+    "options": [
+     "بحر المانش",
+     "مضيق جبل طارق",
+     "مضيق البوسفور",
+     "مضيق هرمز"
+    ],
+    "correct_answer": "بحر المانش",
+    "acceptable_answers": [],
+    "explanation": "نقلت حوامات SR.N4 السيارات والركاب بين إنجلترا وفرنسا عبر القنال الإنجليزي من 1968 إلى 2000."
+   }
+  }
+ },
+ {
+  "id": "P0000279",
+  "points": 100,
+  "subject": "Penny-farthing",
+  "type": "multiple_choice",
+  "question": "What is this old type of bicycle, with a huge front wheel and a tiny back wheel, called?",
+  "options": [
+   "Penny-farthing",
+   "Tandem",
+   "Unicycle",
+   "Tricycle"
+  ],
+  "correct_answer": "Penny-farthing",
+  "acceptable_answers": [],
+  "explanation": "The penny-farthing of the 1870s and 1880s is named after two British coins of very different sizes, the large penny and the small farthing.",
+  "hint": "Its name comes from a large coin and a small coin.",
+  "bonus": {
+   "type": "true_false",
+   "question": "On a penny-farthing the pedals turn the small rear wheel.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The pedals are fixed directly to the big front wheel; the bigger the wheel, the farther each turn of the pedals goes.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Matti Blume",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Penny_farthings,_Cyclingworld_Europe_2024,_Meerbusch_(P1170888).jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "file": "P0000279_1b599cec.jpg"
+  },
+  "source": {
+   "title": "Penny-farthing",
+   "url": "https://en.wikipedia.org/wiki/Penny-farthing"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما اسم هذا النوع القديم من الدراجات، ذي العجلة الأمامية الضخمة والعجلة الخلفية الصغيرة جدًا؟",
+   "options": [
+    "بيني فارذينغ",
+    "دراجة ترادفية",
+    "دراجة أحادية العجلة",
+    "دراجة ثلاثية العجلات"
+   ],
+   "correct_answer": "بيني فارذينغ",
+   "acceptable_answers": [],
+   "explanation": "سُمّيت دراجة «بيني فارذينغ» من سبعينيات وثمانينيات القرن التاسع عشر باسم عملتين بريطانيتين مختلفتين جدًا في الحجم: البنس الكبير والفارذينغ الصغير.",
+   "hint": "اسمها مأخوذ من عملة كبيرة وعملة صغيرة.",
+   "bonus": {
+    "question": "في دراجة بيني فارذينغ تدير الدواسات العجلة الخلفية الصغيرة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "الدواسات مثبتة مباشرة في العجلة الأمامية الكبيرة؛ وكلما كبرت العجلة قطعت كل دورة للدواسات مسافة أطول."
+   }
+  }
+ },
+ {
+  "id": "P0000280",
+  "points": 100,
+  "subject": "AEC Routemaster",
+  "type": "text",
+  "question": "What kind of bus, with two passenger levels, is this?",
+  "options": [],
+  "correct_answer": "Double-decker",
+  "acceptable_answers": [
+   "Double-decker bus",
+   "Double decker"
+  ],
+  "explanation": "A bus with two full passenger decks, one above the other, is a double-decker; this one is a classic London bus.",
+  "hint": "Count the rows of windows.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "This classic London bus model, with an open boarding platform at the back, is called the...",
+   "options": [
+    "Routemaster",
+    "Greyhound",
+    "Megabus",
+    "Coaster"
+   ],
+   "correct_answer": "Routemaster",
+   "acceptable_answers": [],
+   "explanation": "The AEC Routemaster served London from 1956 and is famous for its open rear platform.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Oleg Yunakov",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1967_AEC_Routemaster_-_03.jpg",
+   "focus": [
+    0.45,
+    0.42
+   ],
+   "file": "P0000280_f50357e0.jpg"
+  },
+  "source": {
+   "title": "AEC Routemaster",
+   "url": "https://en.wikipedia.org/wiki/AEC_Routemaster"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما نوع هذه الحافلة ذات المستويين للركاب؟",
+   "options": [],
+   "correct_answer": "حافلة بطابقين",
+   "acceptable_answers": [
+    "ذات طابقين",
+    "دبل ديكر",
+    "باص بطابقين"
+   ],
+   "explanation": "الحافلة التي لها طابقان كاملان للركاب أحدهما فوق الآخر هي حافلة بطابقين، وهذه حافلة لندنية كلاسيكية.",
+   "hint": "عُدّ صفوف النوافذ.",
+   "bonus": {
+    "question": "ما اسم طراز الحافلة اللندنية الكلاسيكية هذا، ذي منصة الصعود المفتوحة في الخلف؟",
+    "options": [
+     "روتماستر",
+     "غرايهاوند",
+     "ميغاباص",
+     "كوستر"
+    ],
+    "correct_answer": "روتماستر",
+    "acceptable_answers": [],
+    "explanation": "خدمت حافلة AEC روتماستر في لندن منذ عام 1956، واشتهرت بمنصتها الخلفية المفتوحة."
+   }
+  }
+ },
+ {
+  "id": "P0000281",
+  "points": 100,
+  "subject": "Submarine",
+  "type": "text",
+  "question": "What kind of vessels have broken up through the Arctic ice in this photo?",
+  "options": [],
+  "correct_answer": "Submarines",
+  "acceptable_answers": [
+   "Submarine",
+   "Nuclear submarines",
+   "Subs"
+  ],
+  "explanation": "The dark towers sticking out of the ice are the sails (fins) of submarines that surfaced through the ice near the North Pole.",
+  "hint": "These ships normally travel under the water.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A submarine dives by filling its ballast tanks with air.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It floods its ballast tanks with water to dive and blows them full of air to rise.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 677,
+   "author": "Service Depicted: Navy",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nuclear_Submarines_surfaced_at_the_North_Pole.jpg",
+   "focus": [
+    0.4,
+    0.58
+   ],
+   "file": "P0000281_50437a8a.jpg"
+  },
+  "source": {
+   "title": "Submarine",
+   "url": "https://en.wikipedia.org/wiki/Submarine"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما نوع السفن التي اخترقت جليد القطب الشمالي في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "غواصات",
+   "acceptable_answers": [
+    "الغواصات",
+    "غواصة",
+    "غواصات نووية"
+   ],
+   "explanation": "الأبراج الداكنة البارزة من الجليد هي أبراج غواصات صعدت عبر الجليد قرب القطب الشمالي.",
+   "hint": "تسير هذه السفن عادةً تحت الماء.",
+   "bonus": {
+    "question": "تغوص الغواصة بملء خزانات الصابورة بالهواء.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تملأ خزانات الصابورة بالماء لتغوص، وتنفخ فيها الهواء لتطفو."
+   }
+  }
+ },
+ {
+  "id": "P0000282",
+  "points": 100,
+  "subject": "Lisbon tram",
+  "type": "multiple_choice",
+  "question": "In which European capital do old yellow trams like this one climb the steep, narrow streets?",
+  "options": [
+   "Lisbon",
+   "Madrid",
+   "Rome",
+   "Athens"
+  ],
+  "correct_answer": "Lisbon",
+  "acceptable_answers": [],
+  "explanation": "Small yellow vintage trams, such as those of the famous line 28, still run through the hilly old districts of Lisbon, Portugal.",
+  "hint": "The city stands on the River Tagus in Portugal.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Trams like this one take their power from an overhead electric wire.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "A pole on the roof touches the overhead wire to collect electricity for the motors.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 642,
+   "author": "Ввласенко",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tram_28_Lisbon_Portuguese.jpg",
+   "focus": [
+    0.33,
+    0.55
+   ],
+   "file": "P0000282_41f796c4.jpg"
+  },
+  "source": {
+   "title": "Trams in Lisbon",
+   "url": "https://en.wikipedia.org/wiki/Trams_in_Lisbon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "في أي عاصمة أوروبية تصعد عربات الترام الصفراء القديمة مثل هذه الشوارعَ الضيقة شديدة الانحدار؟",
+   "options": [
+    "لشبونة",
+    "مدريد",
+    "روما",
+    "أثينا"
+   ],
+   "correct_answer": "لشبونة",
+   "acceptable_answers": [],
+   "explanation": "ما زالت عربات الترام الصفراء العتيقة الصغيرة، مثل عربات الخط 28 الشهير، تسير في أحياء لشبونة القديمة الجبلية في البرتغال.",
+   "hint": "تقع المدينة على نهر تاجة في البرتغال.",
+   "bonus": {
+    "question": "تستمد عربات الترام مثل هذه طاقتها من سلك كهربائي علوي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يلامس ذراع على السطح السلك العلوي ليجمع الكهرباء للمحركات."
+   }
+  }
+ },
+ {
+  "id": "P0000283",
+  "points": 100,
+  "subject": "Auto rickshaw",
+  "type": "text",
+  "question": "What is this small motorised taxi, common in India and South-East Asia, usually called?",
+  "options": [],
+  "correct_answer": "Tuk-tuk",
+  "acceptable_answers": [
+   "Auto rickshaw",
+   "Rickshaw",
+   "Auto",
+   "Tuk tuk",
+   "Autorickshaw"
+  ],
+  "explanation": "This little taxi with a canvas roof is an auto rickshaw, known in many countries as a tuk-tuk.",
+  "hint": "Its nickname imitates the sound of its little engine.",
+  "bonus": {
+   "type": "true_false",
+   "question": "An auto rickshaw like this one runs on four wheels.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It has three wheels: one at the front and two at the back.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 629,
+   "author": "Clément Bardot",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Auto_rickshaw_in_India.jpg",
+   "focus": [
+    0.62,
+    0.48
+   ],
+   "file": "P0000283_354c67ee.jpg"
+  },
+  "source": {
+   "title": "Auto rickshaw",
+   "url": "https://en.wikipedia.org/wiki/Auto_rickshaw"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما الاسم الشائع لسيارة الأجرة الآلية الصغيرة هذه، المنتشرة في الهند وجنوب شرق آسيا؟",
+   "options": [],
+   "correct_answer": "توك توك",
+   "acceptable_answers": [
+    "التوك توك",
+    "ريكشا",
+    "ركشة",
+    "الركشة",
+    "أوتو ريكشا"
+   ],
+   "explanation": "هذه المركبة الصغيرة ذات السقف القماشي هي «أوتو ريكشا»، وتُعرف في بلدان كثيرة باسم «توك توك».",
+   "hint": "لقبها يقلّد صوت محركها الصغير.",
+   "bonus": {
+    "question": "تسير الريكشا الآلية مثل هذه على أربع عجلات.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لها ثلاث عجلات: واحدة في الأمام واثنتان في الخلف."
+   }
+  }
+ },
+ {
+  "id": "P0000284",
+  "points": 100,
+  "subject": "Volkswagen Beetle",
+  "type": "multiple_choice",
+  "question": "Which classic car is shown in this photo?",
+  "options": [
+   "Volkswagen Beetle",
+   "Fiat 500",
+   "Porsche 356",
+   "Morris Minor"
+  ],
+  "correct_answer": "Volkswagen Beetle",
+  "acceptable_answers": [],
+  "explanation": "The rounded body, separate curved fenders and running boards mark the Volkswagen Beetle, the German 'people's car'.",
+  "hint": "Its engine is in the back, and its nickname is an insect.",
+  "bonus": {
+   "type": "true_false",
+   "question": "More than 21 million original Volkswagen Beetles were built.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "About 21.5 million original Beetles were made between 1938 and 2003.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "sv1ambo",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1960_Volkswagen_Beetle_(Type_1)_(5061414014).jpg",
+   "focus": [
+    0.42,
+    0.45
+   ],
+   "file": "P0000284_f489d7c8.jpg"
+  },
+  "source": {
+   "title": "Volkswagen Beetle",
+   "url": "https://en.wikipedia.org/wiki/Volkswagen_Beetle"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما السيارة الكلاسيكية الظاهرة في هذه الصورة؟",
+   "options": [
+    "فولكس فاغن بيتل",
+    "فيات 500",
+    "بورشه 356",
+    "موريس ماينور"
+   ],
+   "correct_answer": "فولكس فاغن بيتل",
+   "acceptable_answers": [
+    "الخنفساء",
+    "بيتل"
+   ],
+   "explanation": "الهيكل المستدير والرفارف المنحنية المنفصلة والدواسات الجانبية تميز فولكس فاغن بيتل، «سيارة الشعب» الألمانية.",
+   "hint": "محركها في الخلف، ولقبها اسم حشرة.",
+   "bonus": {
+    "question": "صُنع أكثر من 21 مليون سيارة فولكس فاغن بيتل الأصلية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صُنع نحو 21.5 مليون سيارة بيتل أصلية بين عامي 1938 و2003."
+   }
+  }
+ },
+ {
+  "id": "P0000285",
+  "points": 200,
+  "subject": "Abra",
+  "type": "multiple_choice",
+  "question": "What is the name of this traditional wooden water taxi that ferries people across Dubai Creek?",
+  "options": [
+   "Abra",
+   "Felucca",
+   "Sampan",
+   "Gondola"
+  ],
+  "correct_answer": "Abra",
+  "acceptable_answers": [],
+  "explanation": "The abra is the small open wooden boat with a canopy that has ferried passengers across Dubai Creek for generations.",
+  "hint": "A ride across the creek on one takes only a few minutes.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which two old districts of Dubai do these boats link across the creek?",
+   "options": [
+    "Deira and Bur Dubai",
+    "Jumeirah and Al Barsha",
+    "Al Quoz and Karama",
+    "Satwa and Al Safa"
+   ],
+   "correct_answer": "Deira and Bur Dubai",
+   "acceptable_answers": [],
+   "explanation": "Abras cross Dubai Creek between Deira on one side and Bur Dubai on the other.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Till Wicher",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arabic_dhow_on_Dubai_Creek.jpg",
+   "focus": [
+    0.5,
+    0.58
+   ],
+   "file": "P0000285_693b53ef.jpg"
+  },
+  "source": {
+   "title": "Abra (boat)",
+   "url": "https://en.wikipedia.org/wiki/Abra_(boat)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما اسم قارب الأجرة الخشبي التقليدي هذا الذي ينقل الناس عبر خور دبي؟",
+   "options": [
+    "العبرة",
+    "الفلوكة",
+    "السامبان",
+    "الجندول"
+   ],
+   "correct_answer": "العبرة",
+   "acceptable_answers": [
+    "عبرة",
+    "العبرات"
+   ],
+   "explanation": "العبرة قارب خشبي صغير مكشوف بمظلة، ينقل الركاب عبر خور دبي منذ أجيال.",
+   "hint": "تستغرق الرحلة بها عبر الخور بضع دقائق فقط.",
+   "bonus": {
+    "question": "ما المنطقتان القديمتان في دبي اللتان تربط بينهما هذه القوارب عبر الخور؟",
+    "options": [
+     "ديرة وبر دبي",
+     "جميرا والبرشاء",
+     "القوز والكرامة",
+     "السطوة والصفا"
+    ],
+    "correct_answer": "ديرة وبر دبي",
+    "acceptable_answers": [],
+    "explanation": "تعبر العبرات خور دبي بين ديرة على ضفة وبر دبي على الضفة الأخرى."
+   }
+  }
+ },
+ {
+  "id": "P0000286",
+  "points": 200,
+  "subject": "Boeing 747",
+  "type": "multiple_choice",
+  "question": "Which four-engined airliner, the first to be called a 'Jumbo Jet', is shown in this photo?",
+  "options": [
+   "Boeing 747",
+   "Airbus A380",
+   "Boeing 777",
+   "McDonnell Douglas DC-10"
+  ],
+  "correct_answer": "Boeing 747",
+  "acceptable_answers": [],
+  "explanation": "The hump on top of the front fuselage, holding the upper deck and cockpit, is the trademark of the four-engined Boeing 747 jumbo jet.",
+  "hint": "Pan Am was the first airline to fly it, in 1970.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Boeing 747 made its first flight in 1969.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The first 747 flew on 9 February 1969 and entered service in 1970.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 756,
+   "author": "SAS Museet",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Boeing_747-283B.jpg",
+   "focus": [
+    0.8,
+    0.6
+   ],
+   "file": "P0000286_d2c8a4ba.jpg"
+  },
+  "source": {
+   "title": "Boeing 747",
+   "url": "https://en.wikipedia.org/wiki/Boeing_747"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما الطائرة ذات المحركات الأربعة، وأول طائرة سُمّيت «جامبو جت»، الظاهرة في هذه الصورة؟",
+   "options": [
+    "بوينغ 747",
+    "إيرباص A380",
+    "بوينغ 777",
+    "ماكدونل دوغلاس DC-10"
+   ],
+   "correct_answer": "بوينغ 747",
+   "acceptable_answers": [],
+   "explanation": "السنام فوق مقدمة الجسم، الذي يضم الطابق العلوي وقمرة القيادة، هو العلامة المميزة لطائرة بوينغ 747 الجامبو ذات المحركات الأربعة.",
+   "hint": "كانت «بان أم» أول شركة طيران تشغّلها عام 1970.",
+   "bonus": {
+    "question": "قامت طائرة بوينغ 747 برحلتها الأولى عام 1969.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "حلقت أول طائرة 747 في 9 فبراير 1969 ودخلت الخدمة عام 1970."
+   }
+  }
+ },
+ {
+  "id": "P0000287",
+  "points": 200,
+  "subject": "Felucca",
+  "type": "multiple_choice",
+  "question": "What is this traditional wooden sailing boat of the Nile called?",
+  "options": [
+   "Felucca",
+   "Dhow",
+   "Junk",
+   "Catamaran"
+  ],
+  "correct_answer": "Felucca",
+  "acceptable_answers": [],
+  "explanation": "The small wooden boat with a single tall, slanting sail is a felucca, the classic sailing boat of the Nile in Egypt and Sudan.",
+  "hint": "Tourists often sail in one at Aswan or Luxor.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A felucca traditionally uses a square sail.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "A felucca has a triangular lateen sail on a long slanting yard.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nile_River,_Felucca_boat,_Aswan,_Egypt.jpg",
+   "focus": [
+    0.38,
+    0.27
+   ],
+   "file": "P0000287_b7b09b14.jpg"
+  },
+  "source": {
+   "title": "Felucca",
+   "url": "https://en.wikipedia.org/wiki/Felucca"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما اسم قارب النيل الشراعي الخشبي التقليدي هذا؟",
+   "options": [
+    "الفلوكة",
+    "الداو",
+    "الجنك",
+    "القارب المزدوج (كاتاماران)"
+   ],
+   "correct_answer": "الفلوكة",
+   "acceptable_answers": [
+    "فلوكة",
+    "فلوكا",
+    "الفلوكا"
+   ],
+   "explanation": "القارب الخشبي الصغير ذو الشراع الطويل المائل هو الفلوكة، قارب النيل الشراعي التقليدي في مصر والسودان.",
+   "hint": "كثيرًا ما يبحر السياح بها في أسوان أو الأقصر.",
+   "bonus": {
+    "question": "تستخدم الفلوكة تقليديًا شراعًا مربعًا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "للفلوكة شراع لاتيني مثلث على عارضة طويلة مائلة."
+   }
+  }
+ },
+ {
+  "id": "P0000288",
+  "points": 200,
+  "subject": "Fiat 500",
+  "type": "multiple_choice",
+  "question": "Which tiny Italian city car, launched in 1957, is shown in this photo?",
+  "options": [
+   "Fiat 500",
+   "Mini",
+   "Volkswagen Beetle",
+   "Citroën 2CV"
+  ],
+  "correct_answer": "Fiat 500",
+  "acceptable_answers": [],
+  "explanation": "The small rounded two-door body and short, sloping bonnet belong to the classic Fiat Nuova 500, made in Italy from 1957 to 1975.",
+  "hint": "Its name is a number, and the car was nicknamed 'Cinquecento'.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The engine of the classic Fiat 500 is at the back of the car.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Nuova 500 had a small air-cooled two-cylinder engine mounted at the rear.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "DILIN",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fiat_500_yellow.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "file": "P0000288_f581acb6.jpg"
+  },
+  "source": {
+   "title": "Fiat 500 (1957)",
+   "url": "https://en.wikipedia.org/wiki/Fiat_500_(1957)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما سيارة المدينة الإيطالية الصغيرة جدًا هذه، التي أُطلقت عام 1957؟",
+   "options": [
+    "فيات 500",
+    "ميني",
+    "فولكس فاغن بيتل",
+    "سيتروين 2CV"
+   ],
+   "correct_answer": "فيات 500",
+   "acceptable_answers": [
+    "فيات تشينكوتشينتو"
+   ],
+   "explanation": "الهيكل الصغير المستدير ذو البابين والغطاء الأمامي القصير المنحدر تميز فيات «نووفا 500» الكلاسيكية، التي صُنعت في إيطاليا من 1957 إلى 1975.",
+   "hint": "اسمها رقم، ولُقّبت «تشينكوتشينتو».",
+   "bonus": {
+    "question": "محرك فيات 500 الكلاسيكية في مؤخرة السيارة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان لفيات نووفا 500 محرك صغير بأسطوانتين مبرد بالهواء في الخلف."
+   }
+  }
+ },
+ {
+  "id": "P0000289",
+  "points": 200,
+  "subject": "Ford Model T",
+  "type": "text",
+  "question": "This early American car, made from 1908, was the first car built in huge numbers on a moving assembly line. What is its model name?",
+  "options": [],
+  "correct_answer": "Model T",
+  "acceptable_answers": [
+   "Ford Model T",
+   "Tin Lizzie",
+   "T"
+  ],
+  "explanation": "The Ford Model T became affordable for ordinary families because it was mass-produced on a moving assembly line.",
+  "hint": "Its nickname was the 'Tin Lizzie', and its name is a single letter.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Ford Model T stayed in production for less than five years.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Model T was built for 19 years, from 1908 to 1927, and about 15 million were made.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "Croquant",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ford_-_Model_T_-_1913_(M.A.R.C.).jpg",
+   "focus": [
+    0.63,
+    0.5
+   ],
+   "file": "P0000289_cd80a2c9.jpg"
+  },
+  "source": {
+   "title": "Ford Model T",
+   "url": "https://en.wikipedia.org/wiki/Ford_Model_T"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "صُنعت هذه السيارة الأمريكية المبكرة منذ عام 1908، وكانت أول سيارة تُنتج بأعداد هائلة على خط تجميع متحرك. ما اسم طرازها؟",
+   "options": [],
+   "correct_answer": "موديل تي",
+   "acceptable_answers": [
+    "فورد موديل تي",
+    "طراز T",
+    "موديل T",
+    "تي"
+   ],
+   "explanation": "أصبحت فورد موديل تي في متناول العائلات العادية لأنها أُنتجت بكميات كبيرة على خط تجميع متحرك.",
+   "hint": "لقبها «تين ليزي»، واسمها حرف واحد.",
+   "bonus": {
+    "question": "بقيت فورد موديل تي في الإنتاج أقل من خمس سنوات.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "صُنعت موديل تي طوال 19 عامًا، من 1908 إلى 1927، وأُنتج منها نحو 15 مليون سيارة."
+   }
+  }
+ },
+ {
+  "id": "P0000290",
+  "points": 200,
+  "subject": "Mercedes-Benz G-Class",
+  "type": "multiple_choice",
+  "question": "Which German luxury off-roader, whose boxy shape has barely changed for decades, is shown here?",
+  "options": [
+   "Mercedes-Benz G-Class",
+   "Range Rover",
+   "Land Rover Defender",
+   "Jeep Wrangler"
+  ],
+  "correct_answer": "Mercedes-Benz G-Class",
+  "acceptable_answers": [],
+  "explanation": "The upright box body, round headlamps and flat bonnet belong to the Mercedes-Benz G-Class; this one is tuned by Brabus, hence the 'B' badge.",
+  "hint": "Its nickname in the Gulf is simply the letter of its class.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Mercedes-Benz G-Class first went on sale in the 1990s.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The G-Class was launched in 1979.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Dinkun Chen",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_G-CLASS_(W463)_China_(2).jpg",
+   "focus": [
+    0.3,
+    0.52
+   ],
+   "file": "P0000290_d0d3fcec.jpg"
+  },
+  "source": {
+   "title": "Mercedes-Benz G-Class",
+   "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما سيارة الطرق الوعرة الألمانية الفاخرة الظاهرة هنا، التي لم يتغير شكلها الصندوقي كثيرًا منذ عقود؟",
+   "options": [
+    "مرسيدس بنز G-Class",
+    "رينج روفر",
+    "لاند روفر ديفندر",
+    "جيب رانجلر"
+   ],
+   "correct_answer": "مرسيدس بنز G-Class",
+   "acceptable_answers": [
+    "جي كلاس",
+    "مرسيدس جي",
+    "G كلاس",
+    "جي"
+   ],
+   "explanation": "الهيكل الصندوقي المنتصب والمصابيح المستديرة والغطاء المسطح تميز مرسيدس بنز G-Class، وهذه معدّلة من شركة برابوس، ولذلك تحمل شعار «B».",
+   "hint": "لقبها في الخليج هو ببساطة حرف فئتها.",
+   "bonus": {
+    "question": "طُرحت مرسيدس بنز G-Class للبيع أول مرة في تسعينيات القرن العشرين.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أُطلقت G-Class عام 1979."
+   }
+  }
+ },
+ {
+  "id": "P0000291",
+  "points": 200,
+  "subject": "Harley-Davidson",
+  "type": "multiple_choice",
+  "question": "The engine of this Harley-Davidson cruiser has two cylinders set at an angle to each other. What is this engine layout called?",
+  "options": [
+   "V-twin",
+   "Inline-four",
+   "Flat-twin (boxer)",
+   "Single-cylinder"
+  ],
+  "correct_answer": "V-twin",
+  "acceptable_answers": [],
+  "explanation": "Its two cylinders form the letter V, the V-twin layout that has powered Harley-Davidson motorcycles for over a century.",
+  "hint": "The two cylinders form a letter of the alphabet.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Harley-Davidson was founded in Milwaukee, in the United States, in 1903.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "William Harley and the Davidson brothers founded the company in Milwaukee, Wisconsin, in 1903.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Chris Woodrich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Heritage_Softail,_Windsor,_Ontario,_2026-05-08_01.jpg",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "file": "P0000291_eeb50c9d.jpg"
+  },
+  "source": {
+   "title": "Harley-Davidson",
+   "url": "https://en.wikipedia.org/wiki/Harley-Davidson"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "لمحرك دراجة هارلي ديفيدسون هذه أسطوانتان مائلتان إحداهما عن الأخرى. ما اسم هذا النوع من المحركات؟",
+   "options": [
+    "ثنائي الأسطوانات على شكل V",
+    "رباعي الأسطوانات على خط واحد",
+    "ثنائي الأسطوانات المتقابلة (بوكسر)",
+    "أحادي الأسطوانة"
+   ],
+   "correct_answer": "ثنائي الأسطوانات على شكل V",
+   "acceptable_answers": [],
+   "explanation": "تشكّل أسطوانتاه الحرف V، وهو تصميم المحرك الذي يدفع دراجات هارلي ديفيدسون منذ أكثر من قرن.",
+   "hint": "تشكّل الأسطوانتان حرفًا من حروف الأبجدية الإنجليزية.",
+   "bonus": {
+    "question": "تأسست شركة هارلي ديفيدسون في مدينة ميلووكي الأمريكية عام 1903.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أسس ويليام هارلي والأخوان ديفيدسون الشركة في ميلووكي بولاية ويسكونسن عام 1903."
+   }
+  }
+ },
+ {
+  "id": "P0000292",
+  "points": 200,
+  "subject": "Hummer H1",
+  "type": "multiple_choice",
+  "question": "Which very wide American off-roader with a military look is this?",
+  "options": [
+   "Hummer H1",
+   "Ford Bronco",
+   "Chevrolet Tahoe",
+   "Land Rover Defender"
+  ],
+  "correct_answer": "Hummer H1",
+  "acceptable_answers": [],
+  "explanation": "The flat slab bonnet, vertical grille slots and huge width belong to the Hummer H1.",
+  "hint": "Its military version is called the Humvee.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Hummer H1 was developed from a vehicle built for the British Army.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was the civilian version of the Humvee, built by AM General for the United States Army.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 740,
+   "author": "Calreyn88",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hummer_H1_1999.jpg",
+   "focus": [
+    0.45,
+    0.42
+   ],
+   "file": "P0000292_2510d96c.jpg"
+  },
+  "source": {
+   "title": "Humvee",
+   "url": "https://en.wikipedia.org/wiki/Humvee"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما سيارة الطرق الوعرة الأمريكية العريضة جدًا ذات المظهر العسكري هذه؟",
+   "options": [
+    "هامر H1",
+    "فورد برونكو",
+    "شفروليه تاهو",
+    "لاند روفر ديفندر"
+   ],
+   "correct_answer": "هامر H1",
+   "acceptable_answers": [
+    "هامر",
+    "همر"
+   ],
+   "explanation": "الغطاء الأمامي المسطح وفتحات الشبكة العمودية والعرض الكبير تميز هامر H1.",
+   "hint": "نسختها العسكرية تُسمّى «همفي».",
+   "bonus": {
+    "question": "طُوّرت هامر H1 من مركبة صُنعت للجيش البريطاني.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كانت النسخة المدنية من همفي التي صنعتها شركة AM General للجيش الأمريكي."
+   }
+  }
+ },
+ {
+  "id": "P0000293",
+  "points": 200,
+  "subject": "Toyota Land Cruiser",
+  "type": "multiple_choice",
+  "question": "What is the tall pipe running up beside the windscreen of this off-road vehicle?",
+  "options": [
+   "Air-intake snorkel",
+   "Exhaust stack",
+   "Radio antenna",
+   "Fuel filler pipe"
+  ],
+  "correct_answer": "Air-intake snorkel",
+  "acceptable_answers": [],
+  "explanation": "A snorkel draws engine air from roof height, so the engine does not suck in water or dust when crossing rivers or deserts.",
+  "hint": "Divers use something with the same name.",
+  "bonus": {
+   "type": "text",
+   "question": "This Japanese four-wheel drive, very popular in the Gulf, is which Toyota model?",
+   "options": [],
+   "correct_answer": "Land Cruiser",
+   "acceptable_answers": [
+    "Toyota Land Cruiser",
+    "LandCruiser",
+    "Land Cruiser 70"
+   ],
+   "explanation": "It is a Toyota Land Cruiser, a model line Toyota has built since 1951.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Ethan Llamas",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_70_4.2_LX_in_the_Philippines.jpg",
+   "focus": [
+    0.3,
+    0.3
+   ],
+   "file": "P0000293_459302b1.jpg"
+  },
+  "source": {
+   "title": "Toyota Land Cruiser (J70)",
+   "url": "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_(J70)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما الأنبوب الطويل الممتد بجانب الزجاج الأمامي لهذه السيارة؟",
+   "options": [
+    "سنوركل لسحب الهواء",
+    "مدخنة العادم",
+    "هوائي الراديو",
+    "أنبوب تعبئة الوقود"
+   ],
+   "correct_answer": "سنوركل لسحب الهواء",
+   "acceptable_answers": [],
+   "explanation": "يسحب السنوركل هواء المحرك من مستوى السقف، فلا يدخل الماء أو الغبار إلى المحرك عند عبور الأنهار أو الصحارى.",
+   "hint": "يستخدم الغواصون أداة تحمل الاسم نفسه.",
+   "bonus": {
+    "question": "ما طراز تويوتا لسيارة الدفع الرباعي اليابانية هذه، المنتشرة جدًا في الخليج؟",
+    "options": [],
+    "correct_answer": "لاند كروزر",
+    "acceptable_answers": [
+     "تويوتا لاند كروزر",
+     "لاندكروزر"
+    ],
+    "explanation": "إنها تويوتا لاند كروزر، الفئة التي تصنعها تويوتا منذ عام 1951."
+   }
+  }
+ },
+ {
+  "id": "P0000294",
+  "points": 200,
+  "subject": "Mini (1959)",
+  "type": "multiple_choice",
+  "question": "Which small British car, launched in 1959, is shown in this photo?",
+  "options": [
+   "Mini",
+   "Morris Minor",
+   "Austin-Healey Sprite",
+   "Triumph Herald"
+  ],
+  "correct_answer": "Mini",
+  "acceptable_answers": [],
+  "explanation": "The tiny boxy body with wheels pushed out to the corners is the original Mini; this white car, 621 AOK, is the first Mini ever built.",
+  "hint": "Its name simply means 'small'.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The original Mini was designed by Ferdinand Porsche.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was designed by Sir Alec Issigonis for the British Motor Corporation.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 641,
+   "author": "DeFacto",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg",
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "file": "P0000294_4e0c7d2e.jpg"
+  },
+  "source": {
+   "title": "Mini",
+   "url": "https://en.wikipedia.org/wiki/Mini"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما السيارة البريطانية الصغيرة الظاهرة في هذه الصورة، التي أُطلقت عام 1959؟",
+   "options": [
+    "ميني",
+    "موريس ماينور",
+    "أوستن هيلي سبرايت",
+    "ترايمف هيرالد"
+   ],
+   "correct_answer": "ميني",
+   "acceptable_answers": [
+    "ميني كوبر",
+    "موريس ميني"
+   ],
+   "explanation": "الهيكل الصندوقي الصغير جدًا والعجلات الموضوعة في الزوايا تميز سيارة ميني الأصلية، وهذه السيارة البيضاء (621 AOK) هي أول ميني صُنعت على الإطلاق.",
+   "hint": "اسمها يعني ببساطة «صغير».",
+   "bonus": {
+    "question": "صمّم فرديناند بورشه سيارة ميني الأصلية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "صممها السير أليك إيسيغونيس لشركة المحركات البريطانية BMC."
+   }
+  }
+ },
+ {
+  "id": "P0000295",
+  "points": 200,
+  "subject": "Porsche 911",
+  "type": "multiple_choice",
+  "question": "Which German sports car, with its engine behind the rear wheels and round headlamps on upright front wings, is shown here?",
+  "options": [
+   "Porsche 911",
+   "Volkswagen Karmann Ghia",
+   "Mercedes-Benz SL",
+   "BMW 2002"
+  ],
+  "correct_answer": "Porsche 911",
+  "acceptable_answers": [],
+  "explanation": "The sloping rear, rear engine and frog-eye headlamps on raised front wings are the signature of the Porsche 911; this is a classic Targa version.",
+  "hint": "Its name is a three-digit number.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Porsche 911 was first sold in the 1980s.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The 911 was launched in 1964 and is still in production.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Matti Blume",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_911_Targa,_Munich_(P1120206).jpg",
+   "focus": [
+    0.75,
+    0.45
+   ],
+   "file": "P0000295_a8dd821d.jpg"
+  },
+  "source": {
+   "title": "Porsche 911",
+   "url": "https://en.wikipedia.org/wiki/Porsche_911"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما السيارة الرياضية الألمانية الظاهرة هنا، ذات المحرك خلف العجلات الخلفية والمصابيح المستديرة فوق الرفارف الأمامية المرتفعة؟",
+   "options": [
+    "بورشه 911",
+    "فولكس فاغن كارمان غيا",
+    "مرسيدس بنز SL",
+    "بي إم دبليو 2002"
+   ],
+   "correct_answer": "بورشه 911",
+   "acceptable_answers": [
+    "بورش 911",
+    "911"
+   ],
+   "explanation": "المؤخرة المنحدرة والمحرك الخلفي والمصابيح البارزة فوق الرفارف الأمامية المرتفعة علامات بورشه 911، وهذه نسخة «تارغا» كلاسيكية.",
+   "hint": "اسمها رقم من ثلاث خانات.",
+   "bonus": {
+    "question": "طُرحت بورشه 911 للبيع أول مرة في ثمانينيات القرن العشرين.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أُطلقت 911 عام 1964 وما زالت تُصنع."
+   }
+  }
+ },
+ {
+  "id": "P0000296",
+  "points": 200,
+  "subject": "Spirit of Ecstasy",
+  "type": "true_false",
+  "question": "This famous silver flying-lady mascot on a luxury car's bonnet is called the 'Silver Arrow'.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "It is the Spirit of Ecstasy, the bonnet mascot of Rolls-Royce cars.",
+  "hint": "Its real name describes a feeling of great joy.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Spirit of Ecstasy first appeared on Rolls-Royce cars in 1911.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Charles Sykes designed the mascot, and Rolls-Royce adopted it in 1911.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Adam Loader",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Spirit_of_Ecstasy_HMC.jpg",
+   "focus": [
+    0.48,
+    0.32
+   ],
+   "file": "P0000296_9e81ca7b.jpg"
+  },
+  "source": {
+   "title": "Spirit of Ecstasy",
+   "url": "https://en.wikipedia.org/wiki/Spirit_of_Ecstasy"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "يُسمّى هذا التمثال الفضي الشهير لامرأة مجنّحة على مقدمة سيارة فاخرة «السهم الفضي».",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "إنه «روح النشوة» (Spirit of Ecstasy)، التمثال الذي يزيّن مقدمة سيارات رولز رويس.",
+   "hint": "اسمه الحقيقي يصف شعورًا بالفرح الشديد.",
+   "bonus": {
+    "question": "ظهر تمثال «روح النشوة» على سيارات رولز رويس أول مرة عام 1911.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صمّم تشارلز سايكس التمثال، واعتمدته رولز رويس عام 1911."
+   }
+  }
+ },
+ {
+  "id": "P0000297",
+  "points": 200,
+  "subject": "Shinkansen",
+  "type": "text",
+  "question": "What is the Japanese name for this kind of high-speed 'bullet train'?",
+  "options": [],
+  "correct_answer": "Shinkansen",
+  "acceptable_answers": [
+   "Shinkansen bullet train",
+   "Shinkansen train"
+  ],
+  "explanation": "Japan's high-speed rail network and its long-nosed trains are called the Shinkansen, meaning 'new main line'.",
+  "hint": "The name means 'new main line' and starts with 'Shin'.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The first Shinkansen line opened in 1964, just before the Tokyo Olympic Games.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Tokaido Shinkansen between Tokyo and Osaka opened on 1 October 1964, days before the Tokyo Olympics.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "tansaisuketti",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_with_Mount_Fuji.jpg",
+   "focus": [
+    0.25,
+    0.68
+   ],
+   "file": "P0000297_afe534bc.jpg"
+  },
+  "source": {
+   "title": "Shinkansen",
+   "url": "https://en.wikipedia.org/wiki/Shinkansen"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما الاسم الياباني لهذا النوع من «القطارات الطلقة» فائقة السرعة؟",
+   "options": [],
+   "correct_answer": "شينكانسن",
+   "acceptable_answers": [
+    "شينكانزن",
+    "الشينكانسن",
+    "شينكانسين"
+   ],
+   "explanation": "تُسمّى شبكة القطارات اليابانية فائقة السرعة وقطاراتها ذات المقدمة الطويلة «شينكانسن»، أي «الخط الرئيسي الجديد».",
+   "hint": "معنى الاسم «الخط الرئيسي الجديد» ويبدأ بـ«شين».",
+   "bonus": {
+    "question": "افتُتح أول خط شينكانسن عام 1964، قبيل دورة الألعاب الأولمبية في طوكيو.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "افتُتح خط توكايدو شينكانسن بين طوكيو وأوساكا في 1 أكتوبر 1964، قبل أيام من أولمبياد طوكيو."
+   }
+  }
+ },
+ {
+  "id": "P0000298",
+  "points": 200,
+  "subject": "Vespa",
+  "type": "multiple_choice",
+  "question": "The name of this classic Italian scooter, made since 1946, is the Italian word for which insect?",
+  "options": [
+   "Wasp",
+   "Bee",
+   "Beetle",
+   "Dragonfly"
+  ],
+  "correct_answer": "Wasp",
+  "acceptable_answers": [],
+  "explanation": "Vespa means 'wasp' in Italian; the name was inspired by the scooter's buzzing engine and its narrow-waisted body.",
+  "hint": "The insect is yellow and black and can sting.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Vespa scooters are made by the Italian company Ducati.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Vespa is made by Piaggio, which launched it in 1946.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Peprovira",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vespa_N_125cc_1953_b.jpg",
+   "focus": [
+    0.38,
+    0.45
+   ],
+   "file": "P0000298_1c7c681e.jpg"
+  },
+  "source": {
+   "title": "Vespa",
+   "url": "https://en.wikipedia.org/wiki/Vespa"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "اسم هذا السكوتر الإيطالي الكلاسيكي، الذي يُصنع منذ عام 1946، هو الكلمة الإيطالية لأي حشرة؟",
+   "options": [
+    "الدبور",
+    "النحلة",
+    "الخنفساء",
+    "اليعسوب"
+   ],
+   "correct_answer": "الدبور",
+   "acceptable_answers": [],
+   "explanation": "«فيسبا» تعني «دبور» بالإيطالية؛ وقد استُوحي الاسم من أزيز المحرك ومن خصر الهيكل النحيل.",
+   "hint": "الحشرة صفراء وسوداء ويمكنها أن تلسع.",
+   "bonus": {
+    "question": "تصنع شركة دوكاتي الإيطالية دراجات فيسبا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تصنع شركة بياجيو دراجات فيسبا، وقد أطلقتها عام 1946."
+   }
+  }
+ },
+ {
+  "id": "P0000299",
+  "points": 200,
+  "subject": "Willys MB Jeep",
+  "type": "multiple_choice",
+  "question": "Which small Second World War army vehicle, whose name became a word for any rugged off-roader, is this?",
+  "options": [
+   "Willys Jeep",
+   "Land Rover Series I",
+   "Humvee",
+   "Volkswagen Kübelwagen"
+  ],
+  "correct_answer": "Willys Jeep",
+  "acceptable_answers": [],
+  "explanation": "The flat bonnet, slotted grille, round headlamps and open body belong to the Willys MB, the original wartime jeep.",
+  "hint": "Its name is now a car brand and a common word for off-road vehicles.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Willys MB jeep was built for the United States Army during the Second World War.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Willys-Overland and Ford built hundreds of thousands of them for the US Army and its allies from 1941 to 1945.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Handelsgeselschaft",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jeep_Willys_MB.jpg",
+   "focus": [
+    0.38,
+    0.55
+   ],
+   "file": "P0000299_a8ae0baa.jpg"
+  },
+  "source": {
+   "title": "Willys MB",
+   "url": "https://en.wikipedia.org/wiki/Willys_MB"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما مركبة الجيش الصغيرة هذه من الحرب العالمية الثانية، التي صار اسمها كلمة تُطلق على أي سيارة صلبة للطرق الوعرة؟",
+   "options": [
+    "جيب ويليز",
+    "لاند روفر الجيل الأول",
+    "همفي",
+    "فولكس فاغن كوبلفاغن"
+   ],
+   "correct_answer": "جيب ويليز",
+   "acceptable_answers": [
+    "جيب",
+    "ويليز"
+   ],
+   "explanation": "الغطاء الأمامي المسطح والشبكة ذات الفتحات والمصابيح المستديرة والهيكل المكشوف تميز ويليز MB، سيارة الجيب الأصلية في زمن الحرب.",
+   "hint": "اسمها اليوم علامة سيارات وكلمة شائعة لسيارات الطرق الوعرة.",
+   "bonus": {
+    "question": "صُنعت سيارة ويليز MB جيب للجيش الأمريكي خلال الحرب العالمية الثانية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صنعت شركتا ويليز-أوفرلاند وفورد مئات الآلاف منها للجيش الأمريكي وحلفائه بين 1941 و1945."
+   }
+  }
+ },
+ {
+  "id": "P0000300",
+  "points": 300,
+  "subject": "Citroën 2CV",
+  "type": "multiple_choice",
+  "question": "The design brief for this French Citroën 2CV said it must cross a ploughed field carrying a basket of which fragile item without breaking any?",
+  "options": [
+   "Eggs",
+   "Wine glasses",
+   "Light bulbs",
+   "Milk bottles"
+  ],
+  "correct_answer": "Eggs",
+  "acceptable_answers": [],
+  "explanation": "Citroën wanted a cheap, very soft-riding car for French farmers that could carry a basket of eggs over a ploughed field without breaking them.",
+  "hint": "Farmers would take them to market.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Citroën 2CV stayed in production for less than 20 years.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The 2CV was built from 1948 to 1990, more than 40 years.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 732,
+   "author": "Krzysztof Golik",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Citroen_2CV_AZ.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "file": "P0000300_f041ebea.jpg"
+  },
+  "source": {
+   "title": "Citroën 2CV",
+   "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_2CV"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "نصّت مواصفات تصميم سيارة سيتروين 2CV الفرنسية هذه على أن تعبر حقلًا محروثًا وهي تحمل سلة من أي شيء هش من دون أن ينكسر منه شيء؟",
+   "options": [
+    "البيض",
+    "كؤوس زجاجية",
+    "المصابيح الكهربائية",
+    "زجاجات الحليب"
+   ],
+   "correct_answer": "البيض",
+   "acceptable_answers": [],
+   "explanation": "أرادت سيتروين سيارة رخيصة ناعمة الحركة جدًا لمزارعي فرنسا، تحمل سلة بيض عبر حقل محروث من دون أن ينكسر.",
+   "hint": "كان المزارعون يأخذونه إلى السوق.",
+   "bonus": {
+    "question": "بقيت سيتروين 2CV في الإنتاج أقل من 20 عامًا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "صُنعت 2CV من عام 1948 إلى عام 1990، أي أكثر من 40 عامًا."
+   }
+  }
+ },
+ {
+  "id": "P0000301",
+  "points": 300,
+  "subject": "DeLorean DMC-12",
+  "type": "true_false",
+  "question": "The unpainted silver body panels of this sports car are made of aluminium.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a DeLorean DMC-12, whose unpainted body panels are brushed stainless steel, not aluminium.",
+  "hint": "The metal is the same kind used for kitchen sinks and cutlery.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which film series was a car like this turned into a time machine?",
+   "options": [
+    "Back to the Future",
+    "Knight Rider",
+    "The Fast and the Furious",
+    "Mad Max"
+   ],
+   "correct_answer": "Back to the Future",
+   "acceptable_answers": [],
+   "explanation": "In 'Back to the Future' (1985) Doc Brown builds a time machine out of a DeLorean DMC-12.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 681,
+   "author": "Berthold Werner",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DeLorean_DMC-12_BW_2017-07-16_15-10-09.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "file": "P0000301_da9f8f62.jpg"
+  },
+  "source": {
+   "title": "DeLorean DMC-12",
+   "url": "https://en.wikipedia.org/wiki/DeLorean_DMC-12"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ألواح هيكل هذه السيارة الرياضية الفضية غير المطلية مصنوعة من الألومنيوم.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه سيارة ديلوريان DMC-12، وألواح هيكلها غير المطلية من الفولاذ المقاوم للصدأ المصقول، لا من الألومنيوم.",
+   "hint": "المعدن من النوع نفسه المستخدم في أحواض المطابخ وأدوات المائدة.",
+   "bonus": {
+    "question": "في أي سلسلة أفلام تحوّلت سيارة مثل هذه إلى آلة زمن؟",
+    "options": [
+     "العودة إلى المستقبل",
+     "نايت رايدر",
+     "السريع والغاضب",
+     "ماد ماكس"
+    ],
+    "correct_answer": "العودة إلى المستقبل",
+    "acceptable_answers": [],
+    "explanation": "في فيلم «العودة إلى المستقبل» (1985) يصنع الدكتور براون آلة زمن من سيارة ديلوريان DMC-12."
+   }
+  }
+ },
+ {
+  "id": "P0000302",
+  "points": 300,
+  "subject": "Formula One car",
+  "type": "text",
+  "question": "Formula One cars have carried a curved titanium safety hoop around the driver's head since 2018. What is it called?",
+  "options": [],
+  "correct_answer": "Halo",
+  "acceptable_answers": [
+   "The halo",
+   "Halo device"
+  ],
+  "explanation": "The halo is a wishbone-shaped titanium bar over the cockpit that protects the driver's head from flying debris and crashes.",
+  "hint": "It shares its name with the ring of light drawn above an angel's head.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A Formula One car has a single seat, for the driver only.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "F1 cars are open-wheel single-seaters with room only for the driver.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 594,
+   "author": "Jen Ross",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2022_Formula_One_car_at_the_2021_British_Grand_Prix_(51350002179).jpg",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "file": "P0000302_87f30cad.jpg"
+  },
+  "source": {
+   "title": "Halo (safety device)",
+   "url": "https://en.wikipedia.org/wiki/Halo_(safety_device)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "منذ عام 2018 تحمل سيارات الفورمولا 1 طوقًا منحنيًا من التيتانيوم حول رأس السائق للحماية. ما اسمه؟",
+   "options": [],
+   "correct_answer": "الهالو",
+   "acceptable_answers": [
+    "هالو",
+    "الهالة",
+    "هالة"
+   ],
+   "explanation": "الهالو قضيب من التيتانيوم على شكل حرف Y فوق قمرة القيادة، يحمي رأس السائق من الحطام المتطاير والاصطدامات.",
+   "hint": "اسمه هو اسم حلقة الضوء التي تُرسم فوق رؤوس الملائكة.",
+   "bonus": {
+    "question": "سيارة الفورمولا 1 بمقعد واحد للسائق فقط.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "سيارات الفورمولا 1 ذات عجلات مكشوفة ومقعد واحد لا يتسع إلا للسائق."
+   }
+  }
+ },
+ {
+  "id": "P0000303",
+  "points": 300,
+  "subject": "Nissan Patrol",
+  "type": "multiple_choice",
+  "question": "This Gulf favourite is a Nissan Patrol, the company's longest-running model line. In which decade was the first Patrol built?",
+  "options": [
+   "1950s",
+   "1970s",
+   "1980s",
+   "1990s"
+  ],
+  "correct_answer": "1950s",
+  "acceptable_answers": [],
+  "explanation": "Nissan has built the Patrol in Japan since 1951, making it the oldest model series in Nissan's range.",
+  "hint": "It is about as old as the Toyota Land Cruiser, its great rival.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In Japan the Nissan Patrol was also sold under the name Nissan Safari.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "From 1980 Nissan also sold the Patrol in Japan as the Nissan Safari.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Mohammed Hamad",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nissan_Patrol_GL_Y61.jpg",
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "file": "P0000303_d104a636.jpg"
+  },
+  "source": {
+   "title": "Nissan Patrol",
+   "url": "https://en.wikipedia.org/wiki/Nissan_Patrol"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "هذه السيارة المحبوبة في الخليج هي نيسان باترول، أقدم فئة طرازات مستمرة لدى الشركة. في أي عقد صُنعت أول باترول؟",
+   "options": [
+    "الخمسينيات",
+    "السبعينيات",
+    "الثمانينيات",
+    "التسعينيات"
+   ],
+   "correct_answer": "الخمسينيات",
+   "acceptable_answers": [],
+   "explanation": "تصنع نيسان سيارة باترول في اليابان منذ عام 1951، فهي أقدم فئة طرازات في مجموعة نيسان.",
+   "hint": "عمرها قريب من عمر منافستها الكبرى تويوتا لاند كروزر.",
+   "bonus": {
+    "question": "بيعت نيسان باترول في اليابان أيضًا باسم نيسان سفاري.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "منذ عام 1980 باعت نيسان سيارة باترول في اليابان أيضًا باسم نيسان سفاري."
+   }
+  }
+ },
+ {
+  "id": "P0000304",
+  "points": 300,
+  "subject": "Orient Express",
+  "type": "text",
+  "question": "This blue-and-gold sleeping car belongs to which legendary luxury train, first operated in 1883?",
+  "options": [],
+  "correct_answer": "Orient Express",
+  "acceptable_answers": [
+   "Venice Simplon Orient Express",
+   "The Orient Express",
+   "VSOE"
+  ],
+  "explanation": "The Orient Express was run by the Wagons-Lits company across Europe; its restored blue-and-gold carriages now run as the Venice Simplon-Orient-Express.",
+  "hint": "Agatha Christie set a famous murder mystery on board.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The original Orient Express ran between Paris and Moscow.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Its classic route linked Paris with Constantinople (Istanbul).",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Tomáš Ságner",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mierosz%C3%B3w,_Orient_Express_(VSOE),_16-07-2007,_Car_No._3425_(b).jpg",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "file": "P0000304_5db468db.jpg"
+  },
+  "source": {
+   "title": "Orient Express",
+   "url": "https://en.wikipedia.org/wiki/Orient_Express"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "عربة النوم الزرقاء والذهبية هذه تابعة لأي قطار فاخر أسطوري بدأ رحلاته عام 1883؟",
+   "options": [],
+   "correct_answer": "قطار الشرق السريع",
+   "acceptable_answers": [
+    "أورينت إكسبريس",
+    "الشرق السريع",
+    "قطار الشرق"
+   ],
+   "explanation": "كانت شركة واغون-لي تشغّل قطار الشرق السريع عبر أوروبا، وتسير عرباته الزرقاء والذهبية المرممة اليوم باسم «فينيسيا سيمبلون أورينت إكسبريس».",
+   "hint": "دارت أحداث رواية جريمة شهيرة لأغاثا كريستي على متنه.",
+   "bonus": {
+    "question": "كان قطار الشرق السريع الأصلي يسير بين باريس وموسكو.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان خطه الكلاسيكي يربط باريس بالقسطنطينية (إسطنبول)."
+   }
+  }
+ },
+ {
+  "id": "P0000305",
+  "points": 300,
+  "subject": "RMS Queen Mary",
+  "type": "multiple_choice",
+  "question": "Which famous British ocean liner with three red-and-black funnels is shown in this photo?",
+  "options": [
+   "RMS Queen Mary",
+   "RMS Titanic",
+   "SS Normandie",
+   "RMS Lusitania"
+  ],
+  "correct_answer": "RMS Queen Mary",
+  "acceptable_answers": [],
+  "explanation": "The three red funnels with black tops are those of the Cunard liner Queen Mary; the Titanic and Lusitania had four funnels.",
+  "hint": "It is named after a British queen and now serves as a hotel in California.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Queen Mary made her last voyage in 1967 and has stayed at Long Beach, California, ever since.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Retired in 1967, she sailed to Long Beach, where she is moored as a hotel and museum.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Andrek02",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary_in_Long_Beach.jpg",
+   "focus": [
+    0.45,
+    0.72
+   ],
+   "file": "P0000305_44449962.jpg"
+  },
+  "source": {
+   "title": "RMS Queen Mary",
+   "url": "https://en.wikipedia.org/wiki/RMS_Queen_Mary"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما سفينة الركاب البريطانية الشهيرة ذات المداخن الثلاث الحمراء والسوداء الظاهرة في هذه الصورة؟",
+   "options": [
+    "كوين ماري",
+    "تايتانيك",
+    "نورماندي",
+    "لوسيتانيا"
+   ],
+   "correct_answer": "كوين ماري",
+   "acceptable_answers": [
+    "الملكة ماري"
+   ],
+   "explanation": "المداخن الثلاث الحمراء ذات القمم السوداء هي مداخن سفينة كونارد «كوين ماري»، أما تايتانيك ولوسيتانيا فكان لكل منهما أربع مداخن.",
+   "hint": "تحمل اسم ملكة بريطانية، وهي اليوم فندق في كاليفورنيا.",
+   "bonus": {
+    "question": "قامت «كوين ماري» برحلتها الأخيرة عام 1967 وبقيت في لونغ بيتش بكاليفورنيا منذ ذلك الحين.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "بعد تقاعدها عام 1967 أبحرت إلى لونغ بيتش، حيث ترسو فندقًا ومتحفًا."
+   }
+  }
+ },
+ {
+  "id": "P0000306",
+  "points": 300,
+  "subject": "Spirit of St. Louis",
+  "type": "text",
+  "question": "In 1927 a young American pilot flew this small single-engine plane alone and non-stop across the Atlantic. Who was he?",
+  "options": [],
+  "correct_answer": "Charles Lindbergh",
+  "acceptable_answers": [
+   "Lindbergh",
+   "Charles A. Lindbergh"
+  ],
+  "explanation": "Charles Lindbergh flew the Spirit of St. Louis in May 1927, making the first solo non-stop flight across the Atlantic.",
+  "hint": "His first name is Charles.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Between which two cities was this famous 1927 flight?",
+   "options": [
+    "New York and Paris",
+    "New York and London",
+    "Boston and Dublin",
+    "Chicago and Berlin"
+   ],
+   "correct_answer": "New York and Paris",
+   "acceptable_answers": [],
+   "explanation": "Lindbergh took off from Long Island, New York, and landed at Le Bourget near Paris after about 33.5 hours.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 501,
+   "author": "Tim Evanson from Cleveland Heights, Ohio, USA",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Spirit_of_St_Louis_-_Smithsonian_Air_and_Space_Museum_-_2012-05-15_(7271417584).jpg",
+   "focus": [
+    0.62,
+    0.6
+   ],
+   "file": "P0000306_e442a2db.jpg"
+  },
+  "source": {
+   "title": "Spirit of St. Louis",
+   "url": "https://en.wikipedia.org/wiki/Spirit_of_St._Louis"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "عام 1927 قاد طيار أمريكي شاب هذه الطائرة الصغيرة ذات المحرك الواحد وحده ومن دون توقف عبر المحيط الأطلسي. من هو؟",
+   "options": [],
+   "correct_answer": "تشارلز ليندبيرغ",
+   "acceptable_answers": [
+    "ليندبيرغ",
+    "ليندبرغ",
+    "تشارلز ليندبرغ"
+   ],
+   "explanation": "طار تشارلز ليندبيرغ بطائرة «سبيريت أوف سانت لويس» في مايو 1927، في أول رحلة منفردة بلا توقف عبر الأطلسي.",
+   "hint": "اسمه الأول تشارلز.",
+   "bonus": {
+    "question": "بين أي مدينتين كانت هذه الرحلة الشهيرة عام 1927؟",
+    "options": [
+     "نيويورك وباريس",
+     "نيويورك ولندن",
+     "بوسطن ودبلن",
+     "شيكاغو وبرلين"
+    ],
+    "correct_answer": "نيويورك وباريس",
+    "acceptable_answers": [],
+    "explanation": "أقلع ليندبيرغ من لونغ آيلاند في نيويورك وهبط في مطار لو بورجيه قرب باريس بعد نحو 33.5 ساعة."
+   }
+  }
+ },
+ {
+  "id": "P0000307",
+  "points": 300,
+  "subject": "Supermarine Spitfire",
+  "type": "multiple_choice",
+  "question": "Which famous Second World War fighter plane, known for its elliptical wings, is shown in this photo?",
+  "options": [
+   "Supermarine Spitfire",
+   "Hawker Hurricane",
+   "Messerschmitt Bf 109",
+   "P-51 Mustang"
+  ],
+  "correct_answer": "Supermarine Spitfire",
+  "acceptable_answers": [],
+  "explanation": "The rounded, elliptical wing, slim nose and RAF roundels identify the British Supermarine Spitfire, the fighter famous from the Battle of Britain.",
+  "hint": "It is a British fighter remembered for the Battle of Britain in 1940.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Spitfire was powered by a jet engine.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Spitfire had a piston engine driving a propeller, most famously the Rolls-Royce Merlin.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 640,
+   "author": "Julian Herzog ( Website )",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Supermarine_Spitfire_Ia_N3200_Duxford_Flying_Evening_2024_01.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "file": "P0000307_793a281b.jpg"
+  },
+  "source": {
+   "title": "Supermarine Spitfire",
+   "url": "https://en.wikipedia.org/wiki/Supermarine_Spitfire"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما الطائرة المقاتلة الشهيرة من الحرب العالمية الثانية، المعروفة بأجنحتها البيضاوية، الظاهرة في هذه الصورة؟",
+   "options": [
+    "سوبرمارين سبتفاير",
+    "هوكر هوريكان",
+    "ميسرشميت بي إف 109",
+    "بي-51 موستانغ"
+   ],
+   "correct_answer": "سوبرمارين سبتفاير",
+   "acceptable_answers": [
+    "سبتفاير",
+    "سبيتفاير"
+   ],
+   "explanation": "الجناح البيضاوي المستدير والمقدمة النحيلة وشارات سلاح الجو الملكي تميز المقاتلة البريطانية سوبرمارين سبتفاير، الشهيرة منذ معركة بريطانيا.",
+   "hint": "مقاتلة بريطانية اشتهرت في معركة بريطانيا عام 1940.",
+   "bonus": {
+    "question": "كانت طائرة سبتفاير تعمل بمحرك نفاث.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان للسبتفاير محرك مكبسي يدير مروحة، أشهره محرك رولز رويس ميرلين."
+   }
+  }
+ },
+ {
+  "id": "P0000308",
+  "points": 300,
+  "subject": "Lockheed SR-71 Blackbird",
+  "type": "multiple_choice",
+  "question": "Which black American spy plane, which set the speed record for a jet-powered aircraft in 1976, is this?",
+  "options": [
+   "SR-71 Blackbird",
+   "F-117 Nighthawk",
+   "U-2 Dragon Lady",
+   "B-2 Spirit"
+  ],
+  "correct_answer": "SR-71 Blackbird",
+  "acceptable_answers": [],
+  "explanation": "The long, flat, sharp-edged nose of this all-black jet belongs to the Lockheed SR-71 Blackbird, a reconnaissance plane that flew at more than three times the speed of sound.",
+  "hint": "Its nickname is the name of a bird.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The SR-71 Blackbird carried a crew of four.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It had a crew of two: a pilot and a reconnaissance systems officer.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 573,
+   "author": "James St. John",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Air_Force_-_Lockheed_SR-71_Blackbird_strategic_reconnaissance_plane_1.jpg",
+   "focus": [
+    0.45,
+    0.38
+   ],
+   "file": "P0000308_d9e15db6.jpg"
+  },
+  "source": {
+   "title": "Lockheed SR-71 Blackbird",
+   "url": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "ما طائرة التجسس الأمريكية السوداء هذه، التي سجّلت رقم السرعة القياسي للطائرات النفاثة عام 1976؟",
+   "options": [
+    "إس آر-71 بلاك بيرد",
+    "إف-117 نايت هوك",
+    "يو-2 دراغون ليدي",
+    "بي-2 سبيريت"
+   ],
+   "correct_answer": "إس آر-71 بلاك بيرد",
+   "acceptable_answers": [
+    "بلاك بيرد",
+    "SR-71"
+   ],
+   "explanation": "المقدمة الطويلة المسطحة ذات الحواف الحادة لهذه الطائرة السوداء تعود إلى لوكهيد إس آر-71 بلاك بيرد، طائرة الاستطلاع التي طارت بأكثر من ثلاثة أضعاف سرعة الصوت.",
+   "hint": "لقبها اسم طائر.",
+   "bonus": {
+    "question": "كان طاقم طائرة إس آر-71 بلاك بيرد مكوّنًا من أربعة أفراد.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان طاقمها فردين: طيارًا وضابطًا لأنظمة الاستطلاع."
+   }
+  }
+ },
+ {
+  "id": "P0000309",
+  "points": 300,
+  "subject": "Wright Flyer",
+  "type": "multiple_choice",
+  "question": "This photo shows the first powered aeroplane flight, on 17 December 1903. In which US state did it take place?",
+  "options": [
+   "North Carolina",
+   "Ohio",
+   "California",
+   "Texas"
+  ],
+  "correct_answer": "North Carolina",
+  "acceptable_answers": [],
+  "explanation": "The first powered aeroplane flew near Kitty Hawk, North Carolina, chosen for its steady winds and soft sand dunes.",
+  "hint": "The place is called Kitty Hawk, on the Atlantic coast.",
+  "bonus": {
+   "type": "text",
+   "question": "Which two brothers built and flew this aeroplane?",
+   "options": [],
+   "correct_answer": "The Wright brothers",
+   "acceptable_answers": [
+    "Wright brothers",
+    "Wright",
+    "Orville and Wilbur Wright",
+    "Wilbur and Orville Wright"
+   ],
+   "explanation": "Orville and Wilbur Wright built the Flyer; Orville piloted this first 12-second flight while Wilbur ran alongside.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 664,
+   "author": "John T. Daniels",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg",
+   "focus": [
+    0.55,
+    0.42
+   ],
+   "file": "P0000309_e363abe7.jpg"
+  },
+  "source": {
+   "title": "Wright Flyer",
+   "url": "https://en.wikipedia.org/wiki/Wright_Flyer"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "تُظهر هذه الصورة أول رحلة لطائرة بمحرك، في 17 ديسمبر 1903. في أي ولاية أمريكية جرت؟",
+   "options": [
+    "كارولاينا الشمالية",
+    "أوهايو",
+    "كاليفورنيا",
+    "تكساس"
+   ],
+   "correct_answer": "كارولاينا الشمالية",
+   "acceptable_answers": [],
+   "explanation": "طارت أول طائرة بمحرك قرب كيتي هوك في كارولاينا الشمالية، التي اختيرت لرياحها الثابتة وكثبانها الرملية الناعمة.",
+   "hint": "يُسمّى المكان كيتي هوك، على ساحل المحيط الأطلسي.",
+   "bonus": {
+    "question": "ما اسم الأخوين اللذين صنعا هذه الطائرة وطارا بها؟",
+    "options": [],
+    "correct_answer": "الأخوان رايت",
+    "acceptable_answers": [
+     "رايت",
+     "أورفيل وويلبر رايت",
+     "الاخوين رايت"
+    ],
+    "explanation": "صنع أورفيل وويلبر رايت الطائرة؛ وقادها أورفيل في هذه الرحلة الأولى التي دامت 12 ثانية بينما ركض ويلبر بجانبها."
+   }
+  }
+ },
+ {
+  "id": "P0000310",
+  "points": 400,
+  "subject": "Benz Patent-Motorwagen",
+  "type": "multiple_choice",
+  "question": "This three-wheeler from 1886 is widely regarded as the first practical motor car. Who built it?",
+  "options": [
+   "Karl Benz",
+   "Gottlieb Daimler",
+   "Henry Ford",
+   "Rudolf Diesel"
+  ],
+  "correct_answer": "Karl Benz",
+  "acceptable_answers": [],
+  "explanation": "Karl Benz patented his Motorwagen, a petrol-engined three-wheeler, in Germany in 1886.",
+  "hint": "His surname is still on the badge of a famous German car brand.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Bertha Benz, the inventor's wife, made the first long-distance trip by car in 1888.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "In August 1888 Bertha Benz drove a Motorwagen about 106 km from Mannheim to Pforzheim.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 859,
+   "author": "Stas Kozlovskiy",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Benz_Patent_Motorwagen_1886.jpg",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "file": "P0000310_fc1b4689.jpg"
+  },
+  "source": {
+   "title": "Benz Patent-Motorwagen",
+   "url": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "تُعدّ هذه المركبة ثلاثية العجلات من عام 1886 على نطاق واسع أول سيارة عملية. من صنعها؟",
+   "options": [
+    "كارل بنز",
+    "غوتليب دايملر",
+    "هنري فورد",
+    "رودولف ديزل"
+   ],
+   "correct_answer": "كارل بنز",
+   "acceptable_answers": [
+    "بنز"
+   ],
+   "explanation": "سجّل كارل بنز براءة اختراع سيارته «موتورفاغن» ذات العجلات الثلاث ومحرك البنزين في ألمانيا عام 1886.",
+   "hint": "ما زال اسم عائلته على شعار علامة سيارات ألمانية شهيرة.",
+   "bonus": {
+    "question": "قامت بيرتا بنز، زوجة المخترع، بأول رحلة طويلة بالسيارة عام 1888.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "في أغسطس 1888 قادت بيرتا بنز السيارة نحو 106 كم من مانهايم إلى بفورتسهايم."
+   }
+  }
+ },
+ {
+  "id": "P0000311",
+  "points": 400,
+  "subject": "Cutty Sark",
+  "type": "text",
+  "question": "This preserved three-masted ship on the Thames at Greenwich, London, was one of the last and fastest clipper ships of the 1800s. What is its name?",
+  "options": [],
+  "correct_answer": "Cutty Sark",
+  "acceptable_answers": [
+   "The Cutty Sark"
+  ],
+  "explanation": "The Cutty Sark, launched in Scotland in 1869, is a famous British clipper now kept in dry dock at Greenwich as a museum ship.",
+  "hint": "Its name comes from a poem by Robert Burns.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which cargo was the Cutty Sark built to carry from China to Britain?",
+   "options": [
+    "Tea",
+    "Silk",
+    "Spices",
+    "Porcelain"
+   ],
+   "correct_answer": "Tea",
+   "acceptable_answers": [],
+   "explanation": "She was built for the tea trade, racing cargoes of tea from China; later she carried wool from Australia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 627,
+   "author": "mattbuck ( category )",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:London_MMB_%C2%BB0A5_River_Thames_and_Cutty_Sark.jpg",
+   "focus": [
+    0.32,
+    0.4
+   ],
+   "file": "P0000311_0e92b0ab.jpg"
+  },
+  "source": {
+   "title": "Cutty Sark",
+   "url": "https://en.wikipedia.org/wiki/Cutty_Sark"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "هذه السفينة المحفوظة ذات الصواري الثلاثة على نهر التايمز في غرينتش بلندن كانت من آخر وأسرع سفن «الكليبر» الشراعية في القرن التاسع عشر. ما اسمها؟",
+   "options": [],
+   "correct_answer": "كاتي سارك",
+   "acceptable_answers": [
+    "الكاتي سارك",
+    "كتي سارك"
+   ],
+   "explanation": "كاتي سارك سفينة كليبر بريطانية شهيرة أُنزلت إلى الماء في اسكتلندا عام 1869، وهي اليوم متحف في حوض جاف في غرينتش.",
+   "hint": "اسمها مأخوذ من قصيدة للشاعر روبرت بيرنز.",
+   "bonus": {
+    "question": "ما البضاعة التي بُنيت كاتي سارك لنقلها من الصين إلى بريطانيا؟",
+    "options": [
+     "الشاي",
+     "الحرير",
+     "التوابل",
+     "الخزف"
+    ],
+    "correct_answer": "الشاي",
+    "acceptable_answers": [],
+    "explanation": "بُنيت لتجارة الشاي، فكانت تتسابق بشحنات الشاي من الصين، ثم نقلت لاحقًا الصوف من أستراليا."
+   }
+  }
+ },
+ {
+  "id": "P0000312",
+  "points": 400,
+  "subject": "Hejaz Railway",
+  "type": "text",
+  "question": "This old steam train stands at Al-Ula in Saudi Arabia, on the Ottoman railway built to carry pilgrims from Damascus to Medina. What was the railway called?",
+  "options": [],
+  "correct_answer": "Hejaz Railway",
+  "acceptable_answers": [
+   "Hijaz Railway",
+   "Hejaz Railroad",
+   "Hijaz Railroad",
+   "Hejaz"
+  ],
+  "explanation": "The Hejaz Railway was built by the Ottoman Empire to link Damascus with Medina, and old trains still stand at its former stations in Saudi Arabia.",
+  "hint": "It is named after the western region of Arabia that holds Mecca and Medina.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Hejaz Railway reached Medina in 1908.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The line opened to Medina in 1908; it never reached Mecca as planned.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Ahmad AlHasanat",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Al-Ulla_Hijaz_Railway.jpg",
+   "focus": [
+    0.7,
+    0.45
+   ],
+   "file": "P0000312_81dde70c.jpg"
+  },
+  "source": {
+   "title": "Hejaz railway",
+   "url": "https://en.wikipedia.org/wiki/Hejaz_railway"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "يقف هذا القطار البخاري القديم في العُلا بالسعودية، على سكة الحديد العثمانية التي بُنيت لنقل الحجاج من دمشق إلى المدينة المنورة. ما اسم هذه السكة؟",
+   "options": [],
+   "correct_answer": "سكة حديد الحجاز",
+   "acceptable_answers": [
+    "خط الحجاز",
+    "قطار الحجاز",
+    "سكة الحجاز",
+    "الخط الحجازي",
+    "الحجاز"
+   ],
+   "explanation": "بنت الدولة العثمانية سكة حديد الحجاز لتربط دمشق بالمدينة المنورة، وما زالت قطارات قديمة تقف في محطاتها السابقة في السعودية.",
+   "hint": "سُمّيت باسم إقليم غرب الجزيرة العربية الذي يضم مكة والمدينة.",
+   "bonus": {
+    "question": "وصلت سكة حديد الحجاز إلى المدينة المنورة عام 1908.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "افتُتح الخط إلى المدينة المنورة عام 1908، ولم يصل قط إلى مكة كما كان مخططًا."
+   }
+  }
+ },
+ {
+  "id": "P0000313",
+  "points": 400,
+  "subject": "Shanghai maglev train",
+  "type": "multiple_choice",
+  "question": "This train floats above its track on magnets and links a big Chinese city with its main airport. Which city?",
+  "options": [
+   "Shanghai",
+   "Beijing",
+   "Guangzhou",
+   "Shenzhen"
+  ],
+  "correct_answer": "Shanghai",
+  "acceptable_answers": [],
+  "explanation": "The Shanghai Maglev runs between Longyang Road and Pudong International Airport, the first commercial high-speed maglev line.",
+  "hint": "The airport is called Pudong.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The word 'maglev' is short for 'magnetic levitation'.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Maglev trains are lifted and driven by magnetic fields, so their wheels never touch the track.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 557,
+   "author": "A Chinese ID",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Maglev_Train_near_Haitiansan_Road_Station,_Aug_11_2023.jpg",
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "file": "P0000313_61bd9c40.jpg"
+  },
+  "source": {
+   "title": "Shanghai maglev train",
+   "url": "https://en.wikipedia.org/wiki/Shanghai_maglev_train"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "يطفو هذا القطار فوق مساره بالمغناطيس، ويربط مدينة صينية كبرى بمطارها الرئيسي. أي مدينة؟",
+   "options": [
+    "شنغهاي",
+    "بكين",
+    "قوانغتشو",
+    "شنتشن"
+   ],
+   "correct_answer": "شنغهاي",
+   "acceptable_answers": [],
+   "explanation": "قطار شنغهاي المغناطيسي (ماغليف) يسير بين محطة لونغيانغ رود ومطار بودونغ الدولي، وهو أول خط تجاري فائق السرعة بالرفع المغناطيسي.",
+   "hint": "يُسمّى المطار «بودونغ».",
+   "bonus": {
+    "question": "كلمة «ماغليف» اختصار لعبارة «الرفع المغناطيسي».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تُرفع قطارات الماغليف وتُدفع بمجالات مغناطيسية، فلا تلمس عجلاتها المسار."
+   }
+  }
+ },
+ {
+  "id": "P0000314",
+  "points": 400,
+  "subject": "LNER Class A4 4468 Mallard",
+  "type": "multiple_choice",
+  "question": "In 1938 this streamlined British steam locomotive set the world speed record for steam. How fast did it go?",
+  "options": [
+   "203 km/h",
+   "150 km/h",
+   "251 km/h",
+   "302 km/h"
+  ],
+  "correct_answer": "203 km/h",
+  "acceptable_answers": [],
+  "explanation": "On 3 July 1938 Mallard reached 126 mph (203 km/h) on a slight downhill stretch in England, the fastest speed recorded for a steam locomotive.",
+  "hint": "It is well below the 300 km/h of today's high-speed trains.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The locomotive Mallard is named after a kind of duck.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Several LNER A4 locomotives were named after birds; the mallard is a common wild duck.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "BWard 1997",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:LNER_Class_A4_4468_Mallard_National_Railway_Museum.jpg",
+   "focus": [
+    0.42,
+    0.6
+   ],
+   "file": "P0000314_b4186282.jpg"
+  },
+  "source": {
+   "title": "LNER Class A4 4468 Mallard",
+   "url": "https://en.wikipedia.org/wiki/LNER_Class_A4_4468_Mallard"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "عام 1938 سجّلت هذه القاطرة البخارية البريطانية الانسيابية الرقم القياسي العالمي لسرعة القاطرات البخارية. كم بلغت سرعتها؟",
+   "options": [
+    "203 كم/س",
+    "150 كم/س",
+    "251 كم/س",
+    "302 كم/س"
+   ],
+   "correct_answer": "203 كم/س",
+   "acceptable_answers": [],
+   "explanation": "في 3 يوليو 1938 بلغت «مالارد» سرعة 126 ميلًا في الساعة (203 كم/س) على منحدر خفيف في إنجلترا، وهي أعلى سرعة سُجّلت لقاطرة بخارية.",
+   "hint": "أقل بكثير من سرعة 300 كم/س للقطارات فائقة السرعة اليوم.",
+   "bonus": {
+    "question": "سُمّيت القاطرة «مالارد» باسم نوع من البط.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "سُمّي عدد من قاطرات A4 بأسماء طيور، والمالارد (البط البري) نوع شائع من البط."
+   }
+  }
+ },
+ {
+  "id": "P0000315",
+  "points": 500,
+  "subject": "Antonov An-225 Mriya",
+  "type": "multiple_choice",
+  "question": "This giant cargo plane, the Antonov An-225 Mriya, first flew in 1988. How many jet engines did it have?",
+  "options": [
+   "Six",
+   "Four",
+   "Eight",
+   "Ten"
+  ],
+  "correct_answer": "Six",
+  "acceptable_answers": [],
+  "explanation": "The An-225 had six turbofan engines, three under each wing, to lift the heaviest aircraft ever built.",
+  "hint": "There were three under each wing.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The name Mriya means 'Dream' in Ukrainian.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Mriya (Мрія) is the Ukrainian word for 'dream'.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Dylan Agbagni (CC0)",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Antonov_An-225_Mriya_front.jpg",
+   "focus": [
+    0.82,
+    0.55
+   ],
+   "file": "P0000315_d163c6ae.jpg"
+  },
+  "source": {
+   "title": "Antonov An-225 Mriya",
+   "url": "https://en.wikipedia.org/wiki/Antonov_An-225_Mriya"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "حلّقت طائرة الشحن العملاقة هذه، أنتونوف An-225 «مريا»، أول مرة عام 1988. كم محركًا نفاثًا كان لها؟",
+   "options": [
+    "ستة",
+    "أربعة",
+    "ثمانية",
+    "عشرة"
+   ],
+   "correct_answer": "ستة",
+   "acceptable_answers": [
+    "6"
+   ],
+   "explanation": "كان للطائرة An-225 ستة محركات توربينية مروحية، ثلاثة تحت كل جناح، لرفع أثقل طائرة بُنيت على الإطلاق.",
+   "hint": "كانت ثلاثة منها تحت كل جناح.",
+   "bonus": {
+    "question": "اسم «مريا» يعني «الحلم» باللغة الأوكرانية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "«مريا» (Мрія) كلمة أوكرانية معناها «الحلم»."
+   }
+  }
+ },
+ {
+  "id": "P0000316",
+  "points": 500,
+  "subject": "Isetta",
+  "type": "multiple_choice",
+  "question": "BMW built this tiny 1950s 'bubble car' under licence. Which Italian company designed it and built it first?",
+  "options": [
+   "Iso",
+   "Fiat",
+   "Lancia",
+   "Alfa Romeo"
+  ],
+  "correct_answer": "Iso",
+  "acceptable_answers": [],
+  "explanation": "The Isetta was designed by the Italian firm Iso in 1953; BMW then built its own version under licence from 1955.",
+  "hint": "The car's name is a diminutive of the company's name.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Isetta's only door is at the front, and the steering wheel swings out with it.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The whole front of the Isetta opens as one door, carrying the steering wheel with it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Lothar Spurzem",
+   "license": "CC BY-SA 2.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BMW_Isetta_-_Bad_W%C3%B6rishofen_(2015-08-29_3164_b).jpg",
+   "focus": [
+    0.38,
+    0.45
+   ],
+   "file": "P0000316_40971ac9.jpg"
+  },
+  "source": {
+   "title": "Isetta",
+   "url": "https://en.wikipedia.org/wiki/Isetta"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "صنعت BMW «سيارة الفقاعة» الصغيرة هذه من الخمسينيات بترخيص. أي شركة إيطالية صممتها وصنعتها أولًا؟",
+   "options": [
+    "إيزو",
+    "فيات",
+    "لانسيا",
+    "ألفا روميو"
+   ],
+   "correct_answer": "إيزو",
+   "acceptable_answers": [
+    "ايزو",
+    "Iso"
+   ],
+   "explanation": "صممت شركة إيزو الإيطالية سيارة إيزيتا عام 1953، ثم صنعت BMW نسختها الخاصة بترخيص منذ عام 1955.",
+   "hint": "اسم السيارة تصغير لاسم الشركة.",
+   "bonus": {
+    "question": "باب سيارة إيزيتا الوحيد في مقدمتها، ويتحرك المقود معه عند فتحه.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تُفتح مقدمة إيزيتا كلها كباب واحد، حاملةً المقود معها."
+   }
+  }
+ },
+ {
+  "id": "P0000317",
+  "points": 500,
+  "subject": "Stephenson's Rocket",
+  "type": "multiple_choice",
+  "question": "This early steam locomotive, Rocket, won the Rainhill Trials in 1829. Which engineer designed and built it?",
+  "options": [
+   "Robert Stephenson",
+   "Isambard Kingdom Brunel",
+   "James Watt",
+   "Richard Trevithick"
+  ],
+  "correct_answer": "Robert Stephenson",
+  "acceptable_answers": [],
+  "explanation": "Rocket was designed and built by Robert Stephenson in Newcastle upon Tyne in 1829 and became the model for steam locomotives for the next 150 years.",
+  "hint": "The engineer's father, George, is called the 'Father of Railways'.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The Rainhill Trials chose the locomotives for which pioneering railway?",
+   "options": [
+    "Liverpool and Manchester Railway",
+    "Stockton and Darlington Railway",
+    "Great Western Railway",
+    "London and Birmingham Railway"
+   ],
+   "correct_answer": "Liverpool and Manchester Railway",
+   "acceptable_answers": [],
+   "explanation": "The trials were held in October 1829 for the Liverpool and Manchester Railway, which then used Rocket.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "BWard 1997",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Stephenson%27s_Rocket_Replica_National_Railway_Museum.jpg",
+   "focus": [
+    0.32,
+    0.42
+   ],
+   "file": "P0000317_73233f24.jpg"
+  },
+  "source": {
+   "title": "Stephenson's Rocket",
+   "url": "https://en.wikipedia.org/wiki/Stephenson%27s_Rocket"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:03",
+  "ar": {
+   "question": "فازت هذه القاطرة البخارية المبكرة «روكيت» في تجارب رينهيل عام 1829. أي مهندس صممها وصنعها؟",
+   "options": [
+    "روبرت ستيفنسون",
+    "إيزامبارد كينغدم برونيل",
+    "جيمس وات",
+    "ريتشارد تريفيثيك"
+   ],
+   "correct_answer": "روبرت ستيفنسون",
+   "acceptable_answers": [],
+   "explanation": "صمم روبرت ستيفنسون القاطرة «روكيت» وصنعها في نيوكاسل عام 1829، وصارت نموذجًا للقاطرات البخارية طوال 150 عامًا تالية.",
+   "hint": "يُلقّب والد المهندس، جورج، بـ«أبي السكك الحديدية».",
+   "bonus": {
+    "question": "اختارت تجارب رينهيل القاطرات لأي سكة حديد رائدة؟",
+    "options": [
+     "سكة حديد ليفربول ومانشستر",
+     "سكة حديد ستوكتون ودارلنغتون",
+     "سكة حديد غريت وسترن",
+     "سكة حديد لندن وبرمنغهام"
+    ],
+    "correct_answer": "سكة حديد ليفربول ومانشستر",
+    "acceptable_answers": [],
+    "explanation": "أُجريت التجارب في أكتوبر 1829 لسكة حديد ليفربول ومانشستر، التي استخدمت «روكيت» بعد ذلك."
+   }
+  }
+ },
+ {
+  "id": "P0000318",
+  "points": 500,
+  "subject": "ThrustSSC",
+  "type": "text",
+  "question": "In 1997 this British jet car, ThrustSSC, became the first car to officially break the sound barrier. Which RAF pilot drove it?",
+  "options": [],
+  "correct_answer": "Andy Green",
+  "acceptable_answers": [
+   "Andrew Green",
+   "Green"
+  ],
+  "explanation": "RAF fighter pilot Andy Green drove ThrustSSC to 763 mph (1,228 km/h) in the Black Rock Desert, Nevada, on 15 October 1997.",
+  "hint": "His surname is a colour.",
+  "bonus": {
+   "type": "true_false",
+   "question": "ThrustSSC was powered by two jet engines taken from a fighter plane.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It used two Rolls-Royce Spey turbofans of the kind fitted to the F-4 Phantom fighter.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Culture Coventry Trust",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Thrust_SSC_Wide_shot.jpg",
+   "focus": [
+    0.66,
+    0.5
+   ],
+   "file": "P0000318_eefe4f86.jpg"
+  },
+  "source": {
+   "title": "ThrustSSC",
+   "url": "https://en.wikipedia.org/wiki/ThrustSSC"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:04",
+  "ar": {
+   "question": "عام 1997 أصبحت هذه السيارة النفاثة البريطانية «ثرست إس إس سي» أول سيارة تخترق حاجز الصوت رسميًا. من طيار سلاح الجو الملكي الذي قادها؟",
+   "options": [],
+   "correct_answer": "آندي غرين",
+   "acceptable_answers": [
+    "أندي غرين",
+    "أندرو غرين",
+    "غرين",
+    "آندي جرين"
+   ],
+   "explanation": "قاد طيار سلاح الجو الملكي آندي غرين سيارة ثرست إس إس سي بسرعة 763 ميلًا في الساعة (1228 كم/س) في صحراء بلاك روك بولاية نيفادا في 15 أكتوبر 1997.",
+   "hint": "اسم عائلته اسم لون بالإنجليزية.",
+   "bonus": {
+    "question": "كانت ثرست إس إس سي تعمل بمحركين نفاثين مأخوذين من طائرة مقاتلة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "استخدمت محركين توربينيين من طراز رولز رويس سبي، وهو المحرك المركّب في المقاتلة إف-4 فانتوم."
+   }
+  }
+ },
+ {
+  "id": "P0000319",
+  "points": 500,
+  "subject": "Trabant",
+  "type": "multiple_choice",
+  "question": "The body panels of this little East German Trabant were made of which material?",
+  "options": [
+   "Cotton-reinforced plastic",
+   "Pressed steel",
+   "Aluminium",
+   "Plywood"
+  ],
+  "correct_answer": "Cotton-reinforced plastic",
+  "acceptable_answers": [],
+  "explanation": "Because steel was scarce, the Trabant's body was made of Duroplast, a hard resin plastic reinforced with waste cotton fibres.",
+  "hint": "The material came partly from the textile industry.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Trabant was powered by a small two-stroke engine.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It had a smoky air-cooled two-cylinder two-stroke engine.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Novoklimov",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Trabant_601_in_Ukraine_02.jpg",
+   "focus": [
+    0.45,
+    0.42
+   ],
+   "file": "P0000319_843913a3.jpg"
+  },
+  "source": {
+   "title": "Trabant",
+   "url": "https://en.wikipedia.org/wiki/Trabant"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:36:04",
+  "ar": {
+   "question": "من أي مادة صُنعت ألواح هيكل سيارة ترابانت الصغيرة هذه من ألمانيا الشرقية؟",
+   "options": [
+    "بلاستيك مقوّى بالقطن",
+    "فولاذ مكبوس",
+    "ألومنيوم",
+    "خشب رقائقي"
+   ],
+   "correct_answer": "بلاستيك مقوّى بالقطن",
+   "acceptable_answers": [],
+   "explanation": "بسبب ندرة الفولاذ صُنع هيكل ترابانت من «الدوروبلاست»، وهو بلاستيك راتنجي صلب مقوّى بألياف القطن المهملة.",
+   "hint": "جاءت المادة جزئيًا من صناعة النسيج.",
+   "bonus": {
+    "question": "كانت ترابانت تعمل بمحرك صغير ثنائي الأشواط.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان لها محرك ثنائي الأشواط بأسطوانتين مبرد بالهواء، يُصدر دخانًا كثيرًا."
+   }
+  }
+ }
+]
