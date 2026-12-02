@@ -1,0 +1,6 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": false, "message": "Player 2 answered incorrectly and lost 700 unbanked points"}, "timestamp": "2026-12-02T15:18:15.550485"}
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-02T15:18:24.633684"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "مشاهير عرب", "points": 300, "message": "Player 3 got a 300-point question from مشاهير عرب"}, "timestamp": "2026-12-02T15:18:27.394765"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": false, "message": "Player 3 answered incorrectly"}, "timestamp": "2026-12-02T15:18:32.424402"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 4", "message": "Turn switched from Player 3 to Player 4"}, "timestamp": "2026-12-02T15:18:36.824725"}
+{"type": "question_selected", "data": {"player_name": "Player 4", "category": "النحو", "points": 300, "message": "Player 4 got a 300-point question from النحو"}, "timestamp": "2026-12-02T15:18:41.437360"}
