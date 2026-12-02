@@ -1,0 +1,4 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": true, "message": "Player 1 answered correctly and earned 250 points"}, "timestamp": "2026-12-02T09:30:17.594854"}
+{"type": "score_changed", "data": {"player_name": "Player 1", "old_score": 375, "new_score": 625, "message": "Player 1 now has 625 points"}, "timestamp": "2026-12-02T09:30:17.595004"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "Science And Space", "points": 100, "message": "Player 1 got a 100-point question from Science And Space"}, "timestamp": "2026-12-02T09:30:23.841306"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": false, "message": "Player 1 answered incorrectly"}, "timestamp": "2026-12-02T09:30:29.498576"}

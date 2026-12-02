@@ -1,0 +1,3 @@
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "Technology", "points": 400, "message": "Player 1 got a 400-point question from Technology"}, "timestamp": "2026-12-02T13:31:17.908458"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": false, "message": "Player 1 answered incorrectly"}, "timestamp": "2026-12-02T13:31:46.538918"}
+{"type": "game_ended", "data": {"player_name": "Player 1", "message": "The game has been ended by the host (Player 1)"}, "timestamp": "2026-12-02T13:31:52.609357"}
