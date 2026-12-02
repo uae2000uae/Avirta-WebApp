@@ -2381,8 +2381,11 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
 #hex_root .hive-end-btn { width: auto; padding: 0 10px; color: var(--on-status); background: var(--danger); outline-color: transparent; }
 #hex_root #feedback { align-content: center; min-height: 24px; margin: 10px 0; font-weight: bold; color: var(--accent-ink); }
 #hex_root .hive-title { margin-bottom: 20px; text-align: center; }
-#hex_root .hive-turn { text-align: center; }
 #hex_root .hive-question { text-align: center; }
+/* The Hive question in the Knowledge Columns format, read from its own start edge. */
+#hex_root .hive-question .question-text { text-align: start; }
+#hex_root #question_text { margin-top: 12px; }   /* the card has no title: half the old gap above the question */
+#hex_root #question_text:not(.question-text) { margin: 12px 0; }   /* the "select a cell" note: centred in the card */
 #hex_root #next_container { align-self: center; text-align: center; }
 #hex_root .hive-end { margin-top: 20px; text-align: center; }
 /* Unclaimed cells wear the primary button brass, with its dark text. */

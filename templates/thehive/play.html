@@ -19,7 +19,8 @@
   <div class="hive-title">
     <h1 class="h2-like">{{ room.name }} - {{ room.team_a }} vs {{ room.team_b }}</h1>
   </div>
-  <p class="hive-turn" role="status" aria-live="polite">Turn: <strong id="turn">{{ room.current_team_turn }}</strong></p>
+  {# Whose turn: shown by the outlined team box; this line stays for screen readers and the page script. #}
+  <p class="visually-hidden" role="status" aria-live="polite">Turn: <strong id="turn">{{ room.current_team_turn }}</strong></p>
   <div class="game-container">
 
     <div class="game-board-section">
@@ -69,7 +70,7 @@
     </div>
 
     <div class="question-section">
-      <h2 class="h3-like">{{ bi('Question', 'السؤال') }}</h2>
+      <h2 class="visually-hidden">Question</h2>   {# no visible title on the card #}
       <div class="hive-question">
 	  	<p id="question_text" aria-live="polite">Select a cell to load a question<br><span lang="ar" dir="rtl">اختر خلية لعرض السؤال</span></p>
 	  	<div id="options_container" hidden></div>
@@ -351,7 +352,11 @@
 
       currentCellIndex = idx;
       markSelected(lastCell);
-      document.getElementById('question_text').textContent = data.cell.question.question;
+      // The question in the Knowledge Columns format (brass edge, raised box).
+      const qText = document.getElementById('question_text');
+      qText.textContent = data.cell.question.question;
+      qText.classList.add('question-text');
+      qText.dir = 'auto';
       renderOptions(data.cell.question.options || []);
       document.getElementById('feedback').textContent = '';
       startTimer();
@@ -428,7 +433,10 @@
     fetch(`{{ url_for('hex_game_updates', room_id='__RID__') }}`.replace('__RID__', roomId))
       .then(r => r.json()).then(state => refreshBoard(state));
 
-    document.getElementById('question_text').textContent = 'Select a cell to load a question | اختر خلية لعرض السؤال';
+    const qText = document.getElementById('question_text');
+    qText.textContent = 'Select a cell to load a question | اختر خلية لعرض السؤال';
+    qText.classList.remove('question-text');      // the prompt stays plain
+    qText.removeAttribute('dir');
     if (lastCell && lastCell.isConnected) lastCell.focus();   // back to where the player was
     document.getElementById('options_container').hidden = true;
     document.getElementById('options_container').innerHTML = '';
