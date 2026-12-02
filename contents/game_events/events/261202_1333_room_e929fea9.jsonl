@@ -1,0 +1,12 @@
+{"type": "answer_submitted", "data": {"player_name": "Player 1", "category": "تاريخ_الإمارات", "points": 100, "is_correct": true, "message": "Player 1 answered correct and earned 100 points"}, "timestamp": "2026-12-02T13:33:13.256529"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 1", "message": "Turn switched from Player 1 to Player 1"}, "timestamp": "2026-12-02T13:33:13.257068"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "تاريخ_الإمارات", "points": 200, "message": "Player 1 selected a 200-point question from تاريخ_الإمارات"}, "timestamp": "2026-12-02T13:33:17.631665"}
+{"type": "answer_submitted", "data": {"player_name": "Player 1", "category": "تاريخ_الإمارات", "points": 200, "is_correct": true, "message": "Player 1 answered correct and earned 200 points"}, "timestamp": "2026-12-02T13:33:22.516051"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 1", "message": "Turn switched from Player 1 to Player 1"}, "timestamp": "2026-12-02T13:33:22.516548"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "تاريخ_الإمارات", "points": 300, "message": "Player 1 selected a 300-point question from تاريخ_الإمارات"}, "timestamp": "2026-12-02T13:33:26.299119"}
+{"type": "answer_submitted", "data": {"player_name": "Player 1", "category": "تاريخ_الإمارات", "points": 300, "is_correct": true, "message": "Player 1 answered correct and earned 300 points"}, "timestamp": "2026-12-02T13:33:31.642243"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 1", "message": "Turn switched from Player 1 to Player 1"}, "timestamp": "2026-12-02T13:33:31.642739"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "تاريخ_الإمارات", "points": 400, "message": "Player 1 selected a 400-point question from تاريخ_الإمارات"}, "timestamp": "2026-12-02T13:33:38.406895"}
+{"type": "answer_submitted", "data": {"player_name": "Player 1", "category": "تاريخ_الإمارات", "points": 400, "is_correct": true, "message": "Player 1 answered correct and earned 400 points"}, "timestamp": "2026-12-02T13:33:42.579490"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 1", "message": "Turn switched from Player 1 to Player 1"}, "timestamp": "2026-12-02T13:33:42.580001"}
+{"type": "game_ended", "data": {"player_name": "Player 1", "message": "The game has been ended by the host (Player 1)"}, "timestamp": "2026-12-02T13:33:58.191279"}
