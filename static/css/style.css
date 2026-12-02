@@ -1961,16 +1961,22 @@ html.fit-stage .quiz-page .info-text { margin: var(--s-1) 0; }
     transition: transform var(--t-3) var(--ease);
 }
 .qr-tab.is-open { transform: translate(0, -50%); }
+/* A quiet handle: a slim surface tab with a muted mark; it only comes
+   forward when pointed at or while the code is out. */
 .qr-handle {
     display: grid; place-items: center;
-    width: 36px; height: 56px; padding: 0;
+    width: 28px; height: 44px; padding: 0;
     border: 0; border-radius: var(--r-3) 0 0 var(--r-3);
-    font-size: 20px;
-    color: var(--on-accent);
-    background: var(--accent);
+    color: var(--muted);
+    background: var(--surface);
+    outline: 1px solid var(--line);
+    outline-offset: -1px;
+    opacity: .7;
     cursor: pointer;
+    transition: opacity var(--t-2) var(--ease), color var(--t-2) var(--ease);
 }
-.qr-handle:hover { background: var(--veil-2), var(--accent); }
+.qr-handle:hover, .qr-handle:focus-visible, .qr-tab.is-open .qr-handle { opacity: 1; color: var(--accent-ink); }
+.qr-glyph { width: 16px; height: 16px; }
 .qr-handle:focus-visible { outline: 2px solid var(--accent-1); outline-offset: 2px; }
 .qr-panel {
     box-sizing: border-box;
