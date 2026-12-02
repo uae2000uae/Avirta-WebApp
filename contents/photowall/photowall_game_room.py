@@ -24,7 +24,7 @@ from contents.game_board_creator import organize_board
 from contents.quiz_stage.quiz_room import (
     QuizStageRoom, PHASE_ANSWER, PHASE_OVER, PHASE_QUESTION, PHASE_READY, action, display_category)
 from questionmanagement.ai_engine.textnorm import answers_match
-from questionmanagement.photo_cards import record_use
+from questionmanagement.photo_cards import card_texts, has_language, language_code, record_use
 
 ZOOM_START = 3                    # zoom steps: 3 = closest, 1 = the whole photo
 ZOOM_SCALE = {3: 3.0, 2: 1.8, 1: 1.0}
@@ -32,15 +32,20 @@ HELP_COST = 0.25                  # each zoom-out or hint takes this share of th
 LOWEST_SHARE = 0.25               # a question is never worth less than this share
 
 
-class _ShuffledCards:
-    """A view of the card store where every card looks unplayed, so the board
-    creator picks at random instead of least-played first."""
+class _CardsFor:
+    """A view of the card store with only the cards that have the game's
+    language. With ``shuffled`` every card looks unplayed, so the board creator
+    picks at random instead of least-played first."""
 
-    def __init__(self, store):
+    def __init__(self, store, language, shuffled=False):
         self.store = store
+        self.language = language
+        self.shuffled = shuffled
 
     def get_questions_by_category(self, category_id):
-        return [dict(card, use_count=0) for card in self.store.get_questions_by_category(category_id)]
+        cards = [card for card in self.store.get_questions_by_category(category_id)
+                 if has_language(card, self.language)]
+        return [dict(card, use_count=0) for card in cards] if self.shuffled else cards
 
 
 class PhotoWallRoom(QuizStageRoom):
@@ -63,14 +68,22 @@ class PhotoWallRoom(QuizStageRoom):
         last_results (dict): phones mode: player -> bool for the question just closed
         tile_numbers (dict): card id -> the number on its tile
         picked_by (dict): card id -> the player who turned that tile
+        language (str): 'en' or 'ar': the language of every question in the game
+        category_names (dict): category id -> its name in the game's language
     """
 
     GAME_KEY = 'photowall'
     GAME_TITLE = 'Photo Wall | جدار الصور'
     PLAY_ENDPOINT = 'photowall_play'
+    # Defaults for rooms saved before these settings existed (restored after a deploy).
+    language = 'en'
+    category_names = {}
 
     def __init__(self, room_id, name, host, categories=None, max_players=10, question_types=None,
-                 time_limit=30, tiles=5, answering='host', bonus='on', cards='fresh', reuse_cards=''):
+                 time_limit=30, tiles=5, answering='host', bonus='on', cards='fresh', reuse_cards='',
+                 language='en'):
+        self.language = language_code(language)
+        self.category_names = {}
         self.tiles = max(1, int(tiles or 5))
         self.answering = 'phones' if answering == 'phones' else 'host'
         self.bonus = 'off' if bonus == 'off' else 'on'
@@ -98,7 +111,8 @@ class PhotoWallRoom(QuizStageRoom):
     def create_board(self, store, questions_per_category=None):
         """Build the wall: the same cards again, random cards, or the least-played ones."""
         reused = [store.get_card(card_id) for card_id in self.reuse_cards] if self.cards == 'same' else []
-        reused = [card for card in reused if card and store.image_path(card['id'])]
+        reused = [card for card in reused
+                  if card and store.image_path(card['id']) and has_language(card, self.language)]
         if reused:
             by_category = {}
             for card in reused:
@@ -109,8 +123,10 @@ class PhotoWallRoom(QuizStageRoom):
             self.total_questions = len(reused)
             result = (True, True, {})
         else:
-            source = _ShuffledCards(store) if self.cards == 'random' else store
+            source = _CardsFor(store, self.language, shuffled=self.cards == 'random')
             result = super().create_board(source, self.tiles)
+        if hasattr(store, 'category_name'):
+            self.category_names = {category: store.category_name(category, self.language) for category in self.board}
         # Number the tiles: category by category, hardest first (PRJ-005).
         self.tile_numbers = {}
         for category in self.board:
@@ -118,6 +134,13 @@ class PhotoWallRoom(QuizStageRoom):
                 for card in self.board[category][points]:
                     self.tile_numbers[card['id']] = len(self.tile_numbers) + 1
         return result
+
+    def _texts(self, card):
+        """The card's questions and hint in the game's language (the card's own if it lacks it)."""
+        return card_texts(card, self.language) or card_texts(card, card.get('language'))
+
+    def _category_label(self, category_id):
+        return (self.category_names or {}).get(category_id) or display_category(category_id)
 
     def _find_card(self, card_id):
         for card in self.unanswered_questions():
@@ -175,7 +198,10 @@ class PhotoWallRoom(QuizStageRoom):
         self.zoom = ZOOM_START
         self.hint_shown = False
         self.helps = 0
-        self._put_on_stage(card, 'main')
+        texts = self._texts(card)
+        main = {key: texts[key] for key in ('question', 'options', 'correct_answer',
+                                             'acceptable_answers', 'explanation')}
+        self._put_on_stage(dict(card, **main), 'main')
         self.photo_pending = True     # the timer waits for the photo (see photo_ready)
         return True
 
@@ -195,7 +221,7 @@ class PhotoWallRoom(QuizStageRoom):
     def start_bonus(self):
         if not self._bonus_ready():
             return False
-        bonus = dict(self.card['bonus'])
+        bonus = dict(self._texts(self.card)['bonus'] or self.card['bonus'])
         self.zoom = 1                 # the whole photo is known by now
         self.hint_shown = False
         self._put_on_stage(bonus, 'bonus')
@@ -325,7 +351,7 @@ class PhotoWallRoom(QuizStageRoom):
             buttons = []
             if self.stage == 'main' and self.zoom > 1:
                 buttons.append(action('zoom_out', 'Zoom Out | تبعيد', 'secondary'))
-            if self.stage == 'main' and self.card.get('hint') and not self.hint_shown:
+            if self.stage == 'main' and self._texts(self.card)['hint'] and not self.hint_shown:
                 buttons.append(action('hint', 'Hint | تلميح', 'secondary'))
             return buttons + [action('reveal_answer', 'Reveal Answer | أظهر الجواب')]
         if self.phase == PHASE_ANSWER and self.result is None:
@@ -365,7 +391,7 @@ class PhotoWallRoom(QuizStageRoom):
                         'done': card['id'] in self.answered_questions,
                         'by': self.picked_by.get(card['id'], ''),
                     })
-            wall.append({'category': display_category(category), 'tiles': tiles})
+            wall.append({'category': self._category_label(category), 'tiles': tiles})
         return wall
 
     def get_state(self, is_host=False, viewer=None):
@@ -377,7 +403,8 @@ class PhotoWallRoom(QuizStageRoom):
             'stage': self.stage,
             'wall': self._wall(),
             'photo': None,
-            'hint': (self.card or {}).get('hint') if self.hint_shown and open_question else None,
+            'hint': self._texts(self.card)['hint'] if self.card and self.hint_shown and open_question else None,
+            'language': self.language,
             # What a click on an answer does for this viewer: the host records the
             # current player's answer, or (phones mode) each player sends their own.
             'answer_action': None,
@@ -388,6 +415,7 @@ class PhotoWallRoom(QuizStageRoom):
         if state['question'] is not None:
             # The gauge shows what the question is worth now, after any zoom-out or hint.
             state['question']['points'] = self.current_value()
+            state['question']['category'] = self._category_label((self.card or {}).get('category_id'))
         if self.card and self.phase in (PHASE_QUESTION, PHASE_ANSWER):
             photo = self.card.get('photo') or {}
             state['photo'] = {

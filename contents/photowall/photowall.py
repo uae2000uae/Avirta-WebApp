@@ -15,13 +15,16 @@ from flask import abort, jsonify, request, send_file
 
 from contents.photowall.photowall_game_room import PhotoWallRoom
 from contents.quiz_stage.quiz_routes import register_quiz_game_routes
-from questionmanagement.photo_cards import IMAGE_TYPES, get_store
+from questionmanagement.photo_cards import IMAGE_TYPES, get_store, has_language, language_code
 
 import os
 
 # Settings the host chooses on the create form (passed to PhotoWallRoom by name).
 OPTIONS = [
     {'name': 'tiles', 'type': 'select', 'label': 'Photos per category', 'min': 3, 'max': 5, 'default': 5},
+    {'name': 'language', 'type': 'choice', 'label': 'Language of the questions', 'default': 'en', 'choices': [
+        ('en', 'English', None),
+        ('ar', 'العربية', None)]},
     {'name': 'answering', 'type': 'choice', 'label': 'Who answers', 'default': 'host', 'choices': [
         ('host', 'The host records the answers', None),
         ('phones', 'Players answer on their phones', None)]},
@@ -63,6 +66,7 @@ def register_photowall_routes(app, game_rooms, game_status_manager, add_game_eve
         """Photo cards per category for the selected question types, in the shape the
         create form expects: {"required_per_category", "categories": {id: {"count", "enough"}}}."""
         types = {t.strip() for t in request.args.get('question_types', '').split(',') if t.strip()}
+        language = language_code(request.args.get('language', 'en'))
         tiles = OPTIONS[0]
         try:
             required = max(tiles['min'], min(tiles['max'], int(request.args.get('per_category', tiles['default']))))
@@ -72,7 +76,8 @@ def register_photowall_routes(app, game_rooms, game_status_manager, add_game_eve
         counts = {category_id: 0 for category_id in store.categories()}
         for category_id in counts:
             cards = store.get_questions_by_category(category_id)
-            counts[category_id] = sum(1 for card in cards if not types or card.get('type') in types)
+            counts[category_id] = sum(1 for card in cards
+                                      if (not types or card.get('type') in types) and has_language(card, language))
         return jsonify({
             'required_per_category': required,
             'categories': {cid: {'count': n, 'enough': n >= required} for cid, n in counts.items()},

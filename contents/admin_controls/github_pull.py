@@ -59,6 +59,7 @@ PULL_GLOBS = [
     "questionmanagement/reported_questions/*.json",
     "contents/category_tags.json",
     "contents/photo_cards/state.json",
+    "contents/photo_cards/categories.json",
     "contents/photo_cards/cards/*.json",
     "contents/photo_cards/images/*",
 ]

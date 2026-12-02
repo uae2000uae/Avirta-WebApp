@@ -30,7 +30,19 @@ A card:
                 "author", "license", "license_url", "source_url"},
       "source": {"title", "url"},       # the encyclopedia article the questions come from
       "language": "english", "active": true, "use_count": 0, "created_at": "..."
+      "ar": {"question", "options", "correct_answer", "acceptable_answers", "explanation", "hint",
+             "bonus": {"question", "options", "correct_answer", "acceptable_answers", "explanation"}}
     }
+
+Languages: the texts at the top level are in the card's ``language``; a block
+named after the other language ("ar" or "en") holds the same questions
+translated. Type, points and the order of the options are shared, so the
+correct option sits at the same place in both. A game is played in one
+language (chosen when the room is created) and uses only cards that have it.
+
+Category names in both languages are in ``categories.json``
+({category_id: {"en": "...", "ar": "..."}}); a category missing there is named
+from its id.
 
 The store offers the same reading methods as the question uploader
 (``questions``, ``load_questions``, ``get_questions_by_category``), so the
@@ -59,8 +71,79 @@ def category_id_of(name: str) -> str:
     return cleaned.strip('_.') or 'photos'
 
 
+LANGUAGES = ('en', 'ar')
+TEXT_FIELDS = ('question', 'options', 'correct_answer', 'acceptable_answers', 'explanation')
+
+
 def display_name(category_id: str) -> str:
     return str(category_id or '').replace('_', ' ').title()
+
+
+def language_code(value: Any) -> str:
+    """'ar' for Arabic ('arabic', 'ar', ...), otherwise 'en'."""
+    return 'ar' if str(value or '').strip().lower().startswith('ar') else 'en'
+
+
+def card_texts(card: Dict[str, Any], lang: str) -> Optional[Dict[str, Any]]:
+    """The card's main question, hint and bonus in one language, or None if the card lacks it.
+
+    Returns {"question", "options", "correct_answer", "acceptable_answers",
+    "explanation", "hint", "bonus"} where "bonus" is the bonus question in that
+    language (with its type and points) or None.
+    """
+    lang = language_code(lang)
+    if language_code(card.get('language')) == lang:
+        texts = {key: card.get(key) for key in TEXT_FIELDS}
+        texts['hint'] = card.get('hint') or ''
+        texts['bonus'] = card.get('bonus') or None
+        return texts
+    block = card.get(lang)
+    if not isinstance(block, dict) or not str(block.get('question') or '').strip():
+        return None
+    texts = {key: block.get(key) for key in TEXT_FIELDS}
+    texts['hint'] = block.get('hint') or ''
+    bonus = card.get('bonus') or None
+    if bonus:
+        translated = block.get('bonus') if isinstance(block.get('bonus'), dict) else None
+        bonus = dict(bonus, **{key: translated.get(key) for key in TEXT_FIELDS}) if translated else None
+    texts['bonus'] = bonus
+    return texts
+
+
+def has_language(card: Dict[str, Any], lang: str) -> bool:
+    return card_texts(card, lang) is not None
+
+
+def _same_answer(original: Dict[str, Any], translated: Dict[str, Any]) -> bool:
+    """True when a translated question has the same right answer as the original:
+    the same True/False, or the right option at the same place."""
+    if original['type'] == 'true_false':
+        return translated['correct_answer'] == original['correct_answer']
+    if original['type'] == 'multiple_choice':
+        return (translated['options'].index(translated['correct_answer'])
+                == original['options'].index(original['correct_answer']))
+    return True
+
+
+def clean_translation(block: Any, card: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+    """A translation block that matches its (clean) card, or None.
+
+    It must have the card's question type, the same right answer (see
+    ``_same_answer``), and a bonus question exactly when the card has one.
+    """
+    if not isinstance(block, dict):
+        return None
+    main = clean_question(dict(block, type=card.get('type')))
+    if not main or not _same_answer(card, main):
+        return None
+    out = {key: main[key] for key in TEXT_FIELDS}
+    out['hint'] = str(block.get('hint') or '').strip()
+    if card.get('bonus'):
+        bonus = clean_question(dict(block.get('bonus') or {}, type=card['bonus'].get('type')))
+        if not bonus or not _same_answer(card['bonus'], bonus):
+            return None
+        out['bonus'] = {key: bonus[key] for key in TEXT_FIELDS}
+    return out
 
 
 def clean_question(data: Dict[str, Any]) -> Optional[Dict[str, Any]]:
@@ -156,9 +239,18 @@ class PhotoCardStore:
         for card in self.questions.values():
             if not card.get('active', True) or not self.image_path(card['id']):
                 continue
-            entry = found.setdefault(card['category_id'], {'name': display_name(card['category_id']), 'count': 0})
+            entry = found.setdefault(card['category_id'], {'name': self.category_name(card['category_id']), 'count': 0})
             entry['count'] += 1
         return dict(sorted(found.items(), key=lambda item: item[1]['name']))
+
+    def category_name(self, category_id: str, lang: str = 'en') -> str:
+        """A category's name in a language (categories.json), else one made from its id."""
+        try:
+            with open(os.path.join(self.root, 'categories.json'), encoding='utf-8') as fh:
+                names = json.load(fh).get(category_id) or {}
+        except Exception:
+            names = {}
+        return str(names.get(language_code(lang)) or names.get('en') or display_name(category_id))
 
     def image_path(self, card_id: str) -> Optional[str]:
         """Absolute path of a card's photo, or None when the card or the file is missing."""
@@ -209,6 +301,11 @@ class PhotoCardStore:
                 'active': True, 'use_count': 0,
                 'created_at': datetime.now().isoformat(timespec='seconds'),
             }
+            # The same questions in the other language, when given and consistent.
+            other = 'en' if language_code(record['language']) == 'ar' else 'ar'
+            translation = clean_translation(card.get(other), record)
+            if translation:
+                record[other] = translation
             os.makedirs(self.images_dir, exist_ok=True)
             with open(os.path.join(self.images_dir, photo['file']), 'wb') as fh:
                 fh.write(image)
@@ -218,6 +315,20 @@ class PhotoCardStore:
             record['category_id'] = category_id
             self.questions[card_id] = record
             return card_id
+
+    def set_translation(self, card_id: str, lang: str, block: Dict[str, Any]) -> bool:
+        """Give an existing card its questions in the other language. False if it does not match the card."""
+        lang = language_code(lang)
+        with self._lock:
+            card = self.questions.get(card_id)
+            if not card or language_code(card.get('language')) == lang:
+                return False
+            translation = clean_translation(block, card)
+            if not translation:
+                return False
+            card[lang] = translation
+            self._write_category(card['category_id'])
+            return True
 
     def delete_card(self, card_id: str) -> bool:
         with self._lock:

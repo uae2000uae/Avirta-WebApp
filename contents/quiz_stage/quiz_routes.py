@@ -28,10 +28,13 @@ def categories_with_questions(question_uploader):
         question_uploader.load_questions()
     except Exception:
         pass
+    # A store with its own category names (photo cards: categories.json) names them itself.
+    name_of = getattr(question_uploader, 'category_name', None) or display_category
     categories = {}
     for question in getattr(question_uploader, 'questions', {}).values():
         category_id = question.get('category_id', 'general')
-        categories.setdefault(category_id, {'name': display_category(category_id)})
+        if category_id not in categories:
+            categories[category_id] = {'name': name_of(category_id)}
     return categories
 
 
