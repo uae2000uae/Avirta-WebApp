@@ -6,7 +6,8 @@ The built-in AI reads text only, so it never looks at a photo. Instead:
   2. sources    each subject is looked up in the encyclopedia (photo_sources): article
                 text plus one freely licensed photo with its author and licence;
   3. write      the AI writes, from the article text only, a main question to ask while
-                the photo is on screen, a bonus question and a short hint;
+                the photo is on screen, a bonus question and a short hint, in English
+                with the same card in Arabic (kept only when the two match);
   4. check      an independent blind solver answers every question knowing only what the
                 photo shows; a card whose key it does not confirm is dropped (a bonus
                 question it does not confirm is removed and the card kept);
@@ -17,12 +18,13 @@ photo is sometimes a detail or an odd view) and is only saved on request.
 """
 from __future__ import annotations
 
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Optional
 
 from questionmanagement import photo_sources
 from questionmanagement.ai_engine import prompts, service, verify
 from questionmanagement.ai_engine.client import AIError, LLMClient
-from questionmanagement.photo_cards import clean_points, clean_question
+from questionmanagement.photo_cards import (POINT_VALUES, TEXT_FIELDS, clean_points, clean_question,
+                                            clean_translation)
 
 MAX_CARDS = 20
 WRITE_CHUNK = 6
@@ -34,27 +36,48 @@ WRITER_SYSTEM = ("You write questions for a photo-trivia game. A photo of the su
                  "question is read. You work only from the reference notes you are given and you never guess.")
 
 
-def subjects_prompt(category: str, count: int, language: str, avoid: List[str]) -> str:
-    wiki = "Arabic" if str(language).lower().startswith("ar") else "English"
+LEVELS = {100: "very easy", 200: "easy", 300: "medium", 400: "hard", 500: "very hard"}
+
+
+def points_choice(value: Any) -> Optional[int]:
+    """The point value the admin chose (100-500), or None for a mix."""
+    try:
+        points = int(value)
+    except (TypeError, ValueError):
+        return None
+    return points if points in POINT_VALUES else None
+
+
+def subjects_prompt(category: str, count: int, avoid: List[str], points: Optional[int] = None) -> str:
+    level = (f"- Every subject must suit a {points}-point ({LEVELS[points]}) question for an adult audience in the "
+             f"Gulf/Arab region." if points else
+             "- Mix very famous subjects with a few that only enthusiasts recognise.")
     return f"""Choose {count} subjects for the photo-trivia category "{category}".
 
 RULES:
 - Each subject must be one specific, well-known thing that can be photographed: a place, building, animal,
   plant, object, artwork, vehicle, dish, celestial body and so on. No abstract ideas, events or lists.
-- Give each subject as the exact title of its {wiki} Wikipedia article.
-- Mix very famous subjects with a few that only enthusiasts recognise.
+- Give each subject as the exact title of its English Wikipedia article.
+{level}
 - Do not choose living people, company logos, flags, maps or film posters.
 - Do not repeat these subjects: {prompts._json(avoid[:80])}
 
 Return only JSON: {{"subjects": ["Article title", "..."]}}"""
 
 
-def writer_prompt(items: List[Dict[str, Any]], category: str, language: str, difficulty: str) -> str:
-    spread = {"easy": "mostly 100-200", "hard": "mostly 400-500"}.get(difficulty, "a mix from 100 to 500")
+def writer_prompt(items: List[Dict[str, Any]], category: str, points: Optional[int] = None) -> str:
+    spread = (f"every card is {points} ({LEVELS[points]}): write questions of exactly that difficulty"
+              if points else "a mix from 100 to 500")
     return f"""Write one photo card for each subject below, for the category "{category}".
 The players see a PHOTO OF THE SUBJECT. They do not see its name.
 
-{prompts._lang_rule(language)}
+LANGUAGES: every card is played in English or in Arabic, so write it in BOTH.
+- The card itself (hint, main, bonus) is in clear, natural English.
+- "ar" holds the same card in clear Modern Standard Arabic with correct grammar and spelling: the same
+  meaning, the most common Arabic spelling of names, numbers as digits.
+- Same question types in both. Multiple-choice options in "ar" are the translations IN THE SAME ORDER,
+  so the right option is at the same place. A true/false "correct_answer" is "True" or "False" in both.
+- Watch Arabic words with two meanings; reword so each language has one clear answer.
 
 EACH CARD HAS:
 - "main": the question asked while the photo is on screen. Use one of two kinds:
@@ -86,26 +109,47 @@ Return only JSON:
   "main": {{"type": "multiple_choice", "question": "...", "options": ["...", "...", "...", "..."],
             "correct_answer": "...", "explanation": "one sentence"}},
   "bonus": {{"type": "true_false", "question": "...", "options": [], "correct_answer": "True",
-             "explanation": "one sentence"}}}}]}}"""
+             "explanation": "one sentence"}},
+  "ar": {{"hint": "...",
+         "main": {{"question": "...", "options": ["...", "...", "...", "..."], "correct_answer": "...",
+                  "explanation": "..."}},
+         "bonus": {{"question": "...", "options": [], "correct_answer": "True", "explanation": "..."}}}}}}]}}"""
 
 
-def propose_subjects(client: LLMClient, category: str, count: int, language: str, avoid: List[str]) -> List[str]:
-    data, _ = client.complete_json(SUBJECTS_SYSTEM, subjects_prompt(category, count, language, avoid),
+def arabic_block(raw: Any) -> Optional[Dict[str, Any]]:
+    """The AI's "ar" part reshaped into a card's translation block (checked later by the store rules)."""
+    if not isinstance(raw, dict) or not isinstance(raw.get("main"), dict):
+        return None
+    block = {key: raw["main"].get(key) for key in TEXT_FIELDS}
+    block["hint"] = str(raw.get("hint") or "").strip()
+    if isinstance(raw.get("bonus"), dict):
+        block["bonus"] = {key: raw["bonus"].get(key) for key in TEXT_FIELDS}
+    return block
+
+
+def propose_subjects(client: LLMClient, category: str, count: int, avoid: List[str],
+                     points: Optional[int] = None) -> List[str]:
+    data, _ = client.complete_json(SUBJECTS_SYSTEM, subjects_prompt(category, count, avoid, points),
                                    list_key="subjects")
     subjects = data.get("subjects") if isinstance(data, dict) else data
     return [str(s).strip() for s in (subjects or []) if isinstance(s, str) and s.strip()]
 
 
-def write_cards(client: LLMClient, candidates: List[Dict[str, Any]], category: str, language: str,
-                difficulty: str) -> List[Dict[str, Any]]:
-    """Cards written by the AI for the candidates it found good enough (best-effort per chunk)."""
+def write_cards(client: LLMClient, candidates: List[Dict[str, Any]], category: str,
+                points: Optional[int] = None) -> List[Dict[str, Any]]:
+    """Cards written by the AI for the candidates it found good enough (best-effort per chunk).
+
+    Every card is in English with its Arabic in "ar"; a card whose Arabic does not
+    match it (other option order, other True/False, missing parts) is left out,
+    except that a mismatching bonus is dropped and the card kept.
+    """
     cards: List[Dict[str, Any]] = []
     last_error = None
     for start in range(0, len(candidates), WRITE_CHUNK):
         chunk = candidates[start:start + WRITE_CHUNK]
         items = [{"id": str(start + i), "name": c["subject"], "notes": c["extract"]} for i, c in enumerate(chunk)]
         try:
-            data, _ = client.complete_json(WRITER_SYSTEM, writer_prompt(items, category, language, difficulty),
+            data, _ = client.complete_json(WRITER_SYSTEM, writer_prompt(items, category, points),
                                            list_key="cards")
         except AIError as exc:
             last_error = exc
@@ -118,13 +162,23 @@ def write_cards(client: LLMClient, candidates: List[Dict[str, Any]], category: s
             main = clean_question(raw.get("main") or {})
             if not main or main["type"] == "text":
                 continue
-            card = dict(main, subject=candidate["subject"], points=clean_points(raw.get("points")),
-                        hint=str(raw.get("hint") or "").strip(), language=language, candidate=candidate)
+            card = dict(main, subject=candidate["subject"], points=points or clean_points(raw.get("points")),
+                        hint=str(raw.get("hint") or "").strip(), language="english", candidate=candidate)
             bonus = clean_question(raw.get("bonus") or {})
             if bonus and bonus["question"] != main["question"]:
                 card["bonus"] = dict(bonus, points=100)
             if candidate["subject"].lower() in card["hint"].lower():
                 card["hint"] = ""
+            arabic = arabic_block(raw.get("ar"))
+            translation = clean_translation(arabic, card)
+            if not translation and card.get("bonus"):
+                card.pop("bonus")
+                translation = clean_translation(arabic, card)
+            if not translation:
+                continue
+            if not card["hint"]:
+                translation["hint"] = ""
+            card["ar"] = translation
             cards.append(card)
     if candidates and not cards and last_error:
         raise last_error
@@ -150,6 +204,7 @@ def check_cards(client: LLMClient, cards: List[Dict[str, Any]]) -> List[Dict[str
             continue
         if card.get("bonus") and not verify.agrees(card["bonus"], solved.get(f"{index}b") or {}):
             card = {k: v for k, v in card.items() if k != "bonus"}
+            card["ar"] = {k: v for k, v in card["ar"].items() if k != "bonus"}
         kept.append(card)
     return kept
 
@@ -158,13 +213,14 @@ def generate(job_id: str, client: LLMClient, runtime: Dict[str, Any], request: D
              existing_subjects: List[str]) -> None:
     """Run the whole pipeline as a background job; the cards end up in the job as ``cards``.
 
-    ``request``: {"category", "subjects": [...] (optional), "count", "language", "difficulty"}.
+    ``request``: {"category", "subjects": [...] (optional), "count", "points" (100-500, or
+    "mixed")}. Every card is written in English and Arabic.
     """
     def progress(percent: int, stage: str, **extra):
         service.jobs.update(job_id, percent=percent, stage=stage, **extra)
 
     category = request["category"]
-    language = request.get("language") or "english"
+    points = points_choice(request.get("points"))
     count = max(1, min(MAX_CARDS, int(request.get("count") or 6)))
     known = {s.lower() for s in existing_subjects}
 
@@ -172,18 +228,18 @@ def generate(job_id: str, client: LLMClient, runtime: Dict[str, Any], request: D
     if not subjects:
         progress(5, "Choosing subjects…")
         # Ask for extra: some subjects have no free photo and some cards fail the check.
-        subjects = [s for s in propose_subjects(client, category, count * 2, language, sorted(known))
+        subjects = [s for s in propose_subjects(client, category, count * 2, sorted(known), points)
                     if s.lower() not in known]
     if not subjects:
         raise AIError("No new subjects were found for this category.")
 
     progress(20, f"Looking up {len(subjects)} subjects and their photos…")
-    candidates = photo_sources.find_candidates(subjects, language)
+    candidates = photo_sources.find_candidates(subjects, "english")
     if not candidates:
         raise AIError("None of the subjects has an encyclopedia article with a freely licensed photo.")
 
-    progress(40, f"Writing questions for {len(candidates)} photos…")
-    cards = write_cards(client, candidates, category, language, request.get("difficulty") or "mixed")
+    progress(40, f"Writing questions in English and Arabic for {len(candidates)} photos…")
+    cards = write_cards(client, candidates, category, points)
 
     progress(65, f"Checking {len(cards)} cards…")
     cards = check_cards(client, cards)[:count]

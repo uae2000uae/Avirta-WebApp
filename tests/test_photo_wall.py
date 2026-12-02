@@ -230,21 +230,32 @@ def test_download_refuses_unknown_hosts_and_non_images(monkeypatch):
 class FakeClient:
     """Answers the three kinds of request the generator makes."""
 
-    def __init__(self, wrong_key_for=None):
+    def __init__(self, wrong_key_for=None, arabic_off_for=None):
         self.wrong_key_for = wrong_key_for
+        self.arabic_off_for = arabic_off_for      # card index whose Arabic puts the answer elsewhere
+        self.prompts = []
+
+    def arabic_index(self, index):
+        return (index + 2) % 4 if index == self.arabic_off_for else index
 
     def complete_json(self, system, user, role="generate", max_tokens=None, list_key=None):
+        self.prompts.append(user)
         if list_key == "subjects":
             return {"subjects": ["Alhambra", "Old Thing", "Sagrada Família"]}, {}
         if list_key == "cards":
             cards = []
             for index, name in enumerate(["Alhambra", "Sagrada Família"]):
+                arabic_options = ["غرناطة", "برشلونة", "مدريد", "إشبيلية"]
                 cards.append({"id": str(index), "points": 300, "hint": "A clue about Spain.",
                               "main": {"type": "multiple_choice", "question": "In which city is this building?",
                                        "options": ["Granada", "Barcelona", "Madrid", "Seville"],
                                        "correct_answer": ["Granada", "Barcelona"][index]},
                               "bonus": {"type": "true_false", "question": f"{name} is in Spain.",
-                                        "correct_answer": "True"}})
+                                        "correct_answer": "True"},
+                              "ar": {"hint": "تلميح عن إسبانيا.",
+                                     "main": {"question": "في أي مدينة يقع هذا المبنى؟", "options": arabic_options,
+                                              "correct_answer": arabic_options[self.arabic_index(index)]},
+                                     "bonus": {"question": "يقع في إسبانيا.", "correct_answer": "True"}}})
             return {"cards": cards}, {}
         answers = []                                       # the blind solver
         import json
@@ -280,6 +291,24 @@ def test_generator_builds_checked_cards_with_photo_credit(monkeypatch):
     assert first["correct_answer"] == "Granada" and first["bonus"]["correct_answer"] == "True"
     assert first["photo"]["license"] == "CC BY 4.0" and first["image"] == JPEG and "candidate" not in first
     assert first["source"]["url"].endswith("/Alhambra")
+    # Both languages in one card: the Arabic at the same option place, bonus and hint included.
+    assert first["ar"]["correct_answer"] == "غرناطة" and first["ar"]["bonus"]["correct_answer"] == "True"
+    assert first["ar"]["hint"] == "تلميح عن إسبانيا." and first["language"] == "english"
+
+
+def test_generator_asks_for_both_languages_and_the_chosen_points(monkeypatch):
+    fake_sources(monkeypatch)
+    client = FakeClient(arabic_off_for=0)
+    job = run_job(client, {"category": "Spain", "count": 5, "points": "400"})
+    # The Alhambra card's Arabic has its answer at another place, so the card is left out.
+    assert [c["subject"] for c in job["cards"]] == ["Sagrada Família"]
+    assert job["cards"][0]["points"] == 400
+    writer = next(p for p in client.prompts if '"ar"' in p)
+    assert "BOTH" in writer and "every card is 400" in writer
+    assert "400-point" in client.prompts[0]                          # the subjects suit the level too
+    mixed = FakeClient()
+    run_job(mixed, {"category": "Spain", "count": 5, "points": "mixed"})
+    assert "a mix from 100 to 500" in next(p for p in mixed.prompts if '"ar"' in p)
 
 
 def test_generator_drops_a_card_the_checker_does_not_confirm_and_skips_known_subjects(monkeypatch):

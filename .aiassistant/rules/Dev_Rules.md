@@ -440,6 +440,9 @@ This document defines the core specifications, design guidelines, and system cod
   11. Category names in both languages live in `contents/photo_cards/categories.json` (`{category_id: {"en", "ar"}}`); a category missing there is named from its id.
   12. Photos are stored at most 1024 px on the long side (JPEG), to keep the repository and each deploy small.
   13. AI-generated pictures are used only where the question is about that ("AI or Real Photo?"), and only ones that are themselves freely licensed on Commons (usually public domain), with their Commons page as the source.
+  14. The AI photo-card generator writes every card in English with its Arabic in `ar` in one request; the admin picks the category (from tags of the existing ones, or a new name) and a point value (100-500, or mixed). A card whose Arabic does not match is not offered.
+  15. A typed category name means the existing category with that id or name (`PhotoCardStore.category_id_for`), so "Movies & TV" is `movies_and_tv`; only an unknown name makes a new category.
+  16. Saved cards are edited on `/photo_cards/edit/<id>` through `PhotoCardStore.update_card`, which applies the same checks as adding (both languages, bonus, zoom point); a new photo is resized like the others and gets a new file name, so the game asks for it at a new address and no browser shows the old one.
 * **Rationale**:
   * A separate store keeps photo questions out of the other games, where they would appear without their photo.
   * Serving photos by card id and holding back the credit keeps the answer off the page.

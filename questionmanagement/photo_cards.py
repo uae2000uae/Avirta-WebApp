@@ -172,6 +172,40 @@ def clean_question(data: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     }
 
 
+MAX_PHOTO_SIDE = 1024
+
+
+def prepare_photo(image: bytes) -> Optional[Dict[str, Any]]:
+    """An uploaded photo made ready to store: at most MAX_PHOTO_SIDE px on the long
+    side, saved as JPEG (PRJ-019 rule 12). Returns {"image", "extension", "width",
+    "height"}, or None when the bytes are not a picture."""
+    try:
+        import io
+        from PIL import Image, ImageOps
+        with Image.open(io.BytesIO(image)) as picture:
+            picture = ImageOps.exif_transpose(picture)
+            picture.thumbnail((MAX_PHOTO_SIDE, MAX_PHOTO_SIDE))
+            if picture.mode not in ('RGB', 'L'):
+                background = Image.new('RGB', picture.size, (255, 255, 255))
+                rgba = picture.convert('RGBA')
+                background.paste(rgba, mask=rgba.split()[-1])
+                picture = background
+            out = io.BytesIO()
+            picture.convert('RGB').save(out, 'JPEG', quality=82, optimize=True)
+            return {'image': out.getvalue(), 'extension': '.jpg', 'width': picture.width, 'height': picture.height}
+    except Exception:
+        return None
+
+
+def clean_focus(value: Any) -> List[float]:
+    """A zoom focus point [x, y], each 0..1 (default the centre)."""
+    try:
+        x, y = (min(1.0, max(0.0, float(v))) for v in list(value)[:2])
+        return [round(x, 3), round(y, 3)]
+    except (TypeError, ValueError):
+        return [0.5, 0.5]
+
+
 def clean_points(value: Any, default: int = 300) -> int:
     try:
         points = int(value)
@@ -252,6 +286,23 @@ class PhotoCardStore:
             names = {}
         return str(names.get(language_code(lang)) or names.get('en') or display_name(category_id))
 
+    def category_id_for(self, name: str) -> str:
+        """The id of the category a typed name means: an existing category whose id or
+        name (English or Arabic) matches, else a new id made from the name.
+        "Movies & TV" -> "movies_and_tv" (its name in categories.json), not "movies_&_tv"."""
+        wanted = str(name or '').strip().casefold()
+        try:
+            with open(os.path.join(self.root, 'categories.json'), encoding='utf-8') as fh:
+                names = json.load(fh)
+        except Exception:
+            names = {}
+        known = set(names) | {c.get('category_id') for c in self.questions.values()}
+        for category_id in sorted(k for k in known if k):
+            labels = {category_id, display_name(category_id)} | set((names.get(category_id) or {}).values())
+            if wanted in {str(label).strip().casefold() for label in labels}:
+                return category_id
+        return category_id_of(name)
+
     def image_path(self, card_id: str) -> Optional[str]:
         """Absolute path of a card's photo, or None when the card or the file is missing."""
         card = self.questions.get(card_id)
@@ -281,7 +332,7 @@ class PhotoCardStore:
         main = clean_question(card)
         if not main or extension not in IMAGE_TYPES or not image:
             return None
-        category_id = category_id_of(category_id)
+        category_id = self.category_id_for(category_id)
         with self._lock:
             card_id = self.next_id()
             photo = dict(card.get('photo') or {})
@@ -329,6 +380,75 @@ class PhotoCardStore:
             card[lang] = translation
             self._write_category(card['category_id'])
             return True
+
+    def update_card(self, card_id: str, changes: Dict[str, Any], image: Optional[bytes] = None) -> Optional[str]:
+        """Edit a saved card. Returns None when saved, else the reason it was refused.
+
+        ``changes`` holds the card's editable fields as the edit page sends them:
+        "category", "subject", "points", "active", the main question ("type",
+        "question", "options", "correct_answer", "acceptable_answers",
+        "explanation"), "hint", "bonus" (a question dict, or None for no bonus),
+        the translation block named after the other language ("ar"/"en", or None
+        to remove it), and "photo" ({"focus", "author", "license", "license_url",
+        "source_url"}). ``image``: a new photo (any picture; it is resized).
+        """
+        with self._lock:
+            card = self.questions.get(card_id)
+            if not card:
+                return 'Card not found.'
+            main = clean_question(dict(changes, type=changes.get('type') or card.get('type')))
+            if not main:
+                return 'The main question is incomplete (multiple choice needs 4 different options including the answer).'
+            bonus = None
+            if changes.get('bonus'):
+                bonus = clean_question(changes['bonus'])
+                if not bonus:
+                    return 'The bonus question is incomplete.'
+                bonus['points'] = clean_points((card.get('bonus') or {}).get('points'), 100)
+            record = {k: v for k, v in card.items() if k not in ('ar', 'en')}     # same field order as before
+            record.update(main,hint=str(changes.get('hint') or '').strip(), bonus=bonus,
+                          subject=str(changes.get('subject') or card.get('subject') or '').strip(),
+                          points=clean_points(changes.get('points'), card.get('points') or 300),
+                          active=bool(changes.get('active', card.get('active', True))))
+            other = 'en' if language_code(record.get('language')) == 'ar' else 'ar'
+            if changes.get(other):
+                translation = clean_translation(changes[other], record)
+                if not translation:
+                    return ('The Arabic does not match the English: fill every field, keep the right option at '
+                            'the same place and the same True/False answers.')
+                record[other] = translation
+            photo = dict(card.get('photo') or {})
+            given = changes.get('photo') or {}
+            for key in ('author', 'license', 'license_url', 'source_url'):
+                if key in given:
+                    photo[key] = str(given.get(key) or '').strip()
+            if 'focus' in given:
+                photo['focus'] = clean_focus(given.get('focus'))
+            old_path = self.image_path(card_id)
+            if image is not None:
+                prepared = prepare_photo(image)
+                if not prepared:
+                    return 'The new photo could not be read. Upload a JPEG, PNG or WebP picture.'
+                photo.update(file=f"{card_id}_{hashlib.sha1(prepared['image']).hexdigest()[:8]}.jpg",
+                             width=prepared['width'], height=prepared['height'])
+                os.makedirs(self.images_dir, exist_ok=True)
+                with open(os.path.join(self.images_dir, photo['file']), 'wb') as fh:
+                    fh.write(prepared['image'])
+            record['photo'] = photo
+            record['updated_at'] = datetime.now().isoformat(timespec='seconds')
+            old_category = card['category_id']
+            new_category = self.category_id_for(changes['category']) if changes.get('category') else old_category
+            record['category_id'] = new_category
+            self.questions[card_id] = record
+            self._write_category(new_category)
+            if new_category != old_category:
+                self._write_category(old_category)
+            if image is not None and old_path and os.path.basename(old_path) != photo['file']:
+                try:
+                    os.remove(old_path)
+                except OSError:
+                    pass
+            return None
 
     def delete_card(self, card_id: str) -> bool:
         with self._lock:

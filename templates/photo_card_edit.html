@@ -1,0 +1,189 @@
+{# Edit one photo card (admin): category, points, both languages, hint, bonus,
+   the photo's credit and zoom point, and a new photo.
+   Behaviour: static/js/photo_card_edit.js. Expects: card, card_id, error, tr_key, tr,
+   own_label, tr_label, categories, point_values, category_name, photo_url. #}
+{% extends "base.html" %}
+
+{% block title %}Avirta - Edit {{ card_id }}{% endblock %}
+
+{# One question's fields. prefix: "" (main), "b_" (bonus), "tr_" / "tr_b_" (other language).
+   A translation takes its right option and True/False from the original, so it has no answer picker. #}
+{% macro question_fields(prefix, q, qtype, translation=false, lang='en') %}
+    {% set rtl = 'dir=rtl lang=ar' if lang == 'ar' else 'dir=auto' %}
+    <div class="form-group-inline">
+        <label for="{{ prefix }}question">Question</label>
+        <textarea id="{{ prefix }}question" name="{{ prefix }}question" rows="2" {{ rtl }}>{{ q.question or '' }}</textarea>
+    </div>
+    <div class="photo-edit-fieldset" data-for-type="multiple_choice" {% if qtype != 'multiple_choice' %}hidden{% endif %}>
+        <span class="field-label">Options{% if not translation %} <span class="muted">(pick the right one)</span>{% else %} <span class="muted">(same order as the {{ 'English' if lang == 'ar' else 'Arabic' }}; the right one is at the same place)</span>{% endif %}</span>
+        <div class="photo-edit-options">
+            {% set opts = (q.options or []) + ['', '', '', ''] %}
+            {% for i in range(4) %}
+            <div class="photo-edit-option">
+                {% if not translation %}
+                <input type="radio" name="{{ prefix }}correct_index" value="{{ i }}" id="{{ prefix }}ci{{ i }}" aria-label="Option {{ i + 1 }} is the right answer"
+                       {% if q.options and q.correct_answer == opts[i] %}checked{% endif %}>
+                {% else %}
+                <span class="muted">{{ i + 1 }}.</span>
+                {% endif %}
+                <input type="text" name="{{ prefix }}opt{{ i + 1 }}" value="{{ opts[i] }}" aria-label="Option {{ i + 1 }}" {{ rtl }}>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% if not translation %}
+    <div class="photo-edit-fieldset" data-for-type="true_false" {% if qtype != 'true_false' %}hidden{% endif %}>
+        <label for="{{ prefix }}tf_answer">Answer</label>
+        <select id="{{ prefix }}tf_answer" name="{{ prefix }}tf_answer">
+            <option value="True" {% if q.correct_answer == 'True' %}selected{% endif %}>True | صح</option>
+            <option value="False" {% if q.correct_answer == 'False' %}selected{% endif %}>False | خطأ</option>
+        </select>
+    </div>
+    {% endif %}
+    <div class="photo-edit-fieldset" data-for-type="text" {% if qtype != 'text' %}hidden{% endif %}>
+        <label for="{{ prefix }}text_answer">Answer</label>
+        <input type="text" id="{{ prefix }}text_answer" name="{{ prefix }}text_answer" value="{{ q.correct_answer if qtype == 'text' else '' }}" {{ rtl }}>
+        <label for="{{ prefix }}acceptable">Also accept <span class="muted">(one per line)</span></label>
+        <textarea id="{{ prefix }}acceptable" name="{{ prefix }}acceptable" rows="2" {{ rtl }}>{{ (q.acceptable_answers or [])|join('\n') }}</textarea>
+    </div>
+    <div class="form-group-inline">
+        <label for="{{ prefix }}explanation">Explanation</label>
+        <textarea id="{{ prefix }}explanation" name="{{ prefix }}explanation" rows="2" {{ rtl }}>{{ q.explanation or '' }}</textarea>
+    </div>
+{% endmacro %}
+
+{% block content %}
+{% set photo = card.photo or {} %}
+{% set focus = photo.focus or [0.5, 0.5] %}
+{% set bonus = card.bonus or {} %}
+{% set own_lang = 'ar' if own_label == 'Arabic' else 'en' %}
+{% set tr_lang = 'ar' if tr_label == 'Arabic' else 'en' %}
+<div class="page-section" id="photo-card-edit">
+    <h1 class="page-title">Edit photo card <span class="muted">{{ card_id }}</span></h1>
+    <p><a href="{{ url_for('photo_cards_admin') }}">← Back to Photo Cards</a></p>
+    {% if error %}<p class="warning-message" role="alert">{{ error }}</p>{% endif %}
+
+    <form method="post" enctype="multipart/form-data" class="setup-form" id="photo-edit-form">
+        <fieldset class="form-step">
+            <legend><span class="step-num">1</span> Card</legend>
+            <div class="form-group-equal-md">
+                <label for="subject">Subject <span class="muted">(what the photo shows; never shown to players)</span></label>
+                <input type="text" id="subject" name="subject" value="{{ card.subject }}" maxlength="120" dir="auto">
+            </div>
+            <div class="form-group-equal-md">
+                <label for="category">Category</label>
+                <input type="text" id="category" name="category" value="{{ category_name }}" list="edit-category-list" maxlength="60" required>
+                <datalist id="edit-category-list">{% for cid, c in categories.items() %}<option value="{{ c.name }}">{% endfor %}</datalist>
+            </div>
+            <span class="field-label" id="edit-points-label">Points</span>
+            <div class="chip-group" role="radiogroup" aria-labelledby="edit-points-label">
+                {% for value in point_values %}
+                <input type="radio" class="chip-input" id="points-{{ value }}" name="points" value="{{ value }}" {% if card.points == value %}checked{% endif %}>
+                <label class="chip" for="points-{{ value }}">{{ value }}</label>
+                {% endfor %}
+            </div>
+            <label class="checkbox-row"><input type="checkbox" name="active" value="1" {% if card.active is not sameas false %}checked{% endif %}>
+                Use this card in games</label>
+        </fieldset>
+
+        <fieldset class="form-step">
+            <legend><span class="step-num">2</span> Photo</legend>
+            <p class="muted">Click the photo to choose where the zoomed-in view looks (the box is the first zoom).</p>
+            <div class="photo-focus-picker" id="photo-focus-picker">
+                <img src="{{ photo_url }}" alt="Photo of {{ card.subject }}" id="photo-edit-image">
+                <span class="photo-focus-box" id="photo-focus-box" style="left: {{ focus[0] * 100 }}%; top: {{ focus[1] * 100 }}%;"></span>
+            </div>
+            <div class="form-group-equal-sm">
+                <label for="focus_x">Zoom point across (0-1)</label>
+                <input type="number" id="focus_x" name="focus_x" min="0" max="1" step="0.01" value="{{ focus[0] }}">
+            </div>
+            <div class="form-group-equal-sm">
+                <label for="focus_y">Zoom point down (0-1)</label>
+                <input type="number" id="focus_y" name="focus_y" min="0" max="1" step="0.01" value="{{ focus[1] }}">
+            </div>
+            <div class="form-group-inline">
+                <label for="new_photo">Replace the photo <span class="muted">(JPEG, PNG or WebP; resized to 1024 px. Use only photos you may use, and update the credit below.)</span></label>
+                <input type="file" id="new_photo" name="new_photo" accept="image/jpeg,image/png,image/webp">
+            </div>
+            <div class="form-group-equal-md">
+                <label for="author">Photo author</label>
+                <input type="text" id="author" name="author" value="{{ photo.author or '' }}">
+            </div>
+            <div class="form-group-equal-md">
+                <label for="license">Licence</label>
+                <input type="text" id="license" name="license" value="{{ photo.license or '' }}" placeholder="CC BY-SA 4.0">
+            </div>
+            <div class="form-group-equal-md">
+                <label for="license_url">Licence link</label>
+                <input type="url" id="license_url" name="license_url" value="{{ photo.license_url or '' }}">
+            </div>
+            <div class="form-group-equal-md">
+                <label for="source_url">Source page</label>
+                <input type="url" id="source_url" name="source_url" value="{{ photo.source_url or '' }}">
+            </div>
+        </fieldset>
+
+        <fieldset class="form-step">
+            <legend><span class="step-num">3</span> Main question</legend>
+            <div class="form-group-equal-sm">
+                <label for="type">Type</label>
+                <select id="type" name="type" data-type-select="main">
+                    {% for value, label in [('multiple_choice', 'Multiple choice'), ('true_false', 'True / False'), ('text', 'Written answer')] %}
+                    <option value="{{ value }}" {% if card.type == value %}selected{% endif %}>{{ label }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="photo-edit-grid">
+                <div class="form-step" data-type-scope="main">
+                    <h2 class="h3-like">{{ own_label }}</h2>
+                    {{ question_fields('', card, card.type, false, own_lang) }}
+                    <div class="form-group-inline">
+                        <label for="hint">Hint</label>
+                        <input type="text" id="hint" name="hint" value="{{ card.hint or '' }}" {{ 'dir=rtl lang=ar' if own_lang == 'ar' else 'dir=auto' }}>
+                    </div>
+                </div>
+                <div class="form-step" data-type-scope="main" {% if tr_lang == 'ar' %}lang="ar"{% endif %}>
+                    <h2 class="h3-like">{{ tr_label }} <span class="muted">(leave the question empty for a card in {{ own_label }} only)</span></h2>
+                    {{ question_fields('tr_', tr, card.type, true, tr_lang) }}
+                    <div class="form-group-inline">
+                        <label for="tr_hint">Hint</label>
+                        <input type="text" id="tr_hint" name="tr_hint" value="{{ tr.hint or '' }}" {{ 'dir=rtl lang=ar' if tr_lang == 'ar' else 'dir=auto' }}>
+                    </div>
+                </div>
+            </div>
+        </fieldset>
+
+        <fieldset class="form-step">
+            <legend><span class="step-num">4</span> Bonus question <span class="muted">(100 points, asked after a right answer)</span></legend>
+            <label class="checkbox-row"><input type="checkbox" name="has_bonus" value="1" id="has_bonus" {% if card.bonus %}checked{% endif %}> This card has a bonus question</label>
+            <div id="bonus-fields" {% if not card.bonus %}hidden{% endif %}>
+                <div class="form-group-equal-sm">
+                    <label for="b_type">Type</label>
+                    <select id="b_type" name="b_type" data-type-select="bonus">
+                        {% for value, label in [('multiple_choice', 'Multiple choice'), ('true_false', 'True / False'), ('text', 'Written answer')] %}
+                        <option value="{{ value }}" {% if (bonus.type or 'true_false') == value %}selected{% endif %}>{{ label }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="photo-edit-grid">
+                    <div class="form-step" data-type-scope="bonus">
+                        <h2 class="h3-like">{{ own_label }}</h2>
+                        {{ question_fields('b_', bonus, bonus.type or 'true_false', false, own_lang) }}
+                    </div>
+                    <div class="form-step" data-type-scope="bonus">
+                        <h2 class="h3-like">{{ tr_label }}</h2>
+                        {{ question_fields('tr_b_', tr.bonus or {}, bonus.type or 'true_false', true, tr_lang) }}
+                    </div>
+                </div>
+            </div>
+        </fieldset>
+
+        <div class="form-actions">
+            <button type="submit">Save changes</button>
+            <a class="button secondary" href="{{ url_for('photo_cards_admin') }}">Cancel</a>
+        </div>
+    </form>
+</div>
+
+<script src="{{ url_for('static', filename='js/photo_card_edit.js') }}" defer></script>
+{% endblock %}

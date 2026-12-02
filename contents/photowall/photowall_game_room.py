@@ -17,6 +17,7 @@ The photos and their questions are photo cards (questionmanagement/photo_cards);
 the board itself comes from the central board creator (PRJ-012).
 """
 
+import os
 import random
 import time
 
@@ -420,6 +421,8 @@ class PhotoWallRoom(QuizStageRoom):
             photo = self.card.get('photo') or {}
             state['photo'] = {
                 'card': self.card['id'], 'width': photo.get('width'), 'height': photo.get('height'),
+                # The file's content hash: a replaced photo gets a new address, so no browser shows the old one.
+                'version': os.path.splitext(str(photo.get('file') or ''))[0].rpartition('_')[2],
                 'scale': ZOOM_SCALE.get(self.zoom, 1.0), 'focus': photo.get('focus') or [0.5, 0.5],
             }
             if self.phase == PHASE_ANSWER:      # the credit names the file, so it waits for the answer

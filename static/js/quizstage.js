@@ -245,7 +245,8 @@
         var picture = make('img', '', null, { alt: 'The photo for this question', draggable: 'false' });
         picture.addEventListener('load', photoReady);
         picture.addEventListener('error', photoReady);            // a broken photo must not hold the game
-        picture.src = '/photowall/photo/' + encodeURIComponent(state.photo.card);
+        picture.src = '/photowall/photo/' + encodeURIComponent(state.photo.card)
+          + (state.photo.version ? '?v=' + encodeURIComponent(state.photo.version) : '');
         frame.appendChild(picture);
         box.appendChild(frame);
         box.appendChild(make('div', '', null, { id: 'stage-photo-note' }));

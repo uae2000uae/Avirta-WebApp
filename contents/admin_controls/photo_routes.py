@@ -8,6 +8,7 @@ Registered from app.py via ``register_photo_card_routes(app, ...)``. Admin only.
     /api/photo_cards/preview/<job_id>/<n>      the photo of card n of a finished job
     /api/photo_cards/save            POST      save the chosen cards of a job
     /api/photo_cards/delete/<card_id> POST     delete one saved card
+    /photo_cards/edit/<card_id>      GET/POST  edit one saved card: texts, Arabic, credit, focus, photo
 """
 from __future__ import annotations
 
@@ -18,9 +19,85 @@ from flask import abort, flash, jsonify, redirect, render_template, request, sen
 
 from questionmanagement.ai_engine import photo_generator, service
 from questionmanagement.ai_engine.client import AIError
-from questionmanagement.photo_cards import IMAGE_TYPES, category_id_of, get_store
+from questionmanagement.photo_cards import (IMAGE_TYPES, POINT_VALUES, category_id_of, clean_focus, get_store,
+                                            language_code)
 
 JOB_KIND = "photo_cards"
+MAX_UPLOAD = 15 * 1024 * 1024
+
+
+def other_language(card: dict) -> str:
+    """The key of a card's translation block: "ar" for English cards, "en" for Arabic ones."""
+    return "en" if language_code(card.get("language")) == "ar" else "ar"
+
+
+def _lines(value) -> list:
+    return [line.strip() for line in str(value or "").replace(",", "\n").splitlines() if line.strip()]
+
+
+def _question(form, prefix: str, qtype: str) -> dict:
+    """One question (main or bonus) in the card's own language, from the edit form."""
+    options = [form.get(f"{prefix}opt{i}", "").strip() for i in range(1, 5)]
+    if qtype == "multiple_choice":
+        try:
+            answer = options[int(form.get(f"{prefix}correct_index", ""))]
+        except (ValueError, IndexError):
+            answer = ""
+    elif qtype == "true_false":
+        answer = form.get(f"{prefix}tf_answer", "")
+    else:
+        answer = form.get(f"{prefix}text_answer", "").strip()
+    return {"type": qtype, "question": form.get(f"{prefix}question", "").strip(),
+            "options": options if qtype == "multiple_choice" else [], "correct_answer": answer,
+            "acceptable_answers": _lines(form.get(f"{prefix}acceptable")),
+            "explanation": form.get(f"{prefix}explanation", "").strip()}
+
+
+def _translated(form, prefix: str, original: dict) -> dict:
+    """The same question in the other language. The right option and True/False come from the original."""
+    translated = _question(form, prefix, original["type"])
+    if original["type"] == "multiple_choice":
+        try:
+            index = original["options"].index(original["correct_answer"])
+            translated["correct_answer"] = translated["options"][index]
+        except (ValueError, IndexError):
+            translated["correct_answer"] = ""
+    elif original["type"] == "true_false":
+        translated["correct_answer"] = original["correct_answer"]
+    return translated
+
+
+def edit_changes(form, card: dict) -> dict:
+    """The changes the edit page sends, in the shape ``PhotoCardStore.update_card`` takes."""
+    main = _question(form, "", form.get("type") or card.get("type"))
+    changes = dict(main, category=form.get("category", "").strip(), subject=form.get("subject", "").strip(),
+                   points=form.get("points"), active=bool(form.get("active")), hint=form.get("hint", "").strip())
+    bonus = _question(form, "b_", form.get("b_type") or "true_false") if form.get("has_bonus") else None
+    changes["bonus"] = bonus
+    other = other_language(card)
+    if form.get("tr_question", "").strip():
+        block = _translated(form, "tr_", main)
+        block["hint"] = form.get("tr_hint", "").strip()
+        if bonus:
+            block["bonus"] = _translated(form, "tr_b_", bonus)
+        changes[other] = block
+    else:
+        changes[other] = None
+    focus = [form.get("focus_x"), form.get("focus_y")]
+    changes["photo"] = {key: form.get(key, "") for key in ("author", "license", "license_url", "source_url")}
+    changes["photo"]["focus"] = focus
+    return changes
+
+
+def preview_card(card: dict, changes: dict) -> dict:
+    """The card as typed on a refused save, so the form shows the admin's text again."""
+    shown = dict(card)
+    shown.update({k: v for k, v in changes.items() if k not in ("photo", "category")})
+    shown["photo"] = dict(card.get("photo") or {}, **{k: v for k, v in changes["photo"].items() if k != "focus"})
+    shown["photo"]["focus"] = clean_focus(changes["photo"]["focus"])
+    if changes.get("category"):
+        shown["category_id"] = category_id_of(changes["category"])
+    return shown
 
 
 def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=None):
@@ -71,8 +148,11 @@ def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=Non
             ai_summary, ai_error = f"{runtime['label']} · {runtime['model']}", ""
         except AIError as exc:
             ai_summary, ai_error = "", str(exc)
+        names = {cid: store.category_name(cid) for cid in {c.get("category_id", "") for c in cards}}
         return render_template("photo_cards.html", categories=store.categories(), cards=cards,
-                               ai_summary=ai_summary, ai_error=ai_error, max_cards=photo_generator.MAX_CARDS)
+                               category_names=dict(sorted(names.items(), key=lambda item: item[1])),
+                               point_values=POINT_VALUES, ai_summary=ai_summary, ai_error=ai_error,
+                               max_cards=photo_generator.MAX_CARDS)
 
     @app.route("/api/photo_cards/generate", methods=["POST"], endpoint="photo_cards_generate")
     @admin_api
@@ -93,11 +173,10 @@ def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=Non
             "category": category,
             "subjects": subjects[:photo_generator.MAX_CARDS * 2],
             "count": data.get("count") or 6,
-            "language": data.get("language") or "english",
-            "difficulty": data.get("difficulty") or "mixed",
+            "points": photo_generator.points_choice(data.get("points")) or "mixed",
         }
         store.load_questions()
-        category_id = category_id_of(category)
+        category_id = store.category_id_for(category)
         existing = [c.get("subject", "") for c in store.questions.values() if c.get("category_id") == category_id]
         job_id = service.jobs.create(JOB_KIND, model=runtime["model"], option=runtime["label"])
         service.run_in_background(job_id, photo_generator.generate, client, runtime, req, existing)
@@ -147,6 +226,41 @@ def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=Non
             admin_setup.log_event(f"Saved {len(saved)} AI photo card(s) to '{category}'", level="SUCCESS", category="AI")
             sync(f"photo cards added ({category})")
         return jsonify({"ok": True, "saved": saved, "total": len(store.questions)})
+
+    @app.route("/photo_cards/edit/<card_id>", methods=["GET", "POST"], endpoint="photo_cards_edit")
+    def photo_cards_edit(card_id):
+        if not is_admin():
+            flash("You must be logged in as an admin to access this page.", "error")
+            return redirect(url_for("admin_controls"))
+        card = store.get_card(card_id)
+        if not card:
+            flash(f"Photo card {card_id} was not found.", "error")
+            return redirect(url_for("photo_cards_admin"))
+        error = None
+        form_card = card
+        if request.method == "POST":
+            changes = edit_changes(request.form, card)
+            upload = request.files.get("new_photo")
+            image = upload.read() if upload and upload.filename else None
+            if image is not None and len(image) > MAX_UPLOAD:
+                error = "The new photo is larger than 15 MB."
+            else:
+                error = store.update_card(card_id, changes, image)
+            if not error:
+                admin_setup.log_event(f"Edited photo card {card_id}", category="CONTENT")
+                sync(f"photo card edited ({card_id})")
+                flash(f"Saved {card_id}.", "success")
+                return redirect(url_for("photo_cards_edit", card_id=card_id))
+            form_card = preview_card(card, changes)     # keep what was typed
+        tr_key = other_language(card)
+        return render_template("photo_card_edit.html", card=form_card, card_id=card_id, error=error,
+                               tr_key=tr_key, tr=form_card.get(tr_key) or {},
+                               own_label="Arabic" if tr_key == "en" else "English",
+                               tr_label="English" if tr_key == "en" else "Arabic",
+                               categories=store.categories(), point_values=POINT_VALUES,
+                               category_name=store.category_name(card["category_id"]),
+                               photo_url=url_for("photowall_photo", card_id=card_id,
+                                                 v=(card.get("photo") or {}).get("file", "")))
 
     @app.route("/api/photo_cards/delete/<card_id>", methods=["POST"], endpoint="photo_cards_delete")
     @admin_api
