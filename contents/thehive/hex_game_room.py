@@ -328,6 +328,8 @@ class HexGameRoom:
         """
         correct = _norm(question.get('correct_answer', ''))
         user = _norm(answer)
+        if not user:            # no answer (the timer ran out) is never right
+            return False
         if correct == user:
             return True
         # Containment tolerance (handles prefixed/suffixed options like "1) Answer")

@@ -412,6 +412,7 @@ class PhotoWallRoom(QuizStageRoom):
             'my_answer': None,
             'can_pick': self.phase == PHASE_READY and (is_host or (phones and viewer == self.current_player)),
             'timer_waiting': self.photo_pending and open_question,
+            'stage': self.stage,                 # 'bonus' while the bonus question is on (its own sound)
         })
         if state['question'] is not None:
             # The gauge shows what the question is worth now, after any zoom-out or hint.

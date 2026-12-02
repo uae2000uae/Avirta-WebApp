@@ -77,12 +77,28 @@ function setupQuestionTimer() {
         const parts = value.split(`; ${name}=`);
         if (parts.length === 2) return parts.pop().split(';').shift();
     }
+    // The same timer as Who is the fastest: the count between English and
+    // Arabic labels, a bar that drains with it (ui.js), under the question
+    // and its options (or the Show Answer button) and above the tools.
     const timerDisplay = document.createElement('div');
-    timerDisplay.className = 'timer';
-    timerDisplay.innerHTML = `Time remaining: <span id="time-left">${timeLeft}</span> seconds`;
-
-    // Insert the timer at the top of the question section
-    questionSection.insertBefore(timerDisplay, questionSection.firstChild);
+    timerDisplay.className = 'fastest-timer-row timer';
+    timerDisplay.innerHTML =
+        `<div class="timer-container"><p>Time remaining:</p><h4><span id="time-left">${String(timeLeft).padStart(2, '0')}</span></h4><p lang="ar" dir="rtl">الوقت المتبقي :</p></div>` +
+        '<div class="timer-bar" aria-hidden="true"><span class="timer-bar-fill"></span></div>' +
+        '<p class="visually-hidden" role="status" data-timer-announcer></p>';
+    // Written answers: under the Show Answer box, outside it.
+    const after = questionSection.querySelector('.answer-form') || questionSection.querySelector('.form-container');
+    const before = questionSection.querySelector('#tools-tray');
+    if (after) after.after(timerDisplay);
+    else if (before) before.before(timerDisplay);
+    else questionSection.appendChild(timerDisplay);
+    // Shows the count as two digits, red and pulsing in the last 5 seconds.
+    function showCount() {
+        const count = document.getElementById('time-left');
+        count.textContent = String(Math.max(0, timeLeft)).padStart(2, '0');
+        count.classList.toggle('timer-pulsating', timeLeft <= 5 && timeLeft > 0);
+        count.classList.toggle('error-text', timeLeft <= 5);
+    }
 
     // Start the countdown
     let timerInterval = null;
@@ -91,7 +107,9 @@ function setupQuestionTimer() {
         if (timerInterval) {
             clearInterval(timerInterval);
             timerInterval = null;
-            timerDisplay.classList.add('timer-stopped');
+            timerDisplay.classList.add('timer-stopped', 'timer-off');   // a stopped timer is hidden
+            const count = document.getElementById('time-left');
+            if (count) count.classList.remove('timer-pulsating');
         }
     };
     // Extend Time tool: add seconds to a running countdown, with a floating
@@ -99,7 +117,7 @@ function setupQuestionTimer() {
     window.extendQuestionTimer = function (seconds) {
         if (!timerInterval || timeLeft <= 0) return false;
         timeLeft += seconds;
-        document.getElementById('time-left').textContent = timeLeft;
+        showCount();
         const badge = document.createElement('span');
         badge.className = 'timer-bonus';
         badge.setAttribute('aria-hidden', 'true');
@@ -116,11 +134,13 @@ function setupQuestionTimer() {
     };
     timerInterval = setInterval(function() {
         timeLeft--;
-        document.getElementById('time-left').textContent = timeLeft;
+        showCount();
 
         if (timeLeft <= 0) {
             clearInterval(timerInterval);
             timerInterval = null;
+            // Time is up: the count and bar go.
+            setTimeout(function () { timerDisplay.classList.add('timer-off'); }, 0);
 
             // Check if this is a text-based question
             const showAnswerBtn = document.getElementById('show-answer-btn');
@@ -129,25 +149,27 @@ function setupQuestionTimer() {
             // Auto-submit the form when time runs out
             const form = document.querySelector('.answer-form');
 
-            if (form) {
-                // For multiple choice or true/false questions
-                showModal('Time\'s up! Submitting your answer...', () => {
-                    form.submit();
-                });
-            } else if (showAnswerBtn && evaluateForm) {
-                // For text-based questions
-                // First show the answer
-                showAnswer();
+            // No pop-up: "Time's up" shows where the timer was (as on the
+            // other boards), and the result follows 2 seconds later.
+            const note = document.createElement('p');
+            note.className = 'timeup-note';
+            note.setAttribute('role', 'status');
+            note.textContent = "Time's up | انتهى الوقت";
+            timerDisplay.after(note);
+            document.querySelectorAll('.option-button, #show-answer-btn').forEach(b => { b.disabled = true; });
+            const tray = document.getElementById('tools-tray');
+            if (tray) tray.hidden = true;
 
-                // Then submit the form with "incorrect" evaluation after a short delay
-                showModal('Time\'s up! Marking as incorrect...', () => {
-                    // Find the "incorrect" button and click it
+            setTimeout(function () {
+                if (form) {
+                    // Multiple choice or true/false: send it with no answer (counts as wrong).
+                    form.submit();
+                } else if (showAnswerBtn && evaluateForm) {
+                    // Written answer: mark it wrong.
                     const incorrectButton = evaluateForm.querySelector('button[value="incorrect"]');
-                    if (incorrectButton) {
-                        incorrectButton.click();
-                    }
-                });
-            }
+                    if (incorrectButton) incorrectButton.click();
+                }
+            }, 2000);
         }
     }, 1000);
 }

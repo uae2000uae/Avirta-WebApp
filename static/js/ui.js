@@ -65,17 +65,22 @@
       if (window.AvirtaSFX) { window.AvirtaSFX.setMuted(!window.AvirtaSFX.isMuted()); sfx('tick'); }
       paintSoundButtons(); return;
     }
-    // A very soft tick for ordinary controls (answer buttons have their own chimes).
+    // Picking a tile, a Hive cell or a question has its own two-note sound;
+    // other controls get a very soft tick (answer buttons have their own chimes).
     var ctl = e.target.closest && e.target.closest('button, .button, .cell, .tab-button, .ai-seg > label, .ai-board > label, .ai-dials > label');
-    if (ctl && !ctl.disabled && !ctl.matches('.answer-option, [data-sfx]')) sfx('tick');
+    if (!ctl || ctl.disabled || ctl.matches('.answer-option, [data-sfx]')) return;
+    if (ctl.matches('.photo-tile, #hex_root .cell')) { if (ctl.getAttribute('aria-disabled') !== 'true') sfx('pick'); return; }
+    sfx('tick');
   }, true);
 
   /* Who is the fastest: the host's "who answered first" choice reloads the
    * page at once, which would cut any sound off. Play the result sound first,
    * then submit a moment later. */
   var SUBMIT_SOUNDS = [
-    { action: /\/fastest\/award_points/, sound: 'correct' },
-    { action: /\/fastest\/next_question/, sound: 'noAnswer', submitter: '[data-sfx="noAnswer"]' }
+    { action: /\/fastest\/award_points/, sound: 'points' },
+    { action: /\/fastest\/next_question/, sound: 'noAnswer', submitter: '[data-sfx="noAnswer"]' },
+    { action: /\/fastest\/reveal_answer/, sound: 'reveal' },
+    { action: /\/select_question/, sound: 'pick' }                        // Knowledge Columns
   ];
   document.addEventListener('submit', function (e) {
     var form = e.target;
@@ -381,6 +386,7 @@
   function openScorePopup(link, fromMenu) {
     if (scorePopupBusy || document.querySelector('.score-popup')) return;
     scorePopupBusy = true;
+    sfx('popup');
     var opener = document.activeElement;
     var overlay = document.createElement('div');
     overlay.className = 'score-popup';
@@ -633,10 +639,15 @@
     }
 
     // Timers (Fastest: #timer, Columns question: #time-left).
-    ['timer', 'time-left'].forEach(function (id) { var el = document.getElementById(id); if (el) watchTimer(el); });
+    ['timer', 'time-left'].forEach(function (id) { var el = document.getElementById(id); if (el) { el.dataset.watched = '1'; watchTimer(el); } });
+    var columnsTimer = document.getElementById('time-left');
+    if (columnsTimer && document.querySelector('.timer-bar')) watchTimerBar(columnsTimer);
     var lateTimer = new MutationObserver(function () {
       var el = document.getElementById('time-left');
-      if (el && !el.dataset.watched) { el.dataset.watched = '1'; watchTimer(el); lateTimer.disconnect(); }
+      if (el && !el.dataset.watched) {
+        el.dataset.watched = '1'; watchTimer(el); lateTimer.disconnect();
+        if (document.querySelector('.timer-bar')) watchTimerBar(el);    // the Fastest-style bar
+      }
     });
     if (document.querySelector('.question-display') && !document.getElementById('time-left')) {
       lateTimer.observe(document.querySelector('.question-display'), { childList: true, subtree: true });
@@ -669,7 +680,7 @@
             }
             if (m.type === 'attributes' && m.target.classList) {
               if (m.target.classList.contains('wrong') && !(m.oldValue || '').includes('wrong')) sfx('wrong');
-              else if (m.target.classList.contains('correct') && !(m.oldValue || '').includes('correct') && !opts.querySelector('.wrong')) sfx('correct');
+              else if (m.target.classList.contains('correct') && !(m.oldValue || '').includes('correct') && !opts.querySelector('.wrong') && !opts.classList.contains('is-timeout')) sfx('correct');
             }
           });
         }).observe(opts, { childList: true, attributes: true, attributeFilter: ['class'], attributeOldValue: true, subtree: true });
@@ -731,5 +742,67 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 
-  window.AvirtaUI = { cascade: cascade, sweep: sweep, confetti: confetti, celebrate: celebrate, countUp: countUp, fit: fitStage, setTheme: setTheme };
+  /* ------------------------------------------------- column titles */
+  /* A column heading starts at its CSS size and steps down only when its
+   * title does not fit: a word wider than the cell, too many lines, or
+   * taller than a fixed-height cell. Layout sizes only (offset/scroll), so
+   * the board's entrance animation does not skew the measurement. */
+  var TITLE_MIN = 9;
+  function fitTitle(head) {
+    var span = head.querySelector(':scope > .title-fit');
+    if (!span) {
+      span = document.createElement('span');
+      span.className = 'title-fit';
+      while (head.firstChild) span.appendChild(head.firstChild);
+      head.appendChild(span);
+    }
+    head.style.fontSize = '';
+    if (!head.offsetWidth) return;                  // not on screen yet
+    var cs = getComputedStyle(head);
+    var size = parseFloat(cs.fontSize);
+    var fixed = cs.maxHeight !== 'none';           // desktop: the cell has a set height
+    var room = head.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    function fits() {
+      var lines = Math.round(span.offsetHeight / (size * 1.2));
+      // Up to two lines in a fixed-height cell, three where the cell can grow (phones).
+      return span.scrollWidth <= span.clientWidth + 1 && lines <= (fixed ? 2 : 3) && (!fixed || span.offsetHeight <= room + 1);
+    }
+    while (!fits() && size > TITLE_MIN) {
+      size -= 0.5;
+      head.style.fontSize = size + 'px';
+    }
+    return size;
+  }
+  // Every title on one board shares the size of the tightest one, and every
+  // heading the height of the tallest, so the row of headings reads evenly.
+  function fitTitles(root) {
+    var boards = [];
+    (root || document).querySelectorAll('.category-header-grid').forEach(function (head) {
+      var board = head.closest('.game-board, .photo-wall') || head.parentNode;
+      if (boards.indexOf(board) < 0) boards.push(board);
+    });
+    boards.forEach(function (board) {
+      var heads = Array.prototype.slice.call(board.querySelectorAll('.category-header-grid'));
+      heads.forEach(function (head) { head.style.height = ''; });
+      var sizes = heads.map(fitTitle).filter(function (n) { return n; });
+      if (!sizes.length) return;
+      var smallest = Math.min.apply(null, sizes);
+      heads.forEach(function (head) { head.style.fontSize = smallest + 'px'; });
+      // Every heading as tall as the tallest, so the row of titles lines up.
+      var tallest = Math.max.apply(null, heads.map(function (head) { return head.offsetHeight; }));
+      if (tallest) heads.forEach(function (head) { head.style.height = tallest + 'px'; });
+    });
+  }
+  var titleFrame = 0;
+  window.addEventListener('resize', function () {
+    cancelAnimationFrame(titleFrame);
+    titleFrame = requestAnimationFrame(function () { fitTitles(); });
+  });
+  function startTitles() {
+    fitTitles();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { fitTitles(); });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', startTitles); else startTitles();
+
+  window.AvirtaUI = { cascade: cascade, sweep: sweep, confetti: confetti, celebrate: celebrate, countUp: countUp, fit: fitStage, setTheme: setTheme, fitTitles: fitTitles };
 })();

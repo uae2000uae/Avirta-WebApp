@@ -1593,13 +1593,14 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
 }
 .category-header-grid {
     display: grid;
-    justify-content: center;
+    grid-template-columns: minmax(0, 1fr);   /* the title spans the cell (fitTitles in ui.js) */
     align-items: center;
+    line-height: 1.2;
     height: min(4.8vw, 300px);
     max-height: 53px;
     padding: var(--s-1);
     border-radius: var(--r-2) var(--r-2) 0 0;
-    font-size: min(1.6vw, 18px);
+    font-size: clamp(14px, 1.6vw, 18px);     /* 14px or more; ui.js shrinks a title that does not fit */
     font-weight: bold;
     text-align: center;
     word-wrap: normal;
@@ -1607,6 +1608,9 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
     background: var(--hairline) bottom / 100% 1px no-repeat, var(--raised);
 }
 .question-list { padding: var(--s-1) 3px; flex-direction: column; column-fill: auto; }
+/* The title inside a column heading: whole words only (no breaking inside a
+   word), two lines (three on phones); ui.js lowers the size until it fits. */
+.title-fit { display: block; min-width: 0; overflow-wrap: normal; word-break: normal; hyphens: none; }
 .question-item { margin-bottom: 0; }
 /* Several questions at the same score share the row: equal side-by-side buttons. */
 .question-item.question-split { display: flex; }
@@ -1633,13 +1637,13 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
 @media (max-width: 640px) {
     .game-board { gap: 3px; }
     .category { min-width: 0; }
-    .category-header-grid { height: auto; min-height: 40px; max-height: none; padding: 4px 2px; font-size: 10px; line-height: 1.2; overflow-wrap: break-word; hyphens: auto; }
+    .category-header-grid { height: auto; min-height: 40px; max-height: none; padding: 4px 2px; font-size: 14px; line-height: 1.2; }
     .question-list { padding: 3px 1px; }
     .question-box { padding: 2px 1px; }
     .question-button { font-size: 14px; }
 }
 /* The question just tapped: a yellow border while its page opens. */
-.question-button.is-picked, .question-button.is-picked:hover { outline: 3px solid var(--select); outline-offset: 0; }
+.question-button.is-picked, .question-button.is-picked:hover { outline: 1.5px solid var(--select); outline-offset: 0; }
 /* Double points: available questions turn green, in regular weight. */
 .question-button.doubled:not(:disabled) {
     color: var(--on-status);
@@ -1804,7 +1808,7 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
     --level-color: var(--level-1);
     display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
     width: 100%; min-height: 56px; margin: 0; padding: var(--s-1);
-    border: 0; border-bottom: 4px solid var(--level-color); border-radius: var(--r-4); cursor: pointer;
+    border: 0; border-bottom: 6px solid var(--level-color); border-radius: var(--r-4); cursor: pointer;
     color: var(--text); background: var(--edge-hi), var(--raised); outline: 1px solid var(--line); outline-offset: -1px;
 }
 .photo-tile[data-level="2"] { --level-color: var(--level-2); }
@@ -1813,7 +1817,7 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
 .photo-tile[data-level="5"] { --level-color: var(--level-5); }
 .photo-tile:hover:not(:disabled), .photo-tile:active:not(:disabled) { color: var(--text); outline-color: var(--accent-1); background: var(--veil-2), var(--raised); }
 .photo-tile:disabled { cursor: default; opacity: 1; }
-.photo-tile.is-done { opacity: .45; border-bottom-color: var(--line); }
+.photo-tile.is-done { opacity: .45; }   /* a played tile keeps its level colour */
 .photo-tile-number { font-size: var(--fs-5); font-weight: bold; line-height: 1; }
 .photo-tile-note { max-width: 100%; overflow: hidden; font-size: var(--fs-1); text-overflow: ellipsis; white-space: nowrap; color: var(--muted); }
 /* Photo Wall: the photo. It starts zoomed in on its focus point and opens up
@@ -1899,7 +1903,7 @@ html.fit-stage .quiz-page #stage-question:has(.photo-frame) .level-points { font
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) .photo-credit { margin: 0; }
 html.fit-stage .quiz-page .quiz-stage .form-actions { margin-top: var(--s-1); }
 html.fit-stage .quiz-page .photo-wall-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; }
-html.fit-stage .quiz-page .photo-tile { flex-direction: row; gap: var(--s-1); min-height: 30px; padding: 2px; border-bottom-width: 3px; }
+html.fit-stage .quiz-page .photo-tile { flex-direction: row; gap: var(--s-1); min-height: 30px; padding: 2px; border-bottom-width: 4px; }
 html.fit-stage .quiz-page .photo-tile-number { font-size: var(--fs-4); }
 html.fit-stage .quiz-page .photo-tile-note { display: none; }   /* the colour already shows the difficulty */
 /* Answer options: one row of equal-width buttons. The widths stay put; a long
@@ -1919,11 +1923,11 @@ html.fit-stage .quiz-page .photo-tile-note { display: none; }   /* the colour al
 .room-info td { padding: 1px var(--s-1); font-size: var(--fs-2); }
 /* The brass hairline that splits the game from the question on stage. */
 .room-info .card-divider td { height: 1px; padding: var(--s-1) 0; background: var(--hairline) center / 100% 1px no-repeat; }
-/* Compact boards (Survival, The Ladder): the question sits beside a narrow
-   player list, rows are tight, and the chips take little room. */
+/* Compact boards (Survival, The Ladder, Photo Wall): the question sits right of a
+   narrow game card and player list, rows are tight, and the chips take little room. */
 @media (min-width: 700px) {
-    .quiz-compact .quiz-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(190px, 26%); align-items: start; }
-    .quiz-ladder .quiz-body { grid-template-columns: minmax(0, 1fr) minmax(240px, 30%); }   /* three columns: name, turns, banked */
+    .quiz-compact .quiz-body { display: grid; grid-template-columns: minmax(190px, 26%) minmax(0, 1fr); align-items: start; }
+    .quiz-ladder .quiz-body { grid-template-columns: minmax(240px, 30%) minmax(0, 1fr); }   /* three columns: name, turns, banked */
 }
 .quiz-compact .fastest-head { margin-bottom: 0; }
 .quiz-compact .quiz-stage { padding: var(--s-2) var(--s-3); }
@@ -1956,7 +1960,7 @@ html.fit-stage .quiz-photowall .question-text { font-size: var(--fs-3); }
 .quiz-stage > h2 { margin-top: 0; }
 /* Phone landscape (html.fit-stage, set by ui.js): the stage and the player
    table sit side by side and rows tighten, so the whole game fits one screen. */
-html.fit-stage .quiz-page .quiz-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 32%); align-items: start; }
+html.fit-stage .quiz-page .quiz-body { display: grid; grid-template-columns: minmax(220px, 32%) minmax(0, 1fr); align-items: start; }
 html.fit-stage .quiz-page .turn-table { width: 100%; margin: 0; font-size: var(--fs-2); }
 html.fit-stage .quiz-page .turn-table th, html.fit-stage .quiz-page .turn-table td { padding: var(--s-1); }
 html.fit-stage .quiz-page .turn-table th .bi { display: inline-flex; flex-direction: column; line-height: 1.2; }
@@ -1993,13 +1997,13 @@ html.fit-stage .quiz-page .info-text { margin: var(--s-1) 0; }
 }
 .fastest-chip strong { color: var(--muted); font-weight: normal; }
 .fastest-page .question-display { margin: 0; padding: var(--s-2); }
-/* Who is the fastest: the question on the left, the game card on the right. */
+/* Who is the fastest: the game card on the left (on top in portrait), the question on the right. */
 .fastest-body { display: flex; flex-direction: column; gap: var(--s-2); }
 .fastest-main { display: flex; flex-direction: column; gap: var(--s-2); min-width: 0; }
 @media (min-width: 700px) {
-    .fastest-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(190px, 26%); align-items: start; }
+    .fastest-body { display: grid; grid-template-columns: minmax(190px, 26%) minmax(0, 1fr); align-items: start; }
 }
-html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 30%); align-items: start; }
+html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200px, 30%) minmax(0, 1fr); align-items: start; }
 .fastest-page .question-text { margin-bottom: var(--s-2); padding: var(--s-2) var(--s-3); }
 .fastest-page .form-actions { margin-top: var(--s-1); }
 .fastest-answer { display: flex; align-items: center; justify-content: center; gap: var(--s-2); }
@@ -2020,7 +2024,7 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(0, 1
 
 /* Timer */
 .timer-container { display: flex; align-items: center; justify-content: center; height: 4em; overflow: visible; color: var(--muted); }
-#timer {
+#timer, #time-left {
     display: inline-block;
     min-width: 1.5em;
     font-size: 2em;
@@ -2031,6 +2035,12 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(0, 1
     transition: color var(--t-2) var(--ease);
 }
 .timer-pulsating { animation: timer-pulse 1s var(--ease) infinite; }
+/* A timer shows only while it runs: hidden before it starts and once time is up. */
+.timer-off > .timer-container, .timer-off > .timer-bar, .timer-container.timer-off { display: none; }
+.fastest-timer-row[hidden] { display: none; }    /* the Hive hides the whole row */
+/* Knowledge Columns: the time-up line that takes the timer's place (like the Hive's). */
+.timeup-note { margin: var(--s-2) 0; text-align: center; font-weight: bold; color: var(--accent-ink); animation: title-in 320ms var(--ease) backwards; }
+#timer.error-text, .timer #time-left.error-text { color: var(--danger); }   /* the last 5 seconds */
 .timer { color: var(--muted); }
 .timer #time-left { font-weight: bold; color: var(--accent-ink); }
 
@@ -2732,6 +2742,21 @@ a.feature:hover .button { background: var(--veil-2), var(--accent); }
 .q-chip { padding: 2px var(--s-3); border-radius: var(--r-pill); background: var(--raised); outline: 1px solid var(--line); outline-offset: -1px; }
 .q-chip-points { font-weight: bold; color: var(--accent-ink); font-variant-numeric: tabular-nums; }
 .q-chip-double { font-weight: bold; color: var(--on-accent); background: var(--accent); outline-color: transparent; }
+/* Knowledge Columns question page: the game card beside the question. */
+.columns-question-body .question-display { margin: 0; }
+.room-info .card-points { font-weight: bold; color: var(--accent-ink); font-variant-numeric: tabular-nums; }
+.room-info .q-chip-double { padding: 0 var(--s-2); font-size: var(--fs-1); }
+/* The tools cards, stacked under the game card and as wide as it. */
+.columns-question-body .quiz-side .tools-tray { flex-direction: column; align-items: stretch; gap: var(--s-2); margin-top: 0; }
+.columns-question-body .quiz-side .tool-group { box-sizing: border-box; width: 100%; }
+/* Answers sit as close side by side on one row as they do in two rows on phones. */
+.columns-question-body .form-group-grid3 { gap: var(--s-2); }
+.columns-question-body .option-button { margin: 0; }
+/* Phones: four answers do not fit on one line, so they take two columns. */
+@media (max-width: 640px) {
+    .columns-question-body .form-group-grid3 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-2); }
+    .columns-question-body .option-button { width: 100%; max-width: none; min-width: 0; margin: 0; overflow-wrap: anywhere; }
+}
 .answer-section { width: 100%; }
 
 /* Fastest: a timer bar that drains (driven by ui.js from #timer). */

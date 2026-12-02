@@ -21,8 +21,26 @@
         <h1 class="text-nomargin">{{ room.name }}</h1>
     </div>
 
-    {# The question on the left; the game card on the right (stacked on phones). #}
+    {# The game card on the left, the question on the right (card on top in portrait). #}
     <div class="fastest-body">
+    {# The game card, the same as Survival, The Ladder and Photo Wall: the game
+       first, then (under the brass line) the question on stage. The Room ID is
+       on the QR panel. #}
+    <aside class="quiz-side">
+        <div class="section room-card">
+            <table class="info-table room-info">
+                <tbody>
+                    <tr><th scope="row" class="info-en">Host</th><td dir="auto">{{ room.host }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">المضيف</th></tr>
+                    <tr><th scope="row" class="info-en">Categories</th><td>{{ room.categories|length }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">الفئات</th></tr>
+                    <tr><th scope="row" class="info-en">Point values</th><td>{{ room.point_values|join(', ') }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">قيم النقاط</th></tr>
+                    <tr class="card-divider" aria-hidden="true"><td colspan="3"></td></tr>
+                    <tr><th scope="row" class="info-en">Category</th><td dir="auto">{{ current_question.category_id|replace('_', ' ')|title if current_question else '—' }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">الفئة</th></tr>
+                    <tr><th scope="row" class="info-en">Question</th><td>{{ stats.current_question_number }} / {{ stats.total_questions }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">السؤال</th></tr>
+                    <tr><th scope="row" class="info-en">Points</th><td>{{ current_question.points if current_question else '—' }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">النقاط</th></tr>
+                </tbody>
+            </table>
+        </div>
+    </aside>
     <div class="fastest-main">
     <!-- Question -->
     <div class="question-display" id="question-container">
@@ -56,14 +74,14 @@
                 </div>
             {% else %}
                 {% if is_host and stats.question_revealed and not stats.answer_revealed %}
-                    <div class="fastest-timer-row">
-                        <div class="timer-container"><p>Time remaining:</p><h4><span id="timer">15</span></h4><p lang="ar" dir="rtl">الوقت المتبقي :</p></div>
+                    <div class="fastest-timer-row timer-off">
+                        <div class="timer-container"><p>Time remaining:</p><h4><span id="timer">{{ '%02d' % time_limit }}</span></h4><p lang="ar" dir="rtl">الوقت المتبقي :</p></div>
                         {# Drains with the countdown; announced only at 10 and 5 seconds. #}
                         <div class="timer-bar" aria-hidden="true"><span class="timer-bar-fill"></span></div>
                         <p class="visually-hidden" role="status" data-timer-announcer></p>
                         <form action="{{ url_for('fastest_reveal_answer') }}" method="post" class="form-actions">
                             <input type="hidden" name="room_id" value="{{ room.room_id }}">
-                            <button type="submit" class="button">{{ bi('Reveal Answer', 'أظهر الجواب') }}</button>
+                            <button type="submit" class="button" data-sfx="reveal">{{ bi('Reveal Answer', 'أظهر الجواب') }}</button>
                         </form>
                     </div>
                 {% endif %}
@@ -100,7 +118,7 @@
                 <form action="{{ url_for('fastest_award_points') }}" method="post" class="form-group">
                     <input type="hidden" name="room_id" value="{{ room.room_id }}">
                     <input type="hidden" name="player_name" value="{{ player }}">
-                    <button type="submit" class="player-button" data-sfx="correct" {% if not is_host or not stats.answer_revealed or awarded %}disabled{% endif %}>
+                    <button type="submit" class="player-button" data-sfx="points" {% if not is_host or not stats.answer_revealed or awarded %}disabled{% endif %}>
                         {{ player }}
                     </button>
                 </form>
@@ -118,24 +136,6 @@
     {% endif %}
     </div>
 
-    {# The game card, the same as Survival, The Ladder and Photo Wall: the game
-       first, then (under the brass line) the question on stage. The Room ID is
-       on the QR panel. #}
-    <aside class="quiz-side">
-        <div class="section room-card">
-            <table class="info-table room-info">
-                <tbody>
-                    <tr><th scope="row" class="info-en">Host</th><td dir="auto">{{ room.host }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">المضيف</th></tr>
-                    <tr><th scope="row" class="info-en">Categories</th><td>{{ room.categories|length }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">الفئات</th></tr>
-                    <tr><th scope="row" class="info-en">Point values</th><td>{{ room.point_values|join(', ') }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">قيم النقاط</th></tr>
-                    <tr class="card-divider" aria-hidden="true"><td colspan="3"></td></tr>
-                    <tr><th scope="row" class="info-en">Category</th><td dir="auto">{{ current_question.category_id|replace('_', ' ')|title if current_question else '—' }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">الفئة</th></tr>
-                    <tr><th scope="row" class="info-en">Question</th><td>{{ stats.current_question_number }} / {{ stats.total_questions }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">السؤال</th></tr>
-                    <tr><th scope="row" class="info-en">Points</th><td>{{ current_question.points if current_question else '—' }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">النقاط</th></tr>
-                </tbody>
-            </table>
-        </div>
-    </aside>
     </div>
 {{ qr_tab(url_for('join_room', room=room.room_id, _external=True), room_id=room.room_id) }}
 </div>
@@ -288,7 +288,8 @@
 
     // Timer functionality
     let timerInterval;
-    let seconds = 15; // Start from 15 seconds
+    const TIME_LIMIT = {{ time_limit }};   // the admin's time setting
+    let seconds = TIME_LIMIT;
     let isPulsating = false;
 
     function startTimer() {
@@ -296,9 +297,10 @@
             clearInterval(timerInterval);
         }
 
-        // Reset timer to 15 seconds
-        seconds = 15;
+        // Reset the timer to the full time and show it
+        seconds = TIME_LIMIT;
         updateTimerDisplay();
+        document.querySelector('.fastest-timer-row').classList.remove('timer-off');
 
         // Remove pulsating class if it exists
         const timerElement = document.getElementById('timer');
@@ -327,6 +329,8 @@
                 }
                 clearInterval(timerInterval);
                 timerInterval = null;
+                // Time is up: the count and bar go (the Reveal Answer button stays).
+                setTimeout(function () { document.querySelector('.fastest-timer-row').classList.add('timer-off'); }, 0);
                 autoRevealAnswer();
             }
 
@@ -351,6 +355,10 @@
             clearInterval(timerInterval);
             timerInterval = null;
         }
+
+        // A stopped timer is hidden (the Reveal Answer button stays).
+        const row = document.querySelector('.fastest-timer-row');
+        if (row) row.classList.add('timer-off');
 
         // Remove pulsating effect when timer stops
         if (isPulsating) {

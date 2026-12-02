@@ -333,6 +333,7 @@ function updateGameBoard() {
 
                         // Add to game board
                         gameBoardSection.appendChild(categoryDiv);
+                        if (window.AvirtaUI && window.AvirtaUI.fitTitles) window.AvirtaUI.fitTitles(categoryDiv);
                     } else {
                         // Get existing question list
                         questionList = categoryDiv.querySelector('.question-list');

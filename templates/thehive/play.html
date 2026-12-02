@@ -73,6 +73,13 @@
       <div class="hive-question">
 	  	<p id="question_text" aria-live="polite">Select a cell to load a question<br><span lang="ar" dir="rtl">اختر خلية لعرض السؤال</span></p>
 	  	<div id="options_container" hidden></div>
+		{# The Who is the fastest timer: runs while a question is open; at zero the
+		   turn is lost and the right answer shows (handleTimeUp). #}
+		<div class="fastest-timer-row" id="hive_timer" hidden>
+		   <div class="timer-container"><p>Time remaining:</p><h4><span id="timer">{{ '%02d' % hive_seconds }}</span></h4><p lang="ar" dir="rtl">الوقت المتبقي :</p></div>
+		   <div class="timer-bar" aria-hidden="true"><span class="timer-bar-fill"></span></div>
+		   <p class="visually-hidden" role="status" data-timer-announcer></p>
+		</div>
 		<div id="next_container" hidden>
 		   <div id="feedback" role="status"></div>
 		   <button type="button" id="next_button" class="answer-option">{{ bi('Next', 'التالي') }}</button>
@@ -91,6 +98,59 @@
   let currentCellIndex = null;
   let lastCell = null;
 
+  let lastOwners = null;
+
+  /* ---- Timer: the Who is the fastest countdown ------------------------- */
+  const HIVE_SECONDS = {{ hive_seconds }};
+  let timerInterval = null, secondsLeft = HIVE_SECONDS, timedOut = false;
+  function showSeconds() {
+    const el = document.getElementById('timer');
+    el.textContent = String(Math.max(0, secondsLeft)).padStart(2, '0');
+    el.classList.toggle('timer-pulsating', secondsLeft <= 5 && secondsLeft > 0);
+    el.classList.toggle('error-text', secondsLeft <= 5);
+  }
+  function startTimer() {
+    stopTimer();
+    timedOut = false;
+    secondsLeft = HIVE_SECONDS;
+    showSeconds();
+    document.getElementById('hive_timer').hidden = false;
+    timerInterval = setInterval(() => {
+      secondsLeft--;
+      showSeconds();
+      if (secondsLeft <= 0) { setTimeout(stopTimer, 0); handleTimeUp(); }   // after the 00 (time-up tune)
+    }, 1000);
+  }
+  // A stopped timer is hidden: it shows only while it counts.
+  function stopTimer() {
+    if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+    document.getElementById('timer').classList.remove('timer-pulsating');
+    document.getElementById('hive_timer').hidden = true;
+  }
+  // Time is up: like Who is the fastest, one second later (after the time-up
+  // tune) the answer shows by itself. The team loses the turn, as on a miss.
+  function handleTimeUp() {
+    const opts = document.getElementById('options_container');
+    const buttons = Array.from(opts.querySelectorAll('.answer-option'));
+    timedOut = true;
+    buttons.forEach(b => b.disabled = true);
+    setTimeout(() => {
+      if (currentCellIndex === null) return;
+      const team = document.getElementById('turn').textContent;
+      fetch("{{ url_for('hex_answer') }}", {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({ room_id: roomId, team_name: team, answer: '', timed_out: '1' })
+      }).then(r => r.json()).then(data => {
+        if (!data.success) return;
+        opts.classList.add('is-timeout');            // ui.js: no "correct" chime for this
+        const correctBtn = buttons.find(b => b.textContent === data.correct_answer);
+        if (correctBtn) correctBtn.classList.add('correct');
+        document.getElementById('feedback').textContent = "Time's up | انتهى الوقت";
+        document.getElementById('next_container').hidden = false;
+      });
+    }, 1000);
+  }
   function refreshBoard(state) {
     const board = document.getElementById('board');
     const turn = document.getElementById('turn');
@@ -178,6 +238,12 @@
       cell.classList.toggle('active-glow', !!owner && owner === glowTeam);
     }
 
+    // A cell newly claimed since the last update gets the claim sound (not on the
+    // first draw, and not when the same update ends the game: the win music plays).
+    const owners = state.grid.map(c => c.state === teamA || c.state === teamB ? c.state : '');
+    if (lastOwners && !state.winner && owners.some((o, i) => o && !lastOwners[i]) && window.AvirtaSFX) AvirtaSFX.play('claim');
+    lastOwners = owners;
+
     if (state.winner) showWinner(state.winner);
   }
 
@@ -187,6 +253,7 @@
     const root = document.getElementById('hex_root');
     const cells = document.querySelectorAll('#board .cell');
     root.classList.add('hive-won');
+    stopTimer();
     markSelected(null);
     // The light runs along the path; a top-to-bottom win sweeps row by row
     // from the top edge down, so cells in the same row light together.
@@ -287,6 +354,7 @@
       document.getElementById('question_text').textContent = data.cell.question.question;
       renderOptions(data.cell.question.options || []);
       document.getElementById('feedback').textContent = '';
+      startTimer();
     });
   }
 
@@ -312,6 +380,8 @@
   function handleOptionClick(ev) {
     if (currentCellIndex === null) return;
 
+    if (timedOut) return;                            // time ran out: the answer is on its way
+    stopTimer();
     const btn = ev.currentTarget;
     const selected = btn.dataset.value;
     const team = document.getElementById('turn').textContent;
@@ -351,6 +421,8 @@
   }
 
   function handleNextClick() {
+    stopTimer();
+    document.getElementById('options_container').classList.remove('is-timeout');
     currentCellIndex = null;
     markSelected(null);
     fetch(`{{ url_for('hex_game_updates', room_id='__RID__') }}`.replace('__RID__', roomId))

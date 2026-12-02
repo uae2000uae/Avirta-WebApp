@@ -200,7 +200,8 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
                               player_name=player_name,
                               is_host=is_host,
                               current_question=current_question,
-                              stats=stats)
+                              stats=stats,
+                              time_limit=int(admin_setup.game_settings.get('default_time_limit', 30) or 30))
 
     @app.route('/fastest/reveal_question', methods=['POST'])
     def fastest_reveal_question():

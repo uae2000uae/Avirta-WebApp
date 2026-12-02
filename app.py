@@ -837,10 +837,13 @@ def pop_answer_result(room_id, game_room):
 @app.route('/game_room/<room_id>')
 def game_room(room_id):
     """View a game room."""
-    # Check if the room exists
+    # Check if the room exists (in memory, or saved on disk before a restart)
     if room_id not in game_rooms:
-        flash('Game room not found.', 'error')
-        return redirect(url_for('index'))
+        restored = game_status_manager.load_game_room(room_id)
+        if not restored:
+            flash('Game room not found.', 'error')
+            return redirect(url_for('index'))
+        game_rooms[room_id] = restored
 
     # Check if the player is in the session
     if 'player_name' not in session:

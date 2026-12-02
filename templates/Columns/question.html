@@ -8,24 +8,73 @@
 
 {% block content %}
 <div class="page-section">
-    <div class="question-header">
-        <h1 class="visually-hidden">Question</h1>
-        {# One row of chips instead of "Category: X | Points: Y (Doubled!)". #}
-        <ul class="question-chips" aria-label="Question details">
-            <li class="q-chip" dir="auto"><span class="visually-hidden">Category: </span>{{ question.category_id|replace('_', ' ')|title }}</li>
-            <li class="q-chip q-chip-points"><span class="visually-hidden">Points: </span>{{ question.points }}</li>
-            {% if question.doubled %}<li class="q-chip q-chip-double" title="Double points">&times;2<span class="visually-hidden"> double points</span></li>{% endif %}
-        </ul>
-        {% if pulled_by %}
-            <div>
-                <p class="green-box pulled-note"><i class="fas fa-hand" aria-hidden="true"></i> <strong dir="auto">{{ pulled_by }}</strong> {{ bi('pulled the question from', 'سحب السؤال من') }} <strong dir="auto">{{ current_player }}</strong></p>
+    <h1 class="visually-hidden">Question</h1>
+    {# The game card, as on the other boards: who is answering and what the
+       question is worth. Left of the question on wide screens, on top in portrait. #}
+    <div class="fastest-body columns-question-body">
+    <aside class="quiz-side">
+        <div class="section room-card">
+            <table class="info-table room-info">
+                <tbody>
+                    {% if pulled_by %}
+                    {# Pulled: the puller answers, taking the question from the player whose turn it was. #}
+                    <tr><th scope="row" class="info-en">Player</th><td dir="auto"><i class="fas fa-hand" aria-hidden="true"></i> {{ pulled_by }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">اللاعب</th></tr>
+                    <tr><th scope="row" class="info-en">Pulled from</th><td dir="auto">{{ current_player }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">سُحب من</th></tr>
+                    {% else %}
+                    <tr><th scope="row" class="info-en">Player</th><td dir="auto">{{ acting_player or current_player }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">اللاعب</th></tr>
+                    {% endif %}
+                    <tr class="card-divider" aria-hidden="true"><td colspan="3"></td></tr>
+                    <tr><th scope="row" class="info-en">Category</th><td dir="auto">{{ question.category_id|replace('_', ' ')|title }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">الفئة</th></tr>
+                    <tr><th scope="row" class="info-en">Points</th><td><span class="card-points">{{ question.points }}</span>{% if question.doubled %} <span class="q-chip q-chip-double" title="Double points">&times;2<span class="visually-hidden"> double points</span></span>{% endif %}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">النقاط</th></tr>
+                </tbody>
+            </table>
+        </div>
+        {# The helping tools and the other players' Pull question card, stacked under the game card. #}
+            {# Helping tools: icon buttons, each named by a caption beneath it. #}
+            {% set cq_used = not player_tools or not player_tools.change_question %}
+            {% set et_used = not player_tools or not player_tools.extend_time %}
+            {% if not pulled_by %}
+            <div id="tools-tray" class="tools-tray">
+                <form id="change-question-form" action="{{ url_for('use_tool') }}" method="post" class="tool-group" aria-label="Tools">
+                    <input type="hidden" name="tool_name" value="change_question">
+                    <input type="hidden" name="acting_player" value="{{ current_player }}">
+                    <p class="tool-group-label">{{ bi('Tools', 'الأدوات') }}</p>
+                    <div class="tool-row">
+                        <div class="tool">
+                            <button type="submit" id="change-question-btn" class="tool-icon{% if cq_used %} is-used{% endif %}" aria-label="Change Question{% if cq_used %} (already used){% endif %}" title="{% if cq_used %}Already used this game{% else %}Change to a different question{% endif %}" {% if cq_used %}disabled="disabled"{% endif %}>
+                                <i class="fas fa-shuffle" aria-hidden="true"></i>
+                            </button>
+                            <span class="tool-caption" aria-hidden="true">{{ bi_stack('Change question', 'غيّر السؤال') }}</span>
+                        </div>
+                        <div class="tool">
+                            <button type="button" id="extend-time-btn" class="tool-icon{% if et_used %} is-used{% endif %}" aria-label="Extend Time by 15 seconds{% if et_used %} (already used){% endif %}" title="{% if et_used %}Already used this game{% else %}Add 15 seconds to the timer{% endif %}" {% if et_used %}disabled="disabled"{% endif %}>
+                                <i class="fas fa-stopwatch" aria-hidden="true"></i>
+                                <i class="fas fa-plus tool-icon-badge" aria-hidden="true"></i>
+                            </button>
+                            <span class="tool-caption" aria-hidden="true">{{ bi_stack('+15 seconds', 'وقت إضافي') }}</span>
+                        </div>
+                    </div>
+                </form>
+
+                {% if pull_players %}
+                <form id="pull-question-form" action="{{ url_for('use_tool') }}" method="post" class="tool-group" aria-label="Pull question">
+                    <input type="hidden" name="tool_name" value="pull_question">
+                    <p class="tool-group-label">{{ bi('Pull question', 'اسحب السؤال') }}</p>
+                    <div class="tool-row">
+                    {% for p in pull_players %}
+                        <div class="tool">
+                            <button type="submit" name="puller" value="{{ p.name }}" class="tool-icon pull-question-btn{% if not p.available %} is-used{% endif %}" aria-label="{{ p.name }} pulls the question{% if not p.available %} (already used){% endif %}" title="{% if not p.available %}{{ p.name }} already used this game{% else %}{{ p.name }} takes this question{% endif %}" {% if not p.available %}disabled="disabled"{% endif %}>
+                                <i class="fas fa-hand" aria-hidden="true"></i>
+                            </button>
+                            <span class="tool-caption" dir="auto" aria-hidden="true">{{ p.name }}</span>
+                        </div>
+                    {% endfor %}
+                    </div>
+                </form>
+                {% endif %}
             </div>
-        {% elif acting_player %}
-            <div> 
-                <p class="green-box">You are answering on behalf of: <strong>{{ acting_player }}</strong></p>
-            </div>
-        {% endif %}
-    </div>
+            {% endif %}
+    </aside>
 
     <div class="question-display">
         <div class="question-text" dir="{% if question.question|is_arabic %}rtl{% else %}ltr{% endif %}">{{ question.question }}</div>
@@ -64,51 +113,8 @@
                 {% endif %}
             </form>
 	{% endif %}
-            {# Helping tools: icon buttons, each named by a caption beneath it. #}
-            {% set cq_used = not player_tools or not player_tools.change_question %}
-            {% set et_used = not player_tools or not player_tools.extend_time %}
-            {% if not pulled_by %}
-            <div id="tools-tray" class="tools-tray">
-                <form id="change-question-form" action="{{ url_for('use_tool') }}" method="post" class="tool-group" aria-label="Tools">
-                    <input type="hidden" name="tool_name" value="change_question">
-                    <input type="hidden" name="acting_player" value="{{ current_player }}">
-                    <p class="tool-group-label">{{ bi('Tools', 'الأدوات') }}</p>
-                    <div class="tool-row">
-                        <div class="tool">
-                            <button type="submit" id="change-question-btn" class="tool-icon{% if cq_used %} is-used{% endif %}" aria-label="Change Question{% if cq_used %} (already used){% endif %}" title="{% if cq_used %}Already used this game{% else %}Change to a different question{% endif %}" {% if cq_used %}disabled="disabled"{% endif %}>
-                                <i class="fas fa-shuffle" aria-hidden="true"></i>
-                            </button>
-                            <span class="tool-caption" aria-hidden="true">{{ bi_stack('Change question', 'غيّر السؤال') }}</span>
-                        </div>
-                        <div class="tool">
-                            <button type="button" id="extend-time-btn" class="tool-icon{% if et_used %} is-used{% endif %}" aria-label="Extend Time by 15 seconds{% if et_used %} (already used){% endif %}" title="{% if et_used %}Already used this game{% else %}Add 15 seconds to the timer{% endif %}" {% if et_used %}disabled="disabled"{% endif %}>
-                                <i class="fas fa-stopwatch" aria-hidden="true"></i>
-                                <i class="fas fa-plus tool-icon-badge" aria-hidden="true"></i>
-                            </button>
-                            <span class="tool-caption" aria-hidden="true">{{ bi_stack('+15 seconds', 'وقت إضافي') }}</span>
-                        </div>
-                    </div>
-                </form>
 
-                {% if pull_players %}
-                <form id="pull-question-form" action="{{ url_for('use_tool') }}" method="post" class="tool-group" aria-label="Pull the question">
-                    <input type="hidden" name="tool_name" value="pull_question">
-                    <p class="tool-group-label">{{ bi('Pull the question', 'اسحب السؤال') }}</p>
-                    <div class="tool-row">
-                    {% for p in pull_players %}
-                        <div class="tool">
-                            <button type="submit" name="puller" value="{{ p.name }}" class="tool-icon pull-question-btn{% if not p.available %} is-used{% endif %}" aria-label="{{ p.name }} pulls the question{% if not p.available %} (already used){% endif %}" title="{% if not p.available %}{{ p.name }} already used this game{% else %}{{ p.name }} takes this question{% endif %}" {% if not p.available %}disabled="disabled"{% endif %}>
-                                <i class="fas fa-hand" aria-hidden="true"></i>
-                            </button>
-                            <span class="tool-caption" dir="auto" aria-hidden="true">{{ p.name }}</span>
-                        </div>
-                    {% endfor %}
-                    </div>
-                </form>
-                {% endif %}
-            </div>
-            {% endif %}
-
+    </div>
     </div>
 </div>
 {% endblock %}

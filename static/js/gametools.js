@@ -250,6 +250,7 @@ function setupDoublePointsButton() {
             .then(response => response.json())
             .then(data => {
                 if (data.success) {
+                    if (window.AvirtaSFX) window.AvirtaSFX.play('powerUp');   // the power-up rise
                     // Notify game_room to refresh
                     fetch('/notify_game_room', { method: 'POST' });
 

@@ -61,6 +61,7 @@
 
     var roomId = root.dataset.roomId;
     var isHost = root.dataset.isHost === 'true';
+    var playerName = root.dataset.playerName || '';
     var actionUrl = root.dataset.actionUrl;
     var byId = function (id) { return document.getElementById(id); };
 
@@ -177,6 +178,7 @@
         wall.appendChild(column);
       });
       box.appendChild(wall);
+      if (window.AvirtaUI && window.AvirtaUI.fitTitles) window.AvirtaUI.fitTitles(box);   // shrink long titles to fit
     }
 
     /* Photo Wall: the photo's zoom, hint and credit. The frame itself is built
@@ -523,12 +525,48 @@
       if (window.AvirtaUI && window.AvirtaUI.fit) window.AvirtaUI.fit();   // re-fit a phone screen to the new content
 
       if (quiet || !previous) return;
-      if (state.question_seq !== previous.question_seq) sfx('start');
-      if (state.result !== null && (previous.result === null || state.question_seq !== previous.question_seq)) {
-        sfx(state.result ? 'correct' : 'wrong');
-        showAnswerPopup();
+      playChangeSounds(previous);
+    }
+
+    /* One sound per update, the most telling first: what happened to an
+     * answer, then lives, then the start of a question or turn. */
+    function roundOf(s) {
+      var chip = (s.chips || []).find(function (c) { return c.label === 'Round'; });
+      return chip ? parseInt(String(chip.value), 10) : null;
+    }
+    function playChangeSounds(previous) {
+      var newQuestion = state.question_seq !== previous.question_seq;
+      var judged = state.result !== null && (previous.result === null || newQuestion);
+      var before = {};
+      (previous.players || []).forEach(function (p) { before[p.name] = p; });
+      var lost = false, out = false, gained = false;
+      (state.players || []).forEach(function (p) {
+        var was = before[p.name];
+        if (!was) return;
+        if (p.out && !was.out) out = true;
+        else if (p.lives !== undefined && p.lives < was.lives) lost = true;
+        if (p.score > was.score) gained = true;
+      });
+      var joined = (state.players || []).length > (previous.players || []).length;
+
+      if (judged) { sfx(state.result ? 'correct' : 'wrong'); showAnswerPopup(); }
+      if (state.phase === 'over' && previous.phase !== 'over') {
+        if (!state.winners.length) sfx('gameOver');       // a winner gets the win music with the pop-up
+        return;
       }
-      if (state.phase === 'over' && previous.phase !== 'over' && !state.winners.length) sfx('complete');
+      if (out) { setTimeout(function () { sfx('eliminated'); }, judged ? 450 : 0); return; }
+      if (lost) { setTimeout(function () { sfx('lifeLost'); }, judged ? 450 : 0); return; }
+      if (judged) return;
+      if (state.phase === 'answer' && previous.phase === 'question') { sfx('reveal'); return; }
+      if (newQuestion) {
+        if (state.stage === 'bonus') sfx('bonus');
+        else if (roundOf(state) !== null && roundOf(state) > roundOf(previous)) sfx('roundStart');
+        else sfx('start');
+        return;
+      }
+      if (gained) { sfx('points'); return; }
+      if (joined) { sfx('join'); return; }
+      if (!isHost && state.current_player !== previous.current_player && state.current_player === playerName) sfx('turn');
     }
 
     // -- timer --------------------------------------------------------------
@@ -541,6 +579,9 @@
         var loaded = document.querySelector('#stage-photo img');
         if (loaded && loaded.complete) photoReady();              // in case the load event came too early
       }
+      // Shown only while it runs: not while the photo loads, not once time is up.
+      var box = node.closest('.timer-container');
+      if (box) box.classList.toggle('timer-off', !!state.timer_waiting || seconds === 0);
       if (seconds === shownSeconds) return;
       var first = shownSeconds === null;
       shownSeconds = seconds;

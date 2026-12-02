@@ -31,19 +31,10 @@
         <h1 class="text-nomargin">{{ room.name }}</h1>
     </div>
 
-    {# Question stage and player table: stacked, or side by side on a phone in landscape. #}
+    {# Game card and scoreboard, then the stage: stacked in portrait, side by side otherwise. #}
     <div class="quiz-body">
-        <div class="section quiz-stage">
-            {# Turn, category and points: English title | value | Arabic title. #}
-            <table class="info-table" id="stage-info" aria-live="polite"><tbody></tbody></table>
-            <h2 class="text-center" id="stage-over" hidden></h2>
-            {# Photo Wall: the wall of tiles while a tile is being picked. #}
-            <div id="stage-wall" hidden></div>
-            <div id="stage-question"></div>
-            <div class="form-actions" id="stage-actions"></div>
-        </div>
-
-        {# The side column: the room card on top of the scoreboard. #}
+        {# The side column, first: the room card on top of the scoreboard. It sits
+           left of the stage on wide screens and above it in portrait. #}
         <div class="quiz-side">
             <div class="section room-card">
                 {# One compact row each: English title | value | Arabic title, like the
@@ -63,6 +54,16 @@
                     <tbody id="stage-scores"></tbody>
                 </table>
             </div>
+        </div>
+
+        <div class="section quiz-stage">
+            {# Turn, category and points: English title | value | Arabic title. #}
+            <table class="info-table" id="stage-info" aria-live="polite"><tbody></tbody></table>
+            <h2 class="text-center" id="stage-over" hidden></h2>
+            {# Photo Wall: the wall of tiles while a tile is being picked. #}
+            <div id="stage-wall" hidden></div>
+            <div id="stage-question"></div>
+            <div class="form-actions" id="stage-actions"></div>
         </div>
     </div>
 

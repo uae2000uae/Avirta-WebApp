@@ -162,7 +162,9 @@ def register_hive_routes(app, game_rooms, game_status_manager, question_uploader
                 return redirect(url_for('index'))
             game_rooms[room_id] = loaded
         hex_room = game_rooms[room_id]
-        return render_template('thehive/play.html', room=hex_room.to_dict())
+        # Seconds to answer: the admin's time setting, as in the other games.
+        seconds = int((admin_setup.game_settings.get('default_time_limit', 30) if admin_setup else 30) or 30)
+        return render_template('thehive/play.html', room=hex_room.to_dict(), hive_seconds=seconds)
 
     @app.route('/hex/select_cell', methods=['POST'])
     def hex_select_cell():
