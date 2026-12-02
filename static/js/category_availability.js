@@ -36,8 +36,16 @@
     var params = new URLSearchParams();
     var types = selectedValues('question_types');
     if (types.length) params.set('question_types', types.join(','));
+    // A game that sets its own board size (Photo Wall: photos per category).
+    var size = document.querySelector('[name="tiles"]');
+    if (size && size.value) params.set('per_category', size.value);
+    // A game played in one language (Photo Wall): only cards in that language count.
+    var language = document.querySelector('[name="language"]:checked') || document.querySelector('select[name="language"]');
+    if (language && language.value) params.set('language', language.value);
 
-    fetch('/api/fastest/category_availability?' + params.toString())
+    var form = document.querySelector('form[data-max-categories]');
+    var address = (form && form.getAttribute('data-availability-url')) || '/api/fastest/category_availability';
+    fetch(address + '?' + params.toString())
       .then(function (response) { return response.json(); })
       .then(function (data) {
         var required = data.required_per_category || 10;
@@ -58,7 +66,7 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    document.querySelectorAll('input[name="question_types"]').forEach(function (input) {
+    document.querySelectorAll('input[name="question_types"], [name="tiles"], [name="language"]').forEach(function (input) {
       input.addEventListener('change', updateCategoryAvailability);
     });
     document.querySelectorAll('input[name="categories"]').forEach(function (input) {

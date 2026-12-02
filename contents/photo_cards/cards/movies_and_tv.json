@@ -1,0 +1,3532 @@
+[
+ {
+  "id": "P0000670",
+  "points": 100,
+  "subject": "Aston Martin DB5 (James Bond car)",
+  "type": "multiple_choice",
+  "question": "Which fictional spy made this silver Aston Martin DB5 famous?",
+  "options": [
+   "Jason Bourne",
+   "James Bond",
+   "Ethan Hunt",
+   "Austin Powers"
+  ],
+  "correct_answer": "James Bond",
+  "acceptable_answers": [],
+  "explanation": "The silver Aston Martin DB5 with hidden gadgets, number plate BMT 216A, is James Bond's most famous car, shown here with a figure of Sean Connery.",
+  "hint": "He is agent 007 of the British secret service.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The DB5 first appeared in the Bond film Dr. No (1962).",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The DB5 first appeared in Goldfinger (1964), the third Bond film, fitted with an ejector seat and machine guns.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 774,
+   "author": "Ank kumar",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB5,_James_Bond_01.jpg",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "file": "P0000670_3f0ae20b.jpg"
+  },
+  "source": {
+   "title": "Aston Martin DB5",
+   "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB5"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "أي جاسوس خيالي جعل سيارة أستون مارتن DB5 الفضية هذه مشهورة؟",
+   "options": [
+    "جيسون بورن",
+    "جيمس بوند",
+    "إيثان هانت",
+    "أوستن باورز"
+   ],
+   "correct_answer": "جيمس بوند",
+   "acceptable_answers": [],
+   "explanation": "سيارة أستون مارتن DB5 الفضية المليئة بالأدوات الخفية، ولوحتها BMT 216A، هي أشهر سيارات جيمس بوند، وتظهر هنا مع مجسّم لشون كونري.",
+   "hint": "إنه العميل 007 في المخابرات البريطانية.",
+   "bonus": {
+    "question": "ظهرت سيارة DB5 أول مرة في فيلم بوند «دكتور نو» (1962).",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "ظهرت DB5 أول مرة في فيلم «غولدفنغر» (1964)، ثالث أفلام بوند، مزوّدة بمقعد قاذف ورشاشات."
+   }
+  }
+ },
+ {
+  "id": "P0000671",
+  "points": 100,
+  "subject": "Frankenstein's monster (Universal films)",
+  "type": "text",
+  "question": "Which famous movie monster is this?",
+  "options": [],
+  "correct_answer": "Frankenstein's monster",
+  "acceptable_answers": [
+   "Frankenstein",
+   "The Monster",
+   "Frankenstein monster"
+  ],
+  "explanation": "This flat-headed, scarred creature is the Monster from Universal's films, seen here in the trailer for Bride of Frankenstein (1935), the sequel to Frankenstein (1931).",
+  "hint": "In Mary Shelley's novel a scientist builds him from parts of dead bodies.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which actor played the Monster in the 1931 film Frankenstein?",
+   "options": [
+    "Bela Lugosi",
+    "Lon Chaney",
+    "Boris Karloff",
+    "Vincent Price"
+   ],
+   "correct_answer": "Boris Karloff",
+   "acceptable_answers": [],
+   "explanation": "The role made the British actor Boris Karloff a horror star; Bela Lugosi was Universal's Dracula in the same year.",
+   "points": 100
+  },
+  "photo": {
+   "width": 709,
+   "height": 539,
+   "author": "Trailer screenshot, from DVD Bride of Frankenstein , Universal 2004",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Boris_Karloff_as_The_Monster_in_Bride_of_Frankenstein_film_trailer.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "file": "P0000671_92325e07.jpg"
+  },
+  "source": {
+   "title": "Frankenstein (1931 film)",
+   "url": "https://en.wikipedia.org/wiki/Frankenstein_(1931_film)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "ما هذا الوحش السينمائي الشهير؟",
+   "options": [],
+   "correct_answer": "وحش فرانكنشتاين",
+   "acceptable_answers": [
+    "فرانكنشتاين",
+    "وحش فرانكنشتاين",
+    "فرانكشتاين"
+   ],
+   "explanation": "هذا المخلوق ذو الرأس المسطّح والندوب هو الوحش في أفلام شركة يونيفرسال، ويظهر هنا في الإعلان الترويجي لفيلم «عروس فرانكنشتاين» (1935)، تكملة فيلم «فرانكنشتاين» (1931).",
+   "hint": "في رواية ماري شيلي صنعه عالِم من أجزاء جثث الموتى.",
+   "bonus": {
+    "question": "أي ممثل أدّى دور الوحش في فيلم «فرانكنشتاين» عام 1931؟",
+    "options": [
+     "بيلا لوغوسي",
+     "لون تشايني",
+     "بوريس كارلوف",
+     "فينسنت برايس"
+    ],
+    "correct_answer": "بوريس كارلوف",
+    "acceptable_answers": [],
+    "explanation": "جعل هذا الدور الممثل البريطاني بوريس كارلوف نجمًا لأفلام الرعب، بينما أدّى بيلا لوغوسي دور دراكولا لشركة يونيفرسال في العام نفسه."
+   }
+  }
+ },
+ {
+  "id": "P0000672",
+  "points": 100,
+  "subject": "Hobbiton Movie Set",
+  "type": "multiple_choice",
+  "question": "This hillside house with a round door was built as a set for which film series?",
+  "options": [
+   "Harry Potter",
+   "The Chronicles of Narnia",
+   "The Lord of the Rings",
+   "Game of Thrones"
+  ],
+  "correct_answer": "The Lord of the Rings",
+  "acceptable_answers": [],
+  "explanation": "This is Hobbiton, the home of the hobbits, built on a farm for Peter Jackson's The Lord of the Rings and rebuilt for The Hobbit films.",
+  "hint": "Its heroes are small people who live in holes under the hills.",
+  "bonus": {
+   "type": "text",
+   "question": "In which country is the Hobbiton film set?",
+   "options": [],
+   "correct_answer": "New Zealand",
+   "acceptable_answers": [
+    "NZ"
+   ],
+   "explanation": "Hobbiton is on a sheep farm near Matamata on New Zealand's North Island, where all of Peter Jackson's Middle-earth films were shot.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Andres Iga",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hobbiton_Movie_Set,_Matamata.jpg",
+   "focus": [
+    0.52,
+    0.58
+   ],
+   "file": "P0000672_c87e4bde.jpg"
+  },
+  "source": {
+   "title": "Hobbiton Movie Set",
+   "url": "https://en.wikipedia.org/wiki/Hobbiton_Movie_Set"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "بُني هذا البيت ذو الباب المستدير في التل كموقع تصوير لأي سلسلة أفلام؟",
+   "options": [
+    "هاري بوتر",
+    "سجلات نارنيا",
+    "سيد الخواتم",
+    "صراع العروش"
+   ],
+   "correct_answer": "سيد الخواتم",
+   "acceptable_answers": [],
+   "explanation": "هذه قرية هوبيتون موطن الهوبيت، بُنيت في مزرعة لأفلام «سيد الخواتم» لبيتر جاكسون وأعيد بناؤها لأفلام «الهوبيت».",
+   "hint": "أبطالها أناس صغار الحجم يعيشون في حفر تحت التلال.",
+   "bonus": {
+    "question": "في أي دولة يقع موقع تصوير هوبيتون؟",
+    "options": [],
+    "correct_answer": "نيوزيلندا",
+    "acceptable_answers": [
+     "نيوزيلاندا",
+     "نيوزلندا"
+    ],
+    "explanation": "تقع هوبيتون في مزرعة أغنام قرب ماتاماتا في الجزيرة الشمالية لنيوزيلندا، حيث صُوّرت كل أفلام بيتر جاكسون عن الأرض الوسطى."
+   }
+  }
+ },
+ {
+  "id": "P0000673",
+  "points": 100,
+  "subject": "Iron Throne parody (Game of Thrones)",
+  "type": "true_false",
+  "question": "This chair built from old computer keyboards is a parody of the Iron Throne from the TV series Game of Thrones.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Students built this computer-part copy of the spiky Iron Throne, the seat of the kings in HBO's Game of Thrones (2011-2019).",
+  "hint": "In the original, the spikes are blades, not keyboards.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In the story, what was the real Iron Throne made from?",
+   "options": [
+    "Melted crowns",
+    "Swords of defeated enemies",
+    "Ships' anchors",
+    "Shields of fallen knights"
+   ],
+   "correct_answer": "Swords of defeated enemies",
+   "acceptable_answers": [],
+   "explanation": "Aegon the Conqueror had the throne forged from the swords of his defeated enemies, melted by his dragon's fire.",
+   "points": 100
+  },
+  "photo": {
+   "width": 669,
+   "height": 1024,
+   "author": "P4K1T0",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Trono_de_Hierro,_CIFP_Carlos_III_(20200909_085438).jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "file": "P0000673_02e34e0b.jpg"
+  },
+  "source": {
+   "title": "Iron Throne",
+   "url": "https://en.wikipedia.org/wiki/Iron_Throne_(A_Song_of_Ice_and_Fire)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "هذا الكرسي المصنوع من لوحات مفاتيح حاسوب قديمة تقليد ساخر للعرش الحديدي في مسلسل «صراع العروش».",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صنع طلاب هذه النسخة من قطع الحاسوب للعرش الحديدي المدبّب، مقعد الملوك في مسلسل «صراع العروش» من إنتاج HBO (2011-2019).",
+   "hint": "في الأصل تكون الأشواك نصالًا لا لوحات مفاتيح.",
+   "bonus": {
+    "question": "في القصة، مِمّ صُنع العرش الحديدي الحقيقي؟",
+    "options": [
+     "تيجان مذابة",
+     "سيوف الأعداء المهزومين",
+     "مراسي السفن",
+     "دروع الفرسان القتلى"
+    ],
+    "correct_answer": "سيوف الأعداء المهزومين",
+    "acceptable_answers": [],
+    "explanation": "صنع إيغون الفاتح العرش من سيوف أعدائه المهزومين بعد أن صهرتها نار تنّينه."
+   }
+  }
+ },
+ {
+  "id": "P0000674",
+  "points": 100,
+  "subject": "Jaws shark (Universal Studios)",
+  "type": "multiple_choice",
+  "question": "This mechanical shark at Universal Studios recreates the star of which famous film?",
+  "options": [
+   "Deep Blue Sea",
+   "The Meg",
+   "Jaws",
+   "Sharknado"
+  ],
+  "correct_answer": "Jaws",
+  "acceptable_answers": [],
+  "explanation": "This is a replica of the great white shark from Jaws (1975); the film crew nicknamed the mechanical shark 'Bruce'.",
+  "hint": "Its two-note music warns that the shark is coming.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who directed Jaws (1975)?",
+   "options": [
+    "George Lucas",
+    "James Cameron",
+    "Steven Spielberg",
+    "Ridley Scott"
+   ],
+   "correct_answer": "Steven Spielberg",
+   "acceptable_answers": [],
+   "explanation": "Jaws was directed by a young Steven Spielberg and became the first summer 'blockbuster'.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 763,
+   "author": "TaurusEmerald",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bruce_Mechanical_Shark_Universal_Studios_Hollywood.jpg",
+   "focus": [
+    0.68,
+    0.42
+   ],
+   "file": "P0000674_c6bc6c36.jpg"
+  },
+  "source": {
+   "title": "Jaws (film)",
+   "url": "https://en.wikipedia.org/wiki/Jaws_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "يعيد هذا القرش الآلي في استوديوهات يونيفرسال تجسيد بطل أي فيلم شهير؟",
+   "options": [
+    "البحر الأزرق العميق",
+    "الميغ",
+    "الفك المفترس",
+    "شاركنادو"
+   ],
+   "correct_answer": "الفك المفترس",
+   "acceptable_answers": [],
+   "explanation": "هذا نموذج للقرش الأبيض الكبير من فيلم «الفك المفترس» (1975)، وقد لقّب فريق التصوير القرش الآلي باسم «بروس».",
+   "hint": "موسيقاه المكوّنة من نغمتين تنذر بقدوم القرش.",
+   "bonus": {
+    "question": "من أخرج فيلم «الفك المفترس» (1975)؟",
+    "options": [
+     "جورج لوكاس",
+     "جيمس كاميرون",
+     "ستيفن سبيلبرغ",
+     "ريدلي سكوت"
+    ],
+    "correct_answer": "ستيفن سبيلبرغ",
+    "acceptable_answers": [],
+    "explanation": "أخرج «الفك المفترس» ستيفن سبيلبرغ في بداية مسيرته، وأصبح أول فيلم «بلوكبستر» صيفي ضخم."
+   }
+  }
+ },
+ {
+  "id": "P0000675",
+  "points": 100,
+  "subject": "King Kong (1933 film)",
+  "type": "text",
+  "question": "Which giant movie ape is this?",
+  "options": [],
+  "correct_answer": "King Kong",
+  "acceptable_answers": [
+   "Kong"
+  ],
+  "explanation": "This 1933 promotional image shows King Kong towering over New York with the actress Fay Wray in his hand.",
+  "hint": "He is captured on Skull Island and brought to New York.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "At the end of the 1933 film, which New York skyscraper does Kong climb?",
+   "options": [
+    "Chrysler Building",
+    "Empire State Building",
+    "Woolworth Building",
+    "Flatiron Building"
+   ],
+   "correct_answer": "Empire State Building",
+   "acceptable_answers": [],
+   "explanation": "In the famous finale Kong climbs the Empire State Building, then the world's tallest building, and fights off aeroplanes.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 613,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:King_Kong_1933_Promotional_Image.png",
+   "focus": [
+    0.52,
+    0.22
+   ],
+   "file": "P0000675_35c5c789.jpg"
+  },
+  "source": {
+   "title": "King Kong (1933 film)",
+   "url": "https://en.wikipedia.org/wiki/King_Kong_(1933_film)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "ما هذا القرد السينمائي العملاق؟",
+   "options": [],
+   "correct_answer": "كينغ كونغ",
+   "acceptable_answers": [
+    "كونغ",
+    "كينج كونج",
+    "كنج كونج"
+   ],
+   "explanation": "تُظهر هذه الصورة الترويجية لعام 1933 كينغ كونغ وهو يعلو فوق نيويورك حاملًا الممثلة فاي راي في يده.",
+   "hint": "يُأسر في جزيرة الجمجمة ويُنقل إلى نيويورك.",
+   "bonus": {
+    "question": "في نهاية فيلم عام 1933، أي ناطحة سحاب في نيويورك يتسلقها كونغ؟",
+    "options": [
+     "مبنى كرايسلر",
+     "مبنى إمباير ستيت",
+     "مبنى وولوورث",
+     "مبنى فلاتآيرون"
+    ],
+    "correct_answer": "مبنى إمباير ستيت",
+    "acceptable_answers": [],
+    "explanation": "في المشهد الختامي الشهير يتسلق كونغ مبنى إمباير ستيت، أطول مبنى في العالم آنذاك، ويقاتل الطائرات."
+   }
+  }
+ },
+ {
+  "id": "P0000676",
+  "points": 100,
+  "subject": "Oscar statuette (Academy Award)",
+  "type": "multiple_choice",
+  "question": "Which famous film award is this golden statuette?",
+  "options": [
+   "Golden Globe",
+   "Academy Award (Oscar)",
+   "BAFTA",
+   "Palme d'Or"
+  ],
+  "correct_answer": "Academy Award (Oscar)",
+  "acceptable_answers": [],
+  "explanation": "The gold-plated knight standing on a film reel is the Oscar statuette, given each year by the Academy of Motion Picture Arts and Sciences.",
+  "hint": "It is Hollywood's most famous prize, given by the film Academy.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The first Academy Awards ceremony was held in 1959.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The first Academy Awards were presented in 1929; Janet Gaynor, pictured here, won the first Best Actress award.",
+   "points": 100
+  },
+  "photo": {
+   "width": 818,
+   "height": 1024,
+   "author": "Academy of Motion Picture Arts and Sciences",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Janet_Gaynor_Best_Actress_1929.jpg",
+   "focus": [
+    0.17,
+    0.62
+   ],
+   "file": "P0000676_0095cf5f.jpg"
+  },
+  "source": {
+   "title": "Academy Awards",
+   "url": "https://en.wikipedia.org/wiki/Academy_Awards"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "ما الجائزة السينمائية الشهيرة التي يمثلها هذا التمثال الذهبي؟",
+   "options": [
+    "غولدن غلوب",
+    "جائزة الأوسكار",
+    "بافتا",
+    "السعفة الذهبية"
+   ],
+   "correct_answer": "جائزة الأوسكار",
+   "acceptable_answers": [],
+   "explanation": "الفارس المطلي بالذهب الواقف على بكرة فيلم هو تمثال الأوسكار الذي تمنحه أكاديمية فنون وعلوم الصور المتحركة كل عام.",
+   "hint": "إنها أشهر جوائز هوليوود، وتمنحها أكاديمية السينما.",
+   "bonus": {
+    "question": "أقيم أول حفل لتوزيع جوائز الأوسكار عام 1959.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "قُدّمت أول جوائز أوسكار عام 1929، وفازت جانيت غاينور الظاهرة في الصورة بأول جائزة لأفضل ممثلة."
+   }
+  }
+ },
+ {
+  "id": "P0000677",
+  "points": 100,
+  "subject": "Paddington Bear statue",
+  "type": "text",
+  "question": "Which storybook bear, star of films from 2014 onwards, is this statue of?",
+  "options": [],
+  "correct_answer": "Paddington Bear",
+  "acceptable_answers": [
+   "Paddington"
+  ],
+  "explanation": "This is the bronze Paddington Bear at the London railway station where, in Michael Bond's stories, the Brown family find him sitting on his suitcase.",
+  "hint": "He wears a floppy hat and loves marmalade sandwiches.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In the stories, from which country does Paddington come?",
+   "options": [
+    "Brazil",
+    "Peru",
+    "Mexico",
+    "Chile"
+   ],
+   "correct_answer": "Peru",
+   "acceptable_answers": [],
+   "explanation": "Paddington is a bear from 'darkest Peru' who travels to London as a stowaway.",
+   "points": 100
+  },
+  "photo": {
+   "width": 765,
+   "height": 1024,
+   "author": "justgrimes from Washington DC, USA",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Paddington_Bear_Statue_@_Paddington_Station.jpg",
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "file": "P0000677_1bc37df8.jpg"
+  },
+  "source": {
+   "title": "Paddington Bear",
+   "url": "https://en.wikipedia.org/wiki/Paddington_Bear"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "لأي دبّ من القصص، بطل أفلام بدأت عام 2014، هذا التمثال؟",
+   "options": [],
+   "correct_answer": "الدب بادينغتون",
+   "acceptable_answers": [
+    "بادينغتون",
+    "بادنغتون",
+    "بادينجتون"
+   ],
+   "explanation": "هذا تمثال الدب بادينغتون البرونزي في محطة قطارات لندن التي وجدته فيها عائلة براون جالسًا على حقيبته في قصص مايكل بوند.",
+   "hint": "يرتدي قبعة مرنة ويحب شطائر المربى.",
+   "bonus": {
+    "question": "في القصص، من أي دولة جاء بادينغتون؟",
+    "options": [
+     "البرازيل",
+     "بيرو",
+     "المكسيك",
+     "تشيلي"
+    ],
+    "correct_answer": "بيرو",
+    "acceptable_answers": [],
+    "explanation": "بادينغتون دبّ من «أعماق بيرو» سافر إلى لندن متسللًا على متن سفينة."
+   }
+  }
+ },
+ {
+  "id": "P0000678",
+  "points": 100,
+  "subject": "Popeye the Sailor Meets Sindbad the Sailor (1936)",
+  "type": "text",
+  "question": "Which famous cartoon sailor is squaring up to this giant?",
+  "options": [],
+  "correct_answer": "Popeye",
+  "acceptable_answers": [
+   "Popeye the Sailor"
+  ],
+  "explanation": "The small sailor with the pipe and huge forearms is Popeye, here in a 1936 colour cartoon by the Fleischer studio that is now in the public domain.",
+  "hint": "A can of spinach makes him super strong.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In this 1936 cartoon, Popeye's rival plays which legendary sailor of the Arabian Nights?",
+   "options": [
+    "Aladdin",
+    "Sindbad",
+    "Ali Baba",
+    "Hatim al-Tai"
+   ],
+   "correct_answer": "Sindbad",
+   "acceptable_answers": [],
+   "explanation": "In 'Popeye the Sailor Meets Sindbad the Sailor', Bluto plays Sindbad, who claims to be the greatest sailor until Popeye beats him.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "OswaldLR",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:PopeyeMeetsSindbad.png",
+   "focus": [
+    0.37,
+    0.42
+   ],
+   "file": "P0000678_3c64bdf4.jpg"
+  },
+  "source": {
+   "title": "Popeye the Sailor Meets Sindbad the Sailor",
+   "url": "https://en.wikipedia.org/wiki/Popeye_the_Sailor_Meets_Sindbad_the_Sailor"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "أي بحّار كرتوني شهير يستعد لمواجهة هذا العملاق؟",
+   "options": [],
+   "correct_answer": "باباي",
+   "acceptable_answers": [
+    "بوباي",
+    "باباي البحار"
+   ],
+   "explanation": "البحّار الصغير ذو الغليون والساعدين الضخمين هو باباي، ويظهر هنا في فيلم كرتوني ملوّن من استوديو فلايشر عام 1936 أصبح اليوم ملكًا عامًا.",
+   "hint": "علبة سبانخ تجعله قويًا جدًا.",
+   "bonus": {
+    "question": "في هذا الفيلم الكرتوني عام 1936، يؤدي غريم باباي دور أي بحّار أسطوري من «ألف ليلة وليلة»؟",
+    "options": [
+     "علاء الدين",
+     "السندباد",
+     "علي بابا",
+     "حاتم الطائي"
+    ],
+    "correct_answer": "السندباد",
+    "acceptable_answers": [],
+    "explanation": "في فيلم «باباي البحّار يلتقي السندباد البحري» يؤدي بلوتو دور السندباد الذي يدّعي أنه أعظم بحّار حتى يهزمه باباي."
+   }
+  }
+ },
+ {
+  "id": "P0000679",
+  "points": 100,
+  "subject": "Rocky statue (Philadelphia)",
+  "type": "text",
+  "question": "Which boxing film hero is this statue of?",
+  "options": [],
+  "correct_answer": "Rocky Balboa",
+  "acceptable_answers": [
+   "Rocky"
+  ],
+  "explanation": "This bronze statue of Rocky Balboa with raised fists was made for Rocky III (1982) and stands by the Philadelphia Museum of Art, whose steps he runs up in the films.",
+  "hint": "In the first film he trains by running up a museum's steps in Philadelphia.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which actor wrote and starred in the Rocky films?",
+   "options": [
+    "Arnold Schwarzenegger",
+    "Bruce Willis",
+    "Jean-Claude Van Damme",
+    "Sylvester Stallone"
+   ],
+   "correct_answer": "Sylvester Stallone",
+   "acceptable_answers": [],
+   "explanation": "Sylvester Stallone wrote Rocky (1976) and played the boxer Rocky Balboa; the film won the Oscar for Best Picture.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Luigi Novi",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:9.26.06RockyStatueByLuigiNovi2.jpg",
+   "focus": [
+    0.79,
+    0.32
+   ],
+   "file": "P0000679_d068f7d8.jpg"
+  },
+  "source": {
+   "title": "Rocky statue",
+   "url": "https://en.wikipedia.org/wiki/Rocky_statue"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "لأي بطل من أبطال أفلام الملاكمة هذا التمثال؟",
+   "options": [],
+   "correct_answer": "روكي بالبوا",
+   "acceptable_answers": [
+    "روكي"
+   ],
+   "explanation": "صُنع هذا التمثال البرونزي لروكي بالبوا رافعًا قبضتيه لفيلم «روكي 3» (1982)، ويقف قرب متحف فيلادلفيا للفنون الذي يصعد درجاته في الأفلام.",
+   "hint": "في الفيلم الأول يتدرّب بالركض صعودًا على درجات متحف في فيلادلفيا.",
+   "bonus": {
+    "question": "أي ممثل كتب أفلام «روكي» وقام ببطولتها؟",
+    "options": [
+     "أرنولد شوارزنيغر",
+     "بروس ويليس",
+     "جان كلود فان دام",
+     "سيلفستر ستالون"
+    ],
+    "correct_answer": "سيلفستر ستالون",
+    "acceptable_answers": [],
+    "explanation": "كتب سيلفستر ستالون فيلم «روكي» (1976) وأدّى دور الملاكم روكي بالبوا، وفاز الفيلم بأوسكار أفضل فيلم."
+   }
+  }
+ },
+ {
+  "id": "P0000680",
+  "points": 100,
+  "subject": "Shrek's swamp house (Universal Studios)",
+  "type": "text",
+  "question": "Which green ogre's swamp house is recreated at this theme park?",
+  "options": [],
+  "correct_answer": "Shrek",
+  "acceptable_answers": [
+   "Shrek the Ogre"
+  ],
+  "explanation": "This tree-stump house with an outhouse is the swamp home of Shrek, recreated at Universal Studios Singapore.",
+  "hint": "His best friend is a talking donkey.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Shrek (2001) won the first-ever Academy Award for Best Animated Feature.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Best Animated Feature Oscar was first given at the 2002 ceremony, and DreamWorks' Shrek won it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 686,
+   "author": "Ivan Bandura",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shrek%27s_hut_(6806598848).jpg",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "file": "P0000680_19d980dd.jpg"
+  },
+  "source": {
+   "title": "Shrek",
+   "url": "https://en.wikipedia.org/wiki/Shrek"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "لأي غول أخضر هذا البيت في المستنقع الذي أُعيد بناؤه في مدينة الملاهي؟",
+   "options": [],
+   "correct_answer": "شريك",
+   "acceptable_answers": [
+    "شرك"
+   ],
+   "explanation": "هذا البيت المبني في جذع شجرة مع كوخ صغير بجانبه هو منزل شريك في المستنقع، وقد أُعيد بناؤه في استوديوهات يونيفرسال سنغافورة.",
+   "hint": "أعز أصدقائه حمار يتكلم.",
+   "bonus": {
+    "question": "فاز فيلم «شريك» (2001) بأول جائزة أوسكار على الإطلاق لأفضل فيلم رسوم متحركة طويل.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "مُنحت جائزة أوسكار أفضل فيلم رسوم متحركة طويل لأول مرة في حفل عام 2002، وفاز بها فيلم «شريك» من إنتاج دريم ووركس."
+   }
+  }
+ },
+ {
+  "id": "P0000681",
+  "points": 100,
+  "subject": "Sleeping Beauty Castle (Disneyland)",
+  "type": "true_false",
+  "question": "This castle at the original Disneyland in California is named after Cinderella.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is Sleeping Beauty Castle at Disneyland in Anaheim; the Cinderella Castle stands at the Magic Kingdom in Florida.",
+  "hint": "The princess it is named after pricks her finger on a spinning wheel and falls asleep.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year did Disneyland in California open?",
+   "options": [
+    "1971",
+    "1955",
+    "1983",
+    "1965"
+   ],
+   "correct_answer": "1955",
+   "acceptable_answers": [],
+   "explanation": "Walt Disney opened Disneyland in Anaheim on 17 July 1955; Florida's Magic Kingdom followed in 1971.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 881,
+   "author": "Tuxyso",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sleeping_Beauty_Castle_Disneyland_Anaheim_2013.jpg",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "file": "P0000681_9dd7b6e4.jpg"
+  },
+  "source": {
+   "title": "Sleeping Beauty Castle",
+   "url": "https://en.wikipedia.org/wiki/Sleeping_Beauty_Castle"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "هذه القلعة في ديزني لاند الأصلية بكاليفورنيا تحمل اسم سندريلا.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه قلعة الجميلة النائمة في ديزني لاند بمدينة أنهايم، أما قلعة سندريلا فتقع في «ماجيك كينغدم» بولاية فلوريدا.",
+   "hint": "الأميرة التي سُمّيت باسمها تجرح إصبعها بمغزل وتغرق في النوم.",
+   "bonus": {
+    "question": "في أي عام افتُتحت ديزني لاند في كاليفورنيا؟",
+    "options": [
+     "1971",
+     "1955",
+     "1983",
+     "1965"
+    ],
+    "correct_answer": "1955",
+    "acceptable_answers": [],
+    "explanation": "افتتح والت ديزني «ديزني لاند» في أنهايم في 17 يوليو 1955، ثم تلتها «ماجيك كينغدم» في فلوريدا عام 1971."
+   }
+  }
+ },
+ {
+  "id": "P0000682",
+  "points": 100,
+  "subject": "Steamboat Willie (1928 cartoon)",
+  "type": "text",
+  "question": "Which famous cartoon character is steering this boat?",
+  "options": [],
+  "correct_answer": "Mickey Mouse",
+  "acceptable_answers": [
+   "Mickey"
+  ],
+  "explanation": "This is Mickey Mouse at the ship's wheel in Disney's cartoon Steamboat Willie, one of the first cartoons with synchronised sound.",
+  "hint": "He became the mascot of the Walt Disney Company.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year was the cartoon Steamboat Willie released?",
+   "options": [
+    "1928",
+    "1937",
+    "1919",
+    "1945"
+   ],
+   "correct_answer": "1928",
+   "acceptable_answers": [],
+   "explanation": "Steamboat Willie premiered in New York in November 1928.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1000,
+   "height": 871,
+   "author": "Walt Disney / Ub Iwerks",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mickey_Mouse_-_Steamboat_Willie_(1928).jpg",
+   "focus": [
+    0.57,
+    0.38
+   ],
+   "file": "P0000682_21e25a02.jpg"
+  },
+  "source": {
+   "title": "Steamboat Willie",
+   "url": "https://en.wikipedia.org/wiki/Steamboat_Willie"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "ما الشخصية الكرتونية الشهيرة التي تقود هذا القارب؟",
+   "options": [],
+   "correct_answer": "ميكي ماوس",
+   "acceptable_answers": [
+    "ميكي",
+    "ميكي ماوس"
+   ],
+   "explanation": "هذا ميكي ماوس عند دفة السفينة في فيلم ديزني الكرتوني «ستيمبوت ويلي»، وهو من أوائل أفلام الكرتون ذات الصوت المتزامن.",
+   "hint": "أصبح الشخصية الرمزية لشركة والت ديزني.",
+   "bonus": {
+    "question": "في أي عام عُرض فيلم الكرتون «ستيمبوت ويلي»؟",
+    "options": [
+     "1928",
+     "1937",
+     "1919",
+     "1945"
+    ],
+    "correct_answer": "1928",
+    "acceptable_answers": [],
+    "explanation": "عُرض «ستيمبوت ويلي» لأول مرة في نيويورك في نوفمبر 1928."
+   }
+  }
+ },
+ {
+  "id": "P0000683",
+  "points": 100,
+  "subject": "Superman statue (Metropolis, Illinois)",
+  "type": "text",
+  "question": "Which superhero is this giant statue, seen from behind?",
+  "options": [],
+  "correct_answer": "Superman",
+  "acceptable_answers": [
+   "Clark Kent"
+  ],
+  "explanation": "The red cape with the yellow 'S' shield belongs to Superman; this 4.6-metre statue stands in a small town in Illinois that shares its name with his home city.",
+  "hint": "He comes from the planet Krypton.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which fictional city does Superman live?",
+   "options": [
+    "Gotham City",
+    "Star City",
+    "Central City",
+    "Metropolis"
+   ],
+   "correct_answer": "Metropolis",
+   "acceptable_answers": [],
+   "explanation": "Superman works as reporter Clark Kent at the Daily Planet in Metropolis; Gotham City is Batman's home.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "G1B71",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Back_of_the_World%27s_Largest_Superman_Statue.jpg",
+   "focus": [
+    0.52,
+    0.45
+   ],
+   "file": "P0000683_e6707614.jpg"
+  },
+  "source": {
+   "title": "Metropolis, Illinois",
+   "url": "https://en.wikipedia.org/wiki/Metropolis,_Illinois"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "أي بطل خارق يمثّله هذا التمثال العملاق الظاهر من الخلف؟",
+   "options": [],
+   "correct_answer": "سوبرمان",
+   "acceptable_answers": [
+    "كلارك كينت",
+    "سوبر مان"
+   ],
+   "explanation": "العباءة الحمراء بشعار حرف «S» الأصفر لسوبرمان، ويقف هذا التمثال البالغ ارتفاعه 4.6 أمتار في بلدة صغيرة في ولاية إلينوي تحمل اسم مدينته.",
+   "hint": "جاء من كوكب كريبتون.",
+   "bonus": {
+    "question": "في أي مدينة خيالية يعيش سوبرمان؟",
+    "options": [
+     "غوثام",
+     "ستار سيتي",
+     "سنترال سيتي",
+     "متروبوليس"
+    ],
+    "correct_answer": "متروبوليس",
+    "acceptable_answers": [],
+    "explanation": "يعمل سوبرمان صحفيًا باسم كلارك كينت في صحيفة «ديلي بلانيت» في متروبوليس، أما غوثام فهي مدينة باتمان."
+   }
+  }
+ },
+ {
+  "id": "P0000684",
+  "points": 100,
+  "subject": "Darth Vader (Star Wars costume)",
+  "type": "text",
+  "question": "What is the name of this masked villain in black with a red lightsaber?",
+  "options": [],
+  "correct_answer": "Darth Vader",
+  "acceptable_answers": [
+   "Vader"
+  ],
+  "explanation": "Fans at a convention dressed as Darth Vader, the Sith Lord in the black helmet and cape, who first appeared on screen in 1977.",
+  "hint": "His heavy breathing is famous, and his helmet hides a burned face.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the name of the small green Jedi Master standing beside him?",
+   "options": [],
+   "correct_answer": "Yoda",
+   "acceptable_answers": [],
+   "explanation": "Yoda is the wise, 900-year-old Jedi Master who trains the young hero in The Empire Strikes Back (1980).",
+   "points": 100
+  },
+  "photo": {
+   "width": 800,
+   "height": 600,
+   "author": "Star Wars",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SWCE_-_Frenemies_(823671044).jpg",
+   "focus": [
+    0.65,
+    0.32
+   ],
+   "file": "P0000684_b6729fbe.jpg"
+  },
+  "source": {
+   "title": "Darth Vader",
+   "url": "https://en.wikipedia.org/wiki/Darth_Vader"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "ما اسم هذا الشرير المقنّع بالأسود الذي يحمل سيفًا ضوئيًا أحمر؟",
+   "options": [],
+   "correct_answer": "دارث فيدر",
+   "acceptable_answers": [
+    "فيدر",
+    "دارث فادر"
+   ],
+   "explanation": "معجبون في مؤتمر للهواة يرتدون زي دارث فيدر، سيد السيث ذي الخوذة والعباءة السوداوين، الذي ظهر أول مرة على الشاشة عام 1977.",
+   "hint": "صوت تنفسه الثقيل مشهور، وخوذته تخفي وجهًا محروقًا.",
+   "bonus": {
+    "question": "ما اسم معلم الجيداي الأخضر الصغير الواقف بجانبه؟",
+    "options": [],
+    "correct_answer": "يودا",
+    "acceptable_answers": [],
+    "explanation": "يودا هو معلم الجيداي الحكيم البالغ من العمر 900 عام، الذي يدرّب البطل الشاب في فيلم «الإمبراطورية تردّ الضربة» (1980)."
+   }
+  }
+ },
+ {
+  "id": "P0000685",
+  "points": 200,
+  "subject": "Aït Benhaddou (filming location)",
+  "type": "multiple_choice",
+  "question": "This mud-brick fortified village in Morocco was a filming location for which film from the year 2000?",
+  "options": [
+   "Cast Away",
+   "X-Men",
+   "Mission: Impossible 2",
+   "Gladiator"
+  ],
+  "correct_answer": "Gladiator",
+  "acceptable_answers": [],
+  "explanation": "Ridley Scott filmed the North African scenes of Gladiator (2000), where Maximus becomes a gladiator, at Aït Benhaddou near Ouarzazate.",
+  "hint": "Russell Crowe plays a Roman general forced to fight in arenas.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Aït Benhaddou is a UNESCO World Heritage Site.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The ksar of Aït Benhaddou has been on the UNESCO World Heritage list since 1987.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Honza Soukup from Czech Republic",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kasbah_Ait_Ben_Haddou_(37718032425).jpg",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "file": "P0000685_8a777bd4.jpg"
+  },
+  "source": {
+   "title": "Aït Benhaddou",
+   "url": "https://en.wikipedia.org/wiki/A%C3%AFt_Benhaddou"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "كانت هذه القرية المحصّنة المبنية من الطين في المغرب موقع تصوير لأي فيلم صدر عام 2000؟",
+   "options": [
+    "المنبوذ",
+    "رجال إكس",
+    "المهمة المستحيلة 2",
+    "المصارع"
+   ],
+   "correct_answer": "المصارع",
+   "acceptable_answers": [],
+   "explanation": "صوّر ريدلي سكوت مشاهد شمال أفريقيا في فيلم «المصارع» (2000)، حيث يصبح ماكسيموس مصارعًا، في آيت بن حدو قرب ورزازات.",
+   "hint": "يؤدي راسل كرو دور قائد روماني يُجبَر على القتال في الحلبات.",
+   "bonus": {
+    "question": "آيت بن حدو موقع مدرج في قائمة اليونسكو للتراث العالمي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "قصر آيت بن حدو مدرج في قائمة اليونسكو للتراث العالمي منذ عام 1987."
+   }
+  }
+ },
+ {
+  "id": "P0000686",
+  "points": 200,
+  "subject": "Betty Boop (Poor Cinderella, 1934)",
+  "type": "multiple_choice",
+  "question": "Which classic cartoon star, with huge eyes and kiss curls, is playing Cinderella in this 1934 colour cartoon?",
+  "options": [
+   "Olive Oyl",
+   "Minnie Mouse",
+   "Daisy Duck",
+   "Betty Boop"
+  ],
+  "correct_answer": "Betty Boop",
+  "acceptable_answers": [],
+  "explanation": "This is Betty Boop in 'Poor Cinderella' (1934), her only theatrical cartoon in colour, made by the Fleischer studio, which is now in the public domain.",
+  "hint": "Her catchphrase is 'Boop-Oop-a-Doop!'.",
+  "bonus": {
+   "type": "true_false",
+   "question": "When Betty Boop first appeared in 1930, she was drawn as a human woman.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "In her first cartoon, Dizzy Dishes (1930), Betty was a dog-like character with floppy ears; she became fully human in 1932.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 751,
+   "author": "Dave Fleischer",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Betty_Boop_-_Poor_Cinderella.png",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "file": "P0000686_47e59e56.jpg"
+  },
+  "source": {
+   "title": "Betty Boop",
+   "url": "https://en.wikipedia.org/wiki/Betty_Boop"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "أي نجمة كرتون كلاسيكية، بعينين واسعتين وخصلات شعر ملتفّة، تؤدي دور سندريلا في هذا الفيلم الكرتوني الملوّن عام 1934؟",
+   "options": [
+    "أوليف أويل",
+    "ميني ماوس",
+    "ديزي داك",
+    "بيتي بوب"
+   ],
+   "correct_answer": "بيتي بوب",
+   "acceptable_answers": [],
+   "explanation": "هذه بيتي بوب في فيلم «سندريلا المسكينة» (1934)، فيلمها الكرتوني الوحيد بالألوان للسينما، من إنتاج استوديو فلايشر، وهو اليوم ملك عام.",
+   "hint": "عبارتها الشهيرة: «بوب-أوب-آ-دوب!».",
+   "bonus": {
+    "question": "عندما ظهرت بيتي بوب أول مرة عام 1930 كانت مرسومة على هيئة امرأة بشرية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "في أول أفلامها «Dizzy Dishes» عام 1930 كانت بيتي شخصية تشبه الكلب بأذنين متدليتين، ثم أصبحت بشرية بالكامل عام 1932."
+   }
+  }
+ },
+ {
+  "id": "P0000687",
+  "points": 200,
+  "subject": "Palais des Festivals, Cannes",
+  "type": "multiple_choice",
+  "question": "This building on the French Riviera is the home of which famous film festival?",
+  "options": [
+   "Cannes Film Festival",
+   "Venice Film Festival",
+   "Berlin Film Festival",
+   "Sundance Film Festival"
+  ],
+  "correct_answer": "Cannes Film Festival",
+  "acceptable_answers": [],
+  "explanation": "The Palais des Festivals et des Congrès, with its famous red-carpeted steps, is the home of the Cannes Film Festival.",
+  "hint": "Stars climb its red-carpeted steps beside the Mediterranean.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the top prize of this festival called?",
+   "options": [
+    "Golden Lion",
+    "Golden Bear",
+    "Palme d'Or",
+    "Golden Globe"
+   ],
+   "correct_answer": "Palme d'Or",
+   "acceptable_answers": [],
+   "explanation": "The Palme d'Or (Golden Palm) is Cannes' highest award; the Golden Lion is Venice's and the Golden Bear is Berlin's.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Jorge Láscar from Australia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Palais_des_Festivals_et_des_Congr%C3%A8s_(50518103518).jpg",
+   "focus": [
+    0.75,
+    0.55
+   ],
+   "file": "P0000687_14fc8928.jpg"
+  },
+  "source": {
+   "title": "Palais des Festivals et des Congrès",
+   "url": "https://en.wikipedia.org/wiki/Palais_des_Festivals_et_des_Congr%C3%A8s"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "هذا المبنى على الريفييرا الفرنسية هو مقر أي مهرجان سينمائي شهير؟",
+   "options": [
+    "مهرجان كان السينمائي",
+    "مهرجان البندقية السينمائي",
+    "مهرجان برلين السينمائي",
+    "مهرجان صندانس السينمائي"
+   ],
+   "correct_answer": "مهرجان كان السينمائي",
+   "acceptable_answers": [],
+   "explanation": "قصر المهرجانات والمؤتمرات، بدرجاته الشهيرة المفروشة بالسجاد الأحمر، هو مقر مهرجان كان السينمائي.",
+   "hint": "يصعد النجوم درجاته المفروشة بالسجاد الأحمر على شاطئ البحر المتوسط.",
+   "bonus": {
+    "question": "ما اسم الجائزة الكبرى لهذا المهرجان؟",
+    "options": [
+     "الأسد الذهبي",
+     "الدب الذهبي",
+     "السعفة الذهبية",
+     "الكرة الذهبية"
+    ],
+    "correct_answer": "السعفة الذهبية",
+    "acceptable_answers": [],
+    "explanation": "السعفة الذهبية (Palme d'Or) هي أعلى جوائز مهرجان كان، أما الأسد الذهبي فلمهرجان البندقية والدب الذهبي لمهرجان برلين."
+   }
+  }
+ },
+ {
+  "id": "P0000688",
+  "points": 200,
+  "subject": "Dubrovnik city walls (Game of Thrones)",
+  "type": "multiple_choice",
+  "question": "The walls of Dubrovnik in Croatia were a main filming location for which TV series?",
+  "options": [
+   "The Witcher",
+   "Game of Thrones",
+   "Vikings",
+   "The Crown"
+  ],
+  "correct_answer": "Game of Thrones",
+  "acceptable_answers": [],
+  "explanation": "HBO's Game of Thrones filmed many scenes on and around Dubrovnik's medieval walls and fortresses from its second season onwards.",
+  "hint": "It is the HBO fantasy series about the Iron Throne.",
+  "bonus": {
+   "type": "text",
+   "question": "Which fictional capital city of the series did Dubrovnik play?",
+   "options": [],
+   "correct_answer": "King's Landing",
+   "acceptable_answers": [
+    "Kings Landing"
+   ],
+   "explanation": "Dubrovnik's Old Town and walls stood in for King's Landing, the capital of the Seven Kingdoms.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 779,
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_castle_walls_of_the_set_for_Game_of_Thrones_(52205003529).jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "file": "P0000688_925bb4b4.jpg"
+  },
+  "source": {
+   "title": "Walls of Dubrovnik",
+   "url": "https://en.wikipedia.org/wiki/Walls_of_Dubrovnik"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "كانت أسوار مدينة دوبروفنيك في كرواتيا موقع تصوير رئيسيًا لأي مسلسل تلفزيوني؟",
+   "options": [
+    "ذا ويتشر",
+    "صراع العروش",
+    "الفايكنغ",
+    "التاج"
+   ],
+   "correct_answer": "صراع العروش",
+   "acceptable_answers": [],
+   "explanation": "صوّر مسلسل «صراع العروش» من إنتاج HBO مشاهد كثيرة على أسوار دوبروفنيك وحصونها العائدة للعصور الوسطى ابتداءً من موسمه الثاني.",
+   "hint": "إنه مسلسل الخيال الملحمي من HBO عن العرش الحديدي.",
+   "bonus": {
+    "question": "أي عاصمة خيالية في المسلسل مثّلتها دوبروفنيك؟",
+    "options": [],
+    "correct_answer": "كينغز لاندينغ",
+    "acceptable_answers": [
+     "كينجز لاندنج",
+     "مرفأ الملك",
+     "كينغز لاندنغ"
+    ],
+    "explanation": "مثّلت البلدة القديمة في دوبروفنيك وأسوارها مدينة «كينغز لاندينغ» عاصمة الممالك السبع."
+   }
+  }
+ },
+ {
+  "id": "P0000689",
+  "points": 200,
+  "subject": "Ecto-1 (Ghostbusters car)",
+  "type": "multiple_choice",
+  "question": "This converted 1959 Cadillac was driven by the heroes of which 1984 film?",
+  "options": [
+   "Back to the Future",
+   "Gremlins",
+   "Ghostbusters",
+   "The Karate Kid"
+  ],
+  "correct_answer": "Ghostbusters",
+  "acceptable_answers": [],
+  "explanation": "The white Cadillac with ghost-catching gear on the roof carries the paranormal exterminators of Ghostbusters (1984) around New York.",
+  "hint": "Its theme song asks 'Who you gonna call?'.",
+  "bonus": {
+   "type": "text",
+   "question": "What is this car called in the film?",
+   "options": [],
+   "correct_answer": "Ecto-1",
+   "acceptable_answers": [
+    "Ecto 1",
+    "Ecto One",
+    "Ecto"
+   ],
+   "explanation": "The team's converted ambulance-hearse is called Ecto-1.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "mark6mauno",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1959_Cadillac_Ecto-1_(12227773836).jpg",
+   "focus": [
+    0.35,
+    0.4
+   ],
+   "file": "P0000689_8b747516.jpg"
+  },
+  "source": {
+   "title": "Ecto-1",
+   "url": "https://en.wikipedia.org/wiki/Ecto-1"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "قاد أبطال أي فيلم صدر عام 1984 سيارة الكاديلاك 1959 المعدّلة هذه؟",
+   "options": [
+    "العودة إلى المستقبل",
+    "غريملينز",
+    "صائدو الأشباح",
+    "فتى الكاراتيه"
+   ],
+   "correct_answer": "صائدو الأشباح",
+   "acceptable_answers": [],
+   "explanation": "تنقل سيارة الكاديلاك البيضاء التي تحمل معدات اصطياد الأشباح على سقفها فريق مكافحة الظواهر الخارقة في فيلم «صائدو الأشباح» (1984) في أنحاء نيويورك.",
+   "hint": "أغنيته الشهيرة تسأل: «بمن ستتصل؟» (Who you gonna call?).",
+   "bonus": {
+    "question": "ما اسم هذه السيارة في الفيلم؟",
+    "options": [],
+    "correct_answer": "إكتو-1",
+    "acceptable_answers": [
+     "إكتو 1",
+     "اكتو 1",
+     "Ecto-1",
+     "إكتو"
+    ],
+    "explanation": "اسم سيارة الإسعاف والجنازات المعدّلة التي يستخدمها الفريق هو «إكتو-1»."
+   }
+  }
+ },
+ {
+  "id": "P0000690",
+  "points": 200,
+  "subject": "Glenfinnan Viaduct (Hogwarts Express)",
+  "type": "multiple_choice",
+  "question": "Steam trains crossing this curved viaduct appear on screen as which famous film train?",
+  "options": [
+   "The Orient Express",
+   "The Polar Express",
+   "The Hogwarts Express",
+   "Snowpiercer"
+  ],
+  "correct_answer": "The Hogwarts Express",
+  "acceptable_answers": [],
+  "explanation": "The Glenfinnan Viaduct appears in several films about a boy wizard, with the school train steaming across it on the way to the castle.",
+  "hint": "It takes young witches and wizards to school.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Glenfinnan Viaduct is in Wales.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Glenfinnan Viaduct is in the Scottish Highlands, on the West Highland Line.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 766,
+   "author": "Daniel Kraft",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jacobite_on_Glenfinnan_Viaduct_2_20211024.jpg",
+   "focus": [
+    0.62,
+    0.6
+   ],
+   "file": "P0000690_35389b9e.jpg"
+  },
+  "source": {
+   "title": "Glenfinnan Viaduct",
+   "url": "https://en.wikipedia.org/wiki/Glenfinnan_Viaduct"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "تظهر القطارات البخارية التي تعبر هذا الجسر المنحني على الشاشة على أنها أي قطار سينمائي شهير؟",
+   "options": [
+    "قطار الشرق السريع",
+    "القطار القطبي السريع",
+    "قطار هوغوورتس السريع",
+    "قطار سنوبيرسر"
+   ],
+   "correct_answer": "قطار هوغوورتس السريع",
+   "acceptable_answers": [],
+   "explanation": "يظهر جسر غلينفينان في عدة أفلام عن فتى ساحر، ويعبره قطار المدرسة في الطريق إلى القلعة.",
+   "hint": "إنه يأخذ السحرة الصغار إلى مدرستهم.",
+   "bonus": {
+    "question": "يقع جسر غلينفينان في ويلز.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يقع جسر غلينفينان في المرتفعات الاسكتلندية على خط سكة الحديد West Highland Line."
+   }
+  }
+ },
+ {
+  "id": "P0000691",
+  "points": 200,
+  "subject": "Highclere Castle (Downton Abbey)",
+  "type": "true_false",
+  "question": "This English country house was the main filming location of the TV series The Crown.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "Highclere Castle in Hampshire played the Crawley family's home in the TV series and films Downton Abbey, not The Crown.",
+  "hint": "The series it starred in is named after the house itself.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The 5th Earl of Carnarvon, owner of this house, funded the 1922 discovery of which pharaoh's tomb?",
+   "options": [
+    "Ramesses II",
+    "Khufu",
+    "Tutankhamun",
+    "Seti I"
+   ],
+   "correct_answer": "Tutankhamun",
+   "acceptable_answers": [],
+   "explanation": "Lord Carnarvon paid for Howard Carter's search in the Valley of the Kings, which found Tutankhamun's tomb in 1922.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "Felvalen",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Highclere_castle1.jpg",
+   "focus": [
+    0.5,
+    0.32
+   ],
+   "file": "P0000691_4b2feba1.jpg"
+  },
+  "source": {
+   "title": "Highclere Castle",
+   "url": "https://en.wikipedia.org/wiki/Highclere_Castle"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "كان هذا القصر الريفي الإنجليزي موقع التصوير الرئيسي لمسلسل «التاج» (The Crown).",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "أدّت قلعة هايكلير في مقاطعة هامبشير دور منزل عائلة كرولي في مسلسل وأفلام «داونتون آبي»، وليس «التاج».",
+   "hint": "يحمل المسلسل الذي ظهر فيه اسم القصر نفسه.",
+   "bonus": {
+    "question": "موّل إيرل كارنارفون الخامس، مالك هذا القصر، اكتشاف مقبرة أي فرعون عام 1922؟",
+    "options": [
+     "رمسيس الثاني",
+     "خوفو",
+     "توت عنخ آمون",
+     "سيتي الأول"
+    ],
+    "correct_answer": "توت عنخ آمون",
+    "acceptable_answers": [],
+    "explanation": "موّل اللورد كارنارفون بحث هوارد كارتر في وادي الملوك الذي كشف مقبرة توت عنخ آمون عام 1922."
+   }
+  }
+ },
+ {
+  "id": "P0000692",
+  "points": 200,
+  "subject": "Kualoa Ranch (Jurassic Park valley)",
+  "type": "multiple_choice",
+  "question": "Dinosaurs famously stampeded across this valley on a Hawaiian ranch in which 1993 film?",
+  "options": [
+   "Jurassic Park",
+   "Mrs. Doubtfire",
+   "Cool Runnings",
+   "The Fugitive"
+  ],
+  "correct_answer": "Jurassic Park",
+  "acceptable_answers": [],
+  "explanation": "Ka'a'awa Valley at Kualoa Ranch is where Steven Spielberg filmed the Gallimimus herd running past Dr. Grant and the children in Jurassic Park (1993).",
+  "hint": "Scientists bring dinosaurs back from DNA for a theme park.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Kualoa Ranch is on the Hawaiian island of Maui.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Kualoa Ranch is on the windward coast of O'ahu, the island where Honolulu lies.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Schm6041",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jurassic_Valley.jpg",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "file": "P0000692_b73df219.jpg"
+  },
+  "source": {
+   "title": "Kualoa Ranch",
+   "url": "https://en.wikipedia.org/wiki/Kualoa_Ranch"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "في أي فيلم صدر عام 1993 ركضت الديناصورات في مشهد شهير عبر هذا الوادي في مزرعة بهاواي؟",
+   "options": [
+    "الحديقة الجوراسية",
+    "السيدة داوتفاير",
+    "كول رانينغز",
+    "الهارب"
+   ],
+   "correct_answer": "الحديقة الجوراسية",
+   "acceptable_answers": [],
+   "explanation": "وادي كاعاوا في مزرعة كوالوا هو المكان الذي صوّر فيه ستيفن سبيلبرغ قطيع ديناصورات الغاليميموس يركض أمام الدكتور غرانت والطفلين في فيلم «الحديقة الجوراسية» (1993).",
+   "hint": "يعيد العلماء الديناصورات إلى الحياة من الحمض النووي من أجل مدينة ملاهٍ.",
+   "bonus": {
+    "question": "تقع مزرعة كوالوا في جزيرة ماوي في هاواي.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تقع مزرعة كوالوا على الساحل الشمالي الشرقي لجزيرة أواهو، وهي الجزيرة التي تقع فيها هونولولو."
+   }
+  }
+ },
+ {
+  "id": "P0000693",
+  "points": 200,
+  "subject": "Laurel and Hardy",
+  "type": "text",
+  "question": "Which famous comedy double act of the black-and-white film era is this?",
+  "options": [],
+  "correct_answer": "Laurel and Hardy",
+  "acceptable_answers": [
+   "Laurel & Hardy",
+   "Stan and Ollie",
+   "Stan Laurel and Oliver Hardy"
+  ],
+  "explanation": "Stan Laurel (left) and Oliver Hardy (right) made more than 100 comedies together, always in their trademark bowler hats.",
+  "hint": "Their first names were Stan and Ollie.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Stan Laurel, the thinner of the pair, was born in England.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Stan Laurel was born in Ulverston, England, in 1890; Oliver Hardy was born in Georgia, USA.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 776,
+   "author": "Unknown",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Stan_Laurel_and_Oliver_Hardy_-_1938.jpg",
+   "focus": [
+    0.45,
+    0.3
+   ],
+   "file": "P0000693_d28b5bf3.jpg"
+  },
+  "source": {
+   "title": "Laurel and Hardy",
+   "url": "https://en.wikipedia.org/wiki/Laurel_and_Hardy"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "ما هذا الثنائي الكوميدي الشهير من عصر أفلام الأبيض والأسود؟",
+   "options": [],
+   "correct_answer": "لوريل وهاردي",
+   "acceptable_answers": [
+    "لوريل و هاردي",
+    "ستان وأولي",
+    "لوريل وهاردى"
+   ],
+   "explanation": "قدّم ستان لوريل (يسارًا) وأوليفر هاردي (يمينًا) معًا أكثر من 100 فيلم كوميدي، دائمًا بقبعاتهما المستديرة المميزة.",
+   "hint": "اسماهما الأولان ستان وأولي.",
+   "bonus": {
+    "question": "وُلد ستان لوريل، الأنحف بين الاثنين، في إنجلترا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "وُلد ستان لوريل في مدينة أولفرستون في إنجلترا عام 1890، بينما وُلد أوليفر هاردي في ولاية جورجيا الأمريكية."
+   }
+  }
+ },
+ {
+  "id": "P0000694",
+  "points": 200,
+  "subject": "Mos Espa film set (Tunisia)",
+  "type": "multiple_choice",
+  "question": "This abandoned desert film set in southern Tunisia was built for which film series?",
+  "options": [
+   "Star Wars",
+   "Indiana Jones",
+   "The Mummy",
+   "Mad Max"
+  ],
+  "correct_answer": "Star Wars",
+  "acceptable_answers": [],
+  "explanation": "These domed buildings are the Mos Espa set, built near Tozeur and Nefta in Tunisia for Star Wars: Episode I – The Phantom Menace (1999).",
+  "hint": "Its heroes include Jedi knights.",
+  "bonus": {
+   "type": "text",
+   "question": "On which desert planet of the films does this town stand?",
+   "options": [],
+   "correct_answer": "Tatooine",
+   "acceptable_answers": [],
+   "explanation": "Mos Espa is a spaceport town on Tatooine, the desert planet where young Anakin grew up; the planet is named after the Tunisian town of Tataouine.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "Habib M'henni",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ong_Jmel,_Mos_Espa,_Star_Wars_set,_Nefta,_Tunisie_DSC_2002.jpg",
+   "focus": [
+    0.47,
+    0.68
+   ],
+   "file": "P0000694_aaebb56a.jpg"
+  },
+  "source": {
+   "title": "Mos Espa",
+   "url": "https://en.wikipedia.org/wiki/Mos_Espa"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "بُني موقع التصوير المهجور هذا في صحراء جنوب تونس لأي سلسلة أفلام؟",
+   "options": [
+    "حرب النجوم",
+    "إنديانا جونز",
+    "المومياء",
+    "ماد ماكس"
+   ],
+   "correct_answer": "حرب النجوم",
+   "acceptable_answers": [],
+   "explanation": "هذه المباني ذات القباب هي موقع «موس إسبا» الذي بُني قرب توزر ونفطة في تونس لفيلم «حرب النجوم: الجزء الأول – الخطر الشبح» (1999).",
+   "hint": "من أبطالها فرسان الجيداي.",
+   "bonus": {
+    "question": "على أي كوكب صحراوي في الأفلام تقع هذه البلدة؟",
+    "options": [],
+    "correct_answer": "تاتوين",
+    "acceptable_answers": [
+     "تاتووين"
+    ],
+    "explanation": "موس إسبا بلدة على كوكب تاتوين الصحراوي حيث نشأ أناكين الصغير، وقد سُمّي الكوكب على اسم مدينة تطاوين التونسية."
+   }
+  }
+ },
+ {
+  "id": "P0000695",
+  "points": 200,
+  "subject": "Psycho house (Universal Studios backlot)",
+  "type": "multiple_choice",
+  "question": "This gloomy house on the Universal Studios backlot was built for which 1960 Alfred Hitchcock thriller?",
+  "options": [
+   "Vertigo",
+   "Psycho",
+   "The Birds",
+   "Rear Window"
+  ],
+  "correct_answer": "Psycho",
+  "acceptable_answers": [],
+  "explanation": "The Victorian-style house on the hill was built for Psycho (1960), where Norman lives with his 'mother'; it still stands on the Universal Studios Hollywood tour.",
+  "hint": "It contains one of cinema's most famous shower scenes.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the name of the roadside motel below this house in the film?",
+   "options": [],
+   "correct_answer": "Bates Motel",
+   "acceptable_answers": [
+    "The Bates Motel",
+    "Bates"
+   ],
+   "explanation": "Marion Crane checks into the Bates Motel, run by Norman Bates; the name was later used for a TV series.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 732,
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Psycho_House-Universal_Studios-Hollywood-California4481.JPG",
+   "focus": [
+    0.66,
+    0.35
+   ],
+   "file": "P0000695_6187bb03.jpg"
+  },
+  "source": {
+   "title": "Psycho (1960 film)",
+   "url": "https://en.wikipedia.org/wiki/Psycho_(1960_film)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "بُني هذا المنزل الكئيب في استوديوهات يونيفرسال لأي فيلم إثارة لألفريد هيتشكوك صدر عام 1960؟",
+   "options": [
+    "دوار",
+    "سايكو",
+    "الطيور",
+    "النافذة الخلفية"
+   ],
+   "correct_answer": "سايكو",
+   "acceptable_answers": [],
+   "explanation": "بُني هذا المنزل الفيكتوري الطراز على التل لفيلم «سايكو» (1960) حيث يعيش نورمان مع «أمه»، وما زال قائمًا ضمن جولة استوديوهات يونيفرسال في هوليوود.",
+   "hint": "يضم واحدًا من أشهر مشاهد الاستحمام في تاريخ السينما.",
+   "bonus": {
+    "question": "ما اسم الموتيل الواقع أسفل هذا المنزل في الفيلم؟",
+    "options": [],
+    "correct_answer": "موتيل بيتس",
+    "acceptable_answers": [
+     "بيتس",
+     "Bates Motel"
+    ],
+    "explanation": "تنزل ماريون كرين في موتيل بيتس الذي يديره نورمان بيتس، وقد استُخدم الاسم لاحقًا عنوانًا لمسلسل تلفزيوني."
+   }
+  }
+ },
+ {
+  "id": "P0000696",
+  "points": 200,
+  "subject": "Ruby slippers (The Wizard of Oz)",
+  "type": "text",
+  "question": "These sequined shoes from a 1939 film are in the Smithsonian. Which famous character wore them?",
+  "options": [],
+  "correct_answer": "Dorothy",
+  "acceptable_answers": [
+   "Dorothy Gale"
+  ],
+  "explanation": "Judy Garland wore these ruby slippers as Dorothy in The Wizard of Oz (1939); she clicks their heels three times to go home.",
+  "hint": "She clicks her heels and says 'There's no place like home'.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In L. Frank Baum's original book, what colour were Dorothy's magic shoes?",
+   "options": [
+    "Gold",
+    "Silver",
+    "Blue",
+    "Green"
+   ],
+   "correct_answer": "Silver",
+   "acceptable_answers": [],
+   "explanation": "Baum's book has silver shoes; the film made them ruby red to show off the new Technicolor.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "Chris Evans from same, United States",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Smithsonian_National_Museum_of_American_History_-_Dorothy_Ruby_Slippers_(6269207855).jpg",
+   "focus": [
+    0.67,
+    0.55
+   ],
+   "file": "P0000696_c187e8b3.jpg"
+  },
+  "source": {
+   "title": "Ruby slippers",
+   "url": "https://en.wikipedia.org/wiki/Ruby_slippers"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "هذا الحذاء المرصّع بالترتر من فيلم صدر عام 1939 محفوظ في متحف سميثسونيان. أي شخصية شهيرة ارتدته؟",
+   "options": [],
+   "correct_answer": "دوروثي",
+   "acceptable_answers": [
+    "دوروثي غيل",
+    "دوروثى"
+   ],
+   "explanation": "ارتدت جودي غارلاند هذا الحذاء الياقوتي في دور دوروثي في فيلم «ساحر أوز» (1939)، وتضرب كعبيه ثلاث مرات لتعود إلى بيتها.",
+   "hint": "تضرب كعبيها معًا وتقول: «لا مكان مثل البيت».",
+   "bonus": {
+    "question": "في كتاب ل. فرانك باوم الأصلي، ما لون حذاء دوروثي السحري؟",
+    "options": [
+     "ذهبي",
+     "فضي",
+     "أزرق",
+     "أخضر"
+    ],
+    "correct_answer": "فضي",
+    "acceptable_answers": [],
+    "explanation": "في كتاب باوم كان الحذاء فضيًا، وجعله الفيلم أحمر ياقوتيًا لإبراز تقنية التلوين الجديدة «تكنيكولور»."
+   }
+  }
+ },
+ {
+  "id": "P0000697",
+  "points": 200,
+  "subject": "TARDIS police box (Doctor Who)",
+  "type": "multiple_choice",
+  "question": "A blue police box like this one is the time machine in which long-running British TV series?",
+  "options": [
+   "Sherlock",
+   "Mr. Bean",
+   "Doctor Who",
+   "Downton Abbey"
+  ],
+  "correct_answer": "Doctor Who",
+  "acceptable_answers": [],
+  "explanation": "In Doctor Who, first shown by the BBC in 1963, the Doctor travels through time and space in a ship disguised as a 1960s blue police box; this doorway in Wales copies its style.",
+  "hint": "Its hero is a Time Lord simply called 'the Doctor'.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the name of the Doctor's time machine?",
+   "options": [],
+   "correct_answer": "TARDIS",
+   "acceptable_answers": [
+    "Tardis"
+   ],
+   "explanation": "TARDIS stands for 'Time And Relative Dimension In Space'; it is famously bigger on the inside.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "FruitMonkey",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Police_Box_front_door_in_Bridgend,_Wales.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "file": "P0000697_7571227d.jpg"
+  },
+  "source": {
+   "title": "TARDIS",
+   "url": "https://en.wikipedia.org/wiki/TARDIS"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "كشك شرطة أزرق مثل هذا هو آلة الزمن في أي مسلسل تلفزيوني بريطاني طويل؟",
+   "options": [
+    "شيرلوك",
+    "مستر بين",
+    "دكتور هو",
+    "داونتون آبي"
+   ],
+   "correct_answer": "دكتور هو",
+   "acceptable_answers": [],
+   "explanation": "في مسلسل «دكتور هو» الذي بدأت BBC عرضه عام 1963، يسافر الدكتور عبر الزمان والمكان في مركبة متنكرة في شكل كشك شرطة أزرق من الستينيات، وهذا المدخل في ويلز يقلّد شكله.",
+   "hint": "بطله «سيد زمن» يُدعى ببساطة «الدكتور».",
+   "bonus": {
+    "question": "ما اسم آلة الزمن الخاصة بالدكتور؟",
+    "options": [],
+    "correct_answer": "تارديس",
+    "acceptable_answers": [
+     "TARDIS",
+     "تاردس"
+    ],
+    "explanation": "TARDIS اختصار لعبارة «الزمن والبعد النسبي في الفضاء»، وهي مشهورة بأنها أكبر من الداخل منها من الخارج."
+   }
+  }
+ },
+ {
+  "id": "P0000698",
+  "points": 200,
+  "subject": "TCL (Grauman's) Chinese Theatre forecourt",
+  "type": "multiple_choice",
+  "question": "Film stars have pressed their hands and feet into this cinema forecourt since 1927. On which famous street is it?",
+  "options": [
+   "Hollywood Boulevard",
+   "Sunset Boulevard",
+   "Rodeo Drive",
+   "Broadway"
+  ],
+  "correct_answer": "Hollywood Boulevard",
+  "acceptable_answers": [],
+  "explanation": "These signed cement slabs, such as Norma Shearer's from August 1927, are in the forecourt of Sid Grauman's famous cinema on Hollywood Boulevard in Los Angeles.",
+  "hint": "The same street has the Walk of Fame stars in its pavement.",
+  "bonus": {
+   "type": "text",
+   "question": "Grauman's ... what? Complete the popular name of this cinema, built in an Asian style.",
+   "options": [],
+   "correct_answer": "Chinese Theatre",
+   "acceptable_answers": [
+    "Chinese Theater",
+    "Chinese"
+   ],
+   "explanation": "It is Grauman's Chinese Theatre, opened in 1927 with a pagoda-style front, and renamed the TCL Chinese Theatre in 2013.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Ken Lund from Reno, Nevada, USA",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Grauman%27s_Chinese_Theatre,_Hollywood,_California_(1)_(2997200108).jpg",
+   "focus": [
+    0.52,
+    0.62
+   ],
+   "file": "P0000698_81b2c3df.jpg"
+  },
+  "source": {
+   "title": "TCL Chinese Theatre",
+   "url": "https://en.wikipedia.org/wiki/TCL_Chinese_Theatre"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "يضغط نجوم السينما أيديهم وأقدامهم في إسمنت ساحة هذه السينما منذ عام 1927. في أي شارع شهير تقع؟",
+   "options": [
+    "جادة هوليوود",
+    "جادة سنسيت",
+    "روديو درايف",
+    "برودواي"
+   ],
+   "correct_answer": "جادة هوليوود",
+   "acceptable_answers": [],
+   "explanation": "هذه الألواح الإسمنتية الموقّعة، مثل لوح نورما شيرر من أغسطس 1927، موجودة في ساحة سينما سيد غرومان الشهيرة في جادة هوليوود بلوس أنجلوس.",
+   "hint": "في رصيف الشارع نفسه نجوم «ممشى المشاهير».",
+   "bonus": {
+    "question": "«غرومان ...» ماذا؟ أكمل الاسم الشائع لهذه السينما المبنية على الطراز الآسيوي.",
+    "options": [],
+    "correct_answer": "المسرح الصيني",
+    "acceptable_answers": [
+     "الصيني",
+     "مسرح غرومان الصيني",
+     "السينما الصينية"
+    ],
+    "explanation": "إنه «مسرح غرومان الصيني» الذي افتُتح عام 1927 بواجهة على شكل معبد آسيوي (باغودا)، وأصبح اسمه «مسرح TCL الصيني» عام 2013."
+   }
+  }
+ },
+ {
+  "id": "P0000699",
+  "points": 200,
+  "subject": "Wallace and Gromit statue (Preston)",
+  "type": "true_false",
+  "question": "This clay-animation inventor and his clever dog were created by the American studio Pixar.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "Wallace and his dog Gromit were created by Nick Park at Aardman Animations in Bristol, England; this bronze in Preston shows Wallace in the 'Techno Trousers'.",
+  "hint": "Their creator, Nick Park, also made Chicken Run.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which food does Wallace love most?",
+   "options": [
+    "Fish and chips",
+    "Cheese",
+    "Doughnuts",
+    "Pizza"
+   ],
+   "correct_answer": "Cheese",
+   "acceptable_answers": [],
+   "explanation": "Wallace adores cheese, especially Wensleydale, and in A Grand Day Out (1989) he flies to the Moon because he thinks it is made of cheese.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 834,
+   "author": "Bruce Lamberton",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wallace_and_Gromit_Preston_20211015.jpg",
+   "focus": [
+    0.37,
+    0.22
+   ],
+   "file": "P0000699_d7d4053e.jpg"
+  },
+  "source": {
+   "title": "Wallace & Gromit",
+   "url": "https://en.wikipedia.org/wiki/Wallace_%26_Gromit"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "ابتكر استوديو «بيكسار» الأمريكي هذا المخترع المصنوع بالصلصال وكلبه الذكي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "ابتكر نِك بارك شخصيتي والاس وكلبه غروميت في استوديو «آردمان» للرسوم المتحركة في بريستول بإنجلترا، ويُظهر هذا التمثال البرونزي في بريستون والاس مرتديًا «البنطال الآلي».",
+   "hint": "مبتكرهما نِك بارك صنع أيضًا فيلم «الهروب الكبير للدجاج» (Chicken Run).",
+   "bonus": {
+    "question": "ما الطعام الذي يحبه والاس أكثر من غيره؟",
+    "options": [
+     "السمك والبطاطا",
+     "الجبن",
+     "الدونات",
+     "البيتزا"
+    ],
+    "correct_answer": "الجبن",
+    "acceptable_answers": [],
+    "explanation": "يعشق والاس الجبن، خاصة جبن وينزليديل، وفي فيلم «يوم رائع في الخارج» (1989) يطير إلى القمر لأنه يظن أنه مصنوع من الجبن."
+   }
+  }
+ },
+ {
+  "id": "P0000700",
+  "points": 300,
+  "subject": "Alnwick Castle (Harry Potter)",
+  "type": "multiple_choice",
+  "question": "This castle in northern England played the wizards' school in the first two films of which series?",
+  "options": [
+   "The Lord of the Rings",
+   "Star Wars",
+   "Pirates of the Caribbean",
+   "Harry Potter"
+  ],
+  "correct_answer": "Harry Potter",
+  "acceptable_answers": [],
+  "explanation": "Alnwick Castle in Northumberland stood in for the outside and some insides of the school in Harry Potter and the Philosopher's Stone (2001) and Chamber of Secrets (2002).",
+  "hint": "The hero is a boy wizard with a lightning-shaped scar.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the name of the school of witchcraft and wizardry in these films?",
+   "options": [],
+   "correct_answer": "Hogwarts",
+   "acceptable_answers": [],
+   "explanation": "Hogwarts School of Witchcraft and Wizardry is the castle school where Harry Potter studies.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Dr.Haus",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Alnwick_Castle_2011.JPG",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "file": "P0000700_2336143e.jpg"
+  },
+  "source": {
+   "title": "Alnwick Castle",
+   "url": "https://en.wikipedia.org/wiki/Alnwick_Castle"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "أدّت هذه القلعة في شمال إنجلترا دور مدرسة السحرة في أول فيلمين من أي سلسلة؟",
+   "options": [
+    "سيد الخواتم",
+    "حرب النجوم",
+    "قراصنة الكاريبي",
+    "هاري بوتر"
+   ],
+   "correct_answer": "هاري بوتر",
+   "acceptable_answers": [],
+   "explanation": "مثّلت قلعة ألنويك في نورثمبرلاند المدرسة من الخارج وبعض أجزائها من الداخل في فيلمي «هاري بوتر وحجر الفيلسوف» (2001) و«حجرة الأسرار» (2002).",
+   "hint": "البطل فتى ساحر على جبينه ندبة على شكل برق.",
+   "bonus": {
+    "question": "ما اسم مدرسة السحر والشعوذة في هذه الأفلام؟",
+    "options": [],
+    "correct_answer": "هوغوورتس",
+    "acceptable_answers": [
+     "هوجورتس",
+     "هوغورتس",
+     "هوجوورتس"
+    ],
+    "explanation": "مدرسة هوغوورتس للسحر والشعوذة هي القلعة التي يدرس فيها هاري بوتر."
+   }
+  }
+ },
+ {
+  "id": "P0000701",
+  "points": 300,
+  "subject": "Casablanca (1942 film)",
+  "type": "multiple_choice",
+  "question": "Which 1942 film starring Ingrid Bergman is this trailer frame from?",
+  "options": [
+   "Gaslight",
+   "Casablanca",
+   "Notorious",
+   "For Whom the Bell Tolls"
+  ],
+  "correct_answer": "Casablanca",
+  "acceptable_answers": [],
+  "explanation": "Ingrid Bergman played Ilsa Lund opposite Humphrey Bogart in Casablanca (1942); Gaslight came out in 1944, Notorious in 1946 and For Whom the Bell Tolls in 1943.",
+  "hint": "Her co-star is Humphrey Bogart, as a café owner in wartime North Africa.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which song is famously played in this film by the pianist Sam?",
+   "options": [
+    "Moon River",
+    "Over the Rainbow",
+    "As Time Goes By",
+    "Singin' in the Rain"
+   ],
+   "correct_answer": "As Time Goes By",
+   "acceptable_answers": [],
+   "explanation": "Sam (Dooley Wilson) plays and sings 'As Time Goes By' at Rick's Café Américain.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 576,
+   "author": "Trailer screenshot",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ingrid_Bergman_in_Casablanca_trailer(4).jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "file": "P0000701_cdf22c58.jpg"
+  },
+  "source": {
+   "title": "Casablanca (film)",
+   "url": "https://en.wikipedia.org/wiki/Casablanca_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "من أي فيلم صدر عام 1942 من بطولة إنغريد برغمان هذه اللقطة من إعلانه؟",
+   "options": [
+    "ضوء الغاز",
+    "كازابلانكا",
+    "سيئة السمعة",
+    "لمن تقرع الأجراس"
+   ],
+   "correct_answer": "كازابلانكا",
+   "acceptable_answers": [],
+   "explanation": "أدّت إنغريد برغمان دور إلسا لوند أمام همفري بوغارت في فيلم «كازابلانكا» عام 1942، بينما صدر «ضوء الغاز» عام 1944 و«سيئة السمعة» عام 1946 و«لمن تقرع الأجراس» عام 1943.",
+   "hint": "شريكها في البطولة همفري بوغارت، في دور صاحب مقهى في شمال أفريقيا أثناء الحرب.",
+   "bonus": {
+    "question": "ما الأغنية الشهيرة التي يعزفها عازف البيانو سام في هذا الفيلم؟",
+    "options": [
+     "نهر القمر",
+     "فوق قوس قزح",
+     "مع مرور الزمن (As Time Goes By)",
+     "الغناء تحت المطر"
+    ],
+    "correct_answer": "مع مرور الزمن (As Time Goes By)",
+    "acceptable_answers": [],
+    "explanation": "يعزف سام (دولي ويلسون) ويغني «As Time Goes By» في مقهى ريك الأمريكي."
+   }
+  }
+ },
+ {
+  "id": "P0000702",
+  "points": 300,
+  "subject": "Gone with the Wind (1939 film)",
+  "type": "multiple_choice",
+  "question": "Which 1939 epic is this frame of Clark Gable and Vivien Leigh from?",
+  "options": [
+   "The Wizard of Oz",
+   "Wuthering Heights",
+   "Stagecoach",
+   "Gone with the Wind"
+  ],
+  "correct_answer": "Gone with the Wind",
+  "acceptable_answers": [],
+  "explanation": "Clark Gable played Rhett Butler and Vivien Leigh played Scarlett O'Hara in Gone with the Wind (1939), set during the American Civil War.",
+  "hint": "Its heroine is Scarlett O'Hara of the American South.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Vivien Leigh won the Academy Award for Best Actress for this role.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Vivien Leigh won the Best Actress Oscar for playing Scarlett O'Hara; the film also won Best Picture.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 778,
+   "author": "Selznick International Pictures",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Clark_Gable_and_Vivien_Leigh_in_Gone_with_the_Wind.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000702_e6eac3e8.jpg"
+  },
+  "source": {
+   "title": "Gone with the Wind (film)",
+   "url": "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "من أي فيلم ملحمي صدر عام 1939 هذه اللقطة لكلارك غيبل وفيفيان لي؟",
+   "options": [
+    "ساحر أوز",
+    "مرتفعات ويذرنغ",
+    "عربة البريد",
+    "ذهب مع الريح"
+   ],
+   "correct_answer": "ذهب مع الريح",
+   "acceptable_answers": [],
+   "explanation": "أدّى كلارك غيبل دور رت بتلر وأدّت فيفيان لي دور سكارليت أوهارا في فيلم «ذهب مع الريح» (1939) الذي تدور أحداثه خلال الحرب الأهلية الأمريكية.",
+   "hint": "بطلته سكارليت أوهارا من الجنوب الأمريكي.",
+   "bonus": {
+    "question": "فازت فيفيان لي بجائزة الأوسكار لأفضل ممثلة عن هذا الدور.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "فازت فيفيان لي بأوسكار أفضل ممثلة عن دور سكارليت أوهارا، وفاز الفيلم أيضًا بجائزة أفضل فيلم."
+   }
+  }
+ },
+ {
+  "id": "P0000703",
+  "points": 300,
+  "subject": "Hollywood Sign",
+  "type": "text",
+  "question": "When this sign was put up in 1923 to advertise a housing estate, what longer word did it spell?",
+  "options": [],
+  "correct_answer": "Hollywoodland",
+  "acceptable_answers": [
+   "Hollywood Land"
+  ],
+  "explanation": "The sign first read HOLLYWOODLAND to promote a property development; the last four letters were removed in 1949 when it was repaired.",
+  "hint": "Four letters were later removed from its end.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which US city is the Hollywood Sign?",
+   "options": [
+    "San Francisco",
+    "Las Vegas",
+    "Los Angeles",
+    "San Diego"
+   ],
+   "correct_answer": "Los Angeles",
+   "acceptable_answers": [],
+   "explanation": "The sign stands on Mount Lee in the Hollywood Hills of Los Angeles, California.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 640,
+   "author": "Thomas Wolf , www.foto-tw.de",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hollywood_Sign_(Zuschnitt).jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "file": "P0000703_c82846fe.jpg"
+  },
+  "source": {
+   "title": "Hollywood Sign",
+   "url": "https://en.wikipedia.org/wiki/Hollywood_Sign"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "عندما نُصبت هذه اللافتة عام 1923 للإعلان عن مشروع سكني، ما الكلمة الأطول التي كانت تكتبها؟",
+   "options": [],
+   "correct_answer": "هوليوودلاند",
+   "acceptable_answers": [
+    "هوليوود لاند",
+    "Hollywoodland"
+   ],
+   "explanation": "كانت اللافتة تقرأ أولًا HOLLYWOODLAND للترويج لمشروع عقاري، ثم أُزيلت الأحرف الأربعة الأخيرة عام 1949 عند ترميمها.",
+   "hint": "أُزيلت لاحقًا أربعة أحرف من نهايتها.",
+   "bonus": {
+    "question": "في أي مدينة أمريكية تقع لافتة هوليوود؟",
+    "options": [
+     "سان فرانسيسكو",
+     "لاس فيغاس",
+     "لوس أنجلوس",
+     "سان دييغو"
+    ],
+    "correct_answer": "لوس أنجلوس",
+    "acceptable_answers": [],
+    "explanation": "تقع اللافتة على جبل لي في تلال هوليوود بمدينة لوس أنجلوس في ولاية كاليفورنيا."
+   }
+  }
+ },
+ {
+  "id": "P0000704",
+  "points": 300,
+  "subject": "Liwa desert (Star Wars: The Force Awakens)",
+  "type": "multiple_choice",
+  "question": "These dunes of the Liwa desert in Abu Dhabi were a filming location for which 2015 film?",
+  "options": [
+   "The Martian",
+   "Star Wars: The Force Awakens",
+   "Mad Max: Fury Road",
+   "Jurassic World"
+  ],
+  "correct_answer": "Star Wars: The Force Awakens",
+  "acceptable_answers": [],
+  "explanation": "J. J. Abrams shot the desert-planet scenes of Star Wars: The Force Awakens in 2014 in the dunes near Liwa, on the edge of the Empty Quarter.",
+  "hint": "It is the seventh episode of a famous space saga, directed by J. J. Abrams.",
+  "bonus": {
+   "type": "text",
+   "question": "Which desert planet, home of the heroine Rey, did these dunes play in the film?",
+   "options": [],
+   "correct_answer": "Jakku",
+   "acceptable_answers": [],
+   "explanation": "The Abu Dhabi dunes played Jakku, the scavenger planet where Rey lives at the start of the film - not Tatooine, as fans first guessed.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Almzo7e",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Liwa_Sunsets.jpg",
+   "focus": [
+    0.42,
+    0.8
+   ],
+   "file": "P0000704_a1acb696.jpg"
+  },
+  "source": {
+   "title": "Star Wars: The Force Awakens",
+   "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "كانت هذه الكثبان في صحراء ليوا بأبوظبي موقع تصوير لأي فيلم صدر عام 2015؟",
+   "options": [
+    "المريخي",
+    "حرب النجوم: صحوة القوة",
+    "ماد ماكس: طريق الغضب",
+    "العالم الجوراسي"
+   ],
+   "correct_answer": "حرب النجوم: صحوة القوة",
+   "acceptable_answers": [],
+   "explanation": "صوّر جي جي أبرامز عام 2014 مشاهد الكوكب الصحراوي في فيلم «حرب النجوم: صحوة القوة» في الكثبان قرب ليوا على أطراف الربع الخالي.",
+   "hint": "إنه الجزء السابع من ملحمة فضائية شهيرة، من إخراج جي جي أبرامز.",
+   "bonus": {
+    "question": "أي كوكب صحراوي، موطن البطلة ري، مثّلته هذه الكثبان في الفيلم؟",
+    "options": [],
+    "correct_answer": "جاكو",
+    "acceptable_answers": [
+     "جاكّو",
+     "Jakku"
+    ],
+    "explanation": "مثّلت كثبان أبوظبي كوكب جاكو، كوكب جامعي الخردة الذي تعيش فيه ري في بداية الفيلم، وليس تاتوين كما ظن المعجبون أولًا."
+   }
+  }
+ },
+ {
+  "id": "P0000705",
+  "points": 300,
+  "subject": "Nosferatu (1922 film)",
+  "type": "multiple_choice",
+  "question": "Which silent horror film is this still from?",
+  "options": [
+   "The Golem",
+   "The Phantom of the Opera",
+   "Nosferatu",
+   "The Cabinet of Dr. Caligari"
+  ],
+  "correct_answer": "Nosferatu",
+  "acceptable_answers": [],
+  "explanation": "This is Max Schreck as the vampire Count Orlok in F. W. Murnau's German silent film Nosferatu (1922).",
+  "hint": "Its vampire is called Count Orlok.",
+  "bonus": {
+   "type": "text",
+   "question": "Nosferatu was an unauthorised adaptation of which famous novel by Bram Stoker?",
+   "options": [],
+   "correct_answer": "Dracula",
+   "acceptable_answers": [],
+   "explanation": "The film changed the names, turning Count Dracula into Count Orlok, but Stoker's widow still won a lawsuit over it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "F. W. Murnau / Henrik Galeen",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922)_-_Count_Orlok_Standing_In_A_Wooden_Doorway.png",
+   "focus": [
+    0.53,
+    0.3
+   ],
+   "file": "P0000705_4bb2fb78.jpg"
+  },
+  "source": {
+   "title": "Nosferatu",
+   "url": "https://en.wikipedia.org/wiki/Nosferatu"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "من أي فيلم رعب صامت هذه اللقطة؟",
+   "options": [
+    "الغولم",
+    "شبح الأوبرا",
+    "نوسفيراتو",
+    "عيادة الدكتور كاليغاري"
+   ],
+   "correct_answer": "نوسفيراتو",
+   "acceptable_answers": [],
+   "explanation": "هذا ماكس شريك في دور مصاص الدماء الكونت أورلوك في الفيلم الألماني الصامت نوسفيراتو (1922) للمخرج ف. و. مورناو.",
+   "hint": "مصاص الدماء فيه اسمه الكونت أورلوك.",
+   "bonus": {
+    "question": "كان فيلم نوسفيراتو اقتباسًا غير مرخّص لأي رواية شهيرة للكاتب برام ستوكر؟",
+    "options": [],
+    "correct_answer": "دراكولا",
+    "acceptable_answers": [
+     "دراكولا",
+     "دراكيولا"
+    ],
+    "explanation": "غيّر الفيلم الأسماء فأصبح الكونت دراكولا الكونت أورلوك، ومع ذلك كسبت أرملة ستوكر دعوى قضائية ضده."
+   }
+  }
+ },
+ {
+  "id": "P0000706",
+  "points": 300,
+  "subject": "Popeye Village (Malta film set)",
+  "type": "true_false",
+  "question": "This seaside village on Malta was built as the set for a 1980 musical film based on a famous cartoon sailor.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Sweethaven, the wooden fishing village of the 1980 live-action film, was built at Anchor Bay in Malta and is now a tourist attraction known by the sailor's name.",
+  "hint": "Its hero eats spinach to become strong.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which comedian played Popeye in the 1980 film?",
+   "options": [
+    "Jim Carrey",
+    "Tom Hanks",
+    "Bill Murray",
+    "Robin Williams"
+   ],
+   "correct_answer": "Robin Williams",
+   "acceptable_answers": [],
+   "explanation": "Robin Williams starred as Popeye, with Shelley Duvall as Olive Oyl, in Robert Altman's film.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 686,
+   "author": "Felix König",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Popeye_Village_2009.JPG",
+   "focus": [
+    0.55,
+    0.42
+   ],
+   "file": "P0000706_cef0e580.jpg"
+  },
+  "source": {
+   "title": "Popeye Village",
+   "url": "https://en.wikipedia.org/wiki/Popeye_Village"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "بُنيت هذه القرية الساحلية في مالطا لتكون موقع تصوير فيلم موسيقي صدر عام 1980 عن بحّار كرتوني شهير.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "بُنيت «سويت هيفن»، قرية الصيادين الخشبية في الفيلم الحي لعام 1980، في خليج أنكور بمالطا، وهي اليوم معلم سياحي يحمل اسم البحّار.",
+   "hint": "بطله يأكل السبانخ ليصبح قويًا.",
+   "bonus": {
+    "question": "أي ممثل كوميدي أدّى دور باباي في فيلم عام 1980؟",
+    "options": [
+     "جيم كاري",
+     "توم هانكس",
+     "بيل موراي",
+     "روبن ويليامز"
+    ],
+    "correct_answer": "روبن ويليامز",
+    "acceptable_answers": [],
+    "explanation": "قام روبن ويليامز ببطولة الفيلم في دور باباي، مع شيلي دوفال في دور أوليف أويل، من إخراج روبرت ألتمان."
+   }
+  }
+ },
+ {
+  "id": "P0000707",
+  "points": 300,
+  "subject": "Hotel Sidi Driss (Lars homestead)",
+  "type": "text",
+  "question": "This underground Berber house in Matmata, Tunisia, was filmed as the childhood home of which space-saga hero?",
+  "options": [],
+  "correct_answer": "Luke Skywalker",
+  "acceptable_answers": [
+   "Luke",
+   "Skywalker"
+  ],
+  "explanation": "The pit courtyard of the Hotel Sidi Driss was used as the inside of the Lars homestead, where Luke Skywalker lives with his uncle Owen and aunt Beru.",
+  "hint": "He is the farm boy who becomes a Jedi and later learns who his father is.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year was the first Star Wars film, shot partly here, released?",
+   "options": [
+    "1971",
+    "1985",
+    "1982",
+    "1977"
+   ],
+   "correct_answer": "1977",
+   "acceptable_answers": [],
+   "explanation": "George Lucas filmed here in 1976 for Star Wars, released in 1977 and later subtitled Episode IV – A New Hope.",
+   "points": 100
+  },
+  "photo": {
+   "width": 640,
+   "height": 480,
+   "author": "Acarvin at English Wikipedia",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hotel-sididriss.jpg",
+   "focus": [
+    0.42,
+    0.6
+   ],
+   "file": "P0000707_48f4d49c.jpg"
+  },
+  "source": {
+   "title": "Hotel Sidi Driss",
+   "url": "https://en.wikipedia.org/wiki/Hotel_Sidi_Driss"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "صُوّر هذا البيت البربري المحفور تحت الأرض في مطماطة بتونس على أنه بيت طفولة أي بطل من أبطال ملحمة فضائية شهيرة؟",
+   "options": [],
+   "correct_answer": "لوك سكاي ووكر",
+   "acceptable_answers": [
+    "لوك",
+    "سكاي ووكر",
+    "لوك سكايووكر"
+   ],
+   "explanation": "استُخدم الفناء المحفور لفندق سيدي إدريس كداخل منزل عائلة لارس، حيث يعيش لوك سكاي ووكر مع عمه أوين وعمته بيرو.",
+   "hint": "إنه فتى المزرعة الذي يصبح فارس جيداي ثم يكتشف من هو والده.",
+   "bonus": {
+    "question": "في أي عام عُرض أول أفلام «حرب النجوم» الذي صُوّر جزء منه هنا؟",
+    "options": [
+     "1971",
+     "1985",
+     "1982",
+     "1977"
+    ],
+    "correct_answer": "1977",
+    "acceptable_answers": [],
+    "explanation": "صوّر جورج لوكاس هنا عام 1976 فيلم «حرب النجوم» الذي عُرض عام 1977، وأُطلق عليه لاحقًا اسم «الجزء الرابع – أمل جديد»."
+   }
+  }
+ },
+ {
+  "id": "P0000708",
+  "points": 300,
+  "subject": "Wadi Rum (filming location)",
+  "type": "multiple_choice",
+  "question": "This desert valley in Jordan was a main filming location for which 1962 epic?",
+  "options": [
+   "Lawrence of Arabia",
+   "Ben-Hur",
+   "Cleopatra",
+   "Spartacus"
+  ],
+  "correct_answer": "Lawrence of Arabia",
+  "acceptable_answers": [],
+  "explanation": "David Lean filmed Lawrence of Arabia in Wadi Rum, where T. E. Lawrence fought in the Arab Revolt; this rock is even called the Seven Pillars of Wisdom after his book.",
+  "hint": "Peter O'Toole and Omar Sharif star in it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Wadi Rum stood in for the planet Jupiter in the film The Martian (2015).",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "In The Martian, Wadi Rum stood in for the planet Mars, where Matt Damon's astronaut is stranded.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_Desert,_Jordan,_The_%22Seven_Pillars_of_Wisdom%22.jpg",
+   "focus": [
+    0.3,
+    0.4
+   ],
+   "file": "P0000708_3dfc2164.jpg"
+  },
+  "source": {
+   "title": "Wadi Rum",
+   "url": "https://en.wikipedia.org/wiki/Wadi_Rum"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "كان هذا الوادي الصحراوي في الأردن موقع تصوير رئيسيًا لأي فيلم ملحمي صدر عام 1962؟",
+   "options": [
+    "لورنس العرب",
+    "بن هور",
+    "كليوباترا",
+    "سبارتاكوس"
+   ],
+   "correct_answer": "لورنس العرب",
+   "acceptable_answers": [],
+   "explanation": "صوّر ديفيد لين فيلم «لورنس العرب» في وادي رم حيث شارك ت. إ. لورنس في الثورة العربية، وتُسمّى هذه الصخرة «أعمدة الحكمة السبعة» نسبةً إلى كتابه.",
+   "hint": "من بطولة بيتر أوتول وعمر الشريف.",
+   "bonus": {
+    "question": "مثّل وادي رم كوكب المشتري في فيلم «المريخي» (The Martian) عام 2015.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "في فيلم «المريخي» مثّل وادي رم كوكب المريخ، حيث يعلق رائد الفضاء الذي يؤدي دوره مات ديمون."
+   }
+  }
+ },
+ {
+  "id": "P0000709",
+  "points": 300,
+  "subject": "Judy Garland singing 'Over the Rainbow' (The Wizard of Oz)",
+  "type": "multiple_choice",
+  "question": "In this famous farmyard scene from The Wizard of Oz (1939), which song is Judy Garland's character singing?",
+  "options": [
+   "Singin' in the Rain",
+   "Over the Rainbow",
+   "Moon River",
+   "When You Wish Upon a Star"
+  ],
+  "correct_answer": "Over the Rainbow",
+  "acceptable_answers": [],
+  "explanation": "Judy Garland, as the Kansas farm girl, sings 'Over the Rainbow' in this scene; the song won the Academy Award for Best Original Song.",
+  "hint": "She dreams of a land 'somewhere' high above the clouds.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the name of her little black dog?",
+   "options": [],
+   "correct_answer": "Toto",
+   "acceptable_answers": [],
+   "explanation": "Toto, a Cairn Terrier played by a dog named Terry, goes with her all the way to Oz.",
+   "points": 100
+  },
+  "photo": {
+   "width": 966,
+   "height": 773,
+   "author": "Trailer screenshot Licencing information : http://www.creativeclearance.com/guidelines.html#D2",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Judy_Garland_Over_the_Rainbow_2.jpg",
+   "focus": [
+    0.78,
+    0.3
+   ],
+   "file": "P0000709_34973298.jpg"
+  },
+  "source": {
+   "title": "Over the Rainbow",
+   "url": "https://en.wikipedia.org/wiki/Over_the_Rainbow"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "في هذا المشهد الشهير في المزرعة من فيلم «ساحر أوز» (1939)، ما الأغنية التي تغنيها شخصية جودي غارلاند؟",
+   "options": [
+    "الغناء تحت المطر",
+    "فوق قوس قزح (Over the Rainbow)",
+    "نهر القمر",
+    "عندما تتمنى على نجمة"
+   ],
+   "correct_answer": "فوق قوس قزح (Over the Rainbow)",
+   "acceptable_answers": [],
+   "explanation": "تغني جودي غارلاند، في دور فتاة مزرعة كانساس، أغنية «فوق قوس قزح» في هذا المشهد، وقد فازت الأغنية بجائزة الأوسكار لأفضل أغنية أصلية.",
+   "hint": "تحلم بأرض «في مكان ما» عاليًا فوق السحاب.",
+   "bonus": {
+    "question": "ما اسم كلبها الأسود الصغير؟",
+    "options": [],
+    "correct_answer": "توتو",
+    "acceptable_answers": [],
+    "explanation": "توتو كلب من فصيلة كيرن تيرير أدّت دوره كلبة اسمها تيري، ويرافقها طوال رحلتها إلى أوز."
+   }
+  }
+ },
+ {
+  "id": "P0000710",
+  "points": 400,
+  "subject": "Cinecittà film studios",
+  "type": "multiple_choice",
+  "question": "In which city is the Cinecittà film studio, whose entrance is shown here?",
+  "options": [
+   "Milan",
+   "Madrid",
+   "Paris",
+   "Rome"
+  ],
+  "correct_answer": "Rome",
+  "acceptable_answers": [],
+  "explanation": "Cinecittà ('Cinema City') opened in 1937 on the edge of Rome and is the largest film studio complex in Italy, where Fellini made many of his films.",
+  "hint": "Fellini's film La Dolce Vita is set in the same city.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which 1959 epic, famous for its chariot race, was filmed at Cinecittà?",
+   "options": [
+    "Spartacus",
+    "Ben-Hur",
+    "Lawrence of Arabia",
+    "The Ten Commandments"
+   ],
+   "correct_answer": "Ben-Hur",
+   "acceptable_answers": [],
+   "explanation": "William Wyler's Ben-Hur, which won 11 Oscars, built its huge chariot-race arena on the Cinecittà backlot.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "No machine-readable author provided. Supercazzola assumed (based on copyright claims).",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cinecitta_studios_rome_italy_entrance.jpg",
+   "focus": [
+    0.38,
+    0.6
+   ],
+   "file": "P0000710_3c7d2765.jpg"
+  },
+  "source": {
+   "title": "Cinecittà",
+   "url": "https://en.wikipedia.org/wiki/Cinecitt%C3%A0"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "في أي مدينة تقع استوديوهات «تشينيتشيتا» السينمائية الظاهر مدخلها هنا؟",
+   "options": [
+    "ميلانو",
+    "مدريد",
+    "باريس",
+    "روما"
+   ],
+   "correct_answer": "روما",
+   "acceptable_answers": [],
+   "explanation": "افتُتحت «تشينيتشيتا» (مدينة السينما) عام 1937 على أطراف روما، وهي أكبر مجمّع استوديوهات سينمائية في إيطاليا، وفيها صنع فيليني كثيرًا من أفلامه.",
+   "hint": "تدور أحداث فيلم فيليني «الحياة الحلوة» في المدينة نفسها.",
+   "bonus": {
+    "question": "أي فيلم ملحمي صدر عام 1959، اشتهر بسباق العربات، صُوّر في «تشينيتشيتا»؟",
+    "options": [
+     "سبارتاكوس",
+     "بن هور",
+     "لورنس العرب",
+     "الوصايا العشر"
+    ],
+    "correct_answer": "بن هور",
+    "acceptable_answers": [],
+    "explanation": "بنى فيلم «بن هور» لويليام وايلر، الفائز بـ11 جائزة أوسكار، ساحة سباق العربات الضخمة في أرض استوديوهات «تشينيتشيتا»."
+   }
+  }
+ },
+ {
+  "id": "P0000711",
+  "points": 400,
+  "subject": "Metropolis robot Maria (replica)",
+  "type": "multiple_choice",
+  "question": "This robot is a replica of the 'Machine-Human' from which silent science-fiction film?",
+  "options": [
+   "A Trip to the Moon",
+   "Metropolis",
+   "Aelita",
+   "Woman in the Moon"
+  ],
+  "correct_answer": "Metropolis",
+  "acceptable_answers": [],
+  "explanation": "This is a replica of the robot Maria from Metropolis (1927), the German silent film about a futuristic city; her design later inspired the film droid C-3PO.",
+  "hint": "The film is set in a futuristic city where the workers live underground.",
+  "bonus": {
+   "type": "text",
+   "question": "Which German-Austrian director made Metropolis?",
+   "options": [],
+   "correct_answer": "Fritz Lang",
+   "acceptable_answers": [
+    "Lang"
+   ],
+   "explanation": "Fritz Lang directed Metropolis for UFA; he later made M (1931) and moved to Hollywood.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Photojunkie",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Maria_1927.JPG",
+   "focus": [
+    0.41,
+    0.28
+   ],
+   "file": "P0000711_c9d288c6.jpg"
+  },
+  "source": {
+   "title": "Metropolis (1927 film)",
+   "url": "https://en.wikipedia.org/wiki/Metropolis_(1927_film)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "هذا الروبوت نسخة طبق الأصل من «الإنسان الآلي» في أي فيلم خيال علمي صامت؟",
+   "options": [
+    "رحلة إلى القمر",
+    "متروبوليس",
+    "أيليتا",
+    "امرأة على القمر"
+   ],
+   "correct_answer": "متروبوليس",
+   "acceptable_answers": [],
+   "explanation": "هذه نسخة من الروبوت «ماريا» في فيلم «متروبوليس» (1927)، الفيلم الألماني الصامت عن مدينة مستقبلية، وقد ألهم تصميمها لاحقًا الروبوت السينمائي C-3PO.",
+   "hint": "تدور أحداث الفيلم في مدينة مستقبلية يعيش عمّالها تحت الأرض.",
+   "bonus": {
+    "question": "أي مخرج ألماني نمساوي صنع فيلم «متروبوليس»؟",
+    "options": [],
+    "correct_answer": "فريتز لانغ",
+    "acceptable_answers": [
+     "لانغ",
+     "فريتز لانج",
+     "فرتز لانغ"
+    ],
+    "explanation": "أخرج فريتز لانغ «متروبوليس» لشركة UFA، ثم صنع فيلم «M» عام 1931 وانتقل لاحقًا إلى هوليوود."
+   }
+  }
+ },
+ {
+  "id": "P0000712",
+  "points": 400,
+  "subject": "Monument Valley (westerns)",
+  "type": "text",
+  "question": "Which director filmed Stagecoach, The Searchers and other classic westerns among these desert buttes?",
+  "options": [],
+  "correct_answer": "John Ford",
+  "acceptable_answers": [
+   "Ford"
+  ],
+  "explanation": "John Ford shot Stagecoach (1939), The Searchers (1956) and several other westerns in Monument Valley, making its buttes the classic image of the Wild West.",
+  "hint": "He often directed John Wayne.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Monument Valley lies on the border between Texas and Mexico.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Monument Valley lies on the Arizona-Utah border, inside the Navajo Nation.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Luca Galuzzi ( Lucag )",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:West_Mitten_Butte_-_Monument_Valley_Luca_Galuzzi_2007.jpg",
+   "focus": [
+    0.68,
+    0.3
+   ],
+   "file": "P0000712_95801dd7.jpg"
+  },
+  "source": {
+   "title": "Monument Valley",
+   "url": "https://en.wikipedia.org/wiki/Monument_Valley"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "أي مخرج صوّر أفلام «عربة البريد» و«الباحثون» وغيرها من أفلام الغرب الكلاسيكية بين هذه التلال الصخرية الصحراوية؟",
+   "options": [],
+   "correct_answer": "جون فورد",
+   "acceptable_answers": [
+    "فورد"
+   ],
+   "explanation": "صوّر جون فورد «عربة البريد» (1939) و«الباحثون» (1956) وعدة أفلام غرب أخرى في وادي المونيومنت، فأصبحت صخوره الصورة الكلاسيكية للغرب الأمريكي.",
+   "hint": "كثيرًا ما أخرج أفلامًا من بطولة جون واين.",
+   "bonus": {
+    "question": "يقع وادي المونيومنت على الحدود بين ولاية تكساس والمكسيك.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يقع وادي المونيومنت على الحدود بين ولايتي أريزونا ويوتا داخل أراضي أمة النافاهو."
+   }
+  }
+ },
+ {
+  "id": "P0000713",
+  "points": 400,
+  "subject": "Night of the Living Dead (1968 film)",
+  "type": "multiple_choice",
+  "question": "Which 1968 horror film is this still from?",
+  "options": [
+   "Rosemary's Baby",
+   "Psycho",
+   "Night of the Living Dead",
+   "The Birds"
+  ],
+  "correct_answer": "Night of the Living Dead",
+  "acceptable_answers": [],
+  "explanation": "These walking corpses come from Night of the Living Dead (1968), the low-budget black-and-white film that created the modern movie zombie.",
+  "hint": "The dead come back to life and surround a farmhouse.",
+  "bonus": {
+   "type": "text",
+   "question": "Which director made Night of the Living Dead, his first feature film?",
+   "options": [],
+   "correct_answer": "George A. Romero",
+   "acceptable_answers": [
+    "George Romero",
+    "Romero"
+   ],
+   "explanation": "George A. Romero directed it and went on to make Dawn of the Dead (1978) and other zombie films.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 736,
+   "author": "Direction and cinematography both by George A. Romero",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zombies_NightoftheLivingDead.jpg",
+   "focus": [
+    0.53,
+    0.32
+   ],
+   "file": "P0000713_29d623ec.jpg"
+  },
+  "source": {
+   "title": "Night of the Living Dead",
+   "url": "https://en.wikipedia.org/wiki/Night_of_the_Living_Dead"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "من أي فيلم رعب صدر عام 1968 هذه اللقطة؟",
+   "options": [
+    "طفل روزماري",
+    "سايكو",
+    "ليلة الموتى الأحياء",
+    "الطيور"
+   ],
+   "correct_answer": "ليلة الموتى الأحياء",
+   "acceptable_answers": [],
+   "explanation": "هذه الجثث السائرة من فيلم «ليلة الموتى الأحياء» (1968)، الفيلم منخفض الميزانية بالأبيض والأسود الذي ابتكر صورة الزومبي الحديثة في السينما.",
+   "hint": "يعود الموتى إلى الحياة ويحاصرون بيتًا ريفيًا.",
+   "bonus": {
+    "question": "أي مخرج صنع فيلم «ليلة الموتى الأحياء»، وكان أول أفلامه الطويلة؟",
+    "options": [],
+    "correct_answer": "جورج روميرو",
+    "acceptable_answers": [
+     "روميرو",
+     "جورج أ. روميرو",
+     "جورج روميرو"
+    ],
+    "explanation": "أخرجه جورج أ. روميرو، ثم صنع «فجر الموتى» (1978) وأفلام زومبي أخرى."
+   }
+  }
+ },
+ {
+  "id": "P0000714",
+  "points": 400,
+  "subject": "The General (1926 film)",
+  "type": "multiple_choice",
+  "question": "Which silent comedy about a train driver chasing his stolen locomotive is this still from?",
+  "options": [
+   "The General",
+   "Safety Last!",
+   "The Gold Rush",
+   "The Navigator"
+  ],
+  "correct_answer": "The General",
+  "acceptable_answers": [],
+  "explanation": "This still shows the hero, engineer Johnnie Gray, riding the cowcatcher of a locomotive in The General (1926), set during the American Civil War.",
+  "hint": "It is set during the American Civil War and the title is also the locomotive's name.",
+  "bonus": {
+   "type": "text",
+   "question": "Which silent comedian, famous for never smiling on screen, starred in and co-directed The General?",
+   "options": [],
+   "correct_answer": "Buster Keaton",
+   "acceptable_answers": [
+    "Keaton"
+   ],
+   "explanation": "Buster Keaton, nicknamed 'The Great Stone Face', co-directed The General with Clyde Bruckman and played the engineer Johnnie Gray.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 760,
+   "author": "Buster Keaton Productions",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Buster_Keaton_on_the_cow-catcher_in_The_General.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000714_08f37208.jpg"
+  },
+  "source": {
+   "title": "The General (1926 film)",
+   "url": "https://en.wikipedia.org/wiki/The_General_(1926_film)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "من أي فيلم كوميدي صامت عن سائق قطار يطارد قاطرته المسروقة هذه اللقطة؟",
+   "options": [
+    "الجنرال",
+    "الأمان أخيرًا",
+    "البحث عن الذهب",
+    "الملّاح"
+   ],
+   "correct_answer": "الجنرال",
+   "acceptable_answers": [],
+   "explanation": "تُظهر هذه اللقطة البطل، سائق القطار جوني غراي، على مقدمة قاطرة في فيلم «الجنرال» (1926) الذي تدور أحداثه خلال الحرب الأهلية الأمريكية.",
+   "hint": "تدور أحداثه خلال الحرب الأهلية الأمريكية، وعنوانه هو أيضًا اسم القاطرة.",
+   "bonus": {
+    "question": "أي ممثل كوميدي صامت، اشتهر بأنه لا يبتسم أبدًا على الشاشة، قام ببطولة فيلم «الجنرال» وشارك في إخراجه؟",
+    "options": [],
+    "correct_answer": "باستر كيتون",
+    "acceptable_answers": [
+     "كيتون",
+     "باستر كيتون"
+    ],
+    "explanation": "شارك باستر كيتون، الملقب بـ«الوجه الحجري العظيم»، في إخراج الفيلم مع كلايد بروكمان ولعب دور السائق جوني غراي."
+   }
+  }
+ },
+ {
+  "id": "P0000715",
+  "points": 500,
+  "subject": "Bradbury Building (Blade Runner)",
+  "type": "multiple_choice",
+  "question": "This 1893 Los Angeles atrium was the setting for the finale of which 1982 Ridley Scott science-fiction film?",
+  "options": [
+   "Tron",
+   "E.T. the Extra-Terrestrial",
+   "Blade Runner",
+   "Alien"
+  ],
+  "correct_answer": "Blade Runner",
+  "acceptable_answers": [],
+  "explanation": "The Bradbury Building's atrium was used for the decaying home of J. F. Sebastian and the final showdown between Deckard and the replicant Roy Batty.",
+  "hint": "Harrison Ford hunts runaway replicants in it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year is the original Blade Runner set?",
+   "options": [
+    "2049",
+    "2001",
+    "2019",
+    "2084"
+   ],
+   "correct_answer": "2019",
+   "acceptable_answers": [],
+   "explanation": "The 1982 film is set in a rainy Los Angeles of November 2019; its sequel is Blade Runner 2049.",
+   "points": 100
+  },
+  "photo": {
+   "width": 624,
+   "height": 1024,
+   "author": "Daniel L. Lu (user:dllu)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Bradbury_Building_dllu.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000715_ed06abf7.jpg"
+  },
+  "source": {
+   "title": "Bradbury Building",
+   "url": "https://en.wikipedia.org/wiki/Bradbury_Building"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "كان هذا البهو الذي بُني في لوس أنجلوس عام 1893 مسرحًا لنهاية أي فيلم خيال علمي لريدلي سكوت صدر عام 1982؟",
+   "options": [
+    "ترون",
+    "إي.تي. المخلوق الفضائي",
+    "بليد رنر",
+    "أليان"
+   ],
+   "correct_answer": "بليد رنر",
+   "acceptable_answers": [],
+   "explanation": "استُخدم بهو مبنى برادبري كمنزل جي. إف. سيباستيان المتهالك ومسرح للمواجهة الأخيرة بين ديكارد والنسخة البشرية روي باتي.",
+   "hint": "يطارد فيه هاريسون فورد نسخًا بشرية هاربة.",
+   "bonus": {
+    "question": "في أي عام تدور أحداث فيلم «بليد رنر» الأصلي؟",
+    "options": [
+     "2049",
+     "2001",
+     "2019",
+     "2084"
+    ],
+    "correct_answer": "2019",
+    "acceptable_answers": [],
+    "explanation": "تدور أحداث فيلم 1982 في لوس أنجلوس الممطرة في نوفمبر 2019، أما الجزء الثاني فاسمه «بليد رنر 2049»."
+   }
+  }
+ },
+ {
+  "id": "P0000716",
+  "points": 500,
+  "subject": "The Cabinet of Dr. Caligari (1920 film)",
+  "type": "multiple_choice",
+  "question": "Which German silent film, famous for its crooked painted sets, is this still from?",
+  "options": [
+   "Metropolis",
+   "Nosferatu",
+   "The Golem",
+   "The Cabinet of Dr. Caligari"
+  ],
+  "correct_answer": "The Cabinet of Dr. Caligari",
+  "acceptable_answers": [],
+  "explanation": "This is Werner Krauss as the sinister showman Caligari among the distorted painted sets of Robert Wiene's The Cabinet of Dr. Caligari (1920).",
+  "hint": "Its title character is a doctor who shows off a sleepwalker at a fair.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "This film is the classic example of which artistic movement in cinema?",
+   "options": [
+    "Surrealism",
+    "German Expressionism",
+    "Italian Neorealism",
+    "French New Wave"
+   ],
+   "correct_answer": "German Expressionism",
+   "acceptable_answers": [],
+   "explanation": "Its stylised, distorted sets and acting made Caligari the quintessential work of German Expressionist cinema.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 801,
+   "author": "Robert Wiene / Carl Mayer / Hans Janowitz",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Publicity_still_for_The_Cabinet_of_Dr._Caligari_(1920)_03.jpg",
+   "focus": [
+    0.43,
+    0.38
+   ],
+   "file": "P0000716_9697fbb5.jpg"
+  },
+  "source": {
+   "title": "The Cabinet of Dr. Caligari",
+   "url": "https://en.wikipedia.org/wiki/The_Cabinet_of_Dr._Caligari"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "من أي فيلم ألماني صامت، اشتهر بديكوراته المرسومة الملتوية، هذه اللقطة؟",
+   "options": [
+    "متروبوليس",
+    "نوسفيراتو",
+    "الغولم",
+    "عيادة الدكتور كاليغاري"
+   ],
+   "correct_answer": "عيادة الدكتور كاليغاري",
+   "acceptable_answers": [],
+   "explanation": "هذا فيرنر كراوس في دور المحتال كاليغاري وسط الديكورات المرسومة المشوّهة في فيلم روبرت فينه «عيادة الدكتور كاليغاري» (1920).",
+   "hint": "بطله طبيب يعرض رجلًا يمشي أثناء نومه في مهرجان شعبي.",
+   "bonus": {
+    "question": "يُعدّ هذا الفيلم المثال الكلاسيكي لأي حركة فنية في السينما؟",
+    "options": [
+     "السريالية",
+     "التعبيرية الألمانية",
+     "الواقعية الإيطالية الجديدة",
+     "الموجة الفرنسية الجديدة"
+    ],
+    "correct_answer": "التعبيرية الألمانية",
+    "acceptable_answers": [],
+    "explanation": "جعلت ديكوراته المشوّهة وأسلوب التمثيل فيه فيلم «كاليغاري» العمل النموذجي للسينما التعبيرية الألمانية."
+   }
+  }
+ },
+ {
+  "id": "P0000717",
+  "points": 500,
+  "subject": "Gertie the Dinosaur (1914 film)",
+  "type": "text",
+  "question": "This hand-drawn dinosaur starred in Winsor McCay's pioneering 1914 animated film. What is her name?",
+  "options": [],
+  "correct_answer": "Gertie",
+  "acceptable_answers": [
+   "Gertie the Dinosaur"
+  ],
+  "explanation": "This is an original drawing of Gertie the Dinosaur, one of the first animated cartoons to give a character a real personality.",
+  "hint": "Her name is a short form of Gertrude.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was Winsor McCay famous as before he made animated films?",
+   "options": [
+    "A stage magician",
+    "A newspaper comic-strip artist",
+    "A news photographer",
+    "An architect"
+   ],
+   "correct_answer": "A newspaper comic-strip artist",
+   "acceptable_answers": [],
+   "explanation": "McCay was already famous for his newspaper comic strip Little Nemo in Slumberland before turning to animation.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 703,
+   "author": "Winsor McCay",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gertie_the_Dinosaur_and_a_boulder.jpg",
+   "focus": [
+    0.38,
+    0.47
+   ],
+   "file": "P0000717_6ec0599f.jpg"
+  },
+  "source": {
+   "title": "Gertie the Dinosaur",
+   "url": "https://en.wikipedia.org/wiki/Gertie_the_Dinosaur"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "قام هذا الديناصور المرسوم باليد ببطولة فيلم الرسوم المتحركة الرائد لوينزر مكاي عام 1914. ما اسمها؟",
+   "options": [],
+   "correct_answer": "غيرتي",
+   "acceptable_answers": [
+    "جيرتي",
+    "غيرتي الديناصور"
+   ],
+   "explanation": "هذا رسم أصلي للديناصور غيرتي، من أوائل أفلام الرسوم المتحركة التي منحت شخصيتها طباعًا حقيقية.",
+   "hint": "اسمها اختصار لاسم «غيرترود».",
+   "bonus": {
+    "question": "بماذا اشتهر وينزر مكاي قبل أن يصنع أفلام الرسوم المتحركة؟",
+    "options": [
+     "ساحر مسرحي",
+     "رسام قصص مصورة في الصحف",
+     "مصور صحفي",
+     "مهندس معماري"
+    ],
+    "correct_answer": "رسام قصص مصورة في الصحف",
+    "acceptable_answers": [],
+    "explanation": "كان مكاي مشهورًا بقصته المصورة في الصحف «ليتل نيمو في أرض النوم» قبل أن يتجه إلى الرسوم المتحركة."
+   }
+  }
+ },
+ {
+  "id": "P0000718",
+  "points": 500,
+  "subject": "The Great Train Robbery (1903 film)",
+  "type": "multiple_choice",
+  "question": "This shot of an outlaw firing straight at the audience comes from which early silent film?",
+  "options": [
+   "A Trip to the Moon",
+   "The Great Train Robbery",
+   "The General",
+   "The Iron Horse"
+  ],
+  "correct_answer": "The Great Train Robbery",
+  "acceptable_answers": [],
+  "explanation": "In Edwin S. Porter's The Great Train Robbery, actor Justus D. Barnes, as the outlaw leader, fires his revolver directly into the camera.",
+  "hint": "It is one of the first westerns, about bandits who hold up a train.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Great Train Robbery was released in 1903.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Edwin S. Porter's 12-minute film was released by the Edison company in 1903.",
+   "points": 100
+  },
+  "photo": {
+   "width": 720,
+   "height": 576,
+   "author": "Edwin Stanton Porter",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Great_Train_Robbery_0021.jpg",
+   "focus": [
+    0.45,
+    0.38
+   ],
+   "file": "P0000718_320328eb.jpg"
+  },
+  "source": {
+   "title": "The Great Train Robbery (1903 film)",
+   "url": "https://en.wikipedia.org/wiki/The_Great_Train_Robbery_(1903_film)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "من أي فيلم صامت مبكر هذه اللقطة لخارج عن القانون يطلق النار مباشرة نحو الجمهور؟",
+   "options": [
+    "رحلة إلى القمر",
+    "سرقة القطار الكبرى",
+    "الجنرال",
+    "الحصان الحديدي"
+   ],
+   "correct_answer": "سرقة القطار الكبرى",
+   "acceptable_answers": [],
+   "explanation": "في فيلم «سرقة القطار الكبرى» لإدوين بورتر يطلق الممثل جستس بارنز، في دور زعيم العصابة، النار من مسدسه مباشرة نحو الكاميرا.",
+   "hint": "إنه من أوائل أفلام الغرب الأمريكي، عن لصوص يسطون على قطار.",
+   "bonus": {
+    "question": "عُرض فيلم «سرقة القطار الكبرى» عام 1903.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أصدرت شركة إديسون فيلم إدوين بورتر، ومدته نحو 12 دقيقة، عام 1903."
+   }
+  }
+ },
+ {
+  "id": "P0000719",
+  "points": 500,
+  "subject": "Lumière Cinématographe",
+  "type": "multiple_choice",
+  "question": "This wooden camera, which could also project films, was used for a famous first paid public film show. In which year was that show?",
+  "options": [
+   "1888",
+   "1903",
+   "1912",
+   "1895"
+  ],
+  "correct_answer": "1895",
+  "acceptable_answers": [],
+  "explanation": "Auguste and Louis Lumière's Cinématographe was used for their first paid public screening on 28 December 1895, often called the birth of cinema.",
+  "hint": "It was in the last years of the 19th century.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which of these early short films was made by the Lumière brothers?",
+   "options": [
+    "The Great Train Robbery",
+    "The Arrival of a Train",
+    "A Trip to the Moon",
+    "The Kiss"
+   ],
+   "correct_answer": "The Arrival of a Train",
+   "acceptable_answers": [],
+   "explanation": "The Lumières filmed a train arriving at La Ciotat station; The Great Train Robbery and The Kiss were Edison films and A Trip to the Moon was by Méliès.",
+   "points": 100
+  },
+  "photo": {
+   "width": 663,
+   "height": 1024,
+   "author": "Victorgrigas",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Institut_Lumi%C3%A8re_-_CINEMATOGRAPHE_Camera.jpg",
+   "focus": [
+    0.35,
+    0.25
+   ],
+   "file": "P0000719_23a1ba56.jpg"
+  },
+  "source": {
+   "title": "Auguste and Louis Lumière",
+   "url": "https://en.wikipedia.org/wiki/Auguste_and_Louis_Lumi%C3%A8re"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T09:15:05",
+  "ar": {
+   "question": "استُخدمت هذه الكاميرا الخشبية، التي كانت تعرض الأفلام أيضًا، في أول عرض سينمائي عام مدفوع شهير. في أي عام كان ذلك العرض؟",
+   "options": [
+    "1888",
+    "1903",
+    "1912",
+    "1895"
+   ],
+   "correct_answer": "1895",
+   "acceptable_answers": [],
+   "explanation": "استُخدم جهاز «السينماتوغراف» للأخوين أوغست ولويس لوميير في أول عرض عام مدفوع لهما في 28 ديسمبر 1895، ويُعدّ كثيرًا ميلاد السينما.",
+   "hint": "كان ذلك في السنوات الأخيرة من القرن التاسع عشر.",
+   "bonus": {
+    "question": "أي من هذه الأفلام القصيرة المبكرة صنعه الأخوان لوميير؟",
+    "options": [
+     "سرقة القطار الكبرى",
+     "وصول قطار",
+     "رحلة إلى القمر",
+     "القبلة"
+    ],
+    "correct_answer": "وصول قطار",
+    "acceptable_answers": [],
+    "explanation": "صوّر الأخوان لوميير قطارًا يصل إلى محطة لاسيوتا، أما «سرقة القطار الكبرى» و«القبلة» فمن أفلام إديسون، و«رحلة إلى القمر» لميلييس."
+   }
+  }
+ }
+]

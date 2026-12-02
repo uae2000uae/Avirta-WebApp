@@ -43,17 +43,20 @@
         {% endif %}
     </div>
 
-    {% if is_host and not room.is_board_completed() %}
+    {# After points are given the host moves on with Next Question. Scores opened
+       from the Leaderboard command in the middle of a question (?from=menu), and
+       every other player, only get the way back to the board. #}
+    {% set from_menu = request.args.get('from') == 'menu' %}
+    {% if is_host and not from_menu and not room.is_board_completed() %}
         <form action="{{ url_for('fastest_next_question') }}" method="post" class="form-actions clear">
             <input type="hidden" name="room_id" value="{{ room.room_id }}">
             <button type="submit" class="button">{{ bi('Next Question', 'السؤال التالي') }}</button>
         </form>
     {% endif %}
 
-    {% if not is_host and not room.is_board_completed() %}
-        {# The host moves on with Next Question; other players need a way back. #}
+    {% if (from_menu or not is_host) and not room.is_board_completed() %}
         <div class="form-actions">
-            <a href="{{ url_for('fastest_play', room_id=room.room_id) }}" class="button">{{ bi('Back to game', 'العودة إلى اللعبة') }}</a>
+            <a href="{{ url_for('fastest_play', room_id=room.room_id) }}" class="button">{{ bi('Back to the board', 'العودة إلى اللوحة') }}</a>
         </div>
     {% endif %}
 

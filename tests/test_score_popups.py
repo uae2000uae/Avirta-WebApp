@@ -86,3 +86,13 @@ def test_every_game_board_has_a_scores_button(client, rooms):
             with client.session_transaction() as s:
                 s["room_id"] = FASTEST
         assert "data-score-popup" in client.get(page).get_data(as_text=True), page
+
+
+def test_fastest_scores_from_the_menu_offer_the_way_back_not_next_question(client, rooms):
+    rooms["fastest"].board = {"geo": {300: [{"id": "QF2", "points": 300}]}}      # the game is not over
+    with client.session_transaction() as s:
+        s["room_id"], s["player_name"] = FASTEST, "Host"
+    after_points = client.get(f"/fastest/leaderboard/{FASTEST}?popup=1").get_data(as_text=True)
+    assert "Next Question" in after_points and "Back to the board" not in after_points
+    from_menu = client.get(f"/fastest/leaderboard/{FASTEST}?popup=1&from=menu").get_data(as_text=True)
+    assert "Next Question" not in from_menu and "Back to the board" in from_menu

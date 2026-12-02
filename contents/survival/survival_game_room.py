@@ -99,4 +99,4 @@ class SurvivalGameRoom(QuizStageRoom):
                  'out': self.lives.get(p, 0) <= 0} for p in ranked]
 
     def _chips(self):
-        return [{'label': 'Still in', 'value': f'{len(self.alive_players())} / {len(self.players)}'}]
+        return []      # the player table says how many are still in (its caption)

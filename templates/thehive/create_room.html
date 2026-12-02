@@ -17,9 +17,9 @@
   <form method="post" action="{{ url_for('hex_create_room') }}" class="form-group-xx setup-form" data-hive-form>
     <fieldset class="form-step">
       <legend><span class="step-num">1</span> Room and teams</legend>
-      <div class="form-group-equal-md">
+      <div class="form-group-equal-md field-full">
         <label for="room_name">Room name</label>
-        <input id="room_name" type="text" name="room_name" required placeholder="Game room title">
+        <input id="room_name" type="text" name="room_name" required placeholder="Game room title" value="Game Room" data-default="Game Room">
       </div>
       <div class="form-group-equal-sm">
         <label for="team_a"><span class="team-dot team-dot-a" aria-hidden="true"></span>Blue team name</label>
@@ -44,7 +44,11 @@
     {# Tag chips: same rule as the other games' filter. Tags in one group
        (Language, Topic) widen the choice, different groups narrow it. #}
     <fieldset class="form-step">
-      <legend><span class="step-num">3</span> Topics</legend>
+      {# The question count sits at the right end of the step title. #}
+      <legend class="legend-split"><span class="step-num">3</span> Topics
+        {# English, the number in the middle, Arabic (filled by the script below). #}
+        <span class="field-hint hive-pool" aria-live="polite"><span>questions from every category</span><span lang="ar" dir="rtl">الأسئلة من كل الفئات</span></span>
+      </legend>
       {% for group in tag_groups %}
       <div class="chip-group" role="group" aria-label="{{ 'Language' if group.id == 'language' else 'Topic' }}">
         {% for tag in group.tags %}
@@ -53,7 +57,6 @@
         {% endfor %}
       </div>
       {% endfor %}
-      <p class="field-hint hive-pool" aria-live="polite">No tag chosen: questions come from every category. | <span lang="ar" dir="rtl">بلا وسوم: الأسئلة من كل الفئات.</span></p>
     </fieldset>
 
     <div class="form-actions">
@@ -71,13 +74,22 @@
   const submit = form.querySelector('button[type="submit"]');
   const values = (name) => Array.from(form.querySelectorAll('input[name="' + name + '"]:checked')).map(n => n.value);
 
-  function say(en, ar, short) {
+  // English, then the number in the middle (bold, brass), then Arabic.
+  function say(en, count, ar, short) {
     hint.classList.toggle('is-short', short);
     submit.disabled = short;
-    hint.textContent = en + ' | ';
-    const s = document.createElement('span');
-    s.lang = 'ar'; s.dir = 'rtl'; s.textContent = ar;
-    hint.append(s);
+    const english = document.createElement('span');
+    english.textContent = en;
+    const arabic = document.createElement('span');
+    arabic.lang = 'ar'; arabic.dir = 'rtl'; arabic.textContent = ar;
+    hint.replaceChildren(english);
+    if (count !== null) {
+      const number = document.createElement('strong');
+      number.className = 'hive-pool-count';
+      number.textContent = count;
+      hint.append(number);
+    }
+    hint.append(arabic);
   }
 
   // The board needs 25 questions from the categories the tags allow.
@@ -91,10 +103,10 @@
       .then(r => r.json())
       .then(d => {
         if (ticket !== latest) return;
-        if (!d.categories) return say('No category has all the chosen tags. Choose different tags.', 'لا توجد فئة تطابق كل الوسوم المختارة.', true);
-        if (!d.enough) return say('Only ' + d.count + ' matching questions; the board needs ' + BOARD + '. Choose more tags or point values.', 'الأسئلة غير كافية للوحة.', true);
+        if (!d.categories) return say('No category has all the chosen tags', null, 'لا توجد فئة تطابق كل الوسوم المختارة', true);
+        if (!d.enough) return say('questions, the board needs ' + BOARD, d.count, 'أسئلة غير كافية للوحة', true);
         const where = tags.length ? d.categories + (d.categories === 1 ? ' category' : ' categories') : 'every category';
-        say(d.count + ' questions from ' + where + '.', tags.length ? 'أسئلة كافية من الفئات المطابقة.' : 'الأسئلة من كل الفئات.', false);
+        say('questions from ' + where, d.count, tags.length ? 'أسئلة من الفئات المطابقة' : 'الأسئلة من كل الفئات', false);
       })
       .catch(() => {});
   }

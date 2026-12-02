@@ -1,0 +1,3533 @@
+[
+ {
+  "id": "P0000620",
+  "points": 100,
+  "subject": "UAE (wind tower in Al Fahidi, old Dubai)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "United Arab Emirates",
+   "Oman",
+   "Kuwait",
+   "Iraq"
+  ],
+  "correct_answer": "United Arab Emirates",
+  "acceptable_answers": [],
+  "explanation": "A square wind tower (barjeel) rising above coral-and-gypsum houses with wooden balconies marks the Al Fahidi (Bastakiya) quarter of old Dubai in the UAE.",
+  "hint": "The country is a federation of seven emirates.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This country was formed as a federation in 1981.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The United Arab Emirates was formed on 2 December 1971.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Fabio Achilli from Milano, Italy",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bastakiya,_Old_Dubai_(8970753529).jpg",
+   "focus": [
+    0.36,
+    0.45
+   ],
+   "file": "P0000620_6ed02919.jpg"
+  },
+  "source": {
+   "title": "Al Fahidi Historical Neighbourhood",
+   "url": "https://en.wikipedia.org/wiki/Al_Fahidi_Historical_Neighbourhood"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "الإمارات العربية المتحدة",
+    "عُمان",
+    "الكويت",
+    "العراق"
+   ],
+   "correct_answer": "الإمارات العربية المتحدة",
+   "acceptable_answers": [],
+   "explanation": "البرجيل المربّع الذي يعلو البيوت المبنية من الحجر المرجاني والجص ذات الشرفات الخشبية يميّز حي الفهيدي (البستكية) في دبي القديمة بالإمارات.",
+   "hint": "البلد اتحاد يضم سبع إمارات.",
+   "bonus": {
+    "question": "تأسس هذا البلد اتحادًا عام 1981.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تأسست دولة الإمارات العربية المتحدة في 2 ديسمبر 1971."
+   }
+  }
+ },
+ {
+  "id": "P0000621",
+  "points": 100,
+  "subject": "Turkey (cave house among fairy chimneys in Göreme)",
+  "type": "text",
+  "question": "In which country was this photo taken?",
+  "options": [],
+  "correct_answer": "Turkey",
+  "acceptable_answers": [
+   "Türkiye",
+   "Turkiye"
+  ],
+  "explanation": "Houses built into and carved out of soft volcanic rock cones ('fairy chimneys') are the hallmark of Göreme in the Cappadocia region of central Turkey.",
+  "hint": "The region is famous for sunrise hot-air balloon flights.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the capital of this country?",
+   "options": [
+    "Ankara",
+    "Istanbul",
+    "Izmir",
+    "Bursa"
+   ],
+   "correct_answer": "Ankara",
+   "acceptable_answers": [],
+   "explanation": "Ankara has been the capital of Turkey since 1923; Istanbul is its largest city.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "calflier001",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:LOCAL_CAVE_HOUSE_HOTEL_GOREME_VILLAGE_CAPPADOCIA_CENTRAL_TURKEY_OCT_2011_(6363001681).jpg",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "file": "P0000621_126deaf6.jpg"
+  },
+  "source": {
+   "title": "Göreme",
+   "url": "https://en.wikipedia.org/wiki/G%C3%B6reme"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [],
+   "correct_answer": "تركيا",
+   "acceptable_answers": [
+    "تركيه"
+   ],
+   "explanation": "البيوت المبنية داخل مخاريط الصخر البركاني اللين («مداخن الجنيات») والمنحوتة فيها هي السمة المميزة لبلدة غوريمه في منطقة كابادوكيا وسط تركيا.",
+   "hint": "تشتهر المنطقة برحلات المناطيد عند شروق الشمس.",
+   "bonus": {
+    "question": "ما عاصمة هذا البلد؟",
+    "options": [
+     "أنقرة",
+     "إسطنبول",
+     "إزمير",
+     "بورصة"
+    ],
+    "correct_answer": "أنقرة",
+    "acceptable_answers": [],
+    "explanation": "أنقرة عاصمة تركيا منذ عام 1923، أما إسطنبول فهي أكبر مدنها."
+   }
+  }
+ },
+ {
+  "id": "P0000622",
+  "points": 100,
+  "subject": "Jeddah (coral-stone house with roshan windows in Al-Balad)",
+  "type": "multiple_choice",
+  "question": "In which city was this photo taken?",
+  "options": [
+   "Jeddah",
+   "Muscat",
+   "Sanaa",
+   "Alexandria"
+  ],
+  "correct_answer": "Jeddah",
+  "acceptable_answers": [],
+  "explanation": "Tall coral-stone houses with wooden latticed bay windows (roshan) are the hallmark of Al-Balad, the historic heart of Jeddah in Saudi Arabia.",
+  "hint": "The city is a Red Sea port, long the gateway for pilgrims to Mecca.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Historic Jeddah was added to the UNESCO World Heritage List in 2014.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "'Historic Jeddah, the Gate to Makkah' was inscribed as a World Heritage Site in 2014.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "xiquinhosilva",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Old_Jeddah_-_55362214124.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "file": "P0000622_7127d84c.jpg"
+  },
+  "source": {
+   "title": "Al-Balad, Jeddah",
+   "url": "https://en.wikipedia.org/wiki/Al-Balad,_Jeddah"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي مدينة التُقطت هذه الصورة؟",
+   "options": [
+    "جدة",
+    "مسقط",
+    "صنعاء",
+    "الإسكندرية"
+   ],
+   "correct_answer": "جدة",
+   "acceptable_answers": [],
+   "explanation": "البيوت العالية المبنية من الحجر المرجاني ذات الرواشين الخشبية هي السمة المميزة لحي البلد، قلب جدة التاريخي في السعودية.",
+   "hint": "المدينة ميناء على البحر الأحمر، وكانت طويلًا بوابة الحجاج إلى مكة.",
+   "bonus": {
+    "question": "أُدرجت جدة التاريخية في قائمة التراث العالمي لليونسكو عام 2014.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أُدرج موقع «جدة التاريخية، بوابة مكة» في قائمة التراث العالمي عام 2014."
+   }
+  }
+ },
+ {
+  "id": "P0000623",
+  "points": 100,
+  "subject": "India (houseboats on the Kerala backwaters)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "India",
+   "Sri Lanka",
+   "Bangladesh",
+   "Thailand"
+  ],
+  "correct_answer": "India",
+  "acceptable_answers": [],
+  "explanation": "Thatch-roofed rice-barge houseboats (kettuvallam) gliding along palm-fringed lagoons are the famous backwaters of south-western India.",
+  "hint": "This country is the world's largest democracy by number of voters.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which state of this country are these backwaters?",
+   "options": [
+    "Kerala",
+    "Goa",
+    "Punjab",
+    "Rajasthan"
+   ],
+   "correct_answer": "Kerala",
+   "acceptable_answers": [],
+   "explanation": "The backwaters are a network of lagoons and canals along the coast of Kerala.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kerala_backwaters,_Houseboats,_India.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000623_c668b1c7.jpg"
+  },
+  "source": {
+   "title": "Kerala backwaters",
+   "url": "https://en.wikipedia.org/wiki/Kerala_backwaters"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "الهند",
+    "سريلانكا",
+    "بنغلاديش",
+    "تايلاند"
+   ],
+   "correct_answer": "الهند",
+   "acceptable_answers": [],
+   "explanation": "قوارب البيوت ذات السقوف المصنوعة من القش، المأخوذة عن قوارب نقل الأرز (كتوفالام)، وهي تنساب في بحيرات تحفّها أشجار النخيل هي المياه الخلفية الشهيرة في جنوب غرب الهند.",
+   "hint": "يُعدّ هذا البلد أكبر ديمقراطية في العالم من حيث عدد الناخبين.",
+   "bonus": {
+    "question": "في أي ولاية من هذا البلد تقع هذه المياه الخلفية؟",
+    "options": [
+     "كيرالا",
+     "غوا",
+     "البنجاب",
+     "راجستان"
+    ],
+    "correct_answer": "كيرالا",
+    "acceptable_answers": [],
+    "explanation": "المياه الخلفية شبكة من البحيرات والقنوات على ساحل ولاية كيرالا."
+   }
+  }
+ },
+ {
+  "id": "P0000624",
+  "points": 100,
+  "subject": "Japan (machiya townhouses in a Kyoto lane)",
+  "type": "text",
+  "question": "In which country was this photo taken?",
+  "options": [],
+  "correct_answer": "Japan",
+  "acceptable_answers": [
+   "Nippon",
+   "Nihon"
+  ],
+  "explanation": "Wooden machiya townhouses with slatted lattice fronts, bamboo blinds, grey-tiled eaves and a red paper lantern line this stone-paved lane in Gion, Kyoto, Japan.",
+  "hint": "This island country is known as the Land of the Rising Sun.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the currency of this country?",
+   "options": [],
+   "correct_answer": "Yen",
+   "acceptable_answers": [
+    "Japanese yen"
+   ],
+   "explanation": "Japan's currency is the yen.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "lumoplank",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Streets_of_Gion,_Kyoto_-_Gion7712.jpg",
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "file": "P0000624_e5475805.jpg"
+  },
+  "source": {
+   "title": "Gion",
+   "url": "https://en.wikipedia.org/wiki/Gion"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [],
+   "correct_answer": "اليابان",
+   "acceptable_answers": [
+    "يابان"
+   ],
+   "explanation": "بيوت الماتشيا الخشبية ذات الواجهات الشبكية والستائر الخيزرانية والأفاريز المكسوّة بالقرميد الرمادي وفانوس ورقي أحمر تصطف على هذا الزقاق المرصوف بالحجر في حي غيون بكيوتو في اليابان.",
+   "hint": "يُعرف هذا البلد الجزري ببلاد الشمس المشرقة.",
+   "bonus": {
+    "question": "ما عملة هذا البلد؟",
+    "options": [],
+    "correct_answer": "الين",
+    "acceptable_answers": [
+     "ين",
+     "الين الياباني"
+    ],
+    "explanation": "عملة اليابان هي الين."
+   }
+  }
+ },
+ {
+  "id": "P0000625",
+  "points": 100,
+  "subject": "London (classic black cab)",
+  "type": "text",
+  "question": "In which city is this type of taxi most famous?",
+  "options": [],
+  "correct_answer": "London",
+  "acceptable_answers": [
+   "London, England"
+  ],
+  "explanation": "The tall, rounded black taxi with an orange TAXI roof light is the famous black cab (hackney carriage) of London.",
+  "hint": "Its drivers must pass a famously hard street-knowledge test called 'The Knowledge'.",
+  "bonus": {
+   "type": "text",
+   "question": "Which river flows through this city?",
+   "options": [],
+   "correct_answer": "Thames",
+   "acceptable_answers": [
+    "River Thames",
+    "The Thames"
+   ],
+   "explanation": "The River Thames flows through the centre of London.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 643,
+   "author": "Colin Smith",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:London_-_Black_Cab_-_geograph.org.uk_-_7762020.jpg",
+   "focus": [
+    0.6,
+    0.38
+   ],
+   "file": "P0000625_78d1102a.jpg"
+  },
+  "source": {
+   "title": "Hackney carriage",
+   "url": "https://en.wikipedia.org/wiki/Hackney_carriage"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي مدينة تشتهر سيارة الأجرة من هذا النوع؟",
+   "options": [],
+   "correct_answer": "لندن",
+   "acceptable_answers": [
+    "لندن البريطانية"
+   ],
+   "explanation": "سيارة الأجرة السوداء العالية ذات الشكل المستدير وضوء «تاكسي» البرتقالي على سقفها هي «الكاب الأسود» الشهير في لندن.",
+   "hint": "على سائقيها اجتياز اختبار صعب جدًا لمعرفة الشوارع يُسمّى «المعرفة».",
+   "bonus": {
+    "question": "ما النهر الذي يجري في هذه المدينة؟",
+    "options": [],
+    "correct_answer": "التايمز",
+    "acceptable_answers": [
+     "نهر التايمز"
+    ],
+    "explanation": "يجري نهر التايمز في وسط لندن."
+   }
+  }
+ },
+ {
+  "id": "P0000626",
+  "points": 100,
+  "subject": "Morocco (covered souk in the Marrakesh medina)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Morocco",
+   "Tunisia",
+   "Algeria",
+   "Egypt"
+  ],
+  "correct_answer": "Morocco",
+  "acceptable_answers": [],
+  "explanation": "This is Souk Semmarine, a covered market street in the medina of Marrakesh, Morocco, with lanterns, djellabas and reed-shaded alleys.",
+  "hint": "The country's red city lies at the foot of the Atlas Mountains.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the currency of this country?",
+   "options": [
+    "Dirham",
+    "Dinar",
+    "Riyal",
+    "Pound"
+   ],
+   "correct_answer": "Dirham",
+   "acceptable_answers": [],
+   "explanation": "Morocco's currency is the Moroccan dirham.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 681,
+   "author": "DimiTalen",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Covered_Souk_Semmarine,_Marrakech,_2008.jpg",
+   "focus": [
+    0.3,
+    0.3
+   ],
+   "file": "P0000626_479aa811.jpg"
+  },
+  "source": {
+   "title": "Marrakesh",
+   "url": "https://en.wikipedia.org/wiki/Marrakesh"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "المغرب",
+    "تونس",
+    "الجزائر",
+    "مصر"
+   ],
+   "correct_answer": "المغرب",
+   "acceptable_answers": [],
+   "explanation": "هذا سوق السمّارين، شارع سوق مسقوف في مدينة مراكش القديمة بالمغرب، تملؤه الفوانيس والجلابيب.",
+   "hint": "مدينته الحمراء تقع عند سفح جبال الأطلس.",
+   "bonus": {
+    "question": "ما عملة هذا البلد؟",
+    "options": [
+     "الدرهم",
+     "الدينار",
+     "الريال",
+     "الجنيه"
+    ],
+    "correct_answer": "الدرهم",
+    "acceptable_answers": [],
+    "explanation": "عملة المغرب هي الدرهم المغربي."
+   }
+  }
+ },
+ {
+  "id": "P0000627",
+  "points": 100,
+  "subject": "Greece (whitewashed alley on a Cycladic island)",
+  "type": "text",
+  "question": "In which country was this photo taken?",
+  "options": [],
+  "correct_answer": "Greece",
+  "acceptable_answers": [
+   "Hellas",
+   "Hellenic Republic"
+  ],
+  "explanation": "A narrow alley of whitewashed cube houses with blue and green shutters, bougainvillea and white-outlined paving stones is typical of the Cycladic islands of Greece - this is Mykonos town.",
+  "hint": "The country has thousands of islands in the Aegean and Ionian seas.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the capital of this country?",
+   "options": [],
+   "correct_answer": "Athens",
+   "acceptable_answers": [
+    "Athina"
+   ],
+   "explanation": "Athens is the capital and largest city of Greece.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Warren LeMay from Chicago, IL, United States",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chora_Alley,_Mykonos,_Greece_(53507006500).jpg",
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "file": "P0000627_b4534a6a.jpg"
+  },
+  "source": {
+   "title": "Mykonos",
+   "url": "https://en.wikipedia.org/wiki/Mykonos"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [],
+   "correct_answer": "اليونان",
+   "acceptable_answers": [
+    "يونان"
+   ],
+   "explanation": "زقاق ضيق بين بيوت مكعّبة مطلية بالأبيض بنوافذ زرقاء وخضراء وزهور الجهنمية وبلاط محدد بالأبيض من سمات جزر الكيكلادس في اليونان، وهذه بلدة ميكونوس.",
+   "hint": "لهذا البلد آلاف الجزر في بحري إيجه والأيوني.",
+   "bonus": {
+    "question": "ما عاصمة هذا البلد؟",
+    "options": [],
+    "correct_answer": "أثينا",
+    "acceptable_answers": [
+     "اثينا"
+    ],
+    "explanation": "أثينا عاصمة اليونان وأكبر مدنها."
+   }
+  }
+ },
+ {
+  "id": "P0000628",
+  "points": 100,
+  "subject": "New York City (yellow cabs on a Manhattan avenue)",
+  "type": "text",
+  "question": "In which city was this photo taken?",
+  "options": [],
+  "correct_answer": "New York",
+  "acceptable_answers": [
+   "New York City",
+   "NYC",
+   "NY",
+   "Manhattan"
+  ],
+  "explanation": "Yellow medallion taxis filling a wide, straight avenue between high-rise blocks are the classic street scene of Manhattan, New York City.",
+  "hint": "The city is nicknamed the Big Apple.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Into how many boroughs is this city divided?",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "9"
+   ],
+   "correct_answer": "5",
+   "acceptable_answers": [],
+   "explanation": "New York City has five boroughs: Manhattan, Brooklyn, Queens, the Bronx and Staten Island.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 563,
+   "author": "Matt Kieffer",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yellow_Taxi_Cabs,_New_York.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0000628_22486385.jpg"
+  },
+  "source": {
+   "title": "Taxis of New York City",
+   "url": "https://en.wikipedia.org/wiki/Taxis_of_New_York_City"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي مدينة التُقطت هذه الصورة؟",
+   "options": [],
+   "correct_answer": "نيويورك",
+   "acceptable_answers": [
+    "مانهاتن",
+    "نيو يورك"
+   ],
+   "explanation": "سيارات الأجرة الصفراء التي تملأ جادة واسعة مستقيمة بين المباني العالية هي المشهد الكلاسيكي لشوارع مانهاتن في مدينة نيويورك.",
+   "hint": "تُلقَّب هذه المدينة بالتفاحة الكبيرة.",
+   "bonus": {
+    "question": "إلى كم حيًّا إداريًّا (بورو) تنقسم هذه المدينة؟",
+    "options": [
+     "3",
+     "5",
+     "7",
+     "9"
+    ],
+    "correct_answer": "5",
+    "acceptable_answers": [],
+    "explanation": "تنقسم مدينة نيويورك إلى 5 أحياء: مانهاتن وبروكلين وكوينز والبرونكس وستاتن آيلاند."
+   }
+  }
+ },
+ {
+  "id": "P0000629",
+  "points": 100,
+  "subject": "Oman (kuma caps and incense burners in a souq)",
+  "type": "text",
+  "question": "In which country was this photo taken?",
+  "options": [],
+  "correct_answer": "Oman",
+  "acceptable_answers": [
+   "Sultanate of Oman"
+  ],
+  "explanation": "Stacks of brightly embroidered kuma caps, the everyday cap Omani men wear with the dishdasha, and clay incense burners fill this stall in Muttrah Souq, Muscat.",
+  "hint": "The country is ruled by a sultan.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Frankincense, burned in incense burners like these, comes from trees growing in this country's Dhofar region.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Boswellia sacra frankincense trees grow in Dhofar, in southern Oman; its frankincense sites are a World Heritage Site.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Dr. Thomas Liptak",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Oman,_Muscat,_Mutrah_Souq,_Kuma.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "file": "P0000629_8f543916.jpg"
+  },
+  "source": {
+   "title": "Kuma (hat)",
+   "url": "https://en.wikipedia.org/wiki/Kuma_(hat)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [],
+   "correct_answer": "عُمان",
+   "acceptable_answers": [
+    "عمان",
+    "سلطنة عمان"
+   ],
+   "explanation": "أكوام الكمّة المطرّزة بالألوان، وهي القبعة اليومية التي يلبسها الرجال العُمانيون مع الدشداشة، والمباخر الفخارية تملأ هذا المحل في سوق مطرح بمسقط.",
+   "hint": "يحكم هذا البلد سلطان.",
+   "bonus": {
+    "question": "يأتي اللبان، الذي يُحرق في مباخر كهذه، من أشجار تنمو في منطقة ظفار في هذا البلد.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تنمو أشجار اللبان في ظفار جنوب عُمان، ومواقع اللبان فيها مدرجة في قائمة التراث العالمي."
+   }
+  }
+ },
+ {
+  "id": "P0000630",
+  "points": 100,
+  "subject": "Pakistan (painted truck art)",
+  "type": "text",
+  "question": "In which country is this style of decorated truck a famous folk art?",
+  "options": [],
+  "correct_answer": "Pakistan",
+  "acceptable_answers": [
+   "Islamic Republic of Pakistan"
+  ],
+  "explanation": "Trucks covered from bumper to roof in hand-painted flowers, peacock-bright patterns, mirrors, chains and tassels are the celebrated 'truck art' of Pakistan.",
+  "hint": "The country became independent in 1947, together with its larger neighbour.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the capital of this country?",
+   "options": [
+    "Islamabad",
+    "Karachi",
+    "Lahore",
+    "Peshawar"
+   ],
+   "correct_answer": "Islamabad",
+   "acceptable_answers": [],
+   "explanation": "Islamabad is the capital of Pakistan; Karachi is its largest city.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Baharwassan",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Truck_Art_of_Pakistan.jpg",
+   "focus": [
+    0.55,
+    0.75
+   ],
+   "file": "P0000630_1a822b22.jpg"
+  },
+  "source": {
+   "title": "Truck art in South Asia",
+   "url": "https://en.wikipedia.org/wiki/Truck_art_in_South_Asia"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد يُعدّ هذا النوع من الشاحنات المزخرفة فنًا شعبيًا شهيرًا؟",
+   "options": [],
+   "correct_answer": "باكستان",
+   "acceptable_answers": [
+    "الباكستان"
+   ],
+   "explanation": "الشاحنات المغطاة من المصد حتى السقف بالزهور المرسومة يدويًا والنقوش الزاهية والمرايا والسلاسل والشراشيب هي «فن الشاحنات» الشهير في باكستان.",
+   "hint": "استقل هذا البلد عام 1947 مع جاره الأكبر.",
+   "bonus": {
+    "question": "ما عاصمة هذا البلد؟",
+    "options": [
+     "إسلام آباد",
+     "كراتشي",
+     "لاهور",
+     "بيشاور"
+    ],
+    "correct_answer": "إسلام آباد",
+    "acceptable_answers": [],
+    "explanation": "إسلام آباد عاصمة باكستان، أما كراتشي فهي أكبر مدنها."
+   }
+  }
+ },
+ {
+  "id": "P0000631",
+  "points": 100,
+  "subject": "Yemen (tower houses of Old Sanaa)",
+  "type": "text",
+  "question": "In which country was this photo taken?",
+  "options": [],
+  "correct_answer": "Yemen",
+  "acceptable_answers": [
+   "Republic of Yemen"
+  ],
+  "explanation": "Many-storeyed brick tower houses trimmed with white gypsum friezes and arched windows are the unmistakable style of the old city of Sanaa in Yemen.",
+  "hint": "The country lies at the southern tip of the Arabian Peninsula.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What are the arched, coloured-glass or alabaster fanlights above these windows called?",
+   "options": [
+    "Qamariya",
+    "Mashrabiya",
+    "Roshan",
+    "Shanasheel"
+   ],
+   "correct_answer": "Qamariya",
+   "acceptable_answers": [],
+   "explanation": "The qamariya (from qamar, moon) is the half-moon fanlight typical of Yemeni houses.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Dan from Brussels, Europe",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tower-Houses_in_Old_Sana%27a_(%D8%B5%D9%86%D8%B9%D8%A7%D8%A1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9)_(2286023513).jpg",
+   "focus": [
+    0.62,
+    0.3
+   ],
+   "file": "P0000631_3adb5da5.jpg"
+  },
+  "source": {
+   "title": "Old City of Sana'a",
+   "url": "https://en.wikipedia.org/wiki/Old_City_of_Sana%27a"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [],
+   "correct_answer": "اليمن",
+   "acceptable_answers": [
+    "يمن"
+   ],
+   "explanation": "البيوت البرجية المتعددة الطوابق المبنية بالآجر والمزخرفة بأفاريز الجص الأبيض والنوافذ المقوّسة هي الطراز المميز لمدينة صنعاء القديمة في اليمن.",
+   "hint": "يقع البلد في الطرف الجنوبي من شبه الجزيرة العربية.",
+   "bonus": {
+    "question": "ما اسم النوافذ العلوية المقوّسة المصنوعة من الزجاج الملوّن أو المرمر فوق هذه النوافذ؟",
+    "options": [
+     "القمرية",
+     "المشربية",
+     "الروشن",
+     "الشناشيل"
+    ],
+    "correct_answer": "القمرية",
+    "acceptable_answers": [],
+    "explanation": "القمرية (من القمر) نافذة علوية نصف دائرية من سمات البيوت اليمنية."
+   }
+  }
+ },
+ {
+  "id": "P0000632",
+  "points": 100,
+  "subject": "Tunisia (whitewashed lane in Sidi Bou Said)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Tunisia",
+   "Greece",
+   "Morocco",
+   "Algeria"
+  ],
+  "correct_answer": "Tunisia",
+  "acceptable_answers": [],
+  "explanation": "White walls, bright blue doors and an arch striped in black and white are the signature of Sidi Bou Said, a clifftop village on the Tunisian coast.",
+  "hint": "The ancient city of Carthage lies in this country.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The capital of this country is Sfax.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Tunisia's capital is Tunis; Sfax is its second-largest city.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Zinneke",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said_street_scene_2.JPG",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "file": "P0000632_4f2e95e9.jpg"
+  },
+  "source": {
+   "title": "Sidi Bou Said",
+   "url": "https://en.wikipedia.org/wiki/Sidi_Bou_Said"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "تونس",
+    "اليونان",
+    "المغرب",
+    "الجزائر"
+   ],
+   "correct_answer": "تونس",
+   "acceptable_answers": [],
+   "explanation": "الجدران البيضاء والأبواب الزرقاء الزاهية والقوس المخطط بالأسود والأبيض هي السمة المميزة لسيدي بوسعيد، القرية القائمة على جرف فوق الساحل التونسي.",
+   "hint": "تقع مدينة قرطاج القديمة في هذا البلد.",
+   "bonus": {
+    "question": "عاصمة هذا البلد هي صفاقس.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "عاصمة تونس هي مدينة تونس، أما صفاقس فهي ثاني أكبر مدنها."
+   }
+  }
+ },
+ {
+  "id": "P0000633",
+  "points": 100,
+  "subject": "Netherlands (tulip fields in the Bollenstreek)",
+  "type": "text",
+  "question": "In which country was this photo taken?",
+  "options": [],
+  "correct_answer": "Netherlands",
+  "acceptable_answers": [
+   "Holland",
+   "The Netherlands"
+  ],
+  "explanation": "Endless straight rows of red tulips in flat, sandy bulb fields are the springtime scene of the Bollenstreek bulb region of the Netherlands.",
+  "hint": "Much of this country lies below sea level.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the capital of this country?",
+   "options": [],
+   "correct_answer": "Amsterdam",
+   "acceptable_answers": [],
+   "explanation": "Amsterdam is the capital of the Netherlands, although the government sits in The Hague.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "acediscovery",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Red-Tulip_Fields-Bollenstreek_Hillegom.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000633_2fdb561f.jpg"
+  },
+  "source": {
+   "title": "Bollenstreek",
+   "url": "https://en.wikipedia.org/wiki/Bollenstreek"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [],
+   "correct_answer": "هولندا",
+   "acceptable_answers": [
+    "هولاندا",
+    "الأراضي المنخفضة"
+   ],
+   "explanation": "صفوف مستقيمة لا تنتهي من زهور التوليب الحمراء في حقول بصيلات مستوية رملية هي مشهد الربيع في منطقة البصيلات (بولينستريك) في هولندا.",
+   "hint": "يقع جزء كبير من هذا البلد تحت مستوى سطح البحر.",
+   "bonus": {
+    "question": "ما عاصمة هذا البلد؟",
+    "options": [],
+    "correct_answer": "أمستردام",
+    "acceptable_answers": [
+     "امستردام"
+    ],
+    "explanation": "أمستردام عاصمة هولندا، مع أن مقر الحكومة في لاهاي."
+   }
+  }
+ },
+ {
+  "id": "P0000634",
+  "points": 100,
+  "subject": "Italy (farmhouse and cypresses in Tuscany)",
+  "type": "text",
+  "question": "In which country was this photo taken?",
+  "options": [],
+  "correct_answer": "Italy",
+  "acceptable_answers": [
+   "Italia"
+  ],
+  "explanation": "A stone farmhouse on a gentle hill, lined with tall, slender cypress trees above ploughed fields, is the classic countryside of Tuscany in central Italy (here the Val d'Orcia).",
+  "hint": "The region's capital is Florence.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which tiny independent state lies entirely inside the capital city of this country?",
+   "options": [
+    "Vatican City",
+    "Monaco",
+    "San Marino",
+    "Andorra"
+   ],
+   "correct_answer": "Vatican City",
+   "acceptable_answers": [],
+   "explanation": "Vatican City is an independent state entirely surrounded by Rome.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "kuhnmi",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leading_Road_(52716048000).jpg",
+   "focus": [
+    0.38,
+    0.4
+   ],
+   "file": "P0000634_13528987.jpg"
+  },
+  "source": {
+   "title": "Val d'Orcia",
+   "url": "https://en.wikipedia.org/wiki/Val_d%27Orcia"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [],
+   "correct_answer": "إيطاليا",
+   "acceptable_answers": [
+    "ايطاليا"
+   ],
+   "explanation": "بيت ريفي حجري على تلّ لطيف تصطف حوله أشجار السرو الطويلة النحيلة فوق حقول محروثة هو الريف الكلاسيكي لإقليم توسكانا في وسط إيطاليا (وهذا في وادي أورتشا).",
+   "hint": "عاصمة هذا الإقليم هي فلورنسا.",
+   "bonus": {
+    "question": "أي دولة مستقلة صغيرة جدًا تقع بكاملها داخل عاصمة هذا البلد؟",
+    "options": [
+     "الفاتيكان",
+     "موناكو",
+     "سان مارينو",
+     "أندورا"
+    ],
+    "correct_answer": "الفاتيكان",
+    "acceptable_answers": [],
+    "explanation": "الفاتيكان دولة مستقلة تحيط بها روما من كل جانب."
+   }
+  }
+ },
+ {
+  "id": "P0000635",
+  "points": 200,
+  "subject": "Spain (street of a white village in Andalusia)",
+  "type": "true_false",
+  "question": "This photo was taken in Spain.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Whitewashed houses with wrought-iron balconies, potted flowers and terracotta roof tiles on a hillside street form a typical 'pueblo blanco' (white village) of southern Spain.",
+  "hint": "The village lies in a mountain park in the country's far south.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which region of this country is famous for its 'white villages' (pueblos blancos)?",
+   "options": [
+    "Andalusia",
+    "Catalonia",
+    "Galicia",
+    "Basque Country"
+   ],
+   "correct_answer": "Andalusia",
+   "acceptable_answers": [],
+   "explanation": "The pueblos blancos are the whitewashed hill villages of Andalusia, especially in the provinces of Cádiz and Málaga.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Vincent van Zeijst",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:.Spain,_Andalusia,_Benamahoma_(01),_Calle_Real.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000635_6a9f0ad9.jpg"
+  },
+  "source": {
+   "title": "Pueblos Blancos",
+   "url": "https://en.wikipedia.org/wiki/Pueblos_Blancos"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "التُقطت هذه الصورة في إسبانيا.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "البيوت المطلية بالجير الأبيض ذات الشرفات الحديدية المشغولة وأصص الزهور والقرميد على شارع منحدر تشكّل «قرية بيضاء» نموذجية في جنوب إسبانيا.",
+   "hint": "تقع القرية في حديقة جبلية في أقصى جنوب البلد.",
+   "bonus": {
+    "question": "أي منطقة في هذا البلد تشتهر بـ«القرى البيضاء»؟",
+    "options": [
+     "الأندلس",
+     "كتالونيا",
+     "غاليسيا",
+     "إقليم الباسك"
+    ],
+    "correct_answer": "الأندلس",
+    "acceptable_answers": [],
+    "explanation": "القرى البيضاء هي قرى التلال المطلية بالأبيض في الأندلس، ولا سيما في مقاطعتي قادس ومالقة."
+   }
+  }
+ },
+ {
+  "id": "P0000636",
+  "points": 200,
+  "subject": "Thailand (riding a tuk-tuk in Bangkok traffic)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Thailand",
+   "Vietnam",
+   "Malaysia",
+   "Indonesia"
+  ],
+  "correct_answer": "Thailand",
+  "acceptable_answers": [],
+  "explanation": "The view from the back seat of a tuk-tuk - an open three-wheeled taxi with a low canvas roof, red lamps and a decorated dashboard - weaving through traffic is a classic Bangkok scene in Thailand.",
+  "hint": "Its capital stands on the Chao Phraya River.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The currency of this country is the baht.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Thailand's currency is the Thai baht.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Jonashtand",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:202307_Riding_a_tuk-tuk_in_Bangkok_2.jpg",
+   "focus": [
+    0.62,
+    0.4
+   ],
+   "file": "P0000636_465dd87a.jpg"
+  },
+  "source": {
+   "title": "Auto rickshaw",
+   "url": "https://en.wikipedia.org/wiki/Auto_rickshaw"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "تايلاند",
+    "فيتنام",
+    "ماليزيا",
+    "إندونيسيا"
+   ],
+   "correct_answer": "تايلاند",
+   "acceptable_answers": [],
+   "explanation": "المنظر من المقعد الخلفي لعربة «توك توك»، وهي سيارة أجرة مكشوفة بثلاث عجلات وسقف قماشي منخفض ومصابيح حمراء ولوحة قيادة مزخرفة، وهي تشق طريقها بين السيارات، مشهد كلاسيكي في بانكوك بتايلاند.",
+   "hint": "عاصمته تقع على نهر تشاو فرايا.",
+   "bonus": {
+    "question": "عملة هذا البلد هي البات.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "عملة تايلاند هي البات التايلاندي."
+   }
+  }
+ },
+ {
+  "id": "P0000637",
+  "points": 200,
+  "subject": "China (hutong alley in Beijing)",
+  "type": "text",
+  "question": "In which country was this photo taken?",
+  "options": [],
+  "correct_answer": "China",
+  "acceptable_answers": [
+   "People's Republic of China",
+   "PRC"
+  ],
+  "explanation": "A narrow alley between grey-brick courtyard walls, with lattice windows, small tiled awnings and a red diamond-shaped paper charm on the door, is a hutong of old Beijing, China.",
+  "hint": "Its capital is home to the Forbidden City.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The red diamond pasted on the door usually carries the character fu. What does fu mean?",
+   "options": [
+    "Good fortune",
+    "Peace",
+    "Love",
+    "Long life"
+   ],
+   "correct_answer": "Good fortune",
+   "acceptable_answers": [],
+   "explanation": "Fu means good fortune or blessing; it is pasted on doors for the Chinese New Year, often upside down.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "FLASHPACKER TRAVELGUIDE",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hutong,_Gasse_in_Peking,_alley_in_Beijing_(44042315480).jpg",
+   "focus": [
+    0.3,
+    0.42
+   ],
+   "file": "P0000637_8952d198.jpg"
+  },
+  "source": {
+   "title": "Hutong",
+   "url": "https://en.wikipedia.org/wiki/Hutong"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [],
+   "correct_answer": "الصين",
+   "acceptable_answers": [
+    "صين"
+   ],
+   "explanation": "زقاق ضيق بين جدران أفنية من الطوب الرمادي، بنوافذ شبكية ومظلات صغيرة من القرميد وتعويذة ورقية حمراء على شكل معيّن فوق الباب، هو «هوتونغ» من أزقة بكين القديمة في الصين.",
+   "hint": "في عاصمته تقع المدينة المحرّمة.",
+   "bonus": {
+    "question": "تحمل الورقة الحمراء المعيّنة الملصقة على الباب عادةً حرف «فو». ماذا يعني «فو»؟",
+    "options": [
+     "الحظ السعيد",
+     "السلام",
+     "الحب",
+     "طول العمر"
+    ],
+    "correct_answer": "الحظ السعيد",
+    "acceptable_answers": [],
+    "explanation": "يعني «فو» الحظ السعيد أو البركة، ويُلصق على الأبواب في رأس السنة الصينية، وغالبًا مقلوبًا."
+   }
+  }
+ },
+ {
+  "id": "P0000638",
+  "points": 200,
+  "subject": "South Africa (painted houses of the Bo-Kaap, Cape Town)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "South Africa",
+   "Brazil",
+   "Mexico",
+   "Australia"
+  ],
+  "correct_answer": "South Africa",
+  "acceptable_answers": [],
+  "explanation": "Flat-roofed terraced houses painted in vivid lime, yellow and pink with white balustrades are the trademark of the Bo-Kaap, the historic Cape Malay quarter of Cape Town, South Africa.",
+  "hint": "The country is at the southern tip of Africa.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many capital cities does this country have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct_answer": "3",
+   "acceptable_answers": [],
+   "explanation": "South Africa has three capitals: Pretoria (executive), Cape Town (legislative) and Bloemfontein (judicial).",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Kotivalo",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bo-Kaap_houses_Feb_2016.jpg",
+   "focus": [
+    0.42,
+    0.4
+   ],
+   "file": "P0000638_9b3b427c.jpg"
+  },
+  "source": {
+   "title": "Bo-Kaap",
+   "url": "https://en.wikipedia.org/wiki/Bo-Kaap"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "جنوب أفريقيا",
+    "البرازيل",
+    "المكسيك",
+    "أستراليا"
+   ],
+   "correct_answer": "جنوب أفريقيا",
+   "acceptable_answers": [],
+   "explanation": "البيوت المتلاصقة ذات الأسطح المستوية المطلية بالأخضر الليموني والأصفر والوردي مع درابزين أبيض هي علامة حي بو-كاب، الحي التاريخي لمسلمي الملايو في كيب تاون بجنوب أفريقيا.",
+   "hint": "يقع البلد في الطرف الجنوبي لقارة أفريقيا.",
+   "bonus": {
+    "question": "كم عاصمة لهذا البلد؟",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "correct_answer": "3",
+    "acceptable_answers": [],
+    "explanation": "لجنوب أفريقيا ثلاث عواصم: بريتوريا (التنفيذية) وكيب تاون (التشريعية) وبلومفونتين (القضائية)."
+   }
+  }
+ },
+ {
+  "id": "P0000639",
+  "points": 200,
+  "subject": "Vietnam (motorbike traffic in a city street)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Vietnam",
+   "Thailand",
+   "Cambodia",
+   "Laos"
+  ],
+  "correct_answer": "Vietnam",
+  "acceptable_answers": [],
+  "explanation": "A street filled with a swarm of helmeted motorbike riders is the everyday traffic scene of Vietnamese cities, where motorbikes far outnumber cars.",
+  "hint": "The country is long and S-shaped, on the South China Sea.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the capital of this country?",
+   "options": [],
+   "correct_answer": "Hanoi",
+   "acceptable_answers": [
+    "Ha Noi"
+   ],
+   "explanation": "Hanoi is the capital of Vietnam; Ho Chi Minh City is its largest city.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Benjamin Arnold",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hanoi_Traffic_(174818911).jpeg",
+   "focus": [
+    0.55,
+    0.62
+   ],
+   "file": "P0000639_c2c233be.jpg"
+  },
+  "source": {
+   "title": "Vietnam",
+   "url": "https://en.wikipedia.org/wiki/Vietnam"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "فيتنام",
+    "تايلاند",
+    "كمبوديا",
+    "لاوس"
+   ],
+   "correct_answer": "فيتنام",
+   "acceptable_answers": [],
+   "explanation": "شارع يغصّ بأسراب من راكبي الدراجات النارية بالخوذ هو مشهد المرور اليومي في مدن فيتنام، حيث تفوق الدراجات النارية السيارات عددًا بكثير.",
+   "hint": "البلد طويل على شكل حرف S ويطل على بحر الصين الجنوبي.",
+   "bonus": {
+    "question": "ما عاصمة هذا البلد؟",
+    "options": [],
+    "correct_answer": "هانوي",
+    "acceptable_answers": [
+     "ها نوي"
+    ],
+    "explanation": "هانوي عاصمة فيتنام، أما أكبر مدنها فهي مدينة هو تشي منه."
+   }
+  }
+ },
+ {
+  "id": "P0000640",
+  "points": 200,
+  "subject": "Indonesia (becak cycle rickshaw in Yogyakarta)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Indonesia",
+   "Philippines",
+   "Thailand",
+   "India"
+  ],
+  "correct_answer": "Indonesia",
+  "acceptable_answers": [],
+  "explanation": "A becak - a three-wheeled pedicab ridden from behind, here carrying a vendor's box in front - is the traditional street vehicle of Java, here in Yogyakarta, Indonesia.",
+  "hint": "It is the world's largest archipelago country, and its capital is on Java.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the currency of this country?",
+   "options": [
+    "Rupiah",
+    "Ringgit",
+    "Baht",
+    "Peso"
+   ],
+   "correct_answer": "Rupiah",
+   "acceptable_answers": [],
+   "explanation": "Indonesia's currency is the rupiah.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Victoria Lara Labaila",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Becak_di_kampus_UGM.jpg",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "file": "P0000640_076c4ce2.jpg"
+  },
+  "source": {
+   "title": "Cycle rickshaw",
+   "url": "https://en.wikipedia.org/wiki/Cycle_rickshaw"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "إندونيسيا",
+    "الفلبين",
+    "تايلاند",
+    "الهند"
+   ],
+   "correct_answer": "إندونيسيا",
+   "acceptable_answers": [],
+   "explanation": "«البيتشاك» عربة بثلاث عجلات يجلس سائقها في الخلف ويدوّس الدواسات، وهذه تحمل صندوق بائع في مقدمتها، وهي المركبة التقليدية في شوارع جزيرة جاوة، وهذه في يوغياكارتا بإندونيسيا.",
+   "hint": "إنه أكبر بلد أرخبيلي في العالم، وعاصمته في جزيرة جاوة.",
+   "bonus": {
+    "question": "ما عملة هذا البلد؟",
+    "options": [
+     "الروبية",
+     "الرينغيت",
+     "البات",
+     "البيزو"
+    ],
+    "correct_answer": "الروبية",
+    "acceptable_answers": [],
+    "explanation": "عملة إندونيسيا هي الروبية الإندونيسية."
+   }
+  }
+ },
+ {
+  "id": "P0000641",
+  "points": 200,
+  "subject": "South Korea (hanok houses in a Seoul lane)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "South Korea",
+   "Japan",
+   "China",
+   "Vietnam"
+  ],
+  "correct_answer": "South Korea",
+  "acceptable_answers": [],
+  "explanation": "Hanok houses - wooden frames, gently curved grey-tiled roofs and walls patterned with stone and plaster - line this sloping lane in Bukchon, Seoul, South Korea.",
+  "hint": "Its capital lies on the Han River.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This country's alphabet, Hangul, was created under King Sejong in the 19th century.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Hangul was created under King Sejong the Great in the 15th century (announced in 1446).",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 700,
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bukchon-ro_11-gil_street_with_hanok_houses_and_blue_sky_in_Bukchon_Hanok_Village_Seoul.jpg",
+   "focus": [
+    0.25,
+    0.32
+   ],
+   "file": "P0000641_bcfb33d5.jpg"
+  },
+  "source": {
+   "title": "Bukchon Hanok Village",
+   "url": "https://en.wikipedia.org/wiki/Bukchon_Hanok_Village"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "كوريا الجنوبية",
+    "اليابان",
+    "الصين",
+    "فيتنام"
+   ],
+   "correct_answer": "كوريا الجنوبية",
+   "acceptable_answers": [],
+   "explanation": "بيوت الهانوك ذات الهياكل الخشبية والسقوف المنحنية بالقرميد الرمادي والجدران المزخرفة بالحجر والجص تصطف على هذا الزقاق المنحدر في حي بوكتشون بسيول في كوريا الجنوبية.",
+   "hint": "عاصمته تقع على نهر هان.",
+   "bonus": {
+    "question": "وُضعت أبجدية هذا البلد (الهانغول) في عهد الملك سيجونغ في القرن التاسع عشر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "وُضعت أبجدية الهانغول في عهد الملك سيجونغ الكبير في القرن الخامس عشر (أُعلنت عام 1446)."
+   }
+  }
+ },
+ {
+  "id": "P0000642",
+  "points": 200,
+  "subject": "Nigeria (yellow danfo minibuses in Lagos)",
+  "type": "true_false",
+  "question": "This photo was taken in Nigeria.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Battered yellow minibuses with black stripes, called danfo, are the everyday shared taxis that crowd the roads of Lagos, Nigeria.",
+  "hint": "It is the most populous country in Africa.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the capital of this country?",
+   "options": [
+    "Abuja",
+    "Lagos",
+    "Kano",
+    "Ibadan"
+   ],
+   "correct_answer": "Abuja",
+   "acceptable_answers": [],
+   "explanation": "Abuja replaced Lagos as Nigeria's capital in 1991.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 675,
+   "author": "Omoeko Media",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yellow_danfo_buses_at_Ijora_badia,_Lagos.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "file": "P0000642_3baefcad.jpg"
+  },
+  "source": {
+   "title": "Danfo",
+   "url": "https://en.wikipedia.org/wiki/Danfo"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "التُقطت هذه الصورة في نيجيريا.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "الحافلات الصغيرة الصفراء المتهالكة ذات الخطوط السوداء، وتُسمّى «دانفو»، هي سيارات الأجرة الجماعية اليومية التي تزدحم بها طرق لاغوس في نيجيريا.",
+   "hint": "إنه أكثر بلدان أفريقيا سكانًا.",
+   "bonus": {
+    "question": "ما عاصمة هذا البلد؟",
+    "options": [
+     "أبوجا",
+     "لاغوس",
+     "كانو",
+     "إبادان"
+    ],
+    "correct_answer": "أبوجا",
+    "acceptable_answers": [],
+    "explanation": "حلّت أبوجا محل لاغوس عاصمةً لنيجيريا عام 1991."
+   }
+  }
+ },
+ {
+  "id": "P0000643",
+  "points": 200,
+  "subject": "Philippines (jeepneys in Manila)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Philippines",
+   "Indonesia",
+   "Malaysia",
+   "Thailand"
+  ],
+  "correct_answer": "Philippines",
+  "acceptable_answers": [],
+  "explanation": "Stretched, chrome-plated jeepneys - descended from US Army jeeps left after the Second World War - are the most common public transport in the Philippines.",
+  "hint": "The country is an archipelago whose capital is on the island of Luzon.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This country is made up of more than 7,000 islands.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Philippines is an archipelago of about 7,641 islands.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 575,
+   "author": "Bahnfrend",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jeepney,_Muralla_Street,_2018_(01).jpg",
+   "focus": [
+    0.8,
+    0.6
+   ],
+   "file": "P0000643_d4bc899c.jpg"
+  },
+  "source": {
+   "title": "Jeepney",
+   "url": "https://en.wikipedia.org/wiki/Jeepney"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "الفلبين",
+    "إندونيسيا",
+    "ماليزيا",
+    "تايلاند"
+   ],
+   "correct_answer": "الفلبين",
+   "acceptable_answers": [],
+   "explanation": "سيارات الجيبني الطويلة المطلية بالكروم، المنحدرة من سيارات الجيب العسكرية الأمريكية التي بقيت بعد الحرب العالمية الثانية، هي أشهر وسيلة نقل عام في الفلبين.",
+   "hint": "البلد أرخبيل تقع عاصمته في جزيرة لوزون.",
+   "bonus": {
+    "question": "يتكوّن هذا البلد من أكثر من 7,000 جزيرة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الفلبين أرخبيل يضم نحو 7,641 جزيرة."
+   }
+  }
+ },
+ {
+  "id": "P0000644",
+  "points": 200,
+  "subject": "Australia (red dirt road in the outback)",
+  "type": "true_false",
+  "question": "This photo was taken in Australia.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "A straight, corrugated track of iron-red earth running through low saltbush and scrub to a flat horizon is a typical dirt road of the Australian outback.",
+  "hint": "The red colour comes from iron oxide in the soil of the country's dry interior.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the capital of this country?",
+   "options": [
+    "Canberra",
+    "Sydney",
+    "Melbourne",
+    "Perth"
+   ],
+   "correct_answer": "Canberra",
+   "acceptable_answers": [],
+   "explanation": "Canberra is the capital of Australia; Sydney is its largest city.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "W. Bulach",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:00_1986_Dust_roads_(corrugated_tracks)_in_the_outback_of_Australia.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000644_94cef7fd.jpg"
+  },
+  "source": {
+   "title": "Outback",
+   "url": "https://en.wikipedia.org/wiki/Outback"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "التُقطت هذه الصورة في أستراليا.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "طريق ترابي مستقيم مموّج من التربة الحمراء كالحديد يمتد بين شجيرات منخفضة حتى أفق مستوٍ هو طريق ترابي نموذجي في المناطق النائية الأسترالية (الأوتباك).",
+   "hint": "يأتي اللون الأحمر من أكسيد الحديد في تربة المناطق الداخلية الجافة لهذا البلد.",
+   "bonus": {
+    "question": "ما عاصمة هذا البلد؟",
+    "options": [
+     "كانبرا",
+     "سيدني",
+     "ملبورن",
+     "بيرث"
+    ],
+    "correct_answer": "كانبرا",
+    "acceptable_answers": [],
+    "explanation": "كانبرا عاصمة أستراليا، أما سيدني فهي أكبر مدنها."
+   }
+  }
+ },
+ {
+  "id": "P0000645",
+  "points": 200,
+  "subject": "Paris (Haussmann-style apartment blocks)",
+  "type": "text",
+  "question": "In which city was this photo taken?",
+  "options": [],
+  "correct_answer": "Paris",
+  "acceptable_answers": [
+   "Paris, France"
+  ],
+  "explanation": "Cream limestone apartment blocks with wrought-iron balconies and grey zinc mansard roofs are the Haussmann buildings that line the boulevards of Paris.",
+  "hint": "These buildings come from a 19th-century rebuilding ordered by Napoleon III.",
+  "bonus": {
+   "type": "text",
+   "question": "Which river flows through this city?",
+   "options": [],
+   "correct_answer": "Seine",
+   "acceptable_answers": [
+    "The Seine",
+    "River Seine"
+   ],
+   "explanation": "The Seine flows through the centre of Paris.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Florian Pépellin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Angle_Boulevard_Haussmann-Rue_de_Rome_%C3%A0_Paris_(septembre_2023).jpg",
+   "focus": [
+    0.75,
+    0.38
+   ],
+   "file": "P0000645_c8039db1.jpg"
+  },
+  "source": {
+   "title": "Haussmann's renovation of Paris",
+   "url": "https://en.wikipedia.org/wiki/Haussmann%27s_renovation_of_Paris"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي مدينة التُقطت هذه الصورة؟",
+   "options": [],
+   "correct_answer": "باريس",
+   "acceptable_answers": [
+    "باريس الفرنسية"
+   ],
+   "explanation": "العمارات السكنية من الحجر الجيري الفاتح ذات الشرفات الحديدية المشغولة والسقوف المنحدرة الرمادية هي مباني هوسمان التي تصطف على جادّات باريس.",
+   "hint": "تعود هذه المباني إلى إعادة بناء أمر بها نابليون الثالث في القرن التاسع عشر.",
+   "bonus": {
+    "question": "ما النهر الذي يجري في هذه المدينة؟",
+    "options": [],
+    "correct_answer": "السين",
+    "acceptable_answers": [
+     "نهر السين"
+    ],
+    "explanation": "يجري نهر السين في وسط باريس."
+   }
+  }
+ },
+ {
+  "id": "P0000646",
+  "points": 200,
+  "subject": "Brazil (colonial old town of Salvador, Bahia)",
+  "type": "true_false",
+  "question": "This photo was taken in Portugal.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "It was taken in Brazil: these pastel colonial houses and baroque church towers are the Pelourinho, the historic centre of Salvador, Bahia - built when Brazil was a Portuguese colony.",
+  "hint": "The city was the first capital of a former Portuguese colony across the Atlantic.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the capital of the country where this photo was taken?",
+   "options": [
+    "Brasília",
+    "Rio de Janeiro",
+    "São Paulo",
+    "Salvador"
+   ],
+   "correct_answer": "Brasília",
+   "acceptable_answers": [],
+   "explanation": "Brasília has been the capital of Brazil since 1960; Salvador was the first colonial capital.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Paul R. Burley",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pelourinho_Salvador_Bahia_2018-0601.jpg",
+   "focus": [
+    0.48,
+    0.4
+   ],
+   "file": "P0000646_7ba66a3f.jpg"
+  },
+  "source": {
+   "title": "Pelourinho",
+   "url": "https://en.wikipedia.org/wiki/Pelourinho"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "التُقطت هذه الصورة في البرتغال.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "التُقطت في البرازيل: هذه البيوت الاستعمارية بألوانها الهادئة وأبراج الكنائس الباروكية هي حي بيلورينيو، المركز التاريخي لمدينة سلفادور في ولاية باهيا، وقد بُني حين كانت البرازيل مستعمرة برتغالية.",
+   "hint": "كانت هذه المدينة أول عاصمة لمستعمرة برتغالية سابقة عبر المحيط الأطلسي.",
+   "bonus": {
+    "question": "ما عاصمة البلد الذي التُقطت فيه هذه الصورة؟",
+    "options": [
+     "برازيليا",
+     "ريو دي جانيرو",
+     "ساو باولو",
+     "سلفادور"
+    ],
+    "correct_answer": "برازيليا",
+    "acceptable_answers": [],
+    "explanation": "برازيليا عاصمة البرازيل منذ عام 1960، أما سلفادور فكانت أول عاصمة في الحقبة الاستعمارية."
+   }
+  }
+ },
+ {
+  "id": "P0000647",
+  "points": 200,
+  "subject": "Russia (log izba with carved window frames)",
+  "type": "true_false",
+  "question": "This photo was taken in Norway.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "It was taken in Russia: a log house with intricately carved, painted window frames (nalichniki) is a traditional village house of central Russia, here in Tver Oblast.",
+  "hint": "Look at the lace-like carved wooden frames around the windows.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the traditional Russian log house shown in the photo called?",
+   "options": [
+    "Izba",
+    "Dacha",
+    "Yurt",
+    "Chalet"
+   ],
+   "correct_answer": "Izba",
+   "acceptable_answers": [],
+   "explanation": "An izba is a traditional Russian peasant house built of logs.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Лесной Волк at Russian Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Izba.jpg",
+   "focus": [
+    0.62,
+    0.55
+   ],
+   "file": "P0000647_ab08a947.jpg"
+  },
+  "source": {
+   "title": "Izba",
+   "url": "https://en.wikipedia.org/wiki/Izba"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "التُقطت هذه الصورة في النرويج.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "التُقطت في روسيا: بيت من جذوع الخشب بأطر نوافذ منحوتة ومطلية بدقة (ناليتشنيكي) هو بيت ريفي تقليدي في وسط روسيا، وهذا في مقاطعة تفير.",
+   "hint": "انظر إلى الأطر الخشبية المنحوتة الشبيهة بالدانتيل حول النوافذ.",
+   "bonus": {
+    "question": "ما اسم البيت الروسي التقليدي المبني من جذوع الخشب الظاهر في الصورة؟",
+    "options": [
+     "إزبا",
+     "داتشا",
+     "يورت",
+     "شاليه"
+    ],
+    "correct_answer": "إزبا",
+    "acceptable_answers": [],
+    "explanation": "الإزبا بيت ريفي روسي تقليدي مبني من جذوع الخشب."
+   }
+  }
+ },
+ {
+  "id": "P0000648",
+  "points": 200,
+  "subject": "Peru (totora reed boat at the Uros floating islands)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Peru",
+   "Chile",
+   "Ecuador",
+   "Colombia"
+  ],
+  "correct_answer": "Peru",
+  "acceptable_answers": [],
+  "explanation": "Boats built from bundles of totora reed, moored beside islands that are themselves made of reeds, belong to the Uros people of Lake Titicaca on the Peruvian side of the lake.",
+  "hint": "The lake lies high in the Andes, on the border with Bolivia.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which ancient empire had its capital at Cusco in this country?",
+   "options": [
+    "Inca",
+    "Aztec",
+    "Maya",
+    "Olmec"
+   ],
+   "correct_answer": "Inca",
+   "acceptable_answers": [],
+   "explanation": "Cusco was the capital of the Inca Empire.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 698,
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Islas_flotantes_de_los_Uros,_Lago_Titicaca,_Per%C3%BA,_2015-08-01,_DD_40.JPG",
+   "focus": [
+    0.25,
+    0.6
+   ],
+   "file": "P0000648_decb55f1.jpg"
+  },
+  "source": {
+   "title": "Uros",
+   "url": "https://en.wikipedia.org/wiki/Uros"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "بيرو",
+    "تشيلي",
+    "الإكوادور",
+    "كولومبيا"
+   ],
+   "correct_answer": "بيرو",
+   "acceptable_answers": [],
+   "explanation": "القوارب المصنوعة من حزم قصب التوتورا، الراسية بجانب جزر مصنوعة هي نفسها من القصب، تخص شعب الأوروس في بحيرة تيتيكاكا على الجانب البيروفي من البحيرة.",
+   "hint": "تقع البحيرة عاليًا في جبال الأنديز على الحدود مع بوليفيا.",
+   "bonus": {
+    "question": "أي إمبراطورية قديمة كانت عاصمتها كوسكو في هذا البلد؟",
+    "options": [
+     "الإنكا",
+     "الأزتيك",
+     "المايا",
+     "الأولمك"
+    ],
+    "correct_answer": "الإنكا",
+    "acceptable_answers": [],
+    "explanation": "كانت كوسكو عاصمة إمبراطورية الإنكا."
+   }
+  }
+ },
+ {
+  "id": "P0000649",
+  "points": 200,
+  "subject": "Mexico City (trajinera boat on the canals of Xochimilco)",
+  "type": "text",
+  "question": "In which city was this photo taken?",
+  "options": [],
+  "correct_answer": "Mexico City",
+  "acceptable_answers": [
+   "Ciudad de México",
+   "CDMX"
+  ],
+  "explanation": "Flat-bottomed, brightly painted trajinera boats with a long table and chairs, punted along tree-lined canals, carry families and mariachi bands through Xochimilco in southern Mexico City.",
+  "hint": "The city was built on the site of the Aztec capital, Tenochtitlan.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The canals and floating gardens (chinampas) of Xochimilco are a UNESCO World Heritage Site.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Xochimilco is part of the World Heritage Site 'Historic Centre of Mexico City and Xochimilco', inscribed in 1987.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 750,
+   "author": "Juan Carlos Fonseca Mata",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Trajinera_de_Xochimilco_-_Ciudad_de_M%C3%A9xico.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "file": "P0000649_142e40f2.jpg"
+  },
+  "source": {
+   "title": "Xochimilco",
+   "url": "https://en.wikipedia.org/wiki/Xochimilco"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي مدينة التُقطت هذه الصورة؟",
+   "options": [],
+   "correct_answer": "مكسيكو سيتي",
+   "acceptable_answers": [
+    "مدينة مكسيكو",
+    "مكسيكو"
+   ],
+   "explanation": "قوارب «ترخينيرا» المسطحة الملوّنة بألوان زاهية، بطاولة طويلة وكراسٍ، تُدفع بالعصيّ في قنوات تحفّها الأشجار، تحمل العائلات وفرق المارياتشي في سوتشيميلكو جنوب مدينة مكسيكو.",
+   "hint": "بُنيت هذه المدينة في موقع عاصمة الأزتيك تينوتشتيتلان.",
+   "bonus": {
+    "question": "قنوات سوتشيميلكو وحدائقها العائمة (التشينامبا) من مواقع التراث العالمي لليونسكو.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "سوتشيميلكو جزء من موقع التراث العالمي «المركز التاريخي لمدينة مكسيكو وسوتشيميلكو» المدرج عام 1987."
+   }
+  }
+ },
+ {
+  "id": "P0000650",
+  "points": 300,
+  "subject": "Egypt (covered market street in Islamic Cairo)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Egypt",
+   "Morocco",
+   "Tunisia",
+   "Syria"
+  ],
+  "correct_answer": "Egypt",
+  "acceptable_answers": [],
+  "explanation": "Brightly appliquéd tent fabrics (khayamiya), carved stone corbels and wooden lattice windows line this roofed market street in the old city of Cairo, Egypt.",
+  "hint": "The country's capital is the largest city in the Arab world.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the currency of this country?",
+   "options": [
+    "Pound",
+    "Dinar",
+    "Dirham",
+    "Lira"
+   ],
+   "correct_answer": "Pound",
+   "acceptable_answers": [],
+   "explanation": "Egypt's currency is the Egyptian pound (geneih).",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Myousry6666",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Old_Cairo_Streets_(1).jpg",
+   "focus": [
+    0.25,
+    0.68
+   ],
+   "file": "P0000650_42db3a30.jpg"
+  },
+  "source": {
+   "title": "Islamic Cairo",
+   "url": "https://en.wikipedia.org/wiki/Islamic_Cairo"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "مصر",
+    "المغرب",
+    "تونس",
+    "سوريا"
+   ],
+   "correct_answer": "مصر",
+   "acceptable_answers": [],
+   "explanation": "أقمشة الخيامية المزخرفة بالألوان والكوابيل الحجرية المنحوتة والمشربيات الخشبية تصطف على جانبي هذا الشارع التجاري المسقوف في القاهرة القديمة بمصر.",
+   "hint": "عاصمة هذا البلد هي أكبر مدينة في العالم العربي.",
+   "bonus": {
+    "question": "ما عملة هذا البلد؟",
+    "options": [
+     "الجنيه",
+     "الدينار",
+     "الدرهم",
+     "الليرة"
+    ],
+    "correct_answer": "الجنيه",
+    "acceptable_answers": [],
+    "explanation": "عملة مصر هي الجنيه المصري."
+   }
+  }
+ },
+ {
+  "id": "P0000651",
+  "points": 300,
+  "subject": "Colombia (colonial street with balconies in Cartagena)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Colombia",
+   "Mexico",
+   "Cuba",
+   "Spain"
+  ],
+  "correct_answer": "Colombia",
+  "acceptable_answers": [],
+  "explanation": "Brightly painted colonial houses with carved wooden balconies line the streets of the walled old town of Cartagena de Indias in Colombia.",
+  "hint": "The country is named after Christopher Columbus.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "On which sea does this city lie?",
+   "options": [
+    "Caribbean Sea",
+    "Mediterranean Sea",
+    "Red Sea",
+    "Arabian Sea"
+   ],
+   "correct_answer": "Caribbean Sea",
+   "acceptable_answers": [],
+   "explanation": "Cartagena is a port on Colombia's Caribbean coast.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Pedro Szekely from Los Angeles, USA",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cartagena,_Colombia_(5049256137).jpg",
+   "focus": [
+    0.45,
+    0.25
+   ],
+   "file": "P0000651_c30b1927.jpg"
+  },
+  "source": {
+   "title": "Cartagena, Colombia",
+   "url": "https://en.wikipedia.org/wiki/Cartagena,_Colombia"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "كولومبيا",
+    "المكسيك",
+    "كوبا",
+    "إسبانيا"
+   ],
+   "correct_answer": "كولومبيا",
+   "acceptable_answers": [],
+   "explanation": "البيوت الاستعمارية الملوّنة ذات الشرفات الخشبية المنحوتة تصطف على شوارع البلدة القديمة المسوّرة في قرطاجنة دي إندياس بكولومبيا.",
+   "hint": "سُمّي البلد على اسم كريستوفر كولومبوس.",
+   "bonus": {
+    "question": "على أي بحر تقع هذه المدينة؟",
+    "options": [
+     "البحر الكاريبي",
+     "البحر المتوسط",
+     "البحر الأحمر",
+     "بحر العرب"
+    ],
+    "correct_answer": "البحر الكاريبي",
+    "acceptable_answers": [],
+    "explanation": "قرطاجنة ميناء على الساحل الكاريبي لكولومبيا."
+   }
+  }
+ },
+ {
+  "id": "P0000652",
+  "points": 300,
+  "subject": "Ireland (thatched cottage and shops in Doolin, County Clare)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Ireland",
+   "Scotland",
+   "Wales",
+   "England"
+  ],
+  "correct_answer": "Ireland",
+  "acceptable_answers": [],
+  "explanation": "A brightly painted thatched cottage beside orange shopfronts, with green fields and stone walls behind, is a typical village street on the west coast of Ireland - this is Doolin in County Clare.",
+  "hint": "The country is nicknamed the Emerald Isle.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which plant is the traditional national emblem of this country?",
+   "options": [
+    "Shamrock",
+    "Thistle",
+    "Rose",
+    "Daffodil"
+   ],
+   "correct_answer": "Shamrock",
+   "acceptable_answers": [],
+   "explanation": "The shamrock is the emblem of Ireland; the thistle, rose and daffodil are emblems of Scotland, England and Wales.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 569,
+   "author": "Suzanne Mischyshyn",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Doolin_-_Fisher_Street_-_Village_Area_-_Colourful_Buildings_at_East_End_of_Street_-_geograph.org.uk_-_3130978.jpg",
+   "focus": [
+    0.8,
+    0.5
+   ],
+   "file": "P0000652_760f6283.jpg"
+  },
+  "source": {
+   "title": "Doolin",
+   "url": "https://en.wikipedia.org/wiki/Doolin"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "أيرلندا",
+    "اسكتلندا",
+    "ويلز",
+    "إنجلترا"
+   ],
+   "correct_answer": "أيرلندا",
+   "acceptable_answers": [],
+   "explanation": "كوخ مسقوف بالقش مطلي بلون زاهٍ بجانب واجهات محلات برتقالية، وخلفها حقول خضراء وجدران حجرية، هو شارع قروي نموذجي على الساحل الغربي لأيرلندا، وهذه قرية دولين في مقاطعة كلير.",
+   "hint": "يُلقّب هذا البلد بجزيرة الزمرد.",
+   "bonus": {
+    "question": "ما النبتة التي تُعدّ الرمز الوطني التقليدي لهذا البلد؟",
+    "options": [
+     "النفل (الشامروك)",
+     "الشوك",
+     "الوردة",
+     "النرجس البري"
+    ],
+    "correct_answer": "النفل (الشامروك)",
+    "acceptable_answers": [],
+    "explanation": "النفل (الشامروك) رمز أيرلندا، أما الشوك والوردة والنرجس البري فهي رموز اسكتلندا وإنجلترا وويلز."
+   }
+  }
+ },
+ {
+  "id": "P0000653",
+  "points": 300,
+  "subject": "Germany (half-timbered village house in Thuringia)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Germany",
+   "France",
+   "Denmark",
+   "England"
+  ],
+  "correct_answer": "Germany",
+  "acceptable_answers": [],
+  "explanation": "A steep-gabled Fachwerk house, its dark timber frame filled with white plaster above a solid ground floor, is a typical village house of central Germany - this one is in Thuringia.",
+  "hint": "Look for the round green-and-yellow bus-stop sign marked with an H.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This country was reunified on 3 October 1990.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "East and West Germany were reunified on 3 October 1990, now German Unity Day.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Steffen Mokosch",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Eisenberger_Strasse_19,_half-timbered_house,_Weissenborn.jpg",
+   "focus": [
+    0.62,
+    0.3
+   ],
+   "file": "P0000653_22ad8da5.jpg"
+  },
+  "source": {
+   "title": "Timber framing",
+   "url": "https://en.wikipedia.org/wiki/Timber_framing"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "ألمانيا",
+    "فرنسا",
+    "الدنمارك",
+    "إنجلترا"
+   ],
+   "correct_answer": "ألمانيا",
+   "acceptable_answers": [],
+   "explanation": "بيت بسقف حاد الانحدار وهيكل من الأخشاب الداكنة المملوءة بالجص الأبيض فوق طابق أرضي صلب هو بيت ريفي نموذجي في وسط ألمانيا، وهذا البيت في ولاية تورينغن.",
+   "hint": "انظر إلى لافتة موقف الحافلات المستديرة باللونين الأخضر والأصفر وعليها حرف H.",
+   "bonus": {
+    "question": "توحّد هذا البلد في 3 أكتوبر 1990.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "توحّدت ألمانيا الشرقية والغربية في 3 أكتوبر 1990، وهو اليوم الوطني للوحدة الألمانية."
+   }
+  }
+ },
+ {
+  "id": "P0000654",
+  "points": 300,
+  "subject": "Iraq (reed house and boat in the Mesopotamian Marshes)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Iraq",
+   "Egypt",
+   "Sudan",
+   "Kuwait"
+  ],
+  "correct_answer": "Iraq",
+  "acceptable_answers": [],
+  "explanation": "An arched house woven entirely from reeds and a slender wooden canoe (mashoof) are the traditional life of the Marsh Arabs in the southern marshes of Iraq.",
+  "hint": "These wetlands were added to the UNESCO World Heritage List in 2016.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which two rivers feed these marshes?",
+   "options": [
+    "Tigris and Euphrates",
+    "Nile and Blue Nile",
+    "Indus and Ganges",
+    "Jordan and Litani"
+   ],
+   "correct_answer": "Tigris and Euphrates",
+   "acceptable_answers": [],
+   "explanation": "The Mesopotamian Marshes form where the Tigris and Euphrates spread out before joining.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 689,
+   "author": "(Ahmed Abdul Amiralem) احمد عبدالاميرلازم",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%87%D9%88%D8%A7%D8%B1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82_%D9%84%D9%8A%D9%84%D8%A7.jpg",
+   "focus": [
+    0.3,
+    0.47
+   ],
+   "file": "P0000654_0e6fc830.jpg"
+  },
+  "source": {
+   "title": "Mesopotamian Marshes",
+   "url": "https://en.wikipedia.org/wiki/Mesopotamian_Marshes"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "العراق",
+    "مصر",
+    "السودان",
+    "الكويت"
+   ],
+   "correct_answer": "العراق",
+   "acceptable_answers": [],
+   "explanation": "البيت المقوّس المنسوج كله من القصب والزورق الخشبي النحيل (المشحوف) من مظاهر الحياة التقليدية لعرب الأهوار في جنوب العراق.",
+   "hint": "أُدرجت هذه الأراضي الرطبة في قائمة التراث العالمي لليونسكو عام 2016.",
+   "bonus": {
+    "question": "أي نهرين يغذّيان هذه الأهوار؟",
+    "options": [
+     "دجلة والفرات",
+     "النيل والنيل الأزرق",
+     "السند والغانج",
+     "الأردن والليطاني"
+    ],
+    "correct_answer": "دجلة والفرات",
+    "acceptable_answers": [],
+    "explanation": "تتكوّن أهوار بلاد الرافدين حيث يتفرّع نهرا دجلة والفرات قبل التقائهما."
+   }
+  }
+ },
+ {
+  "id": "P0000655",
+  "points": 300,
+  "subject": "Lebanon (traditional triple-arched mountain house)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Lebanon",
+   "Syria",
+   "Jordan",
+   "Cyprus"
+  ],
+  "correct_answer": "Lebanon",
+  "acceptable_answers": [],
+  "explanation": "A sandstone house with a central triple arcade, pointed window pediments and a terrace roof is the classic central-hall house of the Lebanese mountains.",
+  "hint": "The parsley salad tabbouleh is one of its best-known dishes.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The tree on this country's flag is a palm tree.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The flag of Lebanon shows a green cedar tree between two red stripes.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Serge Melki from Indianapolis, USA",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Old_Lebanese_house_(4043180072).jpg",
+   "focus": [
+    0.48,
+    0.4
+   ],
+   "file": "P0000655_06bd9c20.jpg"
+  },
+  "source": {
+   "title": "Lebanese architecture",
+   "url": "https://en.wikipedia.org/wiki/Architecture_of_Lebanon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "لبنان",
+    "سوريا",
+    "الأردن",
+    "قبرص"
+   ],
+   "correct_answer": "لبنان",
+   "acceptable_answers": [],
+   "explanation": "بيت من الحجر الرملي بقناطر ثلاث في الوسط ونوافذ تعلوها أقواس مثلثة وسطح مستوٍ هو بيت الدار الوسطى التقليدي في جبال لبنان.",
+   "hint": "سلطة التبولة من أشهر أطباق هذا البلد.",
+   "bonus": {
+    "question": "الشجرة المرسومة على علم هذا البلد هي نخلة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يحمل علم لبنان شجرة أرز خضراء بين شريطين أحمرين."
+   }
+  }
+ },
+ {
+  "id": "P0000656",
+  "points": 300,
+  "subject": "Malta (luzzu fishing boats at Marsaxlokk)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Malta",
+   "Greece",
+   "Cyprus",
+   "Croatia"
+  ],
+  "correct_answer": "Malta",
+  "acceptable_answers": [],
+  "explanation": "Brightly painted wooden fishing boats in blue, yellow and red - the luzzu - crowd the harbour of Marsaxlokk, a fishing village in Malta.",
+  "hint": "It is a small island nation between Sicily and Libya.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which language is the Maltese language descended from?",
+   "options": [
+    "Arabic",
+    "Italian",
+    "Greek",
+    "Spanish"
+   ],
+   "correct_answer": "Arabic",
+   "acceptable_answers": [],
+   "explanation": "Maltese is a Semitic language that grew out of Siculo-Arabic, with many Italian and English loanwords; it is written in the Latin alphabet.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Tony Hisgett from Birmingham, UK",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fishing_boats_at_Marsaxlokk_8_(6800196326).jpg",
+   "focus": [
+    0.35,
+    0.62
+   ],
+   "file": "P0000656_78991373.jpg"
+  },
+  "source": {
+   "title": "Luzzu",
+   "url": "https://en.wikipedia.org/wiki/Luzzu"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "مالطا",
+    "اليونان",
+    "قبرص",
+    "كرواتيا"
+   ],
+   "correct_answer": "مالطا",
+   "acceptable_answers": [],
+   "explanation": "قوارب الصيد الخشبية الملوّنة بالأزرق والأصفر والأحمر، المعروفة باسم «لوتسو»، تملأ ميناء مارساشلوك، قرية الصيادين في مالطا.",
+   "hint": "دولة جزيرة صغيرة بين صقلية وليبيا.",
+   "bonus": {
+    "question": "من أي لغة تنحدر اللغة المالطية؟",
+    "options": [
+     "العربية",
+     "الإيطالية",
+     "اليونانية",
+     "الإسبانية"
+    ],
+    "correct_answer": "العربية",
+    "acceptable_answers": [],
+    "explanation": "المالطية لغة سامية نشأت من العربية الصقلية، وفيها كثير من الألفاظ الإيطالية والإنجليزية، وتُكتب بالحروف اللاتينية."
+   }
+  }
+ },
+ {
+  "id": "P0000657",
+  "points": 300,
+  "subject": "Malaysia (Straits Chinese shophouses in George Town, Penang)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Malaysia",
+   "Thailand",
+   "Vietnam",
+   "Philippines"
+  ],
+  "correct_answer": "Malaysia",
+  "acceptable_answers": [],
+  "explanation": "Two-storey shophouses with tall green louvred shutters, ornamental pilasters and a covered 'five-foot way' are typical of Straits Chinese architecture in George Town, Penang, Malaysia.",
+  "hint": "Its tallest landmarks include twin towers that were once the world's tallest buildings.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the currency of this country?",
+   "options": [
+    "Ringgit",
+    "Baht",
+    "Rupiah",
+    "Peso"
+   ],
+   "correct_answer": "Ringgit",
+   "acceptable_answers": [],
+   "explanation": "Malaysia's currency is the ringgit.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "CEphoto, Uwe Aranas",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Penang_Malaysia-_House-in-Leith-Street-01.jpg",
+   "focus": [
+    0.62,
+    0.38
+   ],
+   "file": "P0000657_57922c0c.jpg"
+  },
+  "source": {
+   "title": "George Town, Penang",
+   "url": "https://en.wikipedia.org/wiki/George_Town,_Penang"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "ماليزيا",
+    "تايلاند",
+    "فيتنام",
+    "الفلبين"
+   ],
+   "correct_answer": "ماليزيا",
+   "acceptable_answers": [],
+   "explanation": "المتاجر البيوت ذات الطابقين بنوافذها الخضراء العالية ذات الشرائح وأعمدتها المزخرفة وممرها المسقوف أمامها من سمات عمارة صينيي المضائق في جورج تاون بجزيرة بينانغ في ماليزيا.",
+   "hint": "من أشهر معالمه برجان توأمان كانا يومًا أطول مباني العالم.",
+   "bonus": {
+    "question": "ما عملة هذا البلد؟",
+    "options": [
+     "الرينغيت",
+     "البات",
+     "الروبية",
+     "البيزو"
+    ],
+    "correct_answer": "الرينغيت",
+    "acceptable_answers": [],
+    "explanation": "عملة ماليزيا هي الرينغيت."
+   }
+  }
+ },
+ {
+  "id": "P0000658",
+  "points": 300,
+  "subject": "Jordan (hillside stone houses of As-Salt)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Jordan",
+   "Lebanon",
+   "Syria",
+   "Iraq"
+  ],
+  "correct_answer": "Jordan",
+  "acceptable_answers": [],
+  "explanation": "Honey-coloured limestone houses with triple-arched windows stacked up a steep hillside are typical of As-Salt, an Ottoman-era town north-west of Amman in Jordan.",
+  "hint": "The country's only seaport is Aqaba, on the Red Sea.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The town in this photo was added to the UNESCO World Heritage List in 2021.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "'As-Salt - The Place of Tolerance and Urban Hospitality' was inscribed as a World Heritage Site in 2021.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Mohammad hajeer",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_old_streets_and_houses_of_Al-Salt_11.jpg",
+   "focus": [
+    0.28,
+    0.5
+   ],
+   "file": "P0000658_c857cf62.jpg"
+  },
+  "source": {
+   "title": "Al-Salt",
+   "url": "https://en.wikipedia.org/wiki/Al-Salt"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "الأردن",
+    "لبنان",
+    "سوريا",
+    "العراق"
+   ],
+   "correct_answer": "الأردن",
+   "acceptable_answers": [],
+   "explanation": "البيوت المبنية من الحجر الجيري العسلي اللون ذات النوافذ الثلاثية المقوّسة المتدرجة على سفح تلّ شديد الانحدار من سمات مدينة السلط العثمانية شمال غرب عمّان في الأردن.",
+   "hint": "الميناء البحري الوحيد لهذا البلد هو العقبة على البحر الأحمر.",
+   "bonus": {
+    "question": "أُدرجت المدينة الظاهرة في الصورة في قائمة التراث العالمي لليونسكو عام 2021.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أُدرج موقع «السلط: مكان التسامح والضيافة الحضرية» في قائمة التراث العالمي عام 2021."
+   }
+  }
+ },
+ {
+  "id": "P0000659",
+  "points": 300,
+  "subject": "Iran (mud-brick lane with a windcatcher in Yazd)",
+  "type": "text",
+  "question": "In which country was this photo taken?",
+  "options": [],
+  "correct_answer": "Iran",
+  "acceptable_answers": [
+   "Persia",
+   "Islamic Republic of Iran"
+  ],
+  "explanation": "Tall mud-plastered walls, a slatted windcatcher (badgir) tower and an old Paykan car mark this lane in the desert city of Yazd, Iran.",
+  "hint": "The old car in the lane is a Paykan, long this country's national car.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the currency of this country?",
+   "options": [
+    "Rial",
+    "Dinar",
+    "Lira",
+    "Dirham"
+   ],
+   "correct_answer": "Rial",
+   "acceptable_answers": [],
+   "explanation": "Iran's official currency is the Iranian rial.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Ivan Mlinaric from Slovenia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yazd_Old_city_(2151415255).jpg",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "file": "P0000659_3b33391b.jpg"
+  },
+  "source": {
+   "title": "Yazd",
+   "url": "https://en.wikipedia.org/wiki/Yazd"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [],
+   "correct_answer": "إيران",
+   "acceptable_answers": [
+    "ايران",
+    "فارس"
+   ],
+   "explanation": "الجدران العالية المطلية بالطين وبرج ملقف الهواء (بادگير) المشقوق وسيارة «بيكان» قديمة تميّز هذا الزقاق في مدينة يزد الصحراوية بإيران.",
+   "hint": "السيارة القديمة في الزقاق من طراز «بيكان»، وكانت طويلًا السيارة الوطنية لهذا البلد.",
+   "bonus": {
+    "question": "ما عملة هذا البلد؟",
+    "options": [
+     "الريال",
+     "الدينار",
+     "الليرة",
+     "الدرهم"
+    ],
+    "correct_answer": "الريال",
+    "acceptable_answers": [],
+    "explanation": "العملة الرسمية لإيران هي الريال الإيراني."
+   }
+  }
+ },
+ {
+  "id": "P0000660",
+  "points": 400,
+  "subject": "Mexico (colonial house in Campeche)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Mexico",
+   "Cuba",
+   "Colombia",
+   "Peru"
+  ],
+  "correct_answer": "Mexico",
+  "acceptable_answers": [],
+  "explanation": "This ochre colonial townhouse with white pilasters and iron balconies stands in the walled old town of Campeche, on Mexico's Yucatán Peninsula.",
+  "hint": "Its capital was built on the ruins of the Aztec city of Tenochtitlan.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which ancient civilisation built the cities of this country's Yucatán Peninsula, such as Chichén Itzá?",
+   "options": [
+    "Maya",
+    "Inca",
+    "Olmec",
+    "Aztec"
+   ],
+   "correct_answer": "Maya",
+   "acceptable_answers": [],
+   "explanation": "Chichén Itzá was a large pre-Columbian city built by the Maya.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 681,
+   "author": "Bernard DUPONT",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Colorful_House_Campeche_Feb_2020.jpg",
+   "focus": [
+    0.62,
+    0.4
+   ],
+   "file": "P0000660_caa25f83.jpg"
+  },
+  "source": {
+   "title": "Campeche (city)",
+   "url": "https://en.wikipedia.org/wiki/Campeche,_Campeche"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "المكسيك",
+    "كوبا",
+    "كولومبيا",
+    "بيرو"
+   ],
+   "correct_answer": "المكسيك",
+   "acceptable_answers": [],
+   "explanation": "هذا البيت الاستعماري المطلي بالأصفر الداكن ذو الأعمدة البيضاء والشرفات الحديدية يقع في البلدة القديمة المسوّرة في كامبيتشي على شبه جزيرة يوكاتان المكسيكية.",
+   "hint": "بُنيت عاصمته على أنقاض مدينة تينوتشتيتلان التابعة للأزتيك.",
+   "bonus": {
+    "question": "أي حضارة قديمة بنت مدن شبه جزيرة يوكاتان في هذا البلد مثل تشيتشن إيتزا؟",
+    "options": [
+     "المايا",
+     "الإنكا",
+     "الأولمك",
+     "الأزتيك"
+    ],
+    "correct_answer": "المايا",
+    "acceptable_answers": [],
+    "explanation": "كانت تشيتشن إيتزا مدينة كبيرة بناها شعب المايا قبل وصول كولومبوس."
+   }
+  }
+ },
+ {
+  "id": "P0000661",
+  "points": 400,
+  "subject": "Senegal (car rapide minibus in Dakar)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Senegal",
+   "Mali",
+   "Nigeria",
+   "Ghana"
+  ],
+  "correct_answer": "Senegal",
+  "acceptable_answers": [],
+  "explanation": "Blue-and-yellow 'car rapide' minibuses, hand-painted with eyes, flowers and religious phrases and loaded high on the roof rack, are the emblem of public transport in Dakar, Senegal.",
+  "hint": "Its capital stands on the westernmost point of mainland Africa.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The official language of this country is Portuguese.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Senegal is a former French colony and its official language is French; Wolof is the most widely spoken language.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Ferdinand Reus",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Senegal_Car_rapide.jpg",
+   "focus": [
+    0.2,
+    0.6
+   ],
+   "file": "P0000661_f4ade4f3.jpg"
+  },
+  "source": {
+   "title": "Car rapide",
+   "url": "https://en.wikipedia.org/wiki/Car_rapide"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "السنغال",
+    "مالي",
+    "نيجيريا",
+    "غانا"
+   ],
+   "correct_answer": "السنغال",
+   "acceptable_answers": [],
+   "explanation": "حافلات «كار رابيد» الصغيرة الزرقاء والصفراء، المرسومة يدويًا بالعيون والزهور والعبارات الدينية والمحمّلة عاليًا على سطحها، هي رمز النقل العام في داكار بالسنغال.",
+   "hint": "تقع عاصمته على أقصى نقطة غربية في البر الأفريقي.",
+   "bonus": {
+    "question": "اللغة الرسمية لهذا البلد هي البرتغالية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "السنغال مستعمرة فرنسية سابقة ولغتها الرسمية الفرنسية، والولوفية هي اللغة الأوسع انتشارًا."
+   }
+  }
+ },
+ {
+  "id": "P0000662",
+  "points": 400,
+  "subject": "Algeria (market square of Ghardaïa in the M'zab valley)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Algeria",
+   "Morocco",
+   "Tunisia",
+   "Libya"
+  ],
+  "correct_answer": "Algeria",
+  "acceptable_answers": [],
+  "explanation": "Arcaded mud-plastered houses around a market square, below a hill of cubic houses topped by a pyramid-like minaret, form the ksar of Ghardaïa in the M'zab valley of the Algerian Sahara.",
+  "hint": "Its capital, on the Mediterranean, is nicknamed 'the White'.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Since 2011, this country has been the largest country in Africa by area.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Algeria became Africa's largest country when South Sudan separated from Sudan in 2011.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Camille Gillet",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ksar_Ghardaia_place_march%C3%A9_1.jpg",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "file": "P0000662_e0d093df.jpg"
+  },
+  "source": {
+   "title": "M'zab",
+   "url": "https://en.wikipedia.org/wiki/M%27zab"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "الجزائر",
+    "المغرب",
+    "تونس",
+    "ليبيا"
+   ],
+   "correct_answer": "الجزائر",
+   "acceptable_answers": [],
+   "explanation": "البيوت الطينية ذات الأروقة المقوّسة حول ساحة السوق، تحت تلّ من البيوت المكعّبة تعلوه مئذنة هرمية الشكل، تشكّل قصر غرداية في وادي ميزاب بالصحراء الجزائرية.",
+   "hint": "عاصمته المطلة على البحر المتوسط تُلقَّب بـ«البيضاء».",
+   "bonus": {
+    "question": "منذ عام 2011 أصبح هذا البلد أكبر بلد في أفريقيا مساحةً.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أصبحت الجزائر أكبر بلد أفريقي مساحةً بعد انفصال جنوب السودان عن السودان عام 2011."
+   }
+  }
+ },
+ {
+  "id": "P0000663",
+  "points": 400,
+  "subject": "Cuba (residential street in Havana)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Cuba",
+   "Mexico",
+   "Dominican Republic",
+   "Venezuela"
+  ],
+  "correct_answer": "Cuba",
+  "acceptable_answers": [],
+  "explanation": "Faded colonnaded houses, an old Soviet-made Lada beside a 1950s-style American car and almost no traffic make this a typical residential street in Havana, Cuba.",
+  "hint": "It is the largest island in the Caribbean.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which revolutionary leader ruled this country from 1959 to 2008?",
+   "options": [
+    "Fidel Castro",
+    "Hugo Chávez",
+    "Che Guevara",
+    "Daniel Ortega"
+   ],
+   "correct_answer": "Fidel Castro",
+   "acceptable_answers": [],
+   "explanation": "Fidel Castro led Cuba from the 1959 revolution until he handed power to his brother Raúl in 2008.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 861,
+   "author": "Photo: gildemax",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Street_6_La_Habana_Vieja.JPG",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "file": "P0000663_e64859c5.jpg"
+  },
+  "source": {
+   "title": "Havana",
+   "url": "https://en.wikipedia.org/wiki/Havana"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "كوبا",
+    "المكسيك",
+    "جمهورية الدومينيكان",
+    "فنزويلا"
+   ],
+   "correct_answer": "كوبا",
+   "acceptable_answers": [],
+   "explanation": "البيوت ذات الأعمدة الباهتة الألوان وسيارة لادا سوفيتية قديمة بجوار سيارة أمريكية على طراز الخمسينيات وقلة حركة المرور تجعل هذا شارعًا سكنيًا نموذجيًا في هافانا بكوبا.",
+   "hint": "إنها أكبر جزيرة في البحر الكاريبي.",
+   "bonus": {
+    "question": "أي زعيم ثوري حكم هذا البلد من عام 1959 حتى 2008؟",
+    "options": [
+     "فيدل كاسترو",
+     "هوغو تشافيز",
+     "تشي غيفارا",
+     "دانيال أورتيغا"
+    ],
+    "correct_answer": "فيدل كاسترو",
+    "acceptable_answers": [],
+    "explanation": "قاد فيدل كاسترو كوبا منذ ثورة 1959 حتى سلّم السلطة لأخيه راؤول عام 2008."
+   }
+  }
+ },
+ {
+  "id": "P0000664",
+  "points": 400,
+  "subject": "Chile (painted corrugated-iron houses in Valparaíso)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Chile",
+   "Argentina",
+   "Peru",
+   "Uruguay"
+  ],
+  "correct_answer": "Chile",
+  "acceptable_answers": [],
+  "explanation": "Houses clad in corrugated iron painted in bold colours, on steep cobbled hillside streets, are the trademark of the port city of Valparaíso in Chile.",
+  "hint": "The country is a long, narrow strip between the Andes and the Pacific.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the capital of this country?",
+   "options": [],
+   "correct_answer": "Santiago",
+   "acceptable_answers": [
+    "Santiago de Chile"
+   ],
+   "explanation": "Santiago is the capital of Chile; Valparaíso is the seat of its National Congress.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Alicia Venegas Thayer",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Casona_Verde_narajo.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000664_a0cede35.jpg"
+  },
+  "source": {
+   "title": "Valparaíso",
+   "url": "https://en.wikipedia.org/wiki/Valpara%C3%ADso"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "تشيلي",
+    "الأرجنتين",
+    "بيرو",
+    "الأوروغواي"
+   ],
+   "correct_answer": "تشيلي",
+   "acceptable_answers": [],
+   "explanation": "البيوت المكسوّة بالصفائح المعدنية المموّجة المطلية بألوان زاهية على شوارع تلال منحدرة مرصوفة بالحجارة هي علامة مدينة فالبارايسو الساحلية في تشيلي.",
+   "hint": "البلد شريط طويل ضيق بين جبال الأنديز والمحيط الهادئ.",
+   "bonus": {
+    "question": "ما عاصمة هذا البلد؟",
+    "options": [],
+    "correct_answer": "سانتياغو",
+    "acceptable_answers": [
+     "سانتياجو",
+     "سانتياغو دي تشيلي"
+    ],
+    "explanation": "سانتياغو عاصمة تشيلي، أما فالبارايسو فهي مقر الكونغرس الوطني."
+   }
+  }
+ },
+ {
+  "id": "P0000665",
+  "points": 500,
+  "subject": "Bhutan (village houses beside a flooded rice field)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Bhutan",
+   "Nepal",
+   "Myanmar",
+   "Laos"
+  ],
+  "correct_answer": "Bhutan",
+  "acceptable_answers": [],
+  "explanation": "Rammed-earth farmhouses with ornately painted timber window frames and an open attic under a shallow roof, beside a newly planted rice paddy, are typical of the Himalayan villages of Bhutan.",
+  "hint": "This Himalayan kingdom is known for measuring 'Gross National Happiness'.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the capital of this country?",
+   "options": [
+    "Thimphu",
+    "Kathmandu",
+    "Lhasa",
+    "Dhaka"
+   ],
+   "correct_answer": "Thimphu",
+   "acceptable_answers": [],
+   "explanation": "Thimphu is the capital and largest city of Bhutan.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sopsokha,_Bhutan_03.jpg",
+   "focus": [
+    0.55,
+    0.38
+   ],
+   "file": "P0000665_84981150.jpg"
+  },
+  "source": {
+   "title": "Bhutan",
+   "url": "https://en.wikipedia.org/wiki/Bhutan"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "بوتان",
+    "نيبال",
+    "ميانمار",
+    "لاوس"
+   ],
+   "correct_answer": "بوتان",
+   "acceptable_answers": [],
+   "explanation": "البيوت الريفية المبنية بالطين المدكوك ذات أطر النوافذ الخشبية المزخرفة بالرسوم والعلية المفتوحة تحت سقف منخفض، بجانب حقل أرز مزروع حديثًا، من سمات قرى الهيمالايا في بوتان.",
+   "hint": "تشتهر هذه المملكة الهيمالايوية بقياس «السعادة القومية الإجمالية».",
+   "bonus": {
+    "question": "ما عاصمة هذا البلد؟",
+    "options": [
+     "تيمفو",
+     "كاتماندو",
+     "لاسا",
+     "دكا"
+    ],
+    "correct_answer": "تيمفو",
+    "acceptable_answers": [],
+    "explanation": "تيمفو عاصمة بوتان وأكبر مدنها."
+   }
+  }
+ },
+ {
+  "id": "P0000666",
+  "points": 500,
+  "subject": "Uzbekistan (old-town lane in Bukhara)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Uzbekistan",
+   "Iran",
+   "Pakistan",
+   "Turkey"
+  ],
+  "correct_answer": "Uzbekistan",
+  "acceptable_answers": [],
+  "explanation": "Sun-baked brick walls and the bright yellow gas pipes that run along house fronts - a legacy of Soviet-era gas networks - mark this lane in the old town of Bukhara, Uzbekistan.",
+  "hint": "It was one of the Soviet republics of Central Asia until 1991.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The capital of this country is Samarkand.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The capital of Uzbekistan is Tashkent; Samarkand and Bukhara are its famous Silk Road cities.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "MarjonaKhidirova",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Streets_of_Bukhara_1.jpg",
+   "focus": [
+    0.22,
+    0.4
+   ],
+   "file": "P0000666_59a196ed.jpg"
+  },
+  "source": {
+   "title": "Bukhara",
+   "url": "https://en.wikipedia.org/wiki/Bukhara"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "أوزبكستان",
+    "إيران",
+    "باكستان",
+    "تركيا"
+   ],
+   "correct_answer": "أوزبكستان",
+   "acceptable_answers": [],
+   "explanation": "الجدران المبنية بالطوب المشوي وأنابيب الغاز الصفراء الممتدة على واجهات البيوت، وهي من إرث شبكات الغاز في الحقبة السوفيتية، تميّز هذا الزقاق في بلدة بخارى القديمة بأوزبكستان.",
+   "hint": "كان إحدى جمهوريات آسيا الوسطى السوفيتية حتى عام 1991.",
+   "bonus": {
+    "question": "عاصمة هذا البلد هي سمرقند.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "عاصمة أوزبكستان هي طشقند، أما سمرقند وبخارى فهما من مدنها الشهيرة على طريق الحرير."
+   }
+  }
+ },
+ {
+  "id": "P0000667",
+  "points": 500,
+  "subject": "Sudan (painted Nubian house gateway near Dongola)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Sudan",
+   "Mali",
+   "Niger",
+   "Mauritania"
+  ],
+  "correct_answer": "Sudan",
+  "acceptable_answers": [],
+  "explanation": "A whitewashed mud wall and arched gateway painted with circles, triangles and zigzags, among date palms, is a traditional Nubian house of the Nile valley in northern Sudan, here near Dongola.",
+  "hint": "The Blue Nile and the White Nile meet in this country.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The capital of this country is Omdurman.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The capital of Sudan is Khartoum; Omdurman is its twin city across the Nile.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 662,
+   "author": "Bertramz",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dongola_trad.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "file": "P0000667_79a64719.jpg"
+  },
+  "source": {
+   "title": "Dongola",
+   "url": "https://en.wikipedia.org/wiki/Dongola"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "السودان",
+    "مالي",
+    "النيجر",
+    "موريتانيا"
+   ],
+   "correct_answer": "السودان",
+   "acceptable_answers": [],
+   "explanation": "جدار طيني مطلي بالجير وبوابة مقوّسة مزخرفة بالدوائر والمثلثات والخطوط المتعرجة بين أشجار النخيل هو بيت نوبي تقليدي في وادي النيل شمال السودان، وهذا قرب دنقلا.",
+   "hint": "يلتقي النيل الأزرق والنيل الأبيض في هذا البلد.",
+   "bonus": {
+    "question": "عاصمة هذا البلد هي أم درمان.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "عاصمة السودان هي الخرطوم، وأم درمان مدينتها التوأم على الضفة الأخرى من النيل."
+   }
+  }
+ },
+ {
+  "id": "P0000668",
+  "points": 500,
+  "subject": "Suriname (wooden colonial houses in Paramaribo)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Suriname",
+   "Guyana",
+   "Belize",
+   "Jamaica"
+  ],
+  "correct_answer": "Suriname",
+  "acceptable_answers": [],
+  "explanation": "White-painted wooden town houses with columned porches, iron balconies and red-brick bases line the streets of the historic inner city of Paramaribo, Suriname.",
+  "hint": "It is the smallest independent country in South America by area.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the official language of this country?",
+   "options": [
+    "Dutch",
+    "English",
+    "French",
+    "Spanish"
+   ],
+   "correct_answer": "Dutch",
+   "acceptable_answers": [],
+   "explanation": "Suriname, a former colony of the Netherlands, has Dutch as its official language.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Mark Ahsmann",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Paramaribo,_houses_in_typical_Surinamese_style.JPG",
+   "focus": [
+    0.6,
+    0.42
+   ],
+   "file": "P0000668_c453150f.jpg"
+  },
+  "source": {
+   "title": "Historic Inner City of Paramaribo",
+   "url": "https://en.wikipedia.org/wiki/Historic_Inner_City_of_Paramaribo"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "سورينام",
+    "غيانا",
+    "بليز",
+    "جامايكا"
+   ],
+   "correct_answer": "سورينام",
+   "acceptable_answers": [],
+   "explanation": "بيوت المدينة الخشبية المطلية بالأبيض ذات الشرفات المعمّدة والدرابزين الحديدي والقواعد من الطوب الأحمر تصطف على شوارع المركز التاريخي لمدينة باراماريبو في سورينام.",
+   "hint": "إنه أصغر بلد مستقل في أمريكا الجنوبية مساحةً.",
+   "bonus": {
+    "question": "ما اللغة الرسمية لهذا البلد؟",
+    "options": [
+     "الهولندية",
+     "الإنجليزية",
+     "الفرنسية",
+     "الإسبانية"
+    ],
+    "correct_answer": "الهولندية",
+    "acceptable_answers": [],
+    "explanation": "سورينام مستعمرة هولندية سابقة، ولغتها الرسمية الهولندية."
+   }
+  }
+ },
+ {
+  "id": "P0000669",
+  "points": 500,
+  "subject": "Qatar (mud-plastered alley in Souq Waqif, Doha)",
+  "type": "multiple_choice",
+  "question": "In which country was this photo taken?",
+  "options": [
+   "Qatar",
+   "Bahrain",
+   "Kuwait",
+   "Oman"
+  ],
+  "correct_answer": "Qatar",
+  "acceptable_answers": [],
+  "explanation": "Mud-plastered walls, studded teak doors and wooden roof beams sticking out of the wall are typical of old Gulf architecture, here in Souq Waqif in Doha, Qatar.",
+  "hint": "It is a Gulf peninsula country whose only land border is with Saudi Arabia.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This country hosted the FIFA World Cup in 2022.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Qatar hosted the 2022 FIFA World Cup, the first held in the Arab world.",
+   "points": 100
+  },
+  "photo": {
+   "width": 656,
+   "height": 1024,
+   "author": "LBM1948",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zoco_Waqif_03.jpg",
+   "focus": [
+    0.33,
+    0.5
+   ],
+   "file": "P0000669_a809e594.jpg"
+  },
+  "source": {
+   "title": "Souq Waqif",
+   "url": "https://en.wikipedia.org/wiki/Souq_Waqif"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:57:35",
+  "ar": {
+   "question": "في أي بلد التُقطت هذه الصورة؟",
+   "options": [
+    "قطر",
+    "البحرين",
+    "الكويت",
+    "عُمان"
+   ],
+   "correct_answer": "قطر",
+   "acceptable_answers": [],
+   "explanation": "الجدران المطلية بالطين والأبواب الخشبية المرصّعة بالمسامير وأطراف جذوع السقف البارزة من الجدار من سمات العمارة الخليجية القديمة، وهذا زقاق في سوق واقف بالدوحة في قطر.",
+   "hint": "بلد خليجي على شبه جزيرة، حدوده البرية الوحيدة مع السعودية.",
+   "bonus": {
+    "question": "استضاف هذا البلد كأس العالم لكرة القدم عام 2022.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "استضافت قطر كأس العالم 2022، وهي أول نسخة تُقام في العالم العربي."
+   }
+  }
+ }
+]

@@ -101,6 +101,14 @@ class QuizStageRoom(GameRoom):
         self.phase = PHASE_READY
 
     # -- board ---------------------------------------------------------------
+    def board_size(self, settings):
+        """Questions per category on this room's board (the admin setting; games may choose their own)."""
+        return settings.get('questions_per_category', 10)
+
+    def play_again_args(self):
+        """Extra values for the "Play again" link to the create form."""
+        return {}
+
     def create_board(self, question_uploader, questions_per_category=10):
         result = super().create_board(question_uploader, questions_per_category)
         self.total_questions = sum(
@@ -236,8 +244,16 @@ class QuizStageRoom(GameRoom):
         self.current_question = None
         self.question_active = False
 
-    def perform(self, action_id, value=None):
-        """Run one host action. Returns True when the action was valid."""
+    def allows(self, player_name, action_id):
+        """True when a player who is not the host may run this action now (games with player actions)."""
+        return False
+
+    def perform(self, action_id, value=None, actor=None):
+        """Run one action. Returns True when the action was valid.
+
+        ``actor`` is the player doing it (None means the host); the routes only
+        let a non-host through when ``allows`` says so.
+        """
         if action_id == 'choose':
             return self.choose_option(value)
         # Only the buttons currently on the stage can be pressed.
@@ -287,8 +303,12 @@ class QuizStageRoom(GameRoom):
             return self._judged_actions()
         return []
 
-    def get_state(self, is_host=False):
-        """Everything the play page shows. The answer is included only once revealed."""
+    def get_state(self, is_host=False, viewer=None):
+        """Everything the play page shows. The answer is included only once revealed.
+
+        ``viewer`` is the player looking at the page, for games that show each
+        player their own answers.
+        """
         question = None
         if self.current_question and self.phase in (PHASE_QUESTION, PHASE_ANSWER):
             q = self.current_question
@@ -315,7 +335,8 @@ class QuizStageRoom(GameRoom):
             'time_limit': self.time_limit,
             'time_left': self.time_left(),
             'notice': self.notice,
-            'chips': [{'label': 'Question', 'value': f'{len(self.answered_questions)} / {self.total_questions}'}] + self._chips(),
+            'progress': f'{len(self.answered_questions)} / {self.total_questions}',
+            'chips': self._chips(),
             'columns': self._columns(),
             'players': self._player_rows(),
             'winners': self.winners() if self.phase == PHASE_OVER else [],

@@ -11,7 +11,7 @@ from contents.survival.survival_game_room import SurvivalGameRoom
 
 # Settings the host chooses on the create form (passed to SurvivalGameRoom by name).
 OPTIONS = [
-    {'name': 'lives', 'label': 'Lives per player | عدد الأرواح لكل لاعب', 'min': 1, 'max': 5, 'default': 3},
+    {'name': 'lives', 'type': 'select', 'label': 'Lives per player', 'min': 3, 'max': 5, 'default': 3},
 ]
 
 

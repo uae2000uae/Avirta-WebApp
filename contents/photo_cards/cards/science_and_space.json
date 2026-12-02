@@ -1,0 +1,3677 @@
+[
+ {
+  "id": "P0000370",
+  "points": 100,
+  "subject": "Apollo 11 bootprint",
+  "type": "true_false",
+  "question": "This bootprint was left in the dust of the Moon by an astronaut",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "An Apollo 11 astronaut pressed and photographed this print in the lunar soil in July 1969 to study how the dust behaves.",
+  "hint": "There is no wind there, so such prints can last a very long time.",
+  "bonus": {
+   "type": "text",
+   "question": "Which Apollo 11 astronaut, the second person to walk on the Moon, made and photographed this bootprint?",
+   "options": [],
+   "correct_answer": "Buzz Aldrin",
+   "acceptable_answers": [
+    "Aldrin",
+    "Edwin Aldrin",
+    "Edwin Buzz Aldrin"
+   ],
+   "explanation": "Buzz Aldrin followed Neil Armstrong onto the Moon and photographed his own bootprint as part of a soil study.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1015,
+   "height": 1024,
+   "author": "NASA / Buzz Aldrin",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_11_bootprint.jpg",
+   "focus": [
+    0.52,
+    0.62
+   ],
+   "file": "P0000370_a83a4c06.jpg"
+  },
+  "source": {
+   "title": "Apollo 11",
+   "url": "https://en.wikipedia.org/wiki/Apollo_11"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "تركَ أحدُ رواد الفضاء أثر الحذاء هذا في غبار القمر",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "ضغط أحد رواد أبولو 11 هذا الأثر في تربة القمر وصوّره في يوليو 1969 لدراسة سلوك الغبار هناك.",
+   "hint": "لا رياح هناك، لذلك قد تبقى هذه الآثار زمنًا طويلًا جدًا.",
+   "bonus": {
+    "question": "أي رواد أبولو 11، وهو ثاني إنسان يمشي على القمر، صنع أثر الحذاء هذا وصوّره؟",
+    "options": [],
+    "correct_answer": "باز ألدرين",
+    "acceptable_answers": [
+     "ألدرين",
+     "الدرين",
+     "باز الدرين",
+     "إدوين ألدرين"
+    ],
+    "explanation": "نزل باز ألدرين على القمر بعد نيل أرمسترونغ، وصوّر أثر حذائه ضمن دراسة للتربة."
+   }
+  }
+ },
+ {
+  "id": "P0000371",
+  "points": 100,
+  "subject": "Comet",
+  "type": "text",
+  "question": "What kind of object is glowing in this photo?",
+  "options": [],
+  "correct_answer": "Comet",
+  "acceptable_answers": [
+   "A comet",
+   "Comet Hale-Bopp",
+   "Hale-Bopp"
+  ],
+  "explanation": "A comet is an icy body that grows a bright head and long tails of gas and dust as it nears the Sun.",
+  "hint": "Its tails point away from the Sun.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "This is Comet Hale-Bopp. In which year was it at its brightest in our sky?",
+   "options": [
+    "1997",
+    "1986",
+    "2007",
+    "1977"
+   ],
+   "correct_answer": "1997",
+   "acceptable_answers": [],
+   "explanation": "Hale-Bopp was one of the brightest comets of the 20th century and was easily seen with the naked eye in 1997.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "E. Kolmhofer, H. Raab; Johannes-Kepler-Observatory, Linz, Austria ( https://sternwarte.at )",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_1995O1.jpg",
+   "focus": [
+    0.53,
+    0.78
+   ],
+   "file": "P0000371_af305b69.jpg"
+  },
+  "source": {
+   "title": "Comet Hale–Bopp",
+   "url": "https://en.wikipedia.org/wiki/Comet_Hale–Bopp"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما نوع الجرم المتوهج في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "مذنب",
+   "acceptable_answers": [
+    "المذنب",
+    "مذنّب",
+    "نجم مذنب",
+    "هيل بوب"
+   ],
+   "explanation": "المذنب جرم جليدي يتكوّن له رأس ساطع وذيول طويلة من الغاز والغبار عندما يقترب من الشمس.",
+   "hint": "ذيوله تتجه دائمًا بعيدًا عن الشمس.",
+   "bonus": {
+    "question": "هذا هو المذنب هيل-بوب. في أي عام بلغ ذروة لمعانه في سمائنا؟",
+    "options": [
+     "1997",
+     "1986",
+     "2007",
+     "1977"
+    ],
+    "correct_answer": "1997",
+    "acceptable_answers": [],
+    "explanation": "كان هيل-بوب من ألمع مذنبات القرن العشرين، وشوهد بالعين المجردة بسهولة عام 1997."
+   }
+  }
+ },
+ {
+  "id": "P0000372",
+  "points": 100,
+  "subject": "Curiosity rover",
+  "type": "multiple_choice",
+  "question": "This robot rover took a selfie on another world. Which one?",
+  "options": [
+   "Mars",
+   "The Moon",
+   "Venus",
+   "Mercury"
+  ],
+  "correct_answer": "Mars",
+  "acceptable_answers": [],
+  "explanation": "This is NASA's rover Curiosity, which has explored Gale crater on Mars since landing in August 2012.",
+  "hint": "The dusty ground and sky are reddish-brown.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This rover is about the size of a car",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Curiosity is a car-sized rover, much bigger than the earlier Mars rovers Sojourner, Spirit and Opportunity.",
+   "points": 100
+  },
+  "photo": {
+   "width": 743,
+   "height": 1024,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "file": "P0000372_8dc0ebaf.jpg"
+  },
+  "source": {
+   "title": "Curiosity (rover)",
+   "url": "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "التقطت هذه المركبة الجوالة الآلية صورة ذاتية على عالم آخر. فأي عالم هو؟",
+   "options": [
+    "المريخ",
+    "القمر",
+    "الزهرة",
+    "عطارد"
+   ],
+   "correct_answer": "المريخ",
+   "acceptable_answers": [],
+   "explanation": "هذه مركبة ناسا الجوالة كيوريوسيتي التي تستكشف فوهة غيل على المريخ منذ هبوطها في أغسطس 2012.",
+   "hint": "الأرض المغبرة والسماء بلون بني محمر.",
+   "bonus": {
+    "question": "هذه المركبة الجوالة في حجم سيارة تقريبًا",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كيوريوسيتي مركبة بحجم السيارة، أكبر بكثير من مركبات المريخ السابقة سوجورنر وسبيريت وأوبورتونيتي."
+   }
+  }
+ },
+ {
+  "id": "P0000373",
+  "points": 100,
+  "subject": "Earthrise",
+  "type": "text",
+  "question": "Astronauts took this famous 1968 photo while orbiting which body?",
+  "options": [],
+  "correct_answer": "The Moon",
+  "acceptable_answers": [
+   "Moon",
+   "Lunar orbit"
+  ],
+  "explanation": "Earthrise was taken from lunar orbit on 24 December 1968: Earth rises over the grey horizon of the Moon.",
+  "hint": "The grey ground in the front is not on Earth.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which Apollo mission's crew took this photo?",
+   "options": [
+    "Apollo 8",
+    "Apollo 11",
+    "Apollo 13",
+    "Apollo 17"
+   ],
+   "correct_answer": "Apollo 8",
+   "acceptable_answers": [],
+   "explanation": "Astronaut William Anders took Earthrise during Apollo 8, the first crewed flight to orbit the Moon.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "NASA/Bill Anders",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+   "focus": [
+    0.57,
+    0.55
+   ],
+   "file": "P0000373_5e5dbe78.jpg"
+  },
+  "source": {
+   "title": "Earthrise",
+   "url": "https://en.wikipedia.org/wiki/Earthrise"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "التقط رواد الفضاء هذه الصورة الشهيرة عام 1968 وهم يدورون حول أي جرم؟",
+   "options": [],
+   "correct_answer": "القمر",
+   "acceptable_answers": [
+    "مدار القمر"
+   ],
+   "explanation": "التُقطت صورة «شروق الأرض» من مدار القمر في 24 ديسمبر 1968، وفيها تشرق الأرض فوق أفق القمر الرمادي.",
+   "hint": "الأرض الرمادية في مقدمة الصورة ليست على كوكب الأرض.",
+   "bonus": {
+    "question": "طاقم أي مهمة من مهمات أبولو التقط هذه الصورة؟",
+    "options": [
+     "أبولو 8",
+     "أبولو 11",
+     "أبولو 13",
+     "أبولو 17"
+    ],
+    "correct_answer": "أبولو 8",
+    "acceptable_answers": [],
+    "explanation": "التقط رائد الفضاء ويليام أندرز صورة شروق الأرض خلال أبولو 8، أول رحلة مأهولة تدور حول القمر."
+   }
+  }
+ },
+ {
+  "id": "P0000374",
+  "points": 100,
+  "subject": "The Moon",
+  "type": "multiple_choice",
+  "question": "Which body in space is shown in this photo?",
+  "options": [
+   "The Moon",
+   "Mercury",
+   "Callisto",
+   "Ceres"
+  ],
+  "correct_answer": "The Moon",
+  "acceptable_answers": [],
+  "explanation": "This is the full Moon, Earth's only natural satellite, with its dark plains and bright rayed craters.",
+  "hint": "You can see it in the night sky most nights.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Moon goes through a full cycle of phases in about 29.5 days",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The lunar month, from one new Moon to the next, lasts about 29.5 days.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 973,
+   "author": "Gregory H. Revera",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+   "focus": [
+    0.4,
+    0.72
+   ],
+   "file": "P0000374_9de12f39.jpg"
+  },
+  "source": {
+   "title": "Moon",
+   "url": "https://en.wikipedia.org/wiki/Moon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الجرم السماوي الظاهر في هذه الصورة؟",
+   "options": [
+    "القمر",
+    "عطارد",
+    "كاليستو",
+    "سيريس"
+   ],
+   "correct_answer": "القمر",
+   "acceptable_answers": [],
+   "explanation": "هذا هو القمر بدرًا، التابع الطبيعي الوحيد للأرض، بسهوله الداكنة وفوهاته الساطعة.",
+   "hint": "تراه في سماء الليل في معظم الليالي.",
+   "bonus": {
+    "question": "يكمل القمر دورة أطواره كاملة في نحو 29.5 يومًا",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الشهر القمري من محاق إلى محاق يستغرق نحو 29.5 يومًا."
+   }
+  }
+ },
+ {
+  "id": "P0000375",
+  "points": 100,
+  "subject": "Jupiter",
+  "type": "multiple_choice",
+  "question": "Which planet is shown in this photo?",
+  "options": [
+   "Jupiter",
+   "Venus",
+   "Neptune",
+   "Mercury"
+  ],
+  "correct_answer": "Jupiter",
+  "acceptable_answers": [],
+  "explanation": "Jupiter is the striped gas giant whose Great Red Spot is a giant storm in its atmosphere.",
+  "hint": "Its famous red oval is a storm bigger than Earth.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Roughly how many times wider than Earth is Jupiter?",
+   "options": [
+    "About 11 times",
+    "About 3 times",
+    "About 50 times",
+    "About 100 times"
+   ],
+   "correct_answer": "About 11 times",
+   "acceptable_answers": [],
+   "explanation": "Jupiter's diameter is about 11 times that of Earth, the largest of all the planets.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 927,
+   "author": "NASA/STSCI (S.T.A.R.S)",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png",
+   "focus": [
+    0.61,
+    0.66
+   ],
+   "file": "P0000375_90bc469b.jpg"
+  },
+  "source": {
+   "title": "Jupiter",
+   "url": "https://en.wikipedia.org/wiki/Jupiter"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الكوكب الظاهر في هذه الصورة؟",
+   "options": [
+    "المشتري",
+    "الزهرة",
+    "نبتون",
+    "عطارد"
+   ],
+   "correct_answer": "المشتري",
+   "acceptable_answers": [
+    "كوكب المشتري"
+   ],
+   "explanation": "المشتري عملاق غازي مخطط، والبقعة الحمراء العظيمة فيه عاصفة هائلة في غلافه الجوي.",
+   "hint": "البقعة الحمراء الشهيرة فيه عاصفة أكبر من الأرض.",
+   "bonus": {
+    "question": "كم مرة تقريبًا يبلغ قطر المشتري مقارنة بقطر الأرض؟",
+    "options": [
+     "نحو 11 مرة",
+     "نحو 3 مرات",
+     "نحو 50 مرة",
+     "نحو 100 مرة"
+    ],
+    "correct_answer": "نحو 11 مرة",
+    "acceptable_answers": [],
+    "explanation": "قطر المشتري نحو 11 ضعف قطر الأرض، وهو أكبر الكواكب."
+   }
+  }
+ },
+ {
+  "id": "P0000376",
+  "points": 100,
+  "subject": "Magnetic field",
+  "type": "text",
+  "question": "What hidden object makes these iron filings line up in curved patterns?",
+  "options": [],
+  "correct_answer": "Magnet",
+  "acceptable_answers": [
+   "A magnet",
+   "Magnets",
+   "Bar magnet",
+   "Two magnets"
+  ],
+  "explanation": "Iron filings line up along the invisible lines of a magnetic field, showing how it loops from one pole to the other.",
+  "hint": "It sticks to a fridge door.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Two opposite magnetic poles, north and south, push each other away",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Opposite poles attract each other; it is like poles, such as north and north, that push apart.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 722,
+   "author": "Unknown",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Iron-filings-around-magnet.jpg",
+   "focus": [
+    0.48,
+    0.45
+   ],
+   "file": "P0000376_05792d0a.jpg"
+  },
+  "source": {
+   "title": "Magnetic field",
+   "url": "https://en.wikipedia.org/wiki/Magnetic_field"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الجسم المخفي الذي يجعل برادة الحديد هذه تصطف في أنماط منحنية؟",
+   "options": [],
+   "correct_answer": "مغناطيس",
+   "acceptable_answers": [
+    "المغناطيس",
+    "مغناطيسات",
+    "مغانط",
+    "قضيب مغناطيسي"
+   ],
+   "explanation": "تصطف برادة الحديد على خطوط المجال المغناطيسي غير المرئية، فتُظهر كيف يلتف المجال من قطب إلى آخر.",
+   "hint": "يلتصق بباب الثلاجة.",
+   "bonus": {
+    "question": "القطبان المغناطيسيان المختلفان، الشمالي والجنوبي، يتنافران",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "القطبان المختلفان يتجاذبان، أما القطبان المتشابهان مثل الشمالي والشمالي فيتنافران."
+   }
+  }
+ },
+ {
+  "id": "P0000377",
+  "points": 100,
+  "subject": "Microscope",
+  "type": "multiple_choice",
+  "question": "Which piece of laboratory equipment is shown in this photo?",
+  "options": [
+   "Microscope",
+   "Telescope",
+   "Spectroscope",
+   "Periscope"
+  ],
+  "correct_answer": "Microscope",
+  "acceptable_answers": [],
+  "explanation": "A light microscope uses objective lenses above a stage holding a glass slide to magnify things too small to see.",
+  "hint": "It is used to look at cells on a glass slide.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which Dutch scientist of the 1670s became famous for seeing bacteria with his own home-made microscopes?",
+   "options": [
+    "Antonie van Leeuwenhoek",
+    "Isaac Newton",
+    "Galileo Galilei",
+    "Robert Boyle"
+   ],
+   "correct_answer": "Antonie van Leeuwenhoek",
+   "acceptable_answers": [],
+   "explanation": "Antonie van Leeuwenhoek built single-lens microscopes and was the first to describe bacteria and other microorganisms.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1020,
+   "height": 1024,
+   "author": "Ann 2000",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ukrainian_microscope_(cropped).jpg",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "file": "P0000377_47e35cb2.jpg"
+  },
+  "source": {
+   "title": "Microscope",
+   "url": "https://en.wikipedia.org/wiki/Microscope"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الجهاز المخبري الظاهر في هذه الصورة؟",
+   "options": [
+    "مجهر",
+    "مقراب",
+    "مطياف",
+    "منظار الغواصة"
+   ],
+   "correct_answer": "مجهر",
+   "acceptable_answers": [
+    "ميكروسكوب",
+    "المجهر"
+   ],
+   "explanation": "يستخدم المجهر الضوئي عدسات شيئية فوق منصة تحمل شريحة زجاجية لتكبير أشياء أصغر من أن تُرى بالعين.",
+   "hint": "يُستخدم لرؤية الخلايا على شريحة زجاجية.",
+   "bonus": {
+    "question": "أي عالم هولندي في سبعينيات القرن السابع عشر اشتهر برؤية البكتيريا بمجاهر صنعها بنفسه؟",
+    "options": [
+     "أنتوني فان ليفينهوك",
+     "إسحاق نيوتن",
+     "غاليليو غاليلي",
+     "روبرت بويل"
+    ],
+    "correct_answer": "أنتوني فان ليفينهوك",
+    "acceptable_answers": [],
+    "explanation": "صنع أنتوني فان ليفينهوك مجاهر ذات عدسة واحدة، وكان أول من وصف البكتيريا والكائنات الدقيقة."
+   }
+  }
+ },
+ {
+  "id": "P0000378",
+  "points": 100,
+  "subject": "Newton's cradle",
+  "type": "true_false",
+  "question": "This swinging-ball desk toy is known as Galileo's cradle",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "It is called Newton's cradle, after Isaac Newton; its colliding steel balls show the conservation of momentum and energy.",
+  "hint": "Swing one ball in and one ball flies out at the other end.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "If you lift and drop two balls at one end, how many balls swing out at the other end?",
+   "options": [
+    "Two",
+    "One",
+    "Three",
+    "None"
+   ],
+   "correct_answer": "Two",
+   "acceptable_answers": [],
+   "explanation": "The same number of balls swing out as were dropped in, so momentum and energy are passed along the row.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 690,
+   "author": "Sheila Sund from Salem, United States",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Newton%27s_Cradle_(15221366308).jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0000378_e03fd9a2.jpg"
+  },
+  "source": {
+   "title": "Newton's cradle",
+   "url": "https://en.wikipedia.org/wiki/Newton's_cradle"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "تُعرف لعبة المكتب هذه ذات الكرات المتأرجحة باسم «مهد غاليليو»",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "اسمها «مهد نيوتن» نسبة إلى إسحاق نيوتن، وتُظهر كراتها الفولاذية المتصادمة حفظ الزخم والطاقة.",
+   "hint": "أرجِح كرة واحدة من طرف فتنطلق كرة واحدة من الطرف الآخر.",
+   "bonus": {
+    "question": "إذا رفعت كرتين من طرف وأفلتّهما، فكم كرة تتأرجح من الطرف الآخر؟",
+    "options": [
+     "اثنتان",
+     "واحدة",
+     "ثلاث",
+     "لا شيء"
+    ],
+    "correct_answer": "اثنتان",
+    "acceptable_answers": [],
+    "explanation": "يتأرجح من الطرف الآخر عدد الكرات نفسه الذي أُفلت، فينتقل الزخم والطاقة عبر الصف."
+   }
+  }
+ },
+ {
+  "id": "P0000379",
+  "points": 100,
+  "subject": "Petri dish",
+  "type": "text",
+  "question": "What is this shallow, round, lidded lab dish used to grow bacteria called?",
+  "options": [],
+  "correct_answer": "Petri dish",
+  "acceptable_answers": [
+   "Petri plate",
+   "Culture dish",
+   "Petri"
+  ],
+  "explanation": "A Petri dish is a shallow clear dish in which scientists grow colonies of bacteria on a layer of nutrient jelly.",
+  "hint": "It is named after a German bacteriologist.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the jelly-like growth layer inside the dish usually made from?",
+   "options": [
+    "Agar",
+    "Wax",
+    "Honey",
+    "Starch"
+   ],
+   "correct_answer": "Agar",
+   "acceptable_answers": [],
+   "explanation": "Most culture media are set with agar, a jelly made from seaweed that bacteria cannot easily digest.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Ufficio Comunicazione, Azienda Ospedaliera SS. Antonio e Biagio e Cesare Arrigo, Alessandria and Biblioteca Biomedica Ce",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_e_Biagio_e_Cesare_Arrigo_Petri_dish.jpg",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "file": "P0000379_43a68c90.jpg"
+  },
+  "source": {
+   "title": "Petri dish",
+   "url": "https://en.wikipedia.org/wiki/Petri_dish"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما اسم هذا الطبق المخبري الدائري الضحل ذي الغطاء الذي تُستنبت فيه البكتيريا؟",
+   "options": [],
+   "correct_answer": "طبق بتري",
+   "acceptable_answers": [
+    "بتري",
+    "طبق بيتري",
+    "صحن بتري",
+    "طبق الاستنبات"
+   ],
+   "explanation": "طبق بتري صحن شفاف ضحل يستنبت فيه العلماء مستعمرات البكتيريا على طبقة من هلام مغذٍّ.",
+   "hint": "سُمّي باسم عالم جراثيم ألماني.",
+   "bonus": {
+    "question": "مما تُصنع عادة طبقة الاستنبات الهلامية داخل الطبق؟",
+    "options": [
+     "الأجار",
+     "الشمع",
+     "العسل",
+     "النشا"
+    ],
+    "correct_answer": "الأجار",
+    "acceptable_answers": [],
+    "explanation": "تُجمَّد معظم أوساط الاستنبات بالأجار، وهو هلام يُستخرج من الطحالب البحرية ولا تهضمه البكتيريا بسهولة."
+   }
+  }
+ },
+ {
+  "id": "P0000380",
+  "points": 100,
+  "subject": "Prism",
+  "type": "text",
+  "question": "What is the clear glass object that splits the light into colours?",
+  "options": [],
+  "correct_answer": "Prism",
+  "acceptable_answers": [
+   "A prism",
+   "Glass prism",
+   "Triangular prism"
+  ],
+  "explanation": "A triangular glass prism bends each colour of light by a different amount, spreading white light into a rainbow spectrum.",
+  "hint": "It has a triangle shape.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which English scientist showed in the 1660s that white light is a mix of all the colours of the rainbow?",
+   "options": [
+    "Isaac Newton",
+    "Michael Faraday",
+    "Charles Darwin",
+    "Robert Hooke"
+   ],
+   "correct_answer": "Isaac Newton",
+   "acceptable_answers": [],
+   "explanation": "Isaac Newton used prisms to split sunlight into a spectrum and to recombine it into white light.",
+   "points": 100
+  },
+  "photo": {
+   "width": 839,
+   "height": 1024,
+   "author": "D-Kuru",
+   "license": "CC BY-SA 3.0 at",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Light_dispersion_of_a_mercury-vapor_lamp_with_a_flint_glass_prism_IPNr%C2%B00125.jpg",
+   "focus": [
+    0.3,
+    0.24
+   ],
+   "file": "P0000380_b1126c04.jpg"
+  },
+  "source": {
+   "title": "Dispersive prism",
+   "url": "https://en.wikipedia.org/wiki/Dispersive_prism"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الجسم الزجاجي الشفاف الذي يحلل الضوء إلى ألوان؟",
+   "options": [],
+   "correct_answer": "منشور",
+   "acceptable_answers": [
+    "المنشور",
+    "منشور زجاجي",
+    "موشور"
+   ],
+   "explanation": "ينكسر كل لون من الضوء في المنشور الزجاجي الثلاثي بمقدار مختلف، فينتشر الضوء الأبيض طيفًا كألوان قوس قزح.",
+   "hint": "شكله مثلث.",
+   "bonus": {
+    "question": "أي عالم إنجليزي أثبت في ستينيات القرن السابع عشر أن الضوء الأبيض مزيج من كل ألوان قوس قزح؟",
+    "options": [
+     "إسحاق نيوتن",
+     "مايكل فاراداي",
+     "تشارلز داروين",
+     "روبرت هوك"
+    ],
+    "correct_answer": "إسحاق نيوتن",
+    "acceptable_answers": [],
+    "explanation": "استخدم إسحاق نيوتن المناشير لتحليل ضوء الشمس إلى طيف ثم إعادة جمعه ضوءًا أبيض."
+   }
+  }
+ },
+ {
+  "id": "P0000381",
+  "points": 100,
+  "subject": "Total solar eclipse",
+  "type": "multiple_choice",
+  "question": "Which event in the sky is shown in this photo?",
+  "options": [
+   "Total solar eclipse",
+   "Total lunar eclipse",
+   "Black hole",
+   "Sunspot"
+  ],
+  "correct_answer": "Total solar eclipse",
+  "acceptable_answers": [],
+  "explanation": "In a total solar eclipse the dark disc blocks the Sun completely, so its glowing outer atmosphere, the corona, becomes visible.",
+  "hint": "It turns day into twilight for a few minutes.",
+  "bonus": {
+   "type": "true_false",
+   "question": "During a total solar eclipse, the Earth passes between the Sun and the Moon",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "In a solar eclipse the Moon passes between the Sun and the Earth; the Earth between them makes a lunar eclipse.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1008,
+   "author": "Luc Viatour",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg",
+   "focus": [
+    0.33,
+    0.45
+   ],
+   "file": "P0000381_f8c4d636.jpg"
+  },
+  "source": {
+   "title": "Solar eclipse",
+   "url": "https://en.wikipedia.org/wiki/Solar_eclipse"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الظاهرة السماوية الظاهرة في هذه الصورة؟",
+   "options": [
+    "كسوف كلي للشمس",
+    "خسوف كلي للقمر",
+    "ثقب أسود",
+    "بقعة شمسية"
+   ],
+   "correct_answer": "كسوف كلي للشمس",
+   "acceptable_answers": [
+    "كسوف الشمس",
+    "كسوف"
+   ],
+   "explanation": "في الكسوف الكلي يحجب القرص المظلم الشمس تمامًا فيظهر غلافها الخارجي المتوهج المسمى الهالة أو الإكليل.",
+   "hint": "تحوّل النهار إلى ما يشبه الغسق لبضع دقائق.",
+   "bonus": {
+    "question": "في الكسوف الكلي للشمس تمر الأرض بين الشمس والقمر",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "في كسوف الشمس يمر القمر بين الشمس والأرض، أما مرور الأرض بينهما فيسبب خسوف القمر."
+   }
+  }
+ },
+ {
+  "id": "P0000382",
+  "points": 100,
+  "subject": "Space Shuttle",
+  "type": "text",
+  "question": "What kind of winged spacecraft is launching in this photo?",
+  "options": [],
+  "correct_answer": "Space Shuttle",
+  "acceptable_answers": [
+   "Shuttle",
+   "Space Shuttle Discovery",
+   "Discovery"
+  ],
+  "explanation": "The Space Shuttle launched like a rocket, strapped to a big orange fuel tank and two boosters, and landed like a glider.",
+  "hint": "NASA flew it from 1981 to 2011.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many Space Shuttle orbiters flew into space?",
+   "options": [
+    "5",
+    "2",
+    "8",
+    "12"
+   ],
+   "correct_answer": "5",
+   "acceptable_answers": [],
+   "explanation": "Five orbiters - Columbia, Challenger, Discovery, Atlantis and Endeavour - flew 135 missions in total.",
+   "points": 100
+  },
+  "photo": {
+   "width": 654,
+   "height": 1024,
+   "author": "NASA; edited by jjron (tilt corrected)",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:STS120LaunchHiRes-edit1.jpg",
+   "focus": [
+    0.62,
+    0.3
+   ],
+   "file": "P0000382_f19e619b.jpg"
+  },
+  "source": {
+   "title": "Space Shuttle",
+   "url": "https://en.wikipedia.org/wiki/Space_Shuttle"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما نوع المركبة الفضائية المجنحة التي تنطلق في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "مكوك الفضاء",
+   "acceptable_answers": [
+    "المكوك",
+    "مكوك فضاء",
+    "ديسكفري",
+    "المكوك ديسكفري"
+   ],
+   "explanation": "كان مكوك الفضاء ينطلق كالصاروخ مثبتًا على خزان وقود برتقالي كبير وصاروخين معززين، ثم يهبط كالطائرة الشراعية.",
+   "hint": "استخدمته ناسا من عام 1981 حتى 2011.",
+   "bonus": {
+    "question": "كم مكوكًا مداريًا من مكوكات الفضاء طار إلى الفضاء؟",
+    "options": [
+     "5",
+     "2",
+     "8",
+     "12"
+    ],
+    "correct_answer": "5",
+    "acceptable_answers": [],
+    "explanation": "خمسة مكوكات هي كولومبيا وتشالنجر وديسكفري وأتلانتس وإنديفور نفذت 135 مهمة إجمالًا."
+   }
+  }
+ },
+ {
+  "id": "P0000383",
+  "points": 100,
+  "subject": "The Sun",
+  "type": "text",
+  "question": "Which star is shown in this photo, taken through a safe solar filter?",
+  "options": [],
+  "correct_answer": "The Sun",
+  "acceptable_answers": [
+   "Sun",
+   "Our Sun"
+  ],
+  "explanation": "This is the Sun, the star at the centre of our Solar System, with a few small dark sunspots on its bright surface.",
+  "hint": "Never look straight at it without protection.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "About how long does sunlight take to reach Earth?",
+   "options": [
+    "About 8 minutes",
+    "About 8 seconds",
+    "About 8 hours",
+    "About 8 days"
+   ],
+   "correct_answer": "About 8 minutes",
+   "acceptable_answers": [],
+   "explanation": "At about 150 million km away, light from the Sun reaches Earth in about 8 minutes 20 seconds.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Matúš Motlo",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "file": "P0000383_cdf98df8.jpg"
+  },
+  "source": {
+   "title": "Sun",
+   "url": "https://en.wikipedia.org/wiki/Sun"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما النجم الظاهر في هذه الصورة الملتقطة عبر مرشّح شمسي آمن؟",
+   "options": [],
+   "correct_answer": "الشمس",
+   "acceptable_answers": [
+    "شمس",
+    "شمسنا"
+   ],
+   "explanation": "هذه الشمس، النجم الذي في مركز مجموعتنا الشمسية، وتظهر على سطحها الساطع بضع بقع شمسية داكنة صغيرة.",
+   "hint": "لا تنظر إليها مباشرة أبدًا دون حماية.",
+   "bonus": {
+    "question": "كم يستغرق ضوء الشمس تقريبًا ليصل إلى الأرض؟",
+    "options": [
+     "نحو 8 دقائق",
+     "نحو 8 ثوانٍ",
+     "نحو 8 ساعات",
+     "نحو 8 أيام"
+    ],
+    "correct_answer": "نحو 8 دقائق",
+    "acceptable_answers": [],
+    "explanation": "على بعد نحو 150 مليون كم يصل ضوء الشمس إلى الأرض في نحو 8 دقائق و20 ثانية."
+   }
+  }
+ },
+ {
+  "id": "P0000384",
+  "points": 100,
+  "subject": "Test tube",
+  "type": "text",
+  "question": "What are these thin glass containers held in the metal clamps called?",
+  "options": [],
+  "correct_answer": "Test tubes",
+  "acceptable_answers": [
+   "Test tube",
+   "Testtubes"
+  ],
+  "explanation": "Test tubes are narrow glass tubes, closed at the bottom, used to hold, mix and heat small amounts of chemicals.",
+  "hint": "Every school chemistry lab has a rack full of them.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Chemistry test tubes are usually made of glass that can be heated in a flame",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Lab test tubes are usually made of heat-resistant glass such as borosilicate, so they can be heated directly.",
+   "points": 100
+  },
+  "photo": {
+   "width": 903,
+   "height": 768,
+   "author": "Amitchell125 at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Two_small_test_tubes_held_in_spring_clamps.jpg",
+   "focus": [
+    0.52,
+    0.45
+   ],
+   "file": "P0000384_1772467f.jpg"
+  },
+  "source": {
+   "title": "Test tube",
+   "url": "https://en.wikipedia.org/wiki/Test_tube"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما اسم هذه الأوعية الزجاجية الرفيعة المثبتة في الملاقط المعدنية؟",
+   "options": [],
+   "correct_answer": "أنابيب اختبار",
+   "acceptable_answers": [
+    "أنبوب اختبار",
+    "أنابيب الاختبار",
+    "انابيب اختبار"
+   ],
+   "explanation": "أنابيب الاختبار أنابيب زجاجية ضيقة مغلقة من الأسفل تُستخدم لحفظ كميات صغيرة من المواد الكيميائية وخلطها وتسخينها.",
+   "hint": "في كل مختبر كيمياء مدرسي حامل مليء بها.",
+   "bonus": {
+    "question": "تُصنع أنابيب الاختبار الكيميائية عادة من زجاج يمكن تسخينه على اللهب",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تُصنع أنابيب الاختبار عادة من زجاج مقاوم للحرارة مثل زجاج البوروسيليكات، فيمكن تسخينها مباشرة."
+   }
+  }
+ },
+ {
+  "id": "P0000385",
+  "points": 200,
+  "subject": "The Blue Marble",
+  "type": "multiple_choice",
+  "question": "This famous 1972 photo of the whole Earth, taken by astronauts, is known by what name?",
+  "options": [
+   "The Blue Marble",
+   "Pale Blue Dot",
+   "Earthrise",
+   "The Big Blue"
+  ],
+  "correct_answer": "The Blue Marble",
+  "acceptable_answers": [],
+  "explanation": "The Blue Marble was taken on 7 December 1972 by the Apollo 17 crew on their way to the Moon and is one of the most reproduced images ever.",
+  "hint": "The name compares Earth to a small round glass toy.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which large island can be seen off the east coast of Africa in this photo?",
+   "options": [
+    "Madagascar",
+    "Sri Lanka",
+    "Socotra",
+    "Zanzibar"
+   ],
+   "correct_answer": "Madagascar",
+   "acceptable_answers": [],
+   "explanation": "Madagascar, the world's fourth-largest island, lies in the Indian Ocean off southeast Africa.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Harrison Schmitt / Apollo 17",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg",
+   "focus": [
+    0.55,
+    0.24
+   ],
+   "file": "P0000385_a5d10e36.jpg"
+  },
+  "source": {
+   "title": "The Blue Marble",
+   "url": "https://en.wikipedia.org/wiki/The_Blue_Marble"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "بأي اسم تُعرف هذه الصورة الشهيرة للأرض كاملة التي التقطها رواد الفضاء عام 1972؟",
+   "options": [
+    "الرخامة الزرقاء",
+    "النقطة الزرقاء الباهتة",
+    "شروق الأرض",
+    "الأزرق الكبير"
+   ],
+   "correct_answer": "الرخامة الزرقاء",
+   "acceptable_answers": [
+    "البلية الزرقاء"
+   ],
+   "explanation": "التقط طاقم أبولو 17 صورة «الرخامة الزرقاء» في 7 ديسمبر 1972 في طريقهم إلى القمر، وهي من أكثر الصور تداولًا في التاريخ.",
+   "hint": "الاسم يشبّه الأرض بكرة زجاجية صغيرة يلعب بها الأطفال.",
+   "bonus": {
+    "question": "ما الجزيرة الكبيرة الظاهرة قبالة الساحل الشرقي لأفريقيا في هذه الصورة؟",
+    "options": [
+     "مدغشقر",
+     "سريلانكا",
+     "سقطرى",
+     "زنجبار"
+    ],
+    "correct_answer": "مدغشقر",
+    "acceptable_answers": [],
+    "explanation": "مدغشقر رابع أكبر جزيرة في العالم، وتقع في المحيط الهندي جنوب شرق أفريقيا."
+   }
+  }
+ },
+ {
+  "id": "P0000386",
+  "points": 200,
+  "subject": "Bunsen burner",
+  "type": "multiple_choice",
+  "question": "Which piece of laboratory equipment is shown in this photo?",
+  "options": [
+   "Bunsen burner",
+   "Alcohol lamp",
+   "Blowtorch",
+   "Soldering iron"
+  ],
+  "correct_answer": "Bunsen burner",
+  "acceptable_answers": [],
+  "explanation": "A Bunsen burner mixes gas from a hose with air let in through a hole at the bottom of its metal tube to make a single hot flame.",
+  "hint": "It is connected to a gas tap in a school science lab.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "When its air hole is fully open, what colour is the burner's hot flame?",
+   "options": [
+    "Blue",
+    "Yellow",
+    "Green",
+    "Red"
+   ],
+   "correct_answer": "Blue",
+   "acceptable_answers": [],
+   "explanation": "With more air mixed in, the gas burns completely and gives a hot blue flame; with the hole closed the flame is a cooler yellow.",
+   "points": 100
+  },
+  "photo": {
+   "width": 732,
+   "height": 1024,
+   "author": "Amfeli",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mechero_Bunsen.jpg",
+   "focus": [
+    0.45,
+    0.62
+   ],
+   "file": "P0000386_4f66ac13.jpg"
+  },
+  "source": {
+   "title": "Bunsen burner",
+   "url": "https://en.wikipedia.org/wiki/Bunsen_burner"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الأداة المخبرية الظاهرة في هذه الصورة؟",
+   "options": [
+    "موقد بنسن",
+    "مصباح كحولي",
+    "شعلة لحام",
+    "كاوية لحام"
+   ],
+   "correct_answer": "موقد بنسن",
+   "acceptable_answers": [
+    "بنسن",
+    "لهب بنسن"
+   ],
+   "explanation": "يخلط موقد بنسن الغاز القادم من الخرطوم بالهواء الداخل من فتحة أسفل أنبوبه المعدني ليعطي لهبًا ساخنًا.",
+   "hint": "يُوصل بصنبور الغاز في مختبر العلوم المدرسي.",
+   "bonus": {
+    "question": "عندما تكون فتحة الهواء مفتوحة تمامًا، ما لون اللهب الساخن؟",
+    "options": [
+     "أزرق",
+     "أصفر",
+     "أخضر",
+     "أحمر"
+    ],
+    "correct_answer": "أزرق",
+    "acceptable_answers": [],
+    "explanation": "مع دخول هواء أكثر يحترق الغاز احتراقًا كاملًا فيعطي لهبًا أزرق ساخنًا، أما مع إغلاق الفتحة فيكون اللهب أصفر وأبرد."
+   }
+  }
+ },
+ {
+  "id": "P0000387",
+  "points": 200,
+  "subject": "DNA double helix model",
+  "type": "text",
+  "question": "Which molecule of life does this famous wire model show?",
+  "options": [],
+  "correct_answer": "DNA",
+  "acceptable_answers": [
+   "Deoxyribonucleic acid",
+   "DNA double helix",
+   "Double helix"
+  ],
+  "explanation": "The model shows DNA's double helix: two twisted strands joined by pairs of bases, like the rungs of a spiral ladder.",
+  "hint": "It carries the genetic code passed from parents to children.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which two scientists built the first double-helix model of this molecule in 1953?",
+   "options": [
+    "Watson and Crick",
+    "Darwin and Wallace",
+    "Curie and Becquerel",
+    "Pasteur and Koch"
+   ],
+   "correct_answer": "Watson and Crick",
+   "acceptable_answers": [],
+   "explanation": "James Watson and Francis Crick built the double-helix model in Cambridge in 1953, helped by Rosalind Franklin's X-ray data.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Flocci Nivis",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:20251019_Replica_DNA_double_helix_model_Berlin_03.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "file": "P0000387_e7da4c44.jpg"
+  },
+  "source": {
+   "title": "DNA",
+   "url": "https://en.wikipedia.org/wiki/DNA"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "أي جزيء من جزيئات الحياة يمثله هذا النموذج السلكي الشهير؟",
+   "options": [],
+   "correct_answer": "الحمض النووي",
+   "acceptable_answers": [
+    "DNA",
+    "دي إن إيه",
+    "الحمض النووي الريبوزي منقوص الأكسجين",
+    "الحلزون المزدوج"
+   ],
+   "explanation": "يمثل النموذج الحلزون المزدوج للحمض النووي: شريطان ملتفان تربطهما أزواج من القواعد كدرجات سلّم حلزوني.",
+   "hint": "يحمل الشفرة الوراثية التي تنتقل من الآباء إلى الأبناء.",
+   "bonus": {
+    "question": "أي عالمَين بنيا أول نموذج للحلزون المزدوج لهذا الجزيء عام 1953؟",
+    "options": [
+     "واتسون وكريك",
+     "داروين ووالاس",
+     "كوري وبيكريل",
+     "باستور وكوخ"
+    ],
+    "correct_answer": "واتسون وكريك",
+    "acceptable_answers": [],
+    "explanation": "بنى جيمس واتسون وفرانسيس كريك نموذج الحلزون المزدوج في كامبريدج عام 1953، مستعينين ببيانات الأشعة السينية لروزاليند فرانكلين."
+   }
+  }
+ },
+ {
+  "id": "P0000388",
+  "points": 200,
+  "subject": "Geiger counter",
+  "type": "multiple_choice",
+  "question": "Which measuring instrument is shown in this photo?",
+  "options": [
+   "Geiger counter",
+   "Seismograph",
+   "Barometer",
+   "Metal detector"
+  ],
+  "correct_answer": "Geiger counter",
+  "acceptable_answers": [],
+  "explanation": "A Geiger counter detects radioactivity: each particle passing through its probe tube is counted as a click.",
+  "hint": "It clicks faster near radioactive material.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Hans Geiger, after whom this instrument is named, was a physicist from which country?",
+   "options": [
+    "Germany",
+    "France",
+    "Sweden",
+    "Russia"
+   ],
+   "correct_answer": "Germany",
+   "acceptable_answers": [],
+   "explanation": "German physicist Hans Geiger invented the detection principle in 1908; Walther Müller improved the tube in 1928.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 760,
+   "author": "Boffy b",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Geiger_counter.jpg",
+   "focus": [
+    0.5,
+    0.38
+   ],
+   "file": "P0000388_f5317da8.jpg"
+  },
+  "source": {
+   "title": "Geiger counter",
+   "url": "https://en.wikipedia.org/wiki/Geiger_counter"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما جهاز القياس الظاهر في هذه الصورة؟",
+   "options": [
+    "عدّاد غايغر",
+    "مرسمة الزلازل",
+    "بارومتر",
+    "كاشف المعادن"
+   ],
+   "correct_answer": "عدّاد غايغر",
+   "acceptable_answers": [
+    "عداد جايجر",
+    "عداد غايغر",
+    "عداد جيجر"
+   ],
+   "explanation": "يكشف عدّاد غايغر النشاط الإشعاعي، إذ يُحسب كل جسيم يمر في أنبوب المجس نقرةً.",
+   "hint": "تتسارع نقراته قرب المواد المشعة.",
+   "bonus": {
+    "question": "هانز غايغر، الذي سُمّي الجهاز باسمه، فيزيائي من أي بلد؟",
+    "options": [
+     "ألمانيا",
+     "فرنسا",
+     "السويد",
+     "روسيا"
+    ],
+    "correct_answer": "ألمانيا",
+    "acceptable_answers": [],
+    "explanation": "ابتكر الفيزيائي الألماني هانز غايغر مبدأ الكشف عام 1908، وطوّر فالتر مولر الأنبوب عام 1928."
+   }
+  }
+ },
+ {
+  "id": "P0000389",
+  "points": 200,
+  "subject": "James Webb Space Telescope",
+  "type": "multiple_choice",
+  "question": "Which space telescope, with a giant gold mirror, is shown being tested here?",
+  "options": [
+   "James Webb Space Telescope",
+   "Hubble Space Telescope",
+   "Kepler Space Telescope",
+   "Spitzer Space Telescope"
+  ],
+  "correct_answer": "James Webb Space Telescope",
+  "acceptable_answers": [],
+  "explanation": "The James Webb Space Telescope has a 6.5-metre mirror made of gold-coated hexagonal segments and observes in infrared light.",
+  "hint": "It was launched on Christmas Day 2021.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This telescope's main mirror is made of 6 hexagonal segments",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The primary mirror has 18 gold-coated hexagonal segments that unfolded in space.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 670,
+   "author": "NASA's James Webb Space Telescope from Greenbelt, MD, USA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Mirror_Seen_in_Full_Bloom_(33433274343).jpg",
+   "focus": [
+    0.58,
+    0.3
+   ],
+   "file": "P0000389_53cd8037.jpg"
+  },
+  "source": {
+   "title": "James Webb Space Telescope",
+   "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "أي مقراب فضائي ذي مرآة ذهبية عملاقة يظهر هنا أثناء اختباره؟",
+   "options": [
+    "مقراب جيمس ويب الفضائي",
+    "مقراب هابل الفضائي",
+    "مقراب كبلر الفضائي",
+    "مقراب سبيتزر الفضائي"
+   ],
+   "correct_answer": "مقراب جيمس ويب الفضائي",
+   "acceptable_answers": [
+    "جيمس ويب",
+    "تلسكوب جيمس ويب"
+   ],
+   "explanation": "لمقراب جيمس ويب الفضائي مرآة قطرها 6.5 متر مكوّنة من قطع سداسية مطلية بالذهب، ويرصد بالأشعة تحت الحمراء.",
+   "hint": "أُطلق يوم عيد الميلاد عام 2021.",
+   "bonus": {
+    "question": "تتكوّن المرآة الرئيسية لهذا المقراب من 6 قطع سداسية",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تتكوّن المرآة الرئيسية من 18 قطعة سداسية مطلية بالذهب انفتحت في الفضاء."
+   }
+  }
+ },
+ {
+  "id": "P0000390",
+  "points": 200,
+  "subject": "Apollo Lunar Module",
+  "type": "multiple_choice",
+  "question": "Which spacecraft is standing on the Moon in this photo?",
+  "options": [
+   "Apollo Lunar Module",
+   "Viking lander",
+   "Soyuz capsule",
+   "Space Shuttle"
+  ],
+  "correct_answer": "Apollo Lunar Module",
+  "acceptable_answers": [],
+  "explanation": "The Apollo Lunar Module carried two astronauts down from lunar orbit to the Moon's surface; this one landed with Apollo 14 in 1971.",
+  "hint": "It is covered in gold-coloured foil and stands on four legs.",
+  "bonus": {
+   "type": "true_false",
+   "question": "To leave the Moon, the lander's upper part flew off and left its lower part behind as a launch pad",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The spent descent stage stayed on the Moon as a launch pad while the ascent stage flew the crew back to the command module.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_14_Lunar_Module_(LM)_on_the_moon.jpg",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "file": "P0000390_b1ca575b.jpg"
+  },
+  "source": {
+   "title": "Apollo Lunar Module",
+   "url": "https://en.wikipedia.org/wiki/Apollo_Lunar_Module"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما المركبة الفضائية الواقفة على سطح القمر في هذه الصورة؟",
+   "options": [
+    "الوحدة القمرية لأبولو",
+    "مسبار فايكنغ",
+    "كبسولة سويوز",
+    "مكوك الفضاء"
+   ],
+   "correct_answer": "الوحدة القمرية لأبولو",
+   "acceptable_answers": [
+    "المركبة القمرية",
+    "الوحدة القمرية"
+   ],
+   "explanation": "كانت الوحدة القمرية لأبولو تنقل رائدَي فضاء من مدار القمر إلى سطحه، وقد هبطت هذه مع أبولو 14 عام 1971.",
+   "hint": "مغطاة برقائق ذهبية اللون وتقف على أربع أرجل.",
+   "bonus": {
+    "question": "لمغادرة القمر كان الجزء العلوي من المركبة ينطلق ويترك جزءها السفلي منصةً للإطلاق",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "بقيت مرحلة الهبوط على القمر منصةً للإطلاق، بينما حملت مرحلة الصعود الطاقم عائدة إلى وحدة القيادة."
+   }
+  }
+ },
+ {
+  "id": "P0000391",
+  "points": 200,
+  "subject": "Milky Way",
+  "type": "multiple_choice",
+  "question": "What is the bright band stretching across this night sky?",
+  "options": [
+   "The Milky Way",
+   "An aurora",
+   "A comet's tail",
+   "Noctilucent clouds"
+  ],
+  "correct_answer": "The Milky Way",
+  "acceptable_answers": [],
+  "explanation": "The Milky Way is our own galaxy; from Earth we see it as a hazy band of countless distant stars crossed by dark dust lanes.",
+  "hint": "Our Solar System is part of it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Sun lies at the very centre of the Milky Way",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Sun is far from the centre, about 26,000 light-years out, in one of the galaxy's spiral arms.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "ESO/ Y. Beletsky",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg",
+   "focus": [
+    0.45,
+    0.28
+   ],
+   "file": "P0000391_7f7a77f9.jpg"
+  },
+  "source": {
+   "title": "Milky Way",
+   "url": "https://en.wikipedia.org/wiki/Milky_Way"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الشريط المضيء الممتد عبر سماء الليل في هذه الصورة؟",
+   "options": [
+    "درب التبانة",
+    "شفق قطبي",
+    "ذيل مذنب",
+    "سحب ليلية مضيئة"
+   ],
+   "correct_answer": "درب التبانة",
+   "acceptable_answers": [
+    "مجرة درب التبانة",
+    "الطريق اللبني",
+    "سكة التبانة"
+   ],
+   "explanation": "درب التبانة هي مجرتنا، ونراها من الأرض شريطًا ضبابيًا من نجوم بعيدة لا تُحصى تقطعه ممرات غبار داكنة.",
+   "hint": "مجموعتنا الشمسية جزء منها.",
+   "bonus": {
+    "question": "تقع الشمس في مركز مجرة درب التبانة تمامًا",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "الشمس بعيدة عن المركز بنحو 26 ألف سنة ضوئية، في أحد أذرع المجرة الحلزونية."
+   }
+  }
+ },
+ {
+  "id": "P0000392",
+  "points": 200,
+  "subject": "Meteor shower",
+  "type": "text",
+  "question": "What do we call this night-sky event, when many shooting stars streak across the sky?",
+  "options": [],
+  "correct_answer": "Meteor shower",
+  "acceptable_answers": [
+   "A meteor shower",
+   "Meteors",
+   "Meteor storm",
+   "Perseids"
+  ],
+  "explanation": "In a meteor shower, Earth passes through dust left by a comet, and the grains burn up in the air as bright streaks.",
+  "hint": "The streaks are tiny bits of comet dust burning up.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The Perseids, shown here, reach their peak every year in which month?",
+   "options": [
+    "August",
+    "December",
+    "April",
+    "October"
+   ],
+   "correct_answer": "August",
+   "acceptable_answers": [],
+   "explanation": "The Perseids peak around 12-13 August, when Earth crosses the dust trail of Comet Swift-Tuttle.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 707,
+   "author": "Jim Vajda from Oxford, Ohio, USA",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Perseid_Meteor_Shower_at_Mojave_National_Preserve_(51374983157)_(cropped).jpg",
+   "focus": [
+    0.7,
+    0.3
+   ],
+   "file": "P0000392_847cdb84.jpg"
+  },
+  "source": {
+   "title": "Perseids",
+   "url": "https://en.wikipedia.org/wiki/Perseids"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ماذا نسمي هذه الظاهرة الليلية حين تعبر السماءَ شهبٌ كثيرة؟",
+   "options": [],
+   "correct_answer": "زخة شهب",
+   "acceptable_answers": [
+    "زخات الشهب",
+    "وابل الشهب",
+    "شهب",
+    "زخة شهابية",
+    "البرشاويات"
+   ],
+   "explanation": "في زخة الشهب تعبر الأرض غبارًا خلّفه مذنب، فتحترق حبيباته في الهواء خطوطًا مضيئة.",
+   "hint": "الخطوط المضيئة ذرات صغيرة من غبار مذنب تحترق.",
+   "bonus": {
+    "question": "تبلغ زخة شهب البرشاويات الظاهرة هنا ذروتها كل عام في أي شهر؟",
+    "options": [
+     "أغسطس",
+     "ديسمبر",
+     "أبريل",
+     "أكتوبر"
+    ],
+    "correct_answer": "أغسطس",
+    "acceptable_answers": [],
+    "explanation": "تبلغ البرشاويات ذروتها نحو 12-13 أغسطس حين تعبر الأرض أثر غبار المذنب سويفت-تتل."
+   }
+  }
+ },
+ {
+  "id": "P0000393",
+  "points": 200,
+  "subject": "Plasma globe",
+  "type": "multiple_choice",
+  "question": "Which glowing science gadget is shown in this photo?",
+  "options": [
+   "Plasma ball",
+   "Lava lamp",
+   "Disco ball",
+   "Neon sign"
+  ],
+  "correct_answer": "Plasma ball",
+  "acceptable_answers": [],
+  "explanation": "A plasma ball is a glass sphere of low-pressure gas with a high-voltage electrode in the middle that sends out glowing filaments.",
+  "hint": "Its colourful threads look like tiny bolts of lightning.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Touching the glass of a plasma ball makes a glowing filament gather at the spot you touch",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Your hand is a better path for the electric charge than the air around the ball, so a bright filament forms at your fingertip.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Colin",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Plasma_globe_60th.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000393_2954a321.jpg"
+  },
+  "source": {
+   "title": "Plasma globe",
+   "url": "https://en.wikipedia.org/wiki/Plasma_globe"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الأداة العلمية المتوهجة الظاهرة في هذه الصورة؟",
+   "options": [
+    "كرة البلازما",
+    "مصباح الحمم",
+    "كرة الديسكو",
+    "لافتة نيون"
+   ],
+   "correct_answer": "كرة البلازما",
+   "acceptable_answers": [
+    "كرة بلازما",
+    "بلازما"
+   ],
+   "explanation": "كرة البلازما كرة زجاجية فيها غاز منخفض الضغط وفي وسطها قطب كهربائي عالي الجهد تنطلق منه خيوط متوهجة.",
+   "hint": "خيوطها الملونة تشبه صواعق برق صغيرة.",
+   "bonus": {
+    "question": "لمس زجاج كرة البلازما يجعل خيطًا متوهجًا يتجمع عند موضع اللمس",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يدك مسار أفضل للشحنة الكهربائية من الهواء حول الكرة، فيتكون خيط ساطع عند طرف إصبعك."
+   }
+  }
+ },
+ {
+  "id": "P0000394",
+  "points": 200,
+  "subject": "Refracting telescope",
+  "type": "multiple_choice",
+  "question": "Which scientific instrument stands under this observatory dome?",
+  "options": [
+   "Telescope",
+   "Microscope",
+   "Sextant",
+   "Seismograph"
+  ],
+  "correct_answer": "Telescope",
+  "acceptable_answers": [],
+  "explanation": "This is a large refracting telescope, which uses lenses in a long tube to gather light from distant stars and planets.",
+  "hint": "The dome opens so it can point at the night sky.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which Italian scientist pointed a telescope at the sky in 1609-1610 and discovered moons orbiting Jupiter?",
+   "options": [
+    "Galileo Galilei",
+    "Isaac Newton",
+    "Nicolaus Copernicus",
+    "Leonardo da Vinci"
+   ],
+   "correct_answer": "Galileo Galilei",
+   "acceptable_answers": [],
+   "explanation": "Galileo built his own telescopes and in January 1610 discovered Jupiter's four largest moons.",
+   "points": 100
+  },
+  "photo": {
+   "width": 479,
+   "height": 709,
+   "author": "Bori64",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zeiss2.jpg",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "file": "P0000394_5c762d95.jpg"
+  },
+  "source": {
+   "title": "Refracting telescope",
+   "url": "https://en.wikipedia.org/wiki/Refracting_telescope"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الجهاز العلمي القائم تحت قبة هذا المرصد؟",
+   "options": [
+    "مقراب",
+    "مجهر",
+    "سدسية",
+    "مرسمة الزلازل"
+   ],
+   "correct_answer": "مقراب",
+   "acceptable_answers": [
+    "تلسكوب",
+    "التلسكوب",
+    "منظار فلكي"
+   ],
+   "explanation": "هذا مقراب كاسر كبير يستخدم العدسات داخل أنبوب طويل لجمع الضوء من النجوم والكواكب البعيدة.",
+   "hint": "تُفتح القبة ليتجه نحو سماء الليل.",
+   "bonus": {
+    "question": "أي عالم إيطالي وجّه مقرابًا نحو السماء في 1609-1610 واكتشف أقمارًا تدور حول المشتري؟",
+    "options": [
+     "غاليليو غاليلي",
+     "إسحاق نيوتن",
+     "نيكولاس كوبرنيكوس",
+     "ليوناردو دافنشي"
+    ],
+    "correct_answer": "غاليليو غاليلي",
+    "acceptable_answers": [],
+    "explanation": "صنع غاليليو مقاريبه بنفسه، واكتشف في يناير 1610 أكبر أربعة أقمار للمشتري."
+   }
+  }
+ },
+ {
+  "id": "P0000395",
+  "points": 200,
+  "subject": "Saturn V",
+  "type": "multiple_choice",
+  "question": "Which giant rocket is lifting off in this photo?",
+  "options": [
+   "Saturn V",
+   "Falcon 9",
+   "Ariane 5",
+   "Soyuz"
+  ],
+  "correct_answer": "Saturn V",
+  "acceptable_answers": [],
+  "explanation": "The Saturn V was the huge three-stage rocket NASA built in the 1960s to send astronauts to the Moon.",
+  "hint": "Thirteen of them were launched between 1967 and 1973.",
+  "bonus": {
+   "type": "text",
+   "question": "This launch on 16 July 1969 began which famous mission?",
+   "options": [],
+   "correct_answer": "Apollo 11",
+   "acceptable_answers": [
+    "Apollo XI",
+    "Apollo eleven"
+   ],
+   "explanation": "Apollo 11 carried Neil Armstrong, Buzz Aldrin and Michael Collins, and made the first Moon landing on 20 July 1969.",
+   "points": 100
+  },
+  "photo": {
+   "width": 819,
+   "height": 1024,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_11_Launch_-_GPN-2000-000630.jpg",
+   "focus": [
+    0.46,
+    0.4
+   ],
+   "file": "P0000395_1af3131a.jpg"
+  },
+  "source": {
+   "title": "Saturn V",
+   "url": "https://en.wikipedia.org/wiki/Saturn_V"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الصاروخ العملاق الذي ينطلق في هذه الصورة؟",
+   "options": [
+    "ساتورن 5",
+    "فالكون 9",
+    "أريان 5",
+    "سويوز"
+   ],
+   "correct_answer": "ساتورن 5",
+   "acceptable_answers": [
+    "ساترن 5",
+    "ساتورن"
+   ],
+   "explanation": "ساتورن 5 صاروخ ضخم من ثلاث مراحل بنته ناسا في الستينيات لإرسال روّاد الفضاء إلى القمر.",
+   "hint": "أُطلق منه 13 صاروخًا بين عامي 1967 و1973.",
+   "bonus": {
+    "question": "بدأت بهذا الإطلاق في 16 يوليو 1969 أي مهمة شهيرة؟",
+    "options": [],
+    "correct_answer": "أبولو 11",
+    "acceptable_answers": [
+     "ابولو 11",
+     "أبولو"
+    ],
+    "explanation": "حملت أبولو 11 نيل أرمسترونغ وباز ألدرين ومايكل كولينز، وحققت أول هبوط على القمر في 20 يوليو 1969."
+   }
+  }
+ },
+ {
+  "id": "P0000396",
+  "points": 200,
+  "subject": "Sputnik 1",
+  "type": "text",
+  "question": "What was the name of the first artificial satellite, launched in 1957, shown here as a museum copy?",
+  "options": [],
+  "correct_answer": "Sputnik 1",
+  "acceptable_answers": [
+   "Sputnik",
+   "Sputnik-1",
+   "PS-1"
+  ],
+  "explanation": "Sputnik 1 was a polished metal ball with four long radio antennas; its launch on 4 October 1957 began the Space Age.",
+  "hint": "Its beeping radio signal could be picked up around the world.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which country launched this satellite?",
+   "options": [
+    "Soviet Union",
+    "United States",
+    "United Kingdom",
+    "France"
+   ],
+   "correct_answer": "Soviet Union",
+   "acceptable_answers": [],
+   "explanation": "The Soviet Union launched it, starting the space race with the United States.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Andrey Butko",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg",
+   "focus": [
+    0.25,
+    0.4
+   ],
+   "file": "P0000396_3e255231.jpg"
+  },
+  "source": {
+   "title": "Sputnik 1",
+   "url": "https://en.wikipedia.org/wiki/Sputnik_1"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما اسم أول قمر صناعي في التاريخ، أُطلق عام 1957، ويظهر هنا نسخةً في متحف؟",
+   "options": [],
+   "correct_answer": "سبوتنيك 1",
+   "acceptable_answers": [
+    "سبوتنيك",
+    "سبوتنك"
+   ],
+   "explanation": "كان سبوتنيك 1 كرة معدنية مصقولة بأربعة هوائيات راديو طويلة، وبدأ إطلاقه في 4 أكتوبر 1957 عصرَ الفضاء.",
+   "hint": "كانت إشارته اللاسلكية المتقطعة تُلتقط في أنحاء العالم.",
+   "bonus": {
+    "question": "أي دولة أطلقت هذا القمر الصناعي؟",
+    "options": [
+     "الاتحاد السوفيتي",
+     "الولايات المتحدة",
+     "المملكة المتحدة",
+     "فرنسا"
+    ],
+    "correct_answer": "الاتحاد السوفيتي",
+    "acceptable_answers": [],
+    "explanation": "أطلقه الاتحاد السوفيتي، فبدأ سباق الفضاء مع الولايات المتحدة."
+   }
+  }
+ },
+ {
+  "id": "P0000397",
+  "points": 200,
+  "subject": "Sunspot",
+  "type": "true_false",
+  "question": "The dark patches in this close-up of the Sun are hotter than the surface around them",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "Sunspots are cooler than the surrounding surface, so they look dark; strong magnetic fields hold back the heat flowing up.",
+  "hint": "Think of why they look darker.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The number of these spots rises and falls in a cycle lasting about how many years?",
+   "options": [
+    "11 years",
+    "1 year",
+    "50 years",
+    "100 years"
+   ],
+   "correct_answer": "11 years",
+   "acceptable_answers": [],
+   "explanation": "Sunspot numbers rise and fall over the roughly 11-year solar cycle.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 872,
+   "author": "Bill Livingston/NSO/AURA/ NSF",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sunspots_NOAA_486_and_NOAA_484,_October_24th,_2003_(noao-04699).jpg",
+   "focus": [
+    0.78,
+    0.62
+   ],
+   "file": "P0000397_06498db7.jpg"
+  },
+  "source": {
+   "title": "Sunspot",
+   "url": "https://en.wikipedia.org/wiki/Sunspot"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "البقع الداكنة في هذه الصورة المقرّبة للشمس أشد حرارة من السطح المحيط بها",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "البقع الشمسية أبرد من السطح المحيط بها فتبدو داكنة، إذ تحبس المجالات المغناطيسية القوية الحرارة الصاعدة.",
+   "hint": "فكّر في سبب ظهورها أغمق.",
+   "bonus": {
+    "question": "يزيد عدد هذه البقع وينقص في دورة تستمر نحو كم سنة؟",
+    "options": [
+     "11 سنة",
+     "سنة واحدة",
+     "50 سنة",
+     "100 سنة"
+    ],
+    "correct_answer": "11 سنة",
+    "acceptable_answers": [],
+    "explanation": "يرتفع عدد البقع الشمسية وينخفض خلال الدورة الشمسية التي تستمر نحو 11 سنة."
+   }
+  }
+ },
+ {
+  "id": "P0000398",
+  "points": 200,
+  "subject": "Tesla coil",
+  "type": "text",
+  "question": "Which high-voltage device, named after its inventor, makes these man-made lightning sparks?",
+  "options": [],
+  "correct_answer": "Tesla coil",
+  "acceptable_answers": [
+   "Tesla",
+   "A Tesla coil",
+   "Tesla transformer"
+  ],
+  "explanation": "A Tesla coil is a resonant transformer that builds up a very high voltage and throws long purple sparks into the air.",
+  "hint": "Its inventor was a famous rival of Thomas Edison.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Nikola Tesla was born in 1856 in a village that today lies in which country?",
+   "options": [
+    "Croatia",
+    "Germany",
+    "Italy",
+    "United States"
+   ],
+   "correct_answer": "Croatia",
+   "acceptable_answers": [],
+   "explanation": "Tesla was born in Smiljan, then in the Austrian Empire and today in Croatia, before moving to the United States in 1884.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 850,
+   "author": "User Iantresman on en.wikipedia",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tesla-coil-discharge.jpg",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "file": "P0000398_1f9db214.jpg"
+  },
+  "source": {
+   "title": "Tesla coil",
+   "url": "https://en.wikipedia.org/wiki/Tesla_coil"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الجهاز عالي الجهد، المسمى باسم مخترعه، الذي يصنع شرارات البرق الاصطناعي هذه؟",
+   "options": [],
+   "correct_answer": "ملف تسلا",
+   "acceptable_answers": [
+    "تسلا",
+    "وشيعة تسلا",
+    "محول تسلا"
+   ],
+   "explanation": "ملف تسلا محوّل رنيني يرفع الجهد إلى قيم عالية جدًا ويطلق في الهواء شرارات بنفسجية طويلة.",
+   "hint": "كان مخترعه منافسًا شهيرًا لتوماس إديسون.",
+   "bonus": {
+    "question": "وُلد نيكولا تسلا عام 1856 في قرية تقع اليوم في أي دولة؟",
+    "options": [
+     "كرواتيا",
+     "ألمانيا",
+     "إيطاليا",
+     "الولايات المتحدة"
+    ],
+    "correct_answer": "كرواتيا",
+    "acceptable_answers": [],
+    "explanation": "وُلد تسلا في سميليان، التي كانت في الإمبراطورية النمساوية وتقع اليوم في كرواتيا، ثم انتقل إلى الولايات المتحدة عام 1884."
+   }
+  }
+ },
+ {
+  "id": "P0000399",
+  "points": 200,
+  "subject": "Venus",
+  "type": "multiple_choice",
+  "question": "Which planet, hidden under thick clouds, is shown in this photo?",
+  "options": [
+   "Venus",
+   "Uranus",
+   "Mercury",
+   "Neptune"
+  ],
+  "correct_answer": "Venus",
+  "acceptable_answers": [],
+  "explanation": "Venus is wrapped in a thick layer of sulfuric acid clouds that hides its surface from view.",
+  "hint": "It is the second planet from the Sun.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Venus is the hottest planet in the Solar System",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Its thick carbon dioxide atmosphere traps heat, keeping the surface at about 464 °C.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1000,
+   "height": 1000,
+   "author": "NASA/JPL-Caltech",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "file": "P0000399_dcd91083.jpg"
+  },
+  "source": {
+   "title": "Venus",
+   "url": "https://en.wikipedia.org/wiki/Venus"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الكوكب المختبئ تحت السحب الكثيفة في هذه الصورة؟",
+   "options": [
+    "الزهرة",
+    "أورانوس",
+    "عطارد",
+    "نبتون"
+   ],
+   "correct_answer": "الزهرة",
+   "acceptable_answers": [
+    "كوكب الزهرة"
+   ],
+   "explanation": "يحيط بكوكب الزهرة غطاء كثيف من سحب حمض الكبريتيك يخفي سطحه عن الأنظار.",
+   "hint": "هو الكوكب الثاني من الشمس.",
+   "bonus": {
+    "question": "الزهرة هو أشد كواكب المجموعة الشمسية حرارة",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "غلافه الجوي الكثيف من ثاني أكسيد الكربون يحبس الحرارة فتبلغ حرارة سطحه نحو 464 درجة مئوية."
+   }
+  }
+ },
+ {
+  "id": "P0000400",
+  "points": 300,
+  "subject": "Astrolabe",
+  "type": "multiple_choice",
+  "question": "Which instrument, much used by astronomers of the Islamic world, is shown in this photo?",
+  "options": [
+   "Astrolabe",
+   "Sextant",
+   "Sundial",
+   "Compass"
+  ],
+  "correct_answer": "Astrolabe",
+  "acceptable_answers": [],
+  "explanation": "An astrolabe is a brass disc with a rotating pointer that works as a star map and calculator, used to measure the height of stars and the Sun.",
+  "hint": "It is a forerunner of the sextant.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The name of this instrument comes from Greek. What does it mean?",
+   "options": [
+    "Star-taker",
+    "Sky-painter",
+    "Time-keeper",
+    "Sun-catcher"
+   ],
+   "correct_answer": "Star-taker",
+   "acceptable_answers": [],
+   "explanation": "The Greek word astrolabos means 'star-taker'; in Arabic it became al-asturlab.",
+   "points": 100
+  },
+  "photo": {
+   "width": 795,
+   "height": 1024,
+   "author": "Khalili Collections",
+   "license": "CC BY-SA 3.0 igo",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_Islamic_Art_sci_0430_back.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000400_9e2683ec.jpg"
+  },
+  "source": {
+   "title": "Astrolabe",
+   "url": "https://en.wikipedia.org/wiki/Astrolabe"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الأداة التي استخدمها فلكيو العالم الإسلامي كثيرًا والظاهرة في هذه الصورة؟",
+   "options": [
+    "الأسطرلاب",
+    "السدسية",
+    "المزولة",
+    "البوصلة"
+   ],
+   "correct_answer": "الأسطرلاب",
+   "acceptable_answers": [
+    "اسطرلاب",
+    "أسطرلاب",
+    "الاسطرلاب"
+   ],
+   "explanation": "الأسطرلاب قرص نحاسي بمؤشر دوّار يعمل خريطةً للنجوم وآلةً حاسبة، ويقيس ارتفاع النجوم والشمس فوق الأفق.",
+   "hint": "هو سلف آلة السدسية.",
+   "bonus": {
+    "question": "اسم هذه الأداة أصله يوناني. فما معناه؟",
+    "options": [
+     "آخذ النجوم",
+     "راسم السماء",
+     "حافظ الوقت",
+     "صائد الشمس"
+    ],
+    "correct_answer": "آخذ النجوم",
+    "acceptable_answers": [],
+    "explanation": "الكلمة اليونانية «أسترولابوس» تعني «آخذ النجوم»، وصارت في العربية «الأسطرلاب»."
+   }
+  }
+ },
+ {
+  "id": "P0000401",
+  "points": 300,
+  "subject": "Laboratory centrifuge",
+  "type": "multiple_choice",
+  "question": "Which laboratory machine is shown in this photo?",
+  "options": [
+   "Centrifuge",
+   "Autoclave",
+   "Incubator",
+   "Spectrophotometer"
+  ],
+  "correct_answer": "Centrifuge",
+  "acceptable_answers": [],
+  "explanation": "A centrifuge spins tubes very fast in a rotor so that heavier parts of a mixture are pushed to the bottom of each tube.",
+  "hint": "The tubes go into the holes of the round rotor.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In a hospital lab, this machine separates a blood sample into liquid plasma and what?",
+   "options": [
+    "Blood cells",
+    "Salt",
+    "Water",
+    "Sugar"
+   ],
+   "correct_answer": "Blood cells",
+   "acceptable_answers": [],
+   "explanation": "Spinning blood pushes the heavier blood cells to the bottom of the tube, leaving the yellowish plasma on top.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Magnus Manske",
+   "license": "CC BY 1.0",
+   "license_url": "https://creativecommons.org/licenses/by/1.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tabletop_centrifuge.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0000401_0c6a00f2.jpg"
+  },
+  "source": {
+   "title": "Laboratory centrifuge",
+   "url": "https://en.wikipedia.org/wiki/Laboratory_centrifuge"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الجهاز المخبري الظاهر في هذه الصورة؟",
+   "options": [
+    "جهاز طرد مركزي",
+    "جهاز تعقيم بالبخار",
+    "حاضنة",
+    "مقياس طيف ضوئي"
+   ],
+   "correct_answer": "جهاز طرد مركزي",
+   "acceptable_answers": [
+    "الطرد المركزي",
+    "طرد مركزي",
+    "النابذة",
+    "منبذة"
+   ],
+   "explanation": "يدير جهاز الطرد المركزي الأنابيب بسرعة كبيرة في دوّار فتندفع الأجزاء الأثقل من الخليط إلى قاع كل أنبوب.",
+   "hint": "توضع الأنابيب في ثقوب الدوّار الدائري.",
+   "bonus": {
+    "question": "في مختبر المستشفى يفصل هذا الجهاز عينة الدم إلى بلازما سائلة وماذا؟",
+    "options": [
+     "خلايا الدم",
+     "الملح",
+     "الماء",
+     "السكر"
+    ],
+    "correct_answer": "خلايا الدم",
+    "acceptable_answers": [],
+    "explanation": "الدوران السريع يدفع خلايا الدم الأثقل إلى قاع الأنبوب، وتبقى البلازما المصفرة في الأعلى."
+   }
+  }
+ },
+ {
+  "id": "P0000402",
+  "points": 300,
+  "subject": "Erlenmeyer flask",
+  "type": "multiple_choice",
+  "question": "Which piece of laboratory glassware is shown in this photo?",
+  "options": [
+   "Erlenmeyer flask",
+   "Round-bottom flask",
+   "Beaker",
+   "Volumetric flask"
+  ],
+  "correct_answer": "Erlenmeyer flask",
+  "acceptable_answers": [],
+  "explanation": "The Erlenmeyer or conical flask has a flat bottom, cone-shaped body and narrow neck, so liquids can be swirled without spilling.",
+  "hint": "It is also called a conical flask.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This kind of flask was first made in the 20th century",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "German chemist Emil Erlenmeyer created the flask in 1860, in the 19th century.",
+   "points": 100
+  },
+  "photo": {
+   "width": 690,
+   "height": 1024,
+   "author": "Pilarbini",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:250_mL_Erlenmeyer_flask.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "file": "P0000402_7d36473c.jpg"
+  },
+  "source": {
+   "title": "Erlenmeyer flask",
+   "url": "https://en.wikipedia.org/wiki/Erlenmeyer_flask"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "ما الأداة الزجاجية المخبرية الظاهرة في هذه الصورة؟",
+   "options": [
+    "دورق إرلنماير",
+    "دورق دائري القاع",
+    "كأس زجاجية",
+    "دورق حجمي"
+   ],
+   "correct_answer": "دورق إرلنماير",
+   "acceptable_answers": [
+    "إرلنماير",
+    "دورق مخروطي",
+    "الدورق المخروطي"
+   ],
+   "explanation": "لدورق إرلنماير أو الدورق المخروطي قاع مسطح وجسم مخروطي وعنق ضيق، فيمكن رجّ السائل فيه دون أن ينسكب.",
+   "hint": "يُسمى أيضًا الدورق المخروطي.",
+   "bonus": {
+    "question": "صُنع هذا النوع من الدوارق أول مرة في القرن العشرين",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "صنعه الكيميائي الألماني إميل إرلنماير عام 1860، أي في القرن التاسع عشر."
+   }
+  }
+ },
+ {
+  "id": "P0000403",
+  "points": 300,
+  "subject": "Foucault pendulum",
+  "type": "true_false",
+  "question": "This long pendulum in the Paris Panthéon was used to show that the Earth spins",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Léon Foucault hung a heavy ball on a 67-metre wire under the Panthéon dome; the slow turning of its swing showed Earth's rotation.",
+  "hint": "Watch the numbered ring around the swinging ball.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year did Léon Foucault first show his pendulum to the public?",
+   "options": [
+    "1851",
+    "1751",
+    "1901",
+    "1687"
+   ],
+   "correct_answer": "1851",
+   "acceptable_answers": [],
+   "explanation": "Foucault's pendulum was first shown publicly in 1851, at the Paris Observatory and then in the Panthéon.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Rémih",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Panth%C3%A9on_Pendule_de_Foucault2.JPG",
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "file": "P0000403_73b70eff.jpg"
+  },
+  "source": {
+   "title": "Foucault pendulum",
+   "url": "https://en.wikipedia.org/wiki/Foucault_pendulum"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "استُخدم هذا البندول الطويل في مبنى البانثيون في باريس لإثبات أن الأرض تدور حول نفسها",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "علّق ليون فوكو كرة ثقيلة بسلك طوله 67 مترًا تحت قبة البانثيون، فأظهر دوران مستوى تأرجحها ببطء دورانَ الأرض.",
+   "hint": "راقب الحلقة المرقّمة حول الكرة المتأرجحة.",
+   "bonus": {
+    "question": "في أي عام عرض ليون فوكو بندوله على الجمهور أول مرة؟",
+    "options": [
+     "1851",
+     "1751",
+     "1901",
+     "1687"
+    ],
+    "correct_answer": "1851",
+    "acceptable_answers": [],
+    "explanation": "عُرض بندول فوكو على الجمهور أول مرة عام 1851 في مرصد باريس ثم في البانثيون."
+   }
+  }
+ },
+ {
+  "id": "P0000404",
+  "points": 300,
+  "subject": "Mercury (planet)",
+  "type": "multiple_choice",
+  "question": "This cratered world is a planet, not a moon. Which planet is it?",
+  "options": [
+   "Mercury",
+   "Venus",
+   "Mars",
+   "Neptune"
+  ],
+  "correct_answer": "Mercury",
+  "acceptable_answers": [],
+  "explanation": "Mercury is a small rocky planet whose cratered surface, with bright rays of ejecta, looks much like our Moon.",
+  "hint": "It is the planet closest to the Sun.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "About how many Earth days does Mercury take to orbit the Sun once?",
+   "options": [
+    "88 days",
+    "225 days",
+    "365 days",
+    "30 days"
+   ],
+   "correct_answer": "88 days",
+   "acceptable_answers": [],
+   "explanation": "Mercury's year lasts about 88 Earth days, the shortest of any planet.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State University/Carnegie Institution of Washington",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg",
+   "focus": [
+    0.53,
+    0.6
+   ],
+   "file": "P0000404_e1bfc0fc.jpg"
+  },
+  "source": {
+   "title": "Mercury (planet)",
+   "url": "https://en.wikipedia.org/wiki/Mercury_(planet)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:43",
+  "ar": {
+   "question": "هذا العالم المليء بالفوهات كوكب وليس قمرًا. فما هذا الكوكب؟",
+   "options": [
+    "عطارد",
+    "الزهرة",
+    "المريخ",
+    "نبتون"
+   ],
+   "correct_answer": "عطارد",
+   "acceptable_answers": [
+    "كوكب عطارد"
+   ],
+   "explanation": "عطارد كوكب صخري صغير، سطحه مليء بالفوهات والأشعة الساطعة فيشبه قمرنا كثيرًا.",
+   "hint": "هو أقرب الكواكب إلى الشمس.",
+   "bonus": {
+    "question": "كم يومًا أرضيًا تقريبًا يستغرق عطارد ليدور حول الشمس دورة واحدة؟",
+    "options": [
+     "88 يومًا",
+     "225 يومًا",
+     "365 يومًا",
+     "30 يومًا"
+    ],
+    "correct_answer": "88 يومًا",
+    "acceptable_answers": [],
+    "explanation": "تستغرق سنة عطارد نحو 88 يومًا أرضيًا، وهي أقصر سنة بين الكواكب."
+   }
+  }
+ },
+ {
+  "id": "P0000405",
+  "points": 300,
+  "subject": "Neptune",
+  "type": "multiple_choice",
+  "question": "Which planet is shown in this photo?",
+  "options": [
+   "Neptune",
+   "Uranus",
+   "Venus",
+   "Mercury"
+  ],
+  "correct_answer": "Neptune",
+  "acceptable_answers": [],
+  "explanation": "This is Neptune, the farthest planet from the Sun, with its Great Dark Spot storm seen by Voyager 2 in 1989.",
+  "hint": "It is an ice giant and the eighth planet from the Sun.",
+  "bonus": {
+   "type": "text",
+   "question": "Neptune is named after the Roman god of what?",
+   "options": [],
+   "correct_answer": "The sea",
+   "acceptable_answers": [
+    "Sea",
+    "Seas",
+    "The ocean",
+    "Ocean",
+    "Oceans"
+   ],
+   "explanation": "Neptune was the Roman god of the sea, which is why its symbol is a trident.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "NASA / Voyager 2 / PDS / OPUS / Ardenau4",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png",
+   "focus": [
+    0.46,
+    0.46
+   ],
+   "file": "P0000405_bbcc0885.jpg"
+  },
+  "source": {
+   "title": "Neptune",
+   "url": "https://en.wikipedia.org/wiki/Neptune"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:44",
+  "ar": {
+   "question": "ما الكوكب الظاهر في هذه الصورة؟",
+   "options": [
+    "نبتون",
+    "أورانوس",
+    "الزهرة",
+    "عطارد"
+   ],
+   "correct_answer": "نبتون",
+   "acceptable_answers": [
+    "نبتيون"
+   ],
+   "explanation": "هذا نبتون، أبعد الكواكب عن الشمس، وتظهر فيه البقعة المظلمة العظيمة التي صورتها فوياجر 2 عام 1989.",
+   "hint": "عملاق جليدي، وهو الكوكب الثامن من الشمس.",
+   "bonus": {
+    "question": "كان نبتون عند الرومان إلهَ ماذا؟",
+    "options": [],
+    "correct_answer": "البحر",
+    "acceptable_answers": [
+     "البحار",
+     "المحيط",
+     "المحيطات"
+    ],
+    "explanation": "كان نبتون إله البحر عند الرومان، ولذلك رمزه رمح ثلاثي الشعب."
+   }
+  }
+ },
+ {
+  "id": "P0000406",
+  "points": 300,
+  "subject": "Pillars of Creation",
+  "type": "multiple_choice",
+  "question": "What is the name of these famous towers of gas and dust in space?",
+  "options": [
+   "Pillars of Creation",
+   "Horsehead Nebula",
+   "Ring Nebula",
+   "Cat's Eye Nebula"
+  ],
+  "correct_answer": "Pillars of Creation",
+  "acceptable_answers": [],
+  "explanation": "The Pillars of Creation are columns of cold gas and dust where new stars are forming, made famous by a 1995 Hubble photo.",
+  "hint": "New stars are being born inside them.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "These pillars lie inside which nebula, named after a bird?",
+   "options": [
+    "Eagle Nebula",
+    "Owl Nebula",
+    "Seagull Nebula",
+    "Pelican Nebula"
+   ],
+   "correct_answer": "Eagle Nebula",
+   "acceptable_answers": [],
+   "explanation": "The Pillars of Creation are part of the Eagle Nebula (M16), about 7,000 light-years away in the constellation Serpens.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1010,
+   "author": "Credit: NASA, Jeff Hester, and Paul Scowen (Arizona State University)",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Eagle_nebula_pillars.jpg",
+   "focus": [
+    0.62,
+    0.48
+   ],
+   "file": "P0000406_834e2fb1.jpg"
+  },
+  "source": {
+   "title": "Pillars of Creation",
+   "url": "https://en.wikipedia.org/wiki/Pillars_of_Creation"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:44",
+  "ar": {
+   "question": "ما اسم هذه الأبراج الشهيرة من الغاز والغبار في الفضاء؟",
+   "options": [
+    "أعمدة الخلق",
+    "سديم رأس الحصان",
+    "السديم الحلقي",
+    "سديم عين القط"
+   ],
+   "correct_answer": "أعمدة الخلق",
+   "acceptable_answers": [
+    "أعمدة التكوين"
+   ],
+   "explanation": "أعمدة الخلق أعمدة من الغاز والغبار البارد تتكوّن فيها نجوم جديدة، واشتهرت بصورة هابل عام 1995.",
+   "hint": "تولد في داخلها نجوم جديدة.",
+   "bonus": {
+    "question": "تقع هذه الأعمدة داخل أي سديم يحمل اسم طائر؟",
+    "options": [
+     "سديم النسر",
+     "سديم البومة",
+     "سديم النورس",
+     "سديم البجع"
+    ],
+    "correct_answer": "سديم النسر",
+    "acceptable_answers": [],
+    "explanation": "أعمدة الخلق جزء من سديم النسر (M16) على بعد نحو 7000 سنة ضوئية في كوكبة الحية."
+   }
+  }
+ },
+ {
+  "id": "P0000407",
+  "points": 300,
+  "subject": "Pluto",
+  "type": "text",
+  "question": "Which dwarf planet, photographed by the New Horizons probe in 2015, is shown?",
+  "options": [],
+  "correct_answer": "Pluto",
+  "acceptable_answers": [
+   "Planet Pluto",
+   "134340 Pluto"
+  ],
+  "explanation": "Pluto, in the Kuiper belt beyond Neptune, shows a bright heart-shaped plain of nitrogen ice in this New Horizons photo.",
+  "hint": "Look for the big pale heart shape.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Pluto was reclassified from planet to dwarf planet in 1986",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The International Astronomical Union reclassified Pluto as a dwarf planet in 2006.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.png",
+   "focus": [
+    0.6,
+    0.58
+   ],
+   "file": "P0000407_ad3abd83.jpg"
+  },
+  "source": {
+   "title": "Pluto",
+   "url": "https://en.wikipedia.org/wiki/Pluto"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:44",
+  "ar": {
+   "question": "ما الكوكب القزم الذي صوّره المسبار نيو هورايزنز عام 2015 والظاهر هنا؟",
+   "options": [],
+   "correct_answer": "بلوتو",
+   "acceptable_answers": [
+    "بلوتون"
+   ],
+   "explanation": "يقع بلوتو في حزام كايبر وراء نبتون، ويظهر عليه في صورة نيو هورايزنز سهل ساطع من جليد النيتروجين على شكل قلب.",
+   "hint": "ابحث عن شكل القلب الكبير الفاتح.",
+   "bonus": {
+    "question": "أُعيد تصنيف بلوتو من كوكب إلى كوكب قزم عام 1986",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أعاد الاتحاد الفلكي الدولي تصنيف بلوتو كوكبًا قزمًا عام 2006."
+   }
+  }
+ },
+ {
+  "id": "P0000408",
+  "points": 300,
+  "subject": "Van de Graaff generator",
+  "type": "multiple_choice",
+  "question": "Which school physics machine with a metal dome is shown in this photo?",
+  "options": [
+   "Van de Graaff generator",
+   "Tesla coil",
+   "Wimshurst machine",
+   "Plasma ball"
+  ],
+  "correct_answer": "Van de Graaff generator",
+  "acceptable_answers": [],
+  "explanation": "A Van de Graaff generator builds up a very high static-electricity voltage on its hollow metal dome.",
+  "hint": "Touch it and your hair may stand on end.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This machine makes its high voltage with magnets and a spinning wire coil",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "A moving rubber belt carries static electric charge up to the dome; no magnets or coil are needed.",
+   "points": 100
+  },
+  "photo": {
+   "width": 707,
+   "height": 1024,
+   "author": "Walber",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bendgenratoro-kun.JPG",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "file": "P0000408_0275a946.jpg"
+  },
+  "source": {
+   "title": "Van de Graaff generator",
+   "url": "https://en.wikipedia.org/wiki/Van_de_Graaff_generator"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:44",
+  "ar": {
+   "question": "ما جهاز الفيزياء المدرسي ذو القبة المعدنية الظاهر في هذه الصورة؟",
+   "options": [
+    "مولد فان دي غراف",
+    "ملف تسلا",
+    "آلة ويمزهرست",
+    "كرة البلازما"
+   ],
+   "correct_answer": "مولد فان دي غراف",
+   "acceptable_answers": [
+    "فان دي غراف",
+    "مولد فان دي جراف"
+   ],
+   "explanation": "يجمع مولد فان دي غراف جهدًا عاليًا جدًا من الكهرباء الساكنة على قبته المعدنية المجوفة.",
+   "hint": "إن لمسته فقد يقف شعرك.",
+   "bonus": {
+    "question": "يولّد هذا الجهاز جهده العالي بالمغانط وملف سلكي دوّار",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يحمل حزام مطاطي متحرك الشحنة الكهربائية الساكنة إلى القبة، دون حاجة إلى مغانط أو ملف."
+   }
+  }
+ },
+ {
+  "id": "P0000409",
+  "points": 300,
+  "subject": "Whirlpool Galaxy",
+  "type": "text",
+  "question": "What type of galaxy, named after its shape, is shown in this photo?",
+  "options": [],
+  "correct_answer": "Spiral galaxy",
+  "acceptable_answers": [
+   "Spiral",
+   "A spiral galaxy",
+   "Spiral galaxies"
+  ],
+  "explanation": "A spiral galaxy has bright arms full of young stars winding out from a glowing central bulge, like this one.",
+  "hint": "Look at how its arms curl around the centre.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "This galaxy, with a small companion at the end of one arm, is nicknamed what?",
+   "options": [
+    "Whirlpool Galaxy",
+    "Sombrero Galaxy",
+    "Cartwheel Galaxy",
+    "Black Eye Galaxy"
+   ],
+   "correct_answer": "Whirlpool Galaxy",
+   "acceptable_answers": [],
+   "explanation": "M51, the Whirlpool Galaxy, is a classic spiral interacting with its smaller companion galaxy NGC 5195.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 710,
+   "author": "NASA and European Space Agency",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Messier51_sRGB.jpg",
+   "focus": [
+    0.38,
+    0.45
+   ],
+   "file": "P0000409_a341eea1.jpg"
+  },
+  "source": {
+   "title": "Whirlpool Galaxy",
+   "url": "https://en.wikipedia.org/wiki/Whirlpool_Galaxy"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:44",
+  "ar": {
+   "question": "ما نوع المجرة الظاهرة في هذه الصورة، وقد سُمّي النوع باسم شكلها؟",
+   "options": [],
+   "correct_answer": "مجرة حلزونية",
+   "acceptable_answers": [
+    "حلزونية",
+    "المجرة الحلزونية",
+    "مجرة لولبية",
+    "لولبية"
+   ],
+   "explanation": "للمجرة الحلزونية أذرع ساطعة مليئة بالنجوم الفتية تلتف حول انتفاخ مركزي متوهج، مثل هذه المجرة.",
+   "hint": "انظر كيف تلتف أذرعها حول مركزها.",
+   "bonus": {
+    "question": "بأي لقب تُعرف هذه المجرة التي لها مجرة صغيرة مرافقة عند طرف أحد أذرعها؟",
+    "options": [
+     "مجرة الدوامة",
+     "مجرة السمبريرو",
+     "مجرة عجلة العربة",
+     "مجرة العين السوداء"
+    ],
+    "correct_answer": "مجرة الدوامة",
+    "acceptable_answers": [],
+    "explanation": "مجرة الدوامة M51 مجرة حلزونية نموذجية تتفاعل مع مرافقتها الصغيرة NGC 5195."
+   }
+  }
+ },
+ {
+  "id": "P0000410",
+  "points": 400,
+  "subject": "Europa (moon)",
+  "type": "multiple_choice",
+  "question": "This icy moon is criss-crossed by long dark cracks. Which moon is it?",
+  "options": [
+   "Europa",
+   "Io",
+   "Titan",
+   "Triton"
+  ],
+  "correct_answer": "Europa",
+  "acceptable_answers": [],
+  "explanation": "Europa, one of Jupiter's four big moons, has a smooth shell of water ice crossed by long cracks and ridges.",
+  "hint": "It shares its name with a continent.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Scientists think a salty liquid-water ocean lies under Europa's ice",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Evidence points to a global ocean of salty water beneath the ice, making Europa a target in the search for life.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Europa_-_Perijove_45_(cropped).png",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "file": "P0000410_f7ae1e1c.jpg"
+  },
+  "source": {
+   "title": "Europa (moon)",
+   "url": "https://en.wikipedia.org/wiki/Europa_(moon)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:44",
+  "ar": {
+   "question": "يغطي سطحَ هذا القمر الجليدي شقوقٌ داكنة طويلة متقاطعة. فأي قمر هو؟",
+   "options": [
+    "أوروبا",
+    "آيو",
+    "تيتان",
+    "تريتون"
+   ],
+   "correct_answer": "أوروبا",
+   "acceptable_answers": [
+    "يوروبا"
+   ],
+   "explanation": "أوروبا أحد أقمار المشتري الأربعة الكبيرة، وله قشرة ناعمة من جليد الماء تقطعها شقوق وحواف طويلة.",
+   "hint": "يحمل اسم إحدى القارات.",
+   "bonus": {
+    "question": "يعتقد العلماء أن محيطًا من الماء السائل المالح يقع تحت جليد أوروبا",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تشير الأدلة إلى محيط عالمي من الماء المالح تحت الجليد، ما يجعل أوروبا هدفًا في البحث عن الحياة."
+   }
+  }
+ },
+ {
+  "id": "P0000411",
+  "points": 400,
+  "subject": "Io (moon)",
+  "type": "multiple_choice",
+  "question": "This yellow, volcano-covered world is a moon. Which one?",
+  "options": [
+   "Io",
+   "Europa",
+   "Titan",
+   "Callisto"
+  ],
+  "correct_answer": "Io",
+  "acceptable_answers": [],
+  "explanation": "Io is the most volcanically active body in the Solar System; sulfur from its hundreds of volcanoes paints it yellow.",
+  "hint": "Its name has only two letters.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which planet does Io orbit?",
+   "options": [
+    "Jupiter",
+    "Saturn",
+    "Uranus",
+    "Neptune"
+   ],
+   "correct_answer": "Jupiter",
+   "acceptable_answers": [],
+   "explanation": "Io is the innermost of Jupiter's four large Galilean moons.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Io_highest_resolution_natural_color.png",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "file": "P0000411_daaf460e.jpg"
+  },
+  "source": {
+   "title": "Io (moon)",
+   "url": "https://en.wikipedia.org/wiki/Io_(moon)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:44",
+  "ar": {
+   "question": "هذا العالم الأصفر المليء بالبراكين قمر. فأي قمر هو؟",
+   "options": [
+    "آيو",
+    "أوروبا",
+    "تيتان",
+    "كاليستو"
+   ],
+   "correct_answer": "آيو",
+   "acceptable_answers": [
+    "ايو",
+    "إيو"
+   ],
+   "explanation": "آيو أكثر أجرام المجموعة الشمسية نشاطًا بركانيًا، والكبريت المنبعث من مئات براكينه يلوّنه بالأصفر.",
+   "hint": "اسمه بالإنجليزية من حرفين فقط.",
+   "bonus": {
+    "question": "حول أي كوكب يدور آيو؟",
+    "options": [
+     "المشتري",
+     "زحل",
+     "أورانوس",
+     "نبتون"
+    ],
+    "correct_answer": "المشتري",
+    "acceptable_answers": [],
+    "explanation": "آيو أقرب أقمار المشتري الغاليلية الأربعة الكبيرة إليه."
+   }
+  }
+ },
+ {
+  "id": "P0000412",
+  "points": 400,
+  "subject": "Orion Nebula",
+  "type": "multiple_choice",
+  "question": "Which nebula, the brightest in our night sky, is shown in this photo?",
+  "options": [
+   "Orion Nebula",
+   "Ring Nebula",
+   "Helix Nebula",
+   "Cat's Eye Nebula"
+  ],
+  "correct_answer": "Orion Nebula",
+  "acceptable_answers": [],
+  "explanation": "The Orion Nebula is a huge cloud of glowing gas where thousands of new stars are forming, about 1,300 light-years away.",
+  "hint": "It lies in the 'sword' of a famous hunter constellation.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Orion Nebula can only be seen through a large telescope",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is visible to the naked eye from a dark site as a fuzzy patch below Orion's Belt.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Tea",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg",
+   "focus": [
+    0.45,
+    0.47
+   ],
+   "file": "P0000412_98f07d1c.jpg"
+  },
+  "source": {
+   "title": "Orion Nebula",
+   "url": "https://en.wikipedia.org/wiki/Orion_Nebula"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:44",
+  "ar": {
+   "question": "ما السديم الظاهر في هذه الصورة، وهو ألمع سديم في سماء الليل؟",
+   "options": [
+    "سديم الجبار",
+    "السديم الحلقي",
+    "سديم الحلزون",
+    "سديم عين القط"
+   ],
+   "correct_answer": "سديم الجبار",
+   "acceptable_answers": [
+    "سديم أوريون",
+    "سديم اوريون"
+   ],
+   "explanation": "سديم الجبار سحابة هائلة من الغاز المتوهج تتكوّن فيها آلاف النجوم الجديدة، على بعد نحو 1300 سنة ضوئية.",
+   "hint": "يقع في «سيف» كوكبة صيّاد شهيرة.",
+   "bonus": {
+    "question": "لا يمكن رؤية سديم الجبار إلا بمقراب كبير",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يمكن رؤيته بالعين المجردة من مكان مظلم بقعةً ضبابية أسفل حزام الجبار."
+   }
+  }
+ },
+ {
+  "id": "P0000413",
+  "points": 400,
+  "subject": "Titan (moon)",
+  "type": "multiple_choice",
+  "question": "This hazy orange world is the largest moon of Saturn. Which moon is it?",
+  "options": [
+   "Titan",
+   "Io",
+   "Europa",
+   "Triton"
+  ],
+  "correct_answer": "Titan",
+  "acceptable_answers": [],
+  "explanation": "Titan is the only moon with a thick atmosphere; its orange nitrogen haze hides the surface from ordinary cameras.",
+  "hint": "Its name recalls the giant gods of Greek myth.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which probe landed on Titan's surface in January 2005?",
+   "options": [
+    "Huygens",
+    "Voyager 1",
+    "Pioneer 10",
+    "Sputnik 1"
+   ],
+   "correct_answer": "Huygens",
+   "acceptable_answers": [],
+   "explanation": "The European Huygens probe, carried by Cassini, parachuted down to Titan's surface on 14 January 2005.",
+   "points": 100
+  },
+  "photo": {
+   "width": 750,
+   "height": 750,
+   "author": "NASA/JPL-Caltech/SSI/Kevin M. Gill",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Titan_in_true_color_by_Kevin_M._Gill.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "file": "P0000413_42d0face.jpg"
+  },
+  "source": {
+   "title": "Titan (moon)",
+   "url": "https://en.wikipedia.org/wiki/Titan_(moon)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:44",
+  "ar": {
+   "question": "هذا العالم البرتقالي الضبابي هو أكبر أقمار زحل. فأي قمر هو؟",
+   "options": [
+    "تيتان",
+    "آيو",
+    "أوروبا",
+    "تريتون"
+   ],
+   "correct_answer": "تيتان",
+   "acceptable_answers": [
+    "تايتن"
+   ],
+   "explanation": "تيتان هو القمر الوحيد ذو الغلاف الجوي الكثيف، وضباب النيتروجين البرتقالي يخفي سطحه عن الكاميرات العادية.",
+   "hint": "اسمه يذكّر بالعمالقة في الأساطير الإغريقية.",
+   "bonus": {
+    "question": "أي مسبار هبط على سطح تيتان في يناير 2005؟",
+    "options": [
+     "هويغنز",
+     "فوياجر 1",
+     "بايونير 10",
+     "سبوتنيك 1"
+    ],
+    "correct_answer": "هويغنز",
+    "acceptable_answers": [],
+    "explanation": "هبط المسبار الأوروبي هويغنز، الذي حملته المركبة كاسيني، بالمظلة على سطح تيتان في 14 يناير 2005."
+   }
+  }
+ },
+ {
+  "id": "P0000414",
+  "points": 400,
+  "subject": "Uranus",
+  "type": "multiple_choice",
+  "question": "This pale blue-green ice giant spins tipped over on its side. Which planet is it?",
+  "options": [
+   "Uranus",
+   "Neptune",
+   "Venus",
+   "Jupiter"
+  ],
+  "correct_answer": "Uranus",
+  "acceptable_answers": [],
+  "explanation": "Uranus is a cyan ice giant with an axial tilt of about 82 degrees, so it rolls around the Sun on its side.",
+  "hint": "It is the seventh planet from the Sun.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Uranus takes about 12 Earth years to orbit the Sun once",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Uranus takes about 84 Earth years to orbit the Sun; about 12 years is Jupiter's orbit.",
+   "points": 100
+  },
+  "photo": {
+   "width": 830,
+   "height": 830,
+   "author": "Ardenau4",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png",
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "file": "P0000414_e335a00d.jpg"
+  },
+  "source": {
+   "title": "Uranus",
+   "url": "https://en.wikipedia.org/wiki/Uranus"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:44",
+  "ar": {
+   "question": "هذا العملاق الجليدي الأزرق المخضر يدور مائلًا على جانبه. فما هذا الكوكب؟",
+   "options": [
+    "أورانوس",
+    "نبتون",
+    "الزهرة",
+    "المشتري"
+   ],
+   "correct_answer": "أورانوس",
+   "acceptable_answers": [
+    "يورانوس"
+   ],
+   "explanation": "أورانوس عملاق جليدي لونه سماوي، ومحوره مائل نحو 82 درجة فيدور حول الشمس كأنه يتدحرج على جانبه.",
+   "hint": "هو الكوكب السابع من الشمس.",
+   "bonus": {
+    "question": "يستغرق أورانوس نحو 12 سنة أرضية ليدور حول الشمس دورة واحدة",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يستغرق أورانوس نحو 84 سنة أرضية ليدور حول الشمس، أما الـ12 سنة فهي مدة دورة المشتري."
+   }
+  }
+ },
+ {
+  "id": "P0000415",
+  "points": 500,
+  "subject": "Enceladus",
+  "type": "multiple_choice",
+  "question": "Which small, bright, icy moon of Saturn is shown in this photo?",
+  "options": [
+   "Enceladus",
+   "Mimas",
+   "Titan",
+   "Phoebe"
+  ],
+  "correct_answer": "Enceladus",
+  "acceptable_answers": [],
+  "explanation": "Enceladus is covered in fresh, clean ice that makes it one of the most reflective bodies in the Solar System.",
+  "hint": "Jets of water vapour spray out from cracks near its south pole.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which spacecraft discovered the water plumes of this moon in 2005?",
+   "options": [
+    "Cassini",
+    "Voyager 2",
+    "Juno",
+    "New Horizons"
+   ],
+   "correct_answer": "Cassini",
+   "acceptable_answers": [],
+   "explanation": "NASA's Cassini spacecraft found the plumes in 2005 and later flew through them to sample the water.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1020,
+   "height": 1020,
+   "author": "National Aeronautics and Space Administration (NASA) / Jet Propulsion Laboratory (JPL)",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:PIA17202_-_Approaching_Enceladus.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000415_a007203e.jpg"
+  },
+  "source": {
+   "title": "Enceladus",
+   "url": "https://en.wikipedia.org/wiki/Enceladus"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:44",
+  "ar": {
+   "question": "ما القمر الجليدي الصغير الساطع التابع لزحل الظاهر في هذه الصورة؟",
+   "options": [
+    "إنسيلادوس",
+    "ميماس",
+    "تيتان",
+    "فيبي"
+   ],
+   "correct_answer": "إنسيلادوس",
+   "acceptable_answers": [
+    "انسيلادوس",
+    "إنكيلادوس"
+   ],
+   "explanation": "يغطي إنسيلادوس جليد نقي حديث يجعله من أكثر أجرام المجموعة الشمسية عكسًا للضوء.",
+   "hint": "تندفع نوافير من بخار الماء من شقوق قرب قطبه الجنوبي.",
+   "bonus": {
+    "question": "أي مركبة فضائية اكتشفت أعمدة الماء المنبعثة من هذا القمر عام 2005؟",
+    "options": [
+     "كاسيني",
+     "فوياجر 2",
+     "جونو",
+     "نيو هورايزنز"
+    ],
+    "correct_answer": "كاسيني",
+    "acceptable_answers": [],
+    "explanation": "اكتشفت مركبة ناسا كاسيني الأعمدة عام 2005، ثم عبرتها لاحقًا لأخذ عينات من الماء."
+   }
+  }
+ },
+ {
+  "id": "P0000416",
+  "points": 500,
+  "subject": "Ganymede (moon)",
+  "type": "multiple_choice",
+  "question": "Which moon of Jupiter is shown in this photo?",
+  "options": [
+   "Ganymede",
+   "Callisto",
+   "Io",
+   "Europa"
+  ],
+  "correct_answer": "Ganymede",
+  "acceptable_answers": [],
+  "explanation": "Ganymede, with its patchwork of dark old terrain and bright grooved ice, is the largest moon in the Solar System.",
+  "hint": "It is the biggest moon of any planet.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Ganymede is wider than the planet Mercury",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Ganymede is about 5,270 km across, bigger than Mercury at about 4,880 km, though it has less mass.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "NASA/JPL-Caltech/SwRI/MSSS/ Kevin M. Gill",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ganymede_-_Perijove_34_Composite.png",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "file": "P0000416_a2bc8179.jpg"
+  },
+  "source": {
+   "title": "Ganymede (moon)",
+   "url": "https://en.wikipedia.org/wiki/Ganymede_(moon)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:44",
+  "ar": {
+   "question": "أي أقمار المشتري يظهر في هذه الصورة؟",
+   "options": [
+    "غانيميد",
+    "كاليستو",
+    "آيو",
+    "أوروبا"
+   ],
+   "correct_answer": "غانيميد",
+   "acceptable_answers": [
+    "جانيميد",
+    "غانيميدي"
+   ],
+   "explanation": "غانيميد، بمزيجه من المناطق القديمة الداكنة والجليد الساطع المخدد، هو أكبر قمر في المجموعة الشمسية.",
+   "hint": "هو أكبر قمر لأي كوكب.",
+   "bonus": {
+    "question": "قطر غانيميد أكبر من قطر كوكب عطارد",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يبلغ قطر غانيميد نحو 5270 كم، أكبر من عطارد البالغ نحو 4880 كم، وإن كانت كتلته أقل."
+   }
+  }
+ },
+ {
+  "id": "P0000417",
+  "points": 500,
+  "subject": "Horsehead Nebula",
+  "type": "multiple_choice",
+  "question": "Which dark nebula, named after its shape, is shown in this photo?",
+  "options": [
+   "Horsehead Nebula",
+   "Cone Nebula",
+   "Eagle Nebula",
+   "Ring Nebula"
+  ],
+  "correct_answer": "Horsehead Nebula",
+  "acceptable_answers": [],
+  "explanation": "The Horsehead Nebula is a dark cloud of dust standing out against glowing red hydrogen gas behind it.",
+  "hint": "Its outline looks like the head of an animal people ride.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which constellation does the Horsehead Nebula lie?",
+   "options": [
+    "Orion",
+    "Leo",
+    "Cygnus",
+    "Scorpius"
+   ],
+   "correct_answer": "Orion",
+   "acceptable_answers": [],
+   "explanation": "The Horsehead Nebula lies in Orion, just south of the star Alnitak at the east end of Orion's Belt.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1019,
+   "author": "ESO",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nebulosa_testa_di_cavallo_con_SPECULOOS.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000417_a435595d.jpg"
+  },
+  "source": {
+   "title": "Horsehead Nebula",
+   "url": "https://en.wikipedia.org/wiki/Horsehead_Nebula"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:44",
+  "ar": {
+   "question": "ما السديم المظلم الظاهر في هذه الصورة، وقد سُمّي باسم شكله؟",
+   "options": [
+    "سديم رأس الحصان",
+    "السديم المخروطي",
+    "سديم النسر",
+    "السديم الحلقي"
+   ],
+   "correct_answer": "سديم رأس الحصان",
+   "acceptable_answers": [
+    "رأس الحصان"
+   ],
+   "explanation": "سديم رأس الحصان سحابة غبار مظلمة تبرز أمام غاز الهيدروجين الأحمر المتوهج خلفها.",
+   "hint": "يشبه شكله رأس حيوان يركبه الناس.",
+   "bonus": {
+    "question": "في أي كوكبة يقع سديم رأس الحصان؟",
+    "options": [
+     "الجبار",
+     "الأسد",
+     "الدجاجة",
+     "العقرب"
+    ],
+    "correct_answer": "الجبار",
+    "acceptable_answers": [
+     "أوريون"
+    ],
+    "explanation": "يقع سديم رأس الحصان في كوكبة الجبار، جنوب نجم النطاق عند الطرف الشرقي لحزام الجبار."
+   }
+  }
+ },
+ {
+  "id": "P0000418",
+  "points": 500,
+  "subject": "Sombrero Galaxy",
+  "type": "multiple_choice",
+  "question": "Which galaxy, seen almost edge-on with a dark dust lane, is shown here?",
+  "options": [
+   "Sombrero Galaxy",
+   "Whirlpool Galaxy",
+   "Cartwheel Galaxy",
+   "Pinwheel Galaxy"
+  ],
+  "correct_answer": "Sombrero Galaxy",
+  "acceptable_answers": [],
+  "explanation": "The Sombrero Galaxy (M104) has a bright bulge and a dark ring of dust that together look like a broad-brimmed hat.",
+  "hint": "It is named after a wide-brimmed Mexican hat.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Sombrero Galaxy is part of our own Milky Way",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is a separate galaxy, about 30 million light-years away in the constellation Virgo.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 606,
+   "author": "ESA/Hubble & NASA, K. Noll",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sombrero_Galaxy_(heic2506a).jpg",
+   "focus": [
+    0.3,
+    0.52
+   ],
+   "file": "P0000418_353a2c07.jpg"
+  },
+  "source": {
+   "title": "Sombrero Galaxy",
+   "url": "https://en.wikipedia.org/wiki/Sombrero_Galaxy"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:44",
+  "ar": {
+   "question": "ما المجرة الظاهرة هنا، وهي تُرى من حافتها تقريبًا ويقطعها ممر غبار داكن؟",
+   "options": [
+    "مجرة السمبريرو",
+    "مجرة الدوامة",
+    "مجرة عجلة العربة",
+    "مجرة دولاب الهواء"
+   ],
+   "correct_answer": "مجرة السمبريرو",
+   "acceptable_answers": [
+    "السمبريرو",
+    "مجرة القبعة"
+   ],
+   "explanation": "لمجرة السمبريرو (M104) انتفاخ ساطع وحلقة داكنة من الغبار تجعلانها تشبه قبعة عريضة الحافة.",
+   "hint": "سُمّيت باسم قبعة مكسيكية عريضة الحافة.",
+   "bonus": {
+    "question": "مجرة السمبريرو جزء من مجرتنا درب التبانة",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "هي مجرة مستقلة على بعد نحو 30 مليون سنة ضوئية في كوكبة العذراء."
+   }
+  }
+ },
+ {
+  "id": "P0000419",
+  "points": 500,
+  "subject": "Triton (moon)",
+  "type": "multiple_choice",
+  "question": "Which large moon of Neptune, photographed by Voyager 2 in 1989, is shown here?",
+  "options": [
+   "Triton",
+   "Titan",
+   "Charon",
+   "Europa"
+  ],
+  "correct_answer": "Triton",
+  "acceptable_answers": [],
+  "explanation": "Triton is Neptune's largest moon; its pinkish south polar cap of frozen nitrogen shows in Voyager 2's 1989 images.",
+  "hint": "It is named after a sea god, son of Poseidon.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Triton orbits Neptune backwards, opposite to the direction the planet spins",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Triton has a retrograde orbit, a sign that it was probably captured from the Kuiper belt.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Michael T. Bland, U.S. Geological Survey (USGS)",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Triton-usgs23-with-frame.jpg",
+   "focus": [
+    0.4,
+    0.7
+   ],
+   "file": "P0000419_2d9fdbc9.jpg"
+  },
+  "source": {
+   "title": "Triton (moon)",
+   "url": "https://en.wikipedia.org/wiki/Triton_(moon)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T07:47:44",
+  "ar": {
+   "question": "ما القمر الكبير التابع لنبتون، الذي صوّرته فوياجر 2 عام 1989، والظاهر هنا؟",
+   "options": [
+    "تريتون",
+    "تيتان",
+    "شارون",
+    "أوروبا"
+   ],
+   "correct_answer": "تريتون",
+   "acceptable_answers": [
+    "ترايتون"
+   ],
+   "explanation": "تريتون أكبر أقمار نبتون، ويظهر قلنسوته القطبية الجنوبية من النيتروجين المتجمد في صور فوياجر 2 عام 1989.",
+   "hint": "سُمّي باسم إله بحر هو ابن بوسيدون.",
+   "bonus": {
+    "question": "يدور تريتون حول نبتون بعكس اتجاه دوران الكوكب حول نفسه",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "مدار تريتون تراجعي، وهذا دليل على أنه أُسر على الأرجح من حزام كايبر."
+   }
+  }
+ }
+]

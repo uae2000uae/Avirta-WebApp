@@ -1,0 +1,3519 @@
+[
+ {
+  "id": "P0000013",
+  "points": 100,
+  "subject": "African bush elephant",
+  "type": "multiple_choice",
+  "question": "Which animal is shown in this photo?",
+  "options": [
+   "African bush elephant",
+   "Asian elephant",
+   "White rhinoceros",
+   "Hippopotamus"
+  ],
+  "correct_answer": "African bush elephant",
+  "acceptable_answers": [],
+  "explanation": "The African bush elephant has much larger ears than the Asian elephant.",
+  "hint": "It lives in sub-Saharan Africa.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It is the largest living land animal.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The African bush elephant is the largest living land animal.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 640,
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000013.jpg"
+  },
+  "source": {
+   "title": "African bush elephant",
+   "url": "https://en.wikipedia.org/wiki/African_bush_elephant"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:44",
+  "ar": {
+   "question": "أي حيوان يظهر في هذه الصورة؟",
+   "options": [
+    "فيل السافانا الأفريقي",
+    "الفيل الآسيوي",
+    "وحيد القرن الأبيض",
+    "فرس النهر"
+   ],
+   "correct_answer": "فيل السافانا الأفريقي",
+   "acceptable_answers": [],
+   "explanation": "لفيل السافانا الأفريقي أذنان أكبر بكثير من أذني الفيل الآسيوي.",
+   "hint": "يعيش في أفريقيا جنوب الصحراء الكبرى.",
+   "bonus": {
+    "question": "إنه أكبر حيوان بري على قيد الحياة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "فيل السافانا الأفريقي هو أكبر حيوان بري على قيد الحياة."
+   }
+  }
+ },
+ {
+  "id": "P0000014",
+  "points": 200,
+  "subject": "Cheetah",
+  "type": "multiple_choice",
+  "question": "Which big cat is this?",
+  "options": [
+   "Cheetah",
+   "Leopard",
+   "Jaguar",
+   "Serval"
+  ],
+  "correct_answer": "Cheetah",
+  "acceptable_answers": [],
+  "explanation": "The cheetah has solid black spots and black \"tear marks\" running down its face.",
+  "hint": "It is the fastest land animal.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Like most cats, it can fully retract its claws.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "A cheetah's claws are only partly retractable, which gives it extra grip when sprinting.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 640,
+   "author": "AfricanConservation",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000014.jpg"
+  },
+  "source": {
+   "title": "Cheetah",
+   "url": "https://en.wikipedia.org/wiki/Cheetah"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:45",
+  "ar": {
+   "question": "أي سنور كبير هذا؟",
+   "options": [
+    "الفهد الصياد",
+    "النمر المرقط",
+    "اليغور",
+    "القط الأنمر"
+   ],
+   "correct_answer": "الفهد الصياد",
+   "acceptable_answers": [],
+   "explanation": "للفهد الصياد بقع سوداء مصمتة وخطان أسودان يشبهان الدموع على وجهه.",
+   "hint": "إنه أسرع حيوان بري.",
+   "bonus": {
+    "question": "يستطيع، مثل معظم القطط، أن يسحب مخالبه بالكامل.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "مخالب الفهد الصياد لا تنسحب إلا جزئيًا، مما يمنحه ثباتًا إضافيًا عند العدو السريع."
+   }
+  }
+ },
+ {
+  "id": "P0000015",
+  "points": 300,
+  "subject": "Emperor penguin",
+  "type": "multiple_choice",
+  "question": "Which species of penguin is this?",
+  "options": [
+   "Emperor penguin",
+   "King penguin",
+   "Adélie penguin",
+   "Gentoo penguin"
+  ],
+  "correct_answer": "Emperor penguin",
+  "acceptable_answers": [],
+  "explanation": "The emperor penguin is the tallest and heaviest of all penguin species.",
+  "hint": "It is the tallest and heaviest of all penguins.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "On which continent does it breed?",
+   "options": [
+    "Antarctica",
+    "South America",
+    "Africa",
+    "Australia"
+   ],
+   "correct_answer": "Antarctica",
+   "acceptable_answers": [],
+   "explanation": "Emperor penguins breed on the sea ice of Antarctica during the winter.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 1541,
+   "author": "Ian Duffy from UK",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000015.jpg"
+  },
+  "source": {
+   "title": "Emperor penguin",
+   "url": "https://en.wikipedia.org/wiki/Emperor_penguin"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:48",
+  "ar": {
+   "question": "ما نوع هذا البطريق؟",
+   "options": [
+    "البطريق الإمبراطور",
+    "البطريق الملك",
+    "بطريق أديلي",
+    "البطريق جنتو"
+   ],
+   "correct_answer": "البطريق الإمبراطور",
+   "acceptable_answers": [],
+   "explanation": "البطريق الإمبراطور هو أطول أنواع البطاريق وأثقلها.",
+   "hint": "إنه أطول البطاريق وأثقلها.",
+   "bonus": {
+    "question": "في أي قارة يتكاثر؟",
+    "options": [
+     "القارة القطبية الجنوبية",
+     "أمريكا الجنوبية",
+     "أفريقيا",
+     "أستراليا"
+    ],
+    "correct_answer": "القارة القطبية الجنوبية",
+    "acceptable_answers": [],
+    "explanation": "تتكاثر البطاريق الإمبراطورية على الجليد البحري في القارة القطبية الجنوبية خلال فصل الشتاء."
+   }
+  }
+ },
+ {
+  "id": "P0000016",
+  "points": 300,
+  "subject": "Arabian oryx",
+  "type": "multiple_choice",
+  "question": "Which antelope is this?",
+  "options": [
+   "Arabian oryx",
+   "Gemsbok",
+   "Addax",
+   "Scimitar oryx"
+  ],
+  "correct_answer": "Arabian oryx",
+  "acceptable_answers": [],
+  "explanation": "The Arabian oryx is a white antelope with long straight horns.",
+  "hint": "It is native to the Arabian Peninsula.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It died out in the wild in the 1970s and was later reintroduced.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was extinct in the wild by the early 1970s and was reintroduced from captive herds.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 827,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000016.jpg"
+  },
+  "source": {
+   "title": "Arabian oryx",
+   "url": "https://en.wikipedia.org/wiki/Arabian_oryx"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:49",
+  "ar": {
+   "question": "أي ظبي هذا؟",
+   "options": [
+    "المها العربي",
+    "المها الجنوب أفريقي",
+    "الأدكس",
+    "المها أبو حراب"
+   ],
+   "correct_answer": "المها العربي",
+   "acceptable_answers": [],
+   "explanation": "المها العربي ظبي أبيض ذو قرنين طويلين مستقيمين.",
+   "hint": "موطنه الأصلي شبه الجزيرة العربية.",
+   "bonus": {
+    "question": "انقرض في البرية في سبعينيات القرن العشرين ثم أُعيد إطلاقه لاحقًا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "انقرض في البرية بحلول أوائل السبعينيات، ثم أُعيد إطلاقه من قطعان مُرباة في الأسر."
+   }
+  }
+ },
+ {
+  "id": "P0000017",
+  "points": 400,
+  "subject": "Okapi",
+  "type": "multiple_choice",
+  "question": "What is this animal?",
+  "options": [
+   "Okapi",
+   "Zebra",
+   "Bongo",
+   "Tapir"
+  ],
+  "correct_answer": "Okapi",
+  "acceptable_answers": [],
+  "explanation": "The okapi has striped legs like a zebra but is not related to it.",
+  "hint": "Its closest living relative is the giraffe.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country does it live in the wild?",
+   "options": [
+    "Democratic Republic of the Congo",
+    "Kenya",
+    "Madagascar",
+    "Brazil"
+   ],
+   "correct_answer": "Democratic Republic of the Congo",
+   "acceptable_answers": [],
+   "explanation": "The okapi lives only in the rainforests of the Democratic Republic of the Congo.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 641,
+   "author": "Daniel Jolivet",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000017.jpg"
+  },
+  "source": {
+   "title": "Okapi",
+   "url": "https://en.wikipedia.org/wiki/Okapi"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:51",
+  "ar": {
+   "question": "ما هذا الحيوان؟",
+   "options": [
+    "الأوكابي",
+    "الحمار الوحشي",
+    "البونجو",
+    "التابير"
+   ],
+   "correct_answer": "الأوكابي",
+   "acceptable_answers": [],
+   "explanation": "للأوكابي أرجل مخططة مثل الحمار الوحشي، لكنه لا يمت إليه بصلة.",
+   "hint": "أقرب أقاربه الأحياء هو الزرافة.",
+   "bonus": {
+    "question": "في أي بلد يعيش في البرية؟",
+    "options": [
+     "جمهورية الكونغو الديمقراطية",
+     "كينيا",
+     "مدغشقر",
+     "البرازيل"
+    ],
+    "correct_answer": "جمهورية الكونغو الديمقراطية",
+    "acceptable_answers": [],
+    "explanation": "يعيش الأوكابي في الغابات المطيرة لجمهورية الكونغو الديمقراطية فقط."
+   }
+  }
+ },
+ {
+  "id": "P0000018",
+  "points": 500,
+  "subject": "Axolotl",
+  "type": "multiple_choice",
+  "question": "What is this amphibian called?",
+  "options": [
+   "Axolotl",
+   "Olm",
+   "Hellbender",
+   "Mudpuppy"
+  ],
+  "correct_answer": "Axolotl",
+  "acceptable_answers": [],
+  "explanation": "The axolotl is a salamander famous for its feathery external gills.",
+  "hint": "It is native to lakes near Mexico City.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It normally keeps its gills and lives in water for its whole life.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The axolotl usually stays in its larval, water-living form as an adult.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 536,
+   "author": "LoKiLeCh",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Axolotl_ganz.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000018.jpg"
+  },
+  "source": {
+   "title": "Axolotl",
+   "url": "https://en.wikipedia.org/wiki/Axolotl"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:52",
+  "ar": {
+   "question": "ما اسم هذا البرمائي؟",
+   "options": [
+    "الأكسولوتل",
+    "الأولم",
+    "سمندل هيلبندر",
+    "سمندل جرو الطين"
+   ],
+   "correct_answer": "الأكسولوتل",
+   "acceptable_answers": [],
+   "explanation": "الأكسولوتل سمندل مشهور بخياشيمه الخارجية الريشية.",
+   "hint": "موطنه الأصلي بحيرات قرب مدينة مكسيكو.",
+   "bonus": {
+    "question": "يحتفظ عادةً بخياشيمه ويعيش في الماء طوال حياته.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يبقى الأكسولوتل عادةً في طوره اليرقي المائي حتى عندما يبلغ."
+   }
+  }
+ },
+ {
+  "id": "P0000226",
+  "points": 100,
+  "subject": "Bald eagle",
+  "type": "multiple_choice",
+  "question": "Which bird of prey is shown in this photo?",
+  "options": [
+   "Bald eagle",
+   "Golden eagle",
+   "White-tailed eagle",
+   "Osprey"
+  ],
+  "correct_answer": "Bald eagle",
+  "acceptable_answers": [],
+  "explanation": "A pure white head above a dark brown body and a big yellow hooked beak mark the adult bald eagle.",
+  "hint": "It is the national bird of the United States.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The bald eagle gets its name because its head has no feathers.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Its head is fully feathered; the name comes from an older meaning of 'bald', which was 'white-headed'.",
+   "points": 100
+  },
+  "photo": {
+   "width": 819,
+   "height": 1024,
+   "author": "Saffron Blaze",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bald_Eagle_Portrait.jpg",
+   "focus": [
+    0.45,
+    0.42
+   ],
+   "file": "P0000226_7f087206.jpg"
+  },
+  "source": {
+   "title": "Bald eagle",
+   "url": "https://en.wikipedia.org/wiki/Bald_eagle"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الطائر الجارح الظاهر في هذه الصورة؟",
+   "options": [
+    "النسر الأصلع",
+    "العقاب الذهبي",
+    "عقاب البحر أبيض الذيل",
+    "العقاب النساري"
+   ],
+   "correct_answer": "النسر الأصلع",
+   "acceptable_answers": [],
+   "explanation": "الرأس الأبيض الناصع فوق جسم بني داكن والمنقار الأصفر المعقوف الكبير علامات النسر الأصلع البالغ.",
+   "hint": "هو الطائر الوطني للولايات المتحدة.",
+   "bonus": {
+    "question": "سُمّي النسر الأصلع بهذا الاسم لأن رأسه خالٍ من الريش.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "رأسه مكسو بالريش، والاسم الإنجليزي يأتي من معنى قديم لكلمة bald وهو أبيض الرأس."
+   }
+  }
+ },
+ {
+  "id": "P0000227",
+  "points": 100,
+  "subject": "Dromedary camel",
+  "type": "multiple_choice",
+  "question": "Which animal is shown in this photo?",
+  "options": [
+   "Dromedary camel",
+   "Bactrian camel",
+   "Llama",
+   "Alpaca"
+  ],
+  "correct_answer": "Dromedary camel",
+  "acceptable_answers": [],
+  "explanation": "It has a single hump on its back, the mark of the dromedary or Arabian camel; the Bactrian camel has two.",
+  "hint": "It was probably first domesticated in the Arabian Peninsula about 4,000 years ago.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The dromedary's hump is a store of water.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The hump is made of fat bound by fibrous tissue, not water.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "KuwaitiG",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Desert_camel_in_Jahra.jpg",
+   "focus": [
+    0.66,
+    0.53
+   ],
+   "file": "P0000227_04e2c2de.jpg"
+  },
+  "source": {
+   "title": "Dromedary",
+   "url": "https://en.wikipedia.org/wiki/Dromedary"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الحيوان الظاهر في هذه الصورة؟",
+   "options": [
+    "الجمل العربي",
+    "الجمل ذو السنامين",
+    "اللاما",
+    "الألبكة"
+   ],
+   "correct_answer": "الجمل العربي",
+   "acceptable_answers": [
+    "جمل",
+    "ناقة",
+    "بعير"
+   ],
+   "explanation": "له سنام واحد على ظهره، وهي علامة الجمل العربي وحيد السنام، أما الجمل الباختري فله سنامان.",
+   "hint": "يُرجّح أنه استُؤنس أول مرة في شبه الجزيرة العربية قبل نحو 4000 سنة.",
+   "bonus": {
+    "question": "سنام الجمل العربي مخزن للماء.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "السنام مكوّن من الدهون المترابطة بنسيج ليفي، وليس من الماء."
+   }
+  }
+ },
+ {
+  "id": "P0000228",
+  "points": 100,
+  "subject": "Giant panda",
+  "type": "text",
+  "question": "Which animal is shown in this photo?",
+  "options": [],
+  "correct_answer": "Giant panda",
+  "acceptable_answers": [
+   "Panda",
+   "Panda bear"
+  ],
+  "explanation": "The white coat with black patches around the eyes, ears, legs and shoulders belongs to the giant panda.",
+  "hint": "It lives only in the mountains of China.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What makes up almost all of the giant panda's diet?",
+   "options": [
+    "Bamboo",
+    "Eucalyptus leaves",
+    "Fish",
+    "Berries"
+   ],
+   "correct_answer": "Bamboo",
+   "acceptable_answers": [],
+   "explanation": "The giant panda eats almost nothing but bamboo and bamboo shoots, gripping the stems with a thumb-like bone on its forepaw.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Kevin Dooley",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Giant_panda_eating_bamboo.jpg",
+   "focus": [
+    0.6,
+    0.62
+   ],
+   "file": "P0000228_294220de.jpg"
+  },
+  "source": {
+   "title": "Giant panda",
+   "url": "https://en.wikipedia.org/wiki/Giant_panda"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الحيوان الظاهر في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "الباندا العملاقة",
+   "acceptable_answers": [
+    "باندا",
+    "الباندا",
+    "دب الباندا"
+   ],
+   "explanation": "الفراء الأبيض مع البقع السوداء حول العينين والأذنين والأرجل والكتفين صفة الباندا العملاقة.",
+   "hint": "يعيش في جبال الصين فقط.",
+   "bonus": {
+    "question": "مِمَّ يتكون غذاء الباندا العملاقة كله تقريباً؟",
+    "options": [
+     "الخيزران",
+     "أوراق الأوكالبتوس",
+     "الأسماك",
+     "التوت"
+    ],
+    "correct_answer": "الخيزران",
+    "acceptable_answers": [],
+    "explanation": "تأكل الباندا العملاقة الخيزران وبراعمه تقريباً دون غيره، وتمسك السيقان بإبهام على كفها الأمامي."
+   }
+  }
+ },
+ {
+  "id": "P0000229",
+  "points": 100,
+  "subject": "Giraffe",
+  "type": "text",
+  "question": "Which animal is shown in this photo?",
+  "options": [],
+  "correct_answer": "Giraffe",
+  "acceptable_answers": [
+   "Masai giraffe",
+   "Northern giraffe"
+  ],
+  "explanation": "The spotted coat, very long legs and long neck belong to the giraffe, the tallest living land animal.",
+  "hint": "Its neck lets it browse the tops of acacia trees.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The giraffe's closest living relative is the camel.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The giraffe's closest living relative is the okapi of the Congo rainforest; both belong to the family Giraffidae.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "HasselbladWhisperer",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Masai_Mara_Giraffe.jpg",
+   "focus": [
+    0.58,
+    0.6
+   ],
+   "file": "P0000229_2983077a.jpg"
+  },
+  "source": {
+   "title": "Giraffe",
+   "url": "https://en.wikipedia.org/wiki/Giraffe"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الحيوان الظاهر في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "الزرافة",
+   "acceptable_answers": [
+    "زرافة",
+    "زرافه"
+   ],
+   "explanation": "الجلد المرقط والأرجل الطويلة جداً والعنق الطويل صفات الزرافة، أطول حيوان بري حي.",
+   "hint": "عنقها يمكّنها من الأكل من قمم أشجار السنط.",
+   "bonus": {
+    "question": "أقرب أقارب الزرافة الأحياء هو الجمل.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أقرب أقارب الزرافة الأحياء هو الأوكابي في غابات الكونغو المطيرة، وكلاهما من الفصيلة الزرافية."
+   }
+  }
+ },
+ {
+  "id": "P0000230",
+  "points": 100,
+  "subject": "Greater flamingo",
+  "type": "multiple_choice",
+  "question": "Which bird is shown in this photo?",
+  "options": [
+   "Flamingo",
+   "Spoonbill",
+   "Stork",
+   "Heron"
+  ],
+  "correct_answer": "Flamingo",
+  "acceptable_answers": [],
+  "explanation": "Pale pink plumage, very long pink legs and a thick bent bill with a black tip are the marks of the flamingo, here greater flamingos.",
+  "hint": "It often stands on one leg in shallow lagoons.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The greater flamingo is the smallest of the flamingo species.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The greater flamingo is the largest and most widespread flamingo species; this pair was photographed in Bahrain.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Greater_flamingos_(Phoenicopterus_roseus)_Bahrain.jpg",
+   "focus": [
+    0.55,
+    0.38
+   ],
+   "file": "P0000230_14f51e2d.jpg"
+  },
+  "source": {
+   "title": "Greater flamingo",
+   "url": "https://en.wikipedia.org/wiki/Greater_flamingo"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الطائر الظاهر في هذه الصورة؟",
+   "options": [
+    "الفلامنغو",
+    "أبو ملعقة",
+    "اللقلق",
+    "مالك الحزين"
+   ],
+   "correct_answer": "الفلامنغو",
+   "acceptable_answers": [
+    "فلامنغو",
+    "النحام",
+    "الفلامينجو"
+   ],
+   "explanation": "الريش الوردي الباهت والأرجل الوردية الطويلة جداً والمنقار السميك المنحني ذو الطرف الأسود علامات طائر الفلامنغو (النحام)، وهنا النحام الكبير.",
+   "hint": "كثيراً ما يقف على رجل واحدة في البحيرات الضحلة.",
+   "bonus": {
+    "question": "النحام الكبير أصغر أنواع الفلامنغو.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "النحام الكبير أكبر أنواع الفلامنغو وأوسعها انتشاراً، وقد التُقطت صورة هذين الطائرين في البحرين."
+   }
+  }
+ },
+ {
+  "id": "P0000231",
+  "points": 100,
+  "subject": "Hippopotamus",
+  "type": "text",
+  "question": "Which animal is shown in this photo?",
+  "options": [],
+  "correct_answer": "Hippopotamus",
+  "acceptable_answers": [
+   "Hippo",
+   "Common hippopotamus",
+   "River horse"
+  ],
+  "explanation": "The huge, nearly hairless head with nostrils, eyes and ears high on top so it can rest in water belongs to the hippopotamus.",
+  "hint": "Its name comes from the Ancient Greek for 'river horse'.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The hippopotamus's closest living relatives are pigs.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Despite looking like pigs, hippos' closest living relatives are whales and dolphins.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hippo_(Hippopotamus_amphibius)_head_in_water.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000231_ebb776aa.jpg"
+  },
+  "source": {
+   "title": "Hippopotamus",
+   "url": "https://en.wikipedia.org/wiki/Hippopotamus"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الحيوان الظاهر في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "فرس النهر",
+   "acceptable_answers": [
+    "سيد قشطة",
+    "فرس نهر",
+    "هيبو"
+   ],
+   "explanation": "الرأس الضخم شبه الخالي من الشعر، مع فتحتي الأنف والعينين والأذنين في أعلاه ليرتاح في الماء، يخص فرس النهر.",
+   "hint": "اسمه العلمي مأخوذ من الكلمة الإغريقية التي تعني «حصان النهر».",
+   "bonus": {
+    "question": "أقرب أقارب فرس النهر الأحياء هي الخنازير.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "رغم شبهه بالخنازير، فإن أقرب أقاربه الأحياء هي الحيتان والدلافين."
+   }
+  }
+ },
+ {
+  "id": "P0000232",
+  "points": 100,
+  "subject": "Indian peafowl",
+  "type": "text",
+  "question": "Which bird is shown in this photo?",
+  "options": [],
+  "correct_answer": "Peacock",
+  "acceptable_answers": [
+   "Peafowl",
+   "Indian peafowl",
+   "Blue peafowl",
+   "Peacock bird"
+  ],
+  "explanation": "The blue neck, fan-shaped crest and train of feathers with colourful eyespots belong to the male Indian peafowl, the peacock.",
+  "hint": "It is the national bird of India.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Despite its long train of feathers, the peacock is able to fly.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Peacocks can fly; they usually escape on foot but fly up into tall trees to roost.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Trey Perry",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Indian_Peafowl_on_Display.jpg",
+   "focus": [
+    0.42,
+    0.4
+   ],
+   "file": "P0000232_7feb6077.jpg"
+  },
+  "source": {
+   "title": "Indian peafowl",
+   "url": "https://en.wikipedia.org/wiki/Indian_peafowl"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الطائر الظاهر في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "الطاووس",
+   "acceptable_answers": [
+    "طاووس",
+    "طاؤوس",
+    "الطاووس الهندي"
+   ],
+   "explanation": "العنق الأزرق والتاج المروحي وذيل الريش ذو العيون الملونة صفات ذكر الطاووس الهندي.",
+   "hint": "هو الطائر الوطني للهند.",
+   "bonus": {
+    "question": "رغم ذيله الطويل من الريش، يستطيع الطاووس الطيران.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يستطيع الطاووس الطيران، فهو يهرب عادة مشياً لكنه يطير إلى الأشجار العالية ليبيت فيها."
+   }
+  }
+ },
+ {
+  "id": "P0000233",
+  "points": 100,
+  "subject": "Koala",
+  "type": "true_false",
+  "question": "The animal in this photo is a kind of bear.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a koala, sometimes wrongly called a koala bear; it is a marsupial whose closest living relatives are the wombats.",
+  "hint": "It carries its young in a pouch.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The leaves of which tree make up most of the koala's diet?",
+   "options": [
+    "Eucalyptus",
+    "Bamboo",
+    "Acacia",
+    "Date palm"
+   ],
+   "correct_answer": "Eucalyptus",
+   "acceptable_answers": [],
+   "explanation": "Koalas live in eucalyptus woodland and eat mostly eucalyptus leaves, which are low in nutrients and toxic to most other mammals.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1007,
+   "author": "Diliff",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg",
+   "focus": [
+    0.5,
+    0.32
+   ],
+   "file": "P0000233_6a8222a0.jpg"
+  },
+  "source": {
+   "title": "Koala",
+   "url": "https://en.wikipedia.org/wiki/Koala"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "الحيوان الظاهر في هذه الصورة نوع من الدببة.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذا كوالا، ويسمى خطأً دب الكوالا، وهو من الجرابيات وأقرب أقاربه الأحياء حيوانات الومبت.",
+   "hint": "يحمل صغيره في جراب.",
+   "bonus": {
+    "question": "أوراق أي شجرة تشكل معظم غذاء الكوالا؟",
+    "options": [
+     "الكينا (الأوكالبتوس)",
+     "الخيزران",
+     "السنط",
+     "نخلة التمر"
+    ],
+    "correct_answer": "الكينا (الأوكالبتوس)",
+    "acceptable_answers": [],
+    "explanation": "يعيش الكوالا في غابات الكينا ويأكل أوراقها في الغالب، وهي فقيرة بالغذاء وسامة لمعظم الثدييات الأخرى."
+   }
+  }
+ },
+ {
+  "id": "P0000234",
+  "points": 100,
+  "subject": "Lion",
+  "type": "multiple_choice",
+  "question": "Which big cat is shown in this photo?",
+  "options": [
+   "Lion",
+   "Tiger",
+   "Puma",
+   "Leopard"
+  ],
+  "correct_answer": "Lion",
+  "acceptable_answers": [],
+  "explanation": "The thick mane around the head and neck marks this as an adult male lion, the only big cat with a mane.",
+  "hint": "In the wild it now lives only in sub-Saharan Africa and western India.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In a lion pride, it is usually the females that hunt together.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "A pride is built around related females, and groups of lionesses usually do the hunting.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Makalali_Game_Reserve_(ZA),_L%C3%B6we_--_2024_--_1383.jpg",
+   "focus": [
+    0.3,
+    0.42
+   ],
+   "file": "P0000234_db0ba426.jpg"
+  },
+  "source": {
+   "title": "Lion",
+   "url": "https://en.wikipedia.org/wiki/Lion"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما القط الكبير الظاهر في هذه الصورة؟",
+   "options": [
+    "الأسد",
+    "النمر",
+    "أسد الجبال (البوما)",
+    "النمر المرقط"
+   ],
+   "correct_answer": "الأسد",
+   "acceptable_answers": [
+    "أسد"
+   ],
+   "explanation": "اللبدة الكثيفة حول الرأس والعنق تدل على أنه ذكر أسد بالغ، وهو القط الكبير الوحيد ذو اللبدة.",
+   "hint": "يعيش في البرية اليوم في أفريقيا جنوب الصحراء وغرب الهند فقط.",
+   "bonus": {
+    "question": "في قطيع الأسود، الإناث هي التي تصطاد معاً في العادة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يقوم القطيع على إناث قريبات، ومجموعات اللبؤات هي التي تصطاد في العادة."
+   }
+  }
+ },
+ {
+  "id": "P0000235",
+  "points": 100,
+  "subject": "Plains zebra",
+  "type": "multiple_choice",
+  "question": "Which animal is shown in this photo?",
+  "options": [
+   "Zebra",
+   "Okapi",
+   "Donkey",
+   "Tapir"
+  ],
+  "correct_answer": "Zebra",
+  "acceptable_answers": [],
+  "explanation": "Black-and-white stripes over the whole body, mane and legs are the mark of the zebra.",
+  "hint": "It is a wild relative of the horse.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Every zebra has its own unique stripe pattern.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Stripe patterns are unique to each zebra, a bit like fingerprints.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Yathin S Krishnappa",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha,_2014.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "file": "P0000235_2b35f8f1.jpg"
+  },
+  "source": {
+   "title": "Plains zebra",
+   "url": "https://en.wikipedia.org/wiki/Plains_zebra"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الحيوان الظاهر في هذه الصورة؟",
+   "options": [
+    "الحمار الوحشي",
+    "الأوكابي",
+    "الحمار",
+    "التابير"
+   ],
+   "correct_answer": "الحمار الوحشي",
+   "acceptable_answers": [],
+   "explanation": "الخطوط السوداء والبيضاء على الجسم كله والعرف والأرجل علامة الحمار الوحشي.",
+   "hint": "هو قريب بري للحصان.",
+   "bonus": {
+    "question": "لكل حمار وحشي نمط خطوط فريد خاص به.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "نمط الخطوط فريد لكل حمار وحشي، مثل بصمات الأصابع."
+   }
+  }
+ },
+ {
+  "id": "P0000236",
+  "points": 100,
+  "subject": "Polar bear",
+  "type": "true_false",
+  "question": "The animal in this photo is the largest living species of bear.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This is a polar bear, the largest living bear and the largest land carnivore by body mass.",
+  "hint": "It lives on the sea ice of the Arctic.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the polar bear's main prey?",
+   "options": [
+    "Seals",
+    "Penguins",
+    "Reindeer",
+    "Salmon"
+   ],
+   "correct_answer": "Seals",
+   "acceptable_answers": [],
+   "explanation": "Polar bears specialise in hunting seals, especially ringed seals, mainly for their blubber.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Arturo de Frias Marques",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Polar_Bear_AdF.jpg",
+   "focus": [
+    0.4,
+    0.42
+   ],
+   "file": "P0000236_94066906.jpg"
+  },
+  "source": {
+   "title": "Polar bear",
+   "url": "https://en.wikipedia.org/wiki/Polar_bear"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "الحيوان الظاهر في هذه الصورة هو أكبر أنواع الدببة الحية.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذا دب قطبي، وهو أكبر الدببة الحية وأكبر آكل لحوم بري من حيث كتلة الجسم.",
+   "hint": "يعيش على الجليد البحري في القطب الشمالي.",
+   "bonus": {
+    "question": "ما الفريسة الرئيسية للدب القطبي؟",
+    "options": [
+     "الفقمات",
+     "البطاريق",
+     "الرنة",
+     "السلمون"
+    ],
+    "correct_answer": "الفقمات",
+    "acceptable_answers": [],
+    "explanation": "يتخصص الدب القطبي في صيد الفقمات، وخاصة الفقمة الحلقية، ويأكل دهنها في الغالب."
+   }
+  }
+ },
+ {
+  "id": "P0000237",
+  "points": 100,
+  "subject": "Red kangaroo",
+  "type": "multiple_choice",
+  "question": "Which animal is shown in this photo?",
+  "options": [
+   "Kangaroo",
+   "Wombat",
+   "Jerboa",
+   "Hare"
+  ],
+  "correct_answer": "Kangaroo",
+  "acceptable_answers": [],
+  "explanation": "Long upright ears, short forearms, huge hind legs and a thick tail mark these as kangaroos, here red kangaroos.",
+  "hint": "Its young grow in a pouch on the mother's belly.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The red kangaroo is the largest living marsupial.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The red kangaroo is the largest of all kangaroos and the largest living marsupial.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "PotMart186",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Red_Kangaroos_at_Sturt_National_Park_NSW.jpg",
+   "focus": [
+    0.57,
+    0.35
+   ],
+   "file": "P0000237_a382ce72.jpg"
+  },
+  "source": {
+   "title": "Red kangaroo",
+   "url": "https://en.wikipedia.org/wiki/Red_kangaroo"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الحيوان الظاهر في هذه الصورة؟",
+   "options": [
+    "الكنغر",
+    "الومبت",
+    "الجربوع",
+    "الأرنب البري"
+   ],
+   "correct_answer": "الكنغر",
+   "acceptable_answers": [
+    "كنغر",
+    "كانجارو"
+   ],
+   "explanation": "الأذنان الطويلتان المنتصبتان والذراعان القصيرتان والرجلان الخلفيتان الضخمتان والذيل الغليظ صفات الكنغر، وهو هنا الكنغر الأحمر.",
+   "hint": "ينمو صغيره في جراب على بطن أمه.",
+   "bonus": {
+    "question": "الكنغر الأحمر أكبر الجرابيات الحية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الكنغر الأحمر أكبر أنواع الكنغر وأكبر الجرابيات الحية."
+   }
+  }
+ },
+ {
+  "id": "P0000238",
+  "points": 100,
+  "subject": "Tiger",
+  "type": "multiple_choice",
+  "question": "Which big cat is shown in this photo?",
+  "options": [
+   "Tiger",
+   "Lion",
+   "Leopard",
+   "Jaguar"
+  ],
+  "correct_answer": "Tiger",
+  "acceptable_answers": [],
+  "explanation": "Orange fur with black, mostly vertical stripes is the mark of the tiger; the others are plain or spotted.",
+  "hint": "It is native to Asia, from India to the Russian Far East.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Like lions, tigers usually live and hunt in family groups.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Tigers live mostly solitary lives and hunt alone by ambush; adults defend their own home ranges.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000238_8dc5369a.jpg"
+  },
+  "source": {
+   "title": "Tiger",
+   "url": "https://en.wikipedia.org/wiki/Tiger"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما القط الكبير الظاهر في هذه الصورة؟",
+   "options": [
+    "النمر",
+    "الأسد",
+    "النمر المرقط",
+    "اليغور"
+   ],
+   "correct_answer": "النمر",
+   "acceptable_answers": [
+    "نمر",
+    "الببر",
+    "النمر البنغالي"
+   ],
+   "explanation": "الفراء البرتقالي ذو الخطوط السوداء العمودية في الغالب علامة النمر (الببر)، أما البقية فألوانها سادة أو مرقطة.",
+   "hint": "موطنه آسيا، من الهند إلى أقصى شرق روسيا.",
+   "bonus": {
+    "question": "تعيش النمور وتصطاد عادة في مجموعات عائلية مثل الأسود.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تعيش النمور حياة انفرادية في الغالب وتصطاد وحدها بالكمين، ويدافع البالغ عن منطقته الخاصة."
+   }
+  }
+ },
+ {
+  "id": "P0000239",
+  "points": 100,
+  "subject": "Western gorilla",
+  "type": "multiple_choice",
+  "question": "Which great ape is shown in this photo?",
+  "options": [
+   "Gorilla",
+   "Chimpanzee",
+   "Orangutan",
+   "Bonobo"
+  ],
+  "correct_answer": "Gorilla",
+  "acceptable_answers": [],
+  "explanation": "The massive head with a high crest, broad flat nose and heavy brow belong to an adult male gorilla, here a western lowland gorilla.",
+  "hint": "It lives in the rainforests of central and west Africa.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The western gorilla is the largest living primate.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The western gorilla is the second largest living primate; the eastern gorilla is the largest.",
+   "points": 100
+  },
+  "photo": {
+   "width": 680,
+   "height": 1024,
+   "author": "JosepMGracia",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_western_lowland_silverback_in_rainforest.jpg",
+   "focus": [
+    0.55,
+    0.52
+   ],
+   "file": "P0000239_ad901c90.jpg"
+  },
+  "source": {
+   "title": "Western gorilla",
+   "url": "https://en.wikipedia.org/wiki/Western_gorilla"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "أي القردة العليا يظهر في هذه الصورة؟",
+   "options": [
+    "الغوريلا",
+    "الشمبانزي",
+    "إنسان الغاب",
+    "البونوبو"
+   ],
+   "correct_answer": "الغوريلا",
+   "acceptable_answers": [
+    "غوريلا"
+   ],
+   "explanation": "الرأس الضخم ذو القمة العالية والأنف العريض المسطح والحاجب البارز صفات ذكر غوريلا بالغ، وهو هنا غوريلا الأراضي المنخفضة الغربية.",
+   "hint": "يعيش في الغابات المطيرة في وسط أفريقيا وغربها.",
+   "bonus": {
+    "question": "الغوريلا الغربية أكبر الرئيسيات الحية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "الغوريلا الغربية ثاني أكبر الرئيسيات الحية، أما الأكبر فهي الغوريلا الشرقية."
+   }
+  }
+ },
+ {
+  "id": "P0000240",
+  "points": 200,
+  "subject": "Arabian horse",
+  "type": "multiple_choice",
+  "question": "Which horse breed is shown in this photo?",
+  "options": [
+   "Arabian",
+   "Thoroughbred",
+   "Andalusian",
+   "Akhal-Teke"
+  ],
+  "correct_answer": "Arabian",
+  "acceptable_answers": [],
+  "explanation": "The dished face with large eyes, the arched neck and the high-carried tail are the classic marks of the Arabian horse.",
+  "hint": "The Bedouin sometimes brought it into the family tent for shelter.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which equestrian sport do Arabian horses dominate?",
+   "options": [
+    "Endurance riding",
+    "Show jumping",
+    "Dressage",
+    "Polo"
+   ],
+   "correct_answer": "Endurance riding",
+   "acceptable_answers": [],
+   "explanation": "Bred in the desert for stamina, Arabians dominate the long-distance sport of endurance riding.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1000,
+   "height": 800,
+   "author": "Ealdgyth",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Halterstandingshotarabianone.jpg",
+   "focus": [
+    0.23,
+    0.25
+   ],
+   "file": "P0000240_1568dc22.jpg"
+  },
+  "source": {
+   "title": "Arabian horse",
+   "url": "https://en.wikipedia.org/wiki/Arabian_horse"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما سلالة الحصان الظاهر في هذه الصورة؟",
+   "options": [
+    "الحصان العربي",
+    "الحصان الإنجليزي الأصيل",
+    "الحصان الأندلسي",
+    "حصان أخال تيكي"
+   ],
+   "correct_answer": "الحصان العربي",
+   "acceptable_answers": [
+    "العربي الأصيل",
+    "خيل عربية"
+   ],
+   "explanation": "الوجه المقعّر ذو العينين الكبيرتين والعنق المقوّس والذيل المرفوع عالياً هي العلامات الكلاسيكية للحصان العربي.",
+   "hint": "كان البدو يُدخلونه أحياناً إلى خيمة العائلة لحمايته.",
+   "bonus": {
+    "question": "في أي رياضة فروسية تتفوق الخيول العربية؟",
+    "options": [
+     "سباقات القدرة والتحمل",
+     "قفز الحواجز",
+     "الترويض",
+     "البولو"
+    ],
+    "correct_answer": "سباقات القدرة والتحمل",
+    "acceptable_answers": [],
+    "explanation": "رُبّيت الخيول العربية في الصحراء على قوة التحمل، لذلك تتفوق في رياضة القدرة والتحمل للمسافات الطويلة."
+   }
+  }
+ },
+ {
+  "id": "P0000241",
+  "points": 200,
+  "subject": "Ocellaris clownfish",
+  "type": "multiple_choice",
+  "question": "Which fish is shown in this photo?",
+  "options": [
+   "Clownfish",
+   "Goldfish",
+   "Lionfish",
+   "Koi"
+  ],
+  "correct_answer": "Clownfish",
+  "acceptable_answers": [],
+  "explanation": "Bright orange fish with three white bands edged in black, hiding among anemone tentacles, are clownfish (here ocellaris clownfish).",
+  "hint": "It lives among the stinging tentacles of another sea creature.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Clownfish live among the stinging tentacles of jellyfish.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Clownfish live among the stinging tentacles of sea anemones, which protect them from predators; their mucus coating keeps them from being stung.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 698,
+   "author": "Nick Hobgood",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_(Clown_anemonefish)_by_Nick_Hobgood.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "file": "P0000241_d675d955.jpg"
+  },
+  "source": {
+   "title": "Ocellaris clownfish",
+   "url": "https://en.wikipedia.org/wiki/Ocellaris_clownfish"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما السمكة الظاهرة في هذه الصورة؟",
+   "options": [
+    "سمكة المهرج",
+    "السمكة الذهبية",
+    "سمكة الأسد",
+    "سمكة الكوي"
+   ],
+   "correct_answer": "سمكة المهرج",
+   "acceptable_answers": [],
+   "explanation": "أسماك برتقالية زاهية ذات ثلاثة أشرطة بيضاء محددة بالأسود تختبئ بين لوامس شقائق النعمان البحرية هي أسماك المهرج.",
+   "hint": "يعيش بين اللوامس اللاسعة لكائن بحري آخر.",
+   "bonus": {
+    "question": "تعيش أسماك المهرج بين لوامس قناديل البحر اللاسعة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تعيش أسماك المهرج بين لوامس شقائق النعمان البحرية اللاسعة التي تحميها، وتقيها طبقة مخاطية من اللسع."
+   }
+  }
+ },
+ {
+  "id": "P0000242",
+  "points": 200,
+  "subject": "Fennec fox",
+  "type": "multiple_choice",
+  "question": "Which animal is shown in this photo?",
+  "options": [
+   "Fennec fox",
+   "Red fox",
+   "Arctic fox",
+   "Bat-eared fox"
+  ],
+  "correct_answer": "Fennec fox",
+  "acceptable_answers": [],
+  "explanation": "A small cream-coloured fox with enormous ears and furry pale feet is the fennec of the Sahara.",
+  "hint": "It lives in the sandy deserts of North Africa.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The fennec's huge ears help it shed body heat and hear prey under the sand.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Its unusually large ears dissipate heat and let it listen for prey moving underground.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 794,
+   "author": "Drew Avery",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg",
+   "focus": [
+    0.3,
+    0.38
+   ],
+   "file": "P0000242_38d2f017.jpg"
+  },
+  "source": {
+   "title": "Fennec fox",
+   "url": "https://en.wikipedia.org/wiki/Fennec_fox"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الحيوان الظاهر في هذه الصورة؟",
+   "options": [
+    "ثعلب الفنك",
+    "الثعلب الأحمر",
+    "الثعلب القطبي",
+    "الثعلب ذو أذني الخفاش"
+   ],
+   "correct_answer": "ثعلب الفنك",
+   "acceptable_answers": [
+    "الفنك",
+    "فنك",
+    "فنك الصحراء"
+   ],
+   "explanation": "ثعلب صغير بلون كريمي وأذنين ضخمتين وأقدام فاتحة مكسوة بالفرو هو الفنك ساكن الصحراء الكبرى.",
+   "hint": "يعيش في الصحارى الرملية في شمال أفريقيا.",
+   "bonus": {
+    "question": "تساعد أذنا الفنك الضخمتان على التخلص من حرارة الجسم وسماع الفرائس تحت الرمل.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أذناه الكبيرتان على نحو غير عادي تبددان الحرارة وتمكّنانه من الاستماع إلى الفرائس المتحركة تحت الأرض."
+   }
+  }
+ },
+ {
+  "id": "P0000243",
+  "points": 200,
+  "subject": "Great white shark",
+  "type": "multiple_choice",
+  "question": "Which shark is shown in this photo?",
+  "options": [
+   "Great white shark",
+   "Tiger shark",
+   "Bull shark",
+   "Shortfin mako"
+  ],
+  "correct_answer": "Great white shark",
+  "acceptable_answers": [],
+  "explanation": "A robust body with a grey upper side sharply separated from a white underside, a conical snout and triangular teeth mark the great white shark.",
+  "hint": "It was the villain of the 1975 film 'Jaws'.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The great white shark is the largest fish in the world.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is one of the largest fish, but the whale shark and the basking shark are bigger.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 713,
+   "author": "Pterantula (Terry Goss) at en.wikipedia",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:White_shark.jpg",
+   "focus": [
+    0.33,
+    0.48
+   ],
+   "file": "P0000243_dd6caf2e.jpg"
+  },
+  "source": {
+   "title": "Great white shark",
+   "url": "https://en.wikipedia.org/wiki/Great_white_shark"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما سمك القرش الظاهر في هذه الصورة؟",
+   "options": [
+    "القرش الأبيض الكبير",
+    "قرش النمر",
+    "قرش الثور",
+    "قرش الماكو قصير الزعانف"
+   ],
+   "correct_answer": "القرش الأبيض الكبير",
+   "acceptable_answers": [],
+   "explanation": "الجسم الضخم ذو الظهر الرمادي المنفصل بوضوح عن البطن الأبيض والخطم المخروطي والأسنان المثلثة علامات القرش الأبيض الكبير.",
+   "hint": "كان «الشرير» في فيلم «الفك المفترس» (Jaws) عام 1975.",
+   "bonus": {
+    "question": "القرش الأبيض الكبير أكبر سمكة في العالم.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "هو من أكبر الأسماك، لكن القرش الحوتي والقرش المتشمس أكبر منه."
+   }
+  }
+ },
+ {
+  "id": "P0000244",
+  "points": 200,
+  "subject": "Green sea turtle",
+  "type": "multiple_choice",
+  "question": "Which turtle is shown in this photo?",
+  "options": [
+   "Green sea turtle",
+   "Leatherback sea turtle",
+   "Loggerhead sea turtle",
+   "Alligator snapping turtle"
+  ],
+  "correct_answer": "Green sea turtle",
+  "acceptable_answers": [],
+  "explanation": "The smooth teardrop-shaped olive shell, small rounded head and paddle flippers fit the green sea turtle; the leatherback has no hard shell, the loggerhead has a big head and reddish-brown shell, and the snapping turtle is a freshwater turtle with clawed feet.",
+  "hint": "As an adult it grazes almost only on seagrass and algae.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The green sea turtle is named after the colour of its shell.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Its shell is olive to black; the name refers to the greenish fat under the shell, coloured by its seagrass diet.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "MasterfulNerd",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Green_Sea_Turtle_Swimming_in_the_Gal%C3%A1pagos.jpg",
+   "focus": [
+    0.57,
+    0.45
+   ],
+   "file": "P0000244_986e7ced.jpg"
+  },
+  "source": {
+   "title": "Green sea turtle",
+   "url": "https://en.wikipedia.org/wiki/Green_sea_turtle"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما السلحفاة الظاهرة في هذه الصورة؟",
+   "options": [
+    "السلحفاة الخضراء",
+    "السلحفاة الجلدية الظهر",
+    "السلحفاة ضخمة الرأس",
+    "سلحفاة التمساح النهاشة"
+   ],
+   "correct_answer": "السلحفاة الخضراء",
+   "acceptable_answers": [],
+   "explanation": "الدرقة الملساء الزيتونية على شكل دمعة والرأس الصغير المستدير والزعانف المجدافية تناسب السلحفاة الخضراء، أما الجلدية فلا درقة صلبة لها، وضخمة الرأس رأسها كبير ودرقتها بنية محمرة، والسلحفاة النهاشة سلحفاة مياه عذبة ذات أقدام بمخالب.",
+   "hint": "تتغذى في كبرها على الأعشاب البحرية والطحالب تقريباً دون غيرها.",
+   "bonus": {
+    "question": "سُمّيت السلحفاة الخضراء بهذا الاسم بسبب لون درقتها.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "درقتها زيتونية إلى سوداء، والاسم يعود إلى الدهن المائل إلى الخضرة تحت الدرقة بسبب غذائها من الأعشاب البحرية."
+   }
+  }
+ },
+ {
+  "id": "P0000245",
+  "points": 200,
+  "subject": "Humpback whale",
+  "type": "true_false",
+  "question": "The whale leaping out of the water in this photo is a blue whale.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "It is a humpback whale: its very long white flippers and its habit of breaching are typical of the humpback, not the blue whale.",
+  "hint": "Look at how long the white flipper is.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Male humpback whales are famous for producing what?",
+   "options": [
+    "Long, complex songs",
+    "Clouds of ink",
+    "Flashes of light",
+    "Electric pulses"
+   ],
+   "correct_answer": "Long, complex songs",
+   "acceptable_answers": [],
+   "explanation": "Male humpbacks sing complex songs that typically last from 4 to 33 minutes.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:001_Humpback_whale_breaching_in_Ballena_Marine_National_Park_Photo_by_Giles_Laurent.jpg",
+   "focus": [
+    0.42,
+    0.45
+   ],
+   "file": "P0000245_a8572d9c.jpg"
+  },
+  "source": {
+   "title": "Humpback whale",
+   "url": "https://en.wikipedia.org/wiki/Humpback_whale"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "الحوت القافز من الماء في هذه الصورة هو الحوت الأزرق.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "إنه الحوت الأحدب: زعانفه الصدرية البيضاء الطويلة جداً وعادته في القفز من الماء من صفات الحوت الأحدب لا الحوت الأزرق.",
+   "hint": "انظر إلى طول الزعنفة البيضاء.",
+   "bonus": {
+    "question": "بماذا تشتهر ذكور الحوت الأحدب؟",
+    "options": [
+     "أغانٍ طويلة ومعقدة",
+     "سحب من الحبر",
+     "ومضات من الضوء",
+     "نبضات كهربائية"
+    ],
+    "correct_answer": "أغانٍ طويلة ومعقدة",
+    "acceptable_answers": [],
+    "explanation": "تغني ذكور الحوت الأحدب أغاني معقدة تدوم عادة من 4 إلى 33 دقيقة."
+   }
+  }
+ },
+ {
+  "id": "P0000246",
+  "points": 200,
+  "subject": "Komodo dragon",
+  "type": "multiple_choice",
+  "question": "Which reptile is shown in this photo?",
+  "options": [
+   "Komodo dragon",
+   "Nile monitor",
+   "Green iguana",
+   "Saltwater crocodile"
+  ],
+  "correct_answer": "Komodo dragon",
+  "acceptable_answers": [],
+  "explanation": "The huge, heavy body covered in small bead-like scales, the forked yellow tongue and the strong curved claws belong to the Komodo dragon, the largest living lizard.",
+  "hint": "It lives only on a few islands of Indonesia.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the Komodo dragon's record?",
+   "options": [
+    "Largest living lizard",
+    "Fastest reptile on land",
+    "Longest-living reptile",
+    "Loudest living reptile"
+   ],
+   "correct_answer": "Largest living lizard",
+   "acceptable_answers": [],
+   "explanation": "The Komodo dragon is the largest living lizard: males reach about 3 m in length and up to 150 kg.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 808,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_(Varanus_komodoensis).jpg",
+   "focus": [
+    0.55,
+    0.42
+   ],
+   "file": "P0000246_4f778979.jpg"
+  },
+  "source": {
+   "title": "Komodo dragon",
+   "url": "https://en.wikipedia.org/wiki/Komodo_dragon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الزاحف الظاهر في هذه الصورة؟",
+   "options": [
+    "تنين كومودو",
+    "ورل النيل",
+    "الإغوانا الخضراء",
+    "تمساح المياه المالحة"
+   ],
+   "correct_answer": "تنين كومودو",
+   "acceptable_answers": [],
+   "explanation": "الجسم الضخم الثقيل المغطى بحراشف صغيرة كالخرز واللسان الأصفر المشقوق والمخالب القوية المعقوفة صفات تنين كومودو، أكبر السحالي الحية.",
+   "hint": "يعيش في عدد قليل من جزر إندونيسيا فقط.",
+   "bonus": {
+    "question": "ما الرقم القياسي الذي يحمله تنين كومودو؟",
+    "options": [
+     "أكبر سحلية حية",
+     "أسرع زاحف على اليابسة",
+     "أطول الزواحف عمراً",
+     "أعلى الزواحف صوتاً"
+    ],
+    "correct_answer": "أكبر سحلية حية",
+    "acceptable_answers": [],
+    "explanation": "تنين كومودو أكبر السحالي الحية، إذ يبلغ طول الذكر نحو 3 أمتار ووزنه حتى 150 كغ."
+   }
+  }
+ },
+ {
+  "id": "P0000247",
+  "points": 200,
+  "subject": "Monarch butterfly",
+  "type": "text",
+  "question": "Which butterfly is shown in this photo?",
+  "options": [],
+  "correct_answer": "Monarch",
+  "acceptable_answers": [
+   "Monarch butterfly"
+  ],
+  "explanation": "Orange wings with thick black veins and a black border dotted with white spots are the well-known pattern of the monarch butterfly.",
+  "hint": "Its caterpillars feed on milkweed plants.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Monarchs from eastern North America migrate south every autumn. In which country do most of them spend the winter?",
+   "options": [
+    "Mexico",
+    "Brazil",
+    "Peru",
+    "Argentina"
+   ],
+   "correct_answer": "Mexico",
+   "acceptable_answers": [],
+   "explanation": "Eastern monarchs fly thousands of miles from the US and Canada to spend the winter in Mexico (and some in Florida).",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 605,
+   "author": "Thomas Bresson",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Danaus_plexippus_(7).jpg",
+   "focus": [
+    0.74,
+    0.35
+   ],
+   "file": "P0000247_ed31f028.jpg"
+  },
+  "source": {
+   "title": "Monarch butterfly",
+   "url": "https://en.wikipedia.org/wiki/Monarch_butterfly"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الفراشة الظاهرة في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "الفراشة الملكية",
+   "acceptable_answers": [
+    "الملكة",
+    "فراشة الملك",
+    "المونارك",
+    "الملكية"
+   ],
+   "explanation": "الأجنحة البرتقالية ذات العروق السوداء السميكة والحافة السوداء المنقطة بالأبيض هي النمط المعروف للفراشة الملكية.",
+   "hint": "تتغذى يرقاتها على نبات الصقلاب (عشبة اللبن).",
+   "bonus": {
+    "question": "تهاجر الفراشات الملكية من شرق أمريكا الشمالية جنوباً كل خريف. في أي بلد يقضي معظمها الشتاء؟",
+    "options": [
+     "المكسيك",
+     "البرازيل",
+     "بيرو",
+     "الأرجنتين"
+    ],
+    "correct_answer": "المكسيك",
+    "acceptable_answers": [],
+    "explanation": "تطير الفراشات الملكية الشرقية آلاف الأميال من الولايات المتحدة وكندا لتقضي الشتاء في المكسيك (وبعضها في فلوريدا)."
+   }
+  }
+ },
+ {
+  "id": "P0000248",
+  "points": 200,
+  "subject": "Bornean orangutan",
+  "type": "text",
+  "question": "Which great ape is shown in this photo?",
+  "options": [],
+  "correct_answer": "Orangutan",
+  "acceptable_answers": [
+   "Bornean orangutan",
+   "Orang-utan",
+   "Orangutang"
+  ],
+  "explanation": "Coarse reddish hair, very long arms and life in the treetops mark the orangutan, here a Bornean mother and her young.",
+  "hint": "It is the only great ape native to Asia.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The Bornean orangutan lives on the island of Borneo. Which island is home to the other orangutan species?",
+   "options": [
+    "Sumatra",
+    "Madagascar",
+    "Sri Lanka",
+    "New Guinea"
+   ],
+   "correct_answer": "Sumatra",
+   "acceptable_answers": [],
+   "explanation": "Orangutans live only on Borneo and Sumatra; Sumatra has both the Sumatran and the Tapanuli orangutan.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Thomas Fuhrmann",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bornean_orangutan_(Pongo_pygmaeus),_Tanjung_Putting_National_Park_02.jpg",
+   "focus": [
+    0.42,
+    0.4
+   ],
+   "file": "P0000248_1e6bed7c.jpg"
+  },
+  "source": {
+   "title": "Bornean orangutan",
+   "url": "https://en.wikipedia.org/wiki/Bornean_orangutan"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "أي القردة العليا يظهر في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "إنسان الغاب",
+   "acceptable_answers": [
+    "أورانغوتان",
+    "الأورانجوتان",
+    "اورانغوتان",
+    "إنسان الغابة"
+   ],
+   "explanation": "الشعر الخشن المحمر والذراعان الطويلتان جداً والعيش في أعالي الأشجار علامات إنسان الغاب، وهنا أم من بورنيو مع صغيرها.",
+   "hint": "هو الجنس الوحيد من القردة العليا الذي موطنه آسيا.",
+   "bonus": {
+    "question": "يعيش إنسان الغاب البورنيّ في جزيرة بورنيو. أي جزيرة هي موطن أنواع إنسان الغاب الأخرى؟",
+    "options": [
+     "سومطرة",
+     "مدغشقر",
+     "سريلانكا",
+     "غينيا الجديدة"
+    ],
+    "correct_answer": "سومطرة",
+    "acceptable_answers": [],
+    "explanation": "يعيش إنسان الغاب في بورنيو وسومطرة فقط، وفي سومطرة يعيش إنسان الغاب السومطري وإنسان غاب تابانولي."
+   }
+  }
+ },
+ {
+  "id": "P0000249",
+  "points": 200,
+  "subject": "Peregrine falcon",
+  "type": "multiple_choice",
+  "question": "Which bird of prey is shown in this photo?",
+  "options": [
+   "Peregrine falcon",
+   "Saker falcon",
+   "Common kestrel",
+   "Eurasian sparrowhawk"
+  ],
+  "correct_answer": "Peregrine falcon",
+  "acceptable_answers": [],
+  "explanation": "The black head with a dark 'moustache' on the cheek, blue-grey back and barred white underparts mark the peregrine falcon.",
+  "hint": "In its hunting dive it may be the fastest animal on Earth.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The peregrine falcon is the most widespread bird of prey in the world.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It lives nearly everywhere on Earth except extreme polar regions, very high mountains and most tropical rainforests; of the major ice-free lands only New Zealand has none.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:African_peregrine_falcon_(Falco_peregrinus_minor)_Arusha.jpg",
+   "focus": [
+    0.5,
+    0.38
+   ],
+   "file": "P0000249_03004fb6.jpg"
+  },
+  "source": {
+   "title": "Peregrine falcon",
+   "url": "https://en.wikipedia.org/wiki/Peregrine_falcon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الطائر الجارح الظاهر في هذه الصورة؟",
+   "options": [
+    "الشاهين",
+    "الصقر الحر",
+    "العوسق",
+    "الباشق"
+   ],
+   "correct_answer": "الشاهين",
+   "acceptable_answers": [],
+   "explanation": "الرأس الأسود مع «الشارب» الداكن على الخد والظهر الرمادي المزرق والبطن الأبيض المخطط علامات صقر الشاهين.",
+   "hint": "قد يكون أسرع حيوان على الأرض عندما ينقضّ على فريسته.",
+   "bonus": {
+    "question": "الشاهين أوسع الطيور الجارحة انتشاراً في العالم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يعيش في كل مكان تقريباً على الأرض عدا المناطق القطبية القاسية والجبال العالية جداً ومعظم الغابات الاستوائية المطيرة، ولا تخلو منه من اليابسة الكبرى الخالية من الجليد سوى نيوزيلندا."
+   }
+  }
+ },
+ {
+  "id": "P0000250",
+  "points": 200,
+  "subject": "Red panda",
+  "type": "text",
+  "question": "Which animal is shown in this photo?",
+  "options": [],
+  "correct_answer": "Red panda",
+  "acceptable_answers": [
+   "Lesser panda"
+  ],
+  "explanation": "Dense reddish-brown fur, a black belly and legs, white-lined ears, a white muzzle and a ringed tail are the marks of the red panda.",
+  "hint": "It lives in the forests of the eastern Himalayas and southwestern China.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The red panda is a close relative of the giant panda.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is not closely related to the giant panda, which is a bear; genetics place it nearer to raccoons, weasels and skunks, though both pandas eat bamboo with a 'false thumb'.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 678,
+   "author": "Mathias Appel",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg",
+   "focus": [
+    0.62,
+    0.35
+   ],
+   "file": "P0000250_d9ec7a96.jpg"
+  },
+  "source": {
+   "title": "Red panda",
+   "url": "https://en.wikipedia.org/wiki/Red_panda"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الحيوان الظاهر في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "الباندا الحمراء",
+   "acceptable_answers": [
+    "باندا حمراء",
+    "الباندا الصغرى",
+    "الباندا الأحمر"
+   ],
+   "explanation": "الفراء الكثيف البني المحمر والبطن والأرجل السوداء والأذنان المحددتان بالأبيض والخطم الأبيض والذيل المحلّق علامات الباندا الحمراء.",
+   "hint": "تعيش في غابات شرق الهيمالايا وجنوب غرب الصين.",
+   "bonus": {
+    "question": "الباندا الحمراء قريبة وثيقة للباندا العملاقة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لا تمت بصلة قريبة إلى الباندا العملاقة التي هي دب، فالدراسات الجينية تقربها من الراكون وابن عرس والظربان، وإن كانت كلتاهما تأكل الخيزران بـ«إبهام زائف»."
+   }
+  }
+ },
+ {
+  "id": "P0000251",
+  "points": 200,
+  "subject": "Sea otter",
+  "type": "multiple_choice",
+  "question": "Which animal is shown floating on its back in this photo?",
+  "options": [
+   "Sea otter",
+   "Harbour seal",
+   "Beaver",
+   "Sea lion"
+  ],
+  "correct_answer": "Sea otter",
+  "acceptable_answers": [],
+  "explanation": "Floating on its back with a pale whiskered face and broad webbed hind feet in the air is typical of the sea otter of the North Pacific.",
+  "hint": "It is the heaviest member of the weasel family.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The sea otter uses rocks as tools to open shellfish.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It uses rocks to knock prey loose and crack open shells, making it one of the few tool-using mammals.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Northern_sea_otters_(Enhydra_lutris_kenyoni)_Tofino_2.jpg",
+   "focus": [
+    0.6,
+    0.47
+   ],
+   "file": "P0000251_ef659310.jpg"
+  },
+  "source": {
+   "title": "Sea otter",
+   "url": "https://en.wikipedia.org/wiki/Sea_otter"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الحيوان الظاهر طافياً على ظهره في هذه الصورة؟",
+   "options": [
+    "قضاعة البحر",
+    "الفقمة المرقطة",
+    "القندس",
+    "أسد البحر"
+   ],
+   "correct_answer": "قضاعة البحر",
+   "acceptable_answers": [
+    "القضاعة البحرية",
+    "قضاعة بحرية",
+    "ثعلب الماء البحري"
+   ],
+   "explanation": "الطفو على الظهر مع وجه فاتح ذي شوارب وقدمين خلفيتين عريضتين مكففتين مرفوعتين صفة قضاعة البحر في شمال المحيط الهادئ.",
+   "hint": "هو أثقل أفراد فصيلة العرسيات.",
+   "bonus": {
+    "question": "يستخدم قضاعة البحر الحجارة أدوات لفتح المحار.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يستخدم الحجارة لاقتلاع فرائسه وكسر أصدافها، فهو من الثدييات القليلة التي تستخدم الأدوات."
+   }
+  }
+ },
+ {
+  "id": "P0000252",
+  "points": 200,
+  "subject": "Snow leopard",
+  "type": "multiple_choice",
+  "question": "Which big cat is shown in this photo?",
+  "options": [
+   "Snow leopard",
+   "Leopard",
+   "Clouded leopard",
+   "Jaguar"
+  ],
+  "correct_answer": "Snow leopard",
+  "acceptable_answers": [],
+  "explanation": "Thick whitish-grey fur with large dark rosettes and a long bushy tail are adaptations of the snow leopard to cold mountains.",
+  "hint": "It lives high in the mountains of Central Asia, such as the Himalayas.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "According to genetic studies, which big cat is the snow leopard's closest relative?",
+   "options": [
+    "Tiger",
+    "Leopard",
+    "Lion",
+    "Cheetah"
+   ],
+   "correct_answer": "Tiger",
+   "acceptable_answers": [],
+   "explanation": "Despite its name, the snow leopard forms a sister group with the tiger, not the leopard.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "kallerna",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Uncia_uncia_%C3%84ht%C3%A4ri.jpg",
+   "focus": [
+    0.6,
+    0.38
+   ],
+   "file": "P0000252_b0a83ad1.jpg"
+  },
+  "source": {
+   "title": "Snow leopard",
+   "url": "https://en.wikipedia.org/wiki/Snow_leopard"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما القط الكبير الظاهر في هذه الصورة؟",
+   "options": [
+    "نمر الثلوج",
+    "النمر المرقط",
+    "النمر الملطخ",
+    "اليغور"
+   ],
+   "correct_answer": "نمر الثلوج",
+   "acceptable_answers": [],
+   "explanation": "الفراء الكثيف الأبيض الرمادي ذو الوريدات الداكنة الكبيرة والذيل الطويل الكثيف تكيّفات نمر الثلوج مع الجبال الباردة.",
+   "hint": "يعيش في أعالي جبال آسيا الوسطى مثل الهيمالايا.",
+   "bonus": {
+    "question": "وفق الدراسات الجينية، أي القطط الكبيرة هو أقرب أقارب نمر الثلوج؟",
+    "options": [
+     "النمر (الببر)",
+     "النمر المرقط",
+     "الأسد",
+     "الفهد الصياد"
+    ],
+    "correct_answer": "النمر (الببر)",
+    "acceptable_answers": [],
+    "explanation": "رغم اسمه، يشكل نمر الثلوج مجموعة شقيقة مع النمر (الببر) وليس مع النمر المرقط."
+   }
+  }
+ },
+ {
+  "id": "P0000253",
+  "points": 200,
+  "subject": "Veiled chameleon",
+  "type": "text",
+  "question": "What kind of reptile is shown in this photo?",
+  "options": [],
+  "correct_answer": "Chameleon",
+  "acceptable_answers": [
+   "Veiled chameleon",
+   "Yemen chameleon",
+   "Cone-head chameleon"
+  ],
+  "explanation": "The tall helmet-like casque on the head, turret eyes, grasping feet and curled tail mark a chameleon, here a veiled chameleon.",
+  "hint": "It is famous for changing colour.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Where is the veiled chameleon native?",
+   "options": [
+    "Yemen and Saudi Arabia",
+    "Madagascar",
+    "The Amazon",
+    "Australia"
+   ],
+   "correct_answer": "Yemen and Saudi Arabia",
+   "acceptable_answers": [],
+   "explanation": "The veiled chameleon, also called the Yemen chameleon, is native to the Arabian Peninsula in Yemen and Saudi Arabia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "H. Zell",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chamaeleo_calyptratus_01.jpg",
+   "focus": [
+    0.62,
+    0.42
+   ],
+   "file": "P0000253_b28546d9.jpg"
+  },
+  "source": {
+   "title": "Veiled chameleon",
+   "url": "https://en.wikipedia.org/wiki/Veiled_chameleon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما نوع الزاحف الظاهر في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "الحرباء",
+   "acceptable_answers": [
+    "حرباء",
+    "الحرباء اليمنية",
+    "حرباء اليمن"
+   ],
+   "explanation": "الخوذة العالية على الرأس والعينان البارزتان والأقدام القابضة والذيل الملتف علامات الحرباء، وهي هنا الحرباء اليمنية (المحجبة).",
+   "hint": "تشتهر بتغيير لونها.",
+   "bonus": {
+    "question": "أين الموطن الأصلي للحرباء المحجبة؟",
+    "options": [
+     "اليمن والسعودية",
+     "مدغشقر",
+     "الأمازون",
+     "أستراليا"
+    ],
+    "correct_answer": "اليمن والسعودية",
+    "acceptable_answers": [],
+    "explanation": "الحرباء المحجبة، وتسمى أيضاً الحرباء اليمنية، موطنها الأصلي شبه الجزيرة العربية في اليمن والسعودية."
+   }
+  }
+ },
+ {
+  "id": "P0000254",
+  "points": 300,
+  "subject": "Arabian leopard",
+  "type": "true_false",
+  "question": "The big cat in this photo is native to the mountains of the Arabian Peninsula.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This is an Arabian leopard, the smallest leopard subspecies, native to the rugged mountains of the Arabian Peninsula; in 2008 the last wild ones were known from western Saudi Arabia, Oman and Yemen.",
+  "hint": "Its scientific name is Panthera pardus nimr.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What makes the Arabian leopard stand out among leopard subspecies?",
+   "options": [
+    "It is the smallest",
+    "It is the largest",
+    "It has no spots",
+    "It lives in snow"
+   ],
+   "correct_answer": "It is the smallest",
+   "acceptable_answers": [],
+   "explanation": "The Arabian leopard is the smallest leopard subspecies.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 703,
+   "author": "JaffaFalcon",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arabian_Leopard_Panthera_pardus_nimr_in_Sharjah_Photo_Prof_Dr_Norman_Ali_Khalaf_2022.jpg",
+   "focus": [
+    0.42,
+    0.38
+   ],
+   "file": "P0000254_cae16f8d.jpg"
+  },
+  "source": {
+   "title": "Arabian leopard",
+   "url": "https://en.wikipedia.org/wiki/Arabian_leopard"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "القط الكبير الظاهر في هذه الصورة موطنه الأصلي جبال شبه الجزيرة العربية.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذا نمر عربي، أصغر سلالات النمر المرقط، وموطنه جبال الجزيرة العربية الوعرة، وفي عام 2008 كانت آخر أفراده البرية معروفة في غرب السعودية وعُمان واليمن.",
+   "hint": "اسمه العلمي Panthera pardus nimr.",
+   "bonus": {
+    "question": "بماذا يتميز النمر العربي بين سلالات النمر المرقط؟",
+    "options": [
+     "هو الأصغر حجماً",
+     "هو الأكبر حجماً",
+     "ليس فيه بقع",
+     "يعيش في الثلوج"
+    ],
+    "correct_answer": "هو الأصغر حجماً",
+    "acceptable_answers": [],
+    "explanation": "النمر العربي أصغر سلالات النمر المرقط حجماً."
+   }
+  }
+ },
+ {
+  "id": "P0000255",
+  "points": 300,
+  "subject": "Dugong",
+  "type": "multiple_choice",
+  "question": "Which marine mammal is shown grazing on the sea floor in this photo?",
+  "options": [
+   "Dugong",
+   "Manatee",
+   "Walrus",
+   "Monk seal"
+  ],
+  "correct_answer": "Dugong",
+  "acceptable_answers": [],
+  "explanation": "The broad, sharply downturned snout pressed into the seagrass and the paddle flippers mark the dugong, a grazer of seagrass meadows; manatees have a rounded paddle tail instead of the dugong's dolphin-like fluke.",
+  "hint": "It is often called the 'sea cow' and lives in warm coastal waters including the Red Sea and the Gulf.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the dugong mainly eat?",
+   "options": [
+    "Seagrass",
+    "Jellyfish",
+    "Small fish",
+    "Krill"
+   ],
+   "correct_answer": "Seagrass",
+   "acceptable_answers": [],
+   "explanation": "The dugong depends on seagrass meadows for food, so it lives only in coastal waters where seagrass grows.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Julien Willem",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dugong_Marsa_Alam.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0000255_b76d55fa.jpg"
+  },
+  "source": {
+   "title": "Dugong",
+   "url": "https://en.wikipedia.org/wiki/Dugong"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الثديي البحري الظاهر يرعى في قاع البحر في هذه الصورة؟",
+   "options": [
+    "الأطوم",
+    "خروف البحر (المناتي)",
+    "الفظ",
+    "فقمة الراهب"
+   ],
+   "correct_answer": "الأطوم",
+   "acceptable_answers": [],
+   "explanation": "الخطم العريض المنحني بشدة إلى الأسفل والملتصق بالأعشاب البحرية والزعانف المجدافية علامات الأطوم الذي يرعى مروج الأعشاب البحرية، أما المناتي فذيله مستدير كالمجداف بدلاً من ذيل الأطوم الشبيه بذيل الدلفين.",
+   "hint": "يسمى غالباً «بقرة البحر» ويعيش في المياه الساحلية الدافئة ومنها البحر الأحمر والخليج.",
+   "bonus": {
+    "question": "ما الغذاء الرئيسي للأطوم؟",
+    "options": [
+     "الأعشاب البحرية",
+     "قناديل البحر",
+     "الأسماك الصغيرة",
+     "الكريل"
+    ],
+    "correct_answer": "الأعشاب البحرية",
+    "acceptable_answers": [],
+    "explanation": "يعتمد الأطوم على مروج الأعشاب البحرية في غذائه، لذلك لا يعيش إلا في المياه الساحلية التي تنمو فيها."
+   }
+  }
+ },
+ {
+  "id": "P0000256",
+  "points": 300,
+  "subject": "Asian houbara bustard",
+  "type": "multiple_choice",
+  "question": "Which desert bird is shown in this photo?",
+  "options": [
+   "Houbara bustard",
+   "Sandgrouse",
+   "Stone-curlew",
+   "Chukar partridge"
+  ],
+  "correct_answer": "Houbara bustard",
+  "acceptable_answers": [],
+  "explanation": "A large, long-necked ground bird, sandy brown above and white below with black stripes down the sides of the neck, is the houbara bustard.",
+  "hint": "It is a famous quarry of Arab falconers.",
+  "bonus": {
+   "type": "true_false",
+   "question": "There are two species of houbara: the Asian houbara and the African houbara.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The genus Chlamydotis has just two species: the Asian houbara (MacQueen's bustard) and the African houbara.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "shankar s. from Dubai, united arab emirates",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Houbara_Bustard_(8454291537).jpg",
+   "focus": [
+    0.66,
+    0.3
+   ],
+   "file": "P0000256_117aa61c.jpg"
+  },
+  "source": {
+   "title": "Asian houbara",
+   "url": "https://en.wikipedia.org/wiki/Asian_houbara"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الطائر الصحراوي الظاهر في هذه الصورة؟",
+   "options": [
+    "الحبارى",
+    "القطا",
+    "الكروان",
+    "الحجل"
+   ],
+   "correct_answer": "الحبارى",
+   "acceptable_answers": [],
+   "explanation": "طائر أرضي كبير طويل العنق، بني رملي من أعلى وأبيض من أسفل، مع خطوط سوداء على جانبي العنق، هو طائر الحبارى.",
+   "hint": "هو طريدة مشهورة لدى الصقارين العرب.",
+   "bonus": {
+    "question": "للحبارى نوعان: الحبارى الآسيوية والحبارى الأفريقية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يضم جنس الحبارى نوعين فقط: الحبارى الآسيوية (حبارى ماكوين) والحبارى الأفريقية."
+   }
+  }
+ },
+ {
+  "id": "P0000257",
+  "points": 300,
+  "subject": "Mandrill",
+  "type": "multiple_choice",
+  "question": "Which monkey is shown in this photo?",
+  "options": [
+   "Mandrill",
+   "Drill",
+   "Gelada",
+   "Olive baboon"
+  ],
+  "correct_answer": "Mandrill",
+  "acceptable_answers": [],
+  "explanation": "The bright red nose with ridged blue-grey cheeks and a yellowish beard mark an adult male mandrill; its close relative the drill has an all-black face.",
+  "hint": "It is often called one of the most colourful mammals in the world.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Genetic evidence shows that the mandrill is a true baboon.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Mandrills and drills were long thought to be baboons, but they are more closely related to white-eyelid mangabeys.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Hans Hillewaert",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mandrillus_sphinx_(alpha_male).jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "file": "P0000257_6fd0e7d1.jpg"
+  },
+  "source": {
+   "title": "Mandrill",
+   "url": "https://en.wikipedia.org/wiki/Mandrill"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما القرد الظاهر في هذه الصورة؟",
+   "options": [
+    "الماندريل",
+    "الدريل",
+    "الجيلادا",
+    "قرد البابون الزيتوني"
+   ],
+   "correct_answer": "الماندريل",
+   "acceptable_answers": [],
+   "explanation": "الأنف الأحمر الزاهي مع الخدين المضلّعين بلون أزرق رمادي واللحية المائلة إلى الصفرة علامات ذكر الماندريل البالغ، أما قريبه الدريل فوجهه أسود بالكامل.",
+   "hint": "يوصف كثيراً بأنه من أكثر الثدييات ألواناً في العالم.",
+   "bonus": {
+    "question": "أثبتت الأدلة الجينية أن الماندريل من قرود البابون الحقيقية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "ظُن طويلاً أن الماندريل والدريل من البابون، لكنهما أقرب إلى قرود المانغابي ذات الجفون البيضاء."
+   }
+  }
+ },
+ {
+  "id": "P0000258",
+  "points": 300,
+  "subject": "Pangolin",
+  "type": "text",
+  "question": "Which scaly mammal is shown in this photo?",
+  "options": [],
+  "correct_answer": "Pangolin",
+  "acceptable_answers": [
+   "Sunda pangolin",
+   "Scaly anteater"
+  ],
+  "explanation": "A mammal covered in overlapping brown scales with a small pointed head and long tail is a pangolin, here a Sunda pangolin.",
+  "hint": "It eats mainly ants and termites, caught with a long tongue.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A pangolin's scales are made of bone.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Pangolin scales are made of keratin, the same protein as hair and fingernails.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "John Baur",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Manis_javanica_14708922.jpg",
+   "focus": [
+    0.52,
+    0.42
+   ],
+   "file": "P0000258_112e8c3e.jpg"
+  },
+  "source": {
+   "title": "Pangolin",
+   "url": "https://en.wikipedia.org/wiki/Pangolin"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الثديي الحرشفي الظاهر في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "آكل النمل الحرشفي",
+   "acceptable_answers": [
+    "البنغول",
+    "بنغولين",
+    "الحرشفي",
+    "أم قرفة"
+   ],
+   "explanation": "ثديي مغطى بحراشف بنية متراكبة ذو رأس صغير مدبب وذيل طويل هو آكل النمل الحرشفي (البنغول)، وهنا البنغول السوندي.",
+   "hint": "يأكل النمل والنمل الأبيض أساساً ويلتقطها بلسانه الطويل.",
+   "bonus": {
+    "question": "حراشف آكل النمل الحرشفي مصنوعة من العظم.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "حراشفه مصنوعة من الكيراتين، وهو البروتين نفسه الذي يكوّن الشعر والأظافر."
+   }
+  }
+ },
+ {
+  "id": "P0000259",
+  "points": 300,
+  "subject": "Platypus",
+  "type": "text",
+  "question": "Which animal is shown swimming in this photo?",
+  "options": [],
+  "correct_answer": "Platypus",
+  "acceptable_answers": [
+   "Duck-billed platypus"
+  ],
+  "explanation": "A furry body with a flat, duck-like bill, webbed feet and a beaver-like tail belongs to the platypus of eastern Australia.",
+  "hint": "Its bill looks like a duck's.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Like most mammals, the platypus gives birth to live young.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The platypus is a monotreme, one of the few mammals that lay eggs instead of giving birth to live young.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "file": "P0000259_bec9af16.jpg"
+  },
+  "source": {
+   "title": "Platypus",
+   "url": "https://en.wikipedia.org/wiki/Platypus"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الحيوان الظاهر يسبح في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "خلد الماء",
+   "acceptable_answers": [
+    "منقار البط",
+    "البلاتيبوس",
+    "بلاتيبوس",
+    "خلد الماء منقار البط"
+   ],
+   "explanation": "جسم مكسو بالفرو مع منقار مسطح يشبه منقار البطة وأقدام مكففة وذيل يشبه ذيل القندس صفات خلد الماء (منقار البط) في شرق أستراليا.",
+   "hint": "منقاره يشبه منقار البطة.",
+   "bonus": {
+    "question": "يلد خلد الماء صغاره أحياء مثل معظم الثدييات.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خلد الماء من الثدييات وحيدة المسلك، وهي من الثدييات القليلة التي تبيض بدلاً من أن تلد."
+   }
+  }
+ },
+ {
+  "id": "P0000260",
+  "points": 300,
+  "subject": "Sand cat",
+  "type": "multiple_choice",
+  "question": "Which wild cat is shown in this photo?",
+  "options": [
+   "Sand cat",
+   "Caracal",
+   "African wildcat",
+   "Pallas's cat"
+  ],
+  "correct_answer": "Sand cat",
+  "acceptable_answers": [],
+  "explanation": "A small, broad-headed cat with sandy fur, faint dark bars on the legs and short ears set low on the sides of the head is the sand cat of the desert.",
+  "hint": "It lives in sandy deserts, including Arabia's Rub' al Khali; this one was photographed in Kuwait.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The sand cat is known to kill and eat venomous snakes.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Besides rodents and birds, the sand cat also kills and eats venomous snakes.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Alahamali70",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sand_cat_(Kuwait).jpg",
+   "focus": [
+    0.33,
+    0.33
+   ],
+   "file": "P0000260_266a4e7e.jpg"
+  },
+  "source": {
+   "title": "Sand cat",
+   "url": "https://en.wikipedia.org/wiki/Sand_cat"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما القط البري الظاهر في هذه الصورة؟",
+   "options": [
+    "قط الرمال",
+    "الوشق الصحراوي (الكركال)",
+    "القط البري الأفريقي",
+    "قط بالاس"
+   ],
+   "correct_answer": "قط الرمال",
+   "acceptable_answers": [],
+   "explanation": "قط صغير عريض الرأس بفراء رملي وخطوط داكنة باهتة على الأرجل وأذنين قصيرتين منخفضتين على جانبي الرأس هو قط الرمال ساكن الصحراء.",
+   "hint": "يعيش في الصحارى الرملية ومنها الربع الخالي، وقد التُقطت هذه الصورة في الكويت.",
+   "bonus": {
+    "question": "يُعرف قط الرمال بأنه يقتل الأفاعي السامة ويأكلها.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "إلى جانب القوارض والطيور، يقتل قط الرمال الأفاعي السامة ويأكلها أيضاً."
+   }
+  }
+ },
+ {
+  "id": "P0000261",
+  "points": 300,
+  "subject": "Secretarybird",
+  "type": "multiple_choice",
+  "question": "Which bird is shown in this photo?",
+  "options": [
+   "Secretarybird",
+   "Grey crowned crane",
+   "Kori bustard",
+   "Marabou stork"
+  ],
+  "correct_answer": "Secretarybird",
+  "acceptable_answers": [],
+  "explanation": "An eagle-like body on very long crane-like legs, a bare orange-red face and a crest of long black quills mark the secretarybird of the African savanna.",
+  "hint": "It is a bird of prey that hunts on foot, stamping on its victims.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The secretarybird appears on the coat of arms of South Africa and of which Arab country?",
+   "options": [
+    "Sudan",
+    "Egypt",
+    "Libya",
+    "Somalia"
+   ],
+   "correct_answer": "Sudan",
+   "acceptable_answers": [],
+   "explanation": "The secretarybird is on the coats of arms of both South Africa and Sudan.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Secretario_(Sagittarius_serpentarius),_parque_nacional_de_Amboseli,_Kenia,_2024-05-23,_DD_13.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "file": "P0000261_e5d48dac.jpg"
+  },
+  "source": {
+   "title": "Secretarybird",
+   "url": "https://en.wikipedia.org/wiki/Secretarybird"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما الطائر الظاهر في هذه الصورة؟",
+   "options": [
+    "طائر الكاتب",
+    "الكركي المتوج الرمادي",
+    "الحبارى الكوري",
+    "اللقلق المرابو"
+   ],
+   "correct_answer": "طائر الكاتب",
+   "acceptable_answers": [
+    "الطائر الكاتب",
+    "طائر السكرتير",
+    "السكرتير"
+   ],
+   "explanation": "جسم يشبه جسم النسر على أرجل طويلة جداً كأرجل الكركي ووجه أحمر برتقالي عارٍ وعرف من ريش أسود طويل علامات طائر الكاتب في السافانا الأفريقية.",
+   "hint": "طائر جارح يصطاد ماشياً على الأرض ويدوس فرائسه.",
+   "bonus": {
+    "question": "يظهر طائر الكاتب على شعار جنوب أفريقيا وشعار أي دولة عربية؟",
+    "options": [
+     "السودان",
+     "مصر",
+     "ليبيا",
+     "الصومال"
+    ],
+    "correct_answer": "السودان",
+    "acceptable_answers": [],
+    "explanation": "يظهر طائر الكاتب على شعاري جنوب أفريقيا والسودان."
+   }
+  }
+ },
+ {
+  "id": "P0000262",
+  "points": 400,
+  "subject": "Leafy seadragon",
+  "type": "text",
+  "question": "What is this sea creature called?",
+  "options": [],
+  "correct_answer": "Leafy seadragon",
+  "acceptable_answers": [
+   "Seadragon",
+   "Sea dragon",
+   "Leafy sea dragon",
+   "Glauert's seadragon"
+  ],
+  "explanation": "A seahorse-like fish covered in leaf-shaped flaps that make it look like floating seaweed is the leafy seadragon of southern Australia.",
+  "hint": "It is a relative of the seahorse.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The leafy seadragon swims by paddling with its leaf-like flaps.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The leafy flaps are only camouflage; it moves with small, almost transparent fins on its neck and back.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "James Rosindell",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leafy_Seadragon_on_Kangaroo_Island.jpg",
+   "focus": [
+    0.45,
+    0.42
+   ],
+   "file": "P0000262_34a4aab9.jpg"
+  },
+  "source": {
+   "title": "Leafy seadragon",
+   "url": "https://en.wikipedia.org/wiki/Leafy_seadragon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما اسم هذا الكائن البحري؟",
+   "options": [],
+   "correct_answer": "تنين البحر الورقي",
+   "acceptable_answers": [
+    "تنين البحر",
+    "التنين البحري",
+    "التنين البحري الورقي",
+    "تنين البحر المورق"
+   ],
+   "explanation": "سمكة تشبه فرس البحر ومغطاة بزوائد على شكل أوراق تجعلها تبدو كأعشاب بحرية طافية هي تنين البحر الورقي في جنوب أستراليا.",
+   "hint": "هو قريب لفرس البحر.",
+   "bonus": {
+    "question": "يسبح تنين البحر الورقي بالتجديف بزوائده الشبيهة بالأوراق.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "الزوائد الورقية للتمويه فقط، أما الحركة فتكون بزعانف صغيرة شبه شفافة على العنق والظهر."
+   }
+  }
+ },
+ {
+  "id": "P0000263",
+  "points": 400,
+  "subject": "Proboscis monkey",
+  "type": "multiple_choice",
+  "question": "Which monkey is shown in this photo?",
+  "options": [
+   "Proboscis monkey",
+   "Golden snub-nosed monkey",
+   "Japanese macaque",
+   "Red-shanked douc"
+  ],
+  "correct_answer": "Proboscis monkey",
+  "acceptable_answers": [],
+  "explanation": "The huge, drooping nose on a reddish-brown face with a pale ruff marks an adult male proboscis monkey, an Old World monkey named for that nose.",
+  "hint": "It lives in the mangrove forests of one large Southeast Asian island.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "On which island does the proboscis monkey live?",
+   "options": [
+    "Borneo",
+    "Madagascar",
+    "Sri Lanka",
+    "Java"
+   ],
+   "correct_answer": "Borneo",
+   "acceptable_answers": [],
+   "explanation": "The proboscis monkey is found only on Borneo, mostly in mangrove forests and coastal areas, where it shares the forest with the Bornean orangutan.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Proboscis_monkey_(Nasalis_larvatus)_male_head.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "file": "P0000263_fe708ba4.jpg"
+  },
+  "source": {
+   "title": "Proboscis monkey",
+   "url": "https://en.wikipedia.org/wiki/Proboscis_monkey"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:30",
+  "ar": {
+   "question": "ما القرد الظاهر في هذه الصورة؟",
+   "options": [
+    "القرد الأنفي",
+    "القرد الذهبي أفطس الأنف",
+    "المكاك الياباني",
+    "قرد الدوك أحمر الساق"
+   ],
+   "correct_answer": "القرد الأنفي",
+   "acceptable_answers": [
+    "قرد الخرطوم",
+    "أبو خرطوم",
+    "القرد ذو الأنف الطويل"
+   ],
+   "explanation": "الأنف الضخم المتدلي على وجه بني محمر مع طوق فاتح علامة ذكر القرد الأنفي البالغ، وهو من قرود العالم القديم وسمي بسبب أنفه.",
+   "hint": "يعيش في غابات المانغروف في جزيرة كبيرة في جنوب شرق آسيا.",
+   "bonus": {
+    "question": "في أي جزيرة يعيش القرد الأنفي؟",
+    "options": [
+     "بورنيو",
+     "مدغشقر",
+     "سريلانكا",
+     "جاوة"
+    ],
+    "correct_answer": "بورنيو",
+    "acceptable_answers": [],
+    "explanation": "يوجد القرد الأنفي في جزيرة بورنيو فقط، في غابات المانغروف والمناطق الساحلية غالباً، ويشارك الغابة مع إنسان الغاب البورنيّ."
+   }
+  }
+ },
+ {
+  "id": "P0000264",
+  "points": 400,
+  "subject": "Saiga antelope",
+  "type": "multiple_choice",
+  "question": "Which antelope is shown in this photo?",
+  "options": [
+   "Saiga",
+   "Tibetan antelope",
+   "Gerenuk",
+   "Springbok"
+  ],
+  "correct_answer": "Saiga",
+  "acceptable_answers": [],
+  "explanation": "The large, drooping, trunk-like nose and the ridged, amber-coloured horns of the male mark the saiga of the Eurasian steppe.",
+  "hint": "It lives on the steppes of Kazakhstan, Russia and Mongolia.",
+  "bonus": {
+   "type": "true_false",
+   "question": "During the Ice Age, the saiga's range stretched across the 'mammoth steppe' from the British Isles to Beringia.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "In the Pleistocene the saiga ranged across the mammoth steppe from the British Isles to Beringia; today it survives mainly in Kazakhstan, Russia and Mongolia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 868,
+   "author": "Andrey Giljov",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg",
+   "focus": [
+    0.3,
+    0.42
+   ],
+   "file": "P0000264_3690ebf4.jpg"
+  },
+  "source": {
+   "title": "Saiga antelope",
+   "url": "https://en.wikipedia.org/wiki/Saiga_antelope"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:31",
+  "ar": {
+   "question": "ما الظبي الظاهر في هذه الصورة؟",
+   "options": [
+    "السايغا",
+    "الظبي التبتي",
+    "الجيرينوك",
+    "ظبي القفاز (سبرينغبوك)"
+   ],
+   "correct_answer": "السايغا",
+   "acceptable_answers": [
+    "سايغا",
+    "ظبي السايغا",
+    "السايقا"
+   ],
+   "explanation": "الأنف الكبير المتدلي الشبيه بالخرطوم والقرنان المحززان بلون كهرماني عند الذكر علامات ظبي السايغا في سهوب أوراسيا.",
+   "hint": "يعيش في سهوب كازاخستان وروسيا ومنغوليا.",
+   "bonus": {
+    "question": "في العصر الجليدي امتد موطن السايغا عبر «سهوب الماموث» من الجزر البريطانية حتى بيرنجيا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "في العصر البليستوسيني انتشر السايغا عبر سهوب الماموث من الجزر البريطانية حتى بيرنجيا، أما اليوم فيعيش أساساً في كازاخستان وروسيا ومنغوليا."
+   }
+  }
+ },
+ {
+  "id": "P0000265",
+  "points": 400,
+  "subject": "Shoebill",
+  "type": "multiple_choice",
+  "question": "Which bird is staring at the camera in this photo?",
+  "options": [
+   "Shoebill",
+   "Marabou stork",
+   "Great white pelican",
+   "Hamerkop"
+  ],
+  "correct_answer": "Shoebill",
+  "acceptable_answers": [],
+  "explanation": "The enormous, broad, shoe-shaped bill on a grey bird with a small tuft on the head is the shoebill of East African swamps.",
+  "hint": "It is also called the whale-headed stork.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Where does the shoebill live?",
+   "options": [
+    "Large swamps of East Africa",
+    "Deserts of North Africa",
+    "Sea cliffs of Antarctica",
+    "Mountain forests of the Andes"
+   ],
+   "correct_answer": "Large swamps of East Africa",
+   "acceptable_answers": [],
+   "explanation": "The shoebill lives in large swamps of tropical East Africa, from South Sudan down to Zambia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "Olaf Oliviero Riemer",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_(Schuhschnabel_-_Shoebill)_-_Weltvogelpark_Walsrode_2010-10.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000265_77b10930.jpg"
+  },
+  "source": {
+   "title": "Shoebill",
+   "url": "https://en.wikipedia.org/wiki/Shoebill"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:31",
+  "ar": {
+   "question": "ما الطائر الذي يحدّق في الكاميرا في هذه الصورة؟",
+   "options": [
+    "أبو مركوب",
+    "اللقلق المرابو",
+    "البجع الأبيض الكبير",
+    "الهامركوب (أبو مطرقة)"
+   ],
+   "correct_answer": "أبو مركوب",
+   "acceptable_answers": [],
+   "explanation": "المنقار الضخم العريض الشبيه بالحذاء على طائر رمادي ذي خصلة صغيرة على رأسه هو أبو مركوب ساكن مستنقعات شرق أفريقيا.",
+   "hint": "يسمى أيضاً اللقلق ذا رأس الحوت.",
+   "bonus": {
+    "question": "أين يعيش طائر أبو مركوب؟",
+    "options": [
+     "المستنقعات الكبيرة في شرق أفريقيا",
+     "صحارى شمال أفريقيا",
+     "الجروف البحرية في القارة القطبية الجنوبية",
+     "غابات جبال الأنديز"
+    ],
+    "correct_answer": "المستنقعات الكبيرة في شرق أفريقيا",
+    "acceptable_answers": [],
+    "explanation": "يعيش أبو مركوب في المستنقعات الكبيرة في شرق أفريقيا الاستوائي، من جنوب السودان حتى زامبيا."
+   }
+  }
+ },
+ {
+  "id": "P0000266",
+  "points": 500,
+  "subject": "Arabian tahr",
+  "type": "multiple_choice",
+  "question": "Which wild mountain animal of Arabia is shown in this photo?",
+  "options": [
+   "Arabian tahr",
+   "Nubian ibex",
+   "Barbary sheep",
+   "Wild goat"
+  ],
+  "correct_answer": "Arabian tahr",
+  "acceptable_answers": [],
+  "explanation": "A small, goat-like animal with a shaggy reddish-brown coat, a pale face and short backward-curving horns is the Arabian tahr, the smallest of the tahrs.",
+  "hint": "Its only home is the mountains of Oman and the UAE.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which mountain range does the Arabian tahr live?",
+   "options": [
+    "Hajar Mountains",
+    "Asir Mountains",
+    "Atlas Mountains",
+    "Zagros Mountains"
+   ],
+   "correct_answer": "Hajar Mountains",
+   "acceptable_answers": [],
+   "explanation": "It lives on steep rocky slopes of the Hajar Mountains in Oman and the United Arab Emirates; Wadi Wurayah in Fujairah was set aside to protect it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 956,
+   "author": "Aurora shades",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arabian_Tahr_(Arabitragus_jayakari)_(cropped).jpg",
+   "focus": [
+    0.58,
+    0.42
+   ],
+   "file": "P0000266_f2ac89d5.jpg"
+  },
+  "source": {
+   "title": "Arabian tahr",
+   "url": "https://en.wikipedia.org/wiki/Arabian_tahr"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:31",
+  "ar": {
+   "question": "ما الحيوان الجبلي البري العربي الظاهر في هذه الصورة؟",
+   "options": [
+    "الطهر العربي",
+    "الوعل النوبي",
+    "الأروى (الكبش البربري)",
+    "الماعز البري"
+   ],
+   "correct_answer": "الطهر العربي",
+   "acceptable_answers": [],
+   "explanation": "حيوان صغير يشبه الماعز بفراء أشعث بني محمر ووجه فاتح وقرنين قصيرين منحنيين إلى الخلف هو الطهر العربي، أصغر أنواع الطهر.",
+   "hint": "موطنه الوحيد جبال عُمان والإمارات.",
+   "bonus": {
+    "question": "في أي سلسلة جبلية يعيش الطهر العربي؟",
+    "options": [
+     "جبال الحجر",
+     "جبال عسير",
+     "جبال الأطلس",
+     "جبال زاغروس"
+    ],
+    "correct_answer": "جبال الحجر",
+    "acceptable_answers": [],
+    "explanation": "يعيش على المنحدرات الصخرية الشديدة في جبال الحجر في عُمان والإمارات، وقد خُصصت محمية وادي الوريعة في الفجيرة لحمايته."
+   }
+  }
+ },
+ {
+  "id": "P0000267",
+  "points": 500,
+  "subject": "Aye-aye",
+  "type": "multiple_choice",
+  "question": "Which nocturnal primate is shown in this photo?",
+  "options": [
+   "Aye-aye",
+   "Slow loris",
+   "Tarsier",
+   "Bushbaby"
+  ],
+  "correct_answer": "Aye-aye",
+  "acceptable_answers": [],
+  "explanation": "Big bat-like ears, staring orange eyes, shaggy dark fur and long thin fingers mark the aye-aye, a lemur of Madagascar.",
+  "hint": "It is a lemur from Madagascar with a very thin, long middle finger.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How does the aye-aye find insect grubs inside trees?",
+   "options": [
+    "It taps on the wood and listens",
+    "It sniffs along the bark",
+    "It uses echolocation squeaks",
+    "It waits for grubs to come out"
+   ],
+   "correct_answer": "It taps on the wood and listens",
+   "acceptable_answers": [],
+   "explanation": "It taps on trees, listens for hollow echoes, gnaws a hole and hooks the grubs out with its thin middle finger.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Frank Vassen from Brussels, Belgium",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aye-aye_(Daubentonia_madagascariensis),_Tsimbazaza_Zoo,_Madagascar_(3897947810).jpg",
+   "focus": [
+    0.47,
+    0.45
+   ],
+   "file": "P0000267_eeaef308.jpg"
+  },
+  "source": {
+   "title": "Aye-aye",
+   "url": "https://en.wikipedia.org/wiki/Aye-aye"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:31",
+  "ar": {
+   "question": "أي من الرئيسيات الليلية يظهر في هذه الصورة؟",
+   "options": [
+    "الآي آي",
+    "اللوريس البطيء",
+    "الترسير",
+    "الغلاغو (طفل الأدغال)"
+   ],
+   "correct_answer": "الآي آي",
+   "acceptable_answers": [],
+   "explanation": "الأذنان الكبيرتان كأذني الخفاش والعينان البرتقاليتان المحدقتان والفراء الداكن الأشعث والأصابع الطويلة الرفيعة علامات الآي آي، أحد ليمورات مدغشقر.",
+   "hint": "ليمور من مدغشقر له إصبع وسطى طويلة ورفيعة جداً.",
+   "bonus": {
+    "question": "كيف يعثر الآي آي على يرقات الحشرات داخل الأشجار؟",
+    "options": [
+     "ينقر على الخشب ويستمع",
+     "يشم لحاء الشجر",
+     "يصدر صريراً لتحديد الموقع بالصدى",
+     "ينتظر خروج اليرقات"
+    ],
+    "correct_answer": "ينقر على الخشب ويستمع",
+    "acceptable_answers": [],
+    "explanation": "ينقر على الأشجار ويستمع إلى صدى التجاويف، ثم يقضم ثقباً ويستخرج اليرقات بإصبعه الوسطى الرفيعة."
+   }
+  }
+ },
+ {
+  "id": "P0000268",
+  "points": 500,
+  "subject": "Hoatzin",
+  "type": "multiple_choice",
+  "question": "Which South American bird is shown in this photo?",
+  "options": [
+   "Hoatzin",
+   "Crested guan",
+   "Red-crested turaco",
+   "Great curassow"
+  ],
+  "correct_answer": "Hoatzin",
+  "acceptable_answers": [],
+  "explanation": "A spiky ginger crest, a bare blue face with red eyes, a buff neck and dark wings and tail mark the hoatzin of Amazon swamps and riverside forests.",
+  "hint": "It is the national bird of Guyana, where it is called the Canje pheasant.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Hoatzin chicks have claws on two of the fingers of each wing.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Hoatzin chicks have primitive claws on two wing digits, which help them clamber through branches.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hoatzin_(Opisthocomus_hoazin)_Rio_Napo.jpg",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "file": "P0000268_5e7fedd4.jpg"
+  },
+  "source": {
+   "title": "Hoatzin",
+   "url": "https://en.wikipedia.org/wiki/Hoatzin"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:31",
+  "ar": {
+   "question": "ما الطائر الأمريكي الجنوبي الظاهر في هذه الصورة؟",
+   "options": [
+    "الهواتزين",
+    "الغوان المتوج",
+    "التوراكو أحمر العرف",
+    "الكوراسو الكبير"
+   ],
+   "correct_answer": "الهواتزين",
+   "acceptable_answers": [],
+   "explanation": "العرف الشائك بلون الزنجبيل والوجه الأزرق العاري والعينان الحمراوان والعنق المصفر والجناحان والذيل الداكنة علامات الهواتزين في مستنقعات الأمازون وغاباته النهرية.",
+   "hint": "هو الطائر الوطني لغيانا، ويسمى هناك «تدرج كانجي».",
+   "bonus": {
+    "question": "لفراخ الهواتزين مخالب على إصبعين من أصابع كل جناح.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "لفراخ الهواتزين مخالب بدائية على إصبعين من أصابع الجناح تساعدها على التسلق بين الأغصان."
+   }
+  }
+ },
+ {
+  "id": "P0000269",
+  "points": 500,
+  "subject": "Peacock mantis shrimp",
+  "type": "text",
+  "question": "What is this colourful sea creature called?",
+  "options": [],
+  "correct_answer": "Mantis shrimp",
+  "acceptable_answers": [
+   "Peacock mantis shrimp",
+   "Harlequin mantis shrimp",
+   "Stomatopod"
+  ],
+  "explanation": "Stalked, rolling eyes, green and red armour and folded club-like claws mark the peacock mantis shrimp of Indo-Pacific reefs.",
+  "hint": "It is named after a praying insect and is famous for its punch.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The peacock mantis shrimp's eyes have only 3 types of colour receptors, like human eyes.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Its eyes have 12 types of photoreceptors, letting it detect colours and polarised light; humans have 3 types of cone.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Cédric Péneau",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_R%C3%A9union.jpg",
+   "focus": [
+    0.38,
+    0.45
+   ],
+   "file": "P0000269_dd9b543f.jpg"
+  },
+  "source": {
+   "title": "Odontodactylus scyllarus",
+   "url": "https://en.wikipedia.org/wiki/Odontodactylus_scyllarus"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:35:31",
+  "ar": {
+   "question": "ما اسم هذا الكائن البحري الملوّن؟",
+   "options": [],
+   "correct_answer": "روبيان السرعوف",
+   "acceptable_answers": [
+    "جمبري السرعوف",
+    "قريدس السرعوف",
+    "روبيان فرس النبي",
+    "جمبري فرس النبي",
+    "روبيان السرعوف الطاووسي"
+   ],
+   "explanation": "العينان المحمولتان على سويقات والدرع الأخضر والأحمر والمخالب المطوية الشبيهة بالهراوات علامات روبيان السرعوف الطاووسي في شعاب المحيطين الهندي والهادئ.",
+   "hint": "سُمّي على اسم حشرة تبدو كأنها تصلّي، ويشتهر بلكمته.",
+   "bonus": {
+    "question": "لعيني روبيان السرعوف الطاووسي 3 أنواع فقط من مستقبلات الألوان مثل عين الإنسان.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لعينيه 12 نوعاً من المستقبلات الضوئية تمكّنه من تمييز الألوان والضوء المستقطب، أما الإنسان فله 3 أنواع من المخاريط."
+   }
+  }
+ }
+]

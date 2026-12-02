@@ -46,6 +46,10 @@ SYNC_GLOBS = [
     "contents/admin_controls/game_settings.json",
     "contents/admin_controls/saved_api_settings.json",
     "contents/category_tags.json",
+    "contents/photo_cards/state.json",
+    "contents/photo_cards/categories.json",
+    "contents/photo_cards/cards/*.json",
+    "contents/photo_cards/images/*",
 ]
 NEVER_SYNC = {".local_ai_keys.json"}
 
@@ -113,14 +117,40 @@ def _blob_sha(data: bytes) -> str:
 
 
 # ---------------------------------------------------------------------- sync
+# Blob sha of each data file by (size, modification time), so a file that has
+# not changed is not read again. Photo cards make the data folder large (many
+# photos), and a sync runs at every game end on a small server.
+_sha_cache: Dict[str, Tuple[int, int, str]] = {}
+
+
+def _file_sha(path: str) -> str:
+    stat = os.stat(path)
+    cached = _sha_cache.get(path)
+    if cached and cached[0] == stat.st_size and cached[1] == stat.st_mtime_ns:
+        return cached[2]
+    with open(path, "rb") as fh:
+        sha = _blob_sha(fh.read())
+    _sha_cache[path] = (stat.st_size, stat.st_mtime_ns, sha)
+    return sha
+
+
 def _read_all(root: str) -> Dict[str, bytes]:
+    """Contents of the data files this process may need to push.
+
+    A file that still matches the version last known to be on GitHub is never
+    pushed (see ``_changed_here``), so it is not read into memory at all.
+    """
+    base = _baselines.get(os.path.abspath(root))
     data: Dict[str, bytes] = {}
     for rel in list_sync_files(root):
         path = os.path.join(root, *rel.split("/"))
         try:
-            if os.path.getsize(path) <= MAX_FILE_BYTES:
-                with open(path, "rb") as fh:
-                    data[rel] = fh.read()
+            if os.path.getsize(path) > MAX_FILE_BYTES:
+                continue
+            if base is not None and rel in base and base[rel] == _file_sha(path):
+                continue
+            with open(path, "rb") as fh:
+                data[rel] = fh.read()
         except OSError:
             continue
     return data
@@ -138,7 +168,14 @@ _baselines: Dict[str, Dict[str, str]] = {}
 def capture_baseline(root: Optional[str] = None) -> None:
     """Remember the data files as shipped. Call once at startup."""
     root = os.path.abspath(root or _repo_root())
-    shas = {rel: _blob_sha(data) for rel, data in _read_all(root).items()}
+    shas = {}
+    for rel in list_sync_files(root):
+        path = os.path.join(root, *rel.split("/"))
+        try:
+            if os.path.getsize(path) <= MAX_FILE_BYTES:
+                shas[rel] = _file_sha(path)
+        except OSError:
+            continue
     with _lock:
         _baselines.setdefault(root, shas)
 

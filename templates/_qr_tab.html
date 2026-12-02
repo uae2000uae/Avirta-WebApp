@@ -2,21 +2,22 @@
    its handle shows; a click pulls it out, and it slides back by itself once
    the pointer leaves it (ui.js, [data-qr-tab]). #}
 {% from "_bi.html" import bi_stack %}
-{% macro qr_tab(url, en='Scan to join', ar='امسح للانضمام') -%}
+{% macro qr_tab(url, en='Scan to join', ar='امسح للانضمام', room_id='') -%}
 <aside class="qr-tab" data-qr-tab aria-label="QR code">
   <button type="button" class="qr-handle" aria-expanded="false" aria-controls="qr-panel" title="Show the QR code | أظهر رمز QR">
-    {# A clean QR mark: three corner squares and a few modules. #}
+    {# A thin-line QR symbol: three outlined corner squares and a few dots. #}
     <svg class="qr-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
-        <rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/>
-      </g>
-      <g fill="currentColor">
-        <rect x="5.6" y="5.6" width="1.8" height="1.8" rx=".4"/><rect x="16.6" y="5.6" width="1.8" height="1.8" rx=".4"/><rect x="5.6" y="16.6" width="1.8" height="1.8" rx=".4"/>
-        <rect x="14" y="14" width="3" height="3" rx=".6"/><rect x="18" y="18" width="3" height="3" rx=".6"/><rect x="18" y="14" width="3" height="2" rx=".6"/><rect x="14" y="18.5" width="2.5" height="2.5" rx=".6"/>
-      </g>
+      <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/>
+      <path d="M14 14h3M20 14v3M14 18v3M17.5 20.5h3"/>
     </svg><span class="visually-hidden">Show the QR code</span>
   </button>
   <div class="qr-panel" id="qr-panel">
+    {# The Room ID, and beside it a button that copies the address the code
+       holds (ui.js, [data-invite]). No titles: the panel says what it is. #}
+    <p class="qr-room">
+      {% if room_id %}<span class="qr-room-id" aria-label="Room ID {{ room_id }}">{{ room_id }}</span>{% endif %}
+      <button type="button" class="icon-btn qr-copy" data-invite="{{ url }}" title="Copy this link | انسخ الرابط" aria-label="Copy this link"><i class="fas fa-link" aria-hidden="true"></i></button>
+    </p>
     {{ qr_svg(url) }}
     <p class="qr-caption">{{ bi_stack(en, ar) }}</p>
   </div>

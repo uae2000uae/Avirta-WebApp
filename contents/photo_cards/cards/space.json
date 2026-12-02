@@ -1,0 +1,454 @@
+[
+ {
+  "id": "P0000025",
+  "points": 100,
+  "subject": "Saturn",
+  "type": "multiple_choice",
+  "question": "Which planet is this?",
+  "options": [
+   "Saturn",
+   "Jupiter",
+   "Uranus",
+   "Neptune"
+  ],
+  "correct_answer": "Saturn",
+  "acceptable_answers": [],
+  "explanation": "Saturn is known for its bright, broad ring system.",
+  "hint": "It is the sixth planet from the Sun.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which spacecraft orbited this planet from 2004 to 2017?",
+   "options": [
+    "Cassini",
+    "Voyager 1",
+    "Galileo",
+    "Juno"
+   ],
+   "correct_answer": "Cassini",
+   "acceptable_answers": [],
+   "explanation": "The Cassini spacecraft orbited Saturn from 2004 until 2017.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 384,
+   "author": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000025.png"
+  },
+  "source": {
+   "title": "Saturn",
+   "url": "https://en.wikipedia.org/wiki/Saturn"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:54:03",
+  "ar": {
+   "question": "أي كوكب هذا؟",
+   "options": [
+    "زحل",
+    "المشتري",
+    "أورانوس",
+    "نبتون"
+   ],
+   "correct_answer": "زحل",
+   "acceptable_answers": [],
+   "explanation": "يشتهر زحل بنظام حلقاته العريض اللامع.",
+   "hint": "إنه الكوكب السادس بُعدًا عن الشمس.",
+   "bonus": {
+    "question": "أي مركبة فضائية دارت حول هذا الكوكب من 2004 إلى 2017؟",
+    "options": [
+     "كاسيني",
+     "فوياجر 1",
+     "غاليليو",
+     "جونو"
+    ],
+    "correct_answer": "كاسيني",
+    "acceptable_answers": [],
+    "explanation": "دارت المركبة كاسيني حول زحل من عام 2004 حتى عام 2017."
+   }
+  }
+ },
+ {
+  "id": "P0000026",
+  "points": 200,
+  "subject": "Mars",
+  "type": "multiple_choice",
+  "question": "Which planet is this?",
+  "options": [
+   "Mars",
+   "Venus",
+   "Mercury",
+   "Jupiter"
+  ],
+  "correct_answer": "Mars",
+  "acceptable_answers": [],
+  "explanation": "Mars gets its reddish colour from iron oxide on its surface.",
+  "hint": "It is often called the Red Planet.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many moons does this planet have?",
+   "options": [
+    "Two",
+    "None",
+    "One",
+    "Four"
+   ],
+   "correct_answer": "Two",
+   "acceptable_answers": [],
+   "explanation": "Mars has two small moons, Phobos and Deimos.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "Kevin Gill from Los Angeles, CA, United States",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000026.png"
+  },
+  "source": {
+   "title": "Mars",
+   "url": "https://en.wikipedia.org/wiki/Mars"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:54:09",
+  "ar": {
+   "question": "أي كوكب هذا؟",
+   "options": [
+    "المريخ",
+    "الزهرة",
+    "عطارد",
+    "المشتري"
+   ],
+   "correct_answer": "المريخ",
+   "acceptable_answers": [],
+   "explanation": "يكتسب المريخ لونه المائل إلى الحمرة من أكسيد الحديد على سطحه.",
+   "hint": "كثيرًا ما يُسمّى الكوكب الأحمر.",
+   "bonus": {
+    "question": "كم قمرًا لهذا الكوكب؟",
+    "options": [
+     "2",
+     "لا يوجد",
+     "1",
+     "4"
+    ],
+    "correct_answer": "2",
+    "acceptable_answers": [],
+    "explanation": "للمريخ قمران صغيران هما فوبوس وديموس."
+   }
+  }
+ },
+ {
+  "id": "P0000027",
+  "points": 200,
+  "subject": "International Space Station",
+  "type": "multiple_choice",
+  "question": "What is this spacecraft?",
+  "options": [
+   "International Space Station",
+   "Mir",
+   "Skylab",
+   "Tiangong space station"
+  ],
+  "correct_answer": "International Space Station",
+  "acceptable_answers": [],
+  "explanation": "The International Space Station is a joint project of five space agencies.",
+  "hint": "People have lived aboard it without a break since November 2000.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It circles the Earth about once every 90 minutes.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The station completes an orbit roughly every 90 minutes.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 638,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000027.jpg"
+  },
+  "source": {
+   "title": "International Space Station",
+   "url": "https://en.wikipedia.org/wiki/International_Space_Station"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:54:10",
+  "ar": {
+   "question": "ما هذه المركبة الفضائية؟",
+   "options": [
+    "محطة الفضاء الدولية",
+    "مير",
+    "سكاي لاب",
+    "محطة تيانغونغ الفضائية"
+   ],
+   "correct_answer": "محطة الفضاء الدولية",
+   "acceptable_answers": [],
+   "explanation": "محطة الفضاء الدولية مشروع مشترك بين خمس وكالات فضاء.",
+   "hint": "يعيش البشر على متنها دون انقطاع منذ نوفمبر 2000.",
+   "bonus": {
+    "question": "تدور حول الأرض مرة كل 90 دقيقة تقريبًا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تُكمل المحطة دورة واحدة كل 90 دقيقة تقريبًا."
+   }
+  }
+ },
+ {
+  "id": "P0000028",
+  "points": 300,
+  "subject": "Hubble Space Telescope",
+  "type": "multiple_choice",
+  "question": "What is this telescope called?",
+  "options": [
+   "Hubble Space Telescope",
+   "James Webb Space Telescope",
+   "Kepler space telescope",
+   "Chandra X-ray Observatory"
+  ],
+  "correct_answer": "Hubble Space Telescope",
+  "acceptable_answers": [],
+  "explanation": "The Hubble Space Telescope has been in orbit around the Earth since 1990.",
+  "hint": "It was launched in 1990.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which Space Shuttle carried it into orbit?",
+   "options": [
+    "Discovery",
+    "Atlantis",
+    "Columbia",
+    "Endeavour"
+   ],
+   "correct_answer": "Discovery",
+   "acceptable_answers": [],
+   "explanation": "Hubble was launched aboard Space Shuttle Discovery in April 1990.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 637,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up_2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000028.jpg"
+  },
+  "source": {
+   "title": "Hubble Space Telescope",
+   "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:54:11",
+  "ar": {
+   "question": "ما اسم هذا التلسكوب؟",
+   "options": [
+    "تلسكوب هابل الفضائي",
+    "تلسكوب جيمس ويب الفضائي",
+    "تلسكوب كبلر الفضائي",
+    "مرصد تشاندرا للأشعة السينية"
+   ],
+   "correct_answer": "تلسكوب هابل الفضائي",
+   "acceptable_answers": [],
+   "explanation": "يدور تلسكوب هابل الفضائي حول الأرض منذ عام 1990.",
+   "hint": "أُطلق عام 1990.",
+   "bonus": {
+    "question": "أي مكوك فضائي حمله إلى المدار؟",
+    "options": [
+     "ديسكفري",
+     "أتلانتس",
+     "كولومبيا",
+     "إنديفور"
+    ],
+    "correct_answer": "ديسكفري",
+    "acceptable_answers": [],
+    "explanation": "أُطلق هابل على متن مكوك الفضاء ديسكفري في أبريل 1990."
+   }
+  }
+ },
+ {
+  "id": "P0000029",
+  "points": 400,
+  "subject": "Andromeda Galaxy",
+  "type": "multiple_choice",
+  "question": "Which galaxy is this?",
+  "options": [
+   "Andromeda Galaxy",
+   "Triangulum Galaxy",
+   "Whirlpool Galaxy",
+   "Sombrero Galaxy"
+  ],
+  "correct_answer": "Andromeda Galaxy",
+  "acceptable_answers": [],
+  "explanation": "The Andromeda Galaxy is the nearest large galaxy to the Milky Way.",
+  "hint": "It is the nearest large galaxy to our own.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is its number in the Messier catalogue?",
+   "options": [
+    "M31",
+    "M33",
+    "M51",
+    "M87"
+   ],
+   "correct_answer": "M31",
+   "acceptable_answers": [],
+   "explanation": "The Andromeda Galaxy is Messier 31.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 635,
+   "author": "Lviatour",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:M31-Andromede-16-09-2023-Hamois.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000029.jpg"
+  },
+  "source": {
+   "title": "Andromeda Galaxy",
+   "url": "https://en.wikipedia.org/wiki/Andromeda_Galaxy"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:54:13",
+  "ar": {
+   "question": "أي مجرة هذه؟",
+   "options": [
+    "مجرة المرأة المسلسلة",
+    "مجرة المثلث",
+    "مجرة الدوامة",
+    "مجرة السمبريرو"
+   ],
+   "correct_answer": "مجرة المرأة المسلسلة",
+   "acceptable_answers": [],
+   "explanation": "مجرة المرأة المسلسلة هي أقرب مجرة كبيرة إلى درب التبانة.",
+   "hint": "إنها أقرب مجرة كبيرة إلى مجرتنا.",
+   "bonus": {
+    "question": "ما رقمها في فهرس مسييه؟",
+    "options": [
+     "M31",
+     "M33",
+     "M51",
+     "M87"
+    ],
+    "correct_answer": "M31",
+    "acceptable_answers": [],
+    "explanation": "مجرة المرأة المسلسلة هي مسييه 31."
+   }
+  }
+ },
+ {
+  "id": "P0000030",
+  "points": 500,
+  "subject": "Crab Nebula",
+  "type": "multiple_choice",
+  "question": "What is this nebula called?",
+  "options": [
+   "Crab Nebula",
+   "Orion Nebula",
+   "Ring Nebula",
+   "Helix Nebula"
+  ],
+  "correct_answer": "Crab Nebula",
+  "acceptable_answers": [],
+  "explanation": "The Crab Nebula is the remains of a star that exploded.",
+  "hint": "It is what is left of a supernova that astronomers recorded in 1054.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which constellation is it?",
+   "options": [
+    "Taurus",
+    "Orion",
+    "Lyra",
+    "Cygnus"
+   ],
+   "correct_answer": "Taurus",
+   "acceptable_answers": [],
+   "explanation": "The Crab Nebula lies in the constellation Taurus.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "NASA , ESA , J. Hester and A. Loll (Arizona State University)",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000030.jpg"
+  },
+  "source": {
+   "title": "Crab Nebula",
+   "url": "https://en.wikipedia.org/wiki/Crab_Nebula"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:54:14",
+  "ar": {
+   "question": "ما اسم هذا السديم؟",
+   "options": [
+    "سديم السرطان",
+    "سديم الجبار",
+    "السديم الحلقي",
+    "سديم اللولب"
+   ],
+   "correct_answer": "سديم السرطان",
+   "acceptable_answers": [],
+   "explanation": "سديم السرطان هو بقايا نجم انفجر.",
+   "hint": "إنه ما تبقى من مستعر أعظم سجّله الفلكيون عام 1054.",
+   "bonus": {
+    "question": "في أي كوكبة يقع؟",
+    "options": [
+     "الثور",
+     "الجبار",
+     "القيثارة",
+     "الدجاجة"
+    ],
+    "correct_answer": "الثور",
+    "acceptable_answers": [],
+    "explanation": "يقع سديم السرطان في كوكبة الثور."
+   }
+  }
+ }
+]

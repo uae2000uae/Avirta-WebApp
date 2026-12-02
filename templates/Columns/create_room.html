@@ -10,11 +10,11 @@
         <legend><span class="step-num">1</span> Room and players</legend>
         <div class="form-group-equal-md">
             <label for="room_name">Room name</label>
-            <input type="text" id="room_name" name="room_name" required placeholder="Game room title">
+            <input type="text" id="room_name" name="room_name" required placeholder="Game room title" value="Game Room" data-default="Game Room">
         </div>
         <div class="form-group-equal-sm">
             <label for="host_name">Host (player 1)</label>
-            <input type="text" id="host_name" name="host_name" required placeholder="Player 1 (the host)" value="{{ prefill_host|default('') }}" autocomplete="nickname">
+            <input type="text" id="host_name" name="host_name" required placeholder="Player 1 (the host)" value="{{ prefill_host or 'Player 1' }}" data-default="Player 1" autocomplete="nickname">
         </div>
         {% include "_player_list.html" %}
       </fieldset>

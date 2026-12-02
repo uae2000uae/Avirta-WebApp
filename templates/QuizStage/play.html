@@ -24,15 +24,12 @@
 {% endblock %}
 
 {% block content %}
-<div class="page-section fastest-page quiz-page" data-room-id="{{ room.room_id }}" data-player-name="{{ player_name }}"
+<div class="page-section fastest-page quiz-page quiz-{{ room.GAME_KEY }} quiz-compact" data-room-id="{{ room.room_id }}" data-player-name="{{ player_name }}"
      data-is-host="{{ 'true' if is_host else 'false' }}" data-action-url="{{ action_url }}"
      {% if is_host %}data-play-again-url="{{ play_again_url }}"{% endif %}>
     <div class="fastest-head">
         <h1 class="text-nomargin">{{ room.name }}</h1>
-        <p class="fastest-meta"><strong>Host:</strong> {{ room.host }} · <strong>Room ID:</strong> <span>{{ room.room_id }}</span>
-            <button type="button" class="invite-btn" data-invite="{{ url_for('join_room', room=room.room_id, _external=True) }}" title="Copy a link that opens the join page with this Room ID filled in"><i class="fas fa-link" aria-hidden="true"></i> Copy invite link</button></p>
     </div>
-    <div class="fastest-info" id="stage-chips"></div>
 
     {# Question stage and player table: stacked, or side by side on a phone in landscape. #}
     <div class="quiz-body">
@@ -40,15 +37,32 @@
             {# Turn, category and points: English title | value | Arabic title. #}
             <table class="info-table" id="stage-info" aria-live="polite"><tbody></tbody></table>
             <h2 class="text-center" id="stage-over" hidden></h2>
+            {# Photo Wall: the wall of tiles while a tile is being picked. #}
+            <div id="stage-wall" hidden></div>
             <div id="stage-question"></div>
             <div class="form-actions" id="stage-actions"></div>
         </div>
 
-        <div class="section fastest-players">
-            <table class="leaderboard-table turn-table">
-                <thead><tr id="stage-scores-head"></tr></thead>
-                <tbody id="stage-scores"></tbody>
-            </table>
+        {# The side column: the room card on top of the scoreboard. #}
+        <div class="quiz-side">
+            <div class="section room-card">
+                {# One compact row each: English title | value | Arabic title, like the
+                   turn table. The game's own figures (Round, At risk...) follow. #}
+                <table class="info-table room-info">
+                    <tbody>
+                        <tr><th scope="row" class="info-en">Host</th><td dir="auto">{{ room.host }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">المضيف</th></tr>
+                        <tr><th scope="row" class="info-en">Question</th><td id="stage-progress"></td><th scope="row" class="info-ar" lang="ar" dir="rtl">السؤال</th></tr>
+                    </tbody>
+                    <tbody id="stage-chips"></tbody>
+                </table>
+            </div>
+
+            <div class="section fastest-players">
+                <table class="leaderboard-table turn-table">
+                    <thead><tr id="stage-scores-head"></tr></thead>
+                    <tbody id="stage-scores"></tbody>
+                </table>
+            </div>
         </div>
     </div>
 
@@ -80,5 +94,5 @@
 </div>
 
 <script type="application/json" id="stage-state">{{ state|tojson }}</script>
-{{ qr_tab(url_for('join_room', room=room.room_id, _external=True)) }}
+{{ qr_tab(url_for('join_room', room=room.room_id, _external=True), room_id=room.room_id) }}
 {% endblock %}

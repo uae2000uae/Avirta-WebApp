@@ -1,0 +1,2942 @@
+[
+ {
+  "id": "P0000520",
+  "points": 100,
+  "subject": "Astronaut riding a horse (Stable Diffusion XL)",
+  "type": "multiple_choice",
+  "question": "Which detail shows most clearly that this picture was made by AI?",
+  "options": [
+   "A horse galloping on the Moon",
+   "The black sky",
+   "The dust behind the hooves",
+   "The flag on the spacesuit"
+  ],
+  "correct_answer": "A horse galloping on the Moon",
+  "acceptable_answers": [],
+  "explanation": "This 'photo' was made with Stable Diffusion XL from the prompt 'a photograph of an astronaut riding a horse'; no horse has ever been to the Moon.",
+  "hint": "Ask yourself whether this scene could ever really happen.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Stable Diffusion image model was first released in 2022.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Stable Diffusion, a text-to-image model by Stability AI, was released in 2022.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "VulcanSphere",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astronaut_Riding_a_Horse_(SDXL).jpg",
+   "focus": [
+    0.68,
+    0.45
+   ],
+   "file": "P0000520_1548aafd.jpg"
+  },
+  "source": {
+   "title": "Stable Diffusion",
+   "url": "https://en.wikipedia.org/wiki/Stable_Diffusion"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "ما التفصيل الذي يُظهر بأوضح شكل أن هذه الصورة صُنعت بالذكاء الاصطناعي؟",
+   "options": [
+    "حصان يعدو على سطح القمر",
+    "السماء السوداء",
+    "الغبار خلف الحوافر",
+    "العلم على بدلة الفضاء"
+   ],
+   "correct_answer": "حصان يعدو على سطح القمر",
+   "acceptable_answers": [],
+   "explanation": "صُنعت هذه «الصورة» بـStable Diffusion XL من الوصف «صورة فوتوغرافية لرائد فضاء يركب حصانًا»؛ ولم يصعد أي حصان إلى القمر قط.",
+   "hint": "اسأل نفسك: هل يمكن أن يحدث هذا المشهد في الواقع؟",
+   "bonus": {
+    "question": "صدر نموذج الصور Stable Diffusion لأول مرة عام 2022.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صدر Stable Diffusion، وهو نموذج لتحويل النص إلى صور من شركة Stability AI، عام 2022."
+   }
+  }
+ },
+ {
+  "id": "P0000521",
+  "points": 100,
+  "subject": "Kitten cuddling ducklings (DALL-E)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This picture was made with DALL-E: a duckling's beak grows straight into the kitten's mouth, and their feet and fur blend together.",
+  "hint": "Look where the animals' faces touch.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The first version of DALL-E was announced in January 2021.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "OpenAI announced the first DALL-E in January 2021; DALL-E 2 followed in 2022.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "matankic",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ducklings_and_kittens_play_super_cute_high_resulotion.png",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "file": "P0000521_580ab5e0.jpg"
+  },
+  "source": {
+   "title": "DALL-E",
+   "url": "https://en.wikipedia.org/wiki/DALL-E"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنعت هذه الصورة بـDALL-E: ينمو منقار إحدى البطات مباشرةً في فم القطة، وتختلط أقدامها وفراؤها بعضها ببعض.",
+   "hint": "انظر إلى موضع تلامس وجوه الحيوانات.",
+   "bonus": {
+    "question": "أُعلن عن النسخة الأولى من DALL-E في يناير 2021.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أعلنت OpenAI عن أول نسخة من DALL-E في يناير 2021، وتبعتها DALL-E 2 عام 2022."
+   }
+  }
+ },
+ {
+  "id": "P0000522",
+  "points": 100,
+  "subject": "Leek on a white background (Craiyon)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This leek was made by the AI tool Craiyon: its roots look like a ball of string, and the leaves turn into a flat, smeared blue-green tip.",
+  "hint": "Look at the roots at the bottom.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The leek belongs to the same genus as the onion and garlic.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The leek is in the genus Allium, which also contains onion, garlic, shallot and chives.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "Craiyon algorithm",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leek_on_a_white_background.png",
+   "focus": [
+    0.25,
+    0.8
+   ],
+   "file": "P0000522_37bb6a00.jpg"
+  },
+  "source": {
+   "title": "Leek",
+   "url": "https://en.wikipedia.org/wiki/Leek"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صنعت أداة الذكاء الاصطناعي Craiyon هذه الكرّاثة: جذورها تشبه كرة من الخيوط، وأوراقها تتحول إلى طرف أزرق مخضر مسطح وملطخ.",
+   "hint": "انظر إلى الجذور في الأسفل.",
+   "bonus": {
+    "question": "ينتمي الكرّاث إلى الجنس نفسه الذي ينتمي إليه البصل والثوم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الكرّاث من جنس الثوميات (Allium) الذي يضم أيضًا البصل والثوم والكراث الأندلسي والثوم المعمر."
+   }
+  }
+ },
+ {
+  "id": "P0000523",
+  "points": 100,
+  "subject": "Lighthouse at night in swirling style (Midjourney)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This picture was made with Midjourney and edited with Adobe Firefly and Photoshop; it copies the swirling style of Van Gogh's paintings, so it is clearly not a photo.",
+  "hint": "Look at how the sky is drawn.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The number of working lighthouses has grown because of satellite navigation.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The number of working lighthouses has declined, because maintenance is costly and electronic navigation is cheaper and more effective.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 640,
+   "author": "SimonWaldherr",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leuchtturm_bei_Nacht_-_Midjourney%2BFirefly%2BPhotoshop.jpg",
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "file": "P0000523_33858a05.jpg"
+  },
+  "source": {
+   "title": "Lighthouse",
+   "url": "https://en.wikipedia.org/wiki/Lighthouse"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنعت هذه الصورة بـMidjourney وعُدّلت بـAdobe Firefly وفوتوشوب؛ وهي تقلّد أسلوب الدوّامات في لوحات فان غوخ، فمن الواضح أنها ليست صورة فوتوغرافية.",
+   "hint": "انظر إلى طريقة رسم السماء.",
+   "bonus": {
+    "question": "ازداد عدد المنارات العاملة بفضل الملاحة بالأقمار الصناعية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تناقص عدد المنارات العاملة، لأن صيانتها مكلفة ولأن أنظمة الملاحة الإلكترونية أرخص وأكثر فعالية."
+   }
+  }
+ },
+ {
+  "id": "P0000524",
+  "points": 100,
+  "subject": "Sleeping cartoon cat (Bing Image Creator)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This sleeping cat was made with Microsoft's Bing Image Creator in a manga style: the smooth outlines and painted fur show it is a drawing, not a photo.",
+  "hint": "Look at how the fur is drawn.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Bing Image Creator uses OpenAI's DALL-E 3 model.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Microsoft implemented OpenAI's DALL-E 3 in Bing's Image Creator tool.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "Bing",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:AI_sleepy_cat.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "file": "P0000524_09162047.jpg"
+  },
+  "source": {
+   "title": "DALL-E",
+   "url": "https://en.wikipedia.org/wiki/DALL-E"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنعت هذه القطة النائمة بأداة Bing Image Creator من مايكروسوفت بأسلوب المانغا: الخطوط الناعمة والفراء المرسوم يُظهران أنها رسم لا صورة فوتوغرافية.",
+   "hint": "انظر إلى طريقة رسم الفراء.",
+   "bonus": {
+    "question": "تستخدم أداة Bing Image Creator نموذج DALL-E 3 من OpenAI.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أدمجت مايكروسوفت نموذج DALL-E 3 من OpenAI في أداة Image Creator من بينغ."
+   }
+  }
+ },
+ {
+  "id": "P0000525",
+  "points": 100,
+  "subject": "Row of rabbits in a field (Stable Diffusion)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This picture was made with Stable Diffusion: the rabbits sit in a perfect row with the same pose, face and fur, and although the file is titled 'Three Rabbits', there are four.",
+  "hint": "Compare the animals with each other.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Rabbits are rodents.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Rabbits are lagomorphs, not rodents; they were once grouped with rodents but have traits rodents lack, such as two extra incisors.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "AI Web UI : Fooocus",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SD_-_Three_Rabbits.png",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "file": "P0000525_e4c5f64d.jpg"
+  },
+  "source": {
+   "title": "Rabbit",
+   "url": "https://en.wikipedia.org/wiki/Rabbit"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنعت هذه الصورة بـStable Diffusion: تجلس الأرانب في صف مثالي بالوضعية والوجه والفراء نفسها، ومع أن عنوان الملف «ثلاثة أرانب» فإنها أربعة.",
+   "hint": "قارن الحيوانات بعضها ببعض.",
+   "bonus": {
+    "question": "الأرانب من القوارض.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "الأرانب من رتبة الأرنبيات لا القوارض؛ كانت تُصنَّف قديمًا معها، لكن لها صفات لا توجد في القوارض مثل قاطعين إضافيين."
+   }
+  }
+ },
+ {
+  "id": "P0000526",
+  "points": 100,
+  "subject": "Smiling cartoon turtle (Midjourney)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This grinning turtle with huge glossy eyes was made with the AI image generator Midjourney; real turtles have a hard beak, not a smiling mouth with lips.",
+  "hint": "Look at the animal's eyes and mouth.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Midjourney users can create images by typing commands to a bot on Discord.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Midjourney images are generated with Discord bot commands or on the official website.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 574,
+   "author": "Midjourney prompted by Dennis Sylvester Hurd",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:AI-generated_curious_turtle;_%27Stay_Open_to_Life%27s_Curiosities%27.jpg",
+   "focus": [
+    0.53,
+    0.32
+   ],
+   "file": "P0000526_c96ae684.jpg"
+  },
+  "source": {
+   "title": "Midjourney",
+   "url": "https://en.wikipedia.org/wiki/Midjourney"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنعت هذه السلحفاة المبتسمة ذات العينين الضخمتين اللامعتين بمولّد الصور Midjourney؛ فللسلاحف الحقيقية منقار صلب لا فم مبتسم بشفتين.",
+   "hint": "انظر إلى عيني الحيوان وفمه.",
+   "bonus": {
+    "question": "يستطيع مستخدمو Midjourney صنع الصور بكتابة أوامر لروبوت على منصة ديسكورد.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تُصنع صور Midjourney بأوامر لروبوت على ديسكورد أو عبر الموقع الرسمي."
+   }
+  }
+ },
+ {
+  "id": "P0000527",
+  "points": 100,
+  "subject": "Cat playing with a lizard",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo taken in Laos of a cat batting at an oriental garden lizard; its paw is blurred because it was moving fast.",
+  "hint": "Look at the cat's paw and the lizard.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The domestication of the cat began in China around 7500 BCE.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Archaeology and genetics show that cat domestication began in the Near East around 7500 BCE.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 540,
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cat_playing_with_a_lizard.jpg",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "file": "P0000527_52255284.jpg"
+  },
+  "source": {
+   "title": "Cat",
+   "url": "https://en.wikipedia.org/wiki/Cat"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية التُقطت في لاوس لقطة تضرب سحلية الحدائق الشرقية بمخلبها؛ ومخلبها ضبابي لأنه كان يتحرك بسرعة.",
+   "hint": "انظر إلى مخلب القطة والسحلية.",
+   "bonus": {
+    "question": "بدأ استئناس القطط في الصين نحو عام 7500 قبل الميلاد.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تُظهر الآثار وعلم الوراثة أن استئناس القطط بدأ في الشرق الأدنى نحو عام 7500 قبل الميلاد."
+   }
+  }
+ },
+ {
+  "id": "P0000528",
+  "points": 100,
+  "subject": "Wooden dhow on Dubai Creek",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real phone photo of a traditional wooden dhow moored on Dubai Creek, with ordinary buildings and cranes on the far bank.",
+  "hint": "Look at the buildings behind the boat.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Dhows were traditionally trading ships along the coasts of Arabia, Iran, East Africa and South Asia.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Dhows are traditional sailing vessels of the Red Sea and Indian Ocean, used mainly to carry heavy goods along these coasts.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 720,
+   "author": "Gaurav Dhwaj Khadka",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wooden_Dhow_Boat.jpg",
+   "focus": [
+    0.55,
+    0.62
+   ],
+   "file": "P0000528_8fe1eb9d.jpg"
+  },
+  "source": {
+   "title": "Dhow",
+   "url": "https://en.wikipedia.org/wiki/Dhow"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بكاميرا هاتف لمركب داو خشبي تقليدي راسٍ في خور دبي، وخلفه على الضفة الأخرى مبانٍ ورافعات عادية.",
+   "hint": "انظر إلى المباني خلف المركب.",
+   "bonus": {
+    "question": "كانت مراكب الداو تقليديًا سفنًا تجارية على سواحل الجزيرة العربية وإيران وشرق أفريقيا وجنوب آسيا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "مراكب الداو سفن شراعية تقليدية في البحر الأحمر والمحيط الهندي، استُخدمت أساسًا لنقل البضائع الثقيلة على هذه السواحل."
+   }
+  }
+ },
+ {
+  "id": "P0000529",
+  "points": 100,
+  "subject": "Falafel sandwich in a hand",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo of a falafel sandwich in samoon bread, held out in a hand in Erbil, Iraq.",
+  "hint": "Look at the hand holding the bread.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In Egypt, falafel is most often made with lentils.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "In Egypt and the Arabian Peninsula falafel is most often made with fava beans; in the Levant usually with chickpeas.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 640,
+   "author": "Levi Meir Clancy",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Falafel_and_samun_sandwich_Erbil,_the_Kurdistan_Region_DSF4363.jpg",
+   "focus": [
+    0.45,
+    0.62
+   ],
+   "file": "P0000529_42fc882d.jpg"
+  },
+  "source": {
+   "title": "Falafel",
+   "url": "https://en.wikipedia.org/wiki/Falafel"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية لشطيرة فلافل في خبز الصمون تمسكها يدٌ ممدودة في أربيل بالعراق.",
+   "hint": "انظر إلى اليد التي تمسك الخبز.",
+   "bonus": {
+    "question": "تُصنع الفلافل في مصر غالبًا من العدس.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تُصنع الفلافل (الطعمية) في مصر والجزيرة العربية غالبًا من الفول، وفي بلاد الشام غالبًا من الحمص."
+   }
+  }
+ },
+ {
+  "id": "P0000530",
+  "points": 100,
+  "subject": "Plate of hummus",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo of a plate of Lebanese hummus with olive oil, paprika and chopped parsley, taken in Lebanon on a marble table.",
+  "hint": "Look at the oil and the parsley on top.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The earliest known mention of hummus is in a 13th-century cookbook from Aleppo.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Hummus is first mentioned in a 13th-century cookbook attributed to the historian Ibn al-Adim of Aleppo.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 720,
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lebanon,_Baalbek,_Lebanese_Hummus.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000530_16cf5b24.jpg"
+  },
+  "source": {
+   "title": "Hummus",
+   "url": "https://en.wikipedia.org/wiki/Hummus"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية لطبق حمص لبناني بزيت الزيتون والبابريكا والبقدونس المفروم، التُقطت في لبنان على طاولة رخامية.",
+   "hint": "انظر إلى الزيت والبقدونس في الأعلى.",
+   "bonus": {
+    "question": "أقدم ذكر معروف للحمص في كتاب طبخ من حلب يعود إلى القرن الثالث عشر.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "ورد أول ذكر للحمص في كتاب طبخ من القرن الثالث عشر يُنسب إلى المؤرخ ابن العديم الحلبي."
+   }
+  }
+ },
+ {
+  "id": "P0000531",
+  "points": 100,
+  "subject": "Cup of karak tea",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real phone photo of a paper cup of karak tea on a café table; the printed words on the cup are sharp and spelled correctly.",
+  "hint": "Read the writing on the cup.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Masala chai, the spiced milk tea related to karak, originated in India.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Masala chai, black tea brewed in milk and water with spices and sugar, is a drink originating from India.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Gaurav Dhwaj Khadka",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Karak_Tea_1.jpg",
+   "focus": [
+    0.38,
+    0.72
+   ],
+   "file": "P0000531_d99e062d.jpg"
+  },
+  "source": {
+   "title": "Masala chai",
+   "url": "https://en.wikipedia.org/wiki/Masala_chai"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بكاميرا هاتف لكوب ورقي من شاي الكرك على طاولة مقهى؛ والكلمات المطبوعة على الكوب واضحة ومكتوبة بشكل صحيح.",
+   "hint": "اقرأ الكتابة على الكوب.",
+   "bonus": {
+    "question": "نشأ شاي ماسالا، وهو شاي بالحليب والتوابل قريب من الكرك، في الهند.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "شاي ماسالا شاي أسود يُغلى بالحليب والماء مع التوابل والسكر، وهو مشروب نشأ في الهند."
+   }
+  }
+ },
+ {
+  "id": "P0000532",
+  "points": 100,
+  "subject": "Lagoon in the Lençóis Maranhenses dunes",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo of a freshwater lagoon between white sand dunes in Lençóis Maranhenses National Park in Brazil; in the rainy season, rainwater fills the valleys between the dunes.",
+  "hint": "Look at the tiny people near the water.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Lençóis Maranhenses National Park was declared a UNESCO World Heritage Site in 2024.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The park, famous for its dunes and rain-filled lagoons, became a UNESCO World Heritage Site in July 2024.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Gerda Arendt",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lagoon_in_sanddunes,_Len%C3%A7%C3%B3is_Maranhenses.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0000532_b09d5c68.jpg"
+  },
+  "source": {
+   "title": "Lençóis Maranhenses National Park",
+   "url": "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية لبحيرة مياه عذبة بين كثبان رملية بيضاء في منتزه لينسويس مارانهينسيس الوطني بالبرازيل؛ ففي موسم الأمطار تملأ مياه المطر الأودية بين الكثبان.",
+   "hint": "انظر إلى الأشخاص الصغار قرب الماء.",
+   "bonus": {
+    "question": "أُعلن منتزه لينسويس مارانهينسيس الوطني موقعًا للتراث العالمي لدى اليونسكو عام 2024.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أصبح المنتزه المشهور بكثبانه وبحيراته التي يملؤها المطر موقعًا للتراث العالمي لدى اليونسكو في يوليو 2024."
+   }
+  }
+ },
+ {
+  "id": "P0000533",
+  "points": 100,
+  "subject": "Goats and sheep on a road in Sinai",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo of goats and sheep walking along a road in Nuweiba, a town on the Sinai coast of Egypt.",
+  "hint": "Look at the animals' legs and shadows.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Sinai Peninsula is the only part of Egypt that lies in Asia.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Sinai is the only part of Egypt located in West Asia; it is a land bridge between Africa and Asia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 640,
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nuweiba,_Goats_and_sheep_on_the_road,_Sinai,_Egypt.jpg",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "file": "P0000533_de9b8496.jpg"
+  },
+  "source": {
+   "title": "Sinai Peninsula",
+   "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية لماعز وخراف تسير على طريق في نويبع، وهي بلدة على ساحل سيناء في مصر.",
+   "hint": "انظر إلى أرجل الحيوانات وظلالها.",
+   "bonus": {
+    "question": "شبه جزيرة سيناء هي الجزء الوحيد من مصر الواقع في آسيا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "سيناء هي الجزء الوحيد من مصر الواقع في غرب آسيا، وهي جسر بري بين أفريقيا وآسيا."
+   }
+  }
+ },
+ {
+  "id": "P0000534",
+  "points": 100,
+  "subject": "Wisteria tunnel at Kawachi Wisteria Garden",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real phone photo of the wisteria tunnel at the Kawachi Wisteria Garden in Kitakyushu, Japan, where long purple flower clusters hang over the path in spring.",
+  "hint": "Look at the people at the end of the tunnel.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Wisteria belongs to the legume (pea) family.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Wisteria is a genus of woody climbing vines in the legume family, Fabaceae.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "そらみみ (Soramimi)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wisteria_Tunnel_in_Kawachi_Wisteria_Garden_20150509-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000534_b030b159.jpg"
+  },
+  "source": {
+   "title": "Wisteria",
+   "url": "https://en.wikipedia.org/wiki/Wisteria"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بكاميرا هاتف لنفق الوستارية في حديقة كاواتشي للوستارية في كيتاكيوشو باليابان، حيث تتدلى عناقيد الزهر البنفسجية الطويلة فوق الممر في الربيع.",
+   "hint": "انظر إلى الأشخاص في نهاية النفق.",
+   "bonus": {
+    "question": "تنتمي الوستارية (الجلايسين) إلى الفصيلة البقولية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الوستارية جنس من النباتات المتسلقة الخشبية في الفصيلة البقولية."
+   }
+  }
+ },
+ {
+  "id": "P0000535",
+  "points": 200,
+  "subject": "Yin-yang coffee cup (Midjourney)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This cup was made with Midjourney (and edited with Adobe Firefly and Photoshop): the milk and coffee form a perfect yin-yang that no barista could pour, and the coffee beans clump unnaturally around the cup.",
+  "hint": "Look at the pattern in the cup.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Coffee beans are true beans, like lentils and chickpeas.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Coffee 'beans' are the seeds of the Coffea plant's fruit; they are called beans only because of their look.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 720,
+   "author": "SimonWaldherr",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yin_%26_Yang_Coffee_Cup_-_Midjourney%2BFirefly%2BPhotoshop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000535_aa8a224f.jpg"
+  },
+  "source": {
+   "title": "Coffee bean",
+   "url": "https://en.wikipedia.org/wiki/Coffee_bean"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنع هذا الكوب بـMidjourney (وعُدّل بـAdobe Firefly وفوتوشوب): يشكّل الحليب والقهوة رمز «ين يانغ» مثاليًا لا يستطيع أي باريستا صبّه، وحبوب البن متكدسة حول الكوب بشكل غير طبيعي.",
+   "hint": "انظر إلى الشكل داخل الكوب.",
+   "bonus": {
+    "question": "حبوب البن بقوليات حقيقية مثل العدس والحمص.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "«حبوب» البن هي بذور ثمرة نبات البن، وتُسمّى حبوبًا لشكلها فقط، وليست بقوليات."
+   }
+  }
+ },
+ {
+  "id": "P0000536",
+  "points": 200,
+  "subject": "Snowy valley with walkers (Meta AI)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This black-and-white picture was made with Meta AI: the people are dark blobs without faces or feet, and the trees and rocks smear into each other.",
+  "hint": "Look closely at the people walking in the snow.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Meta AI is part of the company formerly called Facebook.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Meta AI is a research division of Meta, which was formerly named Facebook.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 740,
+   "author": "Meta AI",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cold_mountains_of_middle_east.jpg",
+   "focus": [
+    0.3,
+    0.65
+   ],
+   "file": "P0000536_ef4027c3.jpg"
+  },
+  "source": {
+   "title": "Meta AI",
+   "url": "https://en.wikipedia.org/wiki/Meta_AI"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنعت هذه الصورة بالأبيض والأسود بـMeta AI: الأشخاص بقع داكنة بلا وجوه أو أقدام، والأشجار والصخور ملطّخة يختلط بعضها ببعض.",
+   "hint": "انظر جيدًا إلى الأشخاص السائرين في الثلج.",
+   "bonus": {
+    "question": "Meta AI جزء من الشركة التي كانت تُسمّى سابقًا فيسبوك.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "Meta AI قسم أبحاث في شركة ميتا، التي كان اسمها سابقًا فيسبوك."
+   }
+  }
+ },
+ {
+  "id": "P0000537",
+  "points": 200,
+  "subject": "Valley with a house at sunset (FLUX.1)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This valley was made with FLUX.1 Pro: it looks like a painting, with too-perfect golden light, smooth rounded stones and trees that look like copies of each other.",
+  "hint": "Look at the trees and the stones by the river.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Black Forest Labs, the maker of Flux, was founded by former employees of Stability AI.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Black Forest Labs was founded by former Stability AI employees, the company behind Stable Diffusion.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 540,
+   "author": "VulcanSphere",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Scenic_Forest_Valley_in_the_Late_Afternoon_(FLUX.1).jpg",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "file": "P0000537_7ef7854f.jpg"
+  },
+  "source": {
+   "title": "Flux (text-to-image model)",
+   "url": "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنع هذا الوادي بـFLUX.1 Pro: يبدو كلوحة مرسومة، بضوء ذهبي مثالي أكثر من اللازم وحجارة ناعمة مستديرة وأشجار تبدو نسخًا متشابهة.",
+   "hint": "انظر إلى الأشجار والحجارة على ضفة النهر.",
+   "bonus": {
+    "question": "أسس شركةَ بلاك فورست لابز، صانعة Flux، موظفون سابقون في Stability AI.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أسس شركة بلاك فورست لابز موظفون سابقون في Stability AI، الشركة التي تقف وراء Stable Diffusion."
+   }
+  }
+ },
+ {
+  "id": "P0000538",
+  "points": 200,
+  "subject": "White hatchback car (DALL-E)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This car was made by DALL-E from the prompt 'generic white hatchback, photorealistic': it looks like an advert, but it is no real model and carries no maker's badge or number plate.",
+  "hint": "Look for the maker's badge.",
+  "bonus": {
+   "type": "true_false",
+   "question": "DALL-E 3 was built into ChatGPT in 2019.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "DALL-E 3 was released into ChatGPT in October 2023; the first DALL-E was only announced in January 2021.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 674,
+   "author": "DALL-E",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:White_generic_hatchback.png",
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "file": "P0000538_72d930f9.jpg"
+  },
+  "source": {
+   "title": "DALL-E",
+   "url": "https://en.wikipedia.org/wiki/DALL-E"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صنع DALL-E هذه السيارة من الوصف «سيارة هاتشباك بيضاء عامة بصورة واقعية»: تبدو كإعلان، لكنها ليست طرازًا حقيقيًا ولا تحمل شعار الشركة المصنّعة ولا لوحة أرقام.",
+   "hint": "ابحث عن شعار الشركة المصنّعة.",
+   "bonus": {
+    "question": "أُدمج DALL-E 3 في ChatGPT عام 2019.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أُدمج DALL-E 3 في ChatGPT في أكتوبر 2023، ولم يُعلن عن أول نسخة من DALL-E إلا في يناير 2021."
+   }
+  }
+ },
+ {
+  "id": "P0000539",
+  "points": 200,
+  "subject": "Mutton curry (DALL-E 3)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This mutton curry was made with DALL-E 3: the marrow bones are perfect orange rings that look like fried calamari, and all the meat has the same lumpy, melted texture.",
+  "hint": "Look at the round pieces in the sauce.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The DALL-E image generators were developed by Google.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "DALL-E, DALL-E 2 and DALL-E 3 were developed by OpenAI.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Dalle 3.0",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Khasir_Rejala_Bangladesh.jpg",
+   "focus": [
+    0.68,
+    0.66
+   ],
+   "file": "P0000539_59f5c675.jpg"
+  },
+  "source": {
+   "title": "DALL-E",
+   "url": "https://en.wikipedia.org/wiki/DALL-E"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنع هذا الكاري باللحم بـDALL-E 3: العظام حلقات برتقالية مثالية تشبه الحبار المقلي، وكل قطع اللحم لها الملمس المتكتّل الذائب نفسه.",
+   "hint": "انظر إلى القطع الدائرية في المرق.",
+   "bonus": {
+    "question": "طوّرت شركة غوغل مولّدات الصور DALL-E.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "طوّرت شركة OpenAI مولّدات الصور DALL-E وDALL-E 2 وDALL-E 3."
+   }
+  }
+ },
+ {
+  "id": "P0000540",
+  "points": 200,
+  "subject": "Vintage convertible on a country road (Midjourney)",
+  "type": "multiple_choice",
+  "question": "Which detail shows most clearly that this picture was made by AI?",
+  "options": [
+   "The letters on the number plate",
+   "The clouds in the sky",
+   "The trees by the road",
+   "The old-paper colour"
+  ],
+  "correct_answer": "The letters on the number plate",
+  "acceptable_answers": [],
+  "explanation": "This 'old photo' was made with Midjourney v4: the number plate is a jumble of letter-like shapes, the car is no real model, and the old-paper look was added by the AI.",
+  "hint": "Look closely at the back of the car.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Midjourney opened to the public as a beta in 2022.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Midjourney was launched into open beta on 12 July 2022.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 731,
+   "author": "Chikorita",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Midjourney_-_Oldtimer.png",
+   "focus": [
+    0.52,
+    0.72
+   ],
+   "file": "P0000540_b8a5511b.jpg"
+  },
+  "source": {
+   "title": "Midjourney",
+   "url": "https://en.wikipedia.org/wiki/Midjourney"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "ما التفصيل الذي يُظهر بأوضح شكل أن هذه الصورة صُنعت بالذكاء الاصطناعي؟",
+   "options": [
+    "الحروف على لوحة الأرقام",
+    "الغيوم في السماء",
+    "الأشجار بجانب الطريق",
+    "لون الورق القديم"
+   ],
+   "correct_answer": "الحروف على لوحة الأرقام",
+   "acceptable_answers": [],
+   "explanation": "صُنعت هذه «الصورة القديمة» بـMidjourney v4: لوحة الأرقام خليط من أشكال تشبه الحروف، والسيارة ليست طرازًا حقيقيًا، ومظهر الورق القديم أضافه الذكاء الاصطناعي.",
+   "hint": "انظر جيدًا إلى مؤخرة السيارة.",
+   "bonus": {
+    "question": "أُتيح Midjourney للجمهور بنسخة تجريبية عام 2022.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أُطلق Midjourney بنسخة تجريبية مفتوحة في 12 يوليو 2022."
+   }
+  }
+ },
+ {
+  "id": "P0000541",
+  "points": 200,
+  "subject": "Living room with a mountain view (Midjourney)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This luxury room was made with Midjourney: the sofas bend in odd curves, and the glass tables, lamps and objects melt into each other.",
+  "hint": "Look at the glass table and the objects on it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Midjourney team is led by David Holz, a co-founder of Leap Motion.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Midjourney's team is led by David Holz, who co-founded Leap Motion.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 480,
+   "author": "Dennis Sylvester Hurd",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Room_with_an_urealistic_view_on_a_forest_landscape_by_AI;_%27The_Television%27s_in_Another_Room%27.jpg",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "file": "P0000541_d3233b82.jpg"
+  },
+  "source": {
+   "title": "Midjourney",
+   "url": "https://en.wikipedia.org/wiki/Midjourney"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنعت هذه الغرفة الفاخرة بـMidjourney: تنحني الأرائك انحناءات غريبة، وتذوب الطاولات الزجاجية والمصابيح والأغراض بعضها في بعض.",
+   "hint": "انظر إلى الطاولة الزجاجية والأغراض عليها.",
+   "bonus": {
+    "question": "يقود فريق Midjourney ديفيد هولز، أحد مؤسسي شركة Leap Motion.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يقود فريق Midjourney ديفيد هولز، وهو أحد مؤسسي شركة Leap Motion."
+   }
+  }
+ },
+ {
+  "id": "P0000542",
+  "points": 200,
+  "subject": "Black stallion rearing (DALL-E)",
+  "type": "multiple_choice",
+  "question": "Which detail shows most clearly that this picture was made by AI?",
+  "options": [
+   "The front legs and hooves",
+   "The stormy sky",
+   "The flowing mane",
+   "The black-and-white colours"
+  ],
+  "correct_answer": "The front legs and hooves",
+  "acceptable_answers": [],
+  "explanation": "This rearing horse was made with DALL-E: its front legs bend and merge in impossible ways, and the hooves are shapeless blobs.",
+  "hint": "Look at the horse's whole body, from head to hooves.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Horses can sleep both standing up and lying down.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Horses are able to sleep both standing up and lying down.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "matankic",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Stallion_rearing.png",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "file": "P0000542_1bcbef3f.jpg"
+  },
+  "source": {
+   "title": "Horse",
+   "url": "https://en.wikipedia.org/wiki/Horse"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "ما التفصيل الذي يُظهر بأوضح شكل أن هذه الصورة صُنعت بالذكاء الاصطناعي؟",
+   "options": [
+    "القائمتان الأماميتان والحوافر",
+    "السماء العاصفة",
+    "العُرف المتطاير",
+    "الألوان بالأبيض والأسود"
+   ],
+   "correct_answer": "القائمتان الأماميتان والحوافر",
+   "acceptable_answers": [],
+   "explanation": "صُنع هذا الحصان الواقف على قائمتيه الخلفيتين بـDALL-E: تنثني قائمتاه الأماميتان وتندمجان بطريقة مستحيلة، والحوافر كتل بلا شكل.",
+   "hint": "انظر إلى جسم الحصان كله من الرأس إلى الحوافر.",
+   "bonus": {
+    "question": "تستطيع الخيول النوم واقفةً ومستلقيةً.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تستطيع الخيول أن تنام وهي واقفة وكذلك وهي مستلقية."
+   }
+  }
+ },
+ {
+  "id": "P0000543",
+  "points": 200,
+  "subject": "Upper Antelope Canyon light beam",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo inside Upper Antelope Canyon, a narrow slot canyon on Navajo land in the American Southwest; sunlight falls through the gap above in a beam made visible by drifting sand.",
+  "hint": "Look at the edges of the beam of light.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which US state is Antelope Canyon?",
+   "options": [
+    "Arizona",
+    "Utah",
+    "Nevada",
+    "Colorado"
+   ],
+   "correct_answer": "Arizona",
+   "acceptable_answers": [],
+   "explanation": "Antelope Canyon is on Navajo land east of LeChee, Arizona.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 724,
+   "author": "Mferbfriske",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Upper_antelope_canyon_light_beam_page_arizona_-_Flickr_-_Mferbfriske.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "file": "P0000543_f34e2884.jpg"
+  },
+  "source": {
+   "title": "Antelope Canyon",
+   "url": "https://en.wikipedia.org/wiki/Antelope_Canyon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية داخل وادي أنتيلوب العلوي، وهو وادٍ ضيق على أرض قبيلة النافاهو في جنوب غرب الولايات المتحدة؛ يسقط ضوء الشمس من الفتحة العلوية في شعاع يظهر بفضل الرمل المتطاير.",
+   "hint": "انظر إلى حواف شعاع الضوء.",
+   "bonus": {
+    "question": "في أي ولاية أمريكية يقع وادي أنتيلوب؟",
+    "options": [
+     "أريزونا",
+     "يوتا",
+     "نيفادا",
+     "كولورادو"
+    ],
+    "correct_answer": "أريزونا",
+    "acceptable_answers": [],
+    "explanation": "يقع وادي أنتيلوب على أرض النافاهو شرق بلدة ليتشي في ولاية أريزونا."
+   }
+  }
+ },
+ {
+  "id": "P0000544",
+  "points": 200,
+  "subject": "Tianjin Binhai Library atrium",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real phone photo of Tianjin Binhai Library in China: curving terraces of white bookshelves wrap around a huge white sphere in the middle of the hall.",
+  "hint": "Look at the visitors sitting on the steps.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the nickname of this library?",
+   "options": [
+    "The Eye",
+    "The Shell",
+    "The Cloud",
+    "The Pearl"
+   ],
+   "correct_answer": "The Eye",
+   "acceptable_answers": [],
+   "explanation": "Tianjin Binhai Library, part of the Binhai Cultural Center, is nicknamed 'The Eye'.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "H2v5o68z",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tianjin_Binhai_Library_1.jpg",
+   "focus": [
+    0.62,
+    0.6
+   ],
+   "file": "P0000544_67a66ac5.jpg"
+  },
+  "source": {
+   "title": "Tianjin Binhai Library",
+   "url": "https://en.wikipedia.org/wiki/Tianjin_Binhai_Library"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بكاميرا هاتف لمكتبة بينهاي في تيانجين بالصين: مدرّجات منحنية من رفوف الكتب البيضاء تلتف حول كرة بيضاء ضخمة في وسط القاعة.",
+   "hint": "انظر إلى الزوار الجالسين على الدرجات.",
+   "bonus": {
+    "question": "ما لقب هذه المكتبة؟",
+    "options": [
+     "العين",
+     "الصَّدَفة",
+     "السحابة",
+     "اللؤلؤة"
+    ],
+    "correct_answer": "العين",
+    "acceptable_answers": [],
+    "explanation": "تُلقَّب مكتبة بينهاي في تيانجين، وهي جزء من مركز بينهاي الثقافي، بـ«العين»."
+   }
+  }
+ },
+ {
+  "id": "P0000545",
+  "points": 200,
+  "subject": "Dead camel thorn trees in Deadvlei",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo of dead camel thorn trees in Deadvlei, a white clay pan between red sand dunes in Namibia; the dry desert air has kept the trees standing for hundreds of years.",
+  "hint": "Look at the branches against the sky.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The name Deadvlei means 'dead valley'.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Deadvlei means 'dead marsh' (vlei is Afrikaans for a lake or marsh); 'dead valley' is a common mistranslation.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:054c_Dead_camel_thorn_trees_in_Deadvlei_Photo_by_Giles_Laurent.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "file": "P0000545_5b23b73d.jpg"
+  },
+  "source": {
+   "title": "Deadvlei",
+   "url": "https://en.wikipedia.org/wiki/Deadvlei"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية لأشجار سنط ميتة في ديدفلاي، وهو منخفض طيني أبيض بين كثبان رملية حمراء في ناميبيا؛ وقد حفظ هواء الصحراء الجاف هذه الأشجار قائمةً مئات السنين.",
+   "hint": "انظر إلى الأغصان على خلفية السماء.",
+   "bonus": {
+    "question": "اسم ديدفلاي يعني «الوادي الميت».",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يعني اسم ديدفلاي «المستنقع الميت»، فكلمة فلاي بالأفريكانية تعني بحيرة أو مستنقعًا، أما «الوادي الميت» فترجمة خاطئة شائعة."
+   }
+  }
+ },
+ {
+  "id": "P0000546",
+  "points": 200,
+  "subject": "Jumping spider macro",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real macro photo of a jumping spider taken in Washington State, USA; it had just jumped off a dandelion, and yellow pollen is stuck to its hairy legs.",
+  "hint": "Look at the hairs and grains around the eyes.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many eyes does a jumping spider have?",
+   "options": [
+    "8",
+    "6",
+    "4",
+    "2"
+   ],
+   "correct_answer": "8",
+   "acceptable_answers": [],
+   "explanation": "All jumping spiders have four pairs of eyes, and the two front middle eyes are especially large.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 799,
+   "author": "Mad Max at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jumping-spider-WA-eyes.jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "file": "P0000546_951aabc1.jpg"
+  },
+  "source": {
+   "title": "Jumping spider",
+   "url": "https://en.wikipedia.org/wiki/Jumping_spider"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة مقرّبة حقيقية لعنكبوت قافز التُقطت في ولاية واشنطن الأمريكية؛ كان قد قفز للتو عن زهرة هندباء، فالتصق غبار الطلع الأصفر بأرجله المشعرة.",
+   "hint": "انظر إلى الشعيرات والحبيبات حول العيون.",
+   "bonus": {
+    "question": "كم عينًا للعنكبوت القافز؟",
+    "options": [
+     "8",
+     "6",
+     "4",
+     "2"
+    ],
+    "correct_answer": "8",
+    "acceptable_answers": [],
+    "explanation": "لكل العناكب القافزة أربعة أزواج من العيون، والعينان الأماميتان الوسطيان كبيرتان جدًا."
+   }
+  }
+ },
+ {
+  "id": "P0000547",
+  "points": 200,
+  "subject": "Nemophila hill at Hitachi Seaside Park",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo of the Miharashi Hill at Hitachi Seaside Park in Ibaraki, Japan, covered in small blue nemophila flowers in spring.",
+  "hint": "Look at the people walking on the path.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The nemophila flower, called 'baby blue eyes', is native to Japan.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Nemophila menziesii (baby blue eyes) is native to western North America; it is grown in Japan.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Σ64",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Miharashino_Oka_(Hitachi_Seaside_Park)_19.jpg",
+   "focus": [
+    0.75,
+    0.25
+   ],
+   "file": "P0000547_f1a7fbe3.jpg"
+  },
+  "source": {
+   "title": "Nemophila menziesii",
+   "url": "https://en.wikipedia.org/wiki/Nemophila_menziesii"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية لتلة ميهاراشي في منتزه هيتاتشي الساحلي في إيباراكي باليابان، وقد غطّتها أزهار النيموفيلا الزرقاء الصغيرة في الربيع.",
+   "hint": "انظر إلى الأشخاص السائرين على الممر.",
+   "bonus": {
+    "question": "زهرة النيموفيلا التي تُسمّى «العيون الزرقاء الصغيرة» موطنها الأصلي اليابان.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "موطن زهرة النيموفيلا (العيون الزرقاء الصغيرة) الأصلي غرب أمريكا الشمالية، وهي تُزرع في اليابان."
+   }
+  }
+ },
+ {
+  "id": "P0000548",
+  "points": 200,
+  "subject": "Stuttgart City Library interior",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real phone photo of the inside of the Stuttgart City Library at Mailänder Platz in Germany: white galleries of bookshelves and stairs around a tall open hall.",
+  "hint": "Look at the books on the shelves.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Stuttgart City Library won Germany's national 'Library of the Year' award in 2013.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Stadtbibliothek Stuttgart received the national Library of the Year award in 2013, two years after moving into its new building.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Pablodbds",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Innen_Stadtbibliothek_Stuttgart_02.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "file": "P0000548_6d2cf44f.jpg"
+  },
+  "source": {
+   "title": "Stadtbibliothek Stuttgart",
+   "url": "https://en.wikipedia.org/wiki/Stadtbibliothek_Stuttgart"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بكاميرا هاتف من داخل مكتبة مدينة شتوتغارت في ساحة ميلانو بألمانيا: شرفات بيضاء من رفوف الكتب والسلالم حول قاعة مفتوحة عالية.",
+   "hint": "انظر إلى الكتب على الرفوف.",
+   "bonus": {
+    "question": "فازت مكتبة مدينة شتوتغارت بجائزة «مكتبة العام» الوطنية في ألمانيا عام 2013.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "نالت مكتبة مدينة شتوتغارت جائزة «مكتبة العام» الوطنية عام 2013، بعد عامين من انتقالها إلى مبناها الجديد."
+   }
+  }
+ },
+ {
+  "id": "P0000549",
+  "points": 200,
+  "subject": "Salar de Uyuni mirror at sunrise",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo taken at sunrise on the Salar de Uyuni in Bolivia: after rain, a thin layer of still water turns the salt flat into a huge mirror, so the car and people are reflected perfectly.",
+  "hint": "Check the reflections under the car and the people.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Salar de Uyuni lies at sea level.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Salar de Uyuni lies high in the Andes, at about 3,656 metres above sea level.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 674,
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni,_Bolivia,_2016-02-04,_DD_16-18_HDR.JPG",
+   "focus": [
+    0.27,
+    0.5
+   ],
+   "file": "P0000549_8118510f.jpg"
+  },
+  "source": {
+   "title": "Salar de Uyuni",
+   "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية التُقطت عند الشروق في سهل أويوني الملحي في بوليفيا: بعد المطر تحوّل طبقة رقيقة من الماء الساكن السهلَ الملحي إلى مرآة ضخمة، فتنعكس السيارة والناس بوضوح تام.",
+   "hint": "تحقّق من الانعكاسات تحت السيارة والأشخاص.",
+   "bonus": {
+    "question": "يقع سهل أويوني الملحي عند مستوى سطح البحر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يقع سهل أويوني الملحي عاليًا في جبال الأنديز، على ارتفاع نحو 3656 مترًا فوق سطح البحر."
+   }
+  }
+ },
+ {
+  "id": "P0000550",
+  "points": 300,
+  "subject": "Chocolate babka loaf (ChatGPT)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This babka was made with ChatGPT's image generator: it looks like a bakery photo, but the twists of the braid repeat too neatly and the glossy crust looks too perfect.",
+  "hint": "Follow the twists of the braid.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Babka is a braided cake that originated in Jewish communities of Poland and Ukraine.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Babka is a sweet braided yeast cake from the Jewish communities of Poland and Western Ukraine.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Chatgpt",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%A8%D8%B2_%D8%A7%D9%84%D8%A8%D8%A7%D8%A8%D9%83%D8%A7.png",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "file": "P0000550_20bbfb48.jpg"
+  },
+  "source": {
+   "title": "Babka",
+   "url": "https://en.wikipedia.org/wiki/Babka"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنعت كعكة البابكا هذه بمولّد الصور في ChatGPT: تبدو كصورة من مخبز، لكن لفّات الضفيرة تتكرر بانتظام أكثر من اللازم والقشرة اللامعة مثالية أكثر من اللازم.",
+   "hint": "تتبّع لفّات الضفيرة.",
+   "bonus": {
+    "question": "البابكا كعكة مضفورة نشأت لدى الجاليات اليهودية في بولندا وأوكرانيا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "البابكا كعكة حلوة مضفورة من عجين الخميرة، نشأت لدى الجاليات اليهودية في بولندا وغرب أوكرانيا."
+   }
+  }
+ },
+ {
+  "id": "P0000551",
+  "points": 300,
+  "subject": "Black bear among yellow flowers (Midjourney)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This bear was made with Midjourney: its fur is smooth like velvet, and the yellow flowers are arranged around it like a painting, with no real depth.",
+  "hint": "Look at the bear's fur and the flowers around it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Asian black bear is also known as the 'moon bear'.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Asian black bear is also called the Asiatic black bear, moon bear and white-chested bear.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "Kandukuru Nagarjun from Bangalore, India",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:An_Asian_black_bear_amidst_mahua_flowers_(52842957476).png",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000551_e5f77eef.jpg"
+  },
+  "source": {
+   "title": "Asian black bear",
+   "url": "https://en.wikipedia.org/wiki/Asian_black_bear"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنع هذا الدب بـMidjourney: فراؤه ناعم كالمخمل، والأزهار الصفراء مرتبة حوله كأنها لوحة، بلا عمق حقيقي.",
+   "hint": "انظر إلى فراء الدب والأزهار من حوله.",
+   "bonus": {
+    "question": "يُعرف الدب الآسيوي الأسود أيضًا باسم «دب القمر».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يُسمّى الدب الآسيوي الأسود أيضًا «دب القمر» و«الدب أبيض الصدر»."
+   }
+  }
+ },
+ {
+  "id": "P0000552",
+  "points": 300,
+  "subject": "Snowy mountain ridge (Adobe Firefly)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This 'drone photo' was made with Adobe Firefly Image 3: the sun's rays end in a strange straight line, and the ridge is too clean, with snow lying in neat stripes.",
+  "hint": "Look at the sun and the snow on the ridge.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Adobe says Firefly was trained partly on images from Adobe Stock.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Firefly was trained on images from Adobe Stock, Creative Commons, Wikimedia and Flickr Commons, and on public-domain works.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "Adobe Firefly Image 3, prompted by Jiří Vedral",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Adobe_Firefly_generated_landscape_photography.jpg",
+   "focus": [
+    0.6,
+    0.62
+   ],
+   "file": "P0000552_859aa495.jpg"
+  },
+  "source": {
+   "title": "Adobe Firefly",
+   "url": "https://en.wikipedia.org/wiki/Adobe_Firefly"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنعت هذه «الصورة الجوية» بـAdobe Firefly Image 3: تنتهي أشعة الشمس بخط مستقيم غريب، والحافة الجبلية نظيفة أكثر من اللازم والثلج عليها في خطوط مرتبة.",
+   "hint": "انظر إلى الشمس والثلج على الحافة الجبلية.",
+   "bonus": {
+    "question": "تقول أدوبي إن Firefly دُرّب جزئيًا على صور من مكتبة Adobe Stock.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "دُرّب Firefly على صور من Adobe Stock والمشاع الإبداعي وويكيميديا وفليكر كومنز وأعمال في الملك العام."
+   }
+  }
+ },
+ {
+  "id": "P0000553",
+  "points": 300,
+  "subject": "Grilled chicken plate (Midjourney)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This plate of grilled chicken and salad was made with Midjourney: the tomato halves have black specks on top instead of seeds inside, and the grill stripes run the same way on every piece.",
+  "hint": "Look at the cut tomatoes.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The company that makes Midjourney is based in San Francisco.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Midjourney is made by Midjourney, Inc., an independent research lab based in San Francisco.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 512,
+   "author": "Dennis Sylvester Hurd",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Generative_AI_can_be_used_to_create_realistic_images_of_food_dishes.jpg",
+   "focus": [
+    0.66,
+    0.6
+   ],
+   "file": "P0000553_ea51ccd9.jpg"
+  },
+  "source": {
+   "title": "Midjourney",
+   "url": "https://en.wikipedia.org/wiki/Midjourney"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنع طبق الدجاج المشوي والسلطة هذا بـMidjourney: على أنصاف الطماطم بقع سوداء من الخارج بدل البذور في الداخل، وخطوط الشواء متشابهة على كل القطع.",
+   "hint": "انظر إلى الطماطم المقطوعة.",
+   "bonus": {
+    "question": "يقع مقر الشركة المطوّرة لـMidjourney في سان فرانسيسكو.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تطوّر Midjourney شركة Midjourney, Inc.، وهي مختبر أبحاث مستقل مقره سان فرانسيسكو."
+   }
+  }
+ },
+ {
+  "id": "P0000554",
+  "points": 300,
+  "subject": "Hedgehog on a log (FLUX.1)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This hedgehog was made with the AI model FLUX.1: its paws look like small hands with painted red claws, and the fence behind it dissolves into a meaningless pattern.",
+  "hint": "Look at the paws and at the background.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Hedgehogs are rodents, like porcupines.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Hedgehogs are not rodents: they are related to shrews; only porcupines are rodents.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 796,
+   "author": "FLUX.1 [schnell]; prompted by Emdosis",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cute_Hedgehog.jpg",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "file": "P0000554_898f8a9f.jpg"
+  },
+  "source": {
+   "title": "Hedgehog",
+   "url": "https://en.wikipedia.org/wiki/Hedgehog"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنع هذا القنفذ بنموذج الذكاء الاصطناعي FLUX.1: تبدو كفّاه كيدين صغيرتين بمخالب حمراء كأنها مطلية، والسياج خلفه يذوب في نقش بلا معنى.",
+   "hint": "انظر إلى الكفّين وإلى الخلفية.",
+   "bonus": {
+    "question": "القنافذ من القوارض مثل النيص.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "القنافذ ليست من القوارض بل هي قريبة من الزبابات، أما النيص فمن القوارض."
+   }
+  }
+ },
+ {
+  "id": "P0000555",
+  "points": 300,
+  "subject": "Caño Cristales red riverbed",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo of Caño Cristales, the 'River of Five Colours' in the Serranía de la Macarena in Colombia, where the riverbed turns bright red in the second half of the year.",
+  "hint": "Look at the falling drops of water.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What gives this river its bright red colour?",
+   "options": [
+    "Plants on the riverbed",
+    "Iron in the rocks",
+    "Volcanic minerals",
+    "Red sand"
+   ],
+   "correct_answer": "Plants on the riverbed",
+   "acceptable_answers": [],
+   "explanation": "The red colour comes from the water plant Rhyncholacis clavigera (Macarenia clavigera) growing on the riverbed.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Ricardo Gonzalez Arango",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1o_cristales.jpg",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "file": "P0000555_708c098b.jpg"
+  },
+  "source": {
+   "title": "Caño Cristales",
+   "url": "https://en.wikipedia.org/wiki/Ca%C3%B1o_Cristales"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية لنهر كانيو كريستاليس، «نهر الألوان الخمسة» في جبال ماكارينا بكولومبيا، حيث يتحول قاع النهر إلى الأحمر الزاهي في النصف الثاني من العام.",
+   "hint": "انظر إلى قطرات الماء المتساقطة.",
+   "bonus": {
+    "question": "ما الذي يمنح هذا النهر لونه الأحمر الزاهي؟",
+    "options": [
+     "نباتات على قاع النهر",
+     "الحديد في الصخور",
+     "معادن بركانية",
+     "رمل أحمر"
+    ],
+    "correct_answer": "نباتات على قاع النهر",
+    "acceptable_answers": [],
+    "explanation": "يأتي اللون الأحمر من النبات المائي ماكارينيا كلافيغيرا الذي ينمو على قاع النهر."
+   }
+  }
+ },
+ {
+  "id": "P0000556",
+  "points": 300,
+  "subject": "Zhangye Danxia striped hills",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo of the striped rock hills of Zhangye National Geopark in Gansu, China, famous for its layers of red, orange and cream-coloured rock.",
+  "hint": "Look at the stripes in the hills.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Zhangye National Geopark became a UNESCO Global Geopark in 2019.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Zhangye National Geopark, known for its colourful rock formations, became a UNESCO Global Geopark in 2019.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "iamangela9",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Danxia-landform-1562852.jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "file": "P0000556_e40636ee.jpg"
+  },
+  "source": {
+   "title": "Zhangye National Geopark",
+   "url": "https://en.wikipedia.org/wiki/Zhangye_National_Geopark"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية للتلال الصخرية المخططة في منتزه تشانغيه الجيولوجي الوطني في مقاطعة قانسو بالصين، المشهور بطبقات صخوره الحمراء والبرتقالية والكريمية.",
+   "hint": "انظر إلى الخطوط في التلال.",
+   "bonus": {
+    "question": "أصبح منتزه تشانغيه الجيولوجي الوطني منتزهًا جيولوجيًا عالميًا لدى اليونسكو عام 2019.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أصبح منتزه تشانغيه المشهور بتكويناته الصخرية الملوّنة منتزهًا جيولوجيًا عالميًا لدى اليونسكو عام 2019."
+   }
+  }
+ },
+ {
+  "id": "P0000557",
+  "points": 300,
+  "subject": "Fly Geyser, Nevada",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo of Fly Geyser in the Nevada desert, USA: hot water sprays from a mound coloured red, orange and green by heat-loving microbes.",
+  "hint": "Look at the spray of water above the mound.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Fly Geyser is about 50 metres tall.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Fly Geyser is small: about 1.5 metres high and 3.7 metres wide, counting its mound.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 773,
+   "author": "Jeremy C. Munns",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fly_geyser.jpg",
+   "focus": [
+    0.33,
+    0.42
+   ],
+   "file": "P0000557_46d0dbb2.jpg"
+  },
+  "source": {
+   "title": "Fly Geyser",
+   "url": "https://en.wikipedia.org/wiki/Fly_Geyser"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية لنبع فلاي الحار في صحراء نيفادا بالولايات المتحدة: يندفع الماء الساخن من كومة صخرية لوّنتها ميكروبات محبة للحرارة بالأحمر والبرتقالي والأخضر.",
+   "hint": "انظر إلى رذاذ الماء فوق الكومة.",
+   "bonus": {
+    "question": "يبلغ ارتفاع نبع فلاي الحار نحو 50 مترًا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "نبع فلاي صغير: ارتفاعه نحو 1.5 متر وعرضه نحو 3.7 أمتار مع الكومة التي يقوم عليها."
+   }
+  }
+ },
+ {
+  "id": "P0000558",
+  "points": 300,
+  "subject": "Grand Prismatic Spring from the air",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real aerial photo of the Grand Prismatic Spring in Wyoming, USA: heat-loving microbes paint rings of orange and yellow around its deep blue water.",
+  "hint": "Look at the ripples and streaks in the water.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which US national park is the Grand Prismatic Spring?",
+   "options": [
+    "Yellowstone",
+    "Yosemite",
+    "Grand Canyon",
+    "Zion"
+   ],
+   "correct_answer": "Yellowstone",
+   "acceptable_answers": [],
+   "explanation": "The Grand Prismatic Spring is the largest hot spring in Yellowstone National Park and the third largest in the world.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 680,
+   "author": "Carsten Steger",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Grand_Prismatic_Spring_(view_from_the_south).jpg",
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "file": "P0000558_f30bdbfd.jpg"
+  },
+  "source": {
+   "title": "Grand Prismatic Spring",
+   "url": "https://en.wikipedia.org/wiki/Grand_Prismatic_Spring"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة جوية حقيقية لينبوع غراند بريزماتيك الحار في ولاية وايومنغ الأمريكية: تلوّن ميكروبات محبة للحرارة حلقات برتقالية وصفراء حول مائه الأزرق العميق.",
+   "hint": "انظر إلى التموجات والخطوط في الماء.",
+   "bonus": {
+    "question": "في أي منتزه وطني أمريكي يقع ينبوع غراند بريزماتيك؟",
+    "options": [
+     "يلوستون",
+     "يوسميتي",
+     "غراند كانيون",
+     "زايون"
+    ],
+    "correct_answer": "يلوستون",
+    "acceptable_answers": [],
+    "explanation": "ينبوع غراند بريزماتيك أكبر ينبوع حار في منتزه يلوستون الوطني، وثالث أكبر ينبوع حار في العالم."
+   }
+  }
+ },
+ {
+  "id": "P0000559",
+  "points": 300,
+  "subject": "Rainbow eucalyptus bark (Maui)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo of the bark of a rainbow eucalyptus on Maui's Road to Hana in Hawaii; its peeling bark really shows stripes of green, orange, red and grey.",
+  "hint": "Look at the edges of the coloured stripes.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The rainbow eucalyptus is one of the few eucalyptus species that grows naturally in rainforest.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Eucalyptus deglupta is one of very few eucalyptus species that usually occurs in rainforest; it is native to the Philippines, Indonesia and Papua New Guinea.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Paxson Woelber",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rainbow_Eucalyptus_Maui.jpg",
+   "focus": [
+    0.3,
+    0.4
+   ],
+   "file": "P0000559_1b5f0983.jpg"
+  },
+  "source": {
+   "title": "Eucalyptus deglupta",
+   "url": "https://en.wikipedia.org/wiki/Eucalyptus_deglupta"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية للحاء شجرة الكافور قوس قزح على طريق هانا في جزيرة ماوي بهاواي؛ فلحاؤها المتقشر يُظهر فعلًا خطوطًا خضراء وبرتقالية وحمراء ورمادية.",
+   "hint": "انظر إلى حواف الخطوط الملوّنة.",
+   "bonus": {
+    "question": "الكافور قوس قزح من الأنواع القليلة من الكافور التي تنمو طبيعيًا في الغابات المطيرة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الكافور قوس قزح من الأنواع القليلة جدًا من الكافور التي تعيش عادةً في الغابات المطيرة، وموطنه الفلبين وإندونيسيا وبابوا غينيا الجديدة."
+   }
+  }
+ },
+ {
+  "id": "P0000560",
+  "points": 400,
+  "subject": "Woman hugging a dog (Adobe Firefly)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This woman does not exist: Adobe Firefly made the picture. It is very lifelike, but the dog's paws are oddly shaped where they rest on her arm.",
+  "hint": "Look at the dog's paws on her arm.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Adobe's Firefly AI tools can be used inside Photoshop.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Firefly is part of Adobe Creative Cloud and is used in apps such as Photoshop, Premiere Pro and InDesign.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "Adobe Firefly Image 3, prompted by Jiří Vedral",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Adobe_Firefly_generated_realistic_portrait.jpg",
+   "focus": [
+    0.6,
+    0.32
+   ],
+   "file": "P0000560_6ebae652.jpg"
+  },
+  "source": {
+   "title": "Adobe Firefly",
+   "url": "https://en.wikipedia.org/wiki/Adobe_Firefly"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذه المرأة لا وجود لها: صنع الصورة Adobe Firefly. هي واقعية جدًا، لكن كفّي الكلب بشكل غريب حيث تستندان إلى ذراعها.",
+   "hint": "انظر إلى كفّي الكلب على ذراعها.",
+   "bonus": {
+    "question": "يمكن استخدام أدوات Firefly للذكاء الاصطناعي من أدوبي داخل برنامج فوتوشوب.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "Firefly جزء من حزمة Adobe Creative Cloud ويُستخدم في برامج مثل فوتوشوب وبريمير برو وإن ديزاين."
+   }
+  }
+ },
+ {
+  "id": "P0000561",
+  "points": 400,
+  "subject": "Lavender ice cream (AI)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This bowl of lavender ice cream is AI-generated: it is very convincing, but every scoop has the same texture and the lavender buds sit on top like stickers, without sinking into the ice cream.",
+  "hint": "Look at the small flower buds on the scoops.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Lavender belongs to the same plant family as mint and sage.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Lavender (Lavandula) is in the family Lamiaceae, the mint or sage family.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "SNRTZ",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Levendul%C3%A1s_fagylalt.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000561_720bddf6.jpg"
+  },
+  "source": {
+   "title": "Lavandula",
+   "url": "https://en.wikipedia.org/wiki/Lavandula"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذا الوعاء من آيس كريم اللافندر مصنوع بالذكاء الاصطناعي: هو مقنع جدًا، لكن لكل الكرات الملمس نفسه، وبراعم اللافندر ملتصقة فوقها كالملصقات دون أن تغوص فيها.",
+   "hint": "انظر إلى براعم الزهر الصغيرة على الكرات.",
+   "bonus": {
+    "question": "ينتمي اللافندر (الخزامى) إلى الفصيلة النباتية نفسها التي ينتمي إليها النعناع والمريمية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "اللافندر جنس من الفصيلة الشفوية، وهي فصيلة النعناع والمريمية."
+   }
+  }
+ },
+ {
+  "id": "P0000562",
+  "points": 400,
+  "subject": "Black cat in an empty room (Gemini)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This black cat was made with Google's Gemini: it looks like a studio photo, but the cat is too perfectly smooth, its tail ends in a blurry blob, and the room is empty and featureless.",
+  "hint": "Look at the tip of the tail.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Google's Gemini chatbot was originally called Cortana.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Gemini was originally called Bard; Cortana was Microsoft's assistant.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 524,
+   "author": "gemini",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chat_mandalay.jpg",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "file": "P0000562_5fa9cb40.jpg"
+  },
+  "source": {
+   "title": "Google Gemini",
+   "url": "https://en.wikipedia.org/wiki/Google_Gemini"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "صُنعت هذه القطة السوداء بـGemini من غوغل: تبدو كصورة استوديو، لكن القطة ناعمة بشكل مثالي أكثر من اللازم، وذيلها ينتهي بكتلة ضبابية، والغرفة فارغة بلا تفاصيل.",
+   "hint": "انظر إلى طرف الذيل.",
+   "bonus": {
+    "question": "كان اسم روبوت المحادثة Gemini من غوغل في الأصل «كورتانا».",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان اسم Gemini في الأصل «بارد» (Bard)، أما «كورتانا» فمساعد شركة مايكروسوفت."
+   }
+  }
+ },
+ {
+  "id": "P0000563",
+  "points": 400,
+  "subject": "Mandarinfish",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real underwater photo of a mandarinfish taken at Anilao in the Philippines; its swirling blue, orange and green pattern is completely natural.",
+  "hint": "Look at the fins and the coral behind the fish.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The mandarinfish lives naturally in the Atlantic Ocean.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The mandarinfish is native to the Pacific, from the Ryukyu Islands south to Australia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pez_mandar%C3%ADn_(Synchiropus_splendidus),_Anilao,_Filipinas,_2023-08-24,_DD_234.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "file": "P0000563_52e4d643.jpg"
+  },
+  "source": {
+   "title": "Synchiropus splendidus",
+   "url": "https://en.wikipedia.org/wiki/Synchiropus_splendidus"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية تحت الماء لسمكة الماندرين التُقطت في أنيلاو بالفلبين؛ ونقوشها الملتفة الزرقاء والبرتقالية والخضراء طبيعية تمامًا.",
+   "hint": "انظر إلى الزعانف والمرجان خلف السمكة.",
+   "bonus": {
+    "question": "تعيش سمكة الماندرين طبيعيًا في المحيط الأطلسي.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "موطن سمكة الماندرين المحيط الهادئ، من جزر ريوكيو جنوبًا حتى أستراليا."
+   }
+  }
+ },
+ {
+  "id": "P0000564",
+  "points": 400,
+  "subject": "Zhangjiajie sandstone pillars",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo taken at dawn in Zhangjiajie National Forest Park, where thousands of tall sandstone pillars stand topped with pine trees.",
+  "hint": "Look at the trees growing on top of the pillars.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country are these sandstone pillars?",
+   "options": [
+    "China",
+    "Vietnam",
+    "Thailand",
+    "Laos"
+   ],
+   "correct_answer": "China",
+   "acceptable_answers": [],
+   "explanation": "Zhangjiajie National Forest Park is in Hunan Province, China.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Dcpeets",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zhangjiajie_at_dawn_1.jpg",
+   "focus": [
+    0.44,
+    0.3
+   ],
+   "file": "P0000564_28e0ffe6.jpg"
+  },
+  "source": {
+   "title": "Zhangjiajie National Forest Park",
+   "url": "https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية التُقطت عند الفجر في حديقة تشانغجياجيه الوطنية للغابات، حيث تنتصب آلاف الأعمدة الشاهقة من الحجر الرملي وعلى قممها أشجار الصنوبر.",
+   "hint": "انظر إلى الأشجار النامية فوق الأعمدة.",
+   "bonus": {
+    "question": "في أي دولة تقع هذه الأعمدة الرملية؟",
+    "options": [
+     "الصين",
+     "فيتنام",
+     "تايلاند",
+     "لاوس"
+    ],
+    "correct_answer": "الصين",
+    "acceptable_answers": [],
+    "explanation": "تقع حديقة تشانغجياجيه الوطنية للغابات في مقاطعة هونان بالصين."
+   }
+  }
+ },
+ {
+  "id": "P0000565",
+  "points": 500,
+  "subject": "Green apple still life (Midjourney)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This is a Midjourney image, not a photo: it looks like a studio still life, and only small things give it away, such as the too-regular dots on the skin and the cloth weave that bends and blurs oddly.",
+  "hint": "Look at the weave of the cloth under the fruit.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The green Granny Smith apple originated in Australia.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Granny Smith cultivar originated in Australia in 1868 and is named after Maria Ann Smith.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Midjourney; prompted by The masketta man",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Green_apple_gen.png",
+   "focus": [
+    0.52,
+    0.5
+   ],
+   "file": "P0000565_a94018e3.jpg"
+  },
+  "source": {
+   "title": "Granny Smith",
+   "url": "https://en.wikipedia.org/wiki/Granny_Smith"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة من Midjourney وليست صورة فوتوغرافية: تبدو كصورة استوديو، ولا يكشفها إلا تفاصيل صغيرة مثل النقاط المنتظمة أكثر من اللازم على القشرة ونسيج القماش الذي ينحني ويتشوش بشكل غريب.",
+   "hint": "انظر إلى نسيج القماش تحت الثمرة.",
+   "bonus": {
+    "question": "نشأ تفاح غراني سميث الأخضر في أستراليا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "نشأ صنف غراني سميث في أستراليا عام 1868، وسُمّي باسم ماريا آن سميث."
+   }
+  }
+ },
+ {
+  "id": "P0000566",
+  "points": 500,
+  "subject": "Elderly tailor at a shop window (FLUX)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This tailor never existed: the picture was made with the AI model Flux. It is very convincing, but he holds a pen and the scissors at the same time in an odd way, and the shop sign across the street is garbled.",
+  "hint": "Look at the hands, the scissors and the shop signs.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Flux image models are made by Black Forest Labs, a company based in Germany.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Flux is developed by Black Forest Labs in Freiburg im Breisgau, Germany, founded by former Stability AI employees.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 720,
+   "author": "Flux using ComfyUI",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:FLUX_P2-2.png",
+   "focus": [
+    0.3,
+    0.3
+   ],
+   "file": "P0000566_5ad2740b.jpg"
+  },
+  "source": {
+   "title": "Flux (text-to-image model)",
+   "url": "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذا الخيّاط لا وجود له: صُنعت الصورة بنموذج الذكاء الاصطناعي Flux. هي مقنعة جدًا، لكنه يمسك القلم والمقص معًا بطريقة غريبة، ولافتة المتجر المقابل مشوّهة الحروف.",
+   "hint": "انظر إلى اليدين والمقص ولافتات المحلات.",
+   "bonus": {
+    "question": "تطوّر نماذج الصور Flux شركةُ بلاك فورست لابز ومقرها ألمانيا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تطوّر Flux شركة بلاك فورست لابز في مدينة فرايبورغ الألمانية، وقد أسسها موظفون سابقون في Stability AI."
+   }
+  }
+ },
+ {
+  "id": "P0000567",
+  "points": 500,
+  "subject": "Glowing blue waves (bioluminescence)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real night photo of Torrey Pines State Beach in San Diego, California: tiny algae in the sea give off light, so the breaking waves glow blue.",
+  "hint": "Check how the blue light sits on the waves.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Fireflies also make their own light by bioluminescence.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Bioluminescence is light made by living things; it occurs in fireflies as well as in sea algae, fungi and bacteria.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Saltytog",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bioluminescence_in_San_Diego.jpg",
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "file": "P0000567_a8f7e2ba.jpg"
+  },
+  "source": {
+   "title": "Bioluminescence",
+   "url": "https://en.wikipedia.org/wiki/Bioluminescence"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة ليلية حقيقية لشاطئ توري باينز في سان دييغو بولاية كاليفورنيا: تُطلق طحالب دقيقة في البحر ضوءًا، فتتوهج الأمواج المتكسرة باللون الأزرق.",
+   "hint": "تحقّق من موضع الضوء الأزرق على الأمواج.",
+   "bonus": {
+    "question": "تُنتج اليراعات (الحباحب) ضوءها أيضًا بالتلألؤ الحيوي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "التلألؤ الحيوي ضوء تُنتجه الكائنات الحية، ويوجد في اليراعات كما في الطحالب البحرية وبعض الفطريات والبكتيريا."
+   }
+  }
+ },
+ {
+  "id": "P0000568",
+  "points": 500,
+  "subject": "Blue sea dragon (Glaucus atlanticus)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo of a blue sea dragon, a sea slug about 35 mm long that washed up on a beach in Queensland, Australia, photographed on a white background.",
+  "hint": "Look at the shadows under the animal's 'fingers'.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The blue sea dragon feeds on the venomous Portuguese man o' war.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Glaucus atlanticus eats the Portuguese man o' war and stores its stinging cells for its own defence.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 994,
+   "author": "Taro Taylor from Sydney, Australia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Glaucus_atlanticus_1_cropped.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000568_a657ec0f.jpg"
+  },
+  "source": {
+   "title": "Glaucus atlanticus",
+   "url": "https://en.wikipedia.org/wiki/Glaucus_atlanticus"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية لتنين البحر الأزرق، وهو بزّاق بحري طوله نحو 35 ملم جرفه الموج إلى شاطئ في كوينزلاند بأستراليا، وقد صُوّر على خلفية بيضاء.",
+   "hint": "انظر إلى الظلال تحت «أصابع» الحيوان.",
+   "bonus": {
+    "question": "يتغذى تنين البحر الأزرق على قنديل «رجل الحرب البرتغالي» السام.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يأكل تنين البحر الأزرق قنديل «رجل الحرب البرتغالي» ويخزّن خلاياه اللاسعة في جسمه ليدافع بها عن نفسه."
+   }
+  }
+ },
+ {
+  "id": "P0000569",
+  "points": 500,
+  "subject": "Marble Caves of General Carrera Lake",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo of the Marble Caves (Catedral de Mármol) in Chilean Patagonia, where lake water has carved the marble into smooth swirls above turquoise water.",
+  "hint": "Look at the patterns carved in the rock.",
+  "bonus": {
+   "type": "true_false",
+   "question": "General Carrera Lake, home of the Marble Caves, is shared by Chile and Argentina.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "General Carrera Lake is a deep glacial lake in Patagonia shared by Chile and Argentina, where it is called Lake Buenos Aires.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Wescottm",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cuevas_de_M%C3%A1rmol_-_Marble_Caves,_Blue_Water,_Patagonia,_Chile.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000569_e4748ab8.jpg"
+  },
+  "source": {
+   "title": "General Carrera Lake",
+   "url": "https://en.wikipedia.org/wiki/General_Carrera_Lake"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T08:47:44",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية لكهوف الرخام (كاتدرائية الرخام) في باتاغونيا التشيلية، حيث نحتت مياه البحيرة الرخام في دوّامات ناعمة فوق ماء فيروزي.",
+   "hint": "انظر إلى النقوش المحفورة في الصخر.",
+   "bonus": {
+    "question": "بحيرة الجنرال كاريرا، موطن كهوف الرخام، مشتركة بين تشيلي والأرجنتين.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "بحيرة الجنرال كاريرا بحيرة جليدية عميقة في باتاغونيا تتقاسمها تشيلي والأرجنتين، وتُسمّى في الأرجنتين بحيرة بوينس آيرس."
+   }
+  }
+ }
+]

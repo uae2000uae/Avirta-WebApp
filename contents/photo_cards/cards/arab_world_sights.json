@@ -1,0 +1,434 @@
+[
+ {
+  "id": "P0000007",
+  "points": 100,
+  "subject": "Burj Khalifa",
+  "type": "multiple_choice",
+  "question": "In which city is this skyscraper?",
+  "options": [
+   "Dubai",
+   "Abu Dhabi",
+   "Doha",
+   "Riyadh"
+  ],
+  "correct_answer": "Dubai",
+  "acceptable_answers": [],
+  "explanation": "The Burj Khalifa is in Dubai, United Arab Emirates.",
+  "hint": "It has been the world's tallest building since it opened in 2010.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This building is more than 800 metres tall.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Burj Khalifa is 828 metres tall.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 641,
+   "author": "imran shahabuddin",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000007.jpg"
+  },
+  "source": {
+   "title": "Burj Khalifa",
+   "url": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:35",
+  "ar": {
+   "question": "في أي مدينة تقع ناطحة السحاب هذه؟",
+   "options": [
+    "دبي",
+    "أبوظبي",
+    "الدوحة",
+    "الرياض"
+   ],
+   "correct_answer": "دبي",
+   "acceptable_answers": [],
+   "explanation": "يقع برج خليفة في دبي بالإمارات العربية المتحدة.",
+   "hint": "إنه أطول مبنى في العالم منذ افتتاحه عام 2010.",
+   "bonus": {
+    "question": "يزيد ارتفاع هذا المبنى على 800 متر.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يبلغ ارتفاع برج خليفة 828 مترًا."
+   }
+  }
+ },
+ {
+  "id": "P0000008",
+  "points": 200,
+  "subject": "Great Sphinx of Giza",
+  "type": "multiple_choice",
+  "question": "What is this monument called?",
+  "options": [
+   "Great Sphinx of Giza",
+   "Colossi of Memnon",
+   "Abu Simbel",
+   "Luxor Temple"
+  ],
+  "correct_answer": "Great Sphinx of Giza",
+  "acceptable_answers": [],
+  "explanation": "The Great Sphinx of Giza stands on the Giza plateau in Egypt.",
+  "hint": "It has the body of a lion and a human head.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was carved out of the limestone bedrock of the site.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Sphinx was cut from the bedrock of the Giza plateau.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 596,
+   "author": "Hesham Ebaid",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sphinx_with_the_third_pyramid.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000008.jpg"
+  },
+  "source": {
+   "title": "Great Sphinx of Giza",
+   "url": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:37",
+  "ar": {
+   "question": "ما اسم هذا النصب؟",
+   "options": [
+    "أبو الهول بالجيزة",
+    "تمثالا ممنون",
+    "أبو سمبل",
+    "معبد الأقصر"
+   ],
+   "correct_answer": "أبو الهول بالجيزة",
+   "acceptable_answers": [],
+   "explanation": "يقع تمثال أبو الهول على هضبة الجيزة في مصر.",
+   "hint": "له جسم أسد ورأس إنسان.",
+   "bonus": {
+    "question": "نُحت من الصخر الجيري الأصلي للموقع.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "نُحت أبو الهول من الصخر الأصلي لهضبة الجيزة."
+   }
+  }
+ },
+ {
+  "id": "P0000009",
+  "points": 300,
+  "subject": "Petra",
+  "type": "multiple_choice",
+  "question": "In which country is this ancient rock-cut city?",
+  "options": [
+   "Jordan",
+   "Egypt",
+   "Syria",
+   "Saudi Arabia"
+  ],
+  "correct_answer": "Jordan",
+  "acceptable_answers": [],
+  "explanation": "This rock-cut city is in southern Jordan.",
+  "hint": "It is often called the Rose City.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which people carved this city out of the rock?",
+   "options": [
+    "Nabataeans",
+    "Phoenicians",
+    "Sumerians",
+    "Hittites"
+   ],
+   "correct_answer": "Nabataeans",
+   "acceptable_answers": [],
+   "points": 100,
+   "explanation": "Petra was the capital of the Nabataean kingdom. The photo shows Ad Deir, the Monastery."
+  },
+  "photo": {
+   "width": 960,
+   "height": 640,
+   "author": "Azurfrog",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000009.jpg"
+  },
+  "source": {
+   "title": "Petra",
+   "url": "https://en.wikipedia.org/wiki/Petra"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:38",
+  "ar": {
+   "question": "في أي بلد تقع هذه المدينة القديمة المنحوتة في الصخر؟",
+   "options": [
+    "الأردن",
+    "مصر",
+    "سوريا",
+    "السعودية"
+   ],
+   "correct_answer": "الأردن",
+   "acceptable_answers": [],
+   "explanation": "تقع هذه المدينة المنحوتة في الصخر جنوب الأردن.",
+   "hint": "كثيرًا ما تُسمّى المدينة الوردية.",
+   "bonus": {
+    "question": "أي شعب نحت هذه المدينة في الصخر؟",
+    "options": [
+     "الأنباط",
+     "الفينيقيون",
+     "السومريون",
+     "الحيثيون"
+    ],
+    "correct_answer": "الأنباط",
+    "acceptable_answers": [],
+    "explanation": "كانت البتراء عاصمة مملكة الأنباط، وتُظهر الصورة الدير."
+   }
+  }
+ },
+ {
+  "id": "P0000010",
+  "points": 300,
+  "subject": "Dome of the Rock",
+  "type": "multiple_choice",
+  "question": "In which city is this shrine?",
+  "options": [
+   "Jerusalem",
+   "Damascus",
+   "Cairo",
+   "Baghdad"
+  ],
+  "correct_answer": "Jerusalem",
+  "acceptable_answers": [],
+  "explanation": "The Dome of the Rock is in the Old City of Jerusalem.",
+  "hint": "It stands on the compound known as al-Haram al-Sharif.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Under which caliphate was it built?",
+   "options": [
+    "Umayyad",
+    "Abbasid",
+    "Fatimid",
+    "Ottoman"
+   ],
+   "correct_answer": "Umayyad",
+   "acceptable_answers": [],
+   "explanation": "It was completed in 691-692 under the Umayyad caliph Abd al-Malik.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 648,
+   "author": "Ludvig14",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem_DomeoftheRock_J65_(cropped).JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000010.jpg"
+  },
+  "source": {
+   "title": "Dome of the Rock",
+   "url": "https://en.wikipedia.org/wiki/Dome_of_the_Rock"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:39",
+  "ar": {
+   "question": "في أي مدينة يقع هذا المعلم الديني؟",
+   "options": [
+    "القدس",
+    "دمشق",
+    "القاهرة",
+    "بغداد"
+   ],
+   "correct_answer": "القدس",
+   "acceptable_answers": [],
+   "explanation": "تقع قبة الصخرة في البلدة القديمة بالقدس.",
+   "hint": "تقوم في الساحة المعروفة بالحرم الشريف.",
+   "bonus": {
+    "question": "في عهد أي خلافة بُنيت؟",
+    "options": [
+     "الأموية",
+     "العباسية",
+     "الفاطمية",
+     "العثمانية"
+    ],
+    "correct_answer": "الأموية",
+    "acceptable_answers": [],
+    "explanation": "اكتمل بناؤها عام 691-692 في عهد الخليفة الأموي عبد الملك بن مروان."
+   }
+  }
+ },
+ {
+  "id": "P0000011",
+  "points": 400,
+  "subject": "Baalbek",
+  "type": "multiple_choice",
+  "question": "In which country are these Roman temple ruins?",
+  "options": [
+   "Lebanon",
+   "Syria",
+   "Jordan",
+   "Tunisia"
+  ],
+  "correct_answer": "Lebanon",
+  "acceptable_answers": [],
+  "explanation": "Baalbek is in the Beqaa Valley of Lebanon.",
+  "hint": "The site lies in the Beqaa Valley.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The temple in this photo is known as the Temple of Bacchus.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Temple of Bacchus at Baalbek is one of the best preserved Roman temples.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 718,
+   "author": "Lodo from Moscow, Russia",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Bacchus,_Baalbek,_Lebanon_(49890013476).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000011.jpg"
+  },
+  "source": {
+   "title": "Baalbek",
+   "url": "https://en.wikipedia.org/wiki/Baalbek"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:41",
+  "ar": {
+   "question": "في أي بلد تقع أطلال هذا المعبد الروماني؟",
+   "options": [
+    "لبنان",
+    "سوريا",
+    "الأردن",
+    "تونس"
+   ],
+   "correct_answer": "لبنان",
+   "acceptable_answers": [],
+   "explanation": "تقع بعلبك في سهل البقاع بلبنان.",
+   "hint": "يقع الموقع في سهل البقاع.",
+   "bonus": {
+    "question": "يُعرف المعبد الذي في هذه الصورة باسم معبد باخوس.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "معبد باخوس في بعلبك من أفضل المعابد الرومانية حفظًا."
+   }
+  }
+ },
+ {
+  "id": "P0000012",
+  "points": 500,
+  "subject": "Great Mosque of Kairouan",
+  "type": "multiple_choice",
+  "question": "In which country is this mosque?",
+  "options": [
+   "Tunisia",
+   "Morocco",
+   "Algeria",
+   "Libya"
+  ],
+  "correct_answer": "Tunisia",
+  "acceptable_answers": [],
+  "explanation": "This mosque is in Tunisia. It is one of the oldest mosques in North Africa.",
+  "hint": "It stands in a city that was once the capital of Ifriqiya.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who founded this mosque in the year 670?",
+   "options": [
+    "Uqba ibn Nafi",
+    "Tariq ibn Ziyad",
+    "Musa ibn Nusayr",
+    "Amr ibn al-As"
+   ],
+   "correct_answer": "Uqba ibn Nafi",
+   "acceptable_answers": [],
+   "points": 100,
+   "explanation": "The Great Mosque of Kairouan was founded by Uqba ibn Nafi in 670 and is also called the Mosque of Uqba."
+  },
+  "photo": {
+   "width": 960,
+   "height": 665,
+   "author": "MAREK SZAREJKO from CLONMEL, IRELAND - POLAND",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_Panorama_-_Grande_Mosqu%C3%A9e_de_Kairouan_Panorama.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000012.jpg"
+  },
+  "source": {
+   "title": "Great Mosque of Kairouan",
+   "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Kairouan"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T01:53:42",
+  "ar": {
+   "question": "في أي بلد يقع هذا المسجد؟",
+   "options": [
+    "تونس",
+    "المغرب",
+    "الجزائر",
+    "ليبيا"
+   ],
+   "correct_answer": "تونس",
+   "acceptable_answers": [],
+   "explanation": "يقع هذا المسجد في تونس، وهو من أقدم المساجد في شمال أفريقيا.",
+   "hint": "يقع في مدينة كانت يومًا عاصمة إفريقية.",
+   "bonus": {
+    "question": "من أسس هذا المسجد عام 670؟",
+    "options": [
+     "عقبة بن نافع",
+     "طارق بن زياد",
+     "موسى بن نصير",
+     "عمرو بن العاص"
+    ],
+    "correct_answer": "عقبة بن نافع",
+    "acceptable_answers": [],
+    "explanation": "أسس عقبة بن نافع جامع القيروان الكبير عام 670، ويُسمّى أيضًا جامع عقبة."
+   }
+  }
+ }
+]

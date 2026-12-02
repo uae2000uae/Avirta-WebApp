@@ -28,6 +28,7 @@ This document defines the core specifications, design guidelines, and system cod
    - [PRJ-011: Game Room Persistence Across Instances](#prj-011-game-room-persistence-across-instances)
    - [PRJ-013: Who is the Fastest Game Mode](#prj-013-who-is-the-fastest-game-mode)
    - [PRJ-017: Turn-Based Quiz Stage Games (Survival, The Ladder)](#prj-017-turn-based-quiz-stage-games-survival-the-ladder)
+   - [PRJ-019: Photo Wall Game and Photo Cards](#prj-019-photo-wall-game-and-photo-cards)
 5. [Frontend Polling, Navigation & UI Rules](#5-frontend-polling-navigation--ui-rules)
    - [PRJ-008: Guest Player Navigation Restrictions](#prj-008-guest-player-navigation-restrictions)
    - [PRJ-009: Dynamic Game Board Updates](#prj-009-dynamic-game-board-updates)
@@ -395,7 +396,7 @@ This document defines the core specifications, design guidelines, and system cod
 
 * **Rule**: Turn-based trivia games run by the host on one stage share the `contents/quiz_stage` base. One player at a time gets a question; the host shows it, records the answer, and moves the game on. Each game lives in its own module and only defines its own rules.
 * **Games**:
-  * **Survival** (`contents/survival`): every player starts with the same number of lives (1–5, chosen by the host). A wrong answer costs a life; a player with no lives is out. There are no points and no score is shown: only lives count. Questions go from the easiest to the hardest. The last player standing wins; if the questions run out first, the player with the most lives left wins.
+  * **Survival** (`contents/survival`): every player starts with the same number of lives (3–5, chosen by the host). A wrong answer costs a life; a player with no lives is out. There are no points and no score is shown: only lives count. Questions go from the easiest to the hardest. The last player standing wins; if the questions run out first, the player with the most lives left wins.
   * **The Ladder** (`contents/ladder`): on their turn a player climbs questions worth more points each time. Each correct answer adds its points to the turn's pot. After a correct answer the player banks the pot (ending the turn) or climbs. A wrong answer loses the pot. Reaching the top banks automatically. After the chosen number of rounds (1–5), the most banked points wins.
 * **Implementation Requirements**:
   1. A game's room class extends `QuizStageRoom` (`contents/quiz_stage/quiz_room.py`), which extends `GameRoom`, and sets `GAME_KEY`, `GAME_TITLE` and `PLAY_ENDPOINT`.
@@ -411,9 +412,41 @@ This document defines the core specifications, design guidelines, and system cod
   11. In the player table the row of the player whose turn it is is highlighted (`tr.is-turn`); no "turn" tag is shown.
   12. On a phone in landscape (`html.fit-stage`) the stage and the player table sit side by side so the whole game fits one screen without scrolling.
   13. Above the question a five-bar difficulty gauge (`.level-gauge`) shows the question's level, 1 to 5 (points / 100, PRJ-002): bars are lit up to the level and all take the level's colour (`--level-1` green to `--level-5` red). In games with points the gauge carries the points value in its last lit bar and no separate points line is shown; Survival shows the bars only.
+  14. Beside the scoreboard a game card lists, one compact row each (English title | value | Arabic title), the Host, the question count and the game's own figures (`_chips`, e.g. Round and At risk in The Ladder). The Room ID is not in the card: on every game page it sits on top of the QR code, with the copy-link icon beside it. Who is the fastest has the same card on the right of its question: Host, Categories and Point values, then under a brass hairline the Category, Question count and Points of the question on stage.
 * **Rationale**:
   * New turn-based games need only their own rules, so they stay small and consistent with each other.
   * One shared, tested flow for questions, answers, timing and events reduces bugs.
+
+### PRJ-019: Photo Wall Game and Photo Cards
+
+* **Rule**: Photo Wall is the photo-based game. Its content is *photo cards* (one photo with a main question, an optional bonus question and an optional hint), kept in their own store apart from the question bank. The game is a quiz stage game (PRJ-017, PRJ-018); only its own rules live in `contents/photowall`.
+* **The game**:
+  * A wall of face-down numbered tiles, a column per category, hardest first (PRJ-005). On their turn a player picks a tile; its photo appears zoomed in with the main question.
+  * **Zoom and hint**: the photo starts at zoom step 3. Each "Zoom Out" (two steps) and the text "Hint" lowers what the question is worth by 25% of the card's points, never below 25%.
+  * **Bonus**: a card's bonus question (100 points) is asked after the main one, with the whole photo and no zoom or hint. The host can switch bonus questions off when creating the room.
+  * **Who answers** (chosen when creating the room): `host` – the host records the current player's answer and only that player scores, and the bonus follows a correct answer; `phones` – every player answers on their own device, everyone who is right scores, the question closes when all have answered or the host reveals, and the turn only decides who picks the next tile.
+  * **Cards on the wall** (chosen when creating the room): least played first, shuffled, or the same cards as the last game ("Play again" carries them).
+* **Implementation Requirements**:
+  1. Photo cards live in `contents/photo_cards/cards/<category_id>.json` and their photos in `contents/photo_cards/images/<card_id>.<ext>`; all reading and writing goes through `questionmanagement/photo_cards.py` (`PhotoCardStore`). Card ids are `P` followed by 7 digits and are never reused. Photo cards are never put in `contents/questions`.
+  2. Categories are derived from the cards (PRJ-003). A card without its photo file is not playable.
+  3. The wall is built by the central board creator (PRJ-012) from the store, which offers the uploader's reading methods. Play counts go to the usage ledgers (`record_use`), once per card, when its main answer is revealed.
+  4. A photo is served by card id only (`/photowall/photo/<card_id>`). The subject's name, the photo's file name and the credit are never sent to the page before the answer is revealed; the credit (author, licence, source) comes with the answer, behind a small see-through "!" icon in the bottom right corner of the photo that shows it on hover or focus.
+  5. The question timer starts when the photo has loaded on the host's screen (`photo_ready`), not when the tile is picked. Zoom, hint and each player's answer are server state in the room, so every screen shows the same thing. A player may only do what `PhotoWallRoom.allows` permits; everything else is the host's.
+  6. Only freely reusable photos are stored: public domain, CC0, CC BY or CC BY-SA. Every card keeps the photo's author, licence and source address. Photos are fetched only over https from the hosts listed in `photo_sources.DOWNLOAD_HOSTS`, only as JPEG, PNG or WebP, and only up to `MAX_PHOTO_BYTES`.
+  7. New content sources are added in `questionmanagement/photo_sources.py` (`SOURCES`), returning the same candidate shape; nothing else changes.
+  8. **AI generation** (`questionmanagement/ai_engine/photo_generator.py`, admin page `/photo_cards`): subjects (typed or proposed by the AI) -> encyclopedia text and a free photo -> questions written from the text only -> every answer confirmed by an independent blind solver -> photos downloaded. The built-in AI reads text and never sees a photo, so it must not ask about visible details. Generated cards are saved only after the admin has reviewed them beside their photos.
+  9. Photo cards and photos are app data: they are listed in the GitHub sync and pull paths (PRJ-016) so they survive redeploys. The sync reads a data file only when it changed since it last matched GitHub (blob shas cached by size and modification time), so a large photo folder costs nothing at a game end.
+  10. **Two languages**: a card's top-level texts are in its `language`; a block named after the other language (`ar` or `en`) holds the same main question, hint and bonus question translated. Type, points and the order of the options are shared, so the right option sits at the same place and True/False answers are identical (`clean_translation` refuses a block that differs). The host picks the language on the create form; the wall, the availability counts and "same photos again" use only cards that have that language. Rooms restored from before this setting play in English.
+  11. Category names in both languages live in `contents/photo_cards/categories.json` (`{category_id: {"en", "ar"}}`); a category missing there is named from its id.
+  12. Photos are stored at most 1024 px on the long side (JPEG), to keep the repository and each deploy small.
+  13. AI-generated pictures are used only where the question is about that ("AI or Real Photo?"), and only ones that are themselves freely licensed on Commons (usually public domain), with their Commons page as the source.
+  14. The AI photo-card generator writes every card in English with its Arabic in `ar` in one request; the admin picks the category (from tags of the existing ones, or a new name) and a point value (100-500, or mixed). A card whose Arabic does not match is not offered.
+  15. A typed category name means the existing category with that id or name (`PhotoCardStore.category_id_for`), so "Movies & TV" is `movies_and_tv`; only an unknown name makes a new category.
+  16. Saved cards are edited on `/photo_cards/edit/<id>` through `PhotoCardStore.update_card`, which applies the same checks as adding (both languages, bonus, zoom point); a new photo is resized like the others and gets a new file name, so the game asks for it at a new address and no browser shows the old one.
+* **Rationale**:
+  * A separate store keeps photo questions out of the other games, where they would appear without their photo.
+  * Serving photos by card id and holding back the credit keeps the answer off the page.
+  * Checking licences and keeping credits lets the app reuse photos lawfully.
 
 ---
 

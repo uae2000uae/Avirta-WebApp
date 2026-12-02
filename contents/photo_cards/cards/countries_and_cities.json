@@ -1,0 +1,3500 @@
+[
+ {
+  "id": "P0000039",
+  "points": 100,
+  "subject": "Dubai (Dubai Marina skyline)",
+  "type": "text",
+  "question": "Which city's skyline is shown in this photo?",
+  "options": [],
+  "correct_answer": "Dubai",
+  "acceptable_answers": [
+   "Dubai Marina"
+  ],
+  "explanation": "These are the towers of Dubai Marina, including the twisting Cayan Tower, on the Gulf coast of Dubai.",
+  "hint": "The twisting tower turns 90 degrees from bottom to top, in a Gulf city famous for its skyscrapers.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Dubai is the capital of the United Arab Emirates.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The capital of the UAE is Abu Dhabi; Dubai is its largest city.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Norlando Pobre",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dubai_Marina_Skyline.jpg",
+   "focus": [
+    0.78,
+    0.42
+   ],
+   "file": "P0000039_fe6a9379.jpg"
+  },
+  "source": {
+   "title": "Dubai Marina",
+   "url": "https://en.wikipedia.org/wiki/Dubai_Marina"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:47",
+  "ar": {
+   "question": "لأي مدينة هذا الأفق الظاهر في الصورة؟",
+   "options": [],
+   "correct_answer": "دبي",
+   "acceptable_answers": [
+    "دبى",
+    "دبي مارينا",
+    "مرسى دبي"
+   ],
+   "explanation": "هذه أبراج مرسى دبي (دبي مارينا)، ومنها برج كيان الملتوي، على ساحل الخليج في دبي.",
+   "hint": "البرج الملتوي يدور 90 درجة من أسفله إلى أعلاه، في مدينة خليجية تشتهر بناطحات السحاب.",
+   "bonus": {
+    "question": "دبي هي عاصمة دولة الإمارات العربية المتحدة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "عاصمة الإمارات هي أبوظبي، أما دبي فهي أكبر مدنها."
+   }
+  }
+ },
+ {
+  "id": "P0000040",
+  "points": 100,
+  "subject": "Egypt (felucca on the Nile at Aswan)",
+  "type": "true_false",
+  "question": "This sailing boat is on the River Nile in Egypt.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "A felucca sails on the Nile at Aswan in southern Egypt, between palm-lined banks and desert hills.",
+  "hint": "Note the desert hills right behind the palm trees on the riverbank.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is this traditional wooden sailing boat of the Nile called?",
+   "options": [
+    "Canoe",
+    "Gondola",
+    "Felucca",
+    "Junk"
+   ],
+   "correct_answer": "Felucca",
+   "acceptable_answers": [],
+   "explanation": "The felucca, with its single large triangular sail, has carried people and goods on the Nile for centuries.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 642,
+   "author": "Przemyslaw \" Blueshade \" Idzkiewicz.",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aswan,_Elephantine,_felucca,_Egypt,_Oct_2004.jpg",
+   "focus": [
+    0.58,
+    0.5
+   ],
+   "file": "P0000040_3332913e.jpg"
+  },
+  "source": {
+   "title": "Felucca",
+   "url": "https://en.wikipedia.org/wiki/Felucca"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:47",
+  "ar": {
+   "question": "هذا القارب الشراعي في نهر النيل في مصر.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "فلوكة تبحر في النيل عند أسوان جنوب مصر، بين ضفاف تحفها أشجار النخيل وتلال صحراوية.",
+   "hint": "لاحظ التلال الصحراوية خلف أشجار النخيل مباشرة على ضفة النهر.",
+   "bonus": {
+    "question": "ما اسم هذا القارب الشراعي الخشبي التقليدي في النيل؟",
+    "options": [
+     "الكانو",
+     "الجندول",
+     "الفلوكة",
+     "الجنك"
+    ],
+    "correct_answer": "الفلوكة",
+    "acceptable_answers": [],
+    "explanation": "تنقل الفلوكة بشراعها المثلث الكبير الناس والبضائع في النيل منذ قرون."
+   }
+  }
+ },
+ {
+  "id": "P0000041",
+  "points": 100,
+  "subject": "Flag of Brazil",
+  "type": "multiple_choice",
+  "question": "Which country's flag is shown here?",
+  "options": [
+   "Guyana",
+   "Gabon",
+   "Jamaica",
+   "Brazil"
+  ],
+  "correct_answer": "Brazil",
+  "acceptable_answers": [],
+  "explanation": "Brazil's flag is green with a yellow diamond holding a blue globe of stars and a white motto band.",
+  "hint": "The starry blue globe shows the night sky over this South American country.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the motto on Brazil's flag, \"Ordem e Progresso\", mean?",
+   "options": [
+    "God and Country",
+    "Unity and Freedom",
+    "Order and Progress",
+    "Peace and Work"
+   ],
+   "correct_answer": "Order and Progress",
+   "acceptable_answers": [],
+   "explanation": "\"Ordem e Progresso\" is Portuguese for \"Order and Progress\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 717,
+   "author": "Raimundo Teixeira Mendes",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg",
+   "focus": [
+    0.4,
+    0.7
+   ],
+   "file": "P0000041_87f7e84c.jpg"
+  },
+  "source": {
+   "title": "Flag of Brazil",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Brazil"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:47",
+  "ar": {
+   "question": "لأي دولة هذا العلم؟",
+   "options": [
+    "غيانا",
+    "الغابون",
+    "جامايكا",
+    "البرازيل"
+   ],
+   "correct_answer": "البرازيل",
+   "acceptable_answers": [],
+   "explanation": "علم البرازيل أخضر فيه معيّن أصفر يحمل كرة زرقاء مرصعة بالنجوم وشريطًا أبيض عليه شعار البلاد.",
+   "hint": "الكرة الزرقاء المرصعة بالنجوم تمثل سماء الليل فوق هذه الدولة في أمريكا الجنوبية.",
+   "bonus": {
+    "question": "ما معنى الشعار المكتوب على علم البرازيل \"Ordem e Progresso\"؟",
+    "options": [
+     "الله والوطن",
+     "الوحدة والحرية",
+     "النظام والتقدم",
+     "السلام والعمل"
+    ],
+    "correct_answer": "النظام والتقدم",
+    "acceptable_answers": [],
+    "explanation": "عبارة \"Ordem e Progresso\" بالبرتغالية تعني \"النظام والتقدم\"."
+   }
+  }
+ },
+ {
+  "id": "P0000042",
+  "points": 100,
+  "subject": "Flag of Canada",
+  "type": "text",
+  "question": "Which country's flag is shown here?",
+  "options": [],
+  "correct_answer": "Canada",
+  "acceptable_answers": [
+   "Dominion of Canada"
+  ],
+  "explanation": "Canada's flag has a red maple leaf on a white square between two red bands.",
+  "hint": "The leaf is from a maple tree, famous for its syrup.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Canada adopted its maple leaf flag in 1975.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Canada adopted the maple leaf flag in 1965; it was first raised on 15 February 1965.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 512,
+   "author": "Original: George F. G. Stanley Modified by: The original uploader was Illegitimate Barrister at Wikimedia Commons . The ",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000042_f41b79de.jpg"
+  },
+  "source": {
+   "title": "Flag of Canada",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Canada"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:47",
+  "ar": {
+   "question": "لأي دولة هذا العلم؟",
+   "options": [],
+   "correct_answer": "كندا",
+   "acceptable_answers": [
+    "كنده",
+    "كندا"
+   ],
+   "explanation": "علم كندا فيه ورقة قيقب حمراء على مربع أبيض بين شريطين أحمرين.",
+   "hint": "الورقة من شجرة القيقب المشهورة بشرابها.",
+   "bonus": {
+    "question": "اعتمدت كندا علم ورقة القيقب عام 1975.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "اعتمدت كندا علم ورقة القيقب عام 1965، ورُفع أول مرة في 15 فبراير 1965."
+   }
+  }
+ },
+ {
+  "id": "P0000043",
+  "points": 100,
+  "subject": "Flag of Japan",
+  "type": "true_false",
+  "question": "This is the flag of Bangladesh.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "It is the flag of Japan, a red disc on a white field; Bangladesh's flag has a red disc on a green field.",
+  "hint": "Look at the colour around the red disc.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the red disc on Japan's flag stand for?",
+   "options": [
+    "The moon",
+    "A volcano",
+    "A cherry blossom",
+    "The sun"
+   ],
+   "correct_answer": "The sun",
+   "acceptable_answers": [],
+   "explanation": "The flag is called Hinomaru, the 'circle of the sun', and Japan is known as the Land of the Rising Sun.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Various",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg",
+   "focus": [
+    0.38,
+    0.4
+   ],
+   "file": "P0000043_9c1a27aa.jpg"
+  },
+  "source": {
+   "title": "Flag of Japan",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Japan"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:47",
+  "ar": {
+   "question": "هذا علم بنغلاديش.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "إنه علم اليابان، قرص أحمر على أرضية بيضاء، أما علم بنغلاديش فقرص أحمر على أرضية خضراء.",
+   "hint": "انظر إلى اللون المحيط بالقرص الأحمر.",
+   "bonus": {
+    "question": "إلامَ يرمز القرص الأحمر في علم اليابان؟",
+    "options": [
+     "القمر",
+     "بركان",
+     "زهرة الكرز",
+     "الشمس"
+    ],
+    "correct_answer": "الشمس",
+    "acceptable_answers": [],
+    "explanation": "يُسمى العلم «هينومارو» أي «دائرة الشمس»، وتُعرف اليابان ببلاد الشمس المشرقة."
+   }
+  }
+ },
+ {
+  "id": "P0000044",
+  "points": 100,
+  "subject": "Flag of Lebanon",
+  "type": "text",
+  "question": "Which country's flag is shown here?",
+  "options": [],
+  "correct_answer": "Lebanon",
+  "acceptable_answers": [
+   "Lebanese Republic",
+   "Liban"
+  ],
+  "explanation": "Lebanon's flag has a green cedar tree on a white band between two red bands.",
+  "hint": "The tree is a cedar, a symbol of this country since ancient times.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the capital of Lebanon?",
+   "options": [
+    "Tripoli",
+    "Amman",
+    "Beirut",
+    "Damascus"
+   ],
+   "correct_answer": "Beirut",
+   "acceptable_answers": [],
+   "explanation": "Beirut, on the Mediterranean coast, is the capital and largest city of Lebanon.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Henri Pharaon",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000044_be11a9a5.jpg"
+  },
+  "source": {
+   "title": "Flag of Lebanon",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Lebanon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:47",
+  "ar": {
+   "question": "لأي دولة هذا العلم؟",
+   "options": [],
+   "correct_answer": "لبنان",
+   "acceptable_answers": [
+    "الجمهورية اللبنانية",
+    "لبنان"
+   ],
+   "explanation": "علم لبنان فيه شجرة أرز خضراء على شريط أبيض بين شريطين أحمرين.",
+   "hint": "الشجرة أرزة، وهي رمز لهذا البلد منذ القدم.",
+   "bonus": {
+    "question": "ما عاصمة لبنان؟",
+    "options": [
+     "طرابلس",
+     "عمّان",
+     "بيروت",
+     "دمشق"
+    ],
+    "correct_answer": "بيروت",
+    "acceptable_answers": [],
+    "explanation": "بيروت، على ساحل البحر المتوسط، هي عاصمة لبنان وأكبر مدنه."
+   }
+  }
+ },
+ {
+  "id": "P0000045",
+  "points": 100,
+  "subject": "Greece (blue domes of Oia, Santorini)",
+  "type": "text",
+  "question": "In which country are these white houses and blue domes above the sea?",
+  "options": [],
+  "correct_answer": "Greece",
+  "acceptable_answers": [
+   "Hellas"
+  ],
+  "explanation": "Whitewashed houses and blue-domed churches on the cliffs of Oia, on the island of Santorini, are a classic view of the Greek islands.",
+  "hint": "The colours match this country's blue-and-white flag.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which sea is the island of Santorini?",
+   "options": [
+    "Black Sea",
+    "Aegean Sea",
+    "Adriatic Sea",
+    "Red Sea"
+   ],
+   "correct_answer": "Aegean Sea",
+   "acceptable_answers": [],
+   "explanation": "Santorini is one of the Cyclades islands in the southern Aegean Sea.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg",
+   "focus": [
+    0.62,
+    0.4
+   ],
+   "file": "P0000045_8db3a068.jpg"
+  },
+  "source": {
+   "title": "Oia, Greece",
+   "url": "https://en.wikipedia.org/wiki/Oia,_Greece"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:47",
+  "ar": {
+   "question": "في أي دولة تقع هذه البيوت البيضاء والقباب الزرقاء المطلة على البحر؟",
+   "options": [],
+   "correct_answer": "اليونان",
+   "acceptable_answers": [
+    "يونان",
+    "بلاد اليونان"
+   ],
+   "explanation": "البيوت المطلية بالأبيض والكنائس ذات القباب الزرقاء على منحدرات قرية أويا في جزيرة سانتوريني منظر شهير للجزر اليونانية.",
+   "hint": "ألوانها تطابق ألوان علم هذه الدولة الأزرق والأبيض.",
+   "bonus": {
+    "question": "في أي بحر تقع جزيرة سانتوريني؟",
+    "options": [
+     "البحر الأسود",
+     "بحر إيجه",
+     "البحر الأدرياتيكي",
+     "البحر الأحمر"
+    ],
+    "correct_answer": "بحر إيجه",
+    "acceptable_answers": [],
+    "explanation": "سانتوريني إحدى جزر سيكلادس جنوب بحر إيجه."
+   }
+  }
+ },
+ {
+  "id": "P0000046",
+  "points": 100,
+  "subject": "Istanbul (Golden Horn view with Ottoman mosques)",
+  "type": "text",
+  "question": "Which city is shown in this photo?",
+  "options": [],
+  "correct_answer": "Istanbul",
+  "acceptable_answers": [
+   "Constantinople"
+  ],
+  "explanation": "Ottoman mosques with pencil-thin minarets, here the Süleymaniye Mosque, crown the hills of Istanbul above the Golden Horn.",
+  "hint": "This Turkish city lies on two continents.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which strait divides Istanbul between Europe and Asia?",
+   "options": [
+    "Bosphorus",
+    "Dardanelles",
+    "Strait of Gibraltar",
+    "Strait of Hormuz"
+   ],
+   "correct_answer": "Bosphorus",
+   "acceptable_answers": [],
+   "explanation": "The Bosphorus runs through Istanbul, with part of the city in Europe and part in Asia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "Jorge Láscar from Australia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:View_of_S%C3%BCleymaniye_Mosque_from_The_Galata_Tower_(8394977709).jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000046_7d2e390f.jpg"
+  },
+  "source": {
+   "title": "Istanbul",
+   "url": "https://en.wikipedia.org/wiki/Istanbul"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:47",
+  "ar": {
+   "question": "ما المدينة الظاهرة في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "إسطنبول",
+   "acceptable_answers": [
+    "اسطنبول",
+    "القسطنطينية",
+    "استانبول"
+   ],
+   "explanation": "مساجد عثمانية بمآذن رفيعة كالأقلام، ومنها هنا جامع السليمانية، تعلو تلال إسطنبول فوق القرن الذهبي.",
+   "hint": "تقع هذه المدينة التركية على قارتين.",
+   "bonus": {
+    "question": "أي مضيق يقسم إسطنبول بين أوروبا وآسيا؟",
+    "options": [
+     "البوسفور",
+     "الدردنيل",
+     "مضيق جبل طارق",
+     "مضيق هرمز"
+    ],
+    "correct_answer": "البوسفور",
+    "acceptable_answers": [],
+    "explanation": "يمر مضيق البوسفور عبر إسطنبول، فيقع جزء منها في أوروبا وجزء في آسيا."
+   }
+  }
+ },
+ {
+  "id": "P0000047",
+  "points": 100,
+  "subject": "Japan (cherry blossoms and a five-storey pagoda)",
+  "type": "true_false",
+  "question": "This photo of cherry blossoms and a pagoda was taken in China.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "It was taken in Japan: this is the five-storey pagoda of Daigo-ji temple in Kyoto during the spring cherry blossom season.",
+  "hint": "People here hold picnics under the blossoms, a custom called hanami.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the Japanese word for cherry blossom?",
+   "options": [],
+   "correct_answer": "Sakura",
+   "acceptable_answers": [
+    "Sakura blossom"
+   ],
+   "explanation": "Sakura is the Japanese name for the cherry blossom, Japan's best-known flower.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Yousuke",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cherry_blossoms_and_Five-storied_Pagoda,_Daigo-ji_temple,_Kyoto_-_Mar_27,_2009.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "file": "P0000047_d515ddb7.jpg"
+  },
+  "source": {
+   "title": "Daigo-ji",
+   "url": "https://en.wikipedia.org/wiki/Daigo-ji"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "التُقطت صورة أزهار الكرز والباغودا هذه في الصين.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "التُقطت في اليابان: هذه الباغودا ذات الطوابق الخمسة في معبد دايغو-جي في كيوتو في موسم تفتح أزهار الكرز في الربيع.",
+   "hint": "يقيم الناس هنا نزهات تحت الأزهار، وتسمى هذه العادة «هانامي».",
+   "bonus": {
+    "question": "ما الكلمة اليابانية التي تعني زهرة الكرز؟",
+    "options": [],
+    "correct_answer": "ساكورا",
+    "acceptable_answers": [
+     "ساكوره",
+     "sakura"
+    ],
+    "explanation": "ساكورا هو الاسم الياباني لزهرة الكرز، أشهر زهور اليابان."
+   }
+  }
+ },
+ {
+  "id": "P0000048",
+  "points": 100,
+  "subject": "Netherlands (windmills along a canal)",
+  "type": "text",
+  "question": "In which country are these windmills along a canal?",
+  "options": [],
+  "correct_answer": "Netherlands",
+  "acceptable_answers": [
+   "Holland",
+   "The Netherlands"
+  ],
+  "explanation": "Rows of windmills were built in the Netherlands to pump water out of low-lying land; these stand at Kinderdijk.",
+  "hint": "Much of this flat country lies below sea level and it is famous for tulips.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was the main job of windmills like these?",
+   "options": [
+    "Pressing olive oil",
+    "Pumping water out of the land",
+    "Making electricity",
+    "Sawing timber"
+   ],
+   "correct_answer": "Pumping water out of the land",
+   "acceptable_answers": [],
+   "explanation": "The Kinderdijk mills were built around 1740 to drain the polders by pumping water into the river.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Tarod",
+   "license": "CC BY-SA 3.0 nl",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_windmills_of_Kinderdijk.JPG",
+   "focus": [
+    0.27,
+    0.36
+   ],
+   "file": "P0000048_a11fbb2a.jpg"
+  },
+  "source": {
+   "title": "Kinderdijk",
+   "url": "https://en.wikipedia.org/wiki/Kinderdijk"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "في أي دولة تقع طواحين الهواء هذه على ضفة القناة؟",
+   "options": [],
+   "correct_answer": "هولندا",
+   "acceptable_answers": [
+    "نيذرلاند",
+    "الأراضي المنخفضة",
+    "هولنده"
+   ],
+   "explanation": "بُنيت صفوف طواحين الهواء في هولندا لضخ المياه من الأراضي المنخفضة، وهذه الطواحين في كيندردايك.",
+   "hint": "يقع جزء كبير من هذه الدولة المنبسطة تحت مستوى سطح البحر، وتشتهر بزهور التوليب.",
+   "bonus": {
+    "question": "ما الوظيفة الرئيسية لطواحين الهواء هذه؟",
+    "options": [
+     "عصر زيت الزيتون",
+     "ضخ المياه من الأرض",
+     "توليد الكهرباء",
+     "نشر الأخشاب"
+    ],
+    "correct_answer": "ضخ المياه من الأرض",
+    "acceptable_answers": [],
+    "explanation": "بُنيت طواحين كيندردايك نحو عام 1740 لتجفيف الأراضي المستصلحة بضخ مياهها إلى النهر."
+   }
+  }
+ },
+ {
+  "id": "P0000049",
+  "points": 100,
+  "subject": "New York City (Lower Manhattan skyline)",
+  "type": "text",
+  "question": "Which city's skyline is shown in this photo?",
+  "options": [],
+  "correct_answer": "New York",
+  "acceptable_answers": [
+   "New York City",
+   "NYC",
+   "Manhattan"
+  ],
+  "explanation": "This is Lower Manhattan in New York City, topped by the spire of One World Trade Center.",
+  "hint": "The tallest tower stands where the Twin Towers once stood.",
+  "bonus": {
+   "type": "true_false",
+   "question": "New York City is the capital of the United States.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The capital of the United States is Washington, D.C.; New York is its largest city.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Percival Kestreltail",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan,_New_York_skyline_from_Liberty_Island_2021.jpg",
+   "focus": [
+    0.33,
+    0.45
+   ],
+   "file": "P0000049_2d7b710d.jpg"
+  },
+  "source": {
+   "title": "Lower Manhattan",
+   "url": "https://en.wikipedia.org/wiki/Lower_Manhattan"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي مدينة هذا الأفق الظاهر في الصورة؟",
+   "options": [],
+   "correct_answer": "نيويورك",
+   "acceptable_answers": [
+    "مانهاتن",
+    "مدينة نيويورك"
+   ],
+   "explanation": "هذا جنوب مانهاتن في مدينة نيويورك، ويعلوه برج مركز التجارة العالمي الأول.",
+   "hint": "أطول برج يقوم في موقع البرجين التوأمين السابقين.",
+   "bonus": {
+    "question": "مدينة نيويورك هي عاصمة الولايات المتحدة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "عاصمة الولايات المتحدة هي واشنطن العاصمة، أما نيويورك فهي أكبر مدنها."
+   }
+  }
+ },
+ {
+  "id": "P0000050",
+  "points": 100,
+  "subject": "Rio de Janeiro (view over Botafogo Bay)",
+  "type": "text",
+  "question": "Which city is shown in this photo?",
+  "options": [],
+  "correct_answer": "Rio de Janeiro",
+  "acceptable_answers": [
+   "Rio"
+  ],
+  "explanation": "The rounded granite peak of Sugarloaf Mountain rises over Botafogo Bay and Guanabara Bay in Rio de Janeiro.",
+  "hint": "The rocky peak is Sugarloaf Mountain, in Brazil.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Rio de Janeiro was the capital of Brazil until 1960.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "In 1960 the capital moved from Rio de Janeiro to the new city of Brasília.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Acediscovery",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rio-panorama-Botafogo-Sugarloaf.jpg",
+   "focus": [
+    0.42,
+    0.38
+   ],
+   "file": "P0000050_d3c20ea0.jpg"
+  },
+  "source": {
+   "title": "Rio de Janeiro",
+   "url": "https://en.wikipedia.org/wiki/Rio_de_Janeiro"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "ما المدينة الظاهرة في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "ريو دي جانيرو",
+   "acceptable_answers": [
+    "ريو",
+    "ريو دي جانيرو"
+   ],
+   "explanation": "تظهر قمة جبل السكر الغرانيتية المستديرة فوق خليج بوتافوغو وخليج غوانابارا في ريو دي جانيرو.",
+   "hint": "القمة الصخرية هي جبل السكر في البرازيل.",
+   "bonus": {
+    "question": "كانت ريو دي جانيرو عاصمة البرازيل حتى عام 1960.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "في عام 1960 انتقلت العاصمة من ريو دي جانيرو إلى مدينة برازيليا الجديدة."
+   }
+  }
+ },
+ {
+  "id": "P0000051",
+  "points": 100,
+  "subject": "Sydney (CBD skyline over the harbour)",
+  "type": "text",
+  "question": "Which city's skyline is shown in this photo?",
+  "options": [],
+  "correct_answer": "Sydney",
+  "acceptable_answers": [
+   "Sydney, Australia"
+  ],
+  "explanation": "The towers of Sydney's central business district rise beside the steel arch of the Sydney Harbour Bridge across Port Jackson.",
+  "hint": "Zoom out: the great steel arch bridge crosses the harbour of Australia's largest city.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Sydney is the capital of Australia.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The capital of Australia is Canberra; Sydney is its largest city.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 726,
+   "author": "Kgbo",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Skylines_of_Sydney_CBD_seen_from_North_Sydney,_August_2022,_01.jpg",
+   "focus": [
+    0.76,
+    0.43
+   ],
+   "file": "P0000051_fe4b7c0a.jpg"
+  },
+  "source": {
+   "title": "Sydney",
+   "url": "https://en.wikipedia.org/wiki/Sydney"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي مدينة هذا الأفق الظاهر في الصورة؟",
+   "options": [],
+   "correct_answer": "سيدني",
+   "acceptable_answers": [
+    "سدني",
+    "سيدنى"
+   ],
+   "explanation": "ترتفع أبراج حي الأعمال المركزي في سيدني بجانب القوس الفولاذي لجسر ميناء سيدني فوق خليج بورت جاكسون.",
+   "hint": "صغّر الصورة: الجسر الفولاذي المقوس يعبر ميناء أكبر مدن أستراليا.",
+   "bonus": {
+    "question": "سيدني هي عاصمة أستراليا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "عاصمة أستراليا هي كانبرا، أما سيدني فهي أكبر مدنها."
+   }
+  }
+ },
+ {
+  "id": "P0000052",
+  "points": 100,
+  "subject": "Toronto (downtown skyline from the lake)",
+  "type": "text",
+  "question": "Which city's skyline is shown in this photo?",
+  "options": [],
+  "correct_answer": "Toronto",
+  "acceptable_answers": [
+   "Toronto, Canada"
+  ],
+  "explanation": "Downtown Toronto rises from the lakeshore around the base of the CN Tower, with the white dome of the Rogers Centre stadium.",
+  "hint": "This is Canada's largest city; the very tall needle tower is the CN Tower.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "On the shore of which Great Lake does Toronto lie?",
+   "options": [
+    "Lake Michigan",
+    "Lake Ontario",
+    "Lake Superior",
+    "Lake Erie"
+   ],
+   "correct_answer": "Lake Ontario",
+   "acceptable_answers": [],
+   "explanation": "Toronto lies on the north-western shore of Lake Ontario.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 558,
+   "author": "Maksim Sokolov (maxergon.com)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Toronto_skyline_viewed_from_Trillium_Park.jpg",
+   "focus": [
+    0.55,
+    0.65
+   ],
+   "file": "P0000052_f58b71f3.jpg"
+  },
+  "source": {
+   "title": "Toronto",
+   "url": "https://en.wikipedia.org/wiki/Toronto"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي مدينة هذا الأفق الظاهر في الصورة؟",
+   "options": [],
+   "correct_answer": "تورونتو",
+   "acceptable_answers": [
+    "تورنتو"
+   ],
+   "explanation": "يرتفع وسط مدينة تورونتو من ضفة البحيرة حول قاعدة برج سي إن، مع القبة البيضاء لملعب روجرز سنتر.",
+   "hint": "هذه أكبر مدن كندا، والبرج الإبري الشاهق هو برج سي إن.",
+   "bonus": {
+    "question": "على شاطئ أي بحيرة من البحيرات العظمى تقع تورونتو؟",
+    "options": [
+     "بحيرة ميشيغان",
+     "بحيرة أونتاريو",
+     "بحيرة سوبيريور",
+     "بحيرة إيري"
+    ],
+    "correct_answer": "بحيرة أونتاريو",
+    "acceptable_answers": [],
+    "explanation": "تقع تورونتو على الشاطئ الشمالي الغربي لبحيرة أونتاريو."
+   }
+  }
+ },
+ {
+  "id": "P0000053",
+  "points": 100,
+  "subject": "Venice (Grand Canal)",
+  "type": "text",
+  "question": "Which city is shown in this photo?",
+  "options": [],
+  "correct_answer": "Venice",
+  "acceptable_answers": [
+   "Venezia"
+  ],
+  "explanation": "This is the Grand Canal of Venice, with a gondola and the domes of Santa Maria della Salute.",
+  "hint": "In this Italian city the streets are canals and people travel by boat.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the traditional long, flat-bottomed rowing boat of Venice called?",
+   "options": [
+    "Felucca",
+    "Gondola",
+    "Dhow",
+    "Junk"
+   ],
+   "correct_answer": "Gondola",
+   "acceptable_answers": [],
+   "explanation": "The gondola, rowed by a standing gondolier with one oar, is the traditional boat of Venice.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 688,
+   "author": "This Photo was taken by Wolfgang Moroder . Feel free to use my photos, but please mention me as the author and send me a",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Canal_Grande_Chiesa_della_Salute_e_Dogana_dal_ponte_dell_Accademia.jpg",
+   "focus": [
+    0.5,
+    0.74
+   ],
+   "file": "P0000053_9b25f5f2.jpg"
+  },
+  "source": {
+   "title": "Grand Canal (Venice)",
+   "url": "https://en.wikipedia.org/wiki/Grand_Canal_(Venice)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "ما المدينة الظاهرة في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "البندقية",
+   "acceptable_answers": [
+    "فينيسيا",
+    "بندقية",
+    "فينيس"
+   ],
+   "explanation": "هذه هي القناة الكبرى في البندقية، ويظهر فيها قارب جندول وقباب كنيسة سانتا ماريا ديلا سالوتي.",
+   "hint": "في هذه المدينة الإيطالية تحل القنوات محل الشوارع ويتنقل الناس بالقوارب.",
+   "bonus": {
+    "question": "ما اسم القارب التقليدي الطويل المسطح القاع في البندقية؟",
+    "options": [
+     "الفلوكة",
+     "الجندول",
+     "الداو",
+     "الجنك"
+    ],
+    "correct_answer": "الجندول",
+    "acceptable_answers": [],
+    "explanation": "الجندول قارب البندقية التقليدي، ويجدّفه الجندولي واقفًا بمجداف واحد."
+   }
+  }
+ },
+ {
+  "id": "P0000054",
+  "points": 200,
+  "subject": "Barcelona (view over the Eixample to the sea)",
+  "type": "text",
+  "question": "Which city is shown in this view down to the sea?",
+  "options": [],
+  "correct_answer": "Barcelona",
+  "acceptable_answers": [
+   "Barcelona, Spain"
+  ],
+  "explanation": "The straight streets of the Eixample run down to the Mediterranean in Barcelona, with the spires of the Sagrada Família and the bullet-shaped Torre Glòries.",
+  "hint": "Look for the unfinished church with many spires: the Sagrada Família of this Spanish city.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which architect designed the Sagrada Família?",
+   "options": [
+    "Le Corbusier",
+    "Antoni Gaudí",
+    "Santiago Calatrava",
+    "Oscar Niemeyer"
+   ],
+   "correct_answer": "Antoni Gaudí",
+   "acceptable_answers": [],
+   "explanation": "Antoni Gaudí worked on the Sagrada Família from 1883 until his death in 1926.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Alexey Komarov",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Barcelona,_View_from_Bunkers_del_Carmel.jpg",
+   "focus": [
+    0.6,
+    0.3
+   ],
+   "file": "P0000054_10d3b42e.jpg"
+  },
+  "source": {
+   "title": "Eixample",
+   "url": "https://en.wikipedia.org/wiki/Eixample"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "ما المدينة الظاهرة في هذا المنظر الممتد نحو البحر؟",
+   "options": [],
+   "correct_answer": "برشلونة",
+   "acceptable_answers": [
+    "برشلونه"
+   ],
+   "explanation": "تمتد الشوارع المستقيمة لحي إيشامبل نحو البحر المتوسط في برشلونة، وتظهر أبراج كنيسة ساغرادا فاميليا وبرج غلوريس الشبيه بالرصاصة.",
+   "hint": "ابحث عن الكنيسة غير المكتملة ذات الأبراج الكثيرة: ساغرادا فاميليا في هذه المدينة الإسبانية.",
+   "bonus": {
+    "question": "من المعماري الذي صمم كنيسة ساغرادا فاميليا؟",
+    "options": [
+     "لو كوربوزييه",
+     "أنطوني غاودي",
+     "سانتياغو كالاترافا",
+     "أوسكار نيماير"
+    ],
+    "correct_answer": "أنطوني غاودي",
+    "acceptable_answers": [],
+    "explanation": "عمل أنطوني غاودي على كنيسة ساغرادا فاميليا من عام 1883 حتى وفاته عام 1926."
+   }
+  }
+ },
+ {
+  "id": "P0000055",
+  "points": 200,
+  "subject": "Cape Town (City Bowl below Table Mountain)",
+  "type": "multiple_choice",
+  "question": "Which city lies below this long, flat-topped mountain?",
+  "options": [
+   "Wellington",
+   "Vancouver",
+   "Cape Town",
+   "Sydney"
+  ],
+  "correct_answer": "Cape Town",
+  "acceptable_answers": [],
+  "explanation": "The flat summit of Table Mountain rises straight behind the City Bowl of Cape Town in South Africa.",
+  "hint": "The city lies near the southern tip of Africa.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Cape Town is the seat of South Africa's parliament.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "South Africa has three capitals: Cape Town (parliament), Pretoria (government) and Bloemfontein (supreme court of appeal).",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 667,
+   "author": "Daniel Case",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Devil%27s_Peak,_Table_Mountain_and_Cape_Town_cityscape_at_dawn.jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "file": "P0000055_e73d7ddd.jpg"
+  },
+  "source": {
+   "title": "Cape Town",
+   "url": "https://en.wikipedia.org/wiki/Cape_Town"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "أي مدينة تقع أسفل هذا الجبل الطويل ذي القمة المسطحة؟",
+   "options": [
+    "ويلينغتون",
+    "فانكوفر",
+    "كيب تاون",
+    "سيدني"
+   ],
+   "correct_answer": "كيب تاون",
+   "acceptable_answers": [],
+   "explanation": "ترتفع القمة المسطحة لجبل الطاولة مباشرة خلف وسط مدينة كيب تاون في جنوب أفريقيا.",
+   "hint": "تقع المدينة قرب الطرف الجنوبي لقارة أفريقيا.",
+   "bonus": {
+    "question": "كيب تاون هي مقر برلمان جنوب أفريقيا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "لجنوب أفريقيا ثلاث عواصم: كيب تاون (البرلمان) وبريتوريا (الحكومة) وبلومفونتين (محكمة الاستئناف العليا)."
+   }
+  }
+ },
+ {
+  "id": "P0000056",
+  "points": 200,
+  "subject": "Chefchaouen (the blue city of Morocco)",
+  "type": "text",
+  "question": "Which Moroccan town, famous for its blue-painted houses, is shown here?",
+  "options": [],
+  "correct_answer": "Chefchaouen",
+  "acceptable_answers": [
+   "Chaouen",
+   "Xauen",
+   "Chefchouen"
+  ],
+  "explanation": "Chefchaouen, in the Rif Mountains of northern Morocco, is known as the blue city for its blue-washed houses.",
+  "hint": "This mountain town lies in northern Morocco, not far from Tetouan and Tangier.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which mountain range does Chefchaouen lie?",
+   "options": [
+    "Taurus Mountains",
+    "Rif Mountains",
+    "Zagros Mountains",
+    "Hajar Mountains"
+   ],
+   "correct_answer": "Rif Mountains",
+   "acceptable_answers": [],
+   "explanation": "Chefchaouen sits at the foot of the Rif Mountains in north-west Morocco.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Badr Rachadi",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chefchaouen-blue-city-during-thesunset.jpg",
+   "focus": [
+    0.55,
+    0.62
+   ],
+   "file": "P0000056_b3d197ad.jpg"
+  },
+  "source": {
+   "title": "Chefchaouen",
+   "url": "https://en.wikipedia.org/wiki/Chefchaouen"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "ما المدينة المغربية المشهورة ببيوتها المطلية بالأزرق الظاهرة هنا؟",
+   "options": [],
+   "correct_answer": "شفشاون",
+   "acceptable_answers": [
+    "الشاون",
+    "شاون",
+    "شفشاوان"
+   ],
+   "explanation": "شفشاون، في جبال الريف شمال المغرب، تُعرف بالمدينة الزرقاء لبيوتها المطلية باللون الأزرق.",
+   "hint": "تقع هذه البلدة الجبلية في شمال المغرب، غير بعيد عن تطوان وطنجة.",
+   "bonus": {
+    "question": "في أي سلسلة جبلية تقع شفشاون؟",
+    "options": [
+     "جبال طوروس",
+     "جبال الريف",
+     "جبال زاغروس",
+     "جبال الحجر"
+    ],
+    "correct_answer": "جبال الريف",
+    "acceptable_answers": [],
+    "explanation": "تقع شفشاون عند سفح جبال الريف في شمال غرب المغرب."
+   }
+  }
+ },
+ {
+  "id": "P0000057",
+  "points": 200,
+  "subject": "China (karst peaks on the Li River at Yangshuo)",
+  "type": "multiple_choice",
+  "question": "This town among steep, rounded limestone peaks is in which country?",
+  "options": [
+   "Thailand",
+   "Vietnam",
+   "China",
+   "Laos"
+  ],
+  "correct_answer": "China",
+  "acceptable_answers": [],
+  "explanation": "These are the karst hills along the Li River at Yangshuo near Guilin, in southern China, a scene often painted in Chinese art.",
+  "hint": "This view near Guilin appears on the back of a banknote of this country.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A Li River karst scene appears on the back of China's 20-yuan banknote.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The 20-yuan note of the fifth series shows the Li River at Guilin.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Huangdan2060",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Li_River_and_mountains_in_Yangshuo_County,_Guilin2.jpg",
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "file": "P0000057_ffc633c3.jpg"
+  },
+  "source": {
+   "title": "Li River",
+   "url": "https://en.wikipedia.org/wiki/Li_River"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "في أي دولة تقع هذه البلدة بين قمم الحجر الجيري الشديدة الانحدار والمستديرة؟",
+   "options": [
+    "تايلاند",
+    "فيتنام",
+    "الصين",
+    "لاوس"
+   ],
+   "correct_answer": "الصين",
+   "acceptable_answers": [],
+   "explanation": "هذه تلال كارستية على نهر لي في يانغشو قرب قويلين جنوب الصين، وهو منظر كثيرًا ما رُسم في الفن الصيني.",
+   "hint": "يظهر هذا المنظر القريب من قويلين على ظهر ورقة نقدية لهذه الدولة.",
+   "bonus": {
+    "question": "يظهر منظر كارستي لنهر لي على ظهر ورقة الـ20 يوانًا الصينية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تُظهر ورقة الـ20 يوانًا من الإصدار الخامس نهر لي في قويلين."
+   }
+  }
+ },
+ {
+  "id": "P0000058",
+  "points": 200,
+  "subject": "Doha (West Bay skyline at night)",
+  "type": "multiple_choice",
+  "question": "Which Gulf capital's skyline is shown in this photo?",
+  "options": [
+   "Doha",
+   "Manama",
+   "Kuwait City",
+   "Abu Dhabi"
+  ],
+  "correct_answer": "Doha",
+  "acceptable_answers": [],
+  "explanation": "These are the towers of West Bay in Doha, seen across the bay from the Corniche.",
+  "hint": "The city lies on a peninsula that juts north into the Gulf.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Doha hosted the 2010 Asian Games.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Doha hosted the 2006 Asian Games; the 2010 Games were held in Guangzhou, China.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Thameur Belghith",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Doha_West_Bay_Skyline_Qatar_Jan_2020.jpg",
+   "focus": [
+    0.57,
+    0.45
+   ],
+   "file": "P0000058_cb855bcb.jpg"
+  },
+  "source": {
+   "title": "West Bay, Doha",
+   "url": "https://en.wikipedia.org/wiki/West_Bay,_Doha"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي عاصمة خليجية هذا الأفق الظاهر في الصورة؟",
+   "options": [
+    "الدوحة",
+    "المنامة",
+    "مدينة الكويت",
+    "أبوظبي"
+   ],
+   "correct_answer": "الدوحة",
+   "acceptable_answers": [],
+   "explanation": "هذه أبراج منطقة الخليج الغربي في الدوحة، كما تُرى عبر الخليج من الكورنيش.",
+   "hint": "تقع المدينة في شبه جزيرة تمتد شمالًا في الخليج.",
+   "bonus": {
+    "question": "استضافت الدوحة دورة الألعاب الآسيوية عام 2010.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "استضافت الدوحة دورة الألعاب الآسيوية عام 2006، أما دورة 2010 فأقيمت في قوانغتشو بالصين."
+   }
+  }
+ },
+ {
+  "id": "P0000059",
+  "points": 200,
+  "subject": "Flag of Algeria",
+  "type": "multiple_choice",
+  "question": "Which country's flag is shown here?",
+  "options": [
+   "Algeria",
+   "Comoros",
+   "Maldives",
+   "Pakistan"
+  ],
+  "correct_answer": "Algeria",
+  "acceptable_answers": [],
+  "explanation": "Algeria's flag is half green and half white, with a red crescent and star in the middle.",
+  "hint": "This is the flag of the North African country whose capital shares its name.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Algeria became independent from France in 1952.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Algeria became independent from France in 1962, after its war of independence.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Original: National Liberation Front of Algeria Vector: SKopp",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000059_2a9fe29f.jpg"
+  },
+  "source": {
+   "title": "Flag of Algeria",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Algeria"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي دولة هذا العلم؟",
+   "options": [
+    "الجزائر",
+    "جزر القمر",
+    "جزر المالديف",
+    "باكستان"
+   ],
+   "correct_answer": "الجزائر",
+   "acceptable_answers": [],
+   "explanation": "علم الجزائر نصفه أخضر ونصفه أبيض، وفي وسطه هلال ونجمة باللون الأحمر.",
+   "hint": "إنه علم دولة في شمال أفريقيا تحمل عاصمتها الاسم نفسه.",
+   "bonus": {
+    "question": "نالت الجزائر استقلالها عن فرنسا عام 1952.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "نالت الجزائر استقلالها عن فرنسا عام 1962 بعد حرب التحرير."
+   }
+  }
+ },
+ {
+  "id": "P0000060",
+  "points": 200,
+  "subject": "Flag of Tunisia",
+  "type": "multiple_choice",
+  "question": "Which country's flag is shown here?",
+  "options": [
+   "Tunisia",
+   "Azerbaijan",
+   "Turkey",
+   "Pakistan"
+  ],
+  "correct_answer": "Tunisia",
+  "acceptable_answers": [],
+  "explanation": "Tunisia's flag is red with a white disc holding a red crescent and star; Turkey's has no white disc.",
+  "hint": "Unlike the similar Turkish flag, the crescent and star sit inside a white circle.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which sea lies along the coast of Tunisia?",
+   "options": [
+    "Black Sea",
+    "Mediterranean Sea",
+    "Caspian Sea",
+    "Red Sea"
+   ],
+   "correct_answer": "Mediterranean Sea",
+   "acceptable_answers": [],
+   "explanation": "Tunisia, the northernmost country of Africa, has a long coast on the Mediterranean Sea.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Various Wikimedia Commons' contributors",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia.svg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000060_1ee45861.jpg"
+  },
+  "source": {
+   "title": "Flag of Tunisia",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Tunisia"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي دولة هذا العلم؟",
+   "options": [
+    "تونس",
+    "أذربيجان",
+    "تركيا",
+    "باكستان"
+   ],
+   "correct_answer": "تونس",
+   "acceptable_answers": [],
+   "explanation": "علم تونس أحمر في وسطه دائرة بيضاء فيها هلال ونجمة حمراوان، أما علم تركيا فليس فيه دائرة بيضاء.",
+   "hint": "بخلاف العلم التركي المشابه، يقع الهلال والنجمة داخل دائرة بيضاء.",
+   "bonus": {
+    "question": "أي بحر يطل عليه ساحل تونس؟",
+    "options": [
+     "البحر الأسود",
+     "البحر المتوسط",
+     "بحر قزوين",
+     "البحر الأحمر"
+    ],
+    "correct_answer": "البحر المتوسط",
+    "acceptable_answers": [],
+    "explanation": "تونس، أقصى دول أفريقيا شمالًا، لها ساحل طويل على البحر المتوسط."
+   }
+  }
+ },
+ {
+  "id": "P0000061",
+  "points": 200,
+  "subject": "Hong Kong (Victoria Harbour skyline)",
+  "type": "multiple_choice",
+  "question": "Which city's skyline is shown in this photo?",
+  "options": [
+   "Kuala Lumpur",
+   "Singapore",
+   "Hong Kong",
+   "Shanghai"
+  ],
+  "correct_answer": "Hong Kong",
+  "acceptable_answers": [],
+  "explanation": "Skyscrapers of Hong Kong Island, including the angular Bank of China Tower, rise between Victoria Harbour and green hills.",
+  "hint": "The green-and-white ferries crossing the harbour are the Star Ferry.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Britain handed Hong Kong back to China in 1999.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The handover of Hong Kong from Britain to China took place on 1 July 1997.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "WiNG",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Island_Skyline_2009.jpg",
+   "focus": [
+    0.42,
+    0.55
+   ],
+   "file": "P0000061_9edf3532.jpg"
+  },
+  "source": {
+   "title": "Victoria Harbour",
+   "url": "https://en.wikipedia.org/wiki/Victoria_Harbour"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي مدينة هذا الأفق الظاهر في الصورة؟",
+   "options": [
+    "كوالالمبور",
+    "سنغافورة",
+    "هونغ كونغ",
+    "شنغهاي"
+   ],
+   "correct_answer": "هونغ كونغ",
+   "acceptable_answers": [],
+   "explanation": "ناطحات سحاب جزيرة هونغ كونغ، ومنها برج بنك الصين ذو الزوايا الحادة، ترتفع بين ميناء فيكتوريا والتلال الخضراء.",
+   "hint": "العبّارات الخضراء والبيضاء التي تعبر الميناء هي عبّارات «ستار فيري».",
+   "bonus": {
+    "question": "سلّمت بريطانيا هونغ كونغ إلى الصين عام 1999.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "جرى تسليم هونغ كونغ من بريطانيا إلى الصين في 1 يوليو 1997."
+   }
+  }
+ },
+ {
+  "id": "P0000062",
+  "points": 200,
+  "subject": "Kuala Lumpur (city skyline with Menara KL)",
+  "type": "multiple_choice",
+  "question": "Which city's skyline is shown in this photo?",
+  "options": [
+   "Bangkok",
+   "Kuala Lumpur",
+   "Manila",
+   "Jakarta"
+  ],
+  "correct_answer": "Kuala Lumpur",
+  "acceptable_answers": [],
+  "explanation": "The slender Menara Kuala Lumpur telecom tower rises above the skyline of Kuala Lumpur, the capital of Malaysia.",
+  "hint": "The needle-like tower is Menara KL, in the capital of Malaysia.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Petronas Towers in this city were the world's tallest buildings from 1998 to 2004.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Petronas Twin Towers held the title from 1998 until Taipei 101 overtook them in 2004.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 588,
+   "author": "CEphoto, Uwe Aranas",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_Skyline-01.jpg",
+   "focus": [
+    0.66,
+    0.62
+   ],
+   "file": "P0000062_483f11ef.jpg"
+  },
+  "source": {
+   "title": "Kuala Lumpur",
+   "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي مدينة هذا الأفق الظاهر في الصورة؟",
+   "options": [
+    "بانكوك",
+    "كوالالمبور",
+    "مانيلا",
+    "جاكرتا"
+   ],
+   "correct_answer": "كوالالمبور",
+   "acceptable_answers": [],
+   "explanation": "يرتفع برج الاتصالات النحيف «منارة كوالالمبور» فوق أفق كوالالمبور عاصمة ماليزيا.",
+   "hint": "البرج الإبري هو منارة كوالالمبور في عاصمة ماليزيا.",
+   "bonus": {
+    "question": "كان برجا بتروناس في هذه المدينة أطول مباني العالم من 1998 إلى 2004.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "حمل برجا بتروناس هذا اللقب من 1998 حتى تجاوزهما برج تايبيه 101 عام 2004."
+   }
+  }
+ },
+ {
+  "id": "P0000063",
+  "points": 200,
+  "subject": "Kuwait City (skyline across Kuwait Bay)",
+  "type": "true_false",
+  "question": "This skyline seen across the water is Kuwait City.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This is Kuwait City seen across Kuwait Bay; the tall sculpted tower on the right is Al Hamra Tower.",
+  "hint": "The tallest tower here is Al Hamra Tower, with a curved, carved-away face.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the currency of Kuwait?",
+   "options": [
+    "Kuwaiti dinar",
+    "Kuwaiti riyal",
+    "Kuwaiti dirham",
+    "Kuwaiti pound"
+   ],
+   "correct_answer": "Kuwaiti dinar",
+   "acceptable_answers": [],
+   "explanation": "Kuwait's currency is the Kuwaiti dinar, introduced in 1961.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 681,
+   "author": "Francisco Anzola from United States",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kuwait_City_skyline_(39710595225).jpg",
+   "focus": [
+    0.8,
+    0.47
+   ],
+   "file": "P0000063_35f73a17.jpg"
+  },
+  "source": {
+   "title": "Kuwait City",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_City"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "هذا الأفق الظاهر عبر المياه هو مدينة الكويت.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذه مدينة الكويت كما تُرى عبر جون الكويت، والبرج المنحوت الطويل على اليمين هو برج الحمراء.",
+   "hint": "أطول برج هنا هو برج الحمراء بواجهته المنحنية المنحوتة.",
+   "bonus": {
+    "question": "ما عملة دولة الكويت؟",
+    "options": [
+     "الدينار الكويتي",
+     "الريال الكويتي",
+     "الدرهم الكويتي",
+     "الجنيه الكويتي"
+    ],
+    "correct_answer": "الدينار الكويتي",
+    "acceptable_answers": [],
+    "explanation": "عملة الكويت هي الدينار الكويتي، وقد صدر عام 1961."
+   }
+  }
+ },
+ {
+  "id": "P0000064",
+  "points": 200,
+  "subject": "London (skyline along the Thames)",
+  "type": "multiple_choice",
+  "question": "Which city's skyline is shown in this photo?",
+  "options": [
+   "Rotterdam",
+   "Melbourne",
+   "Frankfurt",
+   "London"
+  ],
+  "correct_answer": "London",
+  "acceptable_answers": [],
+  "explanation": "The dome of St Paul's Cathedral stands among the towers of the City of London, seen along the River Thames.",
+  "hint": "Look for the great dome of St Paul's Cathedral among the towers.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which river flows through London?",
+   "options": [
+    "Thames",
+    "Rhine",
+    "Danube",
+    "Seine"
+   ],
+   "correct_answer": "Thames",
+   "acceptable_answers": [],
+   "explanation": "London grew up on both banks of the River Thames.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 503,
+   "author": "Diliff",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:London_Skyline_from_Waterloo_Bridge,_London,_UK_-_Diliff.jpg",
+   "focus": [
+    0.55,
+    0.42
+   ],
+   "file": "P0000064_673a168a.jpg"
+  },
+  "source": {
+   "title": "City of London",
+   "url": "https://en.wikipedia.org/wiki/City_of_London"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي مدينة هذا الأفق الظاهر في الصورة؟",
+   "options": [
+    "روتردام",
+    "ملبورن",
+    "فرانكفورت",
+    "لندن"
+   ],
+   "correct_answer": "لندن",
+   "acceptable_answers": [],
+   "explanation": "تظهر قبة كاتدرائية القديس بولس بين أبراج حي المال في لندن على ضفاف نهر التايمز.",
+   "hint": "ابحث عن القبة الكبيرة لكاتدرائية القديس بولس بين الأبراج.",
+   "bonus": {
+    "question": "أي نهر يجري في مدينة لندن؟",
+    "options": [
+     "التايمز",
+     "الراين",
+     "الدانوب",
+     "السين"
+    ],
+    "correct_answer": "التايمز",
+    "acceptable_answers": [],
+    "explanation": "نشأت لندن على ضفتي نهر التايمز."
+   }
+  }
+ },
+ {
+  "id": "P0000065",
+  "points": 200,
+  "subject": "Philippines (Ifugao rice terraces)",
+  "type": "multiple_choice",
+  "question": "These mountain rice terraces of the Ifugao people are in which country?",
+  "options": [
+   "Philippines",
+   "Thailand",
+   "Indonesia",
+   "Vietnam"
+  ],
+  "correct_answer": "Philippines",
+  "acceptable_answers": [],
+  "explanation": "The Ifugao rice terraces of Batad and Banaue are on the island of Luzon in the northern Philippines.",
+  "hint": "This island nation's capital is Manila.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Rice Terraces of the Philippine Cordilleras are a UNESCO World Heritage Site.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "They were inscribed on the UNESCO World Heritage List in 1995.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "CEphoto, Uwe Aranas",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Banaue_Philippines_Batad-Rice-Terraces-02.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000065_6258b475.jpg"
+  },
+  "source": {
+   "title": "Banaue Rice Terraces",
+   "url": "https://en.wikipedia.org/wiki/Banaue_Rice_Terraces"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "في أي دولة تقع مدرجات الأرز الجبلية هذه التي بناها شعب الإيفوغاو؟",
+   "options": [
+    "الفلبين",
+    "تايلاند",
+    "إندونيسيا",
+    "فيتنام"
+   ],
+   "correct_answer": "الفلبين",
+   "acceptable_answers": [],
+   "explanation": "مدرجات الأرز لشعب الإيفوغاو في باتاد وباناوي تقع في جزيرة لوزون شمال الفلبين.",
+   "hint": "عاصمة هذه الدولة الجزرية هي مانيلا.",
+   "bonus": {
+    "question": "مدرجات الأرز في جبال كورديليرا الفلبينية مدرجة على قائمة اليونسكو للتراث العالمي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أُدرجت على قائمة التراث العالمي لليونسكو عام 1995."
+   }
+  }
+ },
+ {
+  "id": "P0000066",
+  "points": 200,
+  "subject": "Shanghai (Pudong skyline)",
+  "type": "text",
+  "question": "Which city's skyline is shown in this photo?",
+  "options": [],
+  "correct_answer": "Shanghai",
+  "acceptable_answers": [
+   "Pudong"
+  ],
+  "explanation": "This is Pudong in Shanghai, with the twisting Shanghai Tower and the Shanghai World Financial Center, whose top has a trapezoid-shaped opening.",
+  "hint": "This is China's biggest city; zoom out to see the pink spheres of the Oriental Pearl Tower.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which river separates Pudong from the Bund in Shanghai?",
+   "options": [
+    "Huangpu",
+    "Yellow River",
+    "Pearl River",
+    "Mekong"
+   ],
+   "correct_answer": "Huangpu",
+   "acceptable_answers": [],
+   "explanation": "The Huangpu River runs between the old Bund on the west bank and the towers of Pudong on the east.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Ermell",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_skyline_waterfront_pudong_5166168_69_70.jpg",
+   "focus": [
+    0.64,
+    0.62
+   ],
+   "file": "P0000066_5b05a4cc.jpg"
+  },
+  "source": {
+   "title": "Pudong",
+   "url": "https://en.wikipedia.org/wiki/Pudong"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي مدينة هذا الأفق الظاهر في الصورة؟",
+   "options": [],
+   "correct_answer": "شنغهاي",
+   "acceptable_answers": [
+    "شانغهاي",
+    "شنجهاي",
+    "بودونغ"
+   ],
+   "explanation": "هذا حي بودونغ في شنغهاي، ويظهر فيه برج شنغهاي الملتوي ومركز شنغهاي المالي العالمي الذي في أعلاه فتحة على شكل شبه منحرف.",
+   "hint": "هذه أكبر مدن الصين، وإذا صغّرت الصورة ظهرت الكرات الوردية لبرج لؤلؤة الشرق.",
+   "bonus": {
+    "question": "أي نهر يفصل حي بودونغ عن منطقة البوند في شنغهاي؟",
+    "options": [
+     "هوانغبو",
+     "النهر الأصفر",
+     "نهر اللؤلؤ",
+     "الميكونغ"
+    ],
+    "correct_answer": "هوانغبو",
+    "acceptable_answers": [],
+    "explanation": "يجري نهر هوانغبو بين الواجهة التاريخية (البوند) على الضفة الغربية وأبراج بودونغ على الضفة الشرقية."
+   }
+  }
+ },
+ {
+  "id": "P0000067",
+  "points": 200,
+  "subject": "Singapore (Central Business District at night)",
+  "type": "multiple_choice",
+  "question": "Which city's skyline is shown in this photo?",
+  "options": [
+   "Hong Kong",
+   "Jakarta",
+   "Bangkok",
+   "Singapore"
+  ],
+  "correct_answer": "Singapore",
+  "acceptable_answers": [],
+  "explanation": "These are the towers of Singapore's Central Business District around Raffles Place, seen across Marina Bay, with the colonial Fullerton Hotel at their foot.",
+  "hint": "This city is also a country, at the southern tip of the Malay Peninsula.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Singapore separated from Malaysia and became independent in 1975.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Singapore separated from Malaysia and became an independent country on 9 August 1965.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Bijay Chaurasia",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Singapore-3499.jpg",
+   "focus": [
+    0.4,
+    0.42
+   ],
+   "file": "P0000067_f5614e64.jpg"
+  },
+  "source": {
+   "title": "Singapore",
+   "url": "https://en.wikipedia.org/wiki/Singapore"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي مدينة هذا الأفق الظاهر في الصورة؟",
+   "options": [
+    "هونغ كونغ",
+    "جاكرتا",
+    "بانكوك",
+    "سنغافورة"
+   ],
+   "correct_answer": "سنغافورة",
+   "acceptable_answers": [],
+   "explanation": "هذه أبراج حي الأعمال المركزي في سنغافورة حول ساحة رافلز، كما تُرى عبر خليج مارينا، وعند أسفلها فندق فولرتون التاريخي.",
+   "hint": "هذه المدينة دولة أيضًا، وتقع عند الطرف الجنوبي لشبه جزيرة الملايو.",
+   "bonus": {
+    "question": "انفصلت سنغافورة عن ماليزيا ونالت استقلالها عام 1975.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "انفصلت سنغافورة عن ماليزيا وأصبحت دولة مستقلة في 9 أغسطس 1965."
+   }
+  }
+ },
+ {
+  "id": "P0000068",
+  "points": 200,
+  "subject": "Switzerland (alpine chalets at Grindelwald)",
+  "type": "multiple_choice",
+  "question": "These wooden chalets below snowy Alpine peaks are a typical sight in which country?",
+  "options": [
+   "Canada",
+   "Switzerland",
+   "Norway",
+   "Nepal"
+  ],
+  "correct_answer": "Switzerland",
+  "acceptable_answers": [],
+  "explanation": "This is Grindelwald in the Bernese Oberland, where dark wooden chalets sit in green meadows below the Swiss Alps.",
+  "hint": "The country is famous for its watches, chocolate and cheese.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Switzerland has three national languages.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Switzerland has four national languages: German, French, Italian and Romansh.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Adrian Farwell",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Grindelwald,_Switzerland_-_Chalets,_Galcier_and_the_Eiger_-_panoramio.jpg",
+   "focus": [
+    0.62,
+    0.66
+   ],
+   "file": "P0000068_3c1623a4.jpg"
+  },
+  "source": {
+   "title": "Grindelwald",
+   "url": "https://en.wikipedia.org/wiki/Grindelwald"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "هذه الأكواخ الخشبية أسفل قمم جبال الألب المكسوة بالثلج مشهد مألوف في أي دولة؟",
+   "options": [
+    "كندا",
+    "سويسرا",
+    "النرويج",
+    "نيبال"
+   ],
+   "correct_answer": "سويسرا",
+   "acceptable_answers": [],
+   "explanation": "هذه قرية غريندلفالد في منطقة برنر أوبرلاند، حيث تنتشر الأكواخ الخشبية الداكنة في المروج الخضراء أسفل جبال الألب السويسرية.",
+   "hint": "تشتهر هذه الدولة بالساعات والشوكولاتة والجبن.",
+   "bonus": {
+    "question": "لسويسرا ثلاث لغات وطنية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لسويسرا أربع لغات وطنية: الألمانية والفرنسية والإيطالية والرومانشية."
+   }
+  }
+ },
+ {
+  "id": "P0000069",
+  "points": 300,
+  "subject": "Abu Dhabi (Corniche skyline)",
+  "type": "multiple_choice",
+  "question": "This seafront promenade and its towers are in which Gulf capital?",
+  "options": [
+   "Abu Dhabi",
+   "Doha",
+   "Manama",
+   "Kuwait City"
+  ],
+  "correct_answer": "Abu Dhabi",
+  "acceptable_answers": [],
+  "explanation": "This is the Corniche of Abu Dhabi, the long landscaped seafront lined with towers along the city's western shore.",
+  "hint": "It is the capital of the United Arab Emirates.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Abu Dhabi is the largest of the seven emirates by area.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Emirate of Abu Dhabi covers most of the UAE's land, far more than any other emirate.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "FritzDaCat",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Skyline_fron_Corniche_Rd.JPG",
+   "focus": [
+    0.25,
+    0.38
+   ],
+   "file": "P0000069_034ac264.jpg"
+  },
+  "source": {
+   "title": "Abu Dhabi",
+   "url": "https://en.wikipedia.org/wiki/Abu_Dhabi"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "في أي عاصمة خليجية يقع هذا الممشى البحري وأبراجه؟",
+   "options": [
+    "أبوظبي",
+    "الدوحة",
+    "المنامة",
+    "مدينة الكويت"
+   ],
+   "correct_answer": "أبوظبي",
+   "acceptable_answers": [],
+   "explanation": "هذا كورنيش أبوظبي، الواجهة البحرية الطويلة المشجرة التي تصطف عليها الأبراج على الشاطئ الغربي للمدينة.",
+   "hint": "إنها عاصمة دولة الإمارات العربية المتحدة.",
+   "bonus": {
+    "question": "أبوظبي هي أكبر الإمارات السبع مساحةً.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تغطي إمارة أبوظبي معظم مساحة الإمارات، أي أكثر بكثير من أي إمارة أخرى."
+   }
+  }
+ },
+ {
+  "id": "P0000070",
+  "points": 300,
+  "subject": "Amman (Citadel hill and the city's stone houses)",
+  "type": "multiple_choice",
+  "question": "Which Arab capital, built over many hills of pale stone houses, is shown here?",
+  "options": [
+   "Amman",
+   "Damascus",
+   "Baghdad",
+   "Beirut"
+  ],
+  "correct_answer": "Amman",
+  "acceptable_answers": [],
+  "explanation": "This is Amman, with the ruins of the Citadel (Jabal al-Qal'a) and the domed Umayyad Palace below hills covered in pale stone houses.",
+  "hint": "Zoom out: the tall Roman columns belong to the Temple of Hercules on the Citadel hill of this Jordanian city.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In Roman times Amman was called Philadelphia.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The city was renamed Philadelphia in the Hellenistic period and kept the name under Roman rule.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "David Bjorgen",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amman_Citadel.jpg",
+   "focus": [
+    0.45,
+    0.3
+   ],
+   "file": "P0000070_cc0cdd32.jpg"
+  },
+  "source": {
+   "title": "Amman Citadel",
+   "url": "https://en.wikipedia.org/wiki/Amman_Citadel"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "ما العاصمة العربية المبنية على تلال كثيرة من البيوت الحجرية الفاتحة الظاهرة هنا؟",
+   "options": [
+    "عمّان",
+    "دمشق",
+    "بغداد",
+    "بيروت"
+   ],
+   "correct_answer": "عمّان",
+   "acceptable_answers": [],
+   "explanation": "هذه عمّان، وتظهر فيها آثار جبل القلعة والقصر الأموي ذو القبة أسفل تلال تغطيها البيوت الحجرية الفاتحة.",
+   "hint": "صغّر الصورة: الأعمدة الرومانية الطويلة تتبع معبد هرقل في جبل القلعة في هذه المدينة الأردنية.",
+   "bonus": {
+    "question": "كانت عمّان تُسمى «فيلادلفيا» في العهد الروماني.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "سُميت المدينة فيلادلفيا في العصر الهلنستي واحتفظت بالاسم في ظل الحكم الروماني."
+   }
+  }
+ },
+ {
+  "id": "P0000071",
+  "points": 300,
+  "subject": "Flag of Libya",
+  "type": "multiple_choice",
+  "question": "Which country's flag is shown here?",
+  "options": [
+   "Libya",
+   "Sudan",
+   "Malawi",
+   "Afghanistan"
+  ],
+  "correct_answer": "Libya",
+  "acceptable_answers": [],
+  "explanation": "Libya's flag has red, black and green bands with a white crescent and star on the wide black band.",
+  "hint": "This North African country's capital is Tripoli.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This flag was first used when Libya became independent in 1951.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was the flag of the Kingdom of Libya from independence in 1951 and was brought back in 2011.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 512,
+   "author": "Various The SVG code is valid . This vector image was created with a text editor .",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000071_22e328b9.jpg"
+  },
+  "source": {
+   "title": "Flag of Libya",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Libya"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي دولة هذا العلم؟",
+   "options": [
+    "ليبيا",
+    "السودان",
+    "مالاوي",
+    "أفغانستان"
+   ],
+   "correct_answer": "ليبيا",
+   "acceptable_answers": [],
+   "explanation": "علم ليبيا فيه أشرطة حمراء وسوداء وخضراء، وعلى الشريط الأسود العريض هلال ونجمة بيضاوان.",
+   "hint": "عاصمة هذه الدولة في شمال أفريقيا هي طرابلس.",
+   "bonus": {
+    "question": "استُخدم هذا العلم أول مرة عند استقلال ليبيا عام 1951.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان علم المملكة الليبية منذ الاستقلال عام 1951، وأُعيد اعتماده عام 2011."
+   }
+  }
+ },
+ {
+  "id": "P0000072",
+  "points": 300,
+  "subject": "Flag of Yemen",
+  "type": "multiple_choice",
+  "question": "Which country's flag is shown here?",
+  "options": [
+   "Iraq",
+   "Syria",
+   "Egypt",
+   "Yemen"
+  ],
+  "correct_answer": "Yemen",
+  "acceptable_answers": [],
+  "explanation": "Yemen's flag is a plain red, white and black tricolour; Egypt, Syria and Iraq use the same colours but add an eagle, stars or writing on the white band.",
+  "hint": "Look at the white band: it carries no emblem at all.",
+  "bonus": {
+   "type": "true_false",
+   "question": "North and South Yemen united into one country in 1990.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Yemen Arab Republic and the People's Democratic Republic of Yemen united on 22 May 1990, and the present flag was adopted then.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "愛喝奶茶",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Yemen.svg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000072_ce94826d.jpg"
+  },
+  "source": {
+   "title": "Flag of Yemen",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Yemen"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي دولة هذا العلم؟",
+   "options": [
+    "العراق",
+    "سوريا",
+    "مصر",
+    "اليمن"
+   ],
+   "correct_answer": "اليمن",
+   "acceptable_answers": [],
+   "explanation": "علم اليمن ثلاثي الألوان أحمر وأبيض وأسود بلا أي شعار، أما مصر وسوريا والعراق فتستخدم الألوان نفسها مع نسر أو نجوم أو كتابة على الشريط الأبيض.",
+   "hint": "انظر إلى الشريط الأبيض: ليس عليه أي شعار.",
+   "bonus": {
+    "question": "توحّد شمال اليمن وجنوبه في دولة واحدة عام 1990.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "توحّدت الجمهورية العربية اليمنية وجمهورية اليمن الديمقراطية الشعبية في 22 مايو 1990، واعتُمد العلم الحالي حينها."
+   }
+  }
+ },
+ {
+  "id": "P0000073",
+  "points": 300,
+  "subject": "Manama (towers of the city centre)",
+  "type": "true_false",
+  "question": "These towers are in Doha.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "These towers are in Manama, the capital of Bahrain, in the business district near the seafront.",
+  "hint": "The city is the capital of an island kingdom linked to Saudi Arabia by a causeway.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which causeway links Bahrain to Saudi Arabia?",
+   "options": [
+    "Sheikh Zayed Causeway",
+    "Sultan Qaboos Causeway",
+    "King Fahd Causeway",
+    "King Abdullah Causeway"
+   ],
+   "correct_answer": "King Fahd Causeway",
+   "acceptable_answers": [],
+   "explanation": "The King Fahd Causeway, opened in 1986, links Bahrain with the Eastern Province of Saudi Arabia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 765,
+   "author": "Zairon",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Manama_Manama_Skyline_05.jpg",
+   "focus": [
+    0.75,
+    0.35
+   ],
+   "file": "P0000073_03042f98.jpg"
+  },
+  "source": {
+   "title": "Manama",
+   "url": "https://en.wikipedia.org/wiki/Manama"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "هذه الأبراج في مدينة الدوحة.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه الأبراج في المنامة عاصمة البحرين، في حي الأعمال قرب الواجهة البحرية.",
+   "hint": "المدينة عاصمة مملكة جزرية يربطها جسر بالسعودية.",
+   "bonus": {
+    "question": "ما الجسر الذي يربط البحرين بالسعودية؟",
+    "options": [
+     "جسر الشيخ زايد",
+     "جسر السلطان قابوس",
+     "جسر الملك فهد",
+     "جسر الملك عبدالله"
+    ],
+    "correct_answer": "جسر الملك فهد",
+    "acceptable_answers": [],
+    "explanation": "يربط جسر الملك فهد، الذي افتُتح عام 1986، البحرين بالمنطقة الشرقية في السعودية."
+   }
+  }
+ },
+ {
+  "id": "P0000074",
+  "points": 300,
+  "subject": "Mongolia (ger on the steppe)",
+  "type": "multiple_choice",
+  "question": "This round felt tent on a wide grassland is a typical sight in which country?",
+  "options": [
+   "Morocco",
+   "Nepal",
+   "Mongolia",
+   "Peru"
+  ],
+  "correct_answer": "Mongolia",
+  "acceptable_answers": [],
+  "explanation": "The ger, a round felt tent that nomadic herders can take down and move, is the traditional home on the Mongolian steppe.",
+  "hint": "The country lies between Russia and China; its capital is Ulaanbaatar.",
+  "bonus": {
+   "type": "text",
+   "question": "What do Mongolians call this round felt tent?",
+   "options": [],
+   "correct_answer": "Ger",
+   "acceptable_answers": [
+    "Yurt"
+   ],
+   "explanation": "In Mongolia it is called a ger; in English it is often called a yurt.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "Mark Fischer",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mongolian_Ger.jpg",
+   "focus": [
+    0.66,
+    0.45
+   ],
+   "file": "P0000074_8ad9cff6.jpg"
+  },
+  "source": {
+   "title": "Yurt",
+   "url": "https://en.wikipedia.org/wiki/Yurt"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "هذه الخيمة اللبادية المستديرة في سهل عشبي واسع مشهد مألوف في أي دولة؟",
+   "options": [
+    "المغرب",
+    "نيبال",
+    "منغوليا",
+    "بيرو"
+   ],
+   "correct_answer": "منغوليا",
+   "acceptable_answers": [],
+   "explanation": "الـ«جير» خيمة لبادية مستديرة يفككها الرعاة الرحّل وينقلونها، وهي المسكن التقليدي في سهوب منغوليا.",
+   "hint": "تقع هذه الدولة بين روسيا والصين، وعاصمتها أولان باتور.",
+   "bonus": {
+    "question": "ماذا يسمي المنغوليون هذه الخيمة اللبادية المستديرة؟",
+    "options": [],
+    "correct_answer": "جير",
+    "acceptable_answers": [
+     "غير",
+     "يورت",
+     "اليورت",
+     "خيمة يورت"
+    ],
+    "explanation": "تُسمى في منغوليا «جير»، وتُعرف بالإنجليزية غالبًا باسم «يورت»."
+   }
+  }
+ },
+ {
+  "id": "P0000075",
+  "points": 300,
+  "subject": "Muscat (Muttrah Corniche)",
+  "type": "multiple_choice",
+  "question": "This seafront with white buildings below a fort and rocky mountains is in which Arab city?",
+  "options": [
+   "Jeddah",
+   "Muscat",
+   "Doha",
+   "Aden"
+  ],
+  "correct_answer": "Muscat",
+  "acceptable_answers": [],
+  "explanation": "This is the Corniche of Muttrah in Muscat, with the old Muttrah Fort on the rocks above the white seafront houses.",
+  "hint": "This capital lies on the Gulf of Oman.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the currency of Oman?",
+   "options": [
+    "Omani dirham",
+    "Omani dinar",
+    "Omani pound",
+    "Omani rial"
+   ],
+   "correct_answer": "Omani rial",
+   "acceptable_answers": [],
+   "explanation": "Oman's currency is the Omani rial, divided into 1,000 baisa.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Bilal Sarwar",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Muttrah_Muscat_Oman_2011.jpg",
+   "focus": [
+    0.52,
+    0.47
+   ],
+   "file": "P0000075_01a1b929.jpg"
+  },
+  "source": {
+   "title": "Muttrah",
+   "url": "https://en.wikipedia.org/wiki/Muttrah"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "في أي مدينة عربية تقع هذه الواجهة البحرية ذات المباني البيضاء أسفل قلعة وجبال صخرية؟",
+   "options": [
+    "جدة",
+    "مسقط",
+    "الدوحة",
+    "عدن"
+   ],
+   "correct_answer": "مسقط",
+   "acceptable_answers": [],
+   "explanation": "هذا كورنيش مطرح في مسقط، وتعلو قلعة مطرح القديمة الصخورَ فوق بيوت الواجهة البحرية البيضاء.",
+   "hint": "تقع هذه العاصمة على خليج عُمان.",
+   "bonus": {
+    "question": "ما عملة سلطنة عُمان؟",
+    "options": [
+     "الدرهم العُماني",
+     "الدينار العُماني",
+     "الجنيه العُماني",
+     "الريال العُماني"
+    ],
+    "correct_answer": "الريال العُماني",
+    "acceptable_answers": [],
+    "explanation": "عملة عُمان هي الريال العُماني، ويقسم إلى 1000 بيسة."
+   }
+  }
+ },
+ {
+  "id": "P0000076",
+  "points": 300,
+  "subject": "Norway (Lofoten fishing village)",
+  "type": "multiple_choice",
+  "question": "This fishing village of red wooden cabins below steep peaks is in which country?",
+  "options": [
+   "New Zealand",
+   "Canada",
+   "Iceland",
+   "Norway"
+  ],
+  "correct_answer": "Norway",
+  "acceptable_answers": [],
+  "explanation": "This is Reine in the Lofoten Islands of northern Norway, famous for its red fishermen's cabins (rorbuer) and sharp mountains.",
+  "hint": "The country is famous for fjords, and its capital is Oslo.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The capital of Norway is Bergen.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The capital of Norway is Oslo; Bergen is its second-largest city.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 770,
+   "author": "Ximonic (Simo Räsänen)",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Reine_in_Lofoten,_Norway,_2012_October.jpg",
+   "focus": [
+    0.45,
+    0.68
+   ],
+   "file": "P0000076_5665ff89.jpg"
+  },
+  "source": {
+   "title": "Reine",
+   "url": "https://en.wikipedia.org/wiki/Reine"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "في أي دولة تقع قرية الصيد هذه ذات الأكواخ الخشبية الحمراء أسفل القمم الشاهقة؟",
+   "options": [
+    "نيوزيلندا",
+    "كندا",
+    "آيسلندا",
+    "النرويج"
+   ],
+   "correct_answer": "النرويج",
+   "acceptable_answers": [],
+   "explanation": "هذه قرية راينه في جزر لوفوتن شمال النرويج، المشهورة بأكواخ الصيادين الحمراء وجبالها الحادة.",
+   "hint": "تشتهر هذه الدولة بالمضايق البحرية (الفيوردات)، وعاصمتها أوسلو.",
+   "bonus": {
+    "question": "عاصمة النرويج هي مدينة بيرغن.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "عاصمة النرويج هي أوسلو، أما بيرغن فهي ثانية كبرى مدنها."
+   }
+  }
+ },
+ {
+  "id": "P0000077",
+  "points": 300,
+  "subject": "Riyadh (northern skyline with KAFD)",
+  "type": "multiple_choice",
+  "question": "Which city's skyline is shown in this photo?",
+  "options": [
+   "Riyadh",
+   "Jeddah",
+   "Doha",
+   "Dammam"
+  ],
+  "correct_answer": "Riyadh",
+  "acceptable_answers": [],
+  "explanation": "The towers of the King Abdullah Financial District rise on the horizon of Riyadh, near the Kingdom Centre with its arch-shaped top.",
+  "hint": "Zoom out: the tower with a hole in its top is the Kingdom Centre.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which region of Saudi Arabia does Riyadh lie?",
+   "options": [
+    "Najd",
+    "Hejaz",
+    "Tihamah",
+    "Asir"
+   ],
+   "correct_answer": "Najd",
+   "acceptable_answers": [],
+   "explanation": "Riyadh lies in Najd, the central plateau of the Arabian Peninsula.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "B.alotaby",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Riyadh_North_Skyline_.jpg",
+   "focus": [
+    0.35,
+    0.62
+   ],
+   "file": "P0000077_114d51c4.jpg"
+  },
+  "source": {
+   "title": "Riyadh",
+   "url": "https://en.wikipedia.org/wiki/Riyadh"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي مدينة هذا الأفق الظاهر في الصورة؟",
+   "options": [
+    "الرياض",
+    "جدة",
+    "الدوحة",
+    "الدمام"
+   ],
+   "correct_answer": "الرياض",
+   "acceptable_answers": [],
+   "explanation": "ترتفع أبراج مركز الملك عبدالله المالي في أفق الرياض، قرب برج المملكة ذي القمة المقوسة.",
+   "hint": "صغّر الصورة: البرج الذي في أعلاه فتحة هو برج المملكة.",
+   "bonus": {
+    "question": "في أي منطقة من السعودية تقع الرياض؟",
+    "options": [
+     "نجد",
+     "الحجاز",
+     "تهامة",
+     "عسير"
+    ],
+    "correct_answer": "نجد",
+    "acceptable_answers": [],
+    "explanation": "تقع الرياض في نجد، الهضبة الوسطى من شبه الجزيرة العربية."
+   }
+  }
+ },
+ {
+  "id": "P0000078",
+  "points": 300,
+  "subject": "Thailand (long-tail boats below a limestone cliff)",
+  "type": "multiple_choice",
+  "question": "Long-tail boats on a beach below a limestone cliff: in which country was this photo taken?",
+  "options": [
+   "Philippines",
+   "Thailand",
+   "Vietnam",
+   "Malaysia"
+  ],
+  "correct_answer": "Thailand",
+  "acceptable_answers": [],
+  "explanation": "This is Railay Beach in Krabi province, Thailand, where wooden long-tail boats carry visitors between beaches below karst cliffs.",
+  "hint": "The beach is on the Andaman Sea coast, south of the capital Bangkok.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Thailand was never colonised by a European power.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Thailand, formerly Siam, is the only Southeast Asian country never colonised by a European power.",
+   "points": 100
+  },
+  "photo": {
+   "width": 767,
+   "height": 1024,
+   "author": "Nnthurber",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Limestone_karst_cliff_and_longtail_boats_at_Railay_West_Beach_Krabi.jpg",
+   "focus": [
+    0.4,
+    0.78
+   ],
+   "file": "P0000078_f1f17624.jpg"
+  },
+  "source": {
+   "title": "Railay Beach",
+   "url": "https://en.wikipedia.org/wiki/Railay_Beach"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "قوارب ذات ذيل طويل على شاطئ أسفل جرف من الحجر الجيري: في أي دولة التُقطت هذه الصورة؟",
+   "options": [
+    "الفلبين",
+    "تايلاند",
+    "فيتنام",
+    "ماليزيا"
+   ],
+   "correct_answer": "تايلاند",
+   "acceptable_answers": [],
+   "explanation": "هذا شاطئ رايلي في إقليم كرابي في تايلاند، حيث تنقل القوارب الخشبية ذات الذيل الطويل الزوار بين الشواطئ أسفل المنحدرات الكارستية.",
+   "hint": "يقع الشاطئ على ساحل بحر أندامان جنوب العاصمة بانكوك.",
+   "bonus": {
+    "question": "لم تخضع تايلاند قط للاستعمار الأوروبي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تايلاند، المعروفة سابقًا باسم سيام، هي الدولة الوحيدة في جنوب شرق آسيا التي لم تستعمرها قوة أوروبية."
+   }
+  }
+ },
+ {
+  "id": "P0000079",
+  "points": 400,
+  "subject": "Flag of Indonesia",
+  "type": "multiple_choice",
+  "question": "Which country's flag is shown here?",
+  "options": [
+   "Singapore",
+   "Poland",
+   "Indonesia",
+   "Monaco"
+  ],
+  "correct_answer": "Indonesia",
+  "acceptable_answers": [],
+  "explanation": "Indonesia's flag is red over white in a 2:3 shape; Monaco's has the same colours but is squarer (4:5), and Poland's is white over red.",
+  "hint": "It is the flag of the world's largest archipelago country, in Southeast Asia.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Indonesia declared its independence in 1945.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Sukarno and Hatta proclaimed Indonesia's independence on 17 August 1945.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Jayakatwang",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Indonesia.svg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000079_3942ba65.jpg"
+  },
+  "source": {
+   "title": "Flag of Indonesia",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Indonesia"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي دولة هذا العلم؟",
+   "options": [
+    "سنغافورة",
+    "بولندا",
+    "إندونيسيا",
+    "موناكو"
+   ],
+   "correct_answer": "إندونيسيا",
+   "acceptable_answers": [],
+   "explanation": "علم إندونيسيا أحمر فوق أبيض بنسبة 2:3، أما علم موناكو فبنفس اللونين لكنه أقرب إلى المربع (4:5)، وعلم بولندا أبيض فوق أحمر.",
+   "hint": "إنه علم أكبر دولة أرخبيلية في العالم، في جنوب شرق آسيا.",
+   "bonus": {
+    "question": "أعلنت إندونيسيا استقلالها عام 1945.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أعلن سوكارنو وحتا استقلال إندونيسيا في 17 أغسطس 1945."
+   }
+  }
+ },
+ {
+  "id": "P0000080",
+  "points": 400,
+  "subject": "Flag of Ireland",
+  "type": "multiple_choice",
+  "question": "Which country's flag is shown here?",
+  "options": [
+   "Italy",
+   "Ireland",
+   "Ivory Coast",
+   "Niger"
+  ],
+  "correct_answer": "Ireland",
+  "acceptable_answers": [],
+  "explanation": "Ireland's flag is green, white and orange from the flagpole side; Ivory Coast uses the same colours in reverse order, orange first.",
+  "hint": "This island country in Europe is famous for its green landscapes.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the capital of Ireland?",
+   "options": [
+    "Belfast",
+    "Cork",
+    "Dublin",
+    "Edinburgh"
+   ],
+   "correct_answer": "Dublin",
+   "acceptable_answers": [],
+   "explanation": "Dublin is the capital and largest city of Ireland.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 512,
+   "author": "Éire",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Ireland.svg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "file": "P0000080_b946e66f.jpg"
+  },
+  "source": {
+   "title": "Flag of Ireland",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Ireland"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي دولة هذا العلم؟",
+   "options": [
+    "إيطاليا",
+    "أيرلندا",
+    "ساحل العاج",
+    "النيجر"
+   ],
+   "correct_answer": "أيرلندا",
+   "acceptable_answers": [],
+   "explanation": "علم أيرلندا أخضر وأبيض وبرتقالي بدءًا من جهة السارية، أما علم ساحل العاج فبالألوان نفسها بترتيب معكوس يبدأ بالبرتقالي.",
+   "hint": "هذه دولة جزرية في أوروبا تشتهر بمناظرها الخضراء.",
+   "bonus": {
+    "question": "ما عاصمة أيرلندا؟",
+    "options": [
+     "بلفاست",
+     "كورك",
+     "دبلن",
+     "إدنبرة"
+    ],
+    "correct_answer": "دبلن",
+    "acceptable_answers": [],
+    "explanation": "دبلن هي عاصمة أيرلندا وأكبر مدنها."
+   }
+  }
+ },
+ {
+  "id": "P0000081",
+  "points": 400,
+  "subject": "Flag of Mauritania",
+  "type": "multiple_choice",
+  "question": "Which country's flag is shown here?",
+  "options": [
+   "Algeria",
+   "Pakistan",
+   "Comoros",
+   "Mauritania"
+  ],
+  "correct_answer": "Mauritania",
+  "acceptable_answers": [],
+  "explanation": "Mauritania's flag is green with a gold crescent and star, between red bands at the top and bottom.",
+  "hint": "This Arab country lies on the Atlantic coast of north-west Africa.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the capital of Mauritania?",
+   "options": [
+    "Dakar",
+    "Nouakchott",
+    "Bamako",
+    "Niamey"
+   ],
+   "correct_answer": "Nouakchott",
+   "acceptable_answers": [],
+   "explanation": "Nouakchott, on the Atlantic coast, is the capital of Mauritania.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "See File history below for details.",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Mauritania.svg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000081_7026cf6e.jpg"
+  },
+  "source": {
+   "title": "Flag of Mauritania",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Mauritania"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي دولة هذا العلم؟",
+   "options": [
+    "الجزائر",
+    "باكستان",
+    "جزر القمر",
+    "موريتانيا"
+   ],
+   "correct_answer": "موريتانيا",
+   "acceptable_answers": [],
+   "explanation": "علم موريتانيا أخضر فيه هلال ونجمة ذهبيان، بين شريطين أحمرين في الأعلى والأسفل.",
+   "hint": "هذه دولة عربية تقع على ساحل المحيط الأطلسي في شمال غرب أفريقيا.",
+   "bonus": {
+    "question": "ما عاصمة موريتانيا؟",
+    "options": [
+     "داكار",
+     "نواكشوط",
+     "باماكو",
+     "نيامي"
+    ],
+    "correct_answer": "نواكشوط",
+    "acceptable_answers": [],
+    "explanation": "نواكشوط، على ساحل المحيط الأطلسي، هي عاصمة موريتانيا."
+   }
+  }
+ },
+ {
+  "id": "P0000082",
+  "points": 400,
+  "subject": "Kenya (giraffe in Nairobi National Park)",
+  "type": "multiple_choice",
+  "question": "This giraffe lives in a national park on the edge of a capital city. In which country?",
+  "options": [
+   "South Africa",
+   "Kenya",
+   "Namibia",
+   "Tanzania"
+  ],
+  "correct_answer": "Kenya",
+  "acceptable_answers": [],
+  "explanation": "Nairobi National Park lies just outside Kenya's capital, Nairobi, so giraffes and other wildlife live within sight of the city.",
+  "hint": "This East African country is famous for its long-distance runners.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Mount Kilimanjaro is in Kenya.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Mount Kilimanjaro is in Tanzania, close to the border with Kenya.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "Jorge Láscar from Australia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lascar_Giraffes_-_Nairobi_National_Park_(4540802988).jpg",
+   "focus": [
+    0.42,
+    0.32
+   ],
+   "file": "P0000082_63e989c5.jpg"
+  },
+  "source": {
+   "title": "Nairobi National Park",
+   "url": "https://en.wikipedia.org/wiki/Nairobi_National_Park"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "تعيش هذه الزرافة في محمية وطنية على أطراف إحدى العواصم. في أي دولة؟",
+   "options": [
+    "جنوب أفريقيا",
+    "كينيا",
+    "ناميبيا",
+    "تنزانيا"
+   ],
+   "correct_answer": "كينيا",
+   "acceptable_answers": [],
+   "explanation": "تقع محمية نيروبي الوطنية خارج نيروبي عاصمة كينيا مباشرة، فتعيش الزرافات وغيرها من الحيوانات البرية على مرأى من المدينة.",
+   "hint": "تشتهر هذه الدولة في شرق أفريقيا بعدّائي المسافات الطويلة.",
+   "bonus": {
+    "question": "يقع جبل كليمنجارو في كينيا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يقع جبل كليمنجارو في تنزانيا قرب الحدود مع كينيا."
+   }
+  }
+ },
+ {
+  "id": "P0000083",
+  "points": 400,
+  "subject": "Prague (Old Town rooftops)",
+  "type": "text",
+  "question": "Which European capital's red rooftops are shown in this photo?",
+  "options": [],
+  "correct_answer": "Prague",
+  "acceptable_answers": [
+   "Praha",
+   "Prag"
+  ],
+  "explanation": "This is the Old Town of Prague seen from the Old Town Hall tower, with Prague Castle and St Vitus Cathedral on the hill behind.",
+  "hint": "Zoom out: the Gothic cathedral spires on the far hill belong to the castle of this Czech city.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which river flows through Prague?",
+   "options": [
+    "Rhine",
+    "Seine",
+    "Danube",
+    "Vltava"
+   ],
+   "correct_answer": "Vltava",
+   "acceptable_answers": [],
+   "explanation": "The Vltava river runs through Prague, crossed by the famous Charles Bridge.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "BeaClaire",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:View_from_Old_Town_Hall,_Prague,_Czech_Republic.jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "file": "P0000083_0b60a758.jpg"
+  },
+  "source": {
+   "title": "Prague",
+   "url": "https://en.wikipedia.org/wiki/Prague"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي عاصمة أوروبية هذه الأسطح الحمراء الظاهرة في الصورة؟",
+   "options": [],
+   "correct_answer": "براغ",
+   "acceptable_answers": [
+    "براها",
+    "پراغ"
+   ],
+   "explanation": "هذه البلدة القديمة في براغ كما تُرى من برج دار البلدية القديمة، وخلفها على التل قلعة براغ وكاتدرائية القديس فيتوس.",
+   "hint": "صغّر الصورة: أبراج الكاتدرائية القوطية على التل البعيد تتبع قلعة هذه المدينة التشيكية.",
+   "bonus": {
+    "question": "أي نهر يجري في مدينة براغ؟",
+    "options": [
+     "الراين",
+     "السين",
+     "الدانوب",
+     "فلتافا"
+    ],
+    "correct_answer": "فلتافا",
+    "acceptable_answers": [],
+    "explanation": "يجري نهر فلتافا في براغ، ويعبره جسر تشارلز الشهير."
+   }
+  }
+ },
+ {
+  "id": "P0000084",
+  "points": 500,
+  "subject": "Baku (Flame Towers above the Old City)",
+  "type": "multiple_choice",
+  "question": "Which city's skyline is shown in this photo?",
+  "options": [
+   "Tashkent",
+   "Almaty",
+   "Tbilisi",
+   "Baku"
+  ],
+  "correct_answer": "Baku",
+  "acceptable_answers": [],
+  "explanation": "The curved glass Flame Towers rise above the stone domes of the Old City of Baku, the capital of Azerbaijan.",
+  "hint": "The towers are shaped like flames, for the 'Land of Fire', Azerbaijan.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "On the shore of which body of water does Baku lie?",
+   "options": [
+    "Aral Sea",
+    "Black Sea",
+    "Mediterranean Sea",
+    "Caspian Sea"
+   ],
+   "correct_answer": "Caspian Sea",
+   "acceptable_answers": [],
+   "explanation": "Baku lies on the Absheron Peninsula on the western shore of the Caspian Sea.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 882,
+   "author": "Francisco Anzola",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:View_From_Old_City_Rooftop_(221090099).jpeg",
+   "focus": [
+    0.55,
+    0.38
+   ],
+   "file": "P0000084_31a1bf45.jpg"
+  },
+  "source": {
+   "title": "Flame Towers",
+   "url": "https://en.wikipedia.org/wiki/Flame_Towers"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي مدينة هذا الأفق الظاهر في الصورة؟",
+   "options": [
+    "طشقند",
+    "ألماتي",
+    "تبليسي",
+    "باكو"
+   ],
+   "correct_answer": "باكو",
+   "acceptable_answers": [],
+   "explanation": "ترتفع أبراج اللهب الزجاجية المنحنية فوق القباب الحجرية للمدينة القديمة في باكو عاصمة أذربيجان.",
+   "hint": "الأبراج على شكل ألسنة لهب، رمزًا لأذربيجان «أرض النار».",
+   "bonus": {
+    "question": "على شاطئ أي مسطح مائي تقع باكو؟",
+    "options": [
+     "بحر آرال",
+     "البحر الأسود",
+     "البحر المتوسط",
+     "بحر قزوين"
+    ],
+    "correct_answer": "بحر قزوين",
+    "acceptable_answers": [],
+    "explanation": "تقع باكو في شبه جزيرة أبشيرون على الشاطئ الغربي لبحر قزوين."
+   }
+  }
+ },
+ {
+  "id": "P0000085",
+  "points": 500,
+  "subject": "Flag of Chad",
+  "type": "multiple_choice",
+  "question": "Which country's flag is shown here?",
+  "options": [
+   "Chad",
+   "Romania",
+   "Andorra",
+   "Moldova"
+  ],
+  "correct_answer": "Chad",
+  "acceptable_answers": [],
+  "explanation": "This is Chad's flag of plain blue, yellow and red stripes; Romania's is almost the same but uses a lighter blue, and Andorra and Moldova add a coat of arms.",
+  "hint": "This African country is named after a large lake on its western border.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the capital of Chad?",
+   "options": [
+    "Bucharest",
+    "N'Djamena",
+    "Niamey",
+    "Bangui"
+   ],
+   "correct_answer": "N'Djamena",
+   "acceptable_answers": [],
+   "explanation": "N'Djamena, on the Chari River, is the capital and largest city of Chad.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "SKopp & others (see upload log)",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Chad.svg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "file": "P0000085_656dfa4a.jpg"
+  },
+  "source": {
+   "title": "Flag of Chad",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Chad"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "لأي دولة هذا العلم؟",
+   "options": [
+    "تشاد",
+    "رومانيا",
+    "أندورا",
+    "مولدوفا"
+   ],
+   "correct_answer": "تشاد",
+   "acceptable_answers": [],
+   "explanation": "هذا علم تشاد بأشرطته الزرقاء والصفراء والحمراء دون أي شعار، وعلم رومانيا شبه مطابق له لكن بلون أزرق أفتح، أما علما أندورا ومولدوفا ففيهما شعار.",
+   "hint": "تحمل هذه الدولة الأفريقية اسم بحيرة كبيرة على حدودها الغربية.",
+   "bonus": {
+    "question": "ما عاصمة تشاد؟",
+    "options": [
+     "بوخارست",
+     "نجامينا",
+     "نيامي",
+     "بانغي"
+    ],
+    "correct_answer": "نجامينا",
+    "acceptable_answers": [],
+    "explanation": "نجامينا، على نهر شاري، هي عاصمة تشاد وأكبر مدنها."
+   }
+  }
+ },
+ {
+  "id": "P0000086",
+  "points": 500,
+  "subject": "Iceland (turf houses)",
+  "type": "multiple_choice",
+  "question": "In which country are these traditional turf-roofed farmhouses?",
+  "options": [
+   "Norway",
+   "Iceland",
+   "Ireland",
+   "Canada"
+  ],
+  "correct_answer": "Iceland",
+  "acceptable_answers": [],
+  "explanation": "They are in Iceland, at the Glaumbær turf farm; houses built of turf blocks with grass roofs were the traditional homes of Iceland.",
+  "hint": "The country is a volcanic island in the North Atlantic, with few trees for timber.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the capital of Iceland?",
+   "options": [
+    "Reykjavík",
+    "Oslo",
+    "Tórshavn",
+    "Helsinki"
+   ],
+   "correct_answer": "Reykjavík",
+   "acceptable_answers": [],
+   "explanation": "Reykjavík is the capital of Iceland and the world's northernmost capital of a sovereign state.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 679,
+   "author": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Turf_houses_in_Glaumb%C3%A6r_open-air_museum,_Iceland,_20240715_1435_0940.jpg",
+   "focus": [
+    0.62,
+    0.38
+   ],
+   "file": "P0000086_1a8e3694.jpg"
+  },
+  "source": {
+   "title": "Glaumbær",
+   "url": "https://en.wikipedia.org/wiki/Glaumb%C3%A6r"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "في أي دولة تقع هذه البيوت الريفية التقليدية ذات الأسقف العشبية؟",
+   "options": [
+    "النرويج",
+    "آيسلندا",
+    "أيرلندا",
+    "كندا"
+   ],
+   "correct_answer": "آيسلندا",
+   "acceptable_answers": [],
+   "explanation": "إنها في آيسلندا، في مزرعة غلاومبير؛ فالبيوت المبنية من قوالب العشب ذات الأسقف المعشوشبة كانت المساكن التقليدية في آيسلندا.",
+   "hint": "هذه الدولة جزيرة بركانية في شمال المحيط الأطلسي، قليلة الأشجار التي تصلح للخشب.",
+   "bonus": {
+    "question": "ما عاصمة آيسلندا؟",
+    "options": [
+     "ريكيافيك",
+     "أوسلو",
+     "تورشافن",
+     "هلسنكي"
+    ],
+    "correct_answer": "ريكيافيك",
+    "acceptable_answers": [],
+    "explanation": "ريكيافيك عاصمة آيسلندا، وهي أقصى عاصمة دولة ذات سيادة في الشمال."
+   }
+  }
+ },
+ {
+  "id": "P0000087",
+  "points": 500,
+  "subject": "Lisbon (Alfama rooftops)",
+  "type": "multiple_choice",
+  "question": "These tiled rooftops and pale houses on a steep hillside are in which city?",
+  "options": [
+   "Naples",
+   "Lisbon",
+   "Seville",
+   "Marseille"
+  ],
+  "correct_answer": "Lisbon",
+  "acceptable_answers": [],
+  "explanation": "This is Alfama, the oldest quarter of Lisbon, where tightly packed houses with terracotta roofs climb the hill below São Jorge Castle.",
+  "hint": "The old quarter is Alfama, home of fado music, in a capital on the Atlantic coast.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Much of Lisbon was destroyed by an earthquake in 1755.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The great earthquake of 1 November 1755, with the tsunami and fires that followed, destroyed much of Lisbon; Alfama largely survived.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 686,
+   "author": "Matti Blume",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Alfama,_Lisbon_(DSC03371).jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "file": "P0000087_2061193c.jpg"
+  },
+  "source": {
+   "title": "Alfama",
+   "url": "https://en.wikipedia.org/wiki/Alfama"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "في أي مدينة تقع هذه الأسطح القرميدية والبيوت الفاتحة على سفح تل شديد الانحدار؟",
+   "options": [
+    "نابولي",
+    "لشبونة",
+    "إشبيلية",
+    "مرسيليا"
+   ],
+   "correct_answer": "لشبونة",
+   "acceptable_answers": [],
+   "explanation": "هذا حي ألفاما، أقدم أحياء لشبونة، حيث تتسلق البيوت المتلاصقة ذات الأسطح القرميدية التل أسفل قلعة ساو جورج.",
+   "hint": "الحي القديم هو ألفاما، موطن موسيقى الفادو، في عاصمة على ساحل المحيط الأطلسي.",
+   "bonus": {
+    "question": "دُمّر جزء كبير من لشبونة في زلزال عام 1755.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "دمّر زلزال 1 نوفمبر 1755 وما تلاه من تسونامي وحرائق جزءًا كبيرًا من لشبونة، بينما نجا حي ألفاما إلى حد كبير."
+   }
+  }
+ },
+ {
+  "id": "P0000088",
+  "points": 500,
+  "subject": "Sri Lanka (hill-country tea plantation)",
+  "type": "multiple_choice",
+  "question": "This misty hillside tea plantation is in which country?",
+  "options": [
+   "Malaysia",
+   "Sri Lanka",
+   "Kenya",
+   "Vietnam"
+  ],
+  "correct_answer": "Sri Lanka",
+  "acceptable_answers": [],
+  "explanation": "This tea estate is near Haputale in the central hill country of Sri Lanka, whose tea is sold as Ceylon tea.",
+  "hint": "The country's tea is sold under its old name, Ceylon.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was Sri Lanka called until 1972?",
+   "options": [
+    "Formosa",
+    "Burma",
+    "Ceylon",
+    "Siam"
+   ],
+   "correct_answer": "Ceylon",
+   "acceptable_answers": [],
+   "explanation": "The country was named Ceylon until it became the Republic of Sri Lanka in 1972.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Haputale,_Sri_Lanka,_Tea_plantations.jpg",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "file": "P0000088_ac4329d5.jpg"
+  },
+  "source": {
+   "title": "Tea production in Sri Lanka",
+   "url": "https://en.wikipedia.org/wiki/Tea_production_in_Sri_Lanka"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:12:48",
+  "ar": {
+   "question": "في أي دولة تقع مزرعة الشاي هذه على سفح تل يغطيه الضباب؟",
+   "options": [
+    "ماليزيا",
+    "سريلانكا",
+    "كينيا",
+    "فيتنام"
+   ],
+   "correct_answer": "سريلانكا",
+   "acceptable_answers": [],
+   "explanation": "مزرعة الشاي هذه قرب هابوتالي في المرتفعات الوسطى من سريلانكا، ويباع شايها باسم الشاي السيلاني.",
+   "hint": "يُباع شاي هذه الدولة باسمها القديم «سيلان».",
+   "bonus": {
+    "question": "ماذا كان اسم سريلانكا حتى عام 1972؟",
+    "options": [
+     "فورموزا",
+     "بورما",
+     "سيلان",
+     "سيام"
+    ],
+    "correct_answer": "سيلان",
+    "acceptable_answers": [],
+    "explanation": "كان اسم البلاد سيلان حتى أصبحت جمهورية سريلانكا عام 1972."
+   }
+  }
+ }
+]

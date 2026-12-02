@@ -1,0 +1,3575 @@
+[
+ {
+  "id": "P0000125",
+  "points": 100,
+  "subject": "Arcade cabinet",
+  "type": "text",
+  "question": "What kind of coin-operated game machine, found in game halls, is this?",
+  "options": [],
+  "correct_answer": "Arcade machine",
+  "acceptable_answers": [
+   "Arcade",
+   "Arcade game",
+   "Arcade cabinet",
+   "Video arcade machine",
+   "Coin-op"
+  ],
+  "explanation": "This is an arcade cabinet running the 1984 Atari game Marble Madness: a screen, controls and a coin slot in one cabinet.",
+  "hint": "Pac-Man and Space Invaders were first played on machines like this.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the ball-shaped controller at the bottom of this machine called?",
+   "options": [],
+   "correct_answer": "Trackball",
+   "acceptable_answers": [
+    "Track ball",
+    "Rollerball"
+   ],
+   "explanation": "Marble Madness is played with a trackball: players spin the ball to roll their marble through the course.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Halcyanide",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Marble_Madness_arcade_cabinet.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000125_d5545894.jpg"
+  },
+  "source": {
+   "title": "Marble Madness",
+   "url": "https://en.wikipedia.org/wiki/Marble_Madness"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما نوع آلة الألعاب هذه التي تعمل بالعملات المعدنية وتوجد في صالات الألعاب؟",
+   "options": [],
+   "correct_answer": "آلة أركيد",
+   "acceptable_answers": [
+    "أركيد",
+    "آلة ألعاب",
+    "لعبة أركيد",
+    "آلة ألعاب أركيد"
+   ],
+   "explanation": "هذه آلة أركيد تشغّل لعبة «ماربل مادنس» من أتاري (1984): شاشة وأدوات تحكم وفتحة للعملات في خزانة واحدة.",
+   "hint": "لُعبت «باك مان» و«غزاة الفضاء» أول مرة على آلات مثل هذه.",
+   "bonus": {
+    "question": "ما اسم أداة التحكم الكروية في أسفل هذه الآلة؟",
+    "options": [],
+    "correct_answer": "كرة التتبع",
+    "acceptable_answers": [
+     "تراك بول",
+     "Trackball",
+     "كرة التحكم"
+    ],
+    "explanation": "تُلعب «ماربل مادنس» بكرة التتبع: يدير اللاعبون الكرة ليدحرجوا كرتهم الزجاجية عبر المسار."
+   }
+  }
+ },
+ {
+  "id": "P0000126",
+  "points": 100,
+  "subject": "Pocket calculator",
+  "type": "multiple_choice",
+  "question": "What is the dark glassy strip at the top of this pocket calculator?",
+  "options": [
+   "Solar cell",
+   "Speaker",
+   "Camera lens",
+   "Fingerprint sensor"
+  ],
+  "correct_answer": "Solar cell",
+  "acceptable_answers": [],
+  "explanation": "The strip is a small solar cell that turns light into electricity; '2 Power' means the calculator also has a battery.",
+  "hint": "It works best in bright light.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the M+ key on a calculator do?",
+   "options": [
+    "Adds the number to memory",
+    "Multiplies two numbers",
+    "Switches the calculator on",
+    "Makes the number negative"
+   ],
+   "correct_answer": "Adds the number to memory",
+   "acceptable_answers": [],
+   "explanation": "M+ adds the displayed number to the memory; MRC recalls or clears that memory.",
+   "points": 100
+  },
+  "photo": {
+   "width": 838,
+   "height": 1024,
+   "author": "LoMit",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Citizen_SLD-100NR_calculator.jpg",
+   "focus": [
+    0.63,
+    0.22
+   ],
+   "file": "P0000126_70058be5.jpg"
+  },
+  "source": {
+   "title": "Calculator",
+   "url": "https://en.wikipedia.org/wiki/Calculator"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما الشريط الداكن اللامع أعلى آلة الحاسبة هذه؟",
+   "options": [
+    "خلية شمسية",
+    "سماعة",
+    "عدسة كاميرا",
+    "مستشعر بصمة"
+   ],
+   "correct_answer": "خلية شمسية",
+   "acceptable_answers": [],
+   "explanation": "هذا الشريط خلية شمسية صغيرة تحوّل الضوء إلى كهرباء، وعبارة «2 Power» تعني أن للآلة بطارية أيضًا.",
+   "hint": "يعمل أفضل في الضوء الساطع.",
+   "bonus": {
+    "question": "ماذا يفعل زر M+ في الآلة الحاسبة؟",
+    "options": [
+     "يضيف الرقم إلى الذاكرة",
+     "يضرب رقمين",
+     "يشغّل الآلة",
+     "يجعل الرقم سالبًا"
+    ],
+    "correct_answer": "يضيف الرقم إلى الذاكرة",
+    "acceptable_answers": [],
+    "explanation": "يضيف زر M+ الرقم الظاهر إلى الذاكرة، أما زر MRC فيستدعي الذاكرة أو يمحوها."
+   }
+  }
+ },
+ {
+  "id": "P0000127",
+  "points": 100,
+  "subject": "Compact cassette",
+  "type": "multiple_choice",
+  "question": "What was this clear plastic object on the right mainly used for?",
+  "options": [
+   "Recording and playing sound",
+   "Storing photos",
+   "Playing video games",
+   "Recording video"
+  ],
+  "correct_answer": "Recording and playing sound",
+  "acceptable_answers": [],
+  "explanation": "It is an audio cassette (compact cassette): magnetic tape wound between two small reels inside a plastic shell.",
+  "hint": "You could rewind it with a pencil.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which company introduced the compact cassette in 1963?",
+   "options": [
+    "Philips",
+    "Sony",
+    "TDK",
+    "Panasonic"
+   ],
+   "correct_answer": "Philips",
+   "acceptable_answers": [],
+   "explanation": "The Dutch company Philips introduced the compact cassette in 1963; it was first meant for dictation before it became a music format.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 578,
+   "author": "Inpriva",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DAT_%26_Compact_Cassette_hor.jpg",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "file": "P0000127_09425345.jpg"
+  },
+  "source": {
+   "title": "Cassette tape",
+   "url": "https://en.wikipedia.org/wiki/Cassette_tape"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "فيمَ كان يُستخدم هذا الشيء البلاستيكي الشفاف على اليمين أساسًا؟",
+   "options": [
+    "تسجيل الصوت وتشغيله",
+    "حفظ الصور",
+    "تشغيل ألعاب الفيديو",
+    "تسجيل الفيديو"
+   ],
+   "correct_answer": "تسجيل الصوت وتشغيله",
+   "acceptable_answers": [],
+   "explanation": "إنه شريط كاسيت صوتي: شريط مغناطيسي ملفوف بين بكرتين صغيرتين داخل غلاف بلاستيكي.",
+   "hint": "كان يمكنك إعادة لفّه بقلم رصاص.",
+   "bonus": {
+    "question": "أي شركة قدّمت شريط الكاسيت عام 1963؟",
+    "options": [
+     "فيليبس",
+     "سوني",
+     "تي دي كي",
+     "باناسونيك"
+    ],
+    "correct_answer": "فيليبس",
+    "acceptable_answers": [],
+    "explanation": "قدّمت شركة فيليبس الهولندية شريط الكاسيت عام 1963، وكان مخصصًا أولًا للإملاء قبل أن يصبح وسيلة للموسيقى."
+   }
+  }
+ },
+ {
+  "id": "P0000128",
+  "points": 100,
+  "subject": "Compact disc",
+  "type": "true_false",
+  "question": "Shiny discs like this compact disc are read by a laser beam",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "A CD player shines a laser on the tiny pits in the disc's spiral track and reads the reflections as data.",
+  "hint": "Think of how a CD player reads music without touching the disc.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which two companies developed the compact disc together?",
+   "options": [
+    "Philips and Sony",
+    "Apple and IBM",
+    "Samsung and LG",
+    "Nokia and Ericsson"
+   ],
+   "correct_answer": "Philips and Sony",
+   "acceptable_answers": [],
+   "explanation": "Philips and Sony developed the CD together; the first CDs and players went on sale in 1982.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1021,
+   "height": 1024,
+   "author": "liamz2r",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Compact_Disc.png",
+   "focus": [
+    0.35,
+    0.4
+   ],
+   "file": "P0000128_9c59f207.jpg"
+  },
+  "source": {
+   "title": "Compact disc",
+   "url": "https://en.wikipedia.org/wiki/Compact_disc"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "الأقراص اللامعة مثل هذا القرص المدمج تُقرأ بشعاع ليزر.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "يسلّط مشغل الأقراص المدمجة شعاع ليزر على النتوءات الدقيقة في المسار الحلزوني للقرص ويقرأ انعكاساتها بيانات.",
+   "hint": "فكّر كيف يقرأ المشغل الموسيقى دون أن يلمس القرص.",
+   "bonus": {
+    "question": "أي شركتين طورتا القرص المدمج معًا؟",
+    "options": [
+     "فيليبس وسوني",
+     "أبل وآي بي إم",
+     "سامسونج وإل جي",
+     "نوكيا وإريكسون"
+    ],
+    "correct_answer": "فيليبس وسوني",
+    "acceptable_answers": [],
+    "explanation": "طورت فيليبس وسوني القرص المدمج معًا، وطُرحت أولى الأقراص والمشغلات للبيع عام 1982."
+   }
+  }
+ },
+ {
+  "id": "P0000129",
+  "points": 100,
+  "subject": "Quadcopter drone",
+  "type": "multiple_choice",
+  "question": "What is this remote-controlled flying machine?",
+  "options": [
+   "Drone",
+   "Helicopter",
+   "Satellite",
+   "Weather balloon"
+  ],
+  "correct_answer": "Drone",
+  "acceptable_answers": [],
+  "explanation": "It is a camera drone, a small unmanned aircraft lifted by four spinning propellers and flown by remote control.",
+  "hint": "It has no pilot on board and often carries a camera.",
+  "bonus": {
+   "type": "text",
+   "question": "A drone with four rotors is called a quad-what?",
+   "options": [],
+   "correct_answer": "Quadcopter",
+   "acceptable_answers": [
+    "Quadrocopter",
+    "Quadrotor",
+    "Copter"
+   ],
+   "explanation": "With four rotors it is a quadcopter; it steers by changing the speed of each rotor.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Project Kei",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Quadcopter_Drone_in_flight.jpg",
+   "focus": [
+    0.53,
+    0.52
+   ],
+   "file": "P0000129_b3bc32d8.jpg"
+  },
+  "source": {
+   "title": "Quadcopter",
+   "url": "https://en.wikipedia.org/wiki/Quadcopter"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما هذه الآلة الطائرة التي يُتحكم فيها عن بُعد؟",
+   "options": [
+    "طائرة مسيّرة (درون)",
+    "مروحية",
+    "قمر صناعي",
+    "منطاد طقس"
+   ],
+   "correct_answer": "طائرة مسيّرة (درون)",
+   "acceptable_answers": [],
+   "explanation": "إنها طائرة مسيّرة بكاميرا، طائرة صغيرة بلا طيار ترفعها أربع مراوح دوارة ويُتحكم فيها عن بُعد.",
+   "hint": "لا طيار على متنها وغالبًا تحمل كاميرا.",
+   "bonus": {
+    "question": "الطائرة المسيّرة ذات المراوح الأربع تُسمّى «كواد...» ماذا؟",
+    "options": [],
+    "correct_answer": "كوادكوبتر",
+    "acceptable_answers": [
+     "Quadcopter",
+     "كوادكابتر",
+     "رباعية المراوح"
+    ],
+    "explanation": "لأن لها أربع مراوح تُسمّى كوادكوبتر (رباعية المراوح)، وتتحكم في اتجاهها بتغيير سرعة كل مروحة."
+   }
+  }
+ },
+ {
+  "id": "P0000130",
+  "points": 100,
+  "subject": "Fax machine",
+  "type": "multiple_choice",
+  "question": "Which office machine, which sends documents over a telephone line, is this?",
+  "options": [
+   "Fax machine",
+   "Photocopier",
+   "Paper shredder",
+   "Laminator"
+  ],
+  "correct_answer": "Fax machine",
+  "acceptable_answers": [],
+  "explanation": "A fax machine scans a page and sends it over a phone line to another fax, which prints a copy; note the handset and keypad.",
+  "hint": "It has a phone handset and number keys.",
+  "bonus": {
+   "type": "text",
+   "question": "The word 'fax' is short for which longer word, meaning an exact copy?",
+   "options": [],
+   "correct_answer": "Facsimile",
+   "acceptable_answers": [
+    "Fac simile",
+    "Telefacsimile"
+   ],
+   "explanation": "'Fax' comes from 'facsimile', from Latin 'fac simile', meaning 'make similar'.",
+   "points": 100
+  },
+  "photo": {
+   "width": 787,
+   "height": 1024,
+   "author": "RikkisRefuge Other",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fax_machine_printing.jpg",
+   "focus": [
+    0.45,
+    0.8
+   ],
+   "file": "P0000130_ff804ec7.jpg"
+  },
+  "source": {
+   "title": "Fax",
+   "url": "https://en.wikipedia.org/wiki/Fax"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "أي آلة مكتبية هذه، ترسل المستندات عبر خط الهاتف؟",
+   "options": [
+    "جهاز فاكس",
+    "آلة تصوير مستندات",
+    "آلة تمزيق ورق",
+    "آلة تغليف حراري"
+   ],
+   "correct_answer": "جهاز فاكس",
+   "acceptable_answers": [],
+   "explanation": "يمسح جهاز الفاكس الصفحة ويرسلها عبر خط الهاتف إلى فاكس آخر يطبع نسخة منها؛ لاحظ السماعة ولوحة الأرقام.",
+   "hint": "فيه سماعة هاتف وأزرار أرقام.",
+   "bonus": {
+    "question": "كلمة «فاكس» اختصار لأي كلمة أطول تعني نسخة طبق الأصل؟",
+    "options": [],
+    "correct_answer": "فاكسيميلي",
+    "acceptable_answers": [
+     "Facsimile",
+     "فاكسيميل",
+     "فاكسميلي"
+    ],
+    "explanation": "جاءت كلمة «فاكس» من «فاكسيميلي» المأخوذة من العبارة اللاتينية «fac simile» أي «اصنع مثيلًا»."
+   }
+  }
+ },
+ {
+  "id": "P0000131",
+  "points": 100,
+  "subject": "3.5-inch floppy disk",
+  "type": "multiple_choice",
+  "question": "What is this computer storage object?",
+  "options": [
+   "Floppy disk",
+   "MiniDisc",
+   "Memory card",
+   "Hard disk"
+  ],
+  "correct_answer": "Floppy disk",
+  "acceptable_answers": [],
+  "explanation": "The square plastic case with a sliding metal shutter is a 3.5-inch floppy disk, which usually held 1.44 MB.",
+  "hint": "Many programs still use its picture as an icon.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The usual 'Save' icon in computer programs is a picture of a USB flash drive",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Save icon shows a floppy disk like this one, and it is still used today.",
+   "points": 100
+  },
+  "photo": {
+   "width": 815,
+   "height": 839,
+   "author": "Peter Astbury",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Samsung_3.5_inch_floppy_disk_20110519.jpg",
+   "focus": [
+    0.6,
+    0.27
+   ],
+   "file": "P0000131_f79eb866.jpg"
+  },
+  "source": {
+   "title": "Floppy disk",
+   "url": "https://en.wikipedia.org/wiki/Floppy_disk"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما وسيلة التخزين الحاسوبية هذه؟",
+   "options": [
+    "قرص مرن",
+    "قرص ميني ديسك",
+    "بطاقة ذاكرة",
+    "قرص صلب"
+   ],
+   "correct_answer": "قرص مرن",
+   "acceptable_answers": [],
+   "explanation": "العلبة البلاستيكية المربعة ذات الغطاء المعدني المنزلق هي قرص مرن قياس 3.5 إنش، وكان يتسع عادة لـ 1.44 ميغابايت.",
+   "hint": "ما زالت برامج كثيرة تستخدم صورته رمزًا.",
+   "bonus": {
+    "question": "رمز «حفظ» المعتاد في برامج الحاسوب هو صورة لذاكرة فلاش USB.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "رمز الحفظ صورة لقرص مرن مثل هذا، وما زال مستخدمًا حتى اليوم."
+   }
+  }
+ },
+ {
+  "id": "P0000132",
+  "points": 100,
+  "subject": "Gramophone",
+  "type": "text",
+  "question": "What is this machine, used to play music from flat discs?",
+  "options": [],
+  "correct_answer": "Gramophone",
+  "acceptable_answers": [
+   "Phonograph",
+   "Record player",
+   "Horn gramophone"
+  ],
+  "explanation": "A needle on the arm follows the groove of the spinning disc and the big horn makes the sound louder: this is a gramophone.",
+  "hint": "It has a large horn and no electricity is needed.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who invented the gramophone, which played flat discs instead of cylinders?",
+   "options": [
+    "Emile Berliner",
+    "Thomas Edison",
+    "Alexander Graham Bell",
+    "Guglielmo Marconi"
+   ],
+   "correct_answer": "Emile Berliner",
+   "acceptable_answers": [],
+   "explanation": "Emile Berliner patented the gramophone in 1887; Edison's earlier phonograph used cylinders.",
+   "points": 100
+  },
+  "photo": {
+   "width": 820,
+   "height": 1024,
+   "author": "Science Museum London / Science and Society Picture Library",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:EMG_Mark_Xb_handmade_gramophone,_c_1934._(9660572765).jpg",
+   "focus": [
+    0.38,
+    0.72
+   ],
+   "file": "P0000132_dd0b8fce.jpg"
+  },
+  "source": {
+   "title": "Phonograph",
+   "url": "https://en.wikipedia.org/wiki/Phonograph"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما هذه الآلة المستخدمة لتشغيل الموسيقى من أسطوانات مسطحة؟",
+   "options": [],
+   "correct_answer": "غرامافون",
+   "acceptable_answers": [
+    "جرامافون",
+    "فونوغراف",
+    "مشغل أسطوانات",
+    "الحاكي"
+   ],
+   "explanation": "تتبع إبرة الذراع أخدود الأسطوانة الدوارة ويضخم البوق الكبير الصوت: هذه آلة غرامافون.",
+   "hint": "لها بوق كبير ولا تحتاج إلى الكهرباء.",
+   "bonus": {
+    "question": "من اخترع الغرامافون الذي يشغّل أسطوانات مسطحة بدلًا من الأسطوانات الأنبوبية؟",
+    "options": [
+     "إميل برلينر",
+     "توماس إديسون",
+     "ألكسندر غراهام بيل",
+     "غولييلمو ماركوني"
+    ],
+    "correct_answer": "إميل برلينر",
+    "acceptable_answers": [],
+    "explanation": "سجّل إميل برلينر براءة اختراع الغرامافون عام 1887، أما فونوغراف إديسون الأقدم فكان يستخدم أسطوانات أنبوبية."
+   }
+  }
+ },
+ {
+  "id": "P0000133",
+  "points": 100,
+  "subject": "Incandescent light bulb",
+  "type": "true_false",
+  "question": "This lamp is an LED bulb",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "It is an incandescent bulb: its light comes from a thin wire filament heated until it glows, not from LEDs.",
+  "hint": "Its light comes from a very hot wire.",
+  "bonus": {
+   "type": "text",
+   "question": "What is the thin wire inside this bulb, which glows when electricity flows, called?",
+   "options": [],
+   "correct_answer": "Filament",
+   "acceptable_answers": [
+    "Tungsten filament",
+    "The filament"
+   ],
+   "explanation": "The glowing wire is the filament, usually made of tungsten in modern incandescent bulbs.",
+   "points": 100
+  },
+  "photo": {
+   "width": 616,
+   "height": 1024,
+   "author": "KMJ",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gluehlampe_01_KMJ.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000133_720480e8.jpg"
+  },
+  "source": {
+   "title": "Incandescent light bulb",
+   "url": "https://en.wikipedia.org/wiki/Incandescent_light_bulb"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "هذا المصباح مصباح LED.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "إنه مصباح متوهج: يأتي ضوؤه من فتيل رفيع يُسخَّن حتى يتوهج، لا من ثنائيات LED.",
+   "hint": "يأتي ضوؤه من سلك شديد السخونة.",
+   "bonus": {
+    "question": "ما اسم السلك الرفيع داخل هذا المصباح الذي يتوهج عند مرور الكهرباء؟",
+    "options": [],
+    "correct_answer": "الفتيل",
+    "acceptable_answers": [
+     "فتيل",
+     "فتيلة",
+     "سلك التنغستن"
+    ],
+    "explanation": "السلك المتوهج هو الفتيل، ويُصنع عادة من التنغستن في المصابيح المتوهجة الحديثة."
+   }
+  }
+ },
+ {
+  "id": "P0000134",
+  "points": 100,
+  "subject": "Rotary dial telephone",
+  "type": "multiple_choice",
+  "question": "What kind of telephone is shown in this photo?",
+  "options": [
+   "Rotary dial phone",
+   "Push-button phone",
+   "Cordless phone",
+   "Car phone"
+  ],
+  "correct_answer": "Rotary dial phone",
+  "acceptable_answers": [],
+  "explanation": "Numbers were dialled by turning the finger wheel with holes for each digit, so it is a rotary dial phone.",
+  "hint": "You put a finger in a hole and turn a wheel to call.",
+  "bonus": {
+   "type": "text",
+   "question": "A rotary dial sends each digit to the exchange as a series of electrical what?",
+   "options": [],
+   "correct_answer": "Pulses",
+   "acceptable_answers": [
+    "Pulse",
+    "Electrical pulses",
+    "Clicks"
+   ],
+   "explanation": "When the wheel springs back it interrupts the line current a set number of times, sending pulses (pulse dialling).",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 732,
+   "author": "Wilfredor",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Grey_rotary_dial_telephone.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0000134_f3aff9cc.jpg"
+  },
+  "source": {
+   "title": "Rotary dial",
+   "url": "https://en.wikipedia.org/wiki/Rotary_dial"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما نوع الهاتف الظاهر في هذه الصورة؟",
+   "options": [
+    "هاتف بقرص دوار",
+    "هاتف بأزرار",
+    "هاتف لاسلكي",
+    "هاتف سيارة"
+   ],
+   "correct_answer": "هاتف بقرص دوار",
+   "acceptable_answers": [],
+   "explanation": "كانت الأرقام تُطلب بتدوير قرص فيه ثقب لكل رقم، فهو هاتف بقرص دوار.",
+   "hint": "تضع إصبعك في ثقب وتدير عجلة لتتصل.",
+   "bonus": {
+    "question": "يرسل القرص الدوار كل رقم إلى المقسم على شكل سلسلة من ماذا؟",
+    "options": [],
+    "correct_answer": "نبضات",
+    "acceptable_answers": [
+     "نبضات كهربائية",
+     "نبضة"
+    ],
+    "explanation": "عندما يعود القرص إلى مكانه يقطع تيار الخط عددًا محددًا من المرات فيرسل نبضات (الطلب النبضي)."
+   }
+  }
+ },
+ {
+  "id": "P0000135",
+  "points": 100,
+  "subject": "SIM card",
+  "type": "text",
+  "question": "What are these small cards with gold chips, used in mobile phones?",
+  "options": [],
+  "correct_answer": "SIM cards",
+  "acceptable_answers": [
+   "SIM card",
+   "SIM",
+   "SIMs",
+   "Phone chips"
+  ],
+  "explanation": "These are SIM cards, which identify a subscriber on a mobile network; they get smaller from left to right.",
+  "hint": "Without it, your phone cannot join your mobile network.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the smallest card size, on the right, called?",
+   "options": [
+    "Nano-SIM",
+    "Micro-SIM",
+    "Mini-SIM",
+    "Full-size SIM"
+   ],
+   "correct_answer": "Nano-SIM",
+   "acceptable_answers": [],
+   "explanation": "From left to right the photo shows a Mini-SIM, a Micro-SIM and the smallest, a Nano-SIM.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Bidouille82",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Formats_de_cartes_SIM.jpg",
+   "focus": [
+    0.37,
+    0.58
+   ],
+   "file": "P0000135_63182922.jpg"
+  },
+  "source": {
+   "title": "SIM card",
+   "url": "https://en.wikipedia.org/wiki/SIM_card"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما هذه البطاقات الصغيرة ذات الشرائح الذهبية التي تُستخدم في الهواتف المحمولة؟",
+   "options": [],
+   "correct_answer": "شرائح SIM",
+   "acceptable_answers": [
+    "شريحة SIM",
+    "سيم",
+    "شرائح الجوال",
+    "شريحة الهاتف"
+   ],
+   "explanation": "هذه شرائح SIM التي تعرّف المشترك في شبكة الهاتف المحمول، ويصغر حجمها من اليسار إلى اليمين.",
+   "hint": "من دونها لا يستطيع هاتفك الاتصال بشبكة الجوال.",
+   "bonus": {
+    "question": "ما اسم أصغر حجم من هذه الشرائح، الموجود على اليمين؟",
+    "options": [
+     "نانو سيم",
+     "مايكرو سيم",
+     "ميني سيم",
+     "سيم بالحجم الكامل"
+    ],
+    "correct_answer": "نانو سيم",
+    "acceptable_answers": [],
+    "explanation": "تُظهر الصورة من اليسار إلى اليمين شريحة ميني سيم ثم مايكرو سيم ثم أصغرها نانو سيم."
+   }
+  }
+ },
+ {
+  "id": "P0000136",
+  "points": 100,
+  "subject": "Typewriter",
+  "type": "text",
+  "question": "What is this machine?",
+  "options": [],
+  "correct_answer": "Typewriter",
+  "acceptable_answers": [
+   "Type writer",
+   "Typing machine",
+   "Manual typewriter"
+  ],
+  "explanation": "Each key swings a metal typebar that strikes an inked ribbon onto paper: this is a typewriter.",
+  "hint": "Offices used it to write letters before computers.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which decade were the first commercial typewriters sold?",
+   "options": [
+    "1840s",
+    "1870s",
+    "1900s",
+    "1920s"
+   ],
+   "correct_answer": "1870s",
+   "acceptable_answers": [],
+   "explanation": "The first commercial typewriters were introduced in 1874.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Sammlung der Medien und Wissenschaft",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Olympia_Simplex.jpg",
+   "focus": [
+    0.52,
+    0.45
+   ],
+   "file": "P0000136_8cca0fcb.jpg"
+  },
+  "source": {
+   "title": "Typewriter",
+   "url": "https://en.wikipedia.org/wiki/Typewriter"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما هذه الآلة؟",
+   "options": [],
+   "correct_answer": "آلة كاتبة",
+   "acceptable_answers": [
+    "الآلة الكاتبة",
+    "آلة طابعة",
+    "الة كاتبة"
+   ],
+   "explanation": "كل مفتاح يحرك ذراعًا معدنيًا يضرب شريط الحبر على الورق: هذه آلة كاتبة.",
+   "hint": "استخدمتها المكاتب لكتابة الرسائل قبل الحواسيب.",
+   "bonus": {
+    "question": "في أي عقد بيعت أولى الآلات الكاتبة التجارية؟",
+    "options": [
+     "أربعينيات القرن 19",
+     "سبعينيات القرن 19",
+     "العقد الأول من القرن 20",
+     "عشرينيات القرن 20"
+    ],
+    "correct_answer": "سبعينيات القرن 19",
+    "acceptable_answers": [],
+    "explanation": "طُرحت أولى الآلات الكاتبة التجارية عام 1874."
+   }
+  }
+ },
+ {
+  "id": "P0000137",
+  "points": 100,
+  "subject": "USB-C connector",
+  "type": "multiple_choice",
+  "question": "Which type of connector are these two cable plugs?",
+  "options": [
+   "USB-C",
+   "USB-A",
+   "Micro-USB",
+   "Mini-USB"
+  ],
+  "correct_answer": "USB-C",
+  "acceptable_answers": [],
+  "explanation": "The small, flat oval plug with rounded ends is USB-C, used to charge and connect many phones and laptops.",
+  "hint": "It is the oval plug used by most new phones and laptops.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A USB-C plug fits into its socket only one way up",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "USB-C is reversible: its symmetrical shape lets it fit both ways, unlike the older USB-A and Micro-USB plugs.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Logant547",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Two_USB-C_connectors_being_held.jpg",
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "file": "P0000137_0bf5cdc8.jpg"
+  },
+  "source": {
+   "title": "USB-C",
+   "url": "https://en.wikipedia.org/wiki/USB-C"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما نوع الموصل في قابسي الكابلين هذين؟",
+   "options": [
+    "USB-C",
+    "USB-A",
+    "مايكرو USB",
+    "ميني USB"
+   ],
+   "correct_answer": "USB-C",
+   "acceptable_answers": [],
+   "explanation": "القابس الصغير المسطح البيضاوي ذو الطرفين المستديرين هو USB-C، ويُستخدم لشحن كثير من الهواتف والحواسيب المحمولة وتوصيلها.",
+   "hint": "هو القابس البيضاوي المستخدم في معظم الهواتف والحواسيب المحمولة الجديدة.",
+   "bonus": {
+    "question": "قابس USB-C يدخل في منفذه باتجاه واحد فقط.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "قابس USB-C قابل للعكس: شكله المتماثل يسمح بإدخاله بالاتجاهين، بخلاف قابسي USB-A ومايكرو USB الأقدم."
+   }
+  }
+ },
+ {
+  "id": "P0000138",
+  "points": 100,
+  "subject": "USB flash drive",
+  "type": "multiple_choice",
+  "question": "What is this small device, shown next to a coin?",
+  "options": [
+   "USB flash drive",
+   "Memory card",
+   "Car key",
+   "Bluetooth earphone"
+  ],
+  "correct_answer": "USB flash drive",
+  "acceptable_answers": [],
+  "explanation": "It is a USB flash drive (memory stick): flash memory in a small case that plugs into a USB port to store and carry files.",
+  "hint": "You plug it into a computer to copy files.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A flash drive loses all its files as soon as it is unplugged",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Flash memory is non-volatile: it keeps its data without power, which is why you can carry files on it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 770,
+   "author": "EU+Mexico",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:USB_flash_drive,_1TB.jpg",
+   "focus": [
+    0.55,
+    0.25
+   ],
+   "file": "P0000138_dbdd72d1.jpg"
+  },
+  "source": {
+   "title": "USB flash drive",
+   "url": "https://en.wikipedia.org/wiki/USB_flash_drive"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما هذا الجهاز الصغير الظاهر بجانب قطعة نقود معدنية؟",
+   "options": [
+    "ذاكرة فلاش USB",
+    "بطاقة ذاكرة",
+    "مفتاح سيارة",
+    "سماعة بلوتوث"
+   ],
+   "correct_answer": "ذاكرة فلاش USB",
+   "acceptable_answers": [],
+   "explanation": "إنها ذاكرة فلاش USB: ذاكرة فلاش في غلاف صغير تُوصل بمنفذ USB لحفظ الملفات ونقلها.",
+   "hint": "توصله بالحاسوب لنسخ الملفات.",
+   "bonus": {
+    "question": "تفقد ذاكرة الفلاش كل ملفاتها بمجرد فصلها عن الجهاز.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "ذاكرة الفلاش غير متطايرة: تحتفظ بالبيانات دون كهرباء، ولهذا يمكنك حمل الملفات عليها."
+   }
+  }
+ },
+ {
+  "id": "P0000139",
+  "points": 100,
+  "subject": "VHS videocassette",
+  "type": "text",
+  "question": "What is this object?",
+  "options": [],
+  "correct_answer": "VHS tape",
+  "acceptable_answers": [
+   "VHS",
+   "Video tape",
+   "Videotape",
+   "Video cassette",
+   "VHS cassette",
+   "Videocassette"
+  ],
+  "explanation": "The large black case with two tape reels behind clear windows is a VHS videocassette, used to record and watch films at home.",
+  "hint": "People rented films on it from video shops.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which Japanese company developed the VHS format?",
+   "options": [
+    "Sony",
+    "JVC",
+    "Toshiba",
+    "Sharp"
+   ],
+   "correct_answer": "JVC",
+   "acceptable_answers": [],
+   "explanation": "JVC launched VHS in 1976; its rival format, Betamax, came from Sony.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "LoMit",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:VHS_videocassette_-_front.jpg",
+   "focus": [
+    0.33,
+    0.52
+   ],
+   "file": "P0000139_ad2caa80.jpg"
+  },
+  "source": {
+   "title": "VHS",
+   "url": "https://en.wikipedia.org/wiki/VHS"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما هذا الشيء؟",
+   "options": [],
+   "correct_answer": "شريط فيديو",
+   "acceptable_answers": [
+    "شريط VHS",
+    "VHS",
+    "كاسيت فيديو",
+    "فيديو"
+   ],
+   "explanation": "العلبة السوداء الكبيرة ذات البكرتين خلف نافذتين شفافتين هي شريط فيديو VHS، استُخدم لتسجيل الأفلام ومشاهدتها في المنزل.",
+   "hint": "كان الناس يستأجرون الأفلام عليه من محلات الفيديو.",
+   "bonus": {
+    "question": "أي شركة يابانية طورت نظام VHS؟",
+    "options": [
+     "سوني",
+     "جي في سي",
+     "توشيبا",
+     "شارب"
+    ],
+    "correct_answer": "جي في سي",
+    "acceptable_answers": [],
+    "explanation": "أطلقت جي في سي نظام VHS عام 1976، أما النظام المنافس بيتاماكس فكان من سوني."
+   }
+  }
+ },
+ {
+  "id": "P0000140",
+  "points": 200,
+  "subject": "Computer mouse",
+  "type": "text",
+  "question": "Which computer device is shown here with a see-through cover?",
+  "options": [],
+  "correct_answer": "Computer mouse",
+  "acceptable_answers": [
+   "Mouse",
+   "Ball mouse"
+  ],
+  "explanation": "This is an older ball mouse: the rubber ball underneath turned small wheels that measured how the mouse moved.",
+  "hint": "You move it across the desk to move the pointer.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who invented the computer mouse in the 1960s?",
+   "options": [
+    "Douglas Engelbart",
+    "Bill Gates",
+    "Steve Jobs",
+    "Tim Berners-Lee"
+   ],
+   "correct_answer": "Douglas Engelbart",
+   "acceptable_answers": [],
+   "explanation": "Douglas Engelbart and his team built the first mouse in the 1960s and showed it publicly in 1968.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 845,
+   "author": "Grain",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ball_Mouse_semi-inside_view.jpg",
+   "focus": [
+    0.57,
+    0.47
+   ],
+   "file": "P0000140_91b06ded.jpg"
+  },
+  "source": {
+   "title": "Computer mouse",
+   "url": "https://en.wikipedia.org/wiki/Computer_mouse"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "أي جهاز حاسوبي يظهر هنا بغطاء شفاف؟",
+   "options": [],
+   "correct_answer": "فأرة الحاسوب",
+   "acceptable_answers": [
+    "فأرة",
+    "الماوس",
+    "ماوس",
+    "فارة"
+   ],
+   "explanation": "هذه فأرة قديمة بكرة: كانت الكرة المطاطية في أسفلها تدير عجلات صغيرة تقيس حركة الفأرة.",
+   "hint": "تحركه على المكتب لتحريك المؤشر.",
+   "bonus": {
+    "question": "من اخترع فأرة الحاسوب في ستينيات القرن العشرين؟",
+    "options": [
+     "دوغلاس إنجلبارت",
+     "بيل غيتس",
+     "ستيف جوبز",
+     "تيم بيرنرز لي"
+    ],
+    "correct_answer": "دوغلاس إنجلبارت",
+    "acceptable_answers": [],
+    "explanation": "بنى دوغلاس إنجلبارت وفريقه أول فأرة في الستينيات وعرضوها علنًا عام 1968."
+   }
+  }
+ },
+ {
+  "id": "P0000141",
+  "points": 200,
+  "subject": "CRT television",
+  "type": "multiple_choice",
+  "question": "Which part, hidden behind the screen, created the picture in old TV sets like this one?",
+  "options": [
+   "Cathode-ray tube",
+   "LCD panel",
+   "Plasma panel",
+   "LED panel"
+  ],
+  "correct_answer": "Cathode-ray tube",
+  "acceptable_answers": [],
+  "explanation": "Old televisions used a cathode-ray tube (CRT): a glass tube that fired electron beams at a glowing screen, which is why the sets were so deep.",
+  "hint": "It is a large glass tube, which made these TVs bulky.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Old TVs like this one were much deeper than flat-screen TVs because of their picture tube",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The long glass cathode-ray tube needed depth behind the screen; flat LCD and plasma screens replaced it in the 2000s.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Asanagi",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_television_set_2022-12-25.jpg",
+   "focus": [
+    0.42,
+    0.45
+   ],
+   "file": "P0000141_81b7b810.jpg"
+  },
+  "source": {
+   "title": "Cathode-ray tube",
+   "url": "https://en.wikipedia.org/wiki/Cathode-ray_tube"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما الجزء المخفي خلف الشاشة الذي كان يصنع الصورة في أجهزة التلفاز القديمة مثل هذا؟",
+   "options": [
+    "أنبوب أشعة الكاثود",
+    "شاشة LCD",
+    "شاشة بلازما",
+    "شاشة LED"
+   ],
+   "correct_answer": "أنبوب أشعة الكاثود",
+   "acceptable_answers": [],
+   "explanation": "استخدمت أجهزة التلفاز القديمة أنبوب أشعة الكاثود: أنبوب زجاجي يطلق حزمًا من الإلكترونات على شاشة متوهجة، ولهذا كانت الأجهزة عميقة جدًا.",
+   "hint": "أنبوب زجاجي كبير جعل هذه الأجهزة ضخمة.",
+   "bonus": {
+    "question": "كانت أجهزة التلفاز القديمة مثل هذا أعمق بكثير من الشاشات المسطحة بسبب أنبوب الصورة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "احتاج أنبوب أشعة الكاثود الزجاجي الطويل إلى عمق خلف الشاشة، وحلت محله شاشات LCD والبلازما المسطحة في العقد الأول من القرن 21."
+   }
+  }
+ },
+ {
+  "id": "P0000142",
+  "points": 200,
+  "subject": "Edison phonograph",
+  "type": "multiple_choice",
+  "question": "What shape was the record that this old machine played?",
+  "options": [
+   "Cylinder",
+   "Flat disc",
+   "Tape reel",
+   "Punched card"
+  ],
+  "correct_answer": "Cylinder",
+  "acceptable_answers": [],
+  "explanation": "This is an Edison phonograph: sound was stored in a groove around a wax cylinder that turned under a needle.",
+  "hint": "Look at the tube-shaped thing lying on the machine.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year did Thomas Edison invent the phonograph?",
+   "options": [
+    "1777",
+    "1877",
+    "1927",
+    "1957"
+   ],
+   "correct_answer": "1877",
+   "acceptable_answers": [],
+   "explanation": "Edison invented the phonograph in 1877, the first machine that could both record and play back sound.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Infrogmation of New Orleans",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Edison_phonograph_with_wax_cylinder_record,_1811_Kid_Ory_Historic_House,_LaPlace,_Louisiana.jpg",
+   "focus": [
+    0.47,
+    0.33
+   ],
+   "file": "P0000142_76fff263.jpg"
+  },
+  "source": {
+   "title": "Phonograph cylinder",
+   "url": "https://en.wikipedia.org/wiki/Phonograph_cylinder"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما شكل الأسطوانة التي كانت تشغّلها هذه الآلة القديمة؟",
+   "options": [
+    "أسطوانة أنبوبية",
+    "قرص مسطح",
+    "بكرة شريط",
+    "بطاقة مثقبة"
+   ],
+   "correct_answer": "أسطوانة أنبوبية",
+   "acceptable_answers": [],
+   "explanation": "هذا فونوغراف إديسون: كان الصوت محفوظًا في أخدود حول أسطوانة أنبوبية من الشمع تدور تحت إبرة.",
+   "hint": "انظر إلى الشيء الأنبوبي الموضوع على الآلة.",
+   "bonus": {
+    "question": "في أي عام اخترع توماس إديسون الفونوغراف؟",
+    "options": [
+     "1777",
+     "1877",
+     "1927",
+     "1957"
+    ],
+    "correct_answer": "1877",
+    "acceptable_answers": [],
+    "explanation": "اخترع إديسون الفونوغراف عام 1877، وكان أول آلة تسجل الصوت وتعيد تشغيله."
+   }
+  }
+ },
+ {
+  "id": "P0000143",
+  "points": 200,
+  "subject": "Game Boy",
+  "type": "text",
+  "question": "Which falling-blocks puzzle game was sold bundled with this handheld console in North America and Europe?",
+  "options": [],
+  "correct_answer": "Tetris",
+  "acceptable_answers": [
+   "Tetris game"
+  ],
+  "explanation": "This is Nintendo's original Game Boy (1989), and Tetris came packed with it, helping it sell in huge numbers.",
+  "hint": "It was created by a Soviet programmer, Alexey Pajitnov.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year was the original Game Boy first released?",
+   "options": [
+    "1983",
+    "1989",
+    "1994",
+    "1998"
+   ],
+   "correct_answer": "1989",
+   "acceptable_answers": [],
+   "explanation": "Nintendo released the Game Boy in Japan in April 1989 and in North America later that year.",
+   "points": 100
+  },
+  "photo": {
+   "width": 640,
+   "height": 1024,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Game-Boy-Original.jpg",
+   "focus": [
+    0.45,
+    0.75
+   ],
+   "file": "P0000143_9b242090.jpg"
+  },
+  "source": {
+   "title": "Game Boy",
+   "url": "https://en.wikipedia.org/wiki/Game_Boy"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "أي لعبة ألغاز بمكعبات متساقطة بيعت مع جهاز الألعاب المحمول هذا في أمريكا الشمالية وأوروبا؟",
+   "options": [],
+   "correct_answer": "تتريس",
+   "acceptable_answers": [
+    "تيتريس",
+    "Tetris"
+   ],
+   "explanation": "هذا جهاز غيم بوي الأصلي من نينتندو (1989)، وكانت لعبة تتريس مرفقة به فساعدت على بيعه بأعداد ضخمة.",
+   "hint": "ابتكرها مبرمج سوفيتي اسمه أليكسي باجيتنوف.",
+   "bonus": {
+    "question": "في أي عام صدر جهاز غيم بوي الأصلي لأول مرة؟",
+    "options": [
+     "1983",
+     "1989",
+     "1994",
+     "1998"
+    ],
+    "correct_answer": "1989",
+    "acceptable_answers": [],
+    "explanation": "أصدرت نينتندو غيم بوي في اليابان في أبريل 1989 ثم في أمريكا الشمالية في العام نفسه."
+   }
+  }
+ },
+ {
+  "id": "P0000144",
+  "points": 200,
+  "subject": "iPod classic",
+  "type": "multiple_choice",
+  "question": "Which company made this music player?",
+  "options": [
+   "Apple",
+   "Sony",
+   "Microsoft",
+   "Samsung"
+  ],
+  "correct_answer": "Apple",
+  "acceptable_answers": [],
+  "explanation": "This is an iPod classic, Apple's hard-drive music player, controlled by its round touch-sensitive wheel.",
+  "hint": "Its name starts with a small letter i.",
+  "bonus": {
+   "type": "text",
+   "question": "What was the round touch control on the iPod called?",
+   "options": [],
+   "correct_answer": "Click wheel",
+   "acceptable_answers": [
+    "Clickwheel",
+    "Scroll wheel",
+    "The wheel"
+   ],
+   "explanation": "The click wheel let users scroll by sliding a finger around it and press it to choose.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 910,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ipod-classic-6th-gen.jpg",
+   "focus": [
+    0.4,
+    0.53
+   ],
+   "file": "P0000144_6b9fa13a.jpg"
+  },
+  "source": {
+   "title": "iPod Classic",
+   "url": "https://en.wikipedia.org/wiki/IPod_Classic"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "أي شركة صنعت مشغل الموسيقى هذا؟",
+   "options": [
+    "أبل",
+    "سوني",
+    "مايكروسوفت",
+    "سامسونج"
+   ],
+   "correct_answer": "أبل",
+   "acceptable_answers": [],
+   "explanation": "هذا جهاز آيبود كلاسيك، مشغل الموسيقى ذو القرص الصلب من أبل، ويُتحكم فيه بعجلة دائرية حساسة للمس.",
+   "hint": "يبدأ اسمه بحرف i صغير.",
+   "bonus": {
+    "question": "ما اسم أداة التحكم الدائرية الحساسة للمس في الآيبود؟",
+    "options": [],
+    "correct_answer": "عجلة النقر",
+    "acceptable_answers": [
+     "Click wheel",
+     "كليك ويل",
+     "العجلة"
+    ],
+    "explanation": "كانت عجلة النقر (كليك ويل) تتيح التنقل بتمرير الإصبع حولها والضغط عليها للاختيار."
+   }
+  }
+ },
+ {
+  "id": "P0000145",
+  "points": 200,
+  "subject": "Motherboard",
+  "type": "text",
+  "question": "What is the main circuit board inside a computer, which all the other parts plug into, called?",
+  "options": [],
+  "correct_answer": "Motherboard",
+  "acceptable_answers": [
+   "Mainboard",
+   "Main board",
+   "Logic board",
+   "System board",
+   "Mobo"
+  ],
+  "explanation": "The motherboard is the main printed circuit board that holds the processor and memory and connects every other part of the computer.",
+  "hint": "Its name includes a family member.",
+  "bonus": {
+   "type": "text",
+   "question": "The computer's short-term working memory is known by which three-letter abbreviation?",
+   "options": [],
+   "correct_answer": "RAM",
+   "acceptable_answers": [
+    "Random-access memory",
+    "Random access memory"
+   ],
+   "explanation": "RAM (random-access memory) holds the data a computer is working on and is cleared when it is switched off.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Kurt Kaiser",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Computer_motherboard_6.jpg",
+   "focus": [
+    0.55,
+    0.2
+   ],
+   "file": "P0000145_44530ca5.jpg"
+  },
+  "source": {
+   "title": "Motherboard",
+   "url": "https://en.wikipedia.org/wiki/Motherboard"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما اسم لوحة الدوائر الرئيسية داخل الحاسوب التي تتصل بها كل القطع الأخرى؟",
+   "options": [],
+   "correct_answer": "اللوحة الأم",
+   "acceptable_answers": [
+    "لوحة أم",
+    "اللوحة الرئيسية",
+    "Motherboard",
+    "مازربورد"
+   ],
+   "explanation": "اللوحة الأم هي لوحة الدوائر المطبوعة الرئيسية التي تحمل المعالج والذاكرة وتربط كل قطع الحاسوب الأخرى.",
+   "hint": "في اسمها أحد أفراد العائلة.",
+   "bonus": {
+    "question": "تُعرف ذاكرة الحاسوب العاملة قصيرة المدى بأي اختصار من ثلاثة أحرف؟",
+    "options": [],
+    "correct_answer": "RAM",
+    "acceptable_answers": [
+     "رام",
+     "ذاكرة الوصول العشوائي"
+    ],
+    "explanation": "الرام (ذاكرة الوصول العشوائي) تحفظ البيانات التي يعمل عليها الحاسوب وتُمحى عند إطفائه."
+   }
+  }
+ },
+ {
+  "id": "P0000146",
+  "points": 200,
+  "subject": "Nintendo Entertainment System",
+  "type": "text",
+  "question": "Which plumber character starred in the most famous 1985 game for this games console?",
+  "options": [],
+  "correct_answer": "Mario",
+  "acceptable_answers": [
+   "Super Mario",
+   "Mario Mario"
+  ],
+  "explanation": "This is the Nintendo Entertainment System (NES); Super Mario Bros., released for it in 1985, made Mario world famous.",
+  "hint": "He wears a red cap and has a brother called Luigi.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Under which name was this console sold in Japan?",
+   "options": [
+    "Famicom",
+    "Mega Drive",
+    "PC Engine",
+    "Neo Geo"
+   ],
+   "correct_answer": "Famicom",
+   "acceptable_answers": [],
+   "explanation": "The NES was first released in Japan in 1983 as the Family Computer, or Famicom.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 734,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nintendo-Entertainment-System-NES-Console-FL.jpg",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "file": "P0000146_87ed187a.jpg"
+  },
+  "source": {
+   "title": "Nintendo Entertainment System",
+   "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "أي شخصية سبّاك قامت ببطولة أشهر لعبة صدرت عام 1985 لجهاز الألعاب هذا؟",
+   "options": [],
+   "correct_answer": "ماريو",
+   "acceptable_answers": [
+    "سوبر ماريو",
+    "Mario"
+   ],
+   "explanation": "هذا جهاز نينتندو إنترتينمنت سيستم (NES)، ولعبة سوبر ماريو بروس التي صدرت له عام 1985 جعلت ماريو مشهورًا في العالم.",
+   "hint": "يرتدي قبعة حمراء وله أخ اسمه لويجي.",
+   "bonus": {
+    "question": "بأي اسم بيع هذا الجهاز في اليابان؟",
+    "options": [
+     "فاميكوم",
+     "ميغا درايف",
+     "بي سي إنجن",
+     "نيو جيو"
+    ],
+    "correct_answer": "فاميكوم",
+    "acceptable_answers": [],
+    "explanation": "صدر جهاز NES أولًا في اليابان عام 1983 باسم «فاميلي كمبيوتر» أو «فاميكوم»."
+   }
+  }
+ },
+ {
+  "id": "P0000147",
+  "points": 200,
+  "subject": "Nokia 3310",
+  "type": "multiple_choice",
+  "question": "Which famous built-in game, where you steer a line that grows longer, was on this mobile phone?",
+  "options": [
+   "Snake",
+   "Pac-Man",
+   "Tetris",
+   "Space Invaders"
+  ],
+  "correct_answer": "Snake",
+  "acceptable_answers": [],
+  "explanation": "The Nokia 3310 (2000) came with Snake II, a version of the classic Snake game that made Nokia phones famous.",
+  "hint": "The line gets longer each time it eats.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Nokia, the maker of this phone, is a company from Sweden",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Nokia is a Finnish company, based in Espoo, Finland.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Multicherry",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nokia_3310_grey_front_(tidied_and_enhanced).jpg",
+   "focus": [
+    0.5,
+    0.76
+   ],
+   "file": "P0000147_f8e44aab.jpg"
+  },
+  "source": {
+   "title": "Nokia 3310",
+   "url": "https://en.wikipedia.org/wiki/Nokia_3310"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما اللعبة الشهيرة المدمجة في هذا الهاتف المحمول، والتي توجّه فيها خطًا يزداد طولًا؟",
+   "options": [
+    "الثعبان (سنيك)",
+    "باك مان",
+    "تتريس",
+    "غزاة الفضاء"
+   ],
+   "correct_answer": "الثعبان (سنيك)",
+   "acceptable_answers": [],
+   "explanation": "صدر نوكيا 3310 عام 2000 ومعه لعبة سنيك 2، وهي نسخة من لعبة الثعبان التي اشتهرت بها هواتف نوكيا.",
+   "hint": "يطول الخط كلما أكل شيئًا.",
+   "bonus": {
+    "question": "نوكيا، الشركة المصنعة لهذا الهاتف، شركة من السويد.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "نوكيا شركة فنلندية مقرها مدينة إسبو في فنلندا."
+   }
+  }
+ },
+ {
+  "id": "P0000148",
+  "points": 200,
+  "subject": "Pager",
+  "type": "multiple_choice",
+  "question": "What was this small 1990s device mainly used for?",
+  "options": [
+   "Receiving short messages",
+   "Playing music",
+   "Counting steps",
+   "Taking photos"
+  ],
+  "correct_answer": "Receiving short messages",
+  "acceptable_answers": [],
+  "explanation": "This is a pager: it beeped and showed a phone number or short message on its screen, and you then called back from a telephone.",
+  "hint": "Doctors clipped it to their belts so the hospital could reach them.",
+  "bonus": {
+   "type": "text",
+   "question": "From the sound it made, what nickname was this device often given?",
+   "options": [],
+   "correct_answer": "Beeper",
+   "acceptable_answers": [
+    "Bleeper",
+    "Beeper device"
+   ],
+   "explanation": "Because it beeped when a message arrived, the pager was widely called a beeper (or bleeper in Britain).",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 659,
+   "author": "R. Henrik Nilsson",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Motorola_Minicall_Express_Swedish_1990s_pager.jpg",
+   "focus": [
+    0.55,
+    0.42
+   ],
+   "file": "P0000148_dd0c3f4a.jpg"
+  },
+  "source": {
+   "title": "Pager",
+   "url": "https://en.wikipedia.org/wiki/Pager"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "فيمَ كان يُستخدم هذا الجهاز الصغير من التسعينيات أساسًا؟",
+   "options": [
+    "استقبال رسائل قصيرة",
+    "تشغيل الموسيقى",
+    "عدّ الخطوات",
+    "التقاط الصور"
+   ],
+   "correct_answer": "استقبال رسائل قصيرة",
+   "acceptable_answers": [],
+   "explanation": "هذا جهاز نداء (بيجر): كان يصدر صفيرًا ويعرض رقم هاتف أو رسالة قصيرة على شاشته، ثم تعاود الاتصال من هاتف.",
+   "hint": "كان الأطباء يعلقونه على أحزمتهم ليتمكن المستشفى من استدعائهم.",
+   "bonus": {
+    "question": "بأي اسم شاع هذا الجهاز نسبةً إلى الصوت الذي يصدره؟",
+    "options": [],
+    "correct_answer": "بيبر",
+    "acceptable_answers": [
+     "Beeper",
+     "بيب",
+     "الصفّارة",
+     "صفارة"
+    ],
+    "explanation": "لأنه كان يصدر صفيرًا «بيب» عند وصول رسالة، شاعت تسميته «بيبر»."
+   }
+  }
+ },
+ {
+  "id": "P0000149",
+  "points": 200,
+  "subject": "PlayStation (1994)",
+  "type": "multiple_choice",
+  "question": "In which year was this first PlayStation console released in Japan?",
+  "options": [
+   "1989",
+   "1994",
+   "1999",
+   "2004"
+  ],
+  "correct_answer": "1994",
+  "acceptable_answers": [],
+  "explanation": "Sony launched the original PlayStation in Japan in December 1994, and in North America and Europe in 1995.",
+  "hint": "It came out in the middle of the 1990s.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The first PlayStation played its games from cartridges",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The PlayStation used CD-ROMs, which held far more data than the cartridges of rival consoles.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 470,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:PSX-Console-wController.png",
+   "focus": [
+    0.33,
+    0.5
+   ],
+   "file": "P0000149_d98aa56c.jpg"
+  },
+  "source": {
+   "title": "PlayStation (console)",
+   "url": "https://en.wikipedia.org/wiki/PlayStation_(console)"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "في أي عام صدر جهاز بلايستيشن الأول هذا في اليابان؟",
+   "options": [
+    "1989",
+    "1994",
+    "1999",
+    "2004"
+   ],
+   "correct_answer": "1994",
+   "acceptable_answers": [],
+   "explanation": "أطلقت سوني جهاز بلايستيشن الأصلي في اليابان في ديسمبر 1994، ثم في أمريكا الشمالية وأوروبا عام 1995.",
+   "hint": "صدر في منتصف التسعينيات.",
+   "bonus": {
+    "question": "كان جهاز بلايستيشن الأول يشغّل ألعابه من الخراطيش.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "استخدم بلايستيشن أقراص CD-ROM التي تتسع لبيانات أكثر بكثير من خراطيش الأجهزة المنافسة."
+   }
+  }
+ },
+ {
+  "id": "P0000150",
+  "points": 200,
+  "subject": "Polaroid instant camera",
+  "type": "multiple_choice",
+  "question": "What was special about this type of camera?",
+  "options": [
+   "It printed the photo within minutes",
+   "It recorded sound with video",
+   "It took 3D photos",
+   "It worked deep underwater"
+  ],
+  "correct_answer": "It printed the photo within minutes",
+  "acceptable_answers": [],
+  "explanation": "This is a Polaroid 636 instant camera: the picture comes out of the front slot and develops on its own within minutes.",
+  "hint": "The picture came out of the slot at the front.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who founded the Polaroid company and invented instant photography?",
+   "options": [
+    "Edwin Land",
+    "George Eastman",
+    "Louis Daguerre",
+    "Steve Sasson"
+   ],
+   "correct_answer": "Edwin Land",
+   "acceptable_answers": [],
+   "explanation": "Edwin Land founded Polaroid and showed the first instant camera in 1947; George Eastman founded Kodak.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Yuri Litvinenko / 30pin",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Polaroid_636_Close_Up_instant_camera.jpg",
+   "focus": [
+    0.45,
+    0.72
+   ],
+   "file": "P0000150_002ca7e5.jpg"
+  },
+  "source": {
+   "title": "Instant camera",
+   "url": "https://en.wikipedia.org/wiki/Instant_camera"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما الذي كان يميز هذا النوع من الكاميرات؟",
+   "options": [
+    "تطبع الصورة خلال دقائق",
+    "تسجل الصوت مع الفيديو",
+    "تلتقط صورًا ثلاثية الأبعاد",
+    "تعمل في أعماق البحر"
+   ],
+   "correct_answer": "تطبع الصورة خلال دقائق",
+   "acceptable_answers": [],
+   "explanation": "هذه كاميرا بولارويد 636 الفورية: تخرج الصورة من الفتحة الأمامية وتظهر وحدها خلال دقائق.",
+   "hint": "كانت الصورة تخرج من الفتحة في الأمام.",
+   "bonus": {
+    "question": "من أسس شركة بولارويد واخترع التصوير الفوري؟",
+    "options": [
+     "إدوين لاند",
+     "جورج إيستمان",
+     "لويس داجير",
+     "ستيف ساسون"
+    ],
+    "correct_answer": "إدوين لاند",
+    "acceptable_answers": [],
+    "explanation": "أسس إدوين لاند شركة بولارويد وعرض أول كاميرا فورية عام 1947، أما جورج إيستمان فأسس شركة كوداك."
+   }
+  }
+ },
+ {
+  "id": "P0000151",
+  "points": 200,
+  "subject": "QWERTY keyboard layout",
+  "type": "text",
+  "question": "This keyboard layout is named after the first six letters of its top letter row. What is it called?",
+  "options": [],
+  "correct_answer": "QWERTY",
+  "acceptable_answers": [
+   "Qwerty keyboard",
+   "QWERTY layout"
+  ],
+  "explanation": "The top letter row starts Q-W-E-R-T-Y, which gives the QWERTY layout its name; it began on typewriters and is still used on most keyboards.",
+  "hint": "Zoom out and read the top row of letters from the left.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which American inventor designed the QWERTY layout for his typewriter?",
+   "options": [
+    "Christopher Latham Sholes",
+    "Thomas Edison",
+    "Samuel Morse",
+    "Alexander Graham Bell"
+   ],
+   "correct_answer": "Christopher Latham Sholes",
+   "acceptable_answers": [],
+   "explanation": "Christopher Latham Sholes developed QWERTY for the Sholes and Glidden typewriter in the 1870s.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 444,
+   "author": "Findecanor",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Typewriterkb.jpg",
+   "focus": [
+    0.5,
+    0.63
+   ],
+   "file": "P0000151_6e77bcba.jpg"
+  },
+  "source": {
+   "title": "QWERTY",
+   "url": "https://en.wikipedia.org/wiki/QWERTY"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "سُمّي هذا التخطيط لأزرار لوحة المفاتيح على اسم أول ستة أحرف في صف الأحرف العلوي. ما اسمه؟",
+   "options": [],
+   "correct_answer": "كويرتي",
+   "acceptable_answers": [
+    "QWERTY",
+    "كويرتي QWERTY",
+    "تخطيط كويرتي"
+   ],
+   "explanation": "يبدأ صف الأحرف العلوي بـ Q-W-E-R-T-Y، ومنه جاء اسم تخطيط كويرتي الذي بدأ على الآلات الكاتبة وما زال مستخدمًا في معظم لوحات المفاتيح.",
+   "hint": "ابتعد بالصورة واقرأ الصف العلوي من الأحرف من اليسار.",
+   "bonus": {
+    "question": "أي مخترع أمريكي صمم تخطيط كويرتي لآلته الكاتبة؟",
+    "options": [
+     "كريستوفر لاثام شولز",
+     "توماس إديسون",
+     "صموئيل مورس",
+     "ألكسندر غراهام بيل"
+    ],
+    "correct_answer": "كريستوفر لاثام شولز",
+    "acceptable_answers": [],
+    "explanation": "طوّر كريستوفر لاثام شولز تخطيط كويرتي لآلة شولز وغليدن الكاتبة في سبعينيات القرن التاسع عشر."
+   }
+  }
+ },
+ {
+  "id": "P0000152",
+  "points": 200,
+  "subject": "Virtual pet keychain",
+  "type": "multiple_choice",
+  "question": "What kind of 1990s keychain toy is this?",
+  "options": [
+   "Virtual pet",
+   "Pedometer",
+   "Digital watch",
+   "Pocket calculator"
+  ],
+  "correct_answer": "Virtual pet",
+  "acceptable_answers": [],
+  "explanation": "This is a virtual pet: you fed, cleaned and played with a little pixel creature on the screen, or it got sick.",
+  "hint": "You had to feed and look after what lived on its screen.",
+  "bonus": {
+   "type": "text",
+   "question": "Which Japanese virtual pet, launched by Bandai in 1996, started this worldwide craze?",
+   "options": [],
+   "correct_answer": "Tamagotchi",
+   "acceptable_answers": [
+    "Tamagochi",
+    "Tamagotchis"
+   ],
+   "explanation": "Bandai's Tamagotchi, an egg-shaped virtual pet released in Japan in 1996, sold in tens of millions and inspired many copies like this one.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Brett Jordan",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tamagotchi_-_(46219507555).jpg",
+   "focus": [
+    0.68,
+    0.3
+   ],
+   "file": "P0000152_998c4007.jpg"
+  },
+  "source": {
+   "title": "Tamagotchi",
+   "url": "https://en.wikipedia.org/wiki/Tamagotchi"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "ما نوع لعبة سلسلة المفاتيح هذه من التسعينيات؟",
+   "options": [
+    "حيوان أليف افتراضي",
+    "عدّاد خطوات",
+    "ساعة رقمية",
+    "آلة حاسبة جيب"
+   ],
+   "correct_answer": "حيوان أليف افتراضي",
+   "acceptable_answers": [],
+   "explanation": "هذا حيوان أليف افتراضي: كنت تطعم مخلوقًا صغيرًا على الشاشة وتنظفه وتلعب معه وإلا مرض.",
+   "hint": "كان عليك إطعام ما يعيش على شاشتها والعناية به.",
+   "bonus": {
+    "question": "أي حيوان أليف افتراضي ياباني أطلقته شركة بانداي عام 1996 فبدأ هذه الموجة العالمية؟",
+    "options": [],
+    "correct_answer": "تاماغوتشي",
+    "acceptable_answers": [
+     "تاماجوتشي",
+     "Tamagotchi",
+     "تماغوتشي"
+    ],
+    "explanation": "تاماغوتشي من بانداي حيوان أليف افتراضي على شكل بيضة صدر في اليابان عام 1996، وبيعت منه عشرات الملايين وقلّدته أجهزة كثيرة مثل هذا."
+   }
+  }
+ },
+ {
+  "id": "P0000153",
+  "points": 200,
+  "subject": "Telegraph key",
+  "type": "multiple_choice",
+  "question": "Operators tapped this device to send messages in which code?",
+  "options": [
+   "Morse code",
+   "Braille",
+   "Binary code",
+   "Barcode"
+  ],
+  "correct_answer": "Morse code",
+  "acceptable_answers": [],
+  "explanation": "This is a telegraph key: pressing the lever closes an electric circuit, sending short and long signals, the dots and dashes of Morse code.",
+  "hint": "Messages were made of dots and dashes.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year did Samuel Morse send the famous telegraph message 'What hath God wrought' from Washington to Baltimore?",
+   "options": [
+    "1804",
+    "1844",
+    "1884",
+    "1904"
+   ],
+   "correct_answer": "1844",
+   "acceptable_answers": [],
+   "explanation": "On 24 May 1844 Morse sent 'What hath God wrought' over the first long-distance telegraph line in the United States.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Lauren.mcalary",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Morse_Key.jpg",
+   "focus": [
+    0.55,
+    0.42
+   ],
+   "file": "P0000153_11a4abc4.jpg"
+  },
+  "source": {
+   "title": "Telegraph key",
+   "url": "https://en.wikipedia.org/wiki/Telegraph_key"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "كان المشغلون ينقرون على هذا الجهاز لإرسال الرسائل بأي شيفرة؟",
+   "options": [
+    "شيفرة مورس",
+    "طريقة برايل",
+    "الشيفرة الثنائية",
+    "الباركود"
+   ],
+   "correct_answer": "شيفرة مورس",
+   "acceptable_answers": [],
+   "explanation": "هذا مفتاح تلغراف: الضغط على الذراع يغلق دائرة كهربائية فيرسل إشارات قصيرة وطويلة، هي نقاط وشرطات شيفرة مورس.",
+   "hint": "كانت الرسائل مكوّنة من نقاط وشرطات.",
+   "bonus": {
+    "question": "في أي عام أرسل صموئيل مورس رسالة التلغراف الشهيرة «ما صنعه الله» من واشنطن إلى بالتيمور؟",
+    "options": [
+     "1804",
+     "1844",
+     "1884",
+     "1904"
+    ],
+    "correct_answer": "1844",
+    "acceptable_answers": [],
+    "explanation": "في 24 مايو 1844 أرسل مورس رسالة «ما صنعه الله» عبر أول خط تلغراف بعيد المدى في الولايات المتحدة."
+   }
+  }
+ },
+ {
+  "id": "P0000154",
+  "points": 200,
+  "subject": "Transistor radio",
+  "type": "multiple_choice",
+  "question": "In which decade did pocket radios like this first go on sale?",
+  "options": [
+   "1920s",
+   "1950s",
+   "1980s",
+   "2000s"
+  ],
+  "correct_answer": "1950s",
+  "acceptable_answers": [],
+  "explanation": "The first commercial transistor radio, the Regency TR-1, went on sale in 1954; small battery radios like this Zenith soon became hugely popular.",
+  "hint": "The transistor had been invented a few years earlier, in 1947.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In many countries people simply called this kind of pocket radio a 'transistor'",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Transistor radios were so common that 'transistor' became an everyday word for a portable radio.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "ArnoldReinhold",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zenith_8_transistor_radio.agr.jpg",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "file": "P0000154_35158f00.jpg"
+  },
+  "source": {
+   "title": "Transistor radio",
+   "url": "https://en.wikipedia.org/wiki/Transistor_radio"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:16",
+  "ar": {
+   "question": "في أي عقد طُرحت أجهزة راديو الجيب مثل هذا للبيع لأول مرة؟",
+   "options": [
+    "العشرينيات",
+    "الخمسينيات",
+    "الثمانينيات",
+    "العقد الأول من القرن 21"
+   ],
+   "correct_answer": "الخمسينيات",
+   "acceptable_answers": [],
+   "explanation": "طُرح أول راديو ترانزستور تجاري، ريجنسي TR-1، عام 1954، وسرعان ما انتشرت أجهزة الراديو الصغيرة بالبطاريات مثل جهاز زينيث هذا.",
+   "hint": "اختُرع الترانزستور قبل ذلك ببضع سنوات، عام 1947.",
+   "bonus": {
+    "question": "في بلدان كثيرة كان الناس يسمّون راديو الجيب هذا ببساطة «ترانزستور».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "انتشرت أجهزة راديو الترانزستور حتى صارت كلمة «ترانزستور» اسمًا شائعًا للراديو المحمول."
+   }
+  }
+ },
+ {
+  "id": "P0000155",
+  "points": 300,
+  "subject": "Atari 2600",
+  "type": "true_false",
+  "question": "This games console with its joystick was first released in the 1980s",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "The Atari 2600, first sold as the Atari Video Computer System, came out in September 1977, in the 1970s.",
+  "hint": "It came out in the same year as the first Star Wars film.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Unsold cartridges of this console's game 'E.T.' were buried in a landfill in New Mexico",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "In 1983 Atari buried unsold cartridges, including E.T., in Alamogordo, New Mexico; a 2014 dig confirmed it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 598,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atari-2600-Wood-4Sw-Set.jpg",
+   "focus": [
+    0.22,
+    0.68
+   ],
+   "file": "P0000155_a888eb25.jpg"
+  },
+  "source": {
+   "title": "Atari 2600",
+   "url": "https://en.wikipedia.org/wiki/Atari_2600"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:17",
+  "ar": {
+   "question": "صدر جهاز الألعاب هذا مع عصا التحكم لأول مرة في الثمانينيات.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "صدر جهاز أتاري 2600، الذي بيع أولًا باسم «أتاري فيديو كمبيوتر سيستم»، في سبتمبر 1977، أي في السبعينيات.",
+   "hint": "صدر في العام نفسه الذي عُرض فيه أول فيلم من «حرب النجوم».",
+   "bonus": {
+    "question": "دُفنت خراطيش غير مبيعة من لعبة «إي تي» لهذا الجهاز في مكب نفايات في ولاية نيومكسيكو.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "دفنت أتاري عام 1983 خراطيش غير مبيعة منها «إي تي» في ألاموغوردو بنيومكسيكو، وأكدت ذلك عملية حفر عام 2014."
+   }
+  }
+ },
+ {
+  "id": "P0000156",
+  "points": 300,
+  "subject": "Commodore 64",
+  "type": "true_false",
+  "question": "This 1980s home computer was named after its 64 kilobytes of memory",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "The Commodore 64 got its name from its 64 KB of RAM, a lot for a cheap home computer at the time.",
+  "hint": "Look at the number in its name on the case.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year was the Commodore 64 launched?",
+   "options": [
+    "1977",
+    "1982",
+    "1989",
+    "1995"
+   ],
+   "correct_answer": "1982",
+   "acceptable_answers": [],
+   "explanation": "Commodore introduced the C64 in January 1982 and sold it into the early 1990s.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 578,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Commodore-64-Computer-FL.jpg",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "file": "P0000156_20728970.jpg"
+  },
+  "source": {
+   "title": "Commodore 64",
+   "url": "https://en.wikipedia.org/wiki/Commodore_64"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:17",
+  "ar": {
+   "question": "سُمّي هذا الحاسوب المنزلي من الثمانينيات على اسم ذاكرته البالغة 64 كيلوبايت.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "أخذ كومودور 64 اسمه من ذاكرة الوصول العشوائي البالغة 64 كيلوبايت، وكانت كبيرة لحاسوب منزلي رخيص آنذاك.",
+   "hint": "انظر إلى الرقم في اسمه المكتوب على الجهاز.",
+   "bonus": {
+    "question": "في أي عام طُرح حاسوب كومودور 64؟",
+    "options": [
+     "1977",
+     "1982",
+     "1989",
+     "1995"
+    ],
+    "correct_answer": "1982",
+    "acceptable_answers": [],
+    "explanation": "قدّمت شركة كومودور حاسوب C64 في يناير 1982 واستمرت في بيعه حتى أوائل التسعينيات."
+   }
+  }
+ },
+ {
+  "id": "P0000157",
+  "points": 300,
+  "subject": "CPU (processor) chip",
+  "type": "multiple_choice",
+  "question": "This is a magnified photo of the silicon chip inside which computer part?",
+  "options": [
+   "Processor (CPU)",
+   "Hard disk",
+   "Power supply",
+   "Cooling fan"
+  ],
+  "correct_answer": "Processor (CPU)",
+  "acceptable_answers": [],
+  "explanation": "This is the bare silicon die of a processor (a Hewlett-Packard PA-RISC CPU), with gold bond wires around its edge linking it to the package.",
+  "hint": "It is often called the brain of the computer.",
+  "bonus": {
+   "type": "text",
+   "question": "What do the letters CPU stand for?",
+   "options": [],
+   "correct_answer": "Central processing unit",
+   "acceptable_answers": [
+    "Central processor unit",
+    "Central processing units"
+   ],
+   "explanation": "CPU means central processing unit: the part that carries out a program's instructions.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1019,
+   "author": "Thomas Schanz",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HP-HP9000-PARISC-PA7100-CPU-Chip.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000157_dcf997fa.jpg"
+  },
+  "source": {
+   "title": "Central processing unit",
+   "url": "https://en.wikipedia.org/wiki/Central_processing_unit"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:17",
+  "ar": {
+   "question": "هذه صورة مكبّرة لشريحة السيليكون داخل أي جزء من الحاسوب؟",
+   "options": [
+    "المعالج (CPU)",
+    "القرص الصلب",
+    "مزود الطاقة",
+    "مروحة التبريد"
+   ],
+   "correct_answer": "المعالج (CPU)",
+   "acceptable_answers": [],
+   "explanation": "هذه رقاقة سيليكون مكشوفة لمعالج (معالج PA-RISC من هيوليت باكارد)، وتحيط بحافتها أسلاك ذهبية تصلها بغلافها.",
+   "hint": "يُسمّى غالبًا دماغ الحاسوب.",
+   "bonus": {
+    "question": "إلامَ يشير اختصار CPU؟",
+    "options": [],
+    "correct_answer": "وحدة المعالجة المركزية",
+    "acceptable_answers": [
+     "Central processing unit",
+     "وحدة معالجة مركزية",
+     "المعالج المركزي"
+    ],
+    "explanation": "CPU تعني وحدة المعالجة المركزية: الجزء الذي ينفذ تعليمات البرامج."
+   }
+  }
+ },
+ {
+  "id": "P0000158",
+  "points": 300,
+  "subject": "Enigma machine",
+  "type": "text",
+  "question": "What is the name of this German cipher machine, used to send secret messages in World War II?",
+  "options": [],
+  "correct_answer": "Enigma",
+  "acceptable_answers": [
+   "Enigma machine",
+   "Enigma cipher machine"
+  ],
+  "explanation": "This is an Enigma machine: its rotors scrambled each typed letter, and a lamp lit up the coded letter.",
+  "hint": "Its name means 'riddle'.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which British mathematician played a key role in breaking Enigma codes at Bletchley Park?",
+   "options": [
+    "Alan Turing",
+    "Isaac Newton",
+    "Charles Babbage",
+    "Stephen Hawking"
+   ],
+   "correct_answer": "Alan Turing",
+   "acceptable_answers": [],
+   "explanation": "Alan Turing designed the 'Bombe' machine at Bletchley Park that helped decode Enigma messages during the war.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Rama",
+   "license": "CC BY-SA 2.0 fr",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Enigma-IMG_0487-black.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "file": "P0000158_6e869ba6.jpg"
+  },
+  "source": {
+   "title": "Enigma machine",
+   "url": "https://en.wikipedia.org/wiki/Enigma_machine"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:17",
+  "ar": {
+   "question": "ما اسم آلة التشفير الألمانية هذه، التي استُخدمت لإرسال الرسائل السرية في الحرب العالمية الثانية؟",
+   "options": [],
+   "correct_answer": "إنيغما",
+   "acceptable_answers": [
+    "إنجما",
+    "انيجما",
+    "Enigma",
+    "آلة إنيغما"
+   ],
+   "explanation": "هذه آلة إنيغما: كانت دوّاراتها تخلط كل حرف يُكتب، فيضيء مصباح بالحرف المشفّر.",
+   "hint": "اسمها يعني «اللغز».",
+   "bonus": {
+    "question": "أي عالم رياضيات بريطاني أدى دورًا رئيسيًا في كسر شيفرات إنيغما في بلتشلي بارك؟",
+    "options": [
+     "آلان تورنغ",
+     "إسحاق نيوتن",
+     "تشارلز باباج",
+     "ستيفن هوكينغ"
+    ],
+    "correct_answer": "آلان تورنغ",
+    "acceptable_answers": [],
+    "explanation": "صمم آلان تورنغ في بلتشلي بارك آلة «بومب» التي ساعدت على فك رسائل إنيغما خلال الحرب."
+   }
+  }
+ },
+ {
+  "id": "P0000159",
+  "points": 300,
+  "subject": "LaserDisc",
+  "type": "multiple_choice",
+  "question": "Which large 30 cm disc format, used to watch films at home before DVD, is this?",
+  "options": [
+   "LaserDisc",
+   "Vinyl LP",
+   "MiniDisc",
+   "Blu-ray"
+  ],
+  "correct_answer": "LaserDisc",
+  "acceptable_answers": [],
+  "explanation": "This is a LaserDisc: a shiny disc the size of a vinyl LP that stored video and was read by a laser, sold from 1978.",
+  "hint": "It looks like a giant CD.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A LaserDisc is the same size as a DVD",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "A standard LaserDisc is 30 cm wide, while a DVD is only 12 cm.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Windell Oskay",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:LaserDisc.jpg",
+   "focus": [
+    0.75,
+    0.68
+   ],
+   "file": "P0000159_cc3b19d7.jpg"
+  },
+  "source": {
+   "title": "LaserDisc",
+   "url": "https://en.wikipedia.org/wiki/LaserDisc"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:17",
+  "ar": {
+   "question": "ما هذا القرص الكبير بقطر 30 سم الذي استُخدم لمشاهدة الأفلام في المنزل قبل DVD؟",
+   "options": [
+    "ليزر ديسك",
+    "أسطوانة فينيل",
+    "ميني ديسك",
+    "بلو راي"
+   ],
+   "correct_answer": "ليزر ديسك",
+   "acceptable_answers": [],
+   "explanation": "هذا قرص ليزر ديسك: قرص لامع بحجم أسطوانة الفينيل يخزن الفيديو ويُقرأ بالليزر، وبيع منذ عام 1978.",
+   "hint": "يشبه قرصًا مدمجًا عملاقًا.",
+   "bonus": {
+    "question": "قرص الليزر ديسك بحجم قرص DVD نفسه.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "قطر قرص الليزر ديسك القياسي 30 سم، أما قرص DVD فقطره 12 سم فقط."
+   }
+  }
+ },
+ {
+  "id": "P0000161",
+  "points": 300,
+  "subject": "Macintosh 128K",
+  "type": "true_false",
+  "question": "This first Apple Macintosh computer was launched in 1990",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "The original Macintosh (later called the Macintosh 128K) was launched in January 1984, not 1990.",
+  "hint": "The year is also the title of George Orwell's famous novel.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which Apple co-founder presented the Macintosh on stage in 1984?",
+   "options": [
+    "Steve Jobs",
+    "Bill Gates",
+    "Elon Musk",
+    "Jeff Bezos"
+   ],
+   "correct_answer": "Steve Jobs",
+   "acceptable_answers": [],
+   "explanation": "Steve Jobs unveiled the Macintosh in January 1984, two days after its famous '1984' TV advert.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 944,
+   "author": "Sailko",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Computer_macintosh_128k,_1984_(all_about_Apple_onlus).jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "file": "P0000161_895fca08.jpg"
+  },
+  "source": {
+   "title": "Macintosh 128K",
+   "url": "https://en.wikipedia.org/wiki/Macintosh_128K"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:30",
+  "ar": {
+   "question": "طُرح حاسوب ماكنتوش الأول هذا من أبل عام 1990.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "طُرح ماكنتوش الأصلي (الذي سُمّي لاحقًا ماكنتوش 128K) في يناير 1984، لا عام 1990.",
+   "hint": "العام نفسه هو عنوان رواية جورج أورويل الشهيرة.",
+   "bonus": {
+    "question": "أي مؤسس مشارك لأبل قدّم ماكنتوش على المسرح عام 1984؟",
+    "options": [
+     "ستيف جوبز",
+     "بيل غيتس",
+     "إيلون ماسك",
+     "جيف بيزوس"
+    ],
+    "correct_answer": "ستيف جوبز",
+    "acceptable_answers": [],
+    "explanation": "كشف ستيف جوبز عن ماكنتوش في يناير 1984، بعد يومين من إعلانه التلفزيوني الشهير «1984»."
+   }
+  }
+ },
+ {
+  "id": "P0000162",
+  "points": 300,
+  "subject": "Gutenberg printing press",
+  "type": "text",
+  "question": "Which German inventor is famous for building this kind of wooden printing press with movable metal type, around 1440?",
+  "options": [],
+  "correct_answer": "Johannes Gutenberg",
+  "acceptable_answers": [
+   "Gutenberg",
+   "Johann Gutenberg"
+  ],
+  "explanation": "This is a replica of Johannes Gutenberg's press: a big screw pressed paper onto inked metal letters, making books cheap to copy.",
+  "hint": "He lived in the German city of Mainz.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which famous book was the first major book printed with movable metal type in Europe?",
+   "options": [
+    "The Bible",
+    "Don Quixote",
+    "Hamlet",
+    "The Odyssey"
+   ],
+   "correct_answer": "The Bible",
+   "acceptable_answers": [],
+   "explanation": "The Gutenberg Bible, finished in Mainz around 1455, was the first major book printed with movable metal type in Europe.",
+   "points": 100
+  },
+  "photo": {
+   "width": 610,
+   "height": 1024,
+   "author": "Gruszecki",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Printing_machine_of_Johanes_Gutenbrg1.jpg",
+   "focus": [
+    0.42,
+    0.45
+   ],
+   "file": "P0000162_86ce9c67.jpg"
+  },
+  "source": {
+   "title": "Printing press",
+   "url": "https://en.wikipedia.org/wiki/Printing_press"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:30",
+  "ar": {
+   "question": "أي مخترع ألماني اشتهر ببناء هذا النوع من مطابع الخشب ذات الحروف المعدنية المتحركة نحو عام 1440؟",
+   "options": [],
+   "correct_answer": "يوهانس غوتنبرغ",
+   "acceptable_answers": [
+    "غوتنبرغ",
+    "جوتنبرج",
+    "غوتنبرج",
+    "Gutenberg"
+   ],
+   "explanation": "هذه نسخة من مطبعة يوهانس غوتنبرغ: كان لولب كبير يضغط الورق على حروف معدنية محبّرة، فصار نسخ الكتب رخيصًا.",
+   "hint": "عاش في مدينة ماينتس الألمانية.",
+   "bonus": {
+    "question": "ما الكتاب الشهير الذي كان أول كتاب كبير يُطبع بالحروف المعدنية المتحركة في أوروبا؟",
+    "options": [
+     "الكتاب المقدس",
+     "دون كيخوته",
+     "هاملت",
+     "الأوديسة"
+    ],
+    "correct_answer": "الكتاب المقدس",
+    "acceptable_answers": [],
+    "explanation": "إنجيل غوتنبرغ الذي اكتمل في ماينتس نحو عام 1455 كان أول كتاب كبير يُطبع بالحروف المعدنية المتحركة في أوروبا."
+   }
+  }
+ },
+ {
+  "id": "P0000163",
+  "points": 300,
+  "subject": "Vacuum tube",
+  "type": "multiple_choice",
+  "question": "These glass parts amplified signals in old radios, TVs and the first computers. What are they called?",
+  "options": [
+   "Vacuum tubes",
+   "Light bulbs",
+   "Fuses",
+   "Capacitors"
+  ],
+  "correct_answer": "Vacuum tubes",
+  "acceptable_answers": [],
+  "explanation": "These are vacuum tubes (valves): metal electrodes sealed in a glass tube with the air removed, which control and amplify electric currents.",
+  "hint": "In Britain they are called valves.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Vacuum tubes replaced transistors in most electronics because they are smaller",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was the other way round: from the 1950s, small and efficient transistors replaced bulky vacuum tubes.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 610,
+   "author": "Mister rf",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:ECC82_RFT.jpg",
+   "focus": [
+    0.38,
+    0.5
+   ],
+   "file": "P0000163_a14dbf8f.jpg"
+  },
+  "source": {
+   "title": "Vacuum tube",
+   "url": "https://en.wikipedia.org/wiki/Vacuum_tube"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:30",
+  "ar": {
+   "question": "كانت هذه القطع الزجاجية تضخّم الإشارات في أجهزة الراديو والتلفاز القديمة وأوائل الحواسيب. ما اسمها؟",
+   "options": [
+    "الصمامات المفرغة",
+    "المصابيح الكهربائية",
+    "المصاهر (الفيوزات)",
+    "المكثفات"
+   ],
+   "correct_answer": "الصمامات المفرغة",
+   "acceptable_answers": [],
+   "explanation": "هذه صمامات مفرغة: أقطاب معدنية داخل أنبوب زجاجي مفرغ من الهواء، تتحكم في التيار الكهربائي وتضخّمه.",
+   "hint": "تُسمّى في بريطانيا «فالفات» أي صمامات.",
+   "bonus": {
+    "question": "حلّت الصمامات المفرغة محل الترانزستورات في معظم الأجهزة الإلكترونية لأنها أصغر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "حدث العكس: منذ الخمسينيات حلّت الترانزستورات الصغيرة والفعالة محل الصمامات المفرغة الضخمة."
+   }
+  }
+ },
+ {
+  "id": "P0000164",
+  "points": 300,
+  "subject": "Sony Walkman TPS-L2",
+  "type": "multiple_choice",
+  "question": "This is the first model of a famous portable cassette player. In which year was it launched?",
+  "options": [
+   "1969",
+   "1979",
+   "1986",
+   "1992"
+  ],
+  "correct_answer": "1979",
+  "acceptable_answers": [],
+  "explanation": "The Sony Walkman TPS-L2 went on sale in Japan in July 1979 and made music on the move popular worldwide.",
+  "hint": "It came out at the very end of the 1970s.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Why did this first model have two headphone sockets?",
+   "options": [
+    "So two people could listen together",
+    "To play two tapes at once",
+    "To charge the battery",
+    "To connect a microphone"
+   ],
+   "correct_answer": "So two people could listen together",
+   "acceptable_answers": [],
+   "explanation": "The TPS-L2 had two headphone jacks so that two people could share the music, plus a 'hotline' button to talk over it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Anna Gerdén",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Walkman_TPS-L2.jpg",
+   "focus": [
+    0.36,
+    0.36
+   ],
+   "file": "P0000164_b650c1bc.jpg"
+  },
+  "source": {
+   "title": "Walkman",
+   "url": "https://en.wikipedia.org/wiki/Walkman"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:30",
+  "ar": {
+   "question": "هذا أول طراز من مشغل كاسيت محمول شهير. في أي عام طُرح؟",
+   "options": [
+    "1969",
+    "1979",
+    "1986",
+    "1992"
+   ],
+   "correct_answer": "1979",
+   "acceptable_answers": [],
+   "explanation": "طُرح جهاز سوني ووكمان TPS-L2 في اليابان في يوليو 1979، فنشر الاستماع إلى الموسيقى أثناء التنقل في أنحاء العالم.",
+   "hint": "صدر في نهاية السبعينيات.",
+   "bonus": {
+    "question": "لماذا كان لهذا الطراز الأول مقبسان للسماعات؟",
+    "options": [
+     "ليستمع شخصان معًا",
+     "لتشغيل شريطين معًا",
+     "لشحن البطارية",
+     "لتوصيل ميكروفون"
+    ],
+    "correct_answer": "ليستمع شخصان معًا",
+    "acceptable_answers": [],
+    "explanation": "كان في TPS-L2 مقبسان للسماعات ليتشارك شخصان الموسيقى، مع زر «هوت لاين» للتحدث فوق الموسيقى."
+   }
+  }
+ },
+ {
+  "id": "P0000165",
+  "points": 300,
+  "subject": "ZX Spectrum",
+  "type": "multiple_choice",
+  "question": "In which country was this 1982 home computer with rubber keys made?",
+  "options": [
+   "United Kingdom",
+   "United States",
+   "Japan",
+   "Germany"
+  ],
+  "correct_answer": "United Kingdom",
+  "acceptable_answers": [],
+  "explanation": "The ZX Spectrum was made by Sinclair Research, a British company, and became one of the UK's best-loved home computers.",
+  "hint": "Its maker was Sir Clive Sinclair.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The ZX Spectrum usually loaded its programs from audio cassette tapes",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Games and programs for the Spectrum were sold on ordinary audio cassettes and loaded through a tape recorder.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 753,
+   "author": "Bill Bertram",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0000165_15dc4f43.jpg"
+  },
+  "source": {
+   "title": "ZX Spectrum",
+   "url": "https://en.wikipedia.org/wiki/ZX_Spectrum"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:30",
+  "ar": {
+   "question": "في أي بلد صُنع هذا الحاسوب المنزلي ذو المفاتيح المطاطية من عام 1982؟",
+   "options": [
+    "المملكة المتحدة",
+    "الولايات المتحدة",
+    "اليابان",
+    "ألمانيا"
+   ],
+   "correct_answer": "المملكة المتحدة",
+   "acceptable_answers": [],
+   "explanation": "صنعت حاسوب ZX Spectrum شركة سنكلير للأبحاث البريطانية، وصار من أحب الحواسيب المنزلية في بريطانيا.",
+   "hint": "صانعه هو السير كلايف سنكلير.",
+   "bonus": {
+    "question": "كان حاسوب ZX Spectrum يحمّل برامجه عادةً من أشرطة كاسيت صوتية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كانت ألعاب سبكتروم وبرامجه تُباع على أشرطة كاسيت عادية وتُحمّل عبر مسجل أشرطة."
+   }
+  }
+ },
+ {
+  "id": "P0000166",
+  "points": 400,
+  "subject": "Babbage Difference Engine",
+  "type": "text",
+  "question": "Which English mathematician designed this hand-cranked calculating machine in the 1800s?",
+  "options": [],
+  "correct_answer": "Charles Babbage",
+  "acceptable_answers": [
+   "Babbage"
+  ],
+  "explanation": "This is Charles Babbage's Difference Engine No. 2, built from his 1840s plans; turning the crank makes thousands of gears calculate tables of numbers.",
+  "hint": "He is often called the 'father of the computer'.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which decade was the first complete Difference Engine No. 2 finally built from his plans?",
+   "options": [
+    "1850s",
+    "1900s",
+    "1950s",
+    "1990s"
+   ],
+   "correct_answer": "1990s",
+   "acceptable_answers": [],
+   "explanation": "London's Science Museum completed the first working Difference Engine No. 2 in 1991, proving Babbage's design worked.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 779,
+   "author": "Jitze Couperus from Los Altos Hills, California, USA",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Babbage_Difference_Engine_(Being_utilised).jpg",
+   "focus": [
+    0.6,
+    0.3
+   ],
+   "file": "P0000166_3e62ff48.jpg"
+  },
+  "source": {
+   "title": "Difference engine",
+   "url": "https://en.wikipedia.org/wiki/Difference_engine"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:30",
+  "ar": {
+   "question": "أي عالم رياضيات إنجليزي صمم آلة الحساب هذه التي تُدار بذراع يدوية في القرن التاسع عشر؟",
+   "options": [],
+   "correct_answer": "تشارلز باباج",
+   "acceptable_answers": [
+    "باباج",
+    "بابيج",
+    "Babbage"
+   ],
+   "explanation": "هذه آلة الفروق رقم 2 لتشارلز باباج، بُنيت وفق تصاميمه من الأربعينيات من القرن 19؛ وتدوير الذراع يجعل آلاف التروس تحسب جداول الأرقام.",
+   "hint": "يُلقّب غالبًا بـ«أبي الحاسوب».",
+   "bonus": {
+    "question": "في أي عقد بُنيت أول آلة فروق رقم 2 كاملة وفق تصاميمه أخيرًا؟",
+    "options": [
+     "خمسينيات القرن 19",
+     "العقد الأول من القرن 20",
+     "خمسينيات القرن 20",
+     "تسعينيات القرن 20"
+    ],
+    "correct_answer": "تسعينيات القرن 20",
+    "acceptable_answers": [],
+    "explanation": "أكمل متحف العلوم في لندن أول آلة فروق رقم 2 عاملة عام 1991، فأثبت أن تصميم باباج كان صحيحًا."
+   }
+  }
+ },
+ {
+  "id": "P0000167",
+  "points": 400,
+  "subject": "ENIAC",
+  "type": "text",
+  "question": "What was the name of this huge 1940s American electronic computer, built at the University of Pennsylvania?",
+  "options": [],
+  "correct_answer": "ENIAC",
+  "acceptable_answers": [
+   "Eniac",
+   "Electronic Numerical Integrator and Computer"
+  ],
+  "explanation": "ENIAC, finished in 1945, filled a large room with panels, cables and about 18,000 vacuum tubes.",
+  "hint": "Its five-letter name begins with E.",
+  "bonus": {
+   "type": "true_false",
+   "question": "ENIAC was built for the US Army to calculate artillery firing tables",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The US Army funded ENIAC during World War II to compute artillery firing tables.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 782,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg",
+   "focus": [
+    0.25,
+    0.55
+   ],
+   "file": "P0000167_bd7c19a0.jpg"
+  },
+  "source": {
+   "title": "ENIAC",
+   "url": "https://en.wikipedia.org/wiki/ENIAC"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:30",
+  "ar": {
+   "question": "ما اسم هذا الحاسوب الإلكتروني الأمريكي الضخم من الأربعينيات، الذي بُني في جامعة بنسلفانيا؟",
+   "options": [],
+   "correct_answer": "إنياك",
+   "acceptable_answers": [
+    "ENIAC",
+    "اينياك",
+    "إينياك"
+   ],
+   "explanation": "اكتمل إنياك عام 1945، وكان يملأ غرفة كبيرة بالألواح والكابلات ونحو 18000 صمام مفرغ.",
+   "hint": "اسمه من خمسة أحرف بالإنجليزية ويبدأ بحرف E.",
+   "bonus": {
+    "question": "بُني إنياك للجيش الأمريكي لحساب جداول إطلاق المدفعية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "موّل الجيش الأمريكي إنياك خلال الحرب العالمية الثانية لحساب جداول إطلاق نيران المدفعية."
+   }
+  }
+ },
+ {
+  "id": "P0000168",
+  "points": 400,
+  "subject": "IBM Simon Personal Communicator",
+  "type": "multiple_choice",
+  "question": "This 1994 touchscreen phone is often called the world's first what?",
+  "options": [
+   "Smartphone",
+   "Tablet computer",
+   "Smartwatch",
+   "E-book reader"
+  ],
+  "correct_answer": "Smartphone",
+  "acceptable_answers": [],
+  "explanation": "The IBM Simon combined a mobile phone with a touchscreen, email, calendar and apps, so it is often called the first smartphone.",
+  "hint": "It was a phone that also did a computer's jobs.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The IBM Simon had a separate physical keyboard with a key for every letter",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Simon had no physical letter keys: you typed on its touchscreen, using a stylus or a finger.",
+   "points": 100
+  },
+  "photo": {
+   "width": 551,
+   "height": 1024,
+   "author": "Bcos47",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:IBM_Simon_Personal_Communicator.png",
+   "focus": [
+    0.57,
+    0.45
+   ],
+   "file": "P0000168_6b526473.jpg"
+  },
+  "source": {
+   "title": "IBM Simon",
+   "url": "https://en.wikipedia.org/wiki/IBM_Simon"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:30",
+  "ar": {
+   "question": "كثيرًا ما يوصف هذا الهاتف ذو الشاشة اللمسية من عام 1994 بأنه أول ماذا في العالم؟",
+   "options": [
+    "هاتف ذكي",
+    "حاسوب لوحي",
+    "ساعة ذكية",
+    "قارئ كتب إلكترونية"
+   ],
+   "correct_answer": "هاتف ذكي",
+   "acceptable_answers": [],
+   "explanation": "جمع IBM Simon بين الهاتف المحمول والشاشة اللمسية والبريد الإلكتروني والتقويم والتطبيقات، لذا يوصف غالبًا بأنه أول هاتف ذكي.",
+   "hint": "كان هاتفًا يؤدي أيضًا أعمال الحاسوب.",
+   "bonus": {
+    "question": "كان في IBM Simon لوحة مفاتيح مادية منفصلة فيها زر لكل حرف.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لم يكن في سايمون أزرار مادية للأحرف: كانت الكتابة على شاشته اللمسية بقلم أو بالإصبع."
+   }
+  }
+ },
+ {
+  "id": "P0000169",
+  "points": 400,
+  "subject": "First transistor (replica)",
+  "type": "multiple_choice",
+  "question": "This is a replica of the first working version of which electronic part, made at Bell Labs in 1947?",
+  "options": [
+   "Transistor",
+   "Microchip",
+   "Vacuum tube",
+   "Laser"
+  ],
+  "correct_answer": "Transistor",
+  "acceptable_answers": [],
+  "explanation": "It is the point-contact transistor: two gold contacts pressed on germanium amplified a signal, the start of modern electronics.",
+  "hint": "Billions of them sit inside every modern processor.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year did Bardeen, Brattain and Shockley win the Nobel Prize in Physics for the transistor?",
+   "options": [
+    "1921",
+    "1956",
+    "1977",
+    "2000"
+   ],
+   "correct_answer": "1956",
+   "acceptable_answers": [],
+   "explanation": "John Bardeen, Walter Brattain and William Shockley shared the 1956 Nobel Prize in Physics for their work on the transistor.",
+   "points": 100
+  },
+  "photo": {
+   "width": 886,
+   "height": 1024,
+   "author": "Mister rf",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_replica_of_the_first_working_transistor_02.jpg",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "file": "P0000169_1c95cd6b.jpg"
+  },
+  "source": {
+   "title": "Transistor",
+   "url": "https://en.wikipedia.org/wiki/Transistor"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:30",
+  "ar": {
+   "question": "هذه نسخة من أول نموذج عامل لأي قطعة إلكترونية، صُنع في مختبرات بيل عام 1947؟",
+   "options": [
+    "الترانزستور",
+    "الشريحة الإلكترونية",
+    "الصمام المفرغ",
+    "الليزر"
+   ],
+   "correct_answer": "الترانزستور",
+   "acceptable_answers": [],
+   "explanation": "إنه ترانزستور نقطة التماس: نقطتا تماس ذهبيتان مضغوطتان على الجرمانيوم ضخّمتا إشارة، فكانت بداية الإلكترونيات الحديثة.",
+   "hint": "يوجد منه مليارات داخل كل معالج حديث.",
+   "bonus": {
+    "question": "في أي عام فاز باردين وبراتين وشوكلي بجائزة نوبل في الفيزياء عن الترانزستور؟",
+    "options": [
+     "1921",
+     "1956",
+     "1977",
+     "2000"
+    ],
+    "correct_answer": "1956",
+    "acceptable_answers": [],
+    "explanation": "تقاسم جون باردين ووالتر براتين وويليام شوكلي جائزة نوبل في الفيزياء عام 1956 عن عملهم على الترانزستور."
+   }
+  }
+ },
+ {
+  "id": "P0000170",
+  "points": 400,
+  "subject": "Iomega Zip disk",
+  "type": "multiple_choice",
+  "question": "In which decade was this removable computer disk format launched?",
+  "options": [
+   "1970s",
+   "1980s",
+   "1990s",
+   "2000s"
+  ],
+  "correct_answer": "1990s",
+  "acceptable_answers": [],
+  "explanation": "Iomega sold the Zip drive and its 100 MB disks from 1995 as a much bigger alternative to the floppy disk.",
+  "hint": "It arrived a few years before USB flash drives.",
+  "bonus": {
+   "type": "true_false",
+   "question": "One 100 MB Zip disk held less data than five 1.44 MB floppy disks",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "100 MB is about 69 times the 1.44 MB of a high-density floppy disk.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Bobulous",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zip_100_disk.jpg",
+   "focus": [
+    0.55,
+    0.22
+   ],
+   "file": "P0000170_3645f65d.jpg"
+  },
+  "source": {
+   "title": "Zip drive",
+   "url": "https://en.wikipedia.org/wiki/Zip_drive"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:30",
+  "ar": {
+   "question": "في أي عقد طُرح هذا النوع من أقراص الحاسوب القابلة للإزالة؟",
+   "options": [
+    "السبعينيات",
+    "الثمانينيات",
+    "التسعينيات",
+    "العقد الأول من القرن 21"
+   ],
+   "correct_answer": "التسعينيات",
+   "acceptable_answers": [],
+   "explanation": "باعت شركة آيوميغا محرك زيب وأقراصه بسعة 100 ميغابايت منذ عام 1995 بديلًا أكبر بكثير من القرص المرن.",
+   "hint": "ظهر قبل ذاكرات الفلاش USB ببضع سنوات.",
+   "bonus": {
+    "question": "كان قرص زيب واحد بسعة 100 ميغابايت يتسع لبيانات أقل من 5 أقراص مرنة بسعة 1.44 ميغابايت.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "سعة 100 ميغابايت تعادل نحو 69 ضعف سعة القرص المرن عالي الكثافة البالغة 1.44 ميغابايت."
+   }
+  }
+ },
+ {
+  "id": "P0000171",
+  "points": 500,
+  "subject": "Altair 8800",
+  "type": "multiple_choice",
+  "question": "Which famous company's very first product, in 1975, was a BASIC programming language for this early computer?",
+  "options": [
+   "Microsoft",
+   "Apple",
+   "IBM",
+   "Intel"
+  ],
+  "correct_answer": "Microsoft",
+  "acceptable_answers": [],
+  "explanation": "Bill Gates and Paul Allen wrote Altair BASIC for the Altair 8800 in 1975, and it became Microsoft's first product.",
+  "hint": "Bill Gates and Paul Allen founded it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The basic Altair 8800 had no keyboard or screen, so users entered programs with switches on its front panel",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Altair was programmed by flipping the front-panel toggle switches and read through its rows of lights.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 917,
+   "author": "Dr. Bernd Gross",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Altair_8800-Computer.jpg",
+   "focus": [
+    0.45,
+    0.28
+   ],
+   "file": "P0000171_6bedad01.jpg"
+  },
+  "source": {
+   "title": "Altair 8800",
+   "url": "https://en.wikipedia.org/wiki/Altair_8800"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:30",
+  "ar": {
+   "question": "أي شركة شهيرة كان أول منتج لها، عام 1975، لغة برمجة بيسك لهذا الحاسوب المبكر؟",
+   "options": [
+    "مايكروسوفت",
+    "أبل",
+    "آي بي إم",
+    "إنتل"
+   ],
+   "correct_answer": "مايكروسوفت",
+   "acceptable_answers": [],
+   "explanation": "كتب بيل غيتس وبول ألين لغة «ألتير بيسك» لحاسوب ألتير 8800 عام 1975، فكانت أول منتج لمايكروسوفت.",
+   "hint": "أسسها بيل غيتس وبول ألين.",
+   "bonus": {
+    "question": "لم يكن لحاسوب ألتير 8800 الأساسي لوحة مفاتيح ولا شاشة، فكان المستخدمون يدخلون البرامج بمفاتيح التبديل في لوحته الأمامية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان ألتير يُبرمج بقلب مفاتيح التبديل في لوحته الأمامية، وتُقرأ نتائجه من صفوف المصابيح."
+   }
+  }
+ },
+ {
+  "id": "P0000172",
+  "points": 500,
+  "subject": "Jacquard loom",
+  "type": "multiple_choice",
+  "question": "Chains of punched cards like these controlled the pattern woven by which 1804 invention?",
+  "options": [
+   "Jacquard loom",
+   "Spinning jenny",
+   "Printing press",
+   "Sewing machine"
+  ],
+  "correct_answer": "Jacquard loom",
+  "acceptable_answers": [],
+  "explanation": "Joseph Marie Jacquard's loom read a chain of punched cards: each hole decided which threads were lifted, so complex patterns could be woven automatically.",
+  "hint": "It is named after its French inventor.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Punched cards like these later inspired early computing machines, such as Charles Babbage's Analytical Engine",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Babbage planned to program his Analytical Engine with punched cards borrowed from the Jacquard loom.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Stephencdickson",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_Jacquard_loom_showing_information_punchcards,_National_Museum_of_Scotland.jpg",
+   "focus": [
+    0.67,
+    0.4
+   ],
+   "file": "P0000172_f4082c91.jpg"
+  },
+  "source": {
+   "title": "Jacquard machine",
+   "url": "https://en.wikipedia.org/wiki/Jacquard_machine"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:30",
+  "ar": {
+   "question": "سلاسل البطاقات المثقبة هذه كانت تتحكم في النقش الذي ينسجه أي اختراع من عام 1804؟",
+   "options": [
+    "نول جاكار",
+    "آلة الغزل جيني",
+    "المطبعة",
+    "آلة الخياطة"
+   ],
+   "correct_answer": "نول جاكار",
+   "acceptable_answers": [],
+   "explanation": "كان نول جوزيف ماري جاكار يقرأ سلسلة من البطاقات المثقبة: كل ثقب يحدد الخيوط التي تُرفع، فتُنسج النقوش المعقدة آليًا.",
+   "hint": "سُمّي باسم مخترعه الفرنسي.",
+   "bonus": {
+    "question": "ألهمت البطاقات المثقبة مثل هذه لاحقًا آلات الحساب الأولى، مثل المحرك التحليلي لتشارلز باباج.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "خطط باباج لبرمجة محركه التحليلي ببطاقات مثقبة مستعارة من نول جاكار."
+   }
+  }
+ },
+ {
+  "id": "P0000173",
+  "points": 500,
+  "subject": "Minitel",
+  "type": "text",
+  "question": "Millions of homes used this online terminal from 1982 to book tickets and look up phone numbers, long before the Internet. In which country?",
+  "options": [],
+  "correct_answer": "France",
+  "acceptable_answers": [
+   "French Republic"
+  ],
+  "explanation": "This is a Minitel, the French videotex terminal handed out by the national phone company from 1982 and only switched off in 2012.",
+  "hint": "Read the words on the keys.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which keyboard layout does this terminal have?",
+   "options": [
+    "AZERTY",
+    "QWERTY",
+    "QWERTZ",
+    "Dvorak"
+   ],
+   "correct_answer": "AZERTY",
+   "acceptable_answers": [],
+   "explanation": "Its top letter row starts A-Z-E-R-T-Y, the layout used on French keyboards.",
+   "points": 100
+  },
+  "photo": {
+   "width": 600,
+   "height": 707,
+   "author": "Tieum",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Minitel1.jpg",
+   "focus": [
+    0.55,
+    0.72
+   ],
+   "file": "P0000173_3d12b529.jpg"
+  },
+  "source": {
+   "title": "Minitel",
+   "url": "https://en.wikipedia.org/wiki/Minitel"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:30",
+  "ar": {
+   "question": "استخدمت ملايين المنازل هذا الجهاز الطرفي الإلكتروني منذ عام 1982 لحجز التذاكر والبحث عن أرقام الهواتف، قبل الإنترنت بزمن طويل. في أي بلد؟",
+   "options": [],
+   "correct_answer": "فرنسا",
+   "acceptable_answers": [
+    "France",
+    "الجمهورية الفرنسية"
+   ],
+   "explanation": "هذا جهاز مينيتل، الطرفية الفرنسية للنصوص المرئية التي وزعتها شركة الهاتف الوطنية منذ عام 1982 ولم تتوقف إلا عام 2012.",
+   "hint": "اقرأ الكلمات المكتوبة على المفاتيح.",
+   "bonus": {
+    "question": "ما تخطيط لوحة المفاتيح في هذا الجهاز؟",
+    "options": [
+     "AZERTY",
+     "QWERTY",
+     "QWERTZ",
+     "دفوراك"
+    ],
+    "correct_answer": "AZERTY",
+    "acceptable_answers": [],
+    "explanation": "يبدأ صف الأحرف العلوي فيه بـ A-Z-E-R-T-Y، وهو التخطيط المستخدم في لوحات المفاتيح الفرنسية."
+   }
+  }
+ },
+ {
+  "id": "P0000174",
+  "points": 500,
+  "subject": "Osborne 1",
+  "type": "multiple_choice",
+  "question": "This 1981 computer, which closed up like a suitcase, is famous for being what?",
+  "options": [
+   "The first successful portable computer",
+   "The first computer with a mouse",
+   "The first home games console",
+   "The first computer with a colour screen"
+  ],
+  "correct_answer": "The first successful portable computer",
+  "acceptable_answers": [],
+  "explanation": "The Osborne 1 (1981) weighed about 11 kg but could be carried by its handle; it was the first commercially successful portable computer.",
+  "hint": "Its keyboard clipped on as a lid so you could carry it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "About how big was the Osborne 1's built-in screen?",
+   "options": [
+    "5 inches",
+    "12 inches",
+    "15 inches",
+    "21 inches"
+   ],
+   "correct_answer": "5 inches",
+   "acceptable_answers": [],
+   "explanation": "The Osborne 1 had a tiny 5-inch screen between its two floppy disk drives.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 819,
+   "author": "Bilby",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Osborne_1_open.jpg",
+   "focus": [
+    0.45,
+    0.3
+   ],
+   "file": "P0000174_044690e0.jpg"
+  },
+  "source": {
+   "title": "Osborne 1",
+   "url": "https://en.wikipedia.org/wiki/Osborne_1"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:30",
+  "ar": {
+   "question": "اشتهر هذا الحاسوب من عام 1981، الذي يُغلق مثل حقيبة السفر، بأنه ماذا؟",
+   "options": [
+    "أول حاسوب محمول ناجح",
+    "أول حاسوب بفأرة",
+    "أول جهاز ألعاب منزلي",
+    "أول حاسوب بشاشة ملونة"
+   ],
+   "correct_answer": "أول حاسوب محمول ناجح",
+   "acceptable_answers": [],
+   "explanation": "كان أوزبورن 1 (1981) يزن نحو 11 كغ لكنه يُحمل من مقبضه، فكان أول حاسوب محمول ناجح تجاريًا.",
+   "hint": "كانت لوحة مفاتيحه تُثبت كغطاء ليُحمل.",
+   "bonus": {
+    "question": "كم كان حجم الشاشة المدمجة في أوزبورن 1 تقريبًا؟",
+    "options": [
+     "5 إنشات",
+     "12 إنشًا",
+     "15 إنشًا",
+     "21 إنشًا"
+    ],
+    "correct_answer": "5 إنشات",
+    "acceptable_answers": [],
+    "explanation": "كان في أوزبورن 1 شاشة صغيرة قياسها 5 إنشات بين محركي الأقراص المرنة."
+   }
+  }
+ },
+ {
+  "id": "P0000175",
+  "points": 500,
+  "subject": "Nintendo Virtual Boy",
+  "type": "multiple_choice",
+  "question": "How did players see the games on this 1995 Nintendo console?",
+  "options": [
+   "As red 3D images inside a headset",
+   "On a colour touchscreen",
+   "Projected onto a wall",
+   "On a TV through a cable"
+  ],
+  "correct_answer": "As red 3D images inside a headset",
+  "acceptable_answers": [],
+  "explanation": "The Virtual Boy was a table-top headset: players looked into its eyepieces to see red-and-black 3D graphics.",
+  "hint": "You pressed your face against it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Virtual Boy sold poorly and was discontinued about a year after its launch",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Launched in 1995, the Virtual Boy was a commercial failure and Nintendo stopped making it in 1996.",
+   "points": 100
+  },
+  "photo": {
+   "width": 692,
+   "height": 1024,
+   "author": "Jzh2074",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Virtual_Boy_(1995)_2.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "file": "P0000175_c4b533be.jpg"
+  },
+  "source": {
+   "title": "Virtual Boy",
+   "url": "https://en.wikipedia.org/wiki/Virtual_Boy"
+  },
+  "language": "english",
+  "active": true,
+  "use_count": 0,
+  "created_at": "2026-12-02T06:27:30",
+  "ar": {
+   "question": "كيف كان اللاعبون يرون الألعاب على جهاز نينتندو هذا من عام 1995؟",
+   "options": [
+    "صور حمراء ثلاثية الأبعاد داخل نظارة",
+    "على شاشة لمس ملونة",
+    "معروضة على حائط",
+    "على تلفاز عبر كابل"
+   ],
+   "correct_answer": "صور حمراء ثلاثية الأبعاد داخل نظارة",
+   "acceptable_answers": [],
+   "explanation": "كان فيرتشوال بوي نظارة توضع على الطاولة: ينظر اللاعبون في عدستيها ليروا رسومًا ثلاثية الأبعاد بالأحمر والأسود.",
+   "hint": "كنت تضع وجهك عليه.",
+   "bonus": {
+    "question": "بيع جهاز فيرتشوال بوي بأعداد قليلة وتوقف إنتاجه بعد نحو عام من طرحه.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "طُرح فيرتشوال بوي عام 1995 وفشل تجاريًا، فأوقفت نينتندو إنتاجه عام 1996."
+   }
+  }
+ }
+]

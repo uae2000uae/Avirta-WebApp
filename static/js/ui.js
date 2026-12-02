@@ -376,7 +376,9 @@
       history.replaceState(history.state, '', url.pathname + url.search + url.hash);
     } catch (e) { /* old browser: the pop-up still works */ }
   }
-  function openScorePopup(link) {
+  // fromMenu: opened with the Leaderboard command, so the game is not at a
+  // point where it moves on; the scores page then offers the way back only.
+  function openScorePopup(link, fromMenu) {
     if (scorePopupBusy || document.querySelector('.score-popup')) return;
     scorePopupBusy = true;
     var opener = document.activeElement;
@@ -414,6 +416,7 @@
 
     var url = new URL(link.href, location.href);
     url.searchParams.set('popup', '1');
+    if (fromMenu) url.searchParams.set('from', 'menu');
     fetch(url.href, { headers: { 'Accept': 'text/html' }, credentials: 'same-origin' })
       .then(function (r) { if (!r.ok) throw new Error('scores'); return r.text(); })
       .then(function (html) {
@@ -453,7 +456,7 @@
     setGameMenu(false);
     var modal = link.closest('#game-over-modal');   // the board's game-over pop-up
     if (modal) modal.remove();
-    openScorePopup(link);
+    openScorePopup(link, true);
   });
   // Arrived with ?scores=1 (after giving points, or from an old scores
   // address): open the page's own scores pop-up.
@@ -470,6 +473,9 @@
    * 1.2 s after the pointer leaves it, after 8 s if the pointer never
    * comes over it (touch screens), or at once on Escape or a click elsewhere. */
   function setupQrTab(tab) {
+    // The tab is pinned to the screen edge. A scaled game stage (phones in
+    // landscape) would pin it to the stage instead, so it lives on <body>.
+    if (tab.parentNode !== document.body) document.body.appendChild(tab);
     var handle = tab.querySelector('.qr-handle');
     var panel = tab.querySelector('.qr-panel');
     var timer = null;
@@ -493,6 +499,16 @@
   function setupQrTabs() { document.querySelectorAll('[data-qr-tab]').forEach(setupQrTab); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setupQrTabs);
   else setupQrTabs();
+
+  /* ------------------------------------------- prefilled form fields */
+  /* A field that still holds its prefilled text ("Game Room", "Player 1")
+   * selects it on focus, so typing replaces it. */
+  document.addEventListener('focusin', function (e) {
+    var field = e.target;
+    if (field && field.matches && field.matches('input[data-default]') && field.value === field.getAttribute('data-default')) {
+      setTimeout(function () { field.select(); }, 0);   // after the browser places the caret
+    }
+  });
 
   /* ------------------------------------------------- invite links */
   document.addEventListener('click', function (e) {

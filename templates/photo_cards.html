@@ -1,0 +1,132 @@
+{# Photo Cards (admin): generate photo cards with the built-in AI, review them
+   next to their photos, save them, and manage the saved library.
+   Behaviour: static/js/photo_cards.js. Expects: categories, cards, ai_summary,
+   ai_error, max_cards. #}
+{% extends "base.html" %}
+
+{% block title %}Avirta - Photo Cards{% endblock %}
+
+{% block content %}
+<div class="page-section" id="photo-cards" data-generate-url="{{ url_for('photo_cards_generate') }}"
+     data-job-url="{{ url_for('photo_cards_job', job_id='JOB') }}" data-save-url="{{ url_for('photo_cards_save') }}"
+     data-delete-url="{{ url_for('photo_cards_delete', card_id='CARD') }}">
+    <h1 class="page-title">Photo Cards</h1>
+    <p class="muted">Cards for the Photo Wall game: one photo, a question about it, a bonus question and a hint.
+        The AI picks well-known subjects, reads their encyclopedia articles, and writes the questions; each
+        photo comes from Wikimedia Commons under a free licence and keeps its author and licence.</p>
+
+    {% if ai_error %}
+    <p class="warning-message" role="alert">{{ ai_error }} <a href="{{ url_for('admin_controls') }}">Open AI Settings</a></p>
+    {% endif %}
+
+    <form class="form-group-xx setup-form" id="photo-generate-form">
+        <fieldset class="form-step">
+            <legend><span class="step-num">1</span> What to create</legend>
+            {% if categories %}
+            <span class="field-label" id="photo-topic-label">Available categories <span class="muted">(pick one to add its cards to it, or type a new one below)</span></span>
+            <div class="chip-group" role="radiogroup" aria-labelledby="photo-topic-label" id="photo-topic-tags">
+                {% for category_id, category in categories.items() %}
+                <input type="radio" class="chip-input" id="photo-topic-{{ category_id }}" name="topic_pick" value="{{ category.name }}">
+                <label class="chip" for="photo-topic-{{ category_id }}">{{ category.name }} <span class="muted">{{ category.count }}</span></label>
+                {% endfor %}
+            </div>
+            {% endif %}
+            <div class="form-group-equal-md">
+                <label for="photo-category">Category</label>
+                <input type="text" id="photo-category" name="category" required maxlength="60" placeholder="World Landmarks">
+            </div>
+            <div class="form-group-equal-sm">
+                <label for="photo-count">Cards to create (up to {{ max_cards }})</label>
+                <input type="number" id="photo-count" name="count" min="1" max="{{ max_cards }}" value="6" required>
+            </div>
+            <div class="form-group-inline">
+                <label for="photo-subjects">Subjects <span class="muted">(optional: one per line, as encyclopedia article titles. Leave empty and the AI chooses.)</span></label>
+                <textarea id="photo-subjects" name="subjects" rows="3" placeholder="Alhambra&#10;Sagrada Família"></textarea>
+            </div>
+        </fieldset>
+
+        <fieldset class="form-step">
+            <legend><span class="step-num">2</span> Difficulty</legend>
+            <span class="field-label" id="photo-points-label">Point value <span class="muted">(every card is written in English and Arabic)</span></span>
+            <div class="chip-group" role="radiogroup" aria-labelledby="photo-points-label">
+                <input type="radio" class="chip-input" id="photo-points-mixed" name="points" value="mixed" checked>
+                <label class="chip" for="photo-points-mixed">Mixed</label>
+                {% for value in point_values %}
+                <input type="radio" class="chip-input" id="photo-points-{{ value }}" name="points" value="{{ value }}">
+                <label class="chip" for="photo-points-{{ value }}">{{ value }}</label>
+                {% endfor %}
+            </div>
+        </fieldset>
+
+        <div class="form-actions">
+            <button type="submit" id="photo-generate-button"{% if ai_error %} disabled{% endif %}>Generate photo cards</button>
+            <a class="button secondary" href="{{ url_for('admin_controls') }}">Back to Admin</a>
+        </div>
+        {% if ai_summary %}<p class="info-text">Using {{ ai_summary }}</p>{% endif %}
+    </form>
+
+    <p class="status-message" id="photo-status" role="status" hidden></p>
+
+    {# Filled by photo_cards.js when a generation finishes. #}
+    <section class="section" id="photo-review" hidden>
+        <h2 class="h3-like">Review before saving</h2>
+        <p class="muted">Check each photo really shows the subject and the question fits it. Untick anything you do not want.</p>
+        <div class="photo-review-list" id="photo-review-list"></div>
+        <div class="form-actions">
+            <button type="button" class="button primary" id="photo-save-button">Save selected cards</button>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="h3-like">Saved cards <span class="badge" id="photo-card-count" aria-live="polite">{{ cards|length }}</span></h2>
+        {% if cards %}
+        <div class="photo-filters" id="photo-filters">
+            <label for="photo-filter-category">Category</label>
+            <select id="photo-filter-category">
+                <option value="">All categories</option>
+                {% for category_id, name in category_names.items() %}<option value="{{ category_id }}">{{ name }}</option>{% endfor %}
+            </select>
+            <label for="photo-filter-points">Points</label>
+            <select id="photo-filter-points">
+                <option value="">All points</option>
+                {% for value in point_values %}<option value="{{ value }}">{{ value }}</option>{% endfor %}
+            </select>
+        </div>
+        <table class="data-table" id="photo-card-table">
+            <thead><tr><th>Photo</th><th>Subject</th><th>Category</th><th>Question</th><th>Points</th><th>Plays</th><th></th></tr></thead>
+            <tbody>
+            {% for card in cards %}
+                {% set photo_src = url_for('photowall_photo', card_id=card.id, v=card.photo.file if card.photo else '') %}
+                <tr data-card="{{ card.id }}" data-category="{{ card.category_id }}" data-points="{{ card.points }}">
+                    <td><button type="button" class="photo-thumb-button" data-photo-src="{{ photo_src }}" data-photo-title="{{ card.subject }}"
+                                aria-label="Show the photo of {{ card.subject }} at full size">
+                        <img class="photo-thumb" src="{{ photo_src }}" alt="" loading="lazy" width="96" height="64"></button></td>
+                    <td dir="auto">{{ card.subject }}<br><span class="muted">{{ card.id }}{% if card.active is sameas false %} · hidden{% endif %}</span></td>
+                    <td dir="auto">{{ category_names.get(card.category_id, card.category_id) }}</td>
+                    <td dir="auto">{{ card.question }}{% if card.bonus %}<br><span class="muted">Bonus: {{ card.bonus.question }}</span>{% endif %}
+                        {% if card.ar %}<br><span class="muted" lang="ar" dir="rtl">{{ card.ar.question }}</span>{% endif %}</td>
+                    <td>{{ card.points }}</td>
+                    <td>{{ card.use_count }}</td>
+                    <td class="photo-row-actions">
+                        <a class="button secondary" href="{{ url_for('photo_cards_edit', card_id=card.id) }}" aria-label="Edit the card {{ card.subject }}">Edit</a>
+                        <button type="button" class="delete-button" data-delete-card="{{ card.id }}" aria-label="Delete the card {{ card.subject }}">Delete</button></td>
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+        <p class="info-text" id="photo-filter-empty" hidden>No cards match these filters.</p>
+        <dialog class="photo-dialog" id="photo-dialog" aria-labelledby="photo-dialog-title">
+            <div class="photo-dialog-head">
+                <strong id="photo-dialog-title" dir="auto"></strong>
+                <button type="button" class="button secondary" id="photo-dialog-close">Close</button>
+            </div>
+            <img id="photo-dialog-image" src="" alt="">
+        </dialog>
+        {% else %}
+        <p class="info-text">No photo cards yet. Generate some above.</p>
+        {% endif %}
+    </section>
+</div>
+
+<script src="{{ url_for('static', filename='js/photo_cards.js') }}" defer></script>
+{% endblock %}
