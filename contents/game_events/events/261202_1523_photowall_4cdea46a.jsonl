@@ -1,0 +1,6 @@
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "Ai Or Real", "points": 100, "message": "Player 3 got a 100-point question from Ai Or Real"}, "timestamp": "2026-12-02T15:23:04.592663"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": false, "message": "Player 3 answered incorrectly"}, "timestamp": "2026-12-02T15:23:15.694282"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 4", "message": "Turn switched from Player 3 to Player 4"}, "timestamp": "2026-12-02T15:23:21.532005"}
+{"type": "question_selected", "data": {"player_name": "Player 4", "category": "Space", "points": 200, "message": "Player 4 got a 200-point question from Space"}, "timestamp": "2026-12-02T15:23:29.982459"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 4", "is_correct": true, "message": "Player 4 answered correctly and earned 200 points"}, "timestamp": "2026-12-02T15:23:51.952596"}
+{"type": "score_changed", "data": {"player_name": "Player 4", "old_score": 0, "new_score": 200, "message": "Player 4 now has 200 points"}, "timestamp": "2026-12-02T15:23:51.952771"}

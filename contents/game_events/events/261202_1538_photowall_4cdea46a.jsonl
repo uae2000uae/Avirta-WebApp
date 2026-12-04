@@ -1,0 +1,4 @@
+{"type": "question_selected", "data": {"player_name": "Player 4", "category": "World Landmarks", "points": 100, "message": "Player 4 got a 100-point question from World Landmarks"}, "timestamp": "2026-12-02T15:38:13.636878"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 4", "is_correct": false, "message": "Player 4 answered incorrectly"}, "timestamp": "2026-12-02T15:38:24.593949"}
+{"type": "turn_switch", "data": {"previous_player": "Player 4", "new_player": "Player 6", "message": "Turn switched from Player 4 to Player 6"}, "timestamp": "2026-12-02T15:38:28.860921"}
+{"type": "question_selected", "data": {"player_name": "Player 6", "category": "Animals", "points": 200, "message": "Player 6 got a 200-point question from Animals"}, "timestamp": "2026-12-02T15:38:38.688681"}

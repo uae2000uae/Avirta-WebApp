@@ -1,0 +1,6 @@
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "Brands And Logos", "points": 500, "message": "Player 3 got a 500-point question from Brands And Logos"}, "timestamp": "2026-12-02T15:58:03.192256"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": false, "message": "Player 3 answered incorrectly"}, "timestamp": "2026-12-02T15:58:23.769010"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 1", "message": "Turn switched from Player 3 to Player 1"}, "timestamp": "2026-12-02T15:58:27.760595"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "Nature", "points": 300, "message": "Player 1 got a 300-point question from Nature"}, "timestamp": "2026-12-02T15:58:35.780207"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": true, "message": "Player 1 answered correctly and earned 300 points"}, "timestamp": "2026-12-02T15:58:54.908432"}
+{"type": "score_changed", "data": {"player_name": "Player 1", "old_score": 1000, "new_score": 1300, "message": "Player 1 now has 1300 points"}, "timestamp": "2026-12-02T15:58:54.908684"}

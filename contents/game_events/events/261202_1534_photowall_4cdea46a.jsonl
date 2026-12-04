@@ -1,0 +1,5 @@
+{"type": "player_joined", "data": {"player_name": "Player 6", "message": "Player 6 joined the room"}, "timestamp": "2026-12-02T15:34:03.889378"}
+{"type": "turn_switch", "data": {"previous_player": "Player 4", "new_player": "Player 6", "message": "Turn switched from Player 4 to Player 6"}, "timestamp": "2026-12-02T15:34:19.621155"}
+{"type": "question_selected", "data": {"player_name": "Player 6", "category": "Arab World Sights", "points": 300, "message": "Player 6 got a 300-point question from Arab World Sights"}, "timestamp": "2026-12-02T15:34:40.207395"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 6", "is_correct": true, "message": "Player 6 answered correctly and earned 300 points"}, "timestamp": "2026-12-02T15:34:58.636940"}
+{"type": "score_changed", "data": {"player_name": "Player 6", "old_score": 0, "new_score": 300, "message": "Player 6 now has 300 points"}, "timestamp": "2026-12-02T15:34:58.637162"}

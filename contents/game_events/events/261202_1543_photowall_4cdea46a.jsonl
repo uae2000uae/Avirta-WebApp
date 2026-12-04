@@ -1,0 +1,9 @@
+{"type": "question_selected", "data": {"player_name": "Player 6", "category": "Guess The Location", "points": 100, "message": "Player 6 got a 100-point question from Guess The Location"}, "timestamp": "2026-12-02T15:43:03.140355"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 6", "is_correct": false, "message": "Player 6 answered incorrectly"}, "timestamp": "2026-12-02T15:43:07.289774"}
+{"type": "turn_switch", "data": {"previous_player": "Player 6", "new_player": "Player 1", "message": "Turn switched from Player 6 to Player 1"}, "timestamp": "2026-12-02T15:43:17.551459"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "Ai Or Real", "points": 100, "message": "Player 1 got a 100-point question from Ai Or Real"}, "timestamp": "2026-12-02T15:43:24.074438"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": false, "message": "Player 1 answered incorrectly"}, "timestamp": "2026-12-02T15:43:30.546003"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-02T15:43:36.263063"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "Arab World Sights", "points": 200, "message": "Player 2 got a 200-point question from Arab World Sights"}, "timestamp": "2026-12-02T15:43:44.580529"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly and earned 200 points"}, "timestamp": "2026-12-02T15:43:58.955901"}
+{"type": "score_changed", "data": {"player_name": "Player 2", "old_score": 1500, "new_score": 1700, "message": "Player 2 now has 1700 points"}, "timestamp": "2026-12-02T15:43:58.956112"}

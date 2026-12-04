@@ -1,0 +1,7 @@
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-02T16:00:03.037940"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "Ai Or Real", "points": 400, "message": "Player 3 got a 400-point question from Ai Or Real"}, "timestamp": "2026-12-02T16:00:15.591855"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": true, "message": "Player 3 answered correctly and earned 400 points"}, "timestamp": "2026-12-02T16:00:23.900770"}
+{"type": "score_changed", "data": {"player_name": "Player 3", "old_score": 400, "new_score": 800, "message": "Player 3 now has 800 points"}, "timestamp": "2026-12-02T16:00:23.900990"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "Ai Or Real", "points": 100, "message": "Player 3 got a 100-point question from Ai Or Real"}, "timestamp": "2026-12-02T16:00:32.285191"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": false, "message": "Player 3 answered incorrectly"}, "timestamp": "2026-12-02T16:00:49.436342"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 1", "message": "Turn switched from Player 3 to Player 1"}, "timestamp": "2026-12-02T16:00:53.226805"}
