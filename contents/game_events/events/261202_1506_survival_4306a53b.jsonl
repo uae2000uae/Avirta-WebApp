@@ -1,0 +1,6 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": false, "message": "Player 1 answered incorrectly and lost a life (2 left)"}, "timestamp": "2026-12-02T15:06:08.074615"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-02T15:06:12.575821"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "كأس العالم", "points": 200, "message": "Player 2 got a 200-point question from كأس العالم"}, "timestamp": "2026-12-02T15:06:36.351024"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly and stays in the game"}, "timestamp": "2026-12-02T15:06:45.576534"}
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-02T15:06:51.791280"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "عالم الحيوان", "points": 200, "message": "Player 3 got a 200-point question from عالم الحيوان"}, "timestamp": "2026-12-02T15:06:54.503881"}

@@ -1,0 +1,2 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": false, "message": "Player 1 answered incorrectly and is out of the game"}, "timestamp": "2026-12-02T15:10:04.211683"}
+{"type": "game_ended", "data": {"player_name": "Player 1", "message": "The game has been ended by the host (Player 1)"}, "timestamp": "2026-12-02T15:10:15.261193"}

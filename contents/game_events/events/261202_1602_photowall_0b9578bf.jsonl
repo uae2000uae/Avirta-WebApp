@@ -1,0 +1,9 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly and earned 100 points"}, "timestamp": "2026-12-02T16:02:14.982920"}
+{"type": "score_changed", "data": {"player_name": "Player 2", "old_score": 900, "new_score": 1000, "message": "Player 2 now has 1000 points"}, "timestamp": "2026-12-02T16:02:14.983387"}
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-02T16:02:19.194841"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "Countries And Cities", "points": 500, "message": "Player 3 got a 500-point question from Countries And Cities"}, "timestamp": "2026-12-02T16:02:24.529635"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": true, "message": "Player 3 answered correctly and earned 500 points"}, "timestamp": "2026-12-02T16:02:38.335277"}
+{"type": "score_changed", "data": {"player_name": "Player 3", "old_score": 800, "new_score": 1300, "message": "Player 3 now has 1300 points"}, "timestamp": "2026-12-02T16:02:38.335501"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "Countries And Cities", "points": 100, "message": "Player 3 got a 100-point question from Countries And Cities"}, "timestamp": "2026-12-02T16:02:42.877662"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": true, "message": "Player 3 answered correctly and earned 100 points"}, "timestamp": "2026-12-02T16:02:57.913358"}
+{"type": "score_changed", "data": {"player_name": "Player 3", "old_score": 1300, "new_score": 1400, "message": "Player 3 now has 1400 points"}, "timestamp": "2026-12-02T16:02:57.913590"}

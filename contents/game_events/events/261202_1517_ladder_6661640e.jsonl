@@ -1,0 +1,6 @@
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-02T15:17:01.176785"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "براندات عالمية", "points": 300, "message": "Player 2 got a 300-point question from براندات عالمية"}, "timestamp": "2026-12-02T15:17:12.650454"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly: 300 points at risk"}, "timestamp": "2026-12-02T15:17:20.025947"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "مشاهير عرب", "points": 400, "message": "Player 2 got a 400-point question from مشاهير عرب"}, "timestamp": "2026-12-02T15:17:25.495735"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly: 700 points at risk"}, "timestamp": "2026-12-02T15:17:36.402372"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "كلمات قرآنية", "points": 500, "message": "Player 2 got a 500-point question from كلمات قرآنية"}, "timestamp": "2026-12-02T15:17:45.307193"}

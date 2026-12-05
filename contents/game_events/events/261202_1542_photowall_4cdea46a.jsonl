@@ -1,0 +1,5 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 4", "is_correct": false, "message": "Player 4 answered incorrectly"}, "timestamp": "2026-12-02T15:42:12.823274"}
+{"type": "turn_switch", "data": {"previous_player": "Player 4", "new_player": "Player 6", "message": "Turn switched from Player 4 to Player 6"}, "timestamp": "2026-12-02T15:42:20.925553"}
+{"type": "question_selected", "data": {"player_name": "Player 6", "category": "Guess The Location", "points": 200, "message": "Player 6 got a 200-point question from Guess The Location"}, "timestamp": "2026-12-02T15:42:48.447135"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 6", "is_correct": true, "message": "Player 6 answered correctly and earned 200 points"}, "timestamp": "2026-12-02T15:42:58.413316"}
+{"type": "score_changed", "data": {"player_name": "Player 6", "old_score": 650, "new_score": 850, "message": "Player 6 now has 850 points"}, "timestamp": "2026-12-02T15:42:58.413478"}

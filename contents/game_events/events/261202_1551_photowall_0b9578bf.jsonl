@@ -1,0 +1,8 @@
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "Countries And Cities", "points": 300, "message": "Player 2 got a 300-point question from Countries And Cities"}, "timestamp": "2026-12-02T15:51:13.075994"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly and earned 300 points"}, "timestamp": "2026-12-02T15:51:28.668876"}
+{"type": "score_changed", "data": {"player_name": "Player 2", "old_score": 0, "new_score": 300, "message": "Player 2 now has 300 points"}, "timestamp": "2026-12-02T15:51:28.669022"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "Countries And Cities", "points": 100, "message": "Player 2 got a 100-point question from Countries And Cities"}, "timestamp": "2026-12-02T15:51:35.093253"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly and earned 100 points"}, "timestamp": "2026-12-02T15:51:42.768356"}
+{"type": "score_changed", "data": {"player_name": "Player 2", "old_score": 300, "new_score": 400, "message": "Player 2 now has 400 points"}, "timestamp": "2026-12-02T15:51:42.768569"}
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-02T15:51:46.253697"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "Movies And Tv", "points": 500, "message": "Player 3 got a 500-point question from Movies And Tv"}, "timestamp": "2026-12-02T15:51:52.026751"}

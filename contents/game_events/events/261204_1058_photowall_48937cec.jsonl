@@ -1,0 +1,4 @@
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "Sports", "points": 200, "message": "Player 2 got a 200-point question from Sports"}, "timestamp": "2026-12-04T10:58:02.348935"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": false, "message": "Player 2 answered incorrectly"}, "timestamp": "2026-12-04T10:58:15.019722"}
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-04T10:58:45.897636"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "Technology", "points": 200, "message": "Player 3 got a 200-point question from Technology"}, "timestamp": "2026-12-04T10:58:52.132141"}

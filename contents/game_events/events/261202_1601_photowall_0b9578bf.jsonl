@@ -1,0 +1,7 @@
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "Sports", "points": 400, "message": "Player 1 got a 400-point question from Sports"}, "timestamp": "2026-12-02T16:01:00.085588"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": false, "message": "Player 1 answered incorrectly"}, "timestamp": "2026-12-02T16:01:19.590237"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-02T16:01:24.955683"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "Nature", "points": 500, "message": "Player 2 got a 500-point question from Nature"}, "timestamp": "2026-12-02T16:01:30.053404"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly and earned 500 points"}, "timestamp": "2026-12-02T16:01:46.011102"}
+{"type": "score_changed", "data": {"player_name": "Player 2", "old_score": 400, "new_score": 900, "message": "Player 2 now has 900 points"}, "timestamp": "2026-12-02T16:01:46.011281"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "Nature", "points": 100, "message": "Player 2 got a 100-point question from Nature"}, "timestamp": "2026-12-02T16:01:56.789744"}

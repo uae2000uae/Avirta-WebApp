@@ -1,0 +1,3 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": false, "message": "Player 3 answered incorrectly"}, "timestamp": "2026-12-02T15:41:17.105433"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 4", "message": "Turn switched from Player 3 to Player 4"}, "timestamp": "2026-12-02T15:41:22.056205"}
+{"type": "question_selected", "data": {"player_name": "Player 4", "category": "World Landmarks", "points": 200, "message": "Player 4 got a 200-point question from World Landmarks"}, "timestamp": "2026-12-02T15:41:43.835138"}

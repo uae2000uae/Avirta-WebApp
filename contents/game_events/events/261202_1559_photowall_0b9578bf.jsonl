@@ -1,0 +1,6 @@
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "Nature", "points": 100, "message": "Player 1 got a 100-point question from Nature"}, "timestamp": "2026-12-02T15:59:08.339053"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": true, "message": "Player 1 answered correctly and earned 100 points"}, "timestamp": "2026-12-02T15:59:17.679804"}
+{"type": "score_changed", "data": {"player_name": "Player 1", "old_score": 1300, "new_score": 1400, "message": "Player 1 now has 1400 points"}, "timestamp": "2026-12-02T15:59:17.680407"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-02T15:59:21.318486"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "Nature", "points": 200, "message": "Player 2 got a 200-point question from Nature"}, "timestamp": "2026-12-02T15:59:27.599788"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": false, "message": "Player 2 answered incorrectly"}, "timestamp": "2026-12-02T15:59:57.711375"}

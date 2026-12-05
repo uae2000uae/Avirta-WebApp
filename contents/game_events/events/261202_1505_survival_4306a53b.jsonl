@@ -1,0 +1,9 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": true, "message": "Player 1 answered correctly and stays in the game"}, "timestamp": "2026-12-02T15:05:08.178324"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-02T15:05:14.662466"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "رياضيات", "points": 100, "message": "Player 2 got a 100-point question from رياضيات"}, "timestamp": "2026-12-02T15:05:18.637213"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly and stays in the game"}, "timestamp": "2026-12-02T15:05:36.374332"}
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-02T15:05:41.245207"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "عالم الحيوان", "points": 100, "message": "Player 3 got a 100-point question from عالم الحيوان"}, "timestamp": "2026-12-02T15:05:43.315292"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": true, "message": "Player 3 answered correctly and stays in the game"}, "timestamp": "2026-12-02T15:05:49.021099"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 1", "message": "Turn switched from Player 3 to Player 1"}, "timestamp": "2026-12-02T15:05:54.132984"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "مشاهير عرب", "points": 100, "message": "Player 1 got a 100-point question from مشاهير عرب"}, "timestamp": "2026-12-02T15:05:58.233219"}

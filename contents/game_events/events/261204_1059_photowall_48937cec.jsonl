@@ -1,0 +1,7 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": false, "message": "Player 3 answered incorrectly"}, "timestamp": "2026-12-04T10:59:07.289500"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 4", "message": "Turn switched from Player 3 to Player 4"}, "timestamp": "2026-12-04T10:59:15.627850"}
+{"type": "question_selected", "data": {"player_name": "Player 4", "category": "Technology", "points": 300, "message": "Player 4 got a 300-point question from Technology"}, "timestamp": "2026-12-04T10:59:20.059420"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 4", "is_correct": true, "message": "Player 4 answered correctly and earned 300 points"}, "timestamp": "2026-12-04T10:59:46.112410"}
+{"type": "score_changed", "data": {"player_name": "Player 4", "old_score": 0, "new_score": 300, "message": "Player 4 now has 300 points"}, "timestamp": "2026-12-04T10:59:46.112624"}
+{"type": "turn_switch", "data": {"previous_player": "Player 4", "new_player": "Player 1", "message": "Turn switched from Player 4 to Player 1"}, "timestamp": "2026-12-04T10:59:54.707103"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "Technology", "points": 400, "message": "Player 1 got a 400-point question from Technology"}, "timestamp": "2026-12-04T10:59:57.325549"}

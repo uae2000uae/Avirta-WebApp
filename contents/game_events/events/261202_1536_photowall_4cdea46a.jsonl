@@ -1,0 +1,6 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": false, "message": "Player 1 answered incorrectly"}, "timestamp": "2026-12-02T15:36:01.244590"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-02T15:36:07.243130"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "Celebrities", "points": 200, "message": "Player 2 got a 200-point question from Celebrities"}, "timestamp": "2026-12-02T15:36:15.327228"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly and earned 200 points"}, "timestamp": "2026-12-02T15:36:43.315572"}
+{"type": "score_changed", "data": {"player_name": "Player 2", "old_score": 1300, "new_score": 1500, "message": "Player 2 now has 1500 points"}, "timestamp": "2026-12-02T15:36:43.315941"}
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-02T15:36:52.498619"}

@@ -1,0 +1,7 @@
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-02T15:15:06.282767"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "النحو", "points": 100, "message": "Player 3 got a 100-point question from النحو"}, "timestamp": "2026-12-02T15:15:08.456887"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": true, "message": "Player 3 answered correctly: 100 points at risk"}, "timestamp": "2026-12-02T15:15:24.918986"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "النحو", "points": 200, "message": "Player 3 got a 200-point question from النحو"}, "timestamp": "2026-12-02T15:15:33.003891"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": false, "message": "Player 3 answered incorrectly and lost 100 unbanked points"}, "timestamp": "2026-12-02T15:15:47.977994"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 4", "message": "Turn switched from Player 3 to Player 4"}, "timestamp": "2026-12-02T15:15:57.787014"}
+{"type": "question_selected", "data": {"player_name": "Player 4", "category": "براندات عالمية", "points": 200, "message": "Player 4 got a 200-point question from براندات عالمية"}, "timestamp": "2026-12-02T15:15:59.895749"}

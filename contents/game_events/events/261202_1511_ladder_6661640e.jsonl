@@ -1,0 +1,7 @@
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "براندات عالمية", "points": 100, "message": "Player 1 got a 100-point question from براندات عالمية"}, "timestamp": "2026-12-02T15:11:00.549630"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": true, "message": "Player 1 answered correctly: 100 points at risk"}, "timestamp": "2026-12-02T15:11:26.116172"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "جسم الإنسان", "points": 200, "message": "Player 1 got a 200-point question from جسم الإنسان"}, "timestamp": "2026-12-02T15:11:36.906162"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": true, "message": "Player 1 answered correctly: 300 points at risk"}, "timestamp": "2026-12-02T15:11:43.014956"}
+{"type": "score_changed", "data": {"player_name": "Player 1", "old_score": 0, "new_score": 300, "message": "Player 1 stopped climbing and banked 300 points"}, "timestamp": "2026-12-02T15:11:53.269138"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-02T15:11:55.714990"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "مشاهير عرب", "points": 100, "message": "Player 2 got a 100-point question from مشاهير عرب"}, "timestamp": "2026-12-02T15:11:58.700417"}

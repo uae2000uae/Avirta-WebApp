@@ -1,0 +1,8 @@
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "Arab World Sights", "points": 100, "message": "Player 2 got a 100-point question from Arab World Sights"}, "timestamp": "2026-12-02T15:44:03.500610"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly and earned 100 points"}, "timestamp": "2026-12-02T15:44:14.098730"}
+{"type": "score_changed", "data": {"player_name": "Player 2", "old_score": 1700, "new_score": 1800, "message": "Player 2 now has 1800 points"}, "timestamp": "2026-12-02T15:44:14.098966"}
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-02T15:44:18.561251"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "Space", "points": 100, "message": "Player 3 got a 100-point question from Space"}, "timestamp": "2026-12-02T15:44:27.800322"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": true, "message": "Player 3 answered correctly and earned 100 points"}, "timestamp": "2026-12-02T15:44:36.885223"}
+{"type": "score_changed", "data": {"player_name": "Player 3", "old_score": 1000, "new_score": 1100, "message": "Player 3 now has 1100 points"}, "timestamp": "2026-12-02T15:44:36.885403"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "Space", "points": 100, "message": "Player 3 got a 100-point question from Space"}, "timestamp": "2026-12-02T15:44:41.597937"}

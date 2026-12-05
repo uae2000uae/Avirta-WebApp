@@ -1,0 +1,6 @@
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-02T15:54:02.856548"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "Movies And Tv", "points": 400, "message": "Player 3 got a 400-point question from Movies And Tv"}, "timestamp": "2026-12-02T15:54:06.235126"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": false, "message": "Player 3 answered incorrectly"}, "timestamp": "2026-12-02T15:54:30.192702"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 1", "message": "Turn switched from Player 3 to Player 1"}, "timestamp": "2026-12-02T15:54:35.117344"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "Movies And Tv", "points": 300, "message": "Player 1 got a 300-point question from Movies And Tv"}, "timestamp": "2026-12-02T15:54:37.870195"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": false, "message": "Player 1 answered incorrectly"}, "timestamp": "2026-12-02T15:54:58.789851"}

@@ -1,0 +1,9 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": true, "message": "Player 1 answered correctly and earned 100 points"}, "timestamp": "2026-12-02T16:12:03.111902"}
+{"type": "score_changed", "data": {"player_name": "Player 1", "old_score": 1650, "new_score": 1750, "message": "Player 1 now has 1750 points"}, "timestamp": "2026-12-02T16:12:03.112225"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-02T16:12:06.678713"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "Mystery Zoom In", "points": 100, "message": "Player 2 got a 100-point question from Mystery Zoom In"}, "timestamp": "2026-12-02T16:12:09.475606"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly and earned 100 points"}, "timestamp": "2026-12-02T16:12:19.479670"}
+{"type": "score_changed", "data": {"player_name": "Player 2", "old_score": 1400, "new_score": 1500, "message": "Player 2 now has 1500 points"}, "timestamp": "2026-12-02T16:12:19.479846"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "Mystery Zoom In", "points": 100, "message": "Player 2 got a 100-point question from Mystery Zoom In"}, "timestamp": "2026-12-02T16:12:24.473483"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly and earned 100 points"}, "timestamp": "2026-12-02T16:12:37.476948"}
+{"type": "score_changed", "data": {"player_name": "Player 2", "old_score": 1500, "new_score": 1600, "message": "Player 2 now has 1600 points"}, "timestamp": "2026-12-02T16:12:37.477195"}
