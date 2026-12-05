@@ -1,0 +1,6 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 4", "evaluator": "Player 1", "category": "أعلام_الدول", "points": 100, "is_correct": false, "message": "The Host evaluated Player 4's answer as incorrect and earned 0 points"}, "timestamp": "2026-12-05T17:03:00.640032"}
+{"type": "turn_switch", "data": {"previous_player": "Player 4", "new_player": "Player 1", "message": "Turn switched from Player 4 to Player 1"}, "timestamp": "2026-12-05T17:03:00.640285"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "التاريخ_المعاصر", "points": 300, "message": "Player 1 selected a 300-point question from التاريخ_المعاصر"}, "timestamp": "2026-12-05T17:03:28.787801"}
+{"type": "answer_submitted", "data": {"player_name": "Player 1", "category": "التاريخ_المعاصر", "points": 300, "is_correct": true, "message": "Player 1 answered correct and earned 300 points"}, "timestamp": "2026-12-05T17:03:43.019354"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-05T17:03:43.019995"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "عالم_الحيوان", "points": 500, "message": "Player 2 selected a 500-point question from عالم_الحيوان"}, "timestamp": "2026-12-05T17:03:51.935340"}

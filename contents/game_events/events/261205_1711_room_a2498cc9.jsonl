@@ -1,0 +1,3 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "evaluator": "Player 1", "category": "التاريخ_المعاصر", "points": 100, "is_correct": false, "message": "The Host evaluated Player 3's answer as incorrect and earned 0 points"}, "timestamp": "2026-12-05T17:11:06.609488"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 4", "message": "Turn switched from Player 3 to Player 4"}, "timestamp": "2026-12-05T17:11:06.609716"}
+{"type": "game_ended", "data": {"player_name": "Player 1", "message": "The game has been ended by the host (Player 1)"}, "timestamp": "2026-12-05T17:11:35.303191"}

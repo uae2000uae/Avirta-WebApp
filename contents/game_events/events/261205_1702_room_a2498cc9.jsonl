@@ -1,0 +1,7 @@
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "جغرافيا", "points": 200, "message": "Player 2 selected a 200-point question from جغرافيا"}, "timestamp": "2026-12-05T17:02:01.329307"}
+{"type": "answer_submitted", "data": {"player_name": "Player 2", "category": "جغرافيا", "points": 200, "is_correct": true, "message": "Player 2 answered correct and earned 200 points"}, "timestamp": "2026-12-05T17:02:13.967345"}
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-05T17:02:13.968051"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "التاريخ_المعاصر", "points": 500, "message": "Player 3 selected a 500-point question from التاريخ_المعاصر"}, "timestamp": "2026-12-05T17:02:18.841416"}
+{"type": "answer_submitted", "data": {"player_name": "Player 3", "category": "التاريخ_المعاصر", "points": 500, "is_correct": true, "message": "Player 3 answered correct and earned 500 points"}, "timestamp": "2026-12-05T17:02:37.532019"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 4", "message": "Turn switched from Player 3 to Player 4"}, "timestamp": "2026-12-05T17:02:37.532630"}
+{"type": "question_selected", "data": {"player_name": "Player 4", "category": "أعلام_الدول", "points": 100, "message": "Player 4 selected a 100-point question from أعلام_الدول"}, "timestamp": "2026-12-05T17:02:49.465504"}

@@ -1,0 +1,4 @@
+{"type": "tool_used", "data": {"player_name": "Player 1", "tool_name": "double_points", "target_player": "Player 3", "message": "Player 1 activated Double Points for Player 3"}, "timestamp": "2026-12-05T16:56:17.675957"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "الحرب_العالمية_الثانية", "points": 1000, "message": "Player 3 selected a 1000-point question from الحرب_العالمية_الثانية"}, "timestamp": "2026-12-05T16:56:21.792605"}
+{"type": "answer_submitted", "data": {"player_name": "Player 3", "category": "الحرب_العالمية_الثانية", "points": 1000, "is_correct": false, "message": "Player 3 answered incorrect and earned 0 points"}, "timestamp": "2026-12-05T16:56:43.281544"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 4", "message": "Turn switched from Player 3 to Player 4"}, "timestamp": "2026-12-05T16:56:43.282203"}

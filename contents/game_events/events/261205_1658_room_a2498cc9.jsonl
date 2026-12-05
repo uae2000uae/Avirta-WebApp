@@ -1,0 +1,6 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 4", "evaluator": "Player 1", "category": "الحرب_العالمية_الثانية", "points": 400, "is_correct": false, "message": "The Host evaluated Player 4's answer as incorrect and earned 0 points"}, "timestamp": "2026-12-05T16:58:01.731261"}
+{"type": "turn_switch", "data": {"previous_player": "Player 4", "new_player": "Player 1", "message": "Turn switched from Player 4 to Player 1"}, "timestamp": "2026-12-05T16:58:01.731501"}
+{"type": "tool_used", "data": {"player_name": "Player 1", "tool_name": "double_points", "target_player": "Player 1", "message": "Player 1 activated Double Points"}, "timestamp": "2026-12-05T16:58:25.708500"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "الحرب_العالمية_الثانية", "points": 600, "message": "Player 1 selected a 600-point question from الحرب_العالمية_الثانية"}, "timestamp": "2026-12-05T16:58:30.282877"}
+{"type": "answer_submitted", "data": {"player_name": "Player 1", "category": "الحرب_العالمية_الثانية", "points": 600, "is_correct": true, "message": "Player 1 answered correct and earned 600 points"}, "timestamp": "2026-12-05T16:58:56.935527"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-05T16:58:56.936100"}

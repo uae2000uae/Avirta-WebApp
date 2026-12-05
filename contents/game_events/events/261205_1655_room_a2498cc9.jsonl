@@ -1,0 +1,5 @@
+{"type": "answer_submitted", "data": {"player_name": "Player 1", "category": "عالم_الحيوان", "points": 400, "is_correct": false, "message": "Player 1 answered incorrect and earned 0 points"}, "timestamp": "2026-12-05T16:55:06.625591"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-05T16:55:06.626180"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "كلمات_قرآنية", "points": 100, "message": "Player 2 selected a 100-point question from كلمات_قرآنية"}, "timestamp": "2026-12-05T16:55:19.568038"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "evaluator": "Player 1", "category": "كلمات_قرآنية", "points": 100, "is_correct": false, "message": "The Host evaluated Player 2's answer as incorrect and earned 0 points"}, "timestamp": "2026-12-05T16:55:53.029066"}
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-05T16:55:53.029265"}

@@ -1,0 +1,5 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "evaluator": "Player 1", "category": "كلمات_قرآنية", "points": 200, "is_correct": false, "message": "The Host evaluated Player 2's answer as incorrect and earned 0 points"}, "timestamp": "2026-12-05T16:52:00.686666"}
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-05T16:52:00.686891"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "براندات_عالمية", "points": 500, "message": "Player 3 selected a 500-point question from براندات_عالمية"}, "timestamp": "2026-12-05T16:52:25.030705"}
+{"type": "answer_submitted", "data": {"player_name": "Player 3", "category": "براندات_عالمية", "points": 500, "is_correct": false, "message": "Player 3 answered incorrect and earned 0 points"}, "timestamp": "2026-12-05T16:52:47.183920"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 4", "message": "Turn switched from Player 3 to Player 4"}, "timestamp": "2026-12-05T16:52:47.184499"}

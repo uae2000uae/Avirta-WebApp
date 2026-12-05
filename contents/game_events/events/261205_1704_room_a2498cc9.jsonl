@@ -1,0 +1,5 @@
+{"type": "answer_submitted", "data": {"player_name": "Player 2", "category": "عالم_الحيوان", "points": 500, "is_correct": false, "message": "Player 2 answered incorrect and earned 0 points"}, "timestamp": "2026-12-05T17:04:09.065355"}
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-05T17:04:09.066005"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "براندات_عالمية", "points": 400, "message": "Player 3 selected a 400-point question from براندات_عالمية"}, "timestamp": "2026-12-05T17:04:23.260045"}
+{"type": "answer_submitted", "data": {"player_name": "Player 3", "category": "براندات_عالمية", "points": 400, "is_correct": true, "message": "Player 3 answered correct and earned 400 points"}, "timestamp": "2026-12-05T17:04:40.976233"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 4", "message": "Turn switched from Player 3 to Player 4"}, "timestamp": "2026-12-05T17:04:40.976858"}
