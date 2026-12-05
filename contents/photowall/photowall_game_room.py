@@ -381,17 +381,22 @@ class PhotoWallRoom(QuizStageRoom):
     def _wall(self):
         """The tiles by category, hardest first, for the page to draw."""
         wall = []
-        for category in self.board:
+        for column, category in enumerate(self.board):
             tiles = []
             for points in sorted(self.board[category], reverse=True):
                 for card in self.board[category][points]:
                     tiles.append({
-                        'id': card['id'], 'number': self.tile_numbers.get(card['id'], 0),
+                        'id': card['id'],
                         'points': int(card.get('points', points)),
                         'level': self.difficulty_level(card.get('points', points)),
                         'done': card['id'] in self.answered_questions,
                         'by': self.picked_by.get(card['id'], ''),
                     })
+            # Tile codes: the column letter, then 1 for the easiest tile up
+            # (A1 = first column, easiest). Tiles are listed hardest first.
+            letter = chr(ord('A') + column)
+            for index, tile in enumerate(tiles):
+                tile['number'] = f'{letter}{len(tiles) - index}'
             wall.append({'category': self._category_label(category), 'tiles': tiles})
         return wall
 

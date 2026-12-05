@@ -166,7 +166,7 @@
         var tiles = make('div', 'photo-wall-tiles');
         column.appendChild(tiles);
         group.tiles.forEach(function (tile) {
-          var label = 'Photo ' + tile.number + ', difficulty ' + tile.level + ' of 5' + (tile.done ? ', done' : '');
+          var label = 'Photo ' + tile.number + ', ' + group.category + ', difficulty ' + tile.level + ' of 5' + (tile.done ? ', done' : '');
           var button = make('button', 'photo-tile' + (tile.done ? ' is-done' : ''), null,
             { type: 'button', 'data-level': tile.level, 'aria-label': label });
           button.appendChild(make('span', 'photo-tile-number', tile.number));

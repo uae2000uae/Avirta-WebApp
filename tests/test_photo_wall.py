@@ -73,11 +73,14 @@ def test_a_card_without_its_photo_is_not_playable(store):
 
 
 # ---------------------------------------------------------------- host mode
-def test_wall_is_numbered_hardest_first_and_hides_the_subject(store):
+def test_wall_is_coded_by_column_and_level_and_hides_the_subject(store):
     room = new_room(store)
     state = room.get_state(True, "Ali")
     tiles = state["wall"][0]["tiles"]
-    assert [t["number"] for t in tiles] == [1, 2, 3]
+    # Column letter, then 1 for the easiest; the wall lists the hardest first.
+    assert [t["number"] for t in tiles] == ["A3", "A2", "A1"]
+    if len(state["wall"]) > 1:
+        assert state["wall"][1]["tiles"][-1]["number"] == "B1"
     assert [t["points"] for t in tiles] == sorted((t["points"] for t in tiles), reverse=True)
     assert "subject" not in str(state) and state["can_pick"] and state["actions"] == []
     assert room.get_state(False, "Sara")["can_pick"] is False       # host mode: only the host picks
