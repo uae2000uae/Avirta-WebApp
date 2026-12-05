@@ -1,0 +1,7 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": true, "message": "Player 1 answered correctly: 500 points at risk"}, "timestamp": "2026-12-05T17:19:19.496252"}
+{"type": "score_changed", "data": {"player_name": "Player 1", "old_score": 600, "new_score": 1100, "message": "Player 1 stopped climbing and banked 500 points"}, "timestamp": "2026-12-05T17:19:25.514399"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-05T17:19:27.558778"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "الاقتصاد العالمي", "points": 300, "message": "Player 2 got a 300-point question from الاقتصاد العالمي"}, "timestamp": "2026-12-05T17:19:29.409370"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": false, "message": "Player 2 answered incorrectly"}, "timestamp": "2026-12-05T17:19:50.909181"}
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-05T17:19:55.634861"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "علوم عامة", "points": 300, "message": "Player 3 got a 300-point question from علوم عامة"}, "timestamp": "2026-12-05T17:19:57.310556"}

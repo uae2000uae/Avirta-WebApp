@@ -1,0 +1,8 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": true, "message": "Player 1 answered correctly: 600 points at risk"}, "timestamp": "2026-12-05T17:16:15.877828"}
+{"type": "score_changed", "data": {"player_name": "Player 1", "old_score": 0, "new_score": 600, "message": "Player 1 stopped climbing and banked 600 points"}, "timestamp": "2026-12-05T17:16:20.935551"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-05T17:16:23.252536"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "تاريخ الإسلام", "points": 100, "message": "Player 2 got a 100-point question from تاريخ الإسلام"}, "timestamp": "2026-12-05T17:16:25.400164"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly: 100 points at risk"}, "timestamp": "2026-12-05T17:16:30.762016"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "الاقتصاد العالمي", "points": 200, "message": "Player 2 got a 200-point question from الاقتصاد العالمي"}, "timestamp": "2026-12-05T17:16:34.740152"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": false, "message": "Player 2 answered incorrectly and lost 100 unbanked points"}, "timestamp": "2026-12-05T17:16:54.320584"}
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-05T17:16:58.491135"}

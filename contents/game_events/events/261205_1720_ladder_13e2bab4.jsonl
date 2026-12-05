@@ -1,0 +1,5 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": true, "message": "Player 3 answered correctly: 300 points at risk"}, "timestamp": "2026-12-05T17:20:14.511146"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "معلومات عامة", "points": 400, "message": "Player 3 got a 400-point question from معلومات عامة"}, "timestamp": "2026-12-05T17:20:18.910743"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": false, "message": "Player 3 answered incorrectly and lost 300 unbanked points"}, "timestamp": "2026-12-05T17:20:43.684559"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 4", "message": "Turn switched from Player 3 to Player 4"}, "timestamp": "2026-12-05T17:20:51.220113"}
+{"type": "question_selected", "data": {"player_name": "Player 4", "category": "تاريخ الإسلام", "points": 300, "message": "Player 4 got a 300-point question from تاريخ الإسلام"}, "timestamp": "2026-12-05T17:20:54.190954"}

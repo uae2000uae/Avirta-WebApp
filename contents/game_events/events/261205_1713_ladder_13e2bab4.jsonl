@@ -1,0 +1,5 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": false, "message": "Player 1 answered incorrectly"}, "timestamp": "2026-12-05T17:13:36.033125"}
+{"type": "turn_switch", "data": {"previous_player": "Player 1", "new_player": "Player 2", "message": "Turn switched from Player 1 to Player 2"}, "timestamp": "2026-12-05T17:13:41.296679"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "الاقتصاد العالمي", "points": 100, "message": "Player 2 got a 100-point question from الاقتصاد العالمي"}, "timestamp": "2026-12-05T17:13:44.017735"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly: 100 points at risk"}, "timestamp": "2026-12-05T17:13:54.463507"}
+{"type": "question_selected", "data": {"player_name": "Player 2", "category": "أين يقع", "points": 200, "message": "Player 2 got a 200-point question from أين يقع"}, "timestamp": "2026-12-05T17:13:58.761074"}
