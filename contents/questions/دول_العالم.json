@@ -16,7 +16,6 @@
     "created_at": "2025-05-17T00:44:02.816311",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 2,
     "reported": true
   },
   {
@@ -29,8 +28,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-05-17T00:44:02.823310",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "text",
@@ -42,8 +40,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-05-17T00:44:02.828311",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -62,7 +59,6 @@
     "created_at": "2025-05-17T00:44:02.832308",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "reported": true
   },
   {
@@ -75,8 +71,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-05-17T00:44:02.836362",
     "updated_at": "2026-06-26T04:04:26.385323",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -94,8 +89,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-05-17T00:44:02.839308",
     "updated_at": "2026-06-26T04:04:32.212085",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "text",
@@ -107,8 +101,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-05-17T00:44:02.842310",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -126,8 +119,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-05-17T00:44:02.845317",
     "updated_at": "2026-11-12T07:00:14",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "true_false",
@@ -139,8 +131,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-05-17T00:44:02.849308",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -158,8 +149,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-05-17T00:44:02.853314",
     "updated_at": "2026-11-12T07:00:14",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -177,8 +167,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-05-17T00:44:02.861316",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "true_false",
@@ -190,8 +179,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-05-17T00:44:02.866317",
     "updated_at": "2026-06-26T04:06:32.566630",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -209,8 +197,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-05-17T00:44:02.869845",
     "updated_at": "2026-06-26T04:08:25.856417",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -222,8 +209,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-05-17T00:44:02.873848",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -241,8 +227,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-05-17T00:44:02.885845",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -260,8 +245,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:03.935880",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "true_false",
@@ -273,8 +257,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:03.964879",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -292,8 +275,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:04.000475",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -311,8 +293,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:04.094249",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "true_false",
@@ -324,8 +305,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:04.129171",
     "updated_at": "2026-06-26T04:12:11.398690",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -343,8 +323,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:04.165143",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -362,8 +341,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:04.205656",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -382,7 +360,6 @@
     "created_at": "2025-08-02T00:38:04.319970",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "reported": true
   },
   {
@@ -401,8 +378,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:04.435922",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -420,8 +396,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:04.471410",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "true_false",
@@ -433,8 +408,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:04.515409",
     "updated_at": "2026-11-12T07:00:14",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -452,8 +426,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:04.560499",
     "updated_at": "2026-11-12T07:00:14",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -471,8 +444,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:04.599082",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "true_false",
@@ -484,8 +456,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:04.641095",
     "updated_at": "2026-06-26T04:16:59.135115",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -503,8 +474,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:04.682647",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -522,8 +492,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:04.724661",
     "updated_at": "2026-06-26T04:17:14.233474",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -541,8 +510,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:38:04.765740",
     "updated_at": "2026-06-26T04:33:52.938290",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -560,8 +528,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:16.453954",
     "updated_at": "2026-11-12T07:00:14",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "true_false",
@@ -573,8 +540,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:16.509948",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -592,8 +558,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:16.610095",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -611,8 +576,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:16.666104",
     "updated_at": "2026-06-26T04:20:47.516948",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -624,8 +588,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:16.723185",
     "updated_at": "2026-11-12T07:00:14",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "true_false",
@@ -637,8 +600,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:16.779805",
     "updated_at": "2026-07-04T17:50:23.945338",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -656,8 +618,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:16.837787",
     "updated_at": "2026-06-26T04:21:31.286423",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -669,8 +630,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:16.893373",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -688,8 +648,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:16.947859",
     "updated_at": "2026-06-26T04:24:39.154680",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "true_false",
@@ -701,8 +660,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:17.001589",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -714,8 +672,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:17.053356",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -733,8 +690,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:17.105281",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -747,7 +703,6 @@
     "created_at": "2025-08-02T00:41:17.157789",
     "updated_at": "2026-11-12T07:00:14",
     "active": true,
-    "use_count": 1,
     "options": [
       "إثيوبيا",
       "مصر",
@@ -771,8 +726,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:17.213805",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "true_false",
@@ -784,8 +738,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:17.270177",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -803,8 +756,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:17.382596",
     "updated_at": "2026-06-26T04:30:51.696020",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -822,8 +774,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:17.431598",
     "updated_at": "2026-06-26T04:30:58.551538",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -835,8 +786,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:17.482155",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -848,8 +798,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:17.542201",
     "updated_at": "2026-07-04T17:34:27.844228",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -867,8 +816,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:17.604710",
     "updated_at": "2026-11-12T07:00:14",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -881,7 +829,6 @@
     "created_at": "2025-08-02T00:41:17.671303",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "ماينمار"
     ]
@@ -896,8 +843,7 @@
     "category_id": "دول_العالم",
     "created_at": "2025-08-02T00:41:17.737284",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "true_false",
@@ -910,7 +856,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://en.wikipedia.org/wiki/Bali"
   },
   {
@@ -924,7 +869,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://en.wikipedia.org/wiki/Abuja"
   },
   {
@@ -938,7 +882,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/place/Galapagos-Islands"
   },
   {
@@ -952,7 +895,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://en.wikipedia.org/wiki/Brexit"
   },
   {
@@ -966,7 +908,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/place/Lesotho"
   },
   {
@@ -980,7 +921,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/place/Astana"
   },
   {
@@ -994,7 +934,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/place/Danube-River"
   },
   {
@@ -1011,7 +950,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/place/Ankara"
   },
   {
@@ -1028,7 +966,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/place/Sri-Lanka"
   },
   {
@@ -1045,7 +982,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/place/Thailand"
   },
   {
@@ -1063,7 +999,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/place/Ghana"
   },
   {
@@ -1080,7 +1015,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/place/Democratic-Republic-of-the-Congo"
   },
   {
@@ -1100,7 +1034,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/place/Nairobi"
   },
   {
@@ -1120,7 +1053,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://en.wikipedia.org/wiki/Coffee_production_in_Brazil"
   },
   {
@@ -1140,7 +1072,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.cia.gov/the-world-factbook/field/coastline/"
   },
   {
@@ -1160,7 +1091,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/place/Kazakhstan"
   }
 ]

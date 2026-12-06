@@ -10,7 +10,6 @@
     "created_at": "2025-05-30T01:55:31.537965",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "فيزوف",
       "جبل فيزوف"
@@ -27,7 +26,6 @@
     "created_at": "2025-05-30T01:55:31.547967",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 2,
     "acceptable_answers": [
       "جزيرة سومطرة"
     ]
@@ -43,7 +41,6 @@
     "created_at": "2025-05-30T01:55:31.556969",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "اليانغتسي",
       "يانغتسي",
@@ -60,8 +57,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.565970",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -73,8 +69,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.580969",
     "updated_at": "2026-11-12T07:00:13",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -87,7 +82,6 @@
     "created_at": "2025-05-30T01:55:31.613508",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "بولا",
       "إعصار بهولا",
@@ -105,7 +99,6 @@
     "created_at": "2025-05-30T01:55:31.621507",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "تامبورا",
       "جبل تامبورا"
@@ -122,7 +115,6 @@
     "created_at": "2025-05-30T01:55:31.630512",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 2,
     "acceptable_answers": [
       "سان أندرياس"
     ]
@@ -138,7 +130,6 @@
     "created_at": "2025-05-30T01:55:31.647505",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "كاترينا"
     ]
@@ -154,7 +145,6 @@
     "created_at": "2025-05-30T01:55:31.663509",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "options": [
       "هيكلا",
       "كاتلا",
@@ -173,7 +163,6 @@
     "created_at": "2025-05-30T01:55:31.671509",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "نهر الأصفر",
       "هوانغ هو",
@@ -190,8 +179,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.685506",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -203,8 +191,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.694513",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -216,8 +203,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.702049",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -230,7 +216,6 @@
     "created_at": "2025-05-30T01:55:31.718041",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "بورتو برنس",
       "بور أو برنس"
@@ -246,8 +231,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.727046",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -260,7 +244,6 @@
     "created_at": "2025-05-30T01:55:31.735049",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "هايان",
       "يولاندا",
@@ -278,7 +261,6 @@
     "created_at": "2025-05-30T01:55:31.743055",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "مونت بيليه",
       "بركان مونت بيليه",
@@ -296,7 +278,6 @@
     "created_at": "2025-05-30T01:55:31.750047",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "السند"
     ]
@@ -311,8 +292,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.758048",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -324,8 +304,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.773049",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -337,8 +316,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.780049",
     "updated_at": "2026-11-12T07:00:13",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -351,7 +329,6 @@
     "created_at": "2025-05-30T01:55:31.787051",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "وعاء الغبار",
       "الدست بول",
@@ -369,7 +346,6 @@
     "created_at": "2025-05-30T01:55:31.801564",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "بيناتوبو",
       "جبل بيناتوبو"
@@ -385,8 +361,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.809579",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -399,7 +374,6 @@
     "created_at": "2025-05-30T01:55:31.816570",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "فيضان بحر الشمال",
       "فيضان بحر الشمال 1953"
@@ -415,8 +389,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.823574",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -428,8 +401,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.837571",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -441,8 +413,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.845573",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -454,8 +425,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.853571",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -468,7 +438,6 @@
     "created_at": "2025-05-30T01:55:31.860569",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "إلبه",
       "الإلبه",
@@ -485,8 +454,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.888581",
     "updated_at": "2026-11-12T07:00:13",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -498,8 +466,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2025-05-30T01:55:31.903100",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -517,7 +484,6 @@
     "created_at": "2025-05-30T02:07:04.838915",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "explanation": "يرجّح العلماء أن كويكبًا ضخمًا اصطدم بالأرض قرب شبه جزيرة يوكاتان في المكسيك (فوهة تشيكشولوب)، فتسبب في انقراض الديناصورات غير الطائرة."
   },
   {
@@ -536,7 +502,6 @@
     "created_at": "2025-05-30T02:07:04.931446",
     "updated_at": "2026-11-12T07:00:13",
     "active": true,
-    "use_count": 0,
     "explanation": "وقع انقراض نهاية العصر البرمي قبل نحو 252 مليون سنة، وهو أشد الانقراضات الجماعية المعروفة، إذ قضى على الغالبية العظمى من الأنواع البحرية."
   },
   {
@@ -555,7 +520,6 @@
     "created_at": "2025-05-30T02:07:04.955450",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "explanation": "وقع الانقراض في نهاية العصر الطباشيري قبل نحو 66 مليون سنة، ويُسمى أيضًا انقراض الطباشيري-الباليوجيني."
   },
   {
@@ -568,8 +532,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.634799",
     "updated_at": "2026-11-12T08:21:12.634799",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -581,8 +544,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.638915",
     "updated_at": "2026-11-12T08:21:12.638915",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -594,8 +556,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.644226",
     "updated_at": "2026-11-12T08:21:12.644226",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -607,8 +568,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.649211",
     "updated_at": "2026-11-12T08:21:12.649211",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -620,8 +580,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.653207",
     "updated_at": "2026-11-12T08:21:12.653207",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -633,8 +592,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.658206",
     "updated_at": "2026-11-12T08:21:12.658206",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -646,8 +604,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.662227",
     "updated_at": "2026-11-12T08:21:12.662227",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -659,8 +616,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.667213",
     "updated_at": "2026-11-12T08:21:12.667213",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -672,8 +628,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.676222",
     "updated_at": "2026-11-12T08:21:12.676222",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -685,8 +640,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.681213",
     "updated_at": "2026-11-12T08:21:12.681213",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -698,8 +652,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.685224",
     "updated_at": "2026-11-12T08:21:12.685224",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -711,8 +664,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.690207",
     "updated_at": "2026-11-12T08:21:12.690207",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -724,8 +676,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.694206",
     "updated_at": "2026-11-12T08:21:12.694206",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -737,8 +688,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.698225",
     "updated_at": "2026-11-12T08:21:12.698225",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -750,8 +700,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.702357",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -763,8 +712,7 @@
     "category_id": "تاريخ_كوارث_طبيعية",
     "created_at": "2026-11-12T08:21:12.707363",
     "updated_at": "2026-11-12T08:21:12.707363",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -783,7 +731,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/event/influenza-pandemic-of-1918-1919"
   },
   {
@@ -803,7 +750,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/science/Richter-scale"
   },
   {
@@ -823,7 +769,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/event/Black-Death"
   },
   {
@@ -843,7 +788,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://en.wikipedia.org/wiki/2009_Jeddah_floods"
   },
   {
@@ -863,7 +807,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/search?query=Superstorm+Sandy"
   },
   {
@@ -883,7 +826,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/place/Christchurch-New-Zealand"
   },
   {
@@ -903,7 +845,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/search?query=Gujarat+earthquake+2001"
   },
   {
@@ -923,7 +864,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/search?query=Live+Aid"
   },
   {
@@ -943,7 +883,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/event/Tunguska-event"
   },
   {
@@ -963,7 +902,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/search?query=Hurricane+Harvey"
   },
   {
@@ -983,7 +921,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://en.wikipedia.org/wiki/1980_El_Asnam_earthquake"
   },
   {
@@ -1003,7 +940,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/search?query=Hurricane+Maria"
   },
   {
@@ -1023,7 +959,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/search?query=Hurricane+Dorian"
   },
   {
@@ -1043,7 +978,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/search?query=Lake+Nyos"
   },
   {
@@ -1063,7 +997,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/search?query=Cyclone+Tracy"
   },
   {
@@ -1077,7 +1010,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/search?query=Izmit+earthquake+1999"
   },
   {
@@ -1091,7 +1023,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://en.wikipedia.org/wiki/Cyclone_Shaheen"
   },
   {
@@ -1105,7 +1036,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.nhc.noaa.gov/outreach/history/"
   },
   {
@@ -1119,7 +1049,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/search?query=Australia+bushfires+2019-20"
   },
   {
@@ -1133,7 +1062,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.usgs.gov/publications/october-12-1992-dahshur-egypt-earthquake"
   },
   {
@@ -1147,7 +1075,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/search?query=Amatrice+earthquake+2016"
   },
   {
@@ -1161,7 +1088,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us1000h3p4"
   },
   {
@@ -1175,7 +1101,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://volcano.si.edu/volcano.cfm?vn=243040"
   },
   {
@@ -1189,7 +1114,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/event/Aleppo-earthquake-of-1138"
   },
   {
@@ -1203,7 +1127,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.usgs.gov/programs/earthquake-hazards/science/20-largest-earthquakes-world"
   },
   {
@@ -1221,7 +1144,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://en.wikipedia.org/wiki/Cyclone_Gonu"
   },
   {
@@ -1239,7 +1161,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/search?query=Sichuan+earthquake+of+2008"
   },
   {
@@ -1253,7 +1174,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/search?query=Cyclone+Idai"
   },
   {
@@ -1271,7 +1191,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/place/Herculaneum"
   },
   {
@@ -1289,7 +1208,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/search?query=L'Aquila+earthquake+2009"
   },
   {
@@ -1307,7 +1225,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://volcano.si.edu/volcano.cfm?vn=261090"
   }
 ]

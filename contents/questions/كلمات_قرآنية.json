@@ -10,7 +10,6 @@
     "created_at": "2025-05-19T18:06:22.769307",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 3,
     "acceptable_answers": [
       "مطر",
       "المطر النافع"
@@ -26,8 +25,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-19T18:06:22.777556",
     "updated_at": "2026-11-12T07:00:14",
-    "active": true,
-    "use_count": 3
+    "active": true
   },
   {
     "type": "text",
@@ -40,7 +38,6 @@
     "created_at": "2025-05-19T18:06:22.796567",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 2,
     "acceptable_answers": [
       "المنقطع",
       "المقطوع من كل خير",
@@ -58,7 +55,6 @@
     "created_at": "2025-05-19T18:06:22.801563",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 2,
     "acceptable_answers": [
       "السحب",
       "الغيوم",
@@ -77,7 +73,6 @@
     "created_at": "2025-05-19T18:06:22.812563",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 2,
     "acceptable_answers": [
       "الذنب",
       "الإثم العظيم",
@@ -94,8 +89,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-19T18:06:22.817567",
     "updated_at": "2026-11-12T07:00:14",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -108,7 +102,6 @@
     "created_at": "2025-05-19T18:06:22.828566",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 2,
     "acceptable_answers": [
       "الفجر",
       "الصباح"
@@ -125,7 +118,6 @@
     "created_at": "2025-05-19T18:06:22.833571",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 3,
     "acceptable_answers": [
       "جبل",
       "جبل الطور",
@@ -143,7 +135,6 @@
     "created_at": "2025-05-19T18:06:22.838569",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "الصديد",
       "صديد",
@@ -161,7 +152,6 @@
     "created_at": "2025-05-19T18:06:22.848570",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "صوف",
       "الصوف المصبوغ",
@@ -178,8 +168,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-19T18:06:22.853573",
     "updated_at": "2026-11-12T07:00:14",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -192,7 +181,6 @@
     "created_at": "2025-05-19T18:06:22.858577",
     "updated_at": "2026-11-12T07:00:14",
     "active": true,
-    "use_count": 2,
     "options": [
       "ما يُعار من متاع البيت",
       "الغنيمة بعد القتال",
@@ -211,7 +199,6 @@
     "created_at": "2025-05-19T18:06:22.863610",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 3,
     "acceptable_answers": [
       "عذق النخلة",
       "عود العذق",
@@ -229,7 +216,6 @@
     "created_at": "2025-05-19T18:06:22.868585",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "الحر الشديد",
       "ريح حارة",
@@ -247,7 +233,6 @@
     "created_at": "2025-05-19T18:06:22.873587",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "الشبرق",
       "نبات شائك",
@@ -265,7 +250,6 @@
     "created_at": "2025-05-20T02:38:24.585730",
     "updated_at": "2026-11-12T07:00:14",
     "active": true,
-    "use_count": 2,
     "options": [
       "حبس النفس على ما تكره دون جزع",
       "سرعة الغضب والانفعال",
@@ -290,7 +274,6 @@
     "created_at": "2025-05-20T02:38:24.592732",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "reported": true
   },
   {
@@ -309,8 +292,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.596731",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -328,8 +310,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.602730",
     "updated_at": "2026-11-12T07:00:14",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "true_false",
@@ -341,8 +322,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.616737",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "true_false",
@@ -354,8 +334,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.620253",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -368,7 +347,6 @@
     "created_at": "2025-05-20T02:38:24.624271",
     "updated_at": "2026-11-12T07:00:14",
     "active": true,
-    "use_count": 1,
     "options": [
       "المحب لعباده والمحبوب منهم",
       "الذي يجيب دعاء الداعين",
@@ -387,7 +365,6 @@
     "created_at": "2025-05-20T02:38:24.629256",
     "updated_at": "2026-11-12T07:00:14",
     "active": true,
-    "use_count": 1,
     "options": [
       "ما غاب عن الحواس والعلم",
       "الكلام الخفي الهامس",
@@ -411,8 +388,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.639256",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -430,8 +406,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.643255",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -449,8 +424,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.651256",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -463,7 +437,6 @@
     "created_at": "2025-05-20T02:38:24.669257",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "options": [
       "تنزيه الله عن كل نقص",
       "طلب المغفرة من الله",
@@ -487,8 +460,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.673256",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -506,8 +478,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.676257",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -525,8 +496,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.679256",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -544,8 +514,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.708278",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "true_false",
@@ -557,8 +526,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.712278",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -571,7 +539,6 @@
     "created_at": "2025-05-20T02:38:24.722301",
     "updated_at": "2026-11-12T07:00:14",
     "active": true,
-    "use_count": 0,
     "options": [
       "القائم بنفسه المدبر لخلقه",
       "الغالب الذي لا يُغلب",
@@ -590,7 +557,6 @@
     "created_at": "2025-05-20T02:38:24.726298",
     "updated_at": "2026-11-12T07:00:14",
     "active": true,
-    "use_count": 0,
     "options": [
       "الحاكم بين عباده الذي يفتح أبواب الخير",
       "الذي يستر ذنوب عباده",
@@ -614,8 +580,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.733297",
     "updated_at": "2026-11-12T07:00:14",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -633,8 +598,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.736302",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -652,8 +616,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.740302",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -671,8 +634,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.743302",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "true_false",
@@ -684,8 +646,7 @@
     "category_id": "كلمات_قرآنية",
     "created_at": "2025-05-20T02:38:24.747302",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -698,7 +659,6 @@
     "created_at": "2025-05-20T02:38:24.760300",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "المحسن",
       "اللطيف",
@@ -716,7 +676,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://quran.com/104/4-6"
   },
   {
@@ -730,7 +689,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/101:1"
   },
   {
@@ -744,7 +702,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/105:3"
   },
   {
@@ -758,7 +715,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/105:3"
   },
   {
@@ -772,7 +728,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/113:4"
   },
   {
@@ -786,7 +741,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/80:33"
   },
   {
@@ -800,7 +754,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/114:4"
   },
   {
@@ -814,7 +767,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://quran.com/83/7"
   },
   {
@@ -828,7 +780,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/76:13"
   },
   {
@@ -842,7 +793,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/18:31"
   },
   {
@@ -856,7 +806,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/54:13"
   },
   {
@@ -870,7 +819,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/46:21"
   },
   {
@@ -890,7 +838,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/93:10"
   },
   {
@@ -910,7 +857,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/25:53"
   },
   {
@@ -930,7 +876,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/45:28"
   },
   {
@@ -950,7 +895,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/88:15"
   },
   {
@@ -970,7 +914,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/17:93"
   },
   {
@@ -989,7 +932,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/110:2"
   },
   {
@@ -1007,7 +949,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/17:35"
   },
   {
@@ -1026,7 +967,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/111:1"
   },
   {
@@ -1043,7 +983,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/36:51"
   },
   {
@@ -1063,7 +1002,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/100:6"
   },
   {
@@ -1083,7 +1021,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://api.quran.com/api/v4/tafsirs/16/by_ayah/28:71"
   }
 ]

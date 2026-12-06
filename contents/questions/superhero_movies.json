@@ -9,8 +9,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.103715",
     "updated_at": "2025-08-02T01:04:55.103715",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -23,7 +22,6 @@
     "created_at": "2025-08-02T01:04:55.120703",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "Steve Rogers",
       "Cap"
@@ -40,7 +38,6 @@
     "created_at": "2025-08-02T01:04:55.137696",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "The Mind Stone"
     ]
@@ -55,8 +52,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.154701",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -69,7 +65,6 @@
     "created_at": "2025-08-02T01:04:55.170710",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "Mother Boxes",
       "The Mother Box"
@@ -86,7 +81,6 @@
     "created_at": "2025-08-02T01:04:55.187239",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "Adrian Toomes",
       "The Vulture"
@@ -102,8 +96,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.205591",
     "updated_at": "2025-08-02T01:04:55.205591",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -116,7 +109,6 @@
     "created_at": "2025-08-02T01:04:55.226591",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "Diana",
       "Princess Diana"
@@ -132,8 +124,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.244593",
     "updated_at": "2025-08-02T01:04:55.244593",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -146,7 +137,6 @@
     "created_at": "2025-08-02T01:04:55.264727",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "SHIELD"
     ]
@@ -161,8 +151,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.285368",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -174,8 +163,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.307377",
     "updated_at": "2025-08-02T01:04:55.307377",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -187,8 +175,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.330399",
     "updated_at": "2025-08-02T01:04:55.330399",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -200,8 +187,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.351326",
     "updated_at": "2026-11-12T07:00:12",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -213,8 +199,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.407916",
     "updated_at": "2026-11-12T07:00:12",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -226,8 +211,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.440956",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -240,7 +224,6 @@
     "created_at": "2025-08-02T01:04:55.476551",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "JARVIS",
       "Jarvis"
@@ -257,7 +240,6 @@
     "created_at": "2025-08-02T01:04:55.507313",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "Talia",
       "Miranda Tate"
@@ -274,7 +256,6 @@
     "created_at": "2025-08-02T01:04:55.533262",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "The Kyln"
     ]
@@ -289,8 +270,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.560259",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -303,7 +283,6 @@
     "created_at": "2025-08-02T01:04:55.589783",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "Flash"
     ]
@@ -318,8 +297,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.621787",
     "updated_at": "2026-11-12T07:00:12",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -332,7 +310,6 @@
     "created_at": "2025-08-02T01:04:55.652796",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "Cloak of Levitation"
     ]
@@ -347,8 +324,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.684006",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -361,7 +337,6 @@
     "created_at": "2025-08-02T01:04:55.741003",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "F.R.I.D.A.Y.",
       "Friday"
@@ -377,8 +352,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.774020",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -390,8 +364,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.804135",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -403,8 +376,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.839142",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -417,7 +389,6 @@
     "created_at": "2025-08-02T01:04:55.922410",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "Flash"
     ]
@@ -432,8 +403,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:55.962501",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -446,7 +416,6 @@
     "created_at": "2025-08-02T01:04:56.004955",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "Antman"
     ]
@@ -462,7 +431,6 @@
     "created_at": "2025-08-02T01:04:56.038941",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "Ra's al Ghul",
       "Henri Ducard",
@@ -480,7 +448,6 @@
     "created_at": "2025-08-02T01:04:56.107007",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "Wilson Fisk"
     ]
@@ -495,8 +462,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.141054",
     "updated_at": "2026-11-12T07:00:12",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -509,7 +475,6 @@
     "created_at": "2025-08-02T01:04:56.175526",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "Vic Stone"
     ]
@@ -524,8 +489,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.252068",
     "updated_at": "2026-11-12T07:00:12",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -537,8 +501,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.296582",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -550,8 +513,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.343123",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -563,8 +525,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.378694",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -576,8 +537,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.427729",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -589,8 +549,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.467799",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -602,8 +561,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.506313",
     "updated_at": "2026-11-12T07:00:12",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -615,8 +573,7 @@
     "category_id": "superhero_movies",
     "created_at": "2025-08-02T01:04:56.548314",
     "updated_at": "2025-08-02T01:04:56.548314",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -629,7 +586,6 @@
     "created_at": "2025-08-02T01:04:56.588866",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "Vanessa"
     ]
@@ -650,8 +606,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.180161",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -669,8 +624,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.185398",
     "updated_at": "2026-11-12T07:51:10.185398",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -688,8 +642,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.186329",
     "updated_at": "2026-11-12T07:51:10.186329",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -707,8 +660,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.191873",
     "updated_at": "2026-11-12T07:51:10.191873",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -726,8 +678,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.192207",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -745,8 +696,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.197953",
     "updated_at": "2026-11-12T07:51:10.197953",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -764,8 +714,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.198319",
     "updated_at": "2026-11-12T07:51:10.198319",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -783,8 +732,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.204000",
     "updated_at": "2026-11-12T07:51:10.204000",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -802,8 +750,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.204899",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -821,8 +768,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.219114",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -840,8 +786,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.222707",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -859,8 +804,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.226779",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -878,8 +822,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.228752",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -897,8 +840,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T07:51:10.233401",
     "updated_at": "2026-11-12T07:51:10.233401",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -910,8 +852,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T08:21:12.129465",
     "updated_at": "2026-11-12T08:21:12.129465",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -923,8 +864,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T08:21:12.135464",
     "updated_at": "2026-11-12T08:21:12.135464",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -936,8 +876,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T08:21:12.139460",
     "updated_at": "2026-11-12T08:21:12.139460",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -949,8 +888,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T08:21:12.143198",
     "updated_at": "2026-11-12T08:21:12.143198",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -962,8 +900,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T08:21:12.147215",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -975,8 +912,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T08:21:12.154205",
     "updated_at": "2026-11-12T08:21:12.154205",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -988,8 +924,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T08:21:12.160319",
     "updated_at": "2026-11-12T08:21:12.160319",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1001,8 +936,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T08:21:12.172310",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1014,8 +948,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T08:21:12.176321",
     "updated_at": "2026-11-12T08:21:12.176321",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1027,8 +960,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T08:21:12.179319",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1040,8 +972,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-12T08:21:12.184317",
     "updated_at": "2026-11-12T08:21:12.184317",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1053,8 +984,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1066,8 +996,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1079,8 +1008,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1093,7 +1021,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://fortune.com/2025/07/14/warner-brothers-superman-box-office-217-million-global-opening-weekend/"
   },
   {
@@ -1107,7 +1034,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://abc7.com/post/harrison-ford-joins-mcu-playing-dual-roles-captain-america-brave-new-world/15877430/"
   },
   {
@@ -1120,8 +1046,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1133,8 +1058,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1147,7 +1071,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.npr.org/2018/01/25/580219918/a-superhero-movie-got-a-screenplay-nomination-glitch-or-game-changer"
   },
   {
@@ -1161,7 +1084,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.euronews.com/2019/09/07/joker-wins-golden-lion-at-venice-film-festival"
   },
   {
@@ -1180,8 +1102,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1200,7 +1121,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.rottentomatoes.com/m/the_fantastic_four_first_steps/cast-and-crew"
   },
   {
@@ -1219,8 +1139,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1238,8 +1157,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1257,8 +1175,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1276,8 +1193,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1293,8 +1209,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1310,7 +1225,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-ending-explained-mcu"
   },
   {
@@ -1323,8 +1237,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1339,8 +1252,7 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1356,7 +1268,6 @@
     "category_id": "superhero_movies",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   }
 ]

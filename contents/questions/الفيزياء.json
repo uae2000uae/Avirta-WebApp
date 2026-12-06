@@ -15,8 +15,7 @@
     "points": 200,
     "question": "ما تسارع جسم يتحرك في خط مستقيم بسرعة ثابتة؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 4
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -34,8 +33,7 @@
     "points": 200,
     "question": "ما المعادلة التي تعبّر عن قانون نيوتن الثاني للحركة؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 4
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -53,8 +51,7 @@
     "points": 300,
     "question": "إذا كانت السرعة الابتدائية لجسم 10 م/ث، وتسارعه ثابت مقداره 2 م/ث² في اتجاه حركته، فما سرعته بعد 5 ثوانٍ؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 5
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -72,8 +69,7 @@
     "points": 100,
     "question": "أي مما يلي يُعد مثالًا على الحركة الدائرية المنتظمة؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 4
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -85,8 +81,7 @@
     "points": 400,
     "question": "الجسم الذي يتحرك في مسار دائري بسرعة ثابتة المقدار ليس له تسارع.",
     "type": "true_false",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 3
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -104,8 +99,7 @@
     "points": 300,
     "question": "ما هو الفرق بين السرعة المتجهة والسرعة القياسية؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 4
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -123,8 +117,7 @@
     "points": 200,
     "question": "ما القيمة المعتمدة تقريبًا لتسارع الجاذبية على سطح الأرض؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 4
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -142,8 +135,7 @@
     "points": 500,
     "question": "إذا سقط جسم سقوطًا حرًا من السكون من ارتفاع 20 مترًا، فما سرعته لحظة وصوله إلى الأرض؟ (اعتبر تسارع الجاذبية 10 م/ث² وأهمل مقاومة الهواء)",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 7
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -156,7 +148,6 @@
     "question": "ما الاسم الآخر الذي يُعرف به قانون نيوتن الأول للحركة؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 4,
     "acceptable_answers": [
       "القصور الذاتي",
       "قانون العطالة",
@@ -180,8 +171,7 @@
     "question": "في الفيزياء، ما المقصود بالإزاحة؟",
     "reported": true,
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 6
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -199,8 +189,7 @@
     "points": 200,
     "question": "ما هي وحدة قياس التسارع في النظام الدولي للوحدات؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 3
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -212,8 +201,7 @@
     "points": 300,
     "question": "يمكن أن تكون الإزاحة صفرًا حتى لو تحرك الجسم مسافة معينة.",
     "type": "true_false",
-    "updated_at": "2025-11-17T00:03:09.200366",
-    "use_count": 3
+    "updated_at": "2025-11-17T00:03:09.200366"
   },
   {
     "active": true,
@@ -226,7 +214,6 @@
     "question": "ما الكمية الفيزيائية التي تُعرَّف بأنها معدل تغيّر السرعة المتجهة بالنسبة للزمن؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 5,
     "acceptable_answers": [
       "العجلة"
     ]
@@ -247,8 +234,7 @@
     "points": 300,
     "question": "ما هي كمية الحركة لجسم كتلته 2 كجم يتحرك بسرعة 3 م/ث؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 2
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -260,8 +246,7 @@
     "points": 100,
     "question": "عند رمي جسم لأعلى، تتناقص سرعته بسبب الجاذبية.",
     "type": "true_false",
-    "updated_at": "2025-11-17T00:03:19.259709",
-    "use_count": 2
+    "updated_at": "2025-11-17T00:03:19.259709"
   },
   {
     "active": true,
@@ -279,8 +264,7 @@
     "points": 300,
     "question": "أي قانون حفظ يفسّر ارتداد البندقية إلى الخلف عند إطلاق الرصاصة إلى الأمام؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 6
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -298,8 +282,7 @@
     "points": 100,
     "question": "ما هي حالة المادة التي تأخذ شكل الوعاء الذي توضع فيه ولكن لها حجم ثابت؟",
     "type": "multiple_choice",
-    "updated_at": "2025-11-17T00:03:29.197277",
-    "use_count": 2
+    "updated_at": "2025-11-17T00:03:29.197277"
   },
   {
     "active": true,
@@ -311,8 +294,7 @@
     "points": 400,
     "question": "إذا تضاعفت سرعة سيارة، تصبح طاقتها الحركية ضعف ما كانت عليه.",
     "type": "true_false",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -330,8 +312,7 @@
     "points": 200,
     "question": "أي مما يلي مثال على طاقة الوضع (الطاقة الكامنة) المخزّنة؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -344,7 +325,6 @@
     "question": "ما الجهاز المستخدم لقياس الضغط الجوي؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "acceptable_answers": [
       "الباروميتر",
       "بارومتر",
@@ -367,8 +347,7 @@
     "points": 400,
     "question": "وفق قانون كولوم، ماذا يحدث لمقدار القوة الكهربائية بين شحنتين إذا تضاعفت المسافة بينهما؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -381,7 +360,6 @@
     "question": "ما اسم الظاهرة التي يتغير فيها اتجاه الضوء عند انتقاله من وسط شفاف إلى وسط شفاف آخر؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "acceptable_answers": [
       "انكسار الضوء"
     ]
@@ -397,7 +375,6 @@
     "question": "ما اسم الظاهرة التي يتغير فيها تردد الموجة المُدرَك بسبب حركة المصدر أو المراقب؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "reported": true,
     "acceptable_answers": [
       "ظاهرة دوبلر",
@@ -422,8 +399,7 @@
     "points": 200,
     "question": "أيٌّ من التالي جزء من الطيف الكهرومغناطيسي؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-12T06:30:59",
-    "use_count": 1
+    "updated_at": "2026-11-12T06:30:59"
   },
   {
     "active": true,
@@ -441,8 +417,7 @@
     "points": 100,
     "question": "ما هي القوة التي تعاكس الحركة بين سطحين؟",
     "type": "multiple_choice",
-    "updated_at": "2025-11-17T00:03:49.343713",
-    "use_count": 1
+    "updated_at": "2025-11-17T00:03:49.343713"
   },
   {
     "active": true,
@@ -455,7 +430,6 @@
     "question": "ماذا يُسمّى تحوّل المادة من الحالة الصلبة إلى الحالة السائلة؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "acceptable_answers": [
       "الذوبان",
       "الإنصهار"
@@ -471,8 +445,7 @@
     "points": 100,
     "question": "الطاقة لا تفنى ولا تُستحدث من العدم.",
     "type": "true_false",
-    "updated_at": "2025-11-17T00:03:49.343713",
-    "use_count": 0
+    "updated_at": "2025-11-17T00:03:49.343713"
   },
   {
     "active": true,
@@ -485,7 +458,6 @@
     "question": "ما الفلز الذي يُعدّ أفضل موصل للكهرباء في درجة حرارة الغرفة؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0,
     "acceptable_answers": [
       "فضة"
     ]
@@ -500,8 +472,7 @@
     "points": 200,
     "question": "تحتاج الموجات الصوتية إلى وسط مادي لكي تنتقل.",
     "type": "true_false",
-    "updated_at": "2026-11-12T06:30:44",
-    "use_count": 0
+    "updated_at": "2026-11-12T06:30:44"
   },
   {
     "active": true,
@@ -519,8 +490,7 @@
     "points": 300,
     "question": "في الفيزياء، ما التعريف الصحيح لـ«الشغل»؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -533,7 +503,6 @@
     "question": "ما هو المقياس الفيزيائي الذي يقيسه مقياس كلفن؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "acceptable_answers": [
       "الحرارة"
     ]
@@ -548,8 +517,7 @@
     "points": 100,
     "question": "إذا زادت درجة حرارة مادة، تزداد حركة جزيئاتها.",
     "type": "true_false",
-    "updated_at": "2026-11-12T06:30:44",
-    "use_count": 0
+    "updated_at": "2026-11-12T06:30:44"
   },
   {
     "active": true,
@@ -567,8 +535,7 @@
     "points": 300,
     "question": "ما حالة المادة التي تتكون من غاز متأين يحتوي على أيونات وإلكترونات حرة؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-12T07:00:13",
-    "use_count": 1
+    "updated_at": "2026-11-12T07:00:13"
   },
   {
     "active": true,
@@ -581,7 +548,6 @@
     "question": "ما الجهاز المستخدم لقياس شدة التيار الكهربائي؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "acceptable_answers": [
       "الأمّيتر",
       "الأمبير ميتر",
@@ -605,8 +571,7 @@
     "points": 300,
     "question": "ما هي العملية التي تتحول خلالها المادة من الحالة الصلبة إلى الغازية مباشرة؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -624,8 +589,7 @@
     "points": 300,
     "question": "ما درجة غليان الماء النقي عند الضغط الجوي القياسي بمقياس كلفن تقريبًا؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -638,7 +602,6 @@
     "question": "ما هو اسم الظاهرة التي تتسبب في انتشار الضوء عند مروره خلال فتحة ضيقة؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0,
     "acceptable_answers": [
       "حيود الضوء",
       "حيود"
@@ -654,8 +617,7 @@
     "points": 100,
     "question": "تتجاذب الشحنة السالبة والشحنة الموجبة.",
     "type": "true_false",
-    "updated_at": "2026-11-12T06:30:44",
-    "use_count": 0
+    "updated_at": "2026-11-12T06:30:44"
   },
   {
     "active": true,
@@ -673,8 +635,7 @@
     "points": 200,
     "question": "أي من الأشعة التالية لا تستطيع العين البشرية رؤيتها؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-12T07:00:13",
-    "use_count": 1
+    "updated_at": "2026-11-12T07:00:13"
   },
   {
     "active": true,
@@ -687,7 +648,6 @@
     "question": "ما المفهوم الفيزيائي الذي يعبّر عن المعدل الزمني لتغيّر موقع الجسم؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "acceptable_answers": [
       "السرعة المتجهة",
       "السرعة القياسية"
@@ -704,7 +664,6 @@
     "question": "ما هو اسم العنصر الكيميائي الذي يمتلك العدد الذري 1؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "acceptable_answers": [
       "هيدروجين"
     ]
@@ -725,8 +684,7 @@
     "points": 400,
     "question": "أي من القوى التالية ليست من القوى الأساسية في الكون؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -739,7 +697,6 @@
     "question": "ما القانون الذي ينص على أن ضغط كمية محددة من الغاز يتناسب عكسيًا مع حجمها عند ثبات درجة الحرارة؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "acceptable_answers": [
       "بويل",
       "قانون بويل-ماريوت",
@@ -756,8 +713,7 @@
     "points": 100,
     "question": "الموجات الصوتية أسرع من الموجات الضوئية.",
     "type": "true_false",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -775,8 +731,7 @@
     "points": 100,
     "question": "ما الفلز الأكثر استخداماً في صناعة أسلاك التمديدات الكهربائية المنزلية بسبب موصليته العالية وتكلفته المناسبة؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-12T07:00:13",
-    "use_count": 1
+    "updated_at": "2026-11-12T07:00:13"
   },
   {
     "active": true,
@@ -788,8 +743,7 @@
     "points": 100,
     "question": "يضيء المصباح في دائرة كهربائية بسيطة حتى لو كانت الدائرة مفتوحة.",
     "type": "true_false",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -807,8 +761,7 @@
     "points": 200,
     "question": "ما الكمية الفيزيائية التي تُقاس بوحدة الأوم (Ω)؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -821,7 +774,6 @@
     "question": "ما اسم الظاهرة التي يزداد فيها حجم المادة عند ارتفاع درجة حرارتها؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0,
     "acceptable_answers": [
       "التمدد",
       "التمدد بالحرارة"
@@ -837,8 +789,7 @@
     "points": 200,
     "question": "الضوء هو نوع من أنواع الموجات الميكانيكية.",
     "type": "true_false",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -851,7 +802,6 @@
     "question": "ما اسم العملية التي تتحول فيها المادة من الحالة الغازية إلى الحالة السائلة؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0,
     "acceptable_answers": [
       "التكثف",
       "التكثيف"
@@ -867,8 +817,7 @@
     "points": 200,
     "question": "تزداد طاقة الوضع الجاذبية لجسم كلما زاد ارتفاعه عن سطح الأرض.",
     "type": "true_false",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "type": "true_false",
@@ -881,7 +830,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.nobelprize.org/prizes/physics/1921/summary/"
   },
   {
@@ -895,7 +843,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.usgs.gov/special-topics/water-science-school/science/water-density"
   },
   {
@@ -909,7 +856,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/science/refractive-index"
   },
   {
@@ -923,7 +869,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/science/sound-physics"
   },
   {
@@ -937,7 +882,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/science/decibel"
   },
   {
@@ -950,8 +894,7 @@
     "category_id": "الفيزياء",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -964,7 +907,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/story/why-is-the-sky-blue"
   },
   {
@@ -978,7 +920,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html"
   },
   {
@@ -998,7 +939,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.nobelprize.org/prizes/physics/1903/becquerel/facts/"
   },
   {
@@ -1018,7 +958,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.enec.gov.ae/"
   },
   {
@@ -1037,8 +976,7 @@
     "category_id": "الفيزياء",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1057,7 +995,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/science/mirage"
   },
   {
@@ -1076,8 +1013,7 @@
     "category_id": "الفيزياء",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1094,8 +1030,7 @@
     "category_id": "الفيزياء",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1111,7 +1046,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.nist.gov/pml/owm/metric-si/si-units"
   },
   {
@@ -1131,7 +1065,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://home.cern/science/physics/higgs-boson"
   }
 ]

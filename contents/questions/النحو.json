@@ -10,7 +10,6 @@
     "created_at": "2025-06-14T22:10:35.324439",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "مفعول به"
     ]
@@ -26,7 +25,6 @@
     "created_at": "2025-06-14T22:10:35.332448",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "ماض",
       "ماضي",
@@ -45,7 +43,6 @@
     "created_at": "2025-06-14T22:10:35.340445",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "الضمة"
     ]
@@ -61,7 +58,6 @@
     "created_at": "2025-06-14T22:10:35.347443",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "مجرور",
       "اسم مجرور بفي",
@@ -79,7 +75,6 @@
     "created_at": "2025-06-14T22:10:35.363461",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "فاعل"
     ]
@@ -94,8 +89,7 @@
     "category_id": "النحو",
     "created_at": "2025-06-14T22:10:35.372448",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -108,7 +102,6 @@
     "created_at": "2025-06-14T22:10:35.382446",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "الفتحة"
     ]
@@ -124,7 +117,6 @@
     "created_at": "2025-06-14T22:10:35.393446",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "اسمية"
     ]
@@ -140,7 +132,6 @@
     "created_at": "2025-06-14T22:10:35.412469",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "الياء نيابة عن الفتحة"
     ]
@@ -155,8 +146,7 @@
     "category_id": "النحو",
     "created_at": "2025-06-14T22:10:35.422469",
     "updated_at": "2026-11-12T07:00:13",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -169,7 +159,6 @@
     "created_at": "2025-06-14T22:10:35.431995",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "الواو نيابة عن الضمة"
     ]
@@ -185,7 +174,6 @@
     "created_at": "2025-06-14T22:10:35.441996",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "مفعول به ثان"
     ]
@@ -201,7 +189,6 @@
     "created_at": "2025-06-14T22:10:35.452995",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "نعت",
       "صفة مرفوعة"
@@ -217,8 +204,7 @@
     "category_id": "النحو",
     "created_at": "2025-06-14T22:10:35.463988",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -230,8 +216,7 @@
     "category_id": "النحو",
     "created_at": "2025-06-14T22:10:35.474990",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -244,7 +229,6 @@
     "created_at": "2025-06-14T22:10:35.486989",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "مجرور بالياء"
     ]
@@ -259,8 +243,7 @@
     "category_id": "النحو",
     "created_at": "2025-06-14T22:10:35.497991",
     "updated_at": "2026-11-12T06:30:44",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -273,7 +256,6 @@
     "created_at": "2025-06-14T22:10:35.536363",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "مفردة",
       "حال مفرد"
@@ -289,8 +271,7 @@
     "category_id": "النحو",
     "created_at": "2025-06-14T22:10:35.549360",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -302,8 +283,7 @@
     "category_id": "النحو",
     "created_at": "2025-06-14T22:10:35.576360",
     "updated_at": "2026-11-12T07:00:13",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -316,7 +296,6 @@
     "created_at": "2025-06-14T22:10:35.589359",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "مفعول مطلق منصوب"
     ]
@@ -332,7 +311,6 @@
     "created_at": "2025-06-14T22:10:35.603360",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "جملة فعلية في محل رفع خبر",
       "خبر"
@@ -349,7 +327,6 @@
     "created_at": "2025-06-14T22:10:35.617373",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "صفة منصوبة",
       "نعت منصوب بالياء"
@@ -366,7 +343,6 @@
     "created_at": "2025-06-14T22:10:35.647906",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "نائب فاعل"
     ]
@@ -381,8 +357,7 @@
     "category_id": "النحو",
     "created_at": "2025-06-14T22:10:35.713374",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -395,7 +370,6 @@
     "created_at": "2025-06-14T22:10:35.747906",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "حرف استثناء",
       "أداة الاستثناء"
@@ -411,8 +385,7 @@
     "category_id": "النحو",
     "created_at": "2025-06-14T22:10:35.765908",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -425,7 +398,6 @@
     "created_at": "2025-06-14T22:10:35.783659",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "مفرد وجملة وشبه جملة"
     ]
@@ -440,8 +412,7 @@
     "category_id": "النحو",
     "created_at": "2025-06-14T22:10:35.801435",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -454,7 +425,6 @@
     "created_at": "2025-06-14T22:10:35.858204",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "ظرف",
       "ظرف الزمان والمكان"
@@ -471,7 +441,6 @@
     "created_at": "2025-06-14T22:10:35.878195",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "reported": true,
     "acceptable_answers": [
       "إنشائية",
@@ -491,7 +460,6 @@
     "created_at": "2025-06-14T22:10:35.938493",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "فعل",
       "فَعَلَ",
@@ -509,7 +477,6 @@
     "created_at": "2025-06-14T22:10:35.959493",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "التعريف والتخصيص"
     ]
@@ -525,7 +492,6 @@
     "created_at": "2025-06-14T22:10:35.981495",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "سببي"
     ]
@@ -541,7 +507,6 @@
     "created_at": "2025-06-14T22:10:36.002494",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "تمييز ذات",
       "ملفوظ"
@@ -557,8 +522,7 @@
     "category_id": "النحو",
     "created_at": "2025-06-14T22:10:36.024519",
     "updated_at": "2026-11-12T07:00:13",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -571,7 +535,6 @@
     "created_at": "2025-06-14T22:10:36.046524",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "acceptable_answers": [
       "النصب",
       "منصوب وجوبًا"
@@ -593,8 +556,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.547964",
     "updated_at": "2026-11-12T07:51:10.547964",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -612,8 +574,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.554034",
     "updated_at": "2026-11-12T07:51:10.554034",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -631,8 +592,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.556297",
     "updated_at": "2026-11-12T07:51:10.556297",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -650,8 +610,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.561910",
     "updated_at": "2026-11-12T07:51:10.561910",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -669,8 +628,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.561910",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -688,8 +646,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.568277",
     "updated_at": "2026-11-12T07:51:10.568277",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -707,8 +664,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.578330",
     "updated_at": "2026-11-12T07:51:10.578330",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -726,8 +682,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.581723",
     "updated_at": "2026-11-12T07:51:10.581723",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -745,8 +700,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.585983",
     "updated_at": "2026-11-12T07:51:10.585983",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -764,8 +718,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.586973",
     "updated_at": "2026-11-12T07:51:10.586973",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -783,8 +736,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.593780",
     "updated_at": "2026-11-12T07:51:10.593780",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -802,8 +754,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.598009",
     "updated_at": "2026-11-12T07:51:10.598009",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -821,8 +772,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.598009",
     "updated_at": "2026-11-12T07:51:10.598009",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -840,8 +790,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.605606",
     "updated_at": "2026-11-12T07:51:10.605606",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -859,8 +808,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.610090",
     "updated_at": "2026-11-12T07:51:10.610090",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -878,8 +826,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.610417",
     "updated_at": "2026-11-12T07:51:10.610417",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -897,8 +844,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T07:51:10.614591",
     "updated_at": "2026-11-12T07:51:10.614591",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -910,8 +856,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T08:21:12.522117",
     "updated_at": "2026-11-12T08:21:12.522117",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -923,8 +868,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T08:21:12.531119",
     "updated_at": "2026-11-12T08:21:12.531119",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -936,8 +880,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T08:21:12.535139",
     "updated_at": "2026-11-12T08:21:12.535139",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -949,8 +892,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T08:21:12.539939",
     "updated_at": "2026-11-12T08:21:12.539939",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -962,8 +904,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T08:21:12.548726",
     "updated_at": "2026-11-12T08:21:12.548726",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -975,8 +916,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T08:21:12.553726",
     "updated_at": "2026-11-12T08:21:12.553726",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -988,8 +928,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T08:21:12.557730",
     "updated_at": "2026-11-12T08:21:12.557730",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1001,8 +940,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T08:21:12.561726",
     "updated_at": "2026-11-12T08:21:12.561726",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1014,8 +952,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T08:21:12.566728",
     "updated_at": "2026-11-12T08:21:12.566728",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1027,8 +964,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T08:21:12.570724",
     "updated_at": "2026-11-12T08:21:12.570724",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1040,8 +976,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-12T08:21:12.574727",
     "updated_at": "2026-11-12T08:21:12.574727",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1053,8 +988,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1066,8 +1000,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1079,8 +1012,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1092,8 +1024,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1105,8 +1036,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1118,8 +1048,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1131,8 +1060,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1150,8 +1078,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1169,8 +1096,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1188,8 +1114,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1207,8 +1132,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1226,8 +1150,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1245,8 +1168,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1261,8 +1183,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1277,8 +1198,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1294,8 +1214,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1311,8 +1230,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1328,8 +1246,7 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1344,7 +1261,6 @@
     "category_id": "النحو",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   }
 ]

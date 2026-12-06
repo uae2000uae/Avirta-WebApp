@@ -9,7 +9,6 @@
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "category_id": "علوم_عامة",
-    "use_count": 2,
     "explanation": "سُمّيت وحدة القوة «نيوتن» تكريمًا للعالم إسحاق نيوتن، والنيوتن الواحد هو القوة التي تُكسب كتلة 1 كيلوغرام تسارعًا مقداره 1 م/ث².",
     "acceptable_answers": [
       "النيوتن"
@@ -25,7 +24,6 @@
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "category_id": "علوم_عامة",
-    "use_count": 3,
     "explanation": "العنصر الأكثر وفرة في القشرة الأرضية هو الأكسجين، إذ يشكل نحو 46% من كتلتها، معظمه مرتبط بالسيليكون والفلزات في الصخور، ويليه السيليكون ثم الألومنيوم."
   },
   {
@@ -38,7 +36,6 @@
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "category_id": "علوم_عامة",
-    "use_count": 3,
     "explanation": "نشر إسحاق نيوتن قانون الجذب العام عام 1687 في كتابه «الأصول الرياضية للفلسفة الطبيعية» (البرنكيبيا).",
     "acceptable_answers": [
       "نيوتن"
@@ -54,7 +51,6 @@
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
     "category_id": "علوم_عامة",
-    "use_count": 2,
     "acceptable_answers": [
       "زئبق"
     ],
@@ -76,8 +72,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.308962",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "true_false",
@@ -89,8 +84,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.314261",
     "updated_at": "2025-08-15T21:40:32.073482",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -108,8 +102,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.319257",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "text",
@@ -122,7 +115,6 @@
     "created_at": "2025-05-27T02:44:24.324257",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 2,
     "acceptable_answers": [
       "ميزان الحرارة",
       "الثرمومتر",
@@ -146,8 +138,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.328262",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "true_false",
@@ -159,8 +150,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.333258",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -178,8 +168,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.346259",
     "updated_at": "2025-06-07T12:33:05.437894",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -197,8 +186,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.351259",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -211,7 +199,6 @@
     "created_at": "2025-05-27T02:44:24.361259",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 2,
     "acceptable_answers": [
       "التمثيل الضوئي"
     ]
@@ -232,8 +219,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.367257",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "true_false",
@@ -245,8 +231,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.372257",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -264,8 +249,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.392257",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -278,7 +262,6 @@
     "created_at": "2025-05-27T02:44:24.400266",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 2,
     "acceptable_answers": [
       "التبخّر",
       "التبخير"
@@ -295,7 +278,6 @@
     "created_at": "2025-05-27T02:44:24.419488",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 2,
     "options": [
       "السفيغمومانوميتر",
       "السبيرومتر",
@@ -319,8 +301,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.430490",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "text",
@@ -333,7 +314,6 @@
     "created_at": "2025-05-27T02:44:24.438490",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 1,
     "acceptable_answers": [
       "حديد"
     ]
@@ -354,8 +334,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.443492",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "true_false",
@@ -367,8 +346,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.447491",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "true_false",
@@ -380,8 +358,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.463490",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -399,8 +376,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.471493",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "true_false",
@@ -412,8 +388,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.476489",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 4
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -431,8 +406,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.481489",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "text",
@@ -445,7 +419,6 @@
     "created_at": "2025-05-27T02:44:24.489488",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 3,
     "acceptable_answers": [
       "التنفس الهوائي",
       "التنفس الخلوي الهوائي"
@@ -461,8 +434,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.498495",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 1
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -480,8 +452,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.502500",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 3
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -499,8 +470,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2025-05-27T02:44:24.506497",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 2
+    "active": true
   },
   {
     "type": "true_false",
@@ -513,7 +483,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.eia.gov/energyexplained/natural-gas/"
   },
   {
@@ -527,7 +496,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/technology/stainless-steel"
   },
   {
@@ -541,7 +509,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.usgs.gov/special-topics/water-science-school/science/conductivity-electrical-conductance-and-water"
   },
   {
@@ -555,7 +522,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/science/ozone"
   },
   {
@@ -569,7 +535,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.genome.gov/genetics-glossary/Double-Helix"
   },
   {
@@ -583,7 +548,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/science/rust-chemistry"
   },
   {
@@ -597,7 +561,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/science/diamond-gemstone"
   },
   {
@@ -611,7 +574,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.eia.gov/energyexplained/renewable-sources/"
   },
   {
@@ -624,8 +586,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -644,7 +605,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/science/Mohs-hardness"
   },
   {
@@ -664,7 +624,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/science/nitrous-oxide"
   },
   {
@@ -683,8 +642,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -703,7 +661,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://scied.ucar.edu/learning-zone/atmosphere/troposphere"
   },
   {
@@ -723,7 +680,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.britannica.com/science/neon-chemical-element"
   },
   {
@@ -742,8 +698,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -759,8 +714,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -776,8 +730,7 @@
     "category_id": "علوم_عامة",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -794,7 +747,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://www.cdc.gov/carbon-monoxide/"
   },
   {
@@ -812,7 +764,6 @@
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
     "active": true,
-    "use_count": 0,
     "source_url": "https://education.nationalgeographic.org/resource/mantle/"
   }
 ]

@@ -15,8 +15,7 @@
     "points": 100,
     "question": "ما حل المعادلة: 3س + 5 = 11؟",
     "type": "multiple_choice",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 2
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -28,8 +27,7 @@
     "points": 200,
     "question": "ما العدد الذي إذا أضفت إليه 5 ثم ضربت الناتج في 2 حصلت على 20؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 2
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -42,7 +40,6 @@
     "question": "ما العددان اللذان مجموعهما 10 وحاصل ضربهما 24؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 2,
     "acceptable_answers": [
       "4 و6",
       "6، 4",
@@ -61,7 +58,6 @@
     "question": "ما الأعداد الصحيحة الثلاثة المتتالية التي مجموعها 18؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "acceptable_answers": [
       "5 و6 و7",
       "5، 6، 7"
@@ -77,8 +73,7 @@
     "points": 200,
     "question": "ما العدد الذي إذا قسمته على 2 ثم ضربت الناتج في 3 حصلت على 12؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -90,8 +85,7 @@
     "points": 100,
     "question": "ما العدد غير الصفري الذي إذا ضربته في نفسه كان الناتج العدد نفسه؟",
     "type": "text",
-    "updated_at": "2026-11-12T07:00:14",
-    "use_count": 2
+    "updated_at": "2026-11-12T07:00:14"
   },
   {
     "active": true,
@@ -104,7 +98,6 @@
     "question": "كم يكون مجموع زوايا مثلث؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "acceptable_answers": [
       "180",
       "180°"
@@ -120,8 +113,7 @@
     "points": 100,
     "question": "ما هو العدد الذي إذا أضفت إليه 9 يصبح 15؟",
     "type": "text",
-    "updated_at": "2025-11-17T00:23:05.542527",
-    "use_count": 1
+    "updated_at": "2025-11-17T00:23:05.542527"
   },
   {
     "active": true,
@@ -133,8 +125,7 @@
     "points": 200,
     "question": "تتخذ خلايا شمع النحل شكل مضلع منتظم، فكم عدد أضلاع هذا المضلع؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -146,8 +137,7 @@
     "points": 100,
     "question": "ما هو العدد الذي إذا ضربته في 4 يصبح 32؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 2
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -160,7 +150,6 @@
     "question": "إذا اشتريت 3 أقلام وسعر كل قلم 4 ريالات، فكم ريالًا تدفع في المجموع؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 2,
     "acceptable_answers": [
       "12 ريالًا",
       "12 ريال"
@@ -176,8 +165,7 @@
     "points": 100,
     "question": "ما هو العدد الذي إذا قسمته على 3 تحصل على 5؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -189,8 +177,7 @@
     "points": 100,
     "question": "ما ناتج ضرب أي عدد في الصفر؟",
     "type": "text",
-    "updated_at": "2026-11-12T07:00:14",
-    "use_count": 1
+    "updated_at": "2026-11-12T07:00:14"
   },
   {
     "active": true,
@@ -202,8 +189,7 @@
     "points": 100,
     "question": "كم عدد الدقائق في ساعتين؟",
     "type": "text",
-    "updated_at": "2025-11-17T00:23:19.674274",
-    "use_count": 1
+    "updated_at": "2025-11-17T00:23:19.674274"
   },
   {
     "active": true,
@@ -215,8 +201,7 @@
     "points": 300,
     "question": "ما العدد الموجب الذي إذا ضربته في نفسه ثم أضفت العدد نفسه إلى الناتج حصلت على 12؟",
     "type": "text",
-    "updated_at": "2026-11-12T07:00:14",
-    "use_count": 1
+    "updated_at": "2026-11-12T07:00:14"
   },
   {
     "active": true,
@@ -229,7 +214,6 @@
     "question": "إذا كان مجموع عددين متتاليين 21، فما هما؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "acceptable_answers": [
       "10، 11",
       "11 و10",
@@ -246,8 +230,7 @@
     "points": 300,
     "question": "ما أصغر عدد صحيح موجب يقبل القسمة على كل من 2 و3 و4 و5؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -259,8 +242,7 @@
     "points": 100,
     "question": "إذا كان لديك 24 تفاحة ووضعتها في صناديق، بحيث يحتوي كل صندوق على 4 تفاحات، كم عدد الصناديق التي تحتاجها؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -272,8 +254,7 @@
     "points": 200,
     "question": "ما العدد الذي إذا ضربته في 5 ثم طرحت 2 من الناتج حصلت على 13؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -285,8 +266,7 @@
     "points": 100,
     "question": "كم عدد الأصفار في المليون؟",
     "type": "text",
-    "updated_at": "2025-11-17T00:23:28.685574",
-    "use_count": 1
+    "updated_at": "2025-11-17T00:23:28.685574"
   },
   {
     "active": true,
@@ -299,7 +279,6 @@
     "question": "إذا كان مجموع ثلاثة أعداد فردية متتالية هو 27، فما هي هذه الأعداد؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "acceptable_answers": [
       "7 و9 و11",
       "7، 9، 11"
@@ -315,8 +294,7 @@
     "points": 200,
     "question": "ما العدد الموجب الذي إذا ضربته في نفسه ثم أضفت إلى الناتج 4 كان المجموع 13؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -328,8 +306,7 @@
     "points": 200,
     "question": "ما هو العدد الذي إذا قُسِمَ على 4 يكون الناتج 5.5؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -342,7 +319,6 @@
     "question": "ما العددان اللذان مجموعهما 17 والفرق بينهما 3؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "acceptable_answers": [
       "7 و10",
       "10، 7",
@@ -359,8 +335,7 @@
     "points": 100,
     "question": "كم عدد الثواني في 5 دقائق؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -372,8 +347,7 @@
     "points": 200,
     "question": "إذا كان حاصل ضرب 3 أعداد هو 60 وأحدها 5 والآخر 2، فما هو العدد الثالث؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -385,8 +359,7 @@
     "points": 100,
     "question": "إذا كانت 4 أضعاف عدد ما تساوي 36، فما هذا العدد؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -398,8 +371,7 @@
     "points": 200,
     "question": "ما العدد الذي إذا ضربته في 7 ثم طرحت من الناتج 14 حصلت على 35؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -411,8 +383,7 @@
     "points": 200,
     "question": "ما العدد الذي إذا أضفت 6 إلى نصفه كان الناتج 10؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -425,7 +396,6 @@
     "question": "كم قياس كل زاوية في المثلث المتساوي الأضلاع؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "acceptable_answers": [
       "60",
       "60°"
@@ -441,8 +411,7 @@
     "points": 300,
     "question": "ما العدد الموجب الذي إذا جمعت مربعه مع العدد نفسه كان الناتج 30؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -455,7 +424,6 @@
     "question": "ما العددان اللذان مجموعهما 17 وحاصل ضربهما 72؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1,
     "acceptable_answers": [
       "8 و9",
       "9، 8",
@@ -472,8 +440,7 @@
     "points": 100,
     "question": "ما هو العدد الأولي الأصغر من 10 والأكبر من 5؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -485,8 +452,7 @@
     "points": 200,
     "question": "ما هو الجذر التربيعي للعدد 169؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 2
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -499,7 +465,6 @@
     "question": "ما حلا المعادلة التربيعية ص² − 5ص + 6 = 0؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 2,
     "acceptable_answers": [
       "3 و2",
       "2، 3",
@@ -516,8 +481,7 @@
     "points": 200,
     "question": "ما هو العدد الذي إذا رفع للأس الثالث يكون الناتج 125؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -529,8 +493,7 @@
     "points": 200,
     "question": "كم عدد الأصفار في العدد مليار؟",
     "type": "text",
-    "updated_at": "2025-11-17T00:24:16.097164",
-    "use_count": 0
+    "updated_at": "2025-11-17T00:24:16.097164"
   },
   {
     "active": true,
@@ -542,8 +505,7 @@
     "points": 300,
     "question": "ما هو مجموع الأعداد الفردية من 1 إلى 11؟",
     "type": "text",
-    "updated_at": "2025-11-17T00:24:23.299730",
-    "use_count": 1
+    "updated_at": "2025-11-17T00:24:23.299730"
   },
   {
     "active": true,
@@ -555,8 +517,7 @@
     "points": 100,
     "question": "ما العدد الذي إذا تكرر عاملًا في الضرب ثلاث مرات (س × س × س) كان الناتج 8؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -568,8 +529,7 @@
     "points": 300,
     "question": "ما هو الجذر التكعيبي للعدد 64؟",
     "type": "text",
-    "updated_at": "2025-11-17T00:24:23.299730",
-    "use_count": 1
+    "updated_at": "2025-11-17T00:24:23.299730"
   },
   {
     "active": true,
@@ -581,8 +541,7 @@
     "points": 300,
     "question": "إذا كان نصف قطر دائرة يساوي 7، فما محيطها؟ (اعتبر ط = 22/7)",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -594,8 +553,7 @@
     "points": 100,
     "question": "ما الفرق بين حاصل ضرب 7 في 3 وحاصل ضرب 7 في 2؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -607,8 +565,7 @@
     "points": 200,
     "question": "كم عددًا أوليًا يوجد بين الأعداد الطبيعية من 1 إلى 10؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -620,8 +577,7 @@
     "points": 200,
     "question": "ما هو العدد الذي إذا قسمته على 1.5 كان الناتج 10؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -633,8 +589,7 @@
     "points": 100,
     "question": "ما هو العدد الذي إذا طرحته من 50 يكون الناتج 23؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -647,7 +602,6 @@
     "question": "ما هو الحل للمعادلة: 2س + 3 = 11؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0,
     "acceptable_answers": [
       "4"
     ]
@@ -662,8 +616,7 @@
     "points": 100,
     "question": "ما هو العدد الذي يمثل نسبة 20% من 200؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -675,8 +628,7 @@
     "points": 200,
     "question": "ما العدد الذي إذا أضفت إليه 9 ثم ضربت الناتج في 2 حصلت على 36؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -688,8 +640,7 @@
     "points": 100,
     "question": "ما هي قيمة 7 مضروبًا في 11؟",
     "type": "text",
-    "updated_at": "2025-11-17T00:24:38.625105",
-    "use_count": 1
+    "updated_at": "2025-11-17T00:24:38.625105"
   },
   {
     "active": true,
@@ -701,8 +652,7 @@
     "points": 100,
     "question": "ما هو ناتج قسمة 100 على 25؟",
     "type": "text",
-    "updated_at": "2025-11-17T00:24:38.625105",
-    "use_count": 1
+    "updated_at": "2025-11-17T00:24:38.625105"
   },
   {
     "active": true,
@@ -714,8 +664,7 @@
     "points": 200,
     "question": "ما العدد الذي إذا ضربته في 5 ثم أضفت إلى الناتج 7 حصلت على 32؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -727,8 +676,7 @@
     "points": 100,
     "question": "ما ناتج قسمة أي عدد غير الصفر على نفسه؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -740,8 +688,7 @@
     "points": 100,
     "question": "ما العدد الموجب الذي إذا ضربته في نفسه كان الناتج 49؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
-    "use_count": 1
+    "updated_at": "2026-11-30T00:26:21"
   },
   {
     "active": true,
@@ -754,7 +701,6 @@
     "question": "ما هو الحل للمعادلة: 4س - 3 = 9؟",
     "type": "text",
     "updated_at": "2026-11-30T00:26:21",
-    "use_count": 0,
     "acceptable_answers": [
       "3"
     ]
@@ -775,8 +721,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.701304",
     "updated_at": "2026-11-12T07:51:10.701304",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -794,8 +739,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.705476",
     "updated_at": "2026-11-12T07:51:10.705476",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -813,8 +757,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.707254",
     "updated_at": "2026-11-12T07:51:10.707254",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -832,8 +775,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.711502",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -851,8 +793,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.713224",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -870,8 +811,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.718603",
     "updated_at": "2026-11-12T07:51:10.718603",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -889,8 +829,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.719301",
     "updated_at": "2026-11-12T07:51:10.719301",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -908,8 +847,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.725062",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -927,8 +865,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.725385",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -946,8 +883,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.731545",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -965,8 +901,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.735848",
     "updated_at": "2026-11-12T07:51:10.735848",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -984,8 +919,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.735848",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1003,8 +937,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.743040",
     "updated_at": "2026-11-12T07:51:10.743040",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1022,8 +955,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.744502",
     "updated_at": "2026-11-12T07:51:10.744502",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1041,8 +973,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.747885",
     "updated_at": "2026-11-12T07:51:10.747885",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1060,8 +991,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.753968",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1079,8 +1009,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T07:51:10.758112",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1092,8 +1021,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T08:21:12.912087",
     "updated_at": "2026-11-12T08:21:12.912087",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1105,8 +1033,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T08:21:12.919560",
     "updated_at": "2026-11-12T08:21:12.919560",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1118,8 +1045,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T08:21:12.929570",
     "updated_at": "2026-11-12T08:21:12.929570",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1131,8 +1057,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T08:21:12.933571",
     "updated_at": "2026-11-12T08:21:12.933571",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1144,8 +1069,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T08:21:12.937571",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1157,8 +1081,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T08:21:12.941571",
     "updated_at": "2026-11-12T08:21:12.941571",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1170,8 +1093,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T08:21:12.946087",
     "updated_at": "2026-11-12T08:21:12.946087",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1183,8 +1105,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T08:21:12.950092",
     "updated_at": "2026-11-12T08:21:12.950092",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1196,8 +1117,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T08:21:12.955177",
     "updated_at": "2026-11-12T08:21:12.955177",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1209,8 +1129,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T08:21:12.959091",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1222,8 +1141,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T08:21:12.965090",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1235,8 +1153,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T08:21:12.982439",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1248,8 +1165,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-12T08:21:12.987444",
     "updated_at": "2026-11-12T08:21:12.987444",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1261,8 +1177,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1274,8 +1189,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1287,8 +1201,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1300,8 +1213,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1313,8 +1225,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1326,8 +1237,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "true_false",
@@ -1339,8 +1249,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1358,8 +1267,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1377,8 +1285,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1396,8 +1303,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1415,8 +1321,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "multiple_choice",
@@ -1434,8 +1339,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1451,8 +1355,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1468,8 +1371,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1487,8 +1389,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1504,8 +1405,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1521,8 +1421,7 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   },
   {
     "type": "text",
@@ -1539,7 +1438,6 @@
     "category_id": "رياضيات",
     "created_at": "2026-11-30T00:26:21",
     "updated_at": "2026-11-30T00:26:21",
-    "active": true,
-    "use_count": 0
+    "active": true
   }
 ]
