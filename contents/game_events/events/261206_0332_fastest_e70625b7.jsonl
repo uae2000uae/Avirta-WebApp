@@ -1,0 +1,4 @@
+{"type": "answer_revealed", "data": {"player_name": "Player 1", "message": "Answer revealed by Player 1", "question_number": 1, "total_questions": 35}, "timestamp": "2026-12-06T03:32:10.869020"}
+{"type": "points_awarded", "data": {"player_name": "Player 1", "message": "Player 1 answered correctly and earned 100 points", "points": 100, "question_number": 1, "total_questions": 35}, "timestamp": "2026-12-06T03:32:19.217707"}
+{"type": "next_question", "data": {"player_name": "Player 1", "message": "Moving to question 2 of 35", "question_number": 2, "total_questions": 35}, "timestamp": "2026-12-06T03:32:23.687564"}
+{"type": "game_ended", "data": {"player_name": "Player 1", "message": "The game has been ended by the host (Player 1)"}, "timestamp": "2026-12-06T03:32:30.445866"}
