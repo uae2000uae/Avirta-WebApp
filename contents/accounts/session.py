@@ -128,16 +128,3 @@ def record_report(account_id: Optional[str], report_id: str, question_id: str, r
         backend.merge_profile(account_id, {"reports": reports[-MAX_REPORTS_KEPT:]})
     except Exception as exc:
         log.error("ACCOUNT_REPORT_SAVE_FAILED %s: %s", account_id, exc)
-
-
-def game_setting(account_id: Optional[str], name: str, default: Any = None) -> Any:
-    """An account's own value for a game setting, or ``default`` (the site-wide
-    value). Nothing is editable by users yet; this is the one place to read it
-    from once a setting is opened to them."""
-    if not account_id:
-        return default
-    try:
-        profile = store.get_backend().get_profile(account_id) or {}
-        return (profile.get("game_settings") or {}).get(name, default)
-    except Exception:
-        return default

@@ -1,0 +1,186 @@
+{% extends "base.html" %}
+{% from "_bi.html" import bi %}
+{% from "_bank_usage.html" import bank_section %}
+
+{% block title %}Settings - Avirta{% endblock %}
+
+{# label, hint, Arabic label #}
+{% set game_labels = {
+    'default_time_limit': ('Time to answer', 'Seconds on the clock for each question.', 'وقت الإجابة'),
+    'max_players_per_room': ('Players in a game', 'The most players one of your games takes.', 'عدد اللاعبين'),
+    'max_categories_per_room': ('Categories in a game', 'The most categories you can pick for one game.', 'عدد الفئات'),
+    'questions_per_category': ('Questions per category', 'How many questions each category gets on the board.', 'الأسئلة لكل فئة'),
+} %}
+
+{% block content %}
+<div class="back-navigation">
+    <a href="{{ url_for('index') }}" class="button"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Homepage</a>
+</div>
+<h1>{{ bi('Settings', 'الإعدادات') }}</h1>
+
+<div class="admin-dashboard user-settings">
+    <div class="tab-nav" role="tablist">
+        <button type="button" class="tab-button active" data-tab="general" role="tab">{{ bi('General', 'عام') }}</button>
+        <button type="button" class="tab-button" data-tab="look" role="tab">{{ bi('Look and Feel', 'المظهر') }}</button>
+        <button type="button" class="tab-button" data-tab="questions" role="tab">{{ bi('Question Management', 'إدارة الأسئلة') }}</button>
+    </div>
+
+    <div class="section">
+        {# ---- General: the settings of the games this user hosts ---- #}
+        <div id="general" class="tab-pane active" role="tabpanel">
+            <div class="inner-section">
+                <h2>{{ bi('Game settings', 'إعدادات اللعبة') }}</h2>
+                {% if owns_site_settings %}
+                <p>You are the admin: your game settings are the standard settings of the whole site. Every host who has not chosen their own plays with them, and your two maximums (players and categories) are the most any host can choose.</p>
+                {% else %}
+                <p>These apply to the games you host. Players who join your games do not need to change anything.</p>
+                {% endif %}
+                <form action="{{ url_for('settings_game') }}" method="POST" class="form-group">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+                    {% for name, item in game.items() %}
+                    <div class="form-group-equal-md">
+                        <label for="{{ name }}">{{ bi(game_labels[name][0], game_labels[name][2]) }}</label>
+                        <div>
+                        {% if name == 'default_time_limit' %}
+                        <input type="number" id="{{ name }}" name="{{ name }}" value="{{ item.value }}" min="{{ item.low }}" max="{{ item.high }}" step="5" inputmode="numeric" required aria-describedby="{{ name }}-hint">
+                        {% else %}
+                        <select id="{{ name }}" name="{{ name }}" aria-describedby="{{ name }}-hint">
+                            {% for i in range(item.low, item.high + 1) %}
+                            <option value="{{ i }}" {% if item.value == i %}selected{% endif %}>{{ i }}</option>
+                            {% endfor %}
+                        </select>
+                        {% endif %}
+                        <div class="field-hint" id="{{ name }}-hint">{{ game_labels[name][1] }}
+                            {% if name == 'default_time_limit' %}From {{ item.low }} to {{ item.high }} seconds.{% endif %}
+                            {% if not owns_site_settings %}Standard: {{ item.site }}.{% if not item.chosen %} You are using the standard.{% endif %}{% endif %}</div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                    <div class="form-actions">
+                        <button type="submit" class="button primary">{{ bi('Save', 'حفظ') }}</button>
+                        {% if not owns_site_settings %}<button type="submit" class="button" name="action" value="reset" formnovalidate>Use the standard settings</button>{% endif %}
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        {# ---- Look and Feel ---- #}
+        <div id="look" class="tab-pane" role="tabpanel">
+            <div class="inner-section">
+                <h2>{{ bi('Look and Feel', 'المظهر') }}</h2>
+                {% include "_look_and_feel.html" %}
+            </div>
+        </div>
+
+        {# ---- Questions: requests, reports, usage ---- #}
+        <div id="questions" class="tab-pane" role="tabpanel">
+            <div class="inner-section qb-tabs settings-subtabs">
+                <div class="tab-nav" role="tablist" aria-label="Question management sections">
+                    <button type="button" class="tab-button active" data-subtab="requests" role="tab">{{ bi('Requests', 'الطلبات') }}{% set waiting = requests_made|selectattr('status', 'equalto', 'open')|list|length %}{% if waiting %} <span class="tab-count">{{ waiting }}</span>{% endif %}</button>
+                    <button type="button" class="tab-button" data-subtab="reports" role="tab">{{ bi('Reported questions', 'الأسئلة المبلّغ عنها') }}{% if reports %} <span class="tab-count">{{ reports|length }}</span>{% endif %}</button>
+                    <button type="button" class="tab-button" data-subtab="usage" role="tab">{{ bi('Usage', 'الاستخدام') }}</button>
+                </div>
+                <div id="requests" class="tab-pane active" role="tabpanel">
+                <h2>{{ bi('Ask for a category or more questions', 'اطلب فئة أو أسئلة إضافية') }}</h2>
+                <p>Tell us what you would like to play. Your request goes to the admin, and the answer shows here.</p>
+                <form action="{{ url_for('settings_request_add') }}" method="POST" class="form-group" id="request-form">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+                    <div class="form-group-equal-md">
+                        <label for="request-kind">{{ bi('I would like', 'أرغب في') }}</label>
+                        <select id="request-kind" name="kind">
+                            <option value="category">A new category</option>
+                            <option value="questions">More questions in a category</option>
+                        </select>
+                    </div>
+                    <div class="form-group-equal-md" data-request-kind="category">
+                        <label for="request-subject">{{ bi('Category name', 'اسم الفئة') }}</label>
+                        <input type="text" id="request-subject" name="subject" maxlength="{{ limits.subject }}" dir="auto" autocomplete="off">
+                    </div>
+                    <div class="form-group-equal-md" data-request-kind="questions" hidden>
+                        <label for="request-category">{{ bi('Category', 'الفئة') }}</label>
+                        <select id="request-category" name="category_id">
+                            <option value="">Choose a category</option>
+                            {% for cid, cname in categories %}<option value="{{ cid }}">{{ cname }}</option>{% endfor %}
+                        </select>
+                    </div>
+                    <div class="form-group-equal-md">
+                        <label for="request-details">{{ bi('Details (optional)', 'تفاصيل (اختياري)') }}</label>
+                        <div>
+                        <textarea id="request-details" name="details" rows="3" maxlength="{{ limits.details }}" dir="auto" aria-describedby="request-details-hint"></textarea>
+                        <div class="field-hint" id="request-details-hint">For example the topics, the difficulty or the language you want. Up to {{ limits.details }} characters. You can have {{ limits.open }} requests waiting at a time.</div>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="button primary">{{ bi('Send request', 'إرسال الطلب') }}</button>
+                    </div>
+                </form>
+
+                <h2 class="qb-section-title">{{ bi('Your requests', 'طلباتك') }}</h2>
+                {% if requests_made %}
+                <div class="table-scroll">
+                <table class="data-table account-table">
+                    <thead><tr><th scope="col">Request</th><th scope="col">Date</th><th scope="col">Status</th><th scope="col">Answer</th><th scope="col"><span class="visually-hidden">Actions</span></th></tr></thead>
+                    <tbody>
+                        {% for r in requests_made %}
+                        <tr>
+                            <td dir="auto">
+                                <strong>{% if r.kind == 'questions' %}More questions: {{ r.category_name }}{% else %}New category: {{ r.subject }}{% endif %}</strong>
+                                {% if r.details %}<br><span class="account-meta">{{ r.details }}</span>{% endif %}
+                            </td>
+                            <td>{{ (r.created_at or '')[:10] }}</td>
+                            <td>{% set st = request_statuses.get(r.status, (r.status, r.status)) %}<span class="status-badge status-{{ r.status }}">{{ bi(st[0], st[1]) }}</span></td>
+                            <td dir="auto">{{ r.reply or '' }}</td>
+                            <td>
+                                {% if r.status == 'open' %}
+                                <form action="{{ url_for('settings_request_withdraw', request_id=r.id) }}" method="POST" class="inline-form">
+                                    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+                                    <button type="submit" class="button">{{ bi('Withdraw', 'سحب') }}</button>
+                                </form>
+                                {% endif %}
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+                </div>
+                {% else %}
+                <p class="account-empty">You have not asked for anything yet.</p>
+                {% endif %}
+
+                </div>
+                <div id="reports" class="tab-pane" role="tabpanel">
+                <h2>{{ bi('Reported questions', 'الأسئلة المبلّغ عنها') }}</h2>
+                <p>Questions that you or your players reported during your games. The admin reviews each one.</p>
+                {% if reports %}
+                <div class="table-scroll">
+                <table class="data-table account-table">
+                    <thead><tr><th scope="col">Question</th><th scope="col">Reported by</th><th scope="col">Date</th><th scope="col">Status</th></tr></thead>
+                    <tbody>
+                        {% for report in reports %}
+                        <tr>
+                            <td dir="auto">{{ report.text or 'This question is no longer in the bank.' }}</td>
+                            <td dir="auto">{{ report.reporter or 'Host' }}</td>
+                            <td>{{ report.at[:10] }}</td>
+                            <td><span class="status-badge status-{{ report.status }}">{{ report.status|capitalize }}</span></td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+                </div>
+                {% else %}
+                <p class="account-empty">No questions have been reported from your games.</p>
+                {% endif %}
+
+                </div>
+                <div id="usage" class="tab-pane" role="tabpanel">
+                <h2>{{ bi('Usage', 'الاستخدام') }}</h2>
+                <p class="account-lead">Your games pick the questions you have played least. A question you have never played counts as zero, so fresh questions always come first.</p>
+                {{ bank_section('Question bank', 'بنك الأسئلة', questions, 'questions') }}
+                {{ bank_section('Photo cards', 'بطاقات الصور', photos, 'photo cards') }}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="{{ url_for('static', filename='js/user_settings.js') }}" defer></script>
+{% endblock %}

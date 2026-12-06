@@ -10,6 +10,7 @@ from __future__ import annotations
 from flask import render_template, request, redirect, url_for, session, flash, jsonify
 
 # Import game room class local to the Hive game
+from contents.accounts import host_settings
 from contents.thehive.hex_game_room import HexGameRoom, hive_question_fits
 from contents.players.seats import registry
 from questionmanagement.category_tags import category_tag_filters, categories_matching_tags
@@ -178,7 +179,7 @@ def register_hive_routes(app, game_rooms, game_status_manager, question_uploader
         if session.get('seat_room') == room_id:
             return redirect(url_for('player_page', room_id=room_id))
         # Seconds to answer: the admin's time setting, as in the other games.
-        seconds = int((admin_setup.game_settings.get('default_time_limit', 30) if admin_setup else 30) or 30)
+        seconds = host_settings.for_room('default_time_limit', hex_room)
         is_host = session.get('room_id') == room_id and session.get('player_name') == hex_room.team_a
         return render_template('thehive/play.html', room=hex_room.to_dict(), hive_seconds=seconds, is_host=is_host)
 
@@ -258,7 +259,7 @@ def register_hive_routes(app, game_rooms, game_status_manager, question_uploader
         hex_room = game_rooms[room_id]
         events = game_status_manager.get_events(room_id)
         data = hex_room.get_board_state()
-        seconds = int((admin_setup.game_settings.get('default_time_limit', 30) if admin_setup else 30) or 30)
+        seconds = host_settings.for_room('default_time_limit', hex_room)
         data['seconds_left'] = hex_room.seconds_left(seconds)
         data['starts_in'] = hex_room.starts_in()          # the clock starts a second after the question shows
         data['events'] = events

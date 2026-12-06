@@ -288,7 +288,7 @@ class ColumnsAdapter(Adapter):
                 'explanation': (question.get('explanation') or None) if revealed else None,
                 'note': SAY_IT if mine and not choices and not revealed else None,
             }
-            view['timer'] = {'limit': ctx.time_limit(), 'left': ctx.columns.seconds_left(room), 'paused': revealed}
+            view['timer'] = {'limit': ctx.time_limit(room), 'left': ctx.columns.seconds_left(room), 'paused': revealed}
             # The tools for this player's part in the question: the turn player
             # changes it or adds time, the others may pull it. A spent tool stays,
             # crossed out; none can be pressed once the answer is out or it was pulled.
@@ -440,7 +440,7 @@ class FastestAdapter(Adapter):
             }
             winner = room.buzz_winner
             if not room.answer_revealed:
-                limit = ctx.time_limit()
+                limit = ctx.time_limit(room)
                 view['timer'] = {'limit': limit, 'left': room.seconds_left(limit), 'paused': bool(winner)}
                 if winner == seat:
                     view['buzz'] = {'state': 'mine', 'by': seat}
@@ -531,7 +531,7 @@ class HiveAdapter(Adapter):
                 'typed': False, 'answer': None, 'explanation': None, 'chosen': None, 'result': None,
                 'hint': None, 'note': None,
             }
-            limit = ctx.time_limit()
+            limit = ctx.time_limit(room)
             view['timer'] = {'limit': limit, 'left': room.seconds_left(limit), 'paused': False}
         elif view['my_turn']:
             view['status'] = 'Your turn: pick a cell | دورك: اختر خلية'

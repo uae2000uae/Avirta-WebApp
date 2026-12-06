@@ -30,14 +30,14 @@ _secret_loader._PROJECT_ID_CACHE.update(value=None, resolved=True)
 @pytest.fixture(autouse=True)
 def fresh_accounts(tmp_path, monkeypatch):
     """Every test starts with an empty account store and no cached counts."""
-    from contents.accounts import google_auth, migration, store, usage
+    from contents.accounts import google_auth, host_settings, migration, site_settings, store, usage
 
     monkeypatch.setattr(_secret_loader, "_detect_project_id", lambda: None)
     store.set_backend(store.JsonAccountBackend(str(tmp_path / "accounts")))
-    for module in (usage, google_auth, migration):
+    for module in (usage, google_auth, migration, site_settings, host_settings):
         module.reset_cache()
     yield
-    for module in (usage, google_auth, migration):
+    for module in (usage, google_auth, migration, site_settings, host_settings):
         module.reset_cache()
 
 

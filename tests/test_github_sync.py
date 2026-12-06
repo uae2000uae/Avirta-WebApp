@@ -106,12 +106,28 @@ def test_up_to_date_makes_no_commit(project):
 
 
 def test_snapshot_keeps_files_deleted_after_request(project):
-    log = write(project, "contents/game_events/events/room1.jsonl", '{"e":"game_ended"}\n')
+    tags = write(project, "contents/category_tags.json", '{"tags": []}')
     snap = github_sync._read_all(project)
-    os.remove(os.path.join(project, "contents", "game_events", "events", "room1.jsonl"))
+    os.remove(os.path.join(project, "contents", "category_tags.json"))
     gh = FakeGitHub(project)
-    ok, _msg, files = github_sync.sync_once(["game ended"], gh=gh, root=project, snapshot=snap)
-    assert ok and files == 1 and gh.blobs[0]["content"] == log.decode()
+    ok, _msg, files = github_sync.sync_once(["tags"], gh=gh, root=project, snapshot=snap)
+    assert ok and files == 1 and gh.blobs[0]["content"] == tags.decode()
+
+
+def test_private_data_is_never_sent_to_github(project):
+    """Reports, game logs, AI batches and admin settings are private: they go
+    to Google Cloud (private_store.py), and GitHub keeps only what the site
+    needs to load."""
+    write(project, "contents/questions/geo.json", "[]")
+    for rel in ("questionmanagement/reported_questions/R1.json",
+                "contents/game_events/events/room1.jsonl",
+                "contents/game_events/rooms/room1.json",
+                "contents/game_events/used.json",
+                "questionmanagement/ai_generated_questions/batch1.json",
+                "contents/admin_controls/game_settings.json",
+                "contents/admin_controls/saved_api_settings.json"):
+        write(project, rel, "{}")
+    assert github_sync.list_sync_files(project) == ["contents/questions/geo.json"]
 
 
 def test_auth_failure_is_reported(project):

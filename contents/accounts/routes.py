@@ -12,7 +12,8 @@ from typing import Callable, Optional
 from flask import (abort, flash, redirect, render_template, request, send_from_directory,
                    session, url_for)
 
-from contents.accounts import dashboard, google_auth, migration, store, usage
+from contents.accounts import (dashboard, google_auth, host_settings, migration, site_settings, store,
+                               usage, user_requests)
 from contents.accounts import session as account_session
 
 # Starting a game needs a signed-in host (players joining from phones do not sign in).
@@ -41,6 +42,7 @@ def register_account_routes(app, admin_setup, question_bank, category_manager,
                             reported_question_manager,
                             request_sync: Optional[Callable[[str], object]] = None):
     app.permanent_session_lifetime = timedelta(days=30)
+    host_settings.configure(lambda: admin_setup.game_settings)
 
     def _signin_available() -> bool:
         return google_auth.is_configured() or account_session.local_signin_allowed(request.remote_addr)
@@ -58,6 +60,15 @@ def register_account_routes(app, admin_setup, question_bank, category_manager,
             account = account_session.current_account()
             if not account or not google_auth.is_admin_email(account.get('email')):
                 session.pop('admin_authenticated', None)
+        # The first admin to use the site takes the game settings into their
+        # account (once; see site_settings.py). Signing in again is not needed.
+        if session.get('admin_authenticated') and not site_settings.owner_id():
+            if site_settings.adopt(account_session.current_account_id(), admin_setup.game_settings):
+                admin_setup.settings_from_account = True
+                admin_setup.log_event("Game settings moved into the admin account",
+                                      level='SUCCESS', category='SYSTEM')
+        if site_settings.owner_id():
+            admin_setup.catch_up_with_account()
         return None
 
     @app.before_request
@@ -156,18 +167,15 @@ def register_account_routes(app, admin_setup, question_bank, category_manager,
         flash('You have been signed out.', 'success')
         return redirect(url_for('index'))
 
-    @app.route('/account')
-    def account_page():
-        account = account_session.current_account()
-        if not account:
-            return redirect(url_for('signin', next=url_for('account_page')))
-        backend = store.get_backend()
+    def _profile(account):
         try:
-            profile = backend.get_profile(account['id']) or {}
+            return store.get_backend().get_profile(account['id']) or {}
         except Exception:
-            profile = {}
-        counts = usage.counts(account['id'])
+            return {}
 
+    def _bank_usage(account):
+        """The question bank and the photo cards compared with what this account played."""
+        counts = usage.counts(account['id'])
         question_bank.load_questions()
 
         def category_name(category_id):
@@ -180,17 +188,47 @@ def register_account_routes(app, admin_setup, question_bank, category_manager,
         cards_store.load_questions()
         playable = [card for card in cards_store.questions.values() if cards_store.image_path(card['id'])]
         photos = dashboard.bank_usage(playable, counts, cards_store.category_name)
+        return questions, photos
 
+    def _my_reports(profile):
+        """The questions reported from this account's games, newest first, with
+        the question's text and what the admin decided."""
         reported_question_manager.load_reports()
-        reports = []
+        rows = []
         for entry in reversed(profile.get('reports') or []):
-            report = reported_question_manager.get_report(entry.get('report_id'))
-            reports.append(dict(entry, status=(report or {}).get('status', 'closed')))
+            report = reported_question_manager.get_report(entry.get('report_id')) or {}
+            question = question_bank.questions.get(entry.get('question_id'))
+            if not question:                                  # photo cards (ids P#######)
+                from questionmanagement.photo_cards import get_store as photo_store
+                question = photo_store().get_card(entry.get('question_id'))
+            rows.append(dict(entry, status=report.get('status', 'closed'),
+                             text=(question or {}).get('question') or ''))
+        return rows[:50]
 
+    def _categories():
+        """[(id, name)] of the categories that have questions, by name."""
+        rows = []
+        try:
+            question_bank.load_questions()
+            for category_id, question_ids in question_bank.categories.items():
+                if question_ids:
+                    category = category_manager.get_category(category_id)
+                    name = (category or {}).get('name') if isinstance(category, dict) else None
+                    rows.append((str(category_id), name or str(category_id).replace('_', ' ').title()))
+        except Exception:
+            rows = []
+        return sorted(rows, key=lambda row: row[1])
+
+    @app.route('/account')
+    def account_page():
+        account = account_session.current_account()
+        if not account:
+            return redirect(url_for('signin', next=url_for('account_page')))
+        profile = _profile(account)
         accounts = []
         if session.get('admin_authenticated'):
             try:
-                for other in backend.list_profiles():
+                for other in store.get_backend().list_profiles():
                     other_counts = usage.counts(other.get('id'))
                     accounts.append({
                         'name': other.get('name'), 'email': other.get('email'), 'role': other.get('role'),
@@ -200,9 +238,135 @@ def register_account_routes(app, admin_setup, question_bank, category_manager,
             except Exception:
                 accounts = []
             accounts.sort(key=lambda a: a.get('last_login_at') or '', reverse=True)
+        return render_template('account.html', profile=profile, accounts=accounts)
 
-        return render_template('account.html', profile=profile, questions=questions, photos=photos,
-                               reports=reports[:50], accounts=accounts)
+    # ---- Settings for every signed-in user -----------------------------------
+    def _signed_in_or_redirect():
+        account = account_session.current_account()
+        return account, (None if account else redirect(url_for('signin', next=url_for('settings_page'))))
+
+    def _owns_site_settings(account):
+        return bool(account) and account['id'] == site_settings.owner_id()
+
+    @app.route('/settings')
+    def settings_page():
+        account, leave = _signed_in_or_redirect()
+        if leave:
+            return leave
+        profile = _profile(account)
+        questions, photos = _bank_usage(account)
+        try:
+            requests_made = user_requests.mine(account['id'])
+        except Exception:
+            requests_made = []
+        return render_template(
+            'settings.html', profile=profile, questions=questions, photos=photos,
+            reports=_my_reports(profile), requests_made=requests_made,
+            request_statuses=user_requests.STATUSES, categories=_categories(),
+            game=host_settings.everything(account['id']),
+            owns_site_settings=_owns_site_settings(account),
+            limits={'subject': user_requests.MAX_SUBJECT, 'details': user_requests.MAX_DETAILS,
+                    'open': user_requests.MAX_OPEN})
+
+    @app.route('/settings/game', methods=['POST'])
+    def settings_game():
+        account, leave = _signed_in_or_redirect()
+        if leave:
+            return leave
+        if _owns_site_settings(account):
+            # This account's settings are the site's. They are saved one value
+            # at a time through AdminSetup, so the rest of the site settings
+            # (the AI configuration) stays exactly as it is.
+            if not session.get('admin_authenticated'):
+                abort(403)
+            wanted = host_settings.site_values({name: request.form.get(name) for name in host_settings.KEYS})
+            saved = all([admin_setup.update_game_setting(name, value) for name, value in wanted.items()
+                         if admin_setup.game_settings.get(name) != value])
+            if saved:
+                flash('The game settings were saved. They are the standard for every host.', 'success')
+            else:
+                flash('Some settings could not be saved. Please try again.', 'error')
+            return redirect(url_for('settings_page'))
+        try:
+            if request.form.get('action') == 'reset':
+                host_settings.reset(account['id'])
+                flash('Your games now use the standard settings.', 'success')
+            else:
+                host_settings.save(account['id'], {name: request.form.get(name) for name in host_settings.KEYS})
+                flash('Your game settings were saved. Your games use them from now on.', 'success')
+        except Exception:
+            flash('Your settings could not be saved. Please try again.', 'error')
+        return redirect(url_for('settings_page'))
+
+    @app.route('/settings/requests', methods=['POST'])
+    def settings_request_add():
+        account, leave = _signed_in_or_redirect()
+        if leave:
+            return leave
+        category_id = (request.form.get('category_id') or '').strip()
+        names = dict(_categories())
+        if category_id and category_id not in names:
+            category_id = ''
+        try:
+            ok, message = user_requests.add(
+                account, request.form.get('kind') or '', request.form.get('subject'),
+                request.form.get('details'), category_id, names.get(category_id, ''))
+        except Exception:
+            ok, message = False, 'Your request could not be sent. Please try again.'
+        if ok:
+            admin_setup.record_stat('user_requests')
+            admin_setup.log_event("A user sent a request", category='CONTENT')   # no names or text: logs are synced
+        flash(message, 'success' if ok else 'error')
+        return redirect(url_for('settings_page') + '#requests')
+
+    @app.route('/settings/requests/<request_id>/withdraw', methods=['POST'])
+    def settings_request_withdraw(request_id):
+        account, leave = _signed_in_or_redirect()
+        if leave:
+            return leave
+        try:
+            ok = user_requests.withdraw(account['id'], request_id)
+        except Exception:
+            ok = False
+        flash('Your request was withdrawn.' if ok else 'That request could not be withdrawn.',
+              'success' if ok else 'error')
+        return redirect(url_for('settings_page') + '#requests')
+
+    # ---- The admin's side of user requests -----------------------------------
+    @app.context_processor
+    def _inject_open_requests():
+        def open_user_requests():
+            return user_requests.open_count() if session.get('admin_authenticated') else 0
+        return {'open_user_requests': open_user_requests}
+
+    @app.route('/admin/requests')
+    def admin_user_requests():
+        if not session.get('admin_authenticated'):
+            return redirect(url_for('signin', next=url_for('admin_user_requests')))
+        status = request.args.get('status', 'open')
+        if status not in user_requests.STATUSES:
+            status = ''
+        try:
+            rows = user_requests.everyone(status or None)
+            emails = {p.get('id'): p.get('email') for p in store.get_backend().list_profiles()}
+        except Exception:
+            rows, emails = [], {}
+            flash('The requests could not be read. Please try again.', 'error')
+        return render_template('user_requests.html', rows=rows, emails=emails, status=status,
+                               statuses=user_requests.STATUSES, admin_statuses=user_requests.ADMIN_STATUSES,
+                               reply_limit=user_requests.MAX_REPLY)
+
+    @app.route('/admin/requests/<request_id>', methods=['POST'])
+    def admin_user_request_answer(request_id):
+        if not session.get('admin_authenticated'):
+            abort(403)
+        try:
+            ok = user_requests.answer(request_id, request.form.get('status') or '', request.form.get('reply'))
+        except Exception:
+            ok = False
+        flash('The request was updated.' if ok else 'The request could not be updated.',
+              'success' if ok else 'error')
+        return redirect(url_for('admin_user_requests', status=request.form.get('back') or 'open'))
 
     # ---- Install as an app -------------------------------------------------
     @app.route('/sw.js')

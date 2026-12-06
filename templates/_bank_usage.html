@@ -1,0 +1,67 @@
+{# One bank (questions or photo cards) compared with what an account has played.
+   Use: {% from "_bank_usage.html" import bank_section, fmt %} #}
+{% from "_bi.html" import bi %}
+{% macro fmt(n) %}{{ '{:,}'.format(n) }}{% endmacro %}
+
+{# One bank (questions or photo cards) compared with what this account has played. #}
+{% macro bank_section(title_en, title_ar, bank, unit) %}
+<h2 class="qb-section-title">{{ bi(title_en, title_ar) }}</h2>
+{% if not bank.available %}
+<p class="account-empty">Nothing is available to play here yet.</p>
+{% else %}
+<div class="qb-kpis">
+    <div class="qb-hero">
+        <span class="qb-kpi-label">Played at least once</span>
+        <span class="qb-hero-value">{{ '%g'|format(bank.coverage) }}%</span>
+        <div class="progress-bar-container" role="img" aria-label="{{ bank.played }} of {{ bank.available }} {{ unit }} played">
+            <div class="progress-bar" style="width: {{ bank.coverage }}%"></div>
+        </div>
+        <span class="qb-kpi-sub">{{ fmt(bank.played) }} of {{ fmt(bank.available) }} {{ unit }}</span>
+    </div>
+    <div class="qb-kpi">
+        <span class="qb-kpi-label">Available</span>
+        <span class="qb-kpi-value">{{ fmt(bank.available) }}</span>
+        <span class="qb-kpi-sub">{{ unit }} in the bank</span>
+    </div>
+    <div class="qb-kpi">
+        <span class="qb-kpi-label">Still fresh</span>
+        <span class="qb-kpi-value">{{ fmt(bank.unplayed) }}</span>
+        <span class="qb-kpi-sub">never played in your games</span>
+    </div>
+    <div class="qb-kpi">
+        <span class="qb-kpi-label">Total plays</span>
+        <span class="qb-kpi-value">{{ fmt(bank.plays) }}</span>
+        <span class="qb-kpi-sub">times your games used one</span>
+    </div>
+</div>
+<div class="table-scroll">
+<table class="data-table account-table">
+    <thead>
+        <tr>
+            <th scope="col">Category</th>
+            <th scope="col" class="num">Available</th>
+            <th scope="col" class="num">Played</th>
+            <th scope="col" class="num">Still fresh</th>
+            <th scope="col" class="num">Plays</th>
+            <th scope="col">Played share</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for row in bank.categories %}
+        <tr>
+            <th scope="row" dir="auto">{{ row.name }}</th>
+            <td class="num">{{ fmt(row.available) }}</td>
+            <td class="num">{{ fmt(row.played) }}</td>
+            <td class="num">{{ fmt(row.unplayed) }}</td>
+            <td class="num">{{ fmt(row.plays) }}</td>
+            <td class="account-share">
+                <div class="progress-bar-container" aria-hidden="true"><div class="progress-bar" style="width: {{ row.coverage }}%"></div></div>
+                <span>{{ '%g'|format(row.coverage) }}%</span>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+</div>
+{% endif %}
+{% endmacro %}

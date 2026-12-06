@@ -6,6 +6,7 @@ managing user permissions, and monitoring game activity.
 """
 import os
 import json
+import time
 from datetime import datetime
 from questionmanagement.ai_engine import config as ai_engine_config
 
@@ -98,6 +99,10 @@ class AdminSetup:
         # Peak number of concurrent active sessions observed this run.
         self.peak_active_sessions = 0
 
+        # True once the settings in memory are the ones stored in the admin
+        # account (see catch_up_with_account).
+        self.settings_from_account = False
+        self._account_retry_at = 0.0
         # Load saved settings from file (if available)
         self.load_game_settings()
         self.load_saved_api_settings_from_file()
@@ -267,6 +272,18 @@ class AdminSetup:
         Returns:
             tuple: (success, message)
         """
+        # The settings live in the admin account (contents/accounts/site_settings.py).
+        # Until an admin account owns them, they stay in the old file below.
+        try:
+            from contents.accounts import site_settings
+            if site_settings.save(self.game_settings):
+                self.settings_from_account = True
+                self.log_event("Game settings saved to the admin account")
+                return True, "Game settings saved successfully"
+        except Exception as e:
+            self.log_event(f"Error saving game settings to the admin account: {str(e)}", level='ERROR')
+            return False, f"Error saving game settings: {str(e)}"
+
         store = self._make_settings_store()
         if store is not None:
             try:
@@ -288,6 +305,16 @@ class AdminSetup:
             self.log_event(f"Error saving game settings: {str(e)}", level='ERROR')
             return False, f"Error saving game settings: {str(e)}"
 
+    def catch_up_with_account(self):
+        """If the admin account owns the settings but they could not be read
+        when the server started (the account store did not answer), the old
+        file was loaded instead. Read them again, at most every 30 seconds,
+        so a later save cannot write the old file's values over the account's."""
+        if self.settings_from_account or time.time() < self._account_retry_at:
+            return
+        self._account_retry_at = time.time() + 30
+        self.load_game_settings()
+
     def load_game_settings(self):
         """
         Load game settings from persistent storage.
@@ -295,6 +322,19 @@ class AdminSetup:
         Returns:
             tuple: (success, message)
         """
+        # From the admin account when it owns them (contents/accounts/site_settings.py).
+        try:
+            from contents.accounts import site_settings
+            owned = site_settings.load()
+        except Exception as e:
+            owned = None
+            self.log_event(f"Error loading game settings from the admin account: {str(e)}", level='ERROR')
+        if owned:
+            self._apply_loaded_settings(owned)
+            self.settings_from_account = True
+            self.log_event("Game settings loaded from the admin account")
+            return True, "Game settings loaded successfully"
+
         store = self._make_settings_store()
         if store is not None:
             try:

@@ -291,13 +291,16 @@ def test_bank_usage_compares_what_was_played_with_what_is_available():
         [("Art", 1, 0, 0.0), ("Geography", 2, 1, 50.0)]     # least covered first
 
 
-def test_the_account_page_needs_sign_in_and_shows_the_bank(client, google):
+def test_the_account_and_settings_pages_need_sign_in(client, google):
     assert "/signin" in client.get("/account").headers["Location"]
+    assert "/signin" in client.get("/settings").headers["Location"]
     google("sara@example.com")
     sign_in(client)
     page = client.get("/account")
-    assert page.status_code == 200 and b"Question bank" in page.data and b"sara@example.com" in page.data
+    assert page.status_code == 200 and b"sara@example.com" in page.data and b"/settings" in page.data
     assert b"All accounts" not in page.data                 # the list of accounts is for the admin
+    page = client.get("/settings")                          # usage, reports and requests live here
+    assert page.status_code == 200 and b"Question bank" in page.data and b"Send request" in page.data
 
 
 # ---- install as an app ------------------------------------------------------------
@@ -346,3 +349,261 @@ def test_a_hosted_game_counts_its_questions_on_the_hosts_account(client, google)
     finally:
         app_module.game_rooms.pop(room_id, None)
         app_module.game_status_manager.cleanup_room_data(room_id)
+
+
+# ---- the game settings live in the admin account ---------------------------------------
+
+def new_admin_setup(monkeypatch, tmp_path):
+    """An AdminSetup whose old settings file is a throwaway copy, never the project's."""
+    from contents.admin_controls import admin_setup as module
+    from datastore.json_backend import JsonSettingsStore
+    monkeypatch.setattr(module.AdminSetup, "_make_settings_store", lambda self: JsonSettingsStore(str(tmp_path)))
+    return module.AdminSetup()
+
+
+def test_the_admin_account_takes_over_the_game_settings_once(monkeypatch, tmp_path):
+    from contents.accounts import site_settings
+    setup = new_admin_setup(monkeypatch, tmp_path)
+    setup.game_settings["default_time_limit"] = 20
+    assert site_settings.load() is None and not site_settings.save(setup.game_settings)   # no owner yet
+    assert site_settings.adopt("sub-admin", setup.game_settings)
+    assert not site_settings.adopt("another-admin", {"default_time_limit": 99})           # the owner stays
+    assert store.get_backend().get_profile("sub-admin")["game_settings"]["default_time_limit"] == 20
+    assert "game_settings" not in (store.get_backend().get_profile("another-admin") or {})
+
+
+def test_settings_are_saved_to_and_loaded_from_the_admin_account(monkeypatch, tmp_path):
+    from contents.accounts import site_settings
+    setup = new_admin_setup(monkeypatch, tmp_path)
+    site_settings.adopt("sub-admin", setup.game_settings)
+    assert setup.update_game_setting("max_players_per_room", 6)
+    assert store.get_backend().get_profile("sub-admin")["game_settings"]["max_players_per_room"] == 6
+    assert not os.path.exists(tmp_path / "game_settings.json")     # the old file is no longer written
+    site_settings.reset_cache()                                    # as after a restart
+    assert new_admin_setup(monkeypatch, tmp_path).game_settings["max_players_per_room"] == 6
+
+
+def test_a_saved_setting_replaces_the_old_value_whole(monkeypatch, tmp_path):
+    from contents.accounts import site_settings
+    site_settings.adopt("sub-admin", {"ai_config": {"old": 1, "kept": 2}})
+    site_settings.save({"ai_config": {"kept": 3}})
+    assert store.get_backend().get_profile("sub-admin")["game_settings"] == {"ai_config": {"kept": 3}}
+
+
+def test_on_the_live_site_settings_only_move_into_the_durable_store(monkeypatch):
+    from contents.accounts import site_settings
+    monkeypatch.setenv("K_SERVICE", "avirta")
+    assert not site_settings.adopt("sub-admin", {"default_time_limit": 20}) and site_settings.owner_id() is None
+
+
+def test_an_admin_using_the_site_moves_the_settings_without_signing_in_again(client, google):
+    import app as app_module
+    from contents.accounts import site_settings
+    google(ADMIN, sub="sub-admin")
+    sign_in(client)
+    assert site_settings.owner_id() is None
+    client.get("/")                                          # any page the signed-in admin opens
+    assert site_settings.owner_id() == "sub-admin"
+    assert store.get_backend().get_profile("sub-admin")["game_settings"]["questions_per_category"] == \
+        app_module.admin_setup.game_settings["questions_per_category"]
+
+
+def test_signing_in_again_keeps_the_settings_in_the_account(client, google):
+    from contents.accounts import site_settings
+    google(ADMIN, sub="sub-admin")
+    sign_in(client)
+    client.get("/")
+    site_settings.save({"default_time_limit": 45})
+    client.post("/signout")
+    sign_in(client)
+    assert store.get_backend().get_profile("sub-admin")["game_settings"] == {"default_time_limit": 45}
+
+
+def test_settings_missed_at_startup_are_read_from_the_account_before_any_save(monkeypatch, tmp_path):
+    """The account store did not answer when the server started, so the old
+    file was loaded. The account's values must come back, not be overwritten."""
+    from contents.accounts import site_settings
+    site_settings.adopt("sub-admin", {"default_time_limit": 77})
+    monkeypatch.setattr(site_settings, "load", lambda: None)             # the store is down
+    setup = new_admin_setup(monkeypatch, tmp_path)
+    assert not setup.settings_from_account and setup.game_settings["default_time_limit"] != 77
+    monkeypatch.undo()                                                   # the store answers again
+    setup.catch_up_with_account()
+    assert setup.settings_from_account and setup.game_settings["default_time_limit"] == 77
+
+
+# ---- each host's own game settings ---------------------------------------------------------
+
+@pytest.fixture()
+def site(monkeypatch):
+    """The site's settings as the admin set them, for host_settings to read."""
+    from contents.accounts import host_settings
+    values = {"default_time_limit": 30, "max_players_per_room": 8, "max_categories_per_room": 7,
+              "questions_per_category": 5, "ai_config": {"provider": "x"}}
+    monkeypatch.setattr(host_settings, "_site_source", lambda: values)
+    return values
+
+
+def test_a_host_plays_with_the_site_settings_until_they_choose_their_own(site):
+    from contents.accounts import host_settings
+    assert host_settings.get("default_time_limit", "sub-sara") == 30
+    assert host_settings.get("default_time_limit", None) == 30                 # a guest host
+    host_settings.save("sub-sara", {"default_time_limit": "45", "questions_per_category": 8})
+    assert host_settings.get("default_time_limit", "sub-sara") == 45
+    assert host_settings.get("questions_per_category", "sub-sara") == 8
+    assert host_settings.get("max_players_per_room", "sub-sara") == 8          # not chosen: the site's
+    assert host_settings.get("default_time_limit", "sub-omar") == 30           # nobody else is affected
+    host_settings.reset("sub-sara")
+    assert host_settings.get("default_time_limit", "sub-sara") == 30
+
+
+def test_a_hosts_choice_stays_inside_the_limits_even_after_the_admin_lowers_one(site):
+    from contents.accounts import host_settings
+    stored = host_settings.save("sub-sara", {"default_time_limit": 9999, "max_players_per_room": 8,
+                                             "questions_per_category": 1, "ai_config": {"key": "stolen"},
+                                             "made_up": 3})
+    assert stored == {"default_time_limit": 120, "max_players_per_room": 8, "questions_per_category": 5}
+    assert store.get_backend().get_profile("sub-sara")["game_settings"] == stored   # only the four settings
+    site["max_players_per_room"] = 4                                           # the admin lowers the ceiling
+    assert host_settings.get("max_players_per_room", "sub-sara") == 4
+    assert host_settings.allowed("max_players_per_room") == (2, 4)
+
+
+def test_a_game_uses_its_hosts_settings_whoever_looks_at_it(site):
+    from contents.accounts import host_settings
+    host_settings.save("sub-sara", {"default_time_limit": 60})
+    host_settings.save("sub-omar", {"default_time_limit": 15})
+    room = GameRoom("room_hs", "Test", "Sara")
+    room.owner_account_id = "sub-sara"
+    assert host_settings.for_room("default_time_limit", room) == 60
+    assert host_settings.for_room("default_time_limit", GameRoom("room_g", "Test", "Ali")) == 30
+
+
+def test_the_settings_page_saves_only_the_signed_in_hosts_settings(client, google, site):
+    from contents.accounts import host_settings
+    google("sara@example.com", sub="sub-sara")
+    sign_in(client)
+    reply = client.post("/settings/game", data={"csrf_token": _csrf(client), "default_time_limit": "50",
+                                                "max_players_per_room": "6", "max_categories_per_room": "5",
+                                                "questions_per_category": "7"})
+    assert reply.status_code == 302
+    assert host_settings.get("default_time_limit", "sub-sara") == 50
+    assert host_settings.get("max_players_per_room", "sub-sara") == 6
+    client.post("/settings/game", data={"csrf_token": _csrf(client), "action": "reset"})
+    assert host_settings.own("sub-sara") == {}
+
+
+def test_the_admin_changes_the_site_settings_on_the_settings_page_and_keeps_the_ai_setup(client, google, monkeypatch):
+    """The admin account's game settings are the site's (with the AI setup).
+    Saving General there changes the four values and nothing else."""
+    import app as app_module
+    from contents.accounts import host_settings, site_settings
+    for name in host_settings.KEYS:                              # put back after the test
+        monkeypatch.setitem(app_module.admin_setup.game_settings, name, app_module.admin_setup.game_settings[name])
+    google(ADMIN, sub="sub-admin")
+    sign_in(client)
+    client.get("/")                                              # the admin account takes the settings
+    assert site_settings.owner_id() == "sub-admin"
+    before = store.get_backend().get_profile("sub-admin")["game_settings"]
+    assert "ai_config" in before
+    reply = client.post("/settings/game", data={"csrf_token": _csrf(client), "default_time_limit": "9999",
+                                                "max_players_per_room": "4", "ai_config": "gone"})
+    assert reply.status_code == 302 and "/settings" in reply.headers["Location"]
+    after = store.get_backend().get_profile("sub-admin")["game_settings"]
+    assert after["ai_config"] == before["ai_config"]
+    assert (after["default_time_limit"], after["max_players_per_room"]) == (120, 4)   # kept inside the range
+    assert app_module.admin_setup.game_settings["max_players_per_room"] == 4
+    assert host_settings.get("max_players_per_room", "sub-sara") == 4            # the ceiling for every host
+    page = client.get("/settings").data
+    assert b"You are the admin" in page and b"Use the standard settings" not in page
+
+
+def test_question_management_has_three_tabs(client, google):
+    google("sara@example.com", sub="sub-sara")
+    sign_in(client)
+    page = client.get("/settings").data
+    for tab in (b'data-subtab="requests"', b'data-subtab="reports"', b'data-subtab="usage"',
+                b'id="requests"', b'id="reports"', b'id="usage"'):
+        assert tab in page
+    reply = client.post("/settings/requests", data={"csrf_token": _csrf(client), "kind": "category", "subject": "Chess"})
+    assert reply.headers["Location"].endswith("/settings#requests")
+
+
+# ---- requests from users to the admin ------------------------------------------------------
+
+def test_a_request_reaches_the_admin_and_the_answer_reaches_the_user(client, google):
+    from contents.accounts import user_requests
+    google("sara@example.com", sub="sub-sara")
+    sign_in(client)
+    client.post("/settings/requests", data={"csrf_token": _csrf(client), "kind": "category",
+                                            "subject": "  Space   travel ", "details": "Easy ones please"})
+    [made] = user_requests.mine("sub-sara")
+    assert (made["subject"], made["status"], made["kind"]) == ("Space travel", "open", "category")
+    assert b"Space travel" in client.get("/settings").data
+    assert client.get("/admin/requests").status_code == 302          # not the admin: no inbox
+    assert client.post(f"/admin/requests/{made['id']}",
+                       data={"csrf_token": _csrf(client), "status": "done"}).status_code == 403
+
+    client.post("/signout", data={"csrf_token": _csrf(client)})
+    google(ADMIN, sub="sub-admin")
+    sign_in(client)
+    inbox = client.get("/admin/requests")
+    assert b"Space travel" in inbox.data and b"sara@example.com" in inbox.data
+    client.post(f"/admin/requests/{made['id']}",
+                data={"csrf_token": _csrf(client), "status": "planned", "reply": "Coming next month"})
+    [made] = user_requests.mine("sub-sara")
+    assert (made["status"], made["reply"]) == ("planned", "Coming next month")
+
+
+def test_a_user_cannot_see_or_withdraw_someone_elses_request(client, google):
+    from contents.accounts import user_requests
+    ok, _ = user_requests.add({"id": "sub-omar", "name": "Omar"}, "category", "Chess", "")
+    assert ok
+    [theirs] = user_requests.mine("sub-omar")
+    google("sara@example.com", sub="sub-sara")
+    sign_in(client)
+    assert b"Chess" not in client.get("/settings").data
+    client.post(f"/settings/requests/{theirs['id']}/withdraw", data={"csrf_token": _csrf(client)})
+    assert user_requests.mine("sub-omar")[0]["status"] == "open"
+    assert user_requests.withdraw("sub-omar", theirs["id"])
+    assert user_requests.mine("sub-omar")[0]["status"] == "withdrawn"
+
+
+def test_requests_are_checked_and_limited():
+    from contents.accounts import user_requests
+    sara = {"id": "sub-sara", "name": "Sara"}
+    assert not user_requests.add(sara, "category", "", "")[0]                # a category needs a name
+    assert not user_requests.add(sara, "questions", "", "")[0]               # more questions needs a category
+    assert not user_requests.add(sara, "everything", "x", "")[0]
+    for n in range(user_requests.MAX_OPEN):
+        assert user_requests.add(sara, "category", f"Topic {n}", "d" * 5000)[0]
+    assert len(user_requests.mine("sub-sara")[0]["details"]) == user_requests.MAX_DETAILS
+    assert not user_requests.add(sara, "category", "One more", "")[0]        # too many waiting
+    assert not user_requests.answer(user_requests.mine("sub-sara")[0]["id"], "withdrawn", "")   # not the admin's to set
+
+
+def test_the_site_settings_survive_a_save_made_while_their_owner_is_unknown(client, google, monkeypatch):
+    """If the look-up of the owner fails, the admin is shown the ordinary form.
+    Saving it must still not replace the site settings and their AI setup."""
+    from contents.accounts import host_settings, site_settings
+    google(ADMIN, sub="sub-admin")
+    sign_in(client)
+    client.get("/")
+    before = store.get_backend().get_profile("sub-admin")["game_settings"]
+    assert "ai_config" in before
+    monkeypatch.setattr(site_settings, "owner_id", lambda: None)             # the store did not answer
+    with pytest.raises(ValueError):
+        host_settings.save("sub-admin", {"default_time_limit": 50})
+    client.post("/settings/game", data={"csrf_token": _csrf(client), "default_time_limit": "50"})
+    client.post("/settings/game", data={"csrf_token": _csrf(client), "action": "reset"})
+    assert store.get_backend().get_profile("sub-admin")["game_settings"] == before
+
+
+def test_withdrawing_does_not_open_the_door_to_endless_requests():
+    from contents.accounts import user_requests
+    sara = {"id": "sub-sara", "name": "Sara"}
+    for n in range(user_requests.MAX_A_DAY):
+        assert user_requests.add(sara, "category", f"Topic {n}", "")[0]
+        [waiting] = [r for r in user_requests.mine("sub-sara") if r["status"] == "open"]
+        assert user_requests.withdraw("sub-sara", waiting["id"])
+    assert not user_requests.add(sara, "category", "One more", "")[0]

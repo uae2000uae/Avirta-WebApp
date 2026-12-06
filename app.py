@@ -193,7 +193,14 @@ from contents.qr import qr_svg as _qr_svg
 app.jinja_env.globals['qr_svg'] = lambda text: Markup(_qr_svg(text))
 
 # Initialize game components
+# Private admin data (reports, AI batches, presets) is kept in Google Cloud:
+# bring it back to disk before anything below reads it (private_store.py).
+from contents.admin_controls import private_store as _private_store  # noqa: E402
+_private_ok, _private_message = _private_store.startup(at_boot=True)
 admin_setup = AdminSetup()
+if _private_store.enabled():
+    admin_setup.log_event(f"Private store: {_private_message}",
+                          level='SUCCESS' if _private_ok else 'ERROR', category='SYSTEM')
 
 
 def _record_sync_event(level, message, detail):
@@ -259,7 +266,7 @@ admin_setup.add_admin("admin", "ADMIN")
 # every room a request changes is saved to Firestore and reloaded after a
 # restart or redeploy, so live games survive deploys.
 from contents.game_room.room_store import PersistentRooms, backend_from_env
-from contents.accounts import session as account_session, usage as account_usage  # noqa: E402
+from contents.accounts import host_settings, session as account_session, usage as account_usage  # noqa: E402
 
 _GAME_NAMES = {
     'GameRoom': 'Knowledge Columns', 'FastestGameRoom': 'Who is the fastest', 'HexGameRoom': 'The Hive',
@@ -473,7 +480,7 @@ def create_room():
             selected_categories = list(categories_dict.keys())
 
         # Limit to max_categories_per_room (default is 7)
-        max_categories = admin_setup.game_settings.get('max_categories_per_room', 7)
+        max_categories = host_settings.get('max_categories_per_room', account_session.current_account_id())
         selected_categories = selected_categories[:max_categories]
 
         # Create a unique room ID
@@ -483,7 +490,7 @@ def create_room():
         game_room = GameRoom(room_id, room_name, host_name, selected_categories, question_types=selected_question_types)
 
         # Get the maximum number of players per room from admin settings
-        max_players = admin_setup.game_settings.get('max_players_per_room', 10)
+        max_players = host_settings.get('max_players_per_room', account_session.current_account_id())
 
         # Add additional players to the room, limited by max_players
         player_count = 1  # Start with 1 for the host
@@ -503,7 +510,7 @@ def create_room():
         question_uploader.remove_duplicate_questions()
 
         # Create the game board with configurable number of questions per category
-        questions_per_category = admin_setup.game_settings.get('questions_per_category', 10)
+        questions_per_category = host_settings.get('questions_per_category', account_session.current_account_id())
         success, enough_questions, error_details = game_room.create_board(question_uploader, questions_per_category)
 
         # Check if there were enough questions that matched the criteria
@@ -539,9 +546,9 @@ def create_room():
     # GET request
     categories = get_categories_with_questions()
     # Get the maximum number of players per room from admin settings
-    max_players = admin_setup.game_settings.get('max_players_per_room', 10)
+    max_players = host_settings.get('max_players_per_room', account_session.current_account_id())
     # Get the maximum number of categories per room from admin settings
-    max_categories = admin_setup.game_settings.get('max_categories_per_room', 7)
+    max_categories = host_settings.get('max_categories_per_room', account_session.current_account_id())
     # "Play again" links pre-fill the same players: ?host=Name&players=A,B,C
     prefill_host = (request.args.get('host') or '').strip()
     prefill_players = [p.strip() for p in (request.args.get('players') or '').split(',') if p.strip()]
@@ -800,7 +807,7 @@ def board_signature(game_room):
 
 def question_seconds_left(game_room):
     """Seconds left on the open question (the admin's time setting plus any Extend Time)."""
-    limit = int(admin_setup.game_settings.get('default_time_limit', 30) or 30)
+    limit = host_settings.for_room('default_time_limit', game_room)
     started = getattr(game_room, 'open_started_at', 0)
     if not started or not getattr(game_room, 'open_question', False):
         return limit
@@ -813,7 +820,7 @@ def question_seconds_left(game_room):
 def question_time_max(game_room):
     """The open question's whole time (the admin's setting plus any Extend Time):
     the timer bar is measured against it, so a reload shows it as far down as the clock."""
-    limit = int(admin_setup.game_settings.get('default_time_limit', 30) or 30)
+    limit = host_settings.for_room('default_time_limit', game_room)
     return limit + getattr(game_room, 'open_extra', 0)
 
 
@@ -1793,7 +1800,7 @@ def question_bank_page():
     # Dashboard figures and charts (questionmanagement/bank_stats.py).
     from questionmanagement.bank_stats import bank_dashboard
     dash = bank_dashboard(question_bank.questions.values(), categories, category_tags, tag_defs,
-                          per_game=admin_setup.game_settings.get('questions_per_category', 10),
+                          per_game=host_settings.get('questions_per_category', account_session.current_account_id()),
                           use_counts=use_counts)
     return render_template('question_bank.html', categories=categories, stats=stats, dash=dash,
                            tag_groups=ctags.tags_by_group(), tag_defs=tag_defs,

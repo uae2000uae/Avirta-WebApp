@@ -134,9 +134,20 @@ in `nam5`; the app does not touch it.
 The running app commits its own data to `Avirta-1` through one sync
 (`contents/admin_controls/github_sync.py`):
 
-- **What:** every changed data file - questions, reported questions, game logs (`contents/game_events/`), AI batches,
-  and admin settings/presets - in one commit. Unchanged files are skipped;
+- **What:** only what the site needs to load for everyone: questions,
+  category tags and photo cards, in one commit. Unchanged files are skipped;
   source code is never pushed from the server, and nothing is deleted on GitHub.
+- **Private data is not on GitHub.** Reported questions, game logs
+  (`contents/game_events/`), AI batches, the saved AI presets and the old game
+  settings file are kept in Firestore (database `avirta-state`, collection
+  `admin_files`, one document per file) by
+  `contents/admin_controls/private_store.py`, switched on with
+  `PRIVATE_STORE=firestore` in `cloudbuild.yaml`. They are saved on the same
+  triggers as the GitHub sync. The files the app reads (reports, AI batches,
+  presets) are put back on disk when the server starts; game logs are an
+  archive and are only read in the Firestore console. The first start copies
+  the files shipped with the deploy into the store and records it in
+  `admin_files_meta/seeded`.
 - **When:** the **Sync to GitHub** button (Admin → Question Management), every
   game end or reset, and whenever questions or reports change. Requests made
   while a sync is running are queued, never dropped.

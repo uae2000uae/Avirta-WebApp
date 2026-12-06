@@ -56,7 +56,6 @@ log = logging.getLogger("avirta.github_pull")
 PULL_GLOBS = [
     "contents/questions/*.json",
     "datastore/usage/*.json",
-    "questionmanagement/reported_questions/*.json",
     "contents/category_tags.json",
     "contents/photo_cards/state.json",
     "contents/photo_cards/categories.json",

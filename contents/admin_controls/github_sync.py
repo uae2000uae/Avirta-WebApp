@@ -30,21 +30,18 @@ from typing import Callable, Dict, List, Optional, Tuple
 
 import requests
 
+from contents.admin_controls import private_store
 from contents.admin_controls.github_integration import GitHubIntegration, _repo_root
 
 log = logging.getLogger("avirta.github_sync")
 
-# Repo-relative patterns of runtime data (posix paths, fnmatch syntax).
+# Repo-relative patterns of the runtime data that GitHub keeps (posix paths,
+# fnmatch syntax): only what the site needs to load for everyone. Reports,
+# game logs, AI batches and admin settings are private and go to Google Cloud
+# instead, on the same triggers (see private_store.py).
 SYNC_GLOBS = [
     "contents/questions/*.json",
-    "questionmanagement/reported_questions/*.json",
-    "datastore/usage/*.json",
-    "contents/game_events/*.json",
-    "contents/game_events/events/*.jsonl",
-    "contents/game_events/rooms/*.json",
-    "questionmanagement/ai_generated_questions/*.json",
-    "contents/admin_controls/game_settings.json",
-    "contents/admin_controls/saved_api_settings.json",
+    "datastore/usage/*.json",          # old usage ledgers: none are left, kept for a server that still has one
     "contents/category_tags.json",
     "contents/photo_cards/state.json",
     "contents/photo_cards/categories.json",
@@ -301,6 +298,11 @@ def _run_worker() -> None:
                 return
             _state.update(status="running", errors=[], files_count=0,
                           message="Starting sync…")
+        # Private data (reports, game logs, AI batches, presets) goes to Google Cloud.
+        try:
+            private_ok, private_msg, _private_files = private_store.flush()
+        except Exception as exc:
+            private_ok, private_msg = False, f"Private data could not be saved to Google Cloud ({type(exc).__name__})."
         ok, msg, files = False, "", 0
         for attempt in range(1, MAX_ATTEMPTS + 1):
             ok, msg, files = sync_once(reasons, snapshot=snap)
@@ -309,21 +311,25 @@ def _run_worker() -> None:
             if attempt < MAX_ATTEMPTS:
                 _set(message=f"{msg} Retrying ({attempt + 1}/{MAX_ATTEMPTS})…")
                 time.sleep(RETRY_DELAYS[attempt - 1])
+        if private_msg:
+            msg = f"{msg} {private_msg}".strip()
+        github_ok, ok = ok, ok and private_ok
         entry = {"time": _now(), "ok": ok, "message": msg, "reasons": reasons, "files": files}
         with _lock:
             _state["history"] = ([entry] + list(_state["history"]))[:20]
             if ok:
                 _state.update(status="success", message=msg, last_success=entry)
             else:
-                # Keep captured contents (e.g. deleted game logs) for the next attempt.
-                for k, v in snap.items():
-                    _snapshot.setdefault(k, v)
+                # Keep captured contents for the next attempt.
+                if not github_ok:
+                    for k, v in snap.items():
+                        _snapshot.setdefault(k, v)
                 failure = dict(entry, id=uuid.uuid4().hex[:10])
                 _state.update(status="failed", message=msg, errors=[msg], last_failure=failure)
         if ok:
             _emit("SUCCESS" if files else "INFO", msg, ", ".join(reasons))
         else:
-            _emit("ERROR", f"GitHub sync failed: {msg}", ", ".join(reasons))
+            _emit("ERROR", f"Sync failed: {msg}", ", ".join(reasons))
 
 
 def request_sync(reason: str = "manual sync", capture: bool = True) -> Tuple[bool, str]:
@@ -334,6 +340,11 @@ def request_sync(reason: str = "manual sync", capture: bool = True) -> Tuple[boo
     """
     global _worker
     captured = _read_all(_repo_root()) if capture else {}
+    if capture:
+        try:
+            private_store.capture()          # a finished game's logs are deleted right after this
+        except Exception as exc:
+            log.error("PRIVATE_STORE_CAPTURE_FAILED %s", exc)
     with _lock:
         _snapshot.update(captured)
         if reason not in _state["pending"]:

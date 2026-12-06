@@ -229,14 +229,16 @@
                         <a href="{{ url_for('aivalidator') }}" class="button">AI Question Validator</a>
                         <a href="{{ url_for('photo_cards_admin') }}" class="button">Photo Cards</a>
                         <a href="{{ url_for('reported_questions') }}" class="button">Reported Questions</a>
+                        {% set waiting = open_user_requests() %}
+                        <a href="{{ url_for('admin_user_requests') }}" class="button">User Requests{% if waiting %} ({{ waiting }}){% endif %}</a>
                         <a href="{{ url_for('question_bank_page') }}" class="button">Question Bank</a>
                         <br><br><!-- GitHub sync buttons (two distinct actions) -->
                         <div class="github-actions">
                             <!-- One sync for all app data (also runs automatically when a game ends) -->
                             <form id="git-push-questions-form" action="{{ url_for('admin_git_push') }}" method="POST" class="form-group clear" data-status-url="/admin/git_push_status" data-title="GitHub sync">
                                 <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
-                                <button type="submit" class="success-button" title="Send every changed data file (questions, reports, usage counts, game logs, AI batches, settings) to GitHub in one commit."><i class="fas fa-rotate"></i> Sync to GitHub</button>
-                                <div class="field-hint">Sends all changed app data in one commit. Also runs automatically whenever a game ends or questions change.</div>
+                                <button type="submit" class="success-button" title="Send the changed questions, category tags and photo cards to GitHub in one commit, and save private data (reports, game logs, AI batches, AI presets) to Google Cloud."><i class="fas fa-rotate"></i> Sync to GitHub</button>
+                                <div class="field-hint">GitHub keeps only what the site needs to load: questions, category tags and photo cards. Reports, game logs, AI batches and admin settings are private and are saved to Google Cloud at the same moment. Also runs automatically whenever a game ends or questions change.</div>
                             </form>
                         </div>
 
@@ -269,23 +271,7 @@
             <div id="look-and-feel" class="tab-pane">
                 <div class="inner-section">
                     <h2>Look and Feel</h2>
-                    <p>Avirta has one design with a light mode and a dark mode. Each visitor's device decides by default; anyone can switch with the <i class="fas fa-moon" aria-hidden="true"></i> button in the header, and the choice is remembered on that device. Sound effects can be muted with the <i class="fas fa-volume-high" aria-hidden="true"></i> button next to it.</p>
-                    <div class="appearance-modes">
-                        <button type="button" class="mode-card" data-action="set-theme" data-mode="light">
-                            <span class="mode-swatch" aria-hidden="true"><span class="sw-light-bg"></span><span class="sw-light-surface"></span><span class="sw-light-raised"></span><span class="acc sw-light-accent"></span></span>
-                            <h3>Light mode</h3>
-                            <p>Warm ivory surfaces with brass accents.</p>
-                        </button>
-                        <button type="button" class="mode-card" data-action="set-theme" data-mode="dark">
-                            <span class="mode-swatch" aria-hidden="true"><span class="sw-dark-bg"></span><span class="sw-dark-surface"></span><span class="sw-dark-raised"></span><span class="acc sw-dark-accent"></span></span>
-                            <h3>Dark mode</h3>
-                            <p>Midnight navy layers with brass accents.</p>
-                        </button>
-                    </div>
-                    <div class="form-actions">
-                        <button type="button" class="button" data-action="follow-device"><i class="fas fa-display" aria-hidden="true"></i> Follow this device's setting</button>
-                    </div>
-                    <p class="field-hint">These buttons change the mode on this browser only. There are no site-wide colour themes any more.</p>
+                    {% with for_admin = true %}{% include "_look_and_feel.html" %}{% endwith %}
                 </div>
             </div>
 

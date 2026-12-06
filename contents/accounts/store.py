@@ -12,7 +12,9 @@ user id, ``sub``):
     usage     {"counts": {question_id: plays}}. A question that is not listed
               has never been played by this account, so it counts as 0.
 
-There is also a small ``system`` area for one-off flags (see migration.py).
+There is also a small ``system`` area for one-off flags (see migration.py),
+and ``requests``: what users ask the admin for (a new category, more questions),
+one record per request, keyed by its id (see user_requests.py).
 
 On Cloud Run (``ACCOUNT_STORE=firestore``) this is Firestore, in the same
 database as the live game rooms; the data is private and survives deploys.
@@ -77,6 +79,10 @@ class JsonAccountBackend:
             data.update(fields)
             self._write(path, data)
 
+    def replace_profile_field(self, account_id: str, name: str, value: Any) -> None:
+        """Set one field of the profile to exactly ``value`` (nothing of the old value is kept)."""
+        self.merge_profile(account_id, {name: value})
+
     def list_profiles(self) -> List[Dict[str, Any]]:
         with self._lock:
             if not os.path.isdir(self.directory):
@@ -119,6 +125,34 @@ class JsonAccountBackend:
             everything[name] = data
             self._write(path, everything)
 
+    def _requests_path(self) -> str:
+        return os.path.join(self.directory, "_requests.json")
+
+    def add_request(self, record: Dict[str, Any]) -> None:
+        with self._lock:
+            everything = self._read(self._requests_path())
+            everything[record["id"]] = record
+            self._write(self._requests_path(), everything)
+
+    def get_request(self, request_id: str) -> Optional[Dict[str, Any]]:
+        with self._lock:
+            found = self._read(self._requests_path()).get(request_id)
+            return dict(found) if isinstance(found, dict) else None
+
+    def list_requests(self, account_id: Optional[str] = None) -> List[Dict[str, Any]]:
+        with self._lock:
+            rows = [r for r in self._read(self._requests_path()).values() if isinstance(r, dict)]
+        return [dict(r) for r in rows if account_id is None or r.get("account_id") == account_id]
+
+    def update_request(self, request_id: str, fields: Dict[str, Any]) -> bool:
+        with self._lock:
+            everything = self._read(self._requests_path())
+            if not isinstance(everything.get(request_id), dict):
+                return False
+            everything[request_id].update(fields)
+            self._write(self._requests_path(), everything)
+            return True
+
 
 class FirestoreAccountBackend:
     """accounts/{id}, account_usage/{id} and account_system/{name} in a named database."""
@@ -130,6 +164,7 @@ class FirestoreAccountBackend:
         self._profiles = client.collection("accounts")
         self._usage = client.collection("account_usage")
         self._system = client.collection("account_system")
+        self._requests = client.collection("account_requests")
 
     def get_profile(self, account_id: str) -> Optional[Dict[str, Any]]:
         snap = self._profiles.document(account_id).get()
@@ -137,6 +172,15 @@ class FirestoreAccountBackend:
 
     def merge_profile(self, account_id: str, fields: Dict[str, Any]) -> None:
         self._profiles.document(account_id).set(fields, merge=True)
+
+    def replace_profile_field(self, account_id: str, name: str, value: Any) -> None:
+        """Set one field of the profile to exactly ``value``. (A merge would keep
+        keys of an old map that the new one no longer has.)"""
+        ref = self._profiles.document(account_id)
+        try:
+            ref.update({name: value})
+        except Exception:
+            ref.set({name: value}, merge=True)      # no profile document yet
 
     def list_profiles(self) -> List[Dict[str, Any]]:
         return [snap.to_dict() for snap in self._profiles.stream()]
@@ -182,6 +226,26 @@ class FirestoreAccountBackend:
 
     def set_system(self, name: str, data: Dict[str, Any]) -> None:
         self._system.document(name).set(data)
+
+    def add_request(self, record: Dict[str, Any]) -> None:
+        self._requests.document(record["id"]).set(record)
+
+    def get_request(self, request_id: str) -> Optional[Dict[str, Any]]:
+        snap = self._requests.document(request_id).get()
+        return snap.to_dict() if snap.exists else None
+
+    def list_requests(self, account_id: Optional[str] = None) -> List[Dict[str, Any]]:
+        query = self._requests
+        if account_id is not None:
+            query = query.where("account_id", "==", account_id)
+        return [snap.to_dict() for snap in query.stream()]
+
+    def update_request(self, request_id: str, fields: Dict[str, Any]) -> bool:
+        ref = self._requests.document(request_id)
+        if not ref.get().exists:
+            return False
+        ref.update(fields)
+        return True
 
 
 def _clean_counts(raw: Any) -> Dict[str, int]:

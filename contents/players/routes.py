@@ -18,6 +18,7 @@ from types import SimpleNamespace
 
 from flask import jsonify, redirect, render_template, request, session, url_for
 
+from contents.accounts import host_settings
 from contents.players.adapters import adapter_for, game_title, host_endpoint
 from contents.players.seats import clean_name, registry
 
@@ -37,7 +38,7 @@ def register_player_routes(app, game_rooms, game_status_manager, add_game_event,
         add_event=lambda *args, **kwargs: add_game_event(*args, **kwargs),
         question_uploader=question_uploader,
         columns=columns,
-        time_limit=lambda: int(admin_setup.game_settings.get('default_time_limit', 30) or 30),
+        time_limit=lambda room=None: host_settings.for_room('default_time_limit', room),
     )
 
     # -- rooms and sessions ----------------------------------------------------
@@ -90,15 +91,15 @@ def register_player_routes(app, game_rooms, game_status_manager, add_game_event,
         pending = session.get('join_request') or {}
         return pending.get('id') if pending.get('room_id') == room_id else None
 
-    def max_players():
-        return int(admin_setup.game_settings.get('max_players_per_room', 10) or 10)
+    def max_players(room=None):
+        return host_settings.for_room('max_players_per_room', room)
 
     def room_for_new_player(room_id, room, adapter):
         """None when a new player can ask to join, else the reason (English, Arabic)."""
         if not adapter.accepts_new_players(room):
             return ('This game takes no new players.', 'هذه اللعبة لا تقبل لاعبين جدداً.')
-        if len(adapter.members(room)) + len(registry.waiting(room_id)) >= max_players():
-            return (f'This game is full ({max_players()} players).', 'هذه اللعبة ممتلئة.')
+        if len(adapter.members(room)) + len(registry.waiting(room_id)) >= max_players(room):
+            return (f'This game is full ({max_players(room)} players).', 'هذه اللعبة ممتلئة.')
         return None
 
     def join_state(room_id, room, adapter):
@@ -243,7 +244,7 @@ def register_player_routes(app, game_rooms, game_status_manager, add_game_event,
             return jsonify({'success': False, 'message': 'That request is no longer waiting.'}), 404
         message = ''
         if admit:
-            full = len(adapter.members(room)) >= max_players()
+            full = len(adapter.members(room)) >= max_players(room)
             if full or not adapter.accepts_new_players(room) or not adapter.add_player(room, name):
                 admit = False
                 message = f'{name} could not be added: the game is full or the name is taken.'

@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% from "_bi.html" import bi %}
+
+{% block title %}User Requests - Avirta{% endblock %}
+
+{% block content %}
+<div class="back-navigation">
+    <a href="{{ url_for('admin_controls') }}" class="button"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Admin Controls</a>
+</div>
+<h1>{{ bi('User Requests', 'طلبات المستخدمين') }}</h1>
+
+<div class="admin-dashboard">
+    <div class="page-section">
+        <p>What signed-in users asked for on their settings page. They see the status and your answer there.</p>
+        <form class="form-group stack" method="GET" action="{{ url_for('admin_user_requests') }}">
+            <div><label class="fill" for="status">Filter by Status:</label></div>
+            <div class="fill">
+                <select id="status" name="status">
+                    <option value="" {% if not status %}selected{% endif %}>All</option>
+                    {% for key, names in statuses.items() %}
+                    <option value="{{ key }}" {% if status == key %}selected{% endif %}>{{ names[0] }}</option>
+                    {% endfor %}
+                </select>
+                <button type="submit" class="button">Filter</button>
+            </div>
+        </form>
+        <br>
+        {% if rows %}
+        <div class="table-scroll">
+        <table class="data-table account-table">
+            <thead><tr><th scope="col">Request</th><th scope="col">From</th><th scope="col">Date</th><th scope="col">Status</th><th scope="col">Your answer</th></tr></thead>
+            <tbody>
+                {% for r in rows %}
+                <tr>
+                    <td dir="auto">
+                        <strong>{% if r.kind == 'questions' %}More questions: {{ r.category_name }}{% else %}New category: {{ r.subject }}{% endif %}</strong>
+                        {% if r.details %}<br><span class="account-meta">{{ r.details }}</span>{% endif %}
+                    </td>
+                    <td><span dir="auto">{{ r.name }}</span>{% if emails.get(r.account_id) %}<br><span class="account-meta">{{ emails.get(r.account_id) }}</span>{% endif %}</td>
+                    <td>{{ (r.created_at or '')[:10] }}</td>
+                    <td><span class="status-badge status-{{ r.status }}">{{ statuses.get(r.status, (r.status,))[0] }}</span></td>
+                    <td>
+                        {% if r.status == 'withdrawn' %}
+                        <span class="account-meta">The user withdrew this request.</span>
+                        {% else %}
+                        <form action="{{ url_for('admin_user_request_answer', request_id=r.id) }}" method="POST" class="form-group">
+                            <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+                            <input type="hidden" name="back" value="{{ status }}">
+                            <label class="visually-hidden" for="status-{{ r.id }}">Status</label>
+                            <select id="status-{{ r.id }}" name="status">
+                                {% for key in admin_statuses %}
+                                <option value="{{ key }}" {% if r.status == key %}selected{% endif %}>{{ statuses[key][0] }}</option>
+                                {% endfor %}
+                            </select>
+                            <label class="visually-hidden" for="reply-{{ r.id }}">Answer</label>
+                            <textarea id="reply-{{ r.id }}" name="reply" rows="2" maxlength="{{ reply_limit }}" dir="auto" placeholder="Answer shown to the user (optional)">{{ r.reply or '' }}</textarea>
+                            <button type="submit" class="button">Save</button>
+                        </form>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        </div>
+        {% else %}
+        <p class="account-empty">No requests here.</p>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

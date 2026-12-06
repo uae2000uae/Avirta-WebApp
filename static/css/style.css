@@ -671,9 +671,9 @@ input[type="file"] { border-style: dashed; cursor: pointer; }
 }
 .red-badge { color: var(--danger); background: var(--danger-tint); }
 .green-badge { color: var(--success); background: var(--success-tint); }
-.status-badge.status-resolved, .status-badge.status-fixed { color: var(--success); background: var(--success-tint); outline-color: transparent; }
-.status-badge.status-pending, .status-badge.status-open { color: var(--accent-ink); background: var(--tint-2); outline-color: transparent; }
-.status-badge.status-rejected, .status-badge.status-dismissed { color: var(--muted); }
+.status-badge.status-resolved, .status-badge.status-fixed, .status-badge.status-done, .status-badge.status-reviewed { color: var(--success); background: var(--success-tint); outline-color: transparent; }
+.status-badge.status-pending, .status-badge.status-open, .status-badge.status-planned { color: var(--accent-ink); background: var(--tint-2); outline-color: transparent; }
+.status-badge.status-rejected, .status-badge.status-dismissed, .status-badge.status-declined, .status-badge.status-withdrawn { color: var(--muted); }
 .log-cat { font-weight: normal; border-radius: var(--r-1); }
 .log-badge {
     display: inline-block;
@@ -2804,6 +2804,13 @@ a.feature:hover .button { background: var(--veil-2), var(--accent); }
 /* Inline field errors (join form). */
 .join-form { flex-direction: column; flex-wrap: nowrap; }
 .field { display: block; }
+/* The Room ID field with the "Scan QR" button beside it, and the camera pop-up
+   (static/js/scanqr.js; the pop-up itself is the confirm dialog's .modal). */
+.scan-field { display: flex; flex-wrap: wrap; align-items: stretch; gap: var(--s-2); margin-bottom: var(--s-2); }
+.scan-field input { flex: 4 1 200px; min-width: 0; margin-bottom: 0; }      /* on a narrow phone the button goes under the field, full width */
+.scan-button { display: inline-flex; flex: 1 0 auto; align-items: center; justify-content: center; gap: var(--s-1); margin: 0; white-space: nowrap; }
+.scan-button[hidden] { display: none; }
+.scan-video { display: block; width: 100%; aspect-ratio: 1; margin-bottom: var(--s-2); border-radius: var(--r-4); object-fit: cover; background: #000; }
 .field-error { margin: calc(-1 * var(--s-1)) 0 0; color: var(--danger); font-size: var(--fs-2); }
 .field.has-error input { border-color: var(--danger); }
 .form-alert {
@@ -3342,3 +3349,6 @@ html.same-page body.game h1, html.same-page body.game .fastest-head, html.same-p
 .install-bar-text { flex: 1 1 200px; }
 .settings-panel .install-app { display: flex; align-items: center; gap: var(--s-1); width: 100%; margin-bottom: var(--s-2); justify-content: center; }
 .settings-panel .install-app[hidden] { display: none; }
+
+/* The user settings page: a row of the request form that does not fit what is asked for. */
+.user-settings [hidden] { display: none; }

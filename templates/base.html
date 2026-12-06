@@ -59,6 +59,7 @@
                 <a href="{{ url_for('admin_controls') }}" class="button">Admin Controls</a>
             {% endif %}
             {% if account %}
+                <a href="{{ url_for('settings_page') }}" class="icon-btn" title="Settings" aria-label="Settings"><i class="fas fa-gear" aria-hidden="true"></i></a>
                 <a href="{{ url_for('account_page') }}" class="account-chip" title="My account" aria-label="My account: {{ account.name }}">
                     {% if account.picture %}<img src="{{ account.picture }}" alt="" width="28" height="28" referrerpolicy="no-referrer">
                     {% else %}<i class="fas fa-user" aria-hidden="true"></i>{% endif %}

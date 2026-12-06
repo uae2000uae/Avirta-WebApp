@@ -1,0 +1,19 @@
+{# Light mode, dark mode, or follow the device. Shared by Admin Controls and the
+   user settings page; ui.js handles the buttons through data-action. #}
+<p>Avirta has one design with a light mode and a dark mode. Each visitor's device decides by default; anyone can switch with the <i class="fas fa-moon" aria-hidden="true"></i> button in the header, and the choice is remembered on that device. Sound effects can be muted with the <i class="fas fa-volume-high" aria-hidden="true"></i> button next to it.</p>
+<div class="appearance-modes">
+    <button type="button" class="mode-card" data-action="set-theme" data-mode="light">
+        <span class="mode-swatch" aria-hidden="true"><span class="sw-light-bg"></span><span class="sw-light-surface"></span><span class="sw-light-raised"></span><span class="acc sw-light-accent"></span></span>
+        <h3>Light mode</h3>
+        <p>Warm ivory surfaces with brass accents.</p>
+    </button>
+    <button type="button" class="mode-card" data-action="set-theme" data-mode="dark">
+        <span class="mode-swatch" aria-hidden="true"><span class="sw-dark-bg"></span><span class="sw-dark-surface"></span><span class="sw-dark-raised"></span><span class="acc sw-dark-accent"></span></span>
+        <h3>Dark mode</h3>
+        <p>Midnight navy layers with brass accents.</p>
+    </button>
+</div>
+<div class="form-actions">
+    <button type="button" class="button" data-action="follow-device"><i class="fas fa-display" aria-hidden="true"></i> Follow this device's setting</button>
+</div>
+<p class="field-hint">These buttons change the mode on this browser only.{% if for_admin %} There are no site-wide colour themes any more.{% endif %}</p>

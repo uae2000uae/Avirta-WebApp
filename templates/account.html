@@ -3,70 +3,7 @@
 
 {% block title %}My account - Avirta{% endblock %}
 
-{% macro fmt(n) %}{{ '{:,}'.format(n) }}{% endmacro %}
-
-{# One bank (questions or photo cards) compared with what this account has played. #}
-{% macro bank_section(title_en, title_ar, bank, unit) %}
-<h2 class="qb-section-title">{{ bi(title_en, title_ar) }}</h2>
-{% if not bank.available %}
-<p class="account-empty">Nothing is available to play here yet.</p>
-{% else %}
-<div class="qb-kpis">
-    <div class="qb-hero">
-        <span class="qb-kpi-label">Played at least once</span>
-        <span class="qb-hero-value">{{ '%g'|format(bank.coverage) }}%</span>
-        <div class="progress-bar-container" role="img" aria-label="{{ bank.played }} of {{ bank.available }} {{ unit }} played">
-            <div class="progress-bar" style="width: {{ bank.coverage }}%"></div>
-        </div>
-        <span class="qb-kpi-sub">{{ fmt(bank.played) }} of {{ fmt(bank.available) }} {{ unit }}</span>
-    </div>
-    <div class="qb-kpi">
-        <span class="qb-kpi-label">Available</span>
-        <span class="qb-kpi-value">{{ fmt(bank.available) }}</span>
-        <span class="qb-kpi-sub">{{ unit }} in the bank</span>
-    </div>
-    <div class="qb-kpi">
-        <span class="qb-kpi-label">Still fresh</span>
-        <span class="qb-kpi-value">{{ fmt(bank.unplayed) }}</span>
-        <span class="qb-kpi-sub">never played in your games</span>
-    </div>
-    <div class="qb-kpi">
-        <span class="qb-kpi-label">Total plays</span>
-        <span class="qb-kpi-value">{{ fmt(bank.plays) }}</span>
-        <span class="qb-kpi-sub">times your games used one</span>
-    </div>
-</div>
-<div class="table-scroll">
-<table class="data-table account-table">
-    <thead>
-        <tr>
-            <th scope="col">Category</th>
-            <th scope="col" class="num">Available</th>
-            <th scope="col" class="num">Played</th>
-            <th scope="col" class="num">Still fresh</th>
-            <th scope="col" class="num">Plays</th>
-            <th scope="col">Played share</th>
-        </tr>
-    </thead>
-    <tbody>
-        {% for row in bank.categories %}
-        <tr>
-            <th scope="row" dir="auto">{{ row.name }}</th>
-            <td class="num">{{ fmt(row.available) }}</td>
-            <td class="num">{{ fmt(row.played) }}</td>
-            <td class="num">{{ fmt(row.unplayed) }}</td>
-            <td class="num">{{ fmt(row.plays) }}</td>
-            <td class="account-share">
-                <div class="progress-bar-container" aria-hidden="true"><div class="progress-bar" style="width: {{ row.coverage }}%"></div></div>
-                <span>{{ '%g'|format(row.coverage) }}%</span>
-            </td>
-        </tr>
-        {% endfor %}
-    </tbody>
-</table>
-</div>
-{% endif %}
-{% endmacro %}
+{% from "_bank_usage.html" import fmt %}
 
 {% block content %}
 <div class="back-navigation">
@@ -91,6 +28,7 @@
         </span>
     </div>
     <div class="account-actions">
+        <a class="button" href="{{ url_for('settings_page') }}"><i class="fas fa-gear" aria-hidden="true"></i> Settings</a>
         {% if session.get('admin_authenticated') %}<a class="button" href="{{ url_for('admin_controls') }}">Admin Controls</a>{% endif %}
         <form method="POST" action="{{ url_for('signout') }}" class="inline-form">
             <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
@@ -99,10 +37,7 @@
     </div>
 </div>
 
-<p class="account-lead">Your games pick the questions you have played least. A question you have never played counts as zero, so fresh questions always come first.</p>
-
-{{ bank_section('Question bank', 'بنك الأسئلة', questions, 'questions') }}
-{{ bank_section('Photo cards', 'بطاقات الصور', photos, 'photo cards') }}
+<p class="account-lead">Your game settings, how the site looks, your reported questions, your requests and how much of the question bank you have played are all on <a href="{{ url_for('settings_page') }}">your settings page</a>.</p>
 
 {% if profile.games_by_type %}
 <h2 class="qb-section-title">{{ bi('Games hosted', 'الألعاب المستضافة') }}</h2>
@@ -114,28 +49,6 @@
     </div>
     {% endfor %}
 </div>
-{% endif %}
-
-<h2 class="qb-section-title">{{ bi('Reported questions', 'الأسئلة المبلّغ عنها') }}</h2>
-{% if reports %}
-<div class="table-scroll">
-<table class="data-table account-table">
-    <thead><tr><th scope="col">Report</th><th scope="col">Question</th><th scope="col">Reported by</th><th scope="col">Date</th><th scope="col">Status</th></tr></thead>
-    <tbody>
-        {% for report in reports %}
-        <tr>
-            <td>{{ report.report_id }}</td>
-            <td>{{ report.question_id }}</td>
-            <td dir="auto">{{ report.reporter or 'Host' }}</td>
-            <td>{{ report.at[:10] }}</td>
-            <td>{{ report.status|capitalize }}</td>
-        </tr>
-        {% endfor %}
-    </tbody>
-</table>
-</div>
-{% else %}
-<p class="account-empty">No questions have been reported from your games.</p>
 {% endif %}
 
 {% if accounts %}

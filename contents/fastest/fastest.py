@@ -10,6 +10,8 @@ from __future__ import annotations
 from flask import render_template, request, redirect, url_for, session, flash, jsonify
 
 # Import game room class local to the Fastest game
+from contents.accounts import host_settings
+from contents.accounts.session import current_account_id
 from contents.fastest.fastest_game_room import FastestGameRoom
 
 
@@ -44,7 +46,7 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
                 return redirect(url_for('fastest_create_room'))
 
             # Limit to max_categories_per_room (default is 7)
-            max_categories = admin_setup.game_settings.get('max_categories_per_room', 7)
+            max_categories = host_settings.get('max_categories_per_room', current_account_id())
             selected_categories = selected_categories[:max_categories]
 
             # Create a unique room ID
@@ -57,13 +59,13 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
                 room_name,
                 host_name,
                 selected_categories,
-                max_players=admin_setup.game_settings.get('max_players_per_room', 10),
+                max_players=host_settings.get('max_players_per_room', current_account_id()),
                 point_values=point_values,
                 question_types=selected_question_types,
             )
 
             # Get the maximum number of players per room from admin settings
-            max_players = admin_setup.game_settings.get('max_players_per_room', 10)
+            max_players = host_settings.get('max_players_per_room', current_account_id())
 
             # Add additional players to the room, limited by max_players
             player_count = 1  # Start with 1 for the host
@@ -83,7 +85,7 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
             question_uploader.remove_duplicate_questions()
 
             # Create the game board with custom point values and configurable number of questions per category
-            questions_per_category = admin_setup.game_settings.get('questions_per_category', 10)
+            questions_per_category = host_settings.get('questions_per_category', current_account_id())
             success, enough_questions, error_details = game_room.create_board(question_uploader, questions_per_category)
 
             # Check if there were enough questions that matched the criteria
@@ -123,9 +125,9 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
         # GET request
         categories = get_categories_with_questions()
         # Get the maximum number of players per room from admin settings
-        max_players = admin_setup.game_settings.get('max_players_per_room', 10)
+        max_players = host_settings.get('max_players_per_room', current_account_id())
         # Get the maximum number of categories per room from admin settings
-        max_categories = admin_setup.game_settings.get('max_categories_per_room', 7)
+        max_categories = host_settings.get('max_categories_per_room', current_account_id())
         # "Play again" links pre-fill the same players: ?host=Name&players=A,B,C
         prefill_host = (request.args.get('host') or '').strip()
         prefill_players = [p.strip() for p in (request.args.get('players') or '').split(',') if p.strip()]
@@ -194,7 +196,7 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
         current_question = game_room.current_question
         stats = game_room.get_game_stats()
 
-        time_limit = int(admin_setup.game_settings.get('default_time_limit', 30) or 30)
+        time_limit = host_settings.for_room('default_time_limit', game_room)
 
         # Render the play template
         return render_template('Fastest/play.html',
@@ -481,7 +483,7 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
             'current_question_number': stats['current_question_number'],
             'total_questions': stats['total_questions'],
             'current_question': stats['current_question'],
-            'seconds_left': game_room.seconds_left(int(admin_setup.game_settings.get('default_time_limit', 30) or 30)),
+            'seconds_left': game_room.seconds_left(host_settings.for_room('default_time_limit', game_room)),
             'starts_in': game_room.starts_in(),            # the clock starts a second after the question shows
             'buzz_winner': game_room.buzz_winner,          # who pressed first and is answering
             'buzz_locked': list(game_room.buzz_locked),    # who answered this question wrong
@@ -524,7 +526,7 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
             pass
 
         # Determine requirement per category from admin settings
-        required = admin_setup.game_settings.get('questions_per_category', 10)
+        required = host_settings.get('questions_per_category', current_account_id())
 
         # Count matching questions per category
         counts = {}
