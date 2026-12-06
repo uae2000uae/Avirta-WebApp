@@ -145,6 +145,10 @@ def test_get_ready_shows_the_coming_questions_category_and_difficulty(monkeypatc
     play(ladder, correct=True)                     # on the 100 rung: the next must be higher
     ladder.phase = "ready"; ladder.current_question = None
     assert ladder.get_state(True)["upcoming"]["level"] == 2
+    # the difficulty bar gets only the rungs climbed this turn (level -> points)
+    assert ladder.get_state(True)["climbed"] == {1: 100}
+    ladder._reset_turn()
+    assert ladder.get_state(True)["climbed"] == {}
 
 
 def test_ladder_bank_keeps_points_and_a_wrong_answer_loses_the_pot(monkeypatch):

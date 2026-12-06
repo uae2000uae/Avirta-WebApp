@@ -139,11 +139,11 @@
         null, { 'data-level': q.level, role: 'img', 'aria-label': label });
       for (var i = 1; i <= 5; i++) {
         var bar = make('span', 'level-bar' + (i <= q.level ? ' is-lit' : ''));
-        // The Ladder shows every rung's points in its lit bar; other games only the question's.
-        var every = state.game === 'ladder';
-        if (state.scoring && (i === q.level || (every && i < q.level))) {
+        // The Ladder also shows the points of the rungs already climbed this turn.
+        var climbed = i < q.level && state.climbed ? state.climbed[i] : null;
+        if (state.scoring && (i === q.level || climbed != null)) {
           bar.classList.add('level-points');
-          bar.textContent = i === q.level ? q.points : Math.round(q.points * i / q.level);
+          bar.textContent = i === q.level ? q.points : climbed;
         }
         gauge.appendChild(bar);
       }
@@ -157,7 +157,7 @@
 
     /* Photo Wall: the wall of face-down photo tiles, a column per category.
      * It shows while a tile is being picked; a tile is a button for whoever
-     * may pick (the host, or in phones mode the player whose turn it is). */
+     * may pick (the host, or the player whose turn it is). */
     function drawWall() {
       var box = byId('stage-wall');
       if (!box) return;
@@ -248,7 +248,7 @@
       // What a click on an answer does for this viewer. Games without player
       // answers leave it out: there only the host records the answer.
       var answerAction = state.answer_action !== undefined ? state.answer_action : (isHost ? 'choose' : null);
-      if (!changed('question', [state.phase, state.question_seq, q, isHost, answerAction, state.my_answer, state.upcoming])) return;
+      if (!changed('question', [state.phase, state.question_seq, q, isHost, answerAction, state.upcoming, state.climbed])) return;
       var box = byId('stage-question');
       box.replaceChildren();
       shownSeconds = null;
@@ -302,26 +302,11 @@
             if (isAnswer) button.classList.add('correct');
             else if (choice.value === q.chosen) button.classList.add('incorrect');
           }
-          else if (state.my_answer !== undefined && state.my_answer !== null && choice.value === state.my_answer) button.classList.add('is-chosen');
           button.disabled = answered || !answerAction;
           button.addEventListener('click', function () { send(answerAction, choice.value); });
           options.appendChild(button);
         });
         box.appendChild(options);
-      } else if (q.typed) {
-        // A written answer from a player's own device.
-        var typed = make('form', 'typed-answer');
-        var field = make('input', '', null, { type: 'text', name: 'answer', autocomplete: 'off', 'aria-label': 'Your answer', placeholder: 'Your answer | إجابتك', dir: 'auto', maxlength: '120' });
-        typed.appendChild(field);
-        typed.appendChild(makeBi('button', 'button primary', 'Send | إرسال', { type: 'submit' }));
-        typed.addEventListener('submit', function (event) {
-          event.preventDefault();
-          if (field.value.trim()) send('answer', field.value.trim());
-        });
-        box.appendChild(typed);
-      }
-      if (state.phase === 'question' && state.my_answer) {
-        box.appendChild(makeBi('p', 'info-text', 'Answer sent. Waiting for the others | تم إرسال الإجابة'));
       }
 
       if (state.phase === 'question') {
@@ -395,7 +380,6 @@
           if (column.key === 'name') {
             cell.appendChild(document.createTextNode(row.name + ' '));
             if (row.out) cell.appendChild(makeBi('span', 'badge red-badge', 'Out | خرج'));
-            if (row.answered) cell.appendChild(make('i', 'fas fa-check answered-mark', null, { title: 'Answered', 'aria-label': 'Answered' }));
           }
           tr.appendChild(cell);
         });
@@ -653,8 +637,8 @@
     // -- server ---------------------------------------------------------------
     function send(action, value) {
       // The host runs the game. A player may only do what the state offers them:
-      // send their own answer, or pick a tile on their turn (Photo Wall, phones mode).
-      var mine = (action === 'answer' && state.answer_action === 'answer') || (action === 'pick' && state.can_pick);
+      // pick a tile on their turn (Photo Wall).
+      var mine = action === 'pick' && state.can_pick;
       if (busy || !action || (!isHost && !mine)) return;
       busy = true;
       var body = new URLSearchParams({ room_id: roomId, action: action });

@@ -154,7 +154,7 @@
         </fieldset>
 
         <fieldset class="form-step">
-            <legend><span class="step-num">4</span> Bonus question <span class="muted">(100 points, asked after a right answer)</span></legend>
+            <legend><span class="step-num">4</span> Bonus question <span class="muted">(costs 50 points, 150 for the right answer; asked after a right answer)</span></legend>
             <label class="checkbox-row"><input type="checkbox" name="has_bonus" value="1" id="has_bonus" {% if card.bonus %}checked{% endif %}> This card has a bonus question</label>
             <div id="bonus-fields" {% if not card.bonus %}hidden{% endif %}>
                 <div class="form-group-equal-sm">

@@ -1904,11 +1904,8 @@ button.question-button.is-picked.is-picked, button.question-button.is-picked.is-
 .photo-edit-fieldset[hidden] { display: none; }
 @media (max-width: 900px) { .photo-edit-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) { .photo-review-card { grid-template-columns: minmax(0, 1fr); } }
-/* An answer a player types on their own device, and the mark on the option they picked. */
-form.typed-answer { display: flex; justify-content: center; gap: var(--s-2); margin: 0 0 var(--s-2); padding: 0; background: none; outline: none; }
-form.typed-answer input { max-width: 320px; margin: 0; }
+/* The mark on the option a player picked on their own device. */
 .option-button.is-chosen { outline: 2px solid var(--accent-1); }
-.answered-mark { color: var(--success); }
 /* Phone landscape: the photo takes the left of the stage, the question and
    its answers the right, so a photo question still fits one screen. */
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) { display: grid; grid-template-columns: 44% minmax(0, 1fr); column-gap: var(--s-2); align-items: start; }

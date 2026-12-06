@@ -1,4 +1,4 @@
-"""Photo Wall: the photo card store, the game in both answer modes, the photo
+"""Photo Wall: the photo card store, the game, the photo
 sources and the AI photo-card generator (Wikipedia and the AI are mocked)."""
 import pytest
 
@@ -93,14 +93,30 @@ def test_zoom_and_hint_lower_what_the_question_is_worth(store):
     state = room.get_state(True, "Ali")
     assert state["photo"]["scale"] == 3.0 and "credit" not in state["photo"] and state["hint"] is None
     assert [a["id"] for a in state["actions"]] == ["zoom_out", "hint", "reveal_answer"]
-    assert room.perform("zoom_out") and room.current_value() == int(points * 0.75)
-    assert room.perform("zoom_out") and room.get_state(True, "Ali")["photo"]["scale"] == 1.0
+    steps = 1 if points <= 200 else 2                               # 100 and 200 photos open in one zoom-out
+    assert room.perform("zoom_out") and room.current_value() == points - 50
+    if steps == 2:
+        assert room.perform("zoom_out")
+    assert room.get_state(True, "Ali")["photo"]["scale"] == 1.0
     assert not room.perform("zoom_out")                              # already the whole photo
+    assert "zoom_out" not in [a["id"] for a in room.get_state(True, "Ali")["actions"]]
     assert room.perform("hint") and room.get_state(False, "Sara")["hint"] == "A clue."
-    assert room.current_value() == int(points * 0.25)                # never below a quarter
+    worth = points - 50 * (steps + 1)                                # every zoom-out and the hint cost 50
+    assert room.current_value() == worth
     assert room.perform("choose", room.current_question["correct_answer"])
-    assert room.scores["Ali"] == int(points * 0.25)
+    assert room.scores["Ali"] == worth
     assert room.get_state(False, "Sara")["photo"]["credit"]["license"] == "CC BY 4.0"
+
+
+def test_only_photos_above_200_zoom_out_in_two_steps(store):
+    room = new_room(store)
+    room.perform("pick", first_tile(room))
+    for points, scales in ((100, [1.0]), (200, [1.0]), (300, [1.8, 1.0]), (500, [1.8, 1.0])):
+        room.card["points"], room.zoom, room.helps = points, 3, 0
+        seen = []
+        while room.perform("zoom_out"):
+            seen.append(room.get_state(True, "Ali")["photo"]["scale"])
+        assert seen == scales and room.current_value() == points - 50 * len(scales)
 
 
 def test_the_timer_waits_for_the_photo_and_the_gauge_shows_the_current_worth(store):
@@ -115,7 +131,7 @@ def test_the_timer_waits_for_the_photo_and_the_gauge_shows_the_current_worth(sto
     assert state["progress"] is None and all(chip["label"] != "Worth" for chip in state["chips"])
     points = room.card["points"]
     room.perform("zoom_out")
-    assert room.get_state(True, "Ali")["question"]["points"] == int(points * 0.75)
+    assert room.get_state(True, "Ali")["question"]["points"] == points - 50
     assert not room.allows("Sara", "photo_ready")                    # only the host's screen starts the clock
 
 
@@ -130,10 +146,11 @@ def test_bonus_follows_a_correct_answer_only(store):
     worth = room.current_value()
     room.perform("choose", room.current_question["correct_answer"])
     assert [a["id"] for a in room.get_state(True, "Ali")["actions"]] == ["bonus", "next"]
-    assert room.perform("bonus") and room.stage == "bonus" and room.current_value() == 100
+    assert room.perform("bonus") and room.stage == "bonus" and room.current_value() == 150
+    assert room.scores["Sara"] == worth - 50                         # going for the bonus costs 50
     assert [a["id"] for a in room.get_state(True, "Ali")["actions"]] == ["reveal_answer"]   # no zoom or hint
     room.perform("choose", "True")
-    assert room.scores["Sara"] == worth + 100
+    assert room.scores["Sara"] == worth - 50 + 150
     assert [a["id"] for a in room.get_state(True, "Ali")["actions"]] == ["next"]
 
 
@@ -147,54 +164,28 @@ def test_bonus_can_be_switched_off_and_the_game_ends_with_a_winner(store):
     assert room.phase == "over" and room.winners() == ["Ali"]
 
 
-def test_same_cards_can_be_reused_and_random_ignores_play_counts(store):
-    first = new_room(store)
-    again = PhotoWallRoom("photowall_t2", "Test", "Ali", ["ignored"], tiles=3, cards="same",
-                          reuse_cards=first.play_again_args()["reuse_cards"])
-    assert again.create_board(store)[1] and set(again.tile_numbers) == set(first.tile_numbers)
-    for card_id in list(store.questions)[:3]:
-        usage.record_use(None, card_id, 50)
-    picked = set()
+def test_the_wall_always_takes_the_least_played_cards(store):
+    usage.record_use(None, "P0000001", 50)                           # one of the two 100-point cards was played a lot
     for _ in range(12):
-        picked |= set(new_room(store, cards="random").tile_numbers)
-    assert picked & set(list(store.questions)[:3])                   # played cards still come up
+        assert "P0000001" not in new_room(store).tile_numbers
+    for gone in ("cards", "reuse_cards", "answering"):               # the old settings are no longer taken
+        with pytest.raises(TypeError):
+            PhotoWallRoom("photowall_t2", "Test", "Ali", ["test_sights"], **{gone: "x"})
+    assert new_room(store).play_again_args() == {}
 
 
-# ---------------------------------------------------------------- phones mode
-def test_phones_mode_everyone_answers_and_everyone_right_scores(store):
-    room = new_room(store, answering="phones")
-    assert room.allows("Ali", "pick") and not room.allows("Sara", "pick")      # Ali's turn to pick
-    assert room.perform("pick", first_tile(room), actor="Ali")
-    assert room.get_state(False, "Sara")["answer_action"] == "answer"
-    assert not room.perform("choose", "B") and not room.perform("correct")     # the host does not judge
-    worth = room.current_value()
-    answer = room.current_question["correct_answer"]
-    assert room.perform("answer", answer, actor="Sara")
-    sara = room.get_state(False, "Sara")
-    assert sara["my_answer"] == answer and sara["answer_action"] is None and "answer" not in sara["question"]
-    assert not room.perform("answer", "B", actor="Sara")                       # one answer each
-    assert room.phase == "question"
-    assert room.perform("answer", "B", actor="Ali")                            # the last answer closes it
-    assert room.phase == "answer" and room.scores == {"Ali": 0, "Sara": worth}
-    assert room.get_state(False, "Sara")["result"] is True and room.get_state(True, "Ali")["result"] is False
-    assert [a["id"] for a in room.get_state(True, "Ali")["actions"]] == ["bonus", "next"]
-
-
-def test_phones_mode_reveal_counts_missing_answers_as_wrong_and_checks_typed_answers(store):
-    assert store.add_card("Test Sights", card("Burj Khalifa", 100, bonus=False, qtype="text"), JPEG, ".jpg")
-    room = PhotoWallRoom("photowall_t3", "Test", "Ali", ["test_sights"], question_types=["text"],
-                         tiles=1, answering="phones")
-    room.add_player("Sara")
-    room.create_board(store)
-    room.perform("pick", first_tile(room), actor="Ali")
-    assert room.get_state(False, "Sara")["question"]["typed"] is True
-    assert room.perform("answer", "  burj khalifa ", actor="Sara")
-    assert room.perform("reveal_answer")                                       # Ali never answered
-    assert room.scores == {"Ali": 0, "Sara": 100}
+def test_only_the_host_records_answers(store):
+    room = new_room(store)
+    room.perform("pick", first_tile(room))
+    assert not room.perform("answer", room.current_question["correct_answer"], actor="Sara")
+    assert room.get_state(False, "Sara")["answer_action"] is None
+    assert room.get_state(True, "Ali")["answer_action"] == "choose"
+    assert room.perform("choose", room.current_question["correct_answer"])
+    assert room.scores["Sara"] == 0 and room.scores["Ali"] > 0       # only the player whose turn it is scores
 
 
 def test_room_survives_the_room_store_round_trip(store):
-    room = new_room(store, answering="phones")
+    room = new_room(store)
     room.perform("pick", first_tile(room), actor="Ali")
     restored = room_store.loads(room_store.dumps(room))
     assert type(restored) is PhotoWallRoom and restored.get_state(True, "Ali")["photo"]["card"] == room.card["id"]
@@ -336,7 +327,7 @@ def test_pages_photo_route_and_admin_gate(client, store, monkeypatch):
     assert client.get("/photo_cards").status_code == 302                          # admin only
     assert client.get("/api/photo_cards/jobs/none").status_code == 401
 
-    room = new_room(store, answering="phones")
+    room = new_room(store)
     app_module.game_rooms["photowall_t1"] = room
     try:
         with client.session_transaction() as sess:
@@ -351,11 +342,9 @@ def test_pages_photo_route_and_admin_gate(client, store, monkeypatch):
         assert send("pick", first_tile(room)).status_code == 403                  # not Sara's turn to pick
         room.perform("pick", first_tile(room), actor="Ali")
         assert send("reveal_answer").status_code == 403                           # only the host reveals
-        answered = send("answer", "B").get_json()
-        assert answered["success"] and answered["game_state"]["my_answer"] == "B"
-        assert "answer" not in answered["game_state"]["question"]                 # no key before the reveal
+        assert send("answer", "B").status_code == 403                             # players do not send answers
         updates = client.get("/api/game_updates/photowall_t1").get_json()
-        assert updates["game_state"]["my_answer"] == "B"
+        assert "answer" not in updates["game_state"]["question"]                  # no key before the reveal
     finally:
         app_module.game_rooms.pop("photowall_t1", None)
         app_module.game_status_manager.cleanup_room_data("photowall_t1")
@@ -380,7 +369,7 @@ def test_a_typed_player_is_taken_over_from_a_phone_but_never_the_host(client, st
     """Joining lists the players nobody controls; taking one over is immediate.
     The host's own seat is never offered (see tests/test_player_phones.py)."""
     import app as app_module
-    room = new_room(store, answering="phones")
+    room = new_room(store)
     app_module.game_rooms["photowall_t1"] = room
     try:
         client.get("/join_room")

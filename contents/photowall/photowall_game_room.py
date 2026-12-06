@@ -7,32 +7,30 @@ it. Zooming out or taking the text hint makes the photo easier but lowers
 what the question is worth. A card can carry a bonus question, asked after the
 main one. When every tile is turned, the most points wins.
 
-Two ways to answer, chosen when the room is created:
-    host    the host runs the stage and records the current player's answer
-            (as in Survival and The Ladder); only that player scores.
-    phones  every player answers on their own device; everyone who is right
-            scores. The turn only decides who picks the next tile.
+The host runs the stage and records the current player's answer (as in
+Survival and The Ladder); only that player scores.
 
 The photos and their questions are photo cards (questionmanagement/photo_cards);
-the board itself comes from the central board creator (PRJ-012).
+the board itself comes from the central board creator (PRJ-012), which always
+takes the host's least-played cards first.
 """
 
 import os
 import random
 import time
 
-from contents.game_board_creator import organize_board
 from contents.game_room.timing import clock_start
 from contents.quiz_stage.quiz_room import (
     QuizStageRoom, PHASE_ANSWER, PHASE_OVER, PHASE_QUESTION, PHASE_READY, action, display_category, bi_value
 )
-from questionmanagement.ai_engine.textnorm import answers_match
 from questionmanagement.photo_cards import card_texts, has_language, language_code, record_use
 
 ZOOM_START = 3                    # zoom steps: 3 = closest, 1 = the whole photo
 ZOOM_SCALE = {3: 3.0, 2: 1.8, 1: 1.0}
-HELP_COST = 0.25                  # each zoom-out or hint takes this share of the points
-LOWEST_SHARE = 0.25               # a question is never worth less than this share
+HELP_COST = 50                    # points each zoom-out or hint takes off the question
+ONE_ZOOM_UP_TO = 200              # photos worth this or less open fully in a single zoom-out
+BONUS_COST = 50                   # points paid to go for the bonus question
+BONUS_POINTS = 150                # points for answering the bonus question right
 
 
 class _CardsFor:
@@ -53,18 +51,13 @@ class PhotoWallRoom(QuizStageRoom):
 
     Attributes (in addition to QuizStageRoom):
         tiles (int): Photo tiles per category
-        answering (str): 'host' or 'phones' (see the module text)
         bonus (str): 'on' to ask bonus questions, 'off' to skip them
-        cards (str): 'fresh' least-played cards first, 'random' any cards,
-            'same' the cards listed in reuse_cards
         stage (str): 'main' or 'bonus': which question of the card is on stage
         photo_pending (bool): True from the pick until the host's screen has loaded the
             photo; the question timer only starts then
         zoom (int): Current zoom step of the photo (3 closest .. 1 whole photo)
         helps (int): Zoom-outs and hints taken on the open question; each lowers its worth
         hint_shown (bool): Whether the text hint is showing
-        answers (dict): phones mode: player -> {"value", "correct"} for the open question
-        last_results (dict): phones mode: player -> bool for the question just closed
         tile_numbers (dict): card id -> the number on its tile
         picked_by (dict): card id -> the player who turned that tile
         language (str): 'en' or 'ar': the language of every question in the game
@@ -83,21 +76,15 @@ class PhotoWallRoom(QuizStageRoom):
     category_names = {}
 
     def __init__(self, room_id, name, host, categories=None, max_players=10, question_types=None,
-                 time_limit=30, tiles=5, answering='host', bonus='on', cards='fresh', reuse_cards='',
-                 language='en'):
+                 time_limit=30, tiles=5, bonus='on', language='en'):
         self.language = language_code(language)
         self.category_names = {}
         self.tiles = max(1, int(tiles or 5))
-        self.answering = 'phones' if answering == 'phones' else 'host'
         self.bonus = 'off' if bonus == 'off' else 'on'
-        self.cards = cards if cards in ('fresh', 'random', 'same') else 'fresh'
-        self.reuse_cards = [c for c in str(reuse_cards or '').split(',') if c]
         self.stage = 'main'
         self.zoom = 1
         self.hint_shown = False
         self.helps = 0                # zoom-outs and hints taken on the open question
-        self.answers = {}
-        self.last_results = {}
         self.tile_numbers = {}
         self.picked_by = {}
         self.card = None              # the whole card on stage (main question, bonus, photo)
@@ -108,28 +95,9 @@ class PhotoWallRoom(QuizStageRoom):
     def board_size(self, settings):
         return self.tiles
 
-    def play_again_args(self):
-        return {'reuse_cards': ','.join(self.tile_numbers)}
-
     def create_board(self, store, questions_per_category=None):
-        """Build the wall: the same cards again, random cards, or the least-played ones."""
-        reused = [store.get_card(card_id) for card_id in self.reuse_cards] if self.cards == 'same' else []
-        reused = [card for card in reused
-                  if card and store.image_path(card['id']) and has_language(card, self.language)]
-        if reused:
-            by_category = {}
-            for card in reused:
-                by_category.setdefault(card['category_id'], []).append((int(card.get('points', 300)), dict(card)))
-            self.board = {category: organize_board(cards) for category, cards in by_category.items()}
-            self.categories = list(self.board)
-            self.answered_questions = set()
-            self.total_questions = len(reused)
-            result = (True, True, {})
-        else:
-            # 'random' ignores play counts, so the board creator picks at random
-            # instead of the host's least-played cards first.
-            self.ignore_usage = self.cards == 'random'
-            result = super().create_board(_CardsFor(store, self.language), self.tiles)
+        """Build the wall from the host's least-played cards."""
+        result = super().create_board(_CardsFor(store, self.language), self.tiles)
         if hasattr(store, 'category_name'):
             self.category_names = {category: store.category_name(category, self.language) for category in self.board}
         # Number the tiles: category by category, hardest first (PRJ-005).
@@ -159,8 +127,8 @@ class PhotoWallRoom(QuizStageRoom):
         if not self.card:
             return 0
         if self.stage == 'bonus':
-            return int((self.card.get('bonus') or {}).get('points', 100))
-        return int(int(self.card.get('points', 0)) * max(LOWEST_SHARE, 1 - HELP_COST * self.helps))
+            return BONUS_POINTS
+        return max(0, int(self.card.get('points', 0)) - HELP_COST * self.helps)
 
     def _bonus_ready(self):
         """True when the card on stage has a bonus question that can be asked now."""
@@ -168,7 +136,7 @@ class PhotoWallRoom(QuizStageRoom):
             return False
         if self.phase != PHASE_ANSWER or self.result is None:
             return False
-        return self.answering == 'phones' or self.result is True
+        return self.result is True
 
     # -- turn flow -------------------------------------------------------------
     def _put_on_stage(self, question, stage):
@@ -182,8 +150,6 @@ class PhotoWallRoom(QuizStageRoom):
         self.stage = stage
         self.result = None
         self.chosen_option = None
-        self.answers = {}
-        self.last_results = {}
         self.question_seq += 1
         self.question_started_at = clock_start()
         self.question_active = True
@@ -227,51 +193,28 @@ class PhotoWallRoom(QuizStageRoom):
         if not self._bonus_ready():
             return False
         bonus = dict(self._texts(self.card)['bonus'] or self.card['bonus'])
+        # Going for the bonus costs points.
+        player = self.current_player
+        self.scores[player] = self.scores.get(player, 0) - BONUS_COST
         self.zoom = 1                 # the whole photo is known by now
         self.hint_shown = False
         self._put_on_stage(bonus, 'bonus')
         return True
 
     def reveal_answer(self):
-        """Show the answer. In phones mode this also scores everybody's answer."""
+        """Show the answer and the whole photo."""
         if self.phase != PHASE_QUESTION:
             return False
-        value = self.current_value()
         self.photo_pending = False
         self.phase = PHASE_ANSWER
         self.question_active = False
         self.zoom = 1
         if self.stage == 'main':
             record_use(self.card['id'], self.owner_account_id)
-        if self.answering == 'phones':
-            self.last_results = {p: bool(self.answers.get(p, {}).get('correct')) for p in self.players}
-            right = [p for p, ok in self.last_results.items() if ok]
-            for player in right:
-                self.scores[player] = self.scores.get(player, 0) + value
-            self.result = bool(right)
-            self.notice = (f'{len(right)} of {len(self.players)} players answered correctly'
-                           + (f' and earned {value} points' if right else ''))
-        return True
-
-    def _is_correct(self, value):
-        question = self.current_question or {}
-        if question.get('type') == 'text':
-            return answers_match(str(value), str(question.get('correct_answer', '')),
-                                 question.get('acceptable_answers') or [])
-        return str(value).strip().lower() == str(question.get('correct_answer', '')).strip().lower()
-
-    def player_answer(self, player, value):
-        """Phones mode: record one player's answer; the question closes when everyone has answered."""
-        if (self.answering != 'phones' or self.phase != PHASE_QUESTION or player not in self.players
-                or player in self.answers or value in (None, '')):
-            return False
-        self.answers[player] = {'value': str(value)[:200], 'correct': self._is_correct(value)}
-        if all(p in self.answers for p in self.players):
-            self.reveal_answer()
         return True
 
     def _apply_result(self, is_correct):
-        """Host mode: score the current player's answer."""
+        """Score the current player's answer."""
         player = self.current_player
         value = self.current_value()
         if is_correct:
@@ -279,16 +222,6 @@ class PhotoWallRoom(QuizStageRoom):
             self.notice = f'{player} answered correctly and earned {value} points'
         else:
             self.notice = f'{player} answered incorrectly'
-
-    def choose_option(self, value):
-        if self.answering != 'host':
-            return False
-        return super().choose_option(value)
-
-    def judge(self, is_correct):
-        if self.answering != 'host':
-            return False
-        return super().judge(is_correct)
 
     def next_turn(self):
         if self._game_ending():
@@ -304,43 +237,32 @@ class PhotoWallRoom(QuizStageRoom):
         self.zoom = 1
         self.hint_shown = False
         self.helps = 0
-        self.answers = {}
-        self.last_results = {}
 
     def finish(self):
         super().finish()
         self.card = None
 
-    def seat_can_be_claimed(self, player_name):
-        """Phones mode: a player the host typed in when creating the room joins from
-        their own device under that name. The host's own seat is never handed out."""
-        return self.answering == 'phones' and player_name in self.players and player_name != self.host
-
     # -- actions -----------------------------------------------------------------
     def allows(self, player_name, action_id):
-        """The player whose turn it is picks the tile and takes the helps. In phones
-        mode every player also answers for themselves."""
-        if action_id == 'answer':
-            return (self.answering == 'phones' and self.phase == PHASE_QUESTION
-                    and player_name not in self.answers)
+        """The player whose turn it is picks the tile and takes the helps."""
         if action_id == 'pick':
             return self.phase == PHASE_READY and player_name == self.current_player
-        if action_id == 'choose' and self.answering != 'host':
-            return False
         return super().allows(player_name, action_id)
 
     def perform(self, action_id, value=None, actor=None):
         if action_id == 'pick':
             return self.pick_tile(value, actor)
-        if action_id == 'answer':
-            return self.player_answer(actor or self.host, value)
         if action_id == 'photo_ready':
             return self.photo_ready()
         return super().perform(action_id, value, actor)
 
     def _run_action(self, action_id, value):
         if action_id == 'zoom_out':
-            self.zoom -= 1
+            if self.zoom <= 1:
+                return False
+            # The easy photos go from the closest crop straight to the whole photo.
+            easy = int((self.card or {}).get('points', 0)) <= ONE_ZOOM_UP_TO
+            self.zoom = 1 if easy else self.zoom - 1
             self.helps += 1
             return True
         if action_id == 'hint':
@@ -362,27 +284,22 @@ class PhotoWallRoom(QuizStageRoom):
                 buttons.append(action('hint', 'Hint | تلميح', 'secondary'))
             return buttons + [action('reveal_answer', 'Reveal Answer | أظهر الجواب')]
         if self.phase == PHASE_ANSWER and self.result is None:
-            return super()._actions()                     # host mode: Correct / Wrong
+            return super()._actions()                     # Correct / Wrong
         if self.phase == PHASE_ANSWER:
             closing = [self.next_action()]
             if self._bonus_ready():
-                points = int(self.card['bonus'].get('points', 100))
-                return [action('bonus', bi_value('Bonus Question', f'+{points}', 'سؤال إضافي', ar_first=False), 'success')] + closing
+                price = f'-{BONUS_COST} / +{BONUS_POINTS}'
+                return [action('bonus', bi_value('Bonus Question', price, 'سؤال إضافي', ar_first=False), 'success')] + closing
             return closing
         return []
 
     # -- state for the page ----------------------------------------------------
     def _player_rows(self):
         ranked = sorted(self.players, key=lambda p: -self.scores.get(p, 0))
-        waiting = self.answering == 'phones' and self.phase == PHASE_QUESTION
-        return [{'name': p, 'score': self.scores.get(p, 0),
-                 'answered': waiting and p in self.answers} for p in ranked]
+        return [{'name': p, 'score': self.scores.get(p, 0)} for p in ranked]
 
     def _chips(self):
-        chips = []
-        if self.answering == 'phones' and self.phase == PHASE_QUESTION:
-            chips.append({'label': 'Answered', 'ar': 'أجابوا', 'value': f'{len(self.answers)} / {len(self.players)}'})
-        return chips
+        return []
 
     def _wall(self):
         """The tiles by category, hardest first, for the page to draw."""
@@ -408,19 +325,16 @@ class PhotoWallRoom(QuizStageRoom):
 
     def get_state(self, is_host=False, viewer=None):
         state = super().get_state(is_host, viewer)
-        phones = self.answering == 'phones'
         open_question = self.phase == PHASE_QUESTION
         state.update({
-            'answering': self.answering,
             'stage': self.stage,
             'wall': self._wall(),
             'photo': None,
             'hint': self._texts(self.card)['hint'] if self.card and self.hint_shown and open_question else None,
             'language': self.language,
             # What a click on an answer does for this viewer: the host records the
-            # current player's answer, or (phones mode) each player sends their own.
-            'answer_action': None,
-            'my_answer': None,
+            # current player's answer.
+            'answer_action': 'choose' if open_question and is_host else None,
             'can_pick': self.phase == PHASE_READY and (is_host or viewer == self.current_player),
             'timer_waiting': self.photo_pending and open_question,
             'stage': self.stage,                 # 'bonus' while the bonus question is on (its own sound)
@@ -440,19 +354,4 @@ class PhotoWallRoom(QuizStageRoom):
             if self.phase == PHASE_ANSWER:      # the credit names the file, so it waits for the answer
                 state['photo']['credit'] = {key: photo.get(key, '') for key in
                                             ('author', 'license', 'license_url', 'source_url')}
-        if phones:
-            mine = self.answers.get(viewer) if viewer else None
-            state['my_answer'] = mine['value'] if mine else None
-            if open_question and viewer in self.players and not mine:
-                state['answer_action'] = 'answer'
-            if self.phase == PHASE_ANSWER:
-                # Each player sees their own result; the answer they gave is marked.
-                state['result'] = self.last_results.get(viewer) if viewer else None
-                if state['question'] is not None:
-                    state['question']['chosen'] = (self.answers.get(viewer) or {}).get('value')
-        elif open_question and is_host:
-            state['answer_action'] = 'choose'
-        if phones and open_question and state['question'] and state['question'].get('choices') == [] \
-                and state['answer_action'] == 'answer':
-            state['question']['typed'] = True       # a written answer: the page shows a text box
         return state

@@ -21,6 +21,7 @@ class LadderGameRoom(QuizStageRoom):
         turns_taken (dict): player -> turns finished
         pot (int): Points at risk in the current turn
         last_points (int): Points of the last rung climbed this turn (0 at the bottom)
+        climbed (list): Points of every question answered correctly this turn, in order
         turn_over (bool): True once the current turn is settled (banked or lost)
     """
 
@@ -36,6 +37,7 @@ class LadderGameRoom(QuizStageRoom):
         self.turns_taken = {}
         self.pot = 0
         self.last_points = 0
+        self.climbed = []
         self.turn_over = False
         super().__init__(room_id, name, host, categories, max_players, question_types, time_limit)
 
@@ -69,6 +71,7 @@ class LadderGameRoom(QuizStageRoom):
             return
         self.pot += points
         self.last_points = points
+        self.climbed = list(getattr(self, 'climbed', [])) + [points]   # rooms saved before `climbed` lack it
         if self.higher_questions():
             self.notice = f'{player} answered correctly: {self.pot} points at risk'
         else:
@@ -112,7 +115,14 @@ class LadderGameRoom(QuizStageRoom):
         super()._reset_turn()
         self.pot = 0
         self.last_points = 0
+        self.climbed = []
         self.turn_over = False
+
+    def get_state(self, is_host=False, viewer=None):
+        state = super().get_state(is_host, viewer)
+        # The difficulty bar shows the points of the rungs climbed this turn only.
+        state['climbed'] = {self.difficulty_level(p): p for p in getattr(self, 'climbed', [])}
+        return state
 
     def current_round(self):
         return min(self.rounds, min((self.turns_taken.get(p, 0) for p in self.players), default=0) + 1)

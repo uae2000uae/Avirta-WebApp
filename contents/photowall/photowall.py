@@ -25,16 +25,8 @@ OPTIONS = [
     {'name': 'language', 'type': 'choice', 'label': 'Language of the questions', 'default': 'en', 'choices': [
         ('en', 'English', None),
         ('ar', 'العربية', None)]},
-    {'name': 'answering', 'type': 'choice', 'label': 'Who answers', 'default': 'host', 'choices': [
-        ('host', 'The host records the answers', None),
-        ('phones', 'Players answer on their phones', None)]},
     {'name': 'bonus', 'type': 'choice', 'label': 'Bonus questions', 'default': 'on', 'choices': [
         ('on', 'On', None), ('off', 'Off', None)]},
-    {'name': 'cards', 'type': 'choice', 'label': 'Photo cards', 'default': 'fresh', 'choices': [
-        ('fresh', 'Least played first', None),
-        ('random', 'Shuffle all', None),
-        ('same', 'Same photos as the last game', 'reuse_cards')]},
-    {'name': 'reuse_cards', 'type': 'hidden', 'default': ''},
 ]
 
 

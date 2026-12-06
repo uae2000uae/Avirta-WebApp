@@ -181,9 +181,10 @@
     });
     for (var i = 1; i <= 5; i++) {
       var bar = make('span', 'level-bar' + (i <= item.level ? ' is-lit' : ''));
-      if (item.points && (i === item.level || (item.every && i < item.level))) {
-        bar.classList.add('level-points');   // The Ladder: every lit rung shows its points
-        bar.textContent = i === item.level ? item.points : Math.round(item.points * i / item.level);
+      var climbed = i < item.level && item.climbed ? item.climbed[i] : null;
+      if (item.points && (i === item.level || climbed != null)) {
+        bar.classList.add('level-points');   // The Ladder: the rungs climbed this turn show their points too
+        bar.textContent = i === item.level ? item.points : climbed;
       }
       gauge.appendChild(bar);
     }

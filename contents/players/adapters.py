@@ -165,21 +165,19 @@ class QuizStageAdapter(Adapter):
                 {'label': 'Category | الفئة', 'value': shown['category']},
                 {'label': 'Difficulty | الصعوبة', 'value': None, 'level': shown['level'],
                  'points': shown['points'] if state['scoring'] else None,
-                 'every': state['game'] == 'ladder'},           # every lit rung shows its points
+                 'climbed': state.get('climbed') or {}},        # The Ladder: points of the rungs climbed this turn
             ]
         if question:
-            answer_action = state.get('answer_action')          # Photo Wall, phones mode: 'answer'
-            if answer_action != 'answer':
-                answer_action = 'choose' if (phase == 'question' and question['choices']
-                                             and room.allows(seat, 'choose')) else None
+            answer_action = 'choose' if (phase == 'question' and question['choices']
+                                         and room.allows(seat, 'choose')) else None
             view['question'] = {
                 'text': question['text'],
                 'choices': question['choices'],
                 'answer_action': answer_action,
-                'typed': bool(question.get('typed')),
+                'typed': False,
                 'answer': question.get('answer'),
                 'explanation': question.get('explanation'),
-                'chosen': question.get('chosen') or state.get('my_answer'),
+                'chosen': question.get('chosen'),
                 'result': state['result'] if phase == 'answer' else None,
                 'hint': state.get('hint'),
                 'note': SAY_IT if (view['my_turn'] and phase == 'question' and not question['choices']
