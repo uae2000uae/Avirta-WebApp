@@ -17,7 +17,7 @@
     <title>{% block title %}Avirta{% endblock %}</title>
     <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/favicon.ico') }}">
     <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/favicon.png') }}">
-    <link rel="apple-touch-icon" href="{{ url_for('static', filename='images/favicon.png') }}">
+    {% include "_app_meta.html" %}
 <meta name="csrf-token" content="{{ csrf_token }}">
     <script src="{{ url_for('static', filename='js/csrf.js') }}"></script>
     <script src="{{ url_for('static', filename='js/bitext.js') }}"></script>
@@ -44,6 +44,7 @@
             <details class="settings-menu">
                 <summary class="icon-btn" title="Display settings" aria-label="Display settings"><i class="fas fa-sliders" aria-hidden="true"></i></summary>
                 <div class="settings-panel">
+                    <button type="button" class="button install-app" data-action="install-app" hidden><i class="fas fa-mobile-screen-button" aria-hidden="true"></i> Install app</button>
                     <div class="zoom-controls" role="group" aria-label="Text size">
                         <span class="zoom-label">Text size</span>
                         <button id="zoomOutControl" type="button" class="icon-btn" title="Smaller (10%)" aria-label="Make everything smaller">&minus;</button>
@@ -52,22 +53,19 @@
                     </div>
                 </div>
             </details>
-            <div class="admin-login-container">
+            {# Account: hosts sign in with Google; the admin account also gets Admin Controls. #}
+            <div class="account-nav">
             {% if session.get('admin_authenticated') %}
                 <a href="{{ url_for('admin_controls') }}" class="button">Admin Controls</a>
-            {% else %}
-                <button id="adminLoginBtn" type="button" class="admin-login-btn" aria-expanded="false" aria-controls="adminLoginForm">Admin Login</button>
-                <div id="adminLoginForm" class="admin-login-dropdown">
-                    <form method="POST" action="{{ url_for('admin_controls') }}">
-                        <div class="form-group">
-                            <label for="password">Password</label>
-                            <input type="password" id="password" name="password" required autocomplete="current-password">
-                        </div>
-                        <div class="form-group">
-                            <button type="submit" class="button primary">Login</button>
-                        </div>
-                    </form>
-                </div>
+            {% endif %}
+            {% if account %}
+                <a href="{{ url_for('account_page') }}" class="account-chip" title="My account" aria-label="My account: {{ account.name }}">
+                    {% if account.picture %}<img src="{{ account.picture }}" alt="" width="28" height="28" referrerpolicy="no-referrer">
+                    {% else %}<i class="fas fa-user" aria-hidden="true"></i>{% endif %}
+                    <span class="account-chip-name" dir="auto">{{ account.name.split(' ')[0] }}</span>
+                </a>
+            {% elif signin_available %}
+                <a href="{{ url_for('signin') }}" class="button">Sign in</a>
             {% endif %}
             </div>
         </div>
@@ -99,26 +97,6 @@
 
 <script>
     document.addEventListener('DOMContentLoaded', function() {
-        // Get the admin login button and dropdown form
-        const adminLoginBtn = document.getElementById('adminLoginBtn');
-        const adminLoginForm = document.getElementById('adminLoginForm');
-
-        // Add click event listener to the login button
-        if (adminLoginBtn) {
-            adminLoginBtn.addEventListener('click', function() {
-                // Toggle the 'show' class on the login form
-                adminLoginForm.classList.toggle('show');
-                adminLoginBtn.setAttribute('aria-expanded', adminLoginForm.classList.contains('show'));
-            });
-
-            // Close the dropdown when clicking outside of it
-            document.addEventListener('click', function(event) {
-                if (!adminLoginBtn.contains(event.target) && !adminLoginForm.contains(event.target)) {
-                    adminLoginForm.classList.remove('show');
-                }
-            });
-        }
-
         // --- Persistent View Zoom Controls (10% steps) ---
         const ZK = 'avirta_view_zoom';
         const clamp = (v, min, max) => Math.max(min, Math.min(max, v));

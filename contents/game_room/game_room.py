@@ -38,12 +38,18 @@ class GameRoom:
     open_extra = 0             # seconds added by Extend Time
     open_revealed_left = None  # seconds that were left when the host showed the answer (None = not shown)
     last_answer = None         # {"seq", "is_correct", "player"} of the last answer
+    # The account that hosts this game (contents/accounts). Question plays are
+    # counted against it, and its counts decide which questions are least used.
+    # None for a room with no signed-in host: those share the guest counter.
+    owner_account_id = None
 
     def __init__(self, room_id, name, host, categories=None, max_players=10, question_types=None):
         """ Initialize a new game room. """
         self.room_id = room_id
         self.name = name
         self.host = host
+        from contents.accounts.session import current_account_id
+        self.owner_account_id = current_account_id()
         self.players = [host]  # Host is automatically a player
         self.max_players = max_players
         self.current_game = None
@@ -132,7 +138,9 @@ class GameRoom:
             self.categories, 
             question_uploader, 
             questions_per_category,
-            question_types=self.question_types
+            question_types=self.question_types,
+            account_id=self.owner_account_id,
+            use_counts={} if getattr(self, 'ignore_usage', False) else None
         )
 
         return bool(self.board), enough_questions, error_details
@@ -285,7 +293,8 @@ class GameRoom:
             self.answered_questions, 
             category_id, 
             current_points, 
-            question_uploader
+            question_uploader,
+            account_id=self.owner_account_id
         )
 
     def use_extend_time(self, player_name, acting_player=None):

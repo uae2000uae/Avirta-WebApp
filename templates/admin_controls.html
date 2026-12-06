@@ -10,20 +10,11 @@
 
 {% if not is_authenticated %}
 <div class="login-form">
-    <h2>Admin Login</h2>
-    {% if login_error %}
-    <div class="error-message">{{ login_error }}</div>
-    {% endif %}
-    <form method="POST" action="{{ url_for('admin_controls') }}">
-        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
-        <div class="form-group">
-            <label for="password">Password:</label>
-            <input type="password" id="password" name="password" required>
-        </div>
-        <div class="form-actions">
-            <button type="submit" class="button">Login</button>
-        </div>
-    </form>
+    <h2>Admin sign-in</h2>
+    <p>Admin pages open when you sign in with the admin Google account.</p>
+    <div class="form-actions">
+        <a class="button primary" href="{{ url_for('signin', next=request.path) }}">Sign in</a>
+    </div>
 </div>
 {% else %}
 <div class="admin-dashboard">

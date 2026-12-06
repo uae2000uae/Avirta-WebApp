@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% from "_bi.html" import bi %}
+
+{% block title %}Sign in - Avirta{% endblock %}
+
+{% block content %}
+<div class="back-navigation">
+    <a href="{{ url_for('index') }}" class="button"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Homepage</a>
+</div>
+<div class="login-form signin-card">
+    <h1>{{ bi('Sign in', 'تسجيل الدخول') }}</h1>
+    <p class="signin-note">Hosts sign in to start a game. Your account remembers which questions you have already played, so your games keep bringing fresh ones.</p>
+    <p class="signin-note" lang="ar" dir="rtl">يسجّل المستضيف الدخول لبدء لعبة. يحفظ حسابك الأسئلة التي لعبتها، فتأتي ألعابك دائماً بأسئلة جديدة.</p>
+
+    {% if google_ready %}
+    <a class="button primary signin-google" href="{{ url_for('auth_google') }}">
+        <i class="fab fa-google" aria-hidden="true"></i> Sign in with Google
+    </a>
+    {% elif local_ready %}
+    <form method="POST" action="{{ url_for('auth_local') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <div class="form-group">
+            <label for="local-name">Name</label>
+            <input type="text" id="local-name" name="name" value="Local tester" maxlength="40" required>
+        </div>
+        <div class="form-actions">
+            <button type="submit" class="button primary">Local test sign-in</button>
+        </div>
+    </form>
+    <p class="signin-hint">Google sign-in is not set up on this computer. This test sign-in works only here and has admin access.</p>
+    {% else %}
+    <p class="signin-hint">Google sign-in is not set up on this server yet.</p>
+    {% endif %}
+
+    <p class="signin-hint">Joining a game from your phone? You do not need an account: <a href="{{ url_for('join_room') }}">join with the Room ID</a>.</p>
+</div>
+{% endblock %}

@@ -19,7 +19,6 @@ steps:
       - "OPENAI_API_KEY=disabled-in-tests"
       - "ANTHROPIC_API_KEY=disabled-in-tests"
       - "SECRET_KEY=tests-only-secret-key"
-      - "ADMIN_PASSWORD=disabled-in-tests"
       - "PIP_DISABLE_PIP_VERSION_CHECK=1"
     args:
       - "-c"
@@ -49,10 +48,13 @@ steps:
         # Save live game rooms to Firestore (database "avirta-state") so a
         # redeploy or restart does not end games in progress.
         # GITHUB_REPO is where the app syncs its data (questions, usage, game logs).
-        "--update-env-vars=ROOM_STORE=firestore,FIRESTORE_DATABASE=avirta-state,GITHUB_REPO=uae2000uae/Avirta-WebApp",
-        # SECRET_KEY signs session cookies; ADMIN_PASSWORD is the admin password
-        # (admin access is password only).
-        "--set-secrets=OPENAI_API_KEY=OPENAI_API_KEY:latest,GITHUB_TOKEN=GITHUB_TOKEN:latest,ANTHROPIC_API_KEY=ANTHROPIC_API_KEY:latest,SECRET_KEY=SECRET_KEY:latest,ADMIN_PASSWORD=ADMIN_PASSWORD:latest"
+        # ACCOUNT_STORE=firestore keeps each account's data (profile, play counts)
+        # in the same database, private and safe across deploys.
+        "--update-env-vars=ROOM_STORE=firestore,ACCOUNT_STORE=firestore,FIRESTORE_DATABASE=avirta-state,GITHUB_REPO=uae2000uae/Avirta-WebApp",
+        # SECRET_KEY signs session cookies. GOOGLE_CLIENT_ID and
+        # GOOGLE_CLIENT_SECRET are the Google sign-in client; ADMIN_GOOGLE_EMAIL
+        # is the Google account that gets admin access (there is no password).
+        "--set-secrets=OPENAI_API_KEY=OPENAI_API_KEY:latest,GITHUB_TOKEN=GITHUB_TOKEN:latest,ANTHROPIC_API_KEY=ANTHROPIC_API_KEY:latest,SECRET_KEY=SECRET_KEY:latest,GOOGLE_CLIENT_ID=GOOGLE_CLIENT_ID:latest,GOOGLE_CLIENT_SECRET=GOOGLE_CLIENT_SECRET:latest,ADMIN_GOOGLE_EMAIL=ADMIN_GOOGLE_EMAIL:latest"
       ]
 
   # NOTE: A second "add-iam-policy-binding" step was REMOVED. Public access is

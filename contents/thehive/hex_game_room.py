@@ -63,6 +63,10 @@ class HexGameRoom:
     # Class defaults, so rooms saved before these existed still load.
     question_started_at = 0     # when the open cell's question was shown
     last_result = None          # {"seq", "cell", "team", "correct", "correct_answer", "answer"}
+    # The account that hosts this game (contents/accounts). Question plays are
+    # counted against it, and its counts decide which questions are least used.
+    # None for a room with no signed-in host: those share the guest counter.
+    owner_account_id = None
 
     def __init__(self, room_id: str, name: str, team_a: str, team_b: str,
                  point_values: Optional[List[int]] = None,
@@ -71,6 +75,8 @@ class HexGameRoom:
                  tags: Optional[List[str]] = None):
         self.room_id = room_id
         self.name = name
+        from contents.accounts.session import current_account_id
+        self.owner_account_id = current_account_id()
         self.team_a = team_a
         self.team_b = team_b
         self.teams = [team_a, team_b]
@@ -218,7 +224,7 @@ class HexGameRoom:
         return {'success': True, 'cell': cell}
 
     def _pick_random_question_for_points(self, question_uploader: QuestionUploader, points: int) -> Optional[Dict[str, Any]]:
-        """Pick a question with the smallest global use_count for the given points.
+        """Pick a question the host's account has played least, for the given points.
         Randomize among the minimal-count tier to avoid repeats.
         """
         pool = [q for q in self._get_filtered_questions(question_uploader) if q['points'] == points]
@@ -231,17 +237,11 @@ class HexGameRoom:
         if fresh:
             pool = fresh
 
+        from contents.accounts import usage
+        use_counts = usage.counts(self.owner_account_id)
+
         def get_use_count(q: Dict[str, Any]) -> int:
-            try:
-                qb_q = question_bank.questions.get(q.get('id')) if hasattr(question_bank, 'questions') else None
-                uc = qb_q.get('use_count', 0) if qb_q else 0
-                return int(uc) if isinstance(uc, (int, float, str)) and str(uc).isdigit() else int(uc)
-            except Exception:
-                # Default to 0 if any error
-                try:
-                    return int(q.get('use_count', 0))
-                except Exception:
-                    return 0
+            return int(use_counts.get(q.get('id'), 0) or 0)
 
         # Find the minimum use_count in the pool
         min_use = None
@@ -299,7 +299,7 @@ class HexGameRoom:
             # Update use_count upon answering
             try:
                 if q.get('id'):
-                    increment_use_count(q['id'])
+                    increment_use_count(q['id'], self.owner_account_id)
             except Exception:
                 pass
             cell['state'] = team_name
@@ -319,7 +319,7 @@ class HexGameRoom:
         # Incorrect: reset cell to neutral and clear question
         try:
             if q.get('id'):
-                increment_use_count(q['id'])
+                increment_use_count(q['id'], self.owner_account_id)
         except Exception:
             pass
         cell['question'] = None

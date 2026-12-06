@@ -252,7 +252,7 @@ class QuizStageRoom(GameRoom):
         self.phase = PHASE_ANSWER
         self.question_active = False
         try:
-            increment_use_count(self.current_question['id'])
+            increment_use_count(self.current_question['id'], self.owner_account_id)
         except Exception:
             pass  # never interrupt a game over usage bookkeeping
         return True

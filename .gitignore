@@ -37,3 +37,6 @@ contents/admin_controls/model_param_settings.json
 # Local-only AI keys (development); production keys live in Secret Manager
 contents/admin_controls/.local_ai_keys.json
 contents/question_validations/
+# Account data when running locally (private: emails and play counts). On the
+# live site accounts are stored in Firestore.
+datastore/accounts/

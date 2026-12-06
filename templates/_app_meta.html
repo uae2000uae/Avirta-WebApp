@@ -1,0 +1,11 @@
+{# Install as an app on phones (shared by base.html and gamebase.html):
+   the manifest, the home-screen icon for iPhones, and static/js/install.js. #}
+<link rel="manifest" href="{{ url_for('static', filename='manifest.webmanifest') }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ url_for('static', filename='images/icons/apple-touch-icon.png') }}">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1620" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Avirta">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script src="{{ url_for('static', filename='js/install.js') }}" defer></script>

@@ -18,7 +18,7 @@ def test_an_empty_answer_is_never_right():
 
 
 def test_time_up_passes_the_turn_and_leaves_the_cell_free(monkeypatch):
-    monkeypatch.setattr("contents.thehive.hex_game_room.increment_use_count", lambda *_: None)
+    monkeypatch.setattr("contents.thehive.hex_game_room.increment_use_count", lambda *a, **k: None)
     room, cell = _room_with_question()
     team = room.current_team_turn
     result = room.submit_answer(team, "")

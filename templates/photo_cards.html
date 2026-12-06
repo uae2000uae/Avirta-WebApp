@@ -106,7 +106,7 @@
                     <td dir="auto">{{ card.question }}{% if card.bonus %}<br><span class="muted">Bonus: {{ card.bonus.question }}</span>{% endif %}
                         {% if card.ar %}<br><span class="muted" lang="ar" dir="rtl">{{ card.ar.question }}</span>{% endif %}</td>
                     <td>{{ card.points }}</td>
-                    <td>{{ card.use_count }}</td>
+                    <td>{{ use_counts.get(card.id, 0) }}</td>
                     <td class="photo-row-actions">
                         <a class="button secondary" href="{{ url_for('photo_cards_edit', card_id=card.id) }}" aria-label="Edit the card {{ card.subject }}">Edit</a>
                         <button type="button" class="delete-button" data-delete-card="{{ card.id }}" aria-label="Delete the card {{ card.subject }}">Delete</button></td>

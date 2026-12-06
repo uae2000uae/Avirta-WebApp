@@ -13,21 +13,18 @@ per category and multiple questions with the same point value.
 import random
 
 
-def least_used_first(questions):
-    """Least-used questions first. Among questions with the same count, ones
-    played most recently go last and the rest come in random order, so boards
-    do not repeat the same questions game after game."""
-    try:
-        from questionmanagement.usage_ledger import recently_played
-        recent = recently_played()
-    except Exception:
-        recent = {}
-    shuffled = list(questions)
-    random.shuffle(shuffled)
-    return sorted(shuffled, key=lambda q: (int(q.get("use_count", 0) or 0), recent.get(q.get("id"), -1)))
+def least_used_first(questions, account_id=None, use_counts=None):
+    """Least-used questions first, by the play counts of the account that hosts
+    the game (contents/accounts/usage.py). A question the account never played
+    counts as 0. Among questions with the same count, ones played most recently
+    go last and the rest come in random order, so boards do not repeat the same
+    questions game after game. Pass ``use_counts={}`` to ignore usage."""
+    from contents.accounts import usage
+    return usage.least_used_first(questions, account_id, use_counts)
 
 
-def create_board(categories, question_uploader, questions_per_category=10, point_values=None, question_types=None):
+def create_board(categories, question_uploader, questions_per_category=10, point_values=None, question_types=None,
+                 account_id=None, use_counts=None):
     """
     Create a game board with questions for each category.
     Implements sophisticated question selection algorithm as per issue requirements.
@@ -87,10 +84,12 @@ def create_board(categories, question_uploader, questions_per_category=10, point
         # If point_values is provided, use build_custom_points_board
         # Otherwise, use build_standard_board (for standard mode)
         if point_values:
-            category_board, category_enough_questions = build_custom_points_board(all_questions, point_values, questions_per_category, question_types)
+            category_board, category_enough_questions = build_custom_points_board(all_questions, point_values, questions_per_category, question_types,
+                                                                                   account_id, use_counts)
             category_error_details = None  # Custom points board doesn't return error details yet
         else:
-            category_board, category_enough_questions, category_error_details = build_standard_board(all_questions, None, questions_per_category, question_types)
+            category_board, category_enough_questions, category_error_details = build_standard_board(all_questions, None, questions_per_category, question_types,
+                                                                                                        account_id, use_counts)
 
         # Add category to board
         board[category_id] = category_board
@@ -134,7 +133,8 @@ def create_board(categories, question_uploader, questions_per_category=10, point
 
     return board, answered_questions, enough_questions, comprehensive_error_details
 
-def build_custom_points_board(all_questions, selected_point_values, questions_per_category, question_types=None):
+def build_custom_points_board(all_questions, selected_point_values, questions_per_category, question_types=None,
+                              account_id=None, use_counts=None):
     """
     Build a game board with questions organized by custom point values.
     Only includes questions that match the selected point values and question types.
@@ -157,7 +157,7 @@ def build_custom_points_board(all_questions, selected_point_values, questions_pe
     selected_questions = []
 
     # Sort questions by use_count to prioritize less-used questions
-    sorted_questions = least_used_first(all_questions)
+    sorted_questions = least_used_first(all_questions, account_id, use_counts)
 
     # Select questions that match the selected point values and question types
     for question in sorted_questions:
@@ -191,7 +191,8 @@ def build_custom_points_board(all_questions, selected_point_values, questions_pe
 
     return board_category, enough_questions
 
-def build_standard_board(all_questions, point_values, questions_per_category, question_types=None):
+def build_standard_board(all_questions, point_values, questions_per_category, question_types=None,
+                         account_id=None, use_counts=None):
     """
     Build a standard game board with questions organized by point value.
     Implements sophisticated question selection algorithm as per issue requirements:
@@ -242,7 +243,7 @@ def build_standard_board(all_questions, point_values, questions_per_category, qu
         filtered_questions.append(question)
 
     # Step 2: Sort filtered list by least used questions to most used
-    sorted_questions = least_used_first(filtered_questions)
+    sorted_questions = least_used_first(filtered_questions, account_id, use_counts)
 
     # Step 3: First pass - collect first 5 questions to fill all point values
     # One question per point value: 100, 200, 300, 400, 500 (from lowest to highest)

@@ -118,7 +118,8 @@ class GameTools:
 
     @staticmethod
     def use_change_question(player_tools, effective_player, current_player, question_active, board, 
-                           answered_questions, category_id, current_points, question_uploader=None):
+                           answered_questions, category_id, current_points, question_uploader=None,
+                           account_id=None):
         """
         Activate the "Change the Question" tool for a player.
         This tool allows the player to swap the current question for another one
@@ -232,7 +233,10 @@ class GameTools:
             return {"success": False, "error": "no_matching_questions", "message": "No questions with similar point values are available."}
 
         # Sort by usage count (least used first) to prioritize fresh questions
-        matching_questions.sort(key=lambda q: q.get("use_count", 0))
+        # (by the play counts of the account hosting the game; unplayed = 0)
+        from contents.accounts import usage
+        use_counts = usage.counts(account_id)
+        matching_questions.sort(key=lambda q: use_counts.get(q.get("id"), 0))
 
         # Select the least used question
         new_question = matching_questions[0]

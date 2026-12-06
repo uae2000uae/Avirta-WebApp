@@ -149,7 +149,9 @@ def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=Non
         except AIError as exc:
             ai_summary, ai_error = "", str(exc)
         names = {cid: store.category_name(cid) for cid in {c.get("category_id", "") for c in cards}}
+        from contents.accounts import session as account_session, usage as account_usage
         return render_template("photo_cards.html", categories=store.categories(), cards=cards,
+                               use_counts=account_usage.counts(account_session.current_account_id()),
                                category_names=dict(sorted(names.items(), key=lambda item: item[1])),
                                point_values=POINT_VALUES, ai_summary=ai_summary, ai_error=ai_error,
                                max_cards=photo_generator.MAX_CARDS)

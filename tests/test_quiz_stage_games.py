@@ -20,7 +20,7 @@ def with_board(room, points_list):
 
 
 def no_usage_writes(monkeypatch):
-    monkeypatch.setattr("contents.quiz_stage.quiz_room.increment_use_count", lambda qid: None)
+    monkeypatch.setattr("contents.quiz_stage.quiz_room.increment_use_count", lambda *a, **k: None)
 
 
 def play(room, correct):

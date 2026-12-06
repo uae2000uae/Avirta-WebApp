@@ -34,7 +34,6 @@ def saved_card():
 
 @pytest.fixture()
 def store(tmp_path, monkeypatch):
-    monkeypatch.setattr("questionmanagement.usage_ledger.get_totals", lambda: {})
     s = PhotoCardStore(str(tmp_path / "photo_cards"))
     assert s.add_card("Sights", saved_card(), JPEG, ".jpg") == "P0000001"
     return s

@@ -4,8 +4,13 @@ from datetime import date
 from questionmanagement.bank_stats import bank_dashboard
 
 
+USES = {}      # {question id: plays}: play counts come from the viewer's account, not the questions
+
+
 def _q(cat, uses=0, points=100, qtype="text", created="2026-11-01T10:00:00", **extra):
-    return {"category_id": cat, "use_count": str(uses), "points": str(points), "type": qtype,
+    qid = f"Q{len(USES) + 1:07d}"
+    USES[qid] = uses
+    return {"id": qid, "category_id": cat, "points": str(points), "type": qtype,
             "created_at": created, "active": "True", **extra}
 
 
@@ -23,7 +28,7 @@ TAGS = {"arabic": {"en": "Arabic", "ar": "عربي", "group": "language"},
 
 def dash(**kw):
     return bank_dashboard(QUESTIONS, CATS, {"a": ["arabic", "science"]}, TAGS,
-                          per_game=2, today=date(2026, 11, 14), **kw)
+                          per_game=2, today=date(2026, 11, 14), use_counts=USES, **kw)
 
 
 def test_headline_figures():
@@ -70,3 +75,8 @@ def test_question_bank_page_has_dashboard_and_tabs(client):
     assert 'class="qb-dashboard"' in html and 'role="tablist"' in html
     assert 'aria-controls="qb-panel-categories"' in html and 'id="category-tags"' in html
     assert html.count('<details class="chart-table">') == 6     # every chart has a table view
+
+
+def test_a_question_missing_from_the_counts_is_unplayed():
+    k = bank_dashboard(QUESTIONS, CATS, {}, TAGS, per_game=2, today=date(2026, 11, 14), use_counts={})["kpis"]
+    assert k["total_plays"] == 0 and k["never_played"] == 5

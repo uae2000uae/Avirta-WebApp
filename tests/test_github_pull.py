@@ -208,7 +208,6 @@ def test_own_ledger_merge_updates_the_in_memory_copy(tmp_path, monkeypatch):
     monkeypatch.setattr(usage_ledger, "_ledger", {"Q1": 2})
 
     usage_ledger.merge_ledger_file("usage_me.json", json.dumps({"Q1": 1, "Q9": 4}).encode())
-    usage_ledger.increment("Q1")
 
     with open(os.path.join(str(tmp_path), "usage_me.json"), encoding="utf-8") as fh:
-        assert json.load(fh) == {"Q1": 3, "Q9": 4}
+        assert json.load(fh) == {"Q1": 2, "Q9": 4}

@@ -1,33 +1,16 @@
-"""Per-instance usage ledger (grow-only counters) for question `use_count`.
+"""The old shared usage ledgers (read-only history).
 
-Why this exists
----------------
-`use_count` is a counter incremented from many game sessions/instances. Storing
-it inline in the question files makes it *unmergeable* — two sessions both read
-5, both write 6, and the true 7 is lost — and it rewrites the whole category
-file on every single play (constant churn).
-
-This module keeps each running instance's usage in its OWN file:
+Play counts used to be shared by everyone and kept in one file per server:
 
     datastore/usage/usage_<INSTANCE_ID>.json   ->   { "Q0001331": 12, ... }
 
-Each instance only ever writes its own file, so pushes never conflict and no
-increment is ever lost (a grow-only / G-Counter CRDT). The effective use count
-of a question is:
+Counts now belong to accounts (contents/accounts/usage.py) and nothing writes
+these files any more. They are only read once, when the old counts are moved
+into the admin account (contents/accounts/migration.py), and merged when a
+pull from GitHub brings one in.
 
-    effective = base (value frozen in the question file) + sum of that id
-                across all ledger files
-
-The question files themselves are NEVER rewritten on a play, so they stop
-churning and only change on genuine content edits (admin add/edit/delete).
-
-Public surface
---------------
-    increment(question_id)          -> bump this instance's tally by 1
-    get_totals()                    -> {question_id: total across all ledgers}
-    this_ledger_relpath()           -> repo-relative path of this instance's file
-    rollup_into_question_files(...)  -> (optional, single-writer) fold totals into
-                                        the question files and compact ledgers
+    get_totals()              -> {question_id: total across all ledgers}
+    merge_ledger_file(...)    -> merge a ledger downloaded from GitHub
 """
 from __future__ import annotations
 
@@ -132,33 +115,6 @@ def _save_this_ledger() -> None:
     os.replace(tmp, path)  # atomic
 
 
-# Order in which this instance played questions (oldest first, newest last).
-# Used to break ties: among equally used questions, the ones just played go last.
-_RECENT: Dict[str, None] = {}
-_RECENT_MAX = 3000
-
-
-def increment(question_id: str, n: int = 1) -> int:
-    """Add `n` to this instance's tally for `question_id`; returns new local tally."""
-    if not question_id:
-        return 0
-    with _LOCK:
-        led = _load_this_ledger()
-        led[question_id] = int(led.get(question_id, 0)) + int(n)
-        _save_this_ledger()
-        _RECENT.pop(question_id, None)
-        _RECENT[question_id] = None
-        while len(_RECENT) > _RECENT_MAX:
-            _RECENT.pop(next(iter(_RECENT)))
-        return led[question_id]
-
-
-def recently_played() -> Dict[str, int]:
-    """{question_id: rank}, higher = played more recently on this instance."""
-    with _LOCK:
-        return {qid: i for i, qid in enumerate(_RECENT)}
-
-
 def list_ledger_files(directory: Optional[str] = None) -> List[str]:
     d = directory or usage_dir()
     out: List[str] = []
@@ -244,53 +200,3 @@ def get_totals() -> Dict[str, int]:
                 except (TypeError, ValueError):
                     continue
     return totals
-
-
-def rollup_into_question_files(question_storage_path: str) -> Dict[str, int]:
-    """Fold every ledger total into the question files' `use_count`, then clear
-    the ledgers. SINGLE-WRITER operation — run from one place (an admin action or
-    a scheduled task on one instance) during a quiet moment.
-
-    Returns a summary: {"questions_updated": n, "ledgers_cleared": m}.
-    """
-    with _LOCK:
-        totals = get_totals()
-        updated = 0
-        if totals and os.path.isdir(question_storage_path):
-            for name in os.listdir(question_storage_path):
-                if not name.endswith(".json"):
-                    continue
-                fpath = os.path.join(question_storage_path, name)
-                try:
-                    with open(fpath, "r", encoding="utf-8") as fh:
-                        questions = json.load(fh)
-                except Exception:
-                    continue
-                if not isinstance(questions, list):
-                    continue
-                changed = False
-                for q in questions:
-                    qid = q.get("id")
-                    delta = totals.get(qid, 0)
-                    if qid and delta:
-                        q["use_count"] = int(q.get("use_count", 0) or 0) + int(delta)
-                        changed = True
-                        updated += 1
-                if changed:
-                    tmp = f"{fpath}.tmp"
-                    with open(tmp, "w", encoding="utf-8") as fh:
-                        json.dump(questions, fh, ensure_ascii=False, indent=2)
-                    os.replace(tmp, fpath)
-
-        # Compact: delete all ledger files and reset our in-memory ledger. Their
-        # counts are now baked into the question files.
-        cleared = 0
-        for path in list_ledger_files():
-            try:
-                os.remove(path)
-                cleared += 1
-            except Exception:
-                pass
-        global _ledger
-        _ledger = {}
-        return {"questions_updated": updated, "ledgers_cleared": cleared}

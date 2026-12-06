@@ -85,7 +85,6 @@ class QuestionBank:
         question_data["created_at"] = datetime.now().isoformat()
         question_data["updated_at"] = question_data["created_at"]
         question_data["active"] = True
-        question_data["use_count"] = 0
 
         # Store the question
         self.questions[question_id] = question_data
@@ -290,22 +289,6 @@ class QuestionBank:
                     except (json.JSONDecodeError, IOError) as e:
                         print(f"Error loading questions from {filename}: {e}")
 
-        # Apply usage-ledger totals on top of the base counts stored in the
-        # question files (effective use_count = file base + sum of all
-        # per-instance ledgers). The files themselves are left untouched.
-        try:
-            from questionmanagement.usage_ledger import get_totals
-            _totals = get_totals()
-            self._ledger_extra = {}
-            if _totals:
-                for _qid, _q in self.questions.items():
-                    _add = _totals.get(_qid)
-                    if _add:
-                        _q["use_count"] = int(_q.get("use_count", 0) or 0) + int(_add)
-                        self._ledger_extra[_qid] = int(_add)
-        except Exception as _e:
-            print(f"usage ledger overlay skipped: {_e}")
-
         return count
 
     def _generate_question_id(self):
@@ -341,9 +324,9 @@ class QuestionBank:
         """
         category_id = question_data.get("category_id", "general")
         file_path = os.path.join(self.storage_path, f"{category_id}.json")
-        # Keep only the base count in the file; ledger plays are added on load.
-        from questionmanagement.categories_questions.question_uploader import _without_ledger_uses
-        question_data = _without_ledger_uses(question_data, getattr(self, "_ledger_extra", {}).get(question_id, 0))
+        # Play counts belong to accounts (contents/accounts), never to the question files.
+        from questionmanagement.categories_questions.question_uploader import _without_use_count
+        question_data = _without_use_count(question_data)
 
         try:
             # Load existing category file if it exists
@@ -374,45 +357,27 @@ class QuestionBank:
         except IOError as e:
             print(f"Error saving question {question_id}: {e}")
 
-    def increment_use_count(self, question_id):
+    def increment_use_count(self, question_id, account_id=None):
         """
-        Increment the use_count of a question and save it back to storage.
+        Count one play of a question for an account.
+
+        Play counts are kept per account (contents/accounts/usage.py), not in
+        the question files: the account that hosts the game is the one whose
+        count goes up. A question an account has never played is simply absent
+        from its counts and reads as 0.
 
         Args:
             question_id (str): ID of the question
+            account_id (str): The host's account (None = the shared guest counter)
 
         Returns:
             bool: True if successful, False otherwise
         """
         if question_id not in self.questions:
             return False
-
-        question = self.questions[question_id]
-
-        # Record the use in THIS instance's usage ledger instead of rewriting the
-        # question file. Keeps use_count mergeable across sessions (each instance
-        # owns its own ledger) and stops the category files from churning on every
-        # play. Effective use_count = file base + sum of ledgers (applied on load).
-        try:
-            from questionmanagement.usage_ledger import increment as _ledger_increment
-            _ledger_increment(question_id, 1)
-            # Reflect the increment in the in-memory effective count for live
-            # question selection (NOT written back to the question file).
-            question["use_count"] = int(question.get("use_count", 0) or 0) + 1
-            extra = getattr(self, "_ledger_extra", None)
-            if extra is None:
-                extra = self._ledger_extra = {}
-            extra[question_id] = extra.get(question_id, 0) + 1
-            return True
-        except Exception as e:
-            # Fallback to the legacy inline behavior so a use is never lost.
-            print(f"usage ledger unavailable, writing use_count inline: {e}")
-            if "use_count" not in question:
-                question["use_count"] = 0
-            question["use_count"] += 1
-            question["updated_at"] = datetime.now().isoformat()
-            self._save_question(question_id, question)
-            return True
+        from contents.accounts import usage
+        usage.record_use(account_id, question_id)
+        return True
 
 # Create a singleton instance
 question_bank = QuestionBank()
@@ -485,14 +450,15 @@ def reset_used_questions(category_id=None):
     """
     return question_bank.reset_used_questions(category_id)
 
-def increment_use_count(question_id):
+def increment_use_count(question_id, account_id=None):
     """
-    Standalone function to increment the use_count of a question.
+    Count one play of a question for the account that hosts the game.
 
     Args:
         question_id (str): ID of the question
+        account_id (str): The host's account (None = the shared guest counter)
 
     Returns:
         bool: True if successful, False otherwise
     """
-    return question_bank.increment_use_count(question_id)
+    return question_bank.increment_use_count(question_id, account_id)

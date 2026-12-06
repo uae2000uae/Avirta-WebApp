@@ -17,7 +17,7 @@ def test_the_clock_shows_the_full_time_for_the_first_second_then_counts():
 
 
 def test_stage_games_start_their_clock_a_second_after_the_question(monkeypatch):
-    monkeypatch.setattr("contents.quiz_stage.quiz_room.increment_use_count", lambda qid: None)
+    monkeypatch.setattr("contents.quiz_stage.quiz_room.increment_use_count", lambda *a, **k: None)
     room = with_board(SurvivalGameRoom("survival_lead", "Test", "Ali", ["geo"], time_limit=20), [100, 200])
     now = [1000.0]
     monkeypatch.setattr(timing.time, "time", lambda: now[0])

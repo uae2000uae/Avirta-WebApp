@@ -5,13 +5,18 @@ import random
 
 from contents import game_board_creator as gbc
 from contents.thehive.hex_game_room import HexGameRoom
-from questionmanagement import usage_ledger
+from contents.accounts import usage
 from questionmanagement.categories_questions.question_uploader import QuestionUploader
 
 
 def q(i, points=100, uses=0, qtype="multiple_choice"):
     return {"id": f"Q{i:04d}", "type": qtype, "question": f"Question {i}?", "correct_answer": "A",
-            "options": ["A", "B", "C", "D"], "points": points, "use_count": uses}
+            "options": ["A", "B", "C", "D"], "points": points, "_uses": uses}
+
+
+def counts_of(pool):
+    """The play counts an account would hold for these questions (unplayed ones are left out)."""
+    return {x["id"]: x["_uses"] for x in pool if x["_uses"]}
 
 
 def write_category(folder, name, questions):
@@ -20,34 +25,58 @@ def write_category(folder, name, questions):
         json.dump(questions, fh)
 
 
-def test_loader_adds_the_plays_from_the_usage_ledgers(tmp_path, monkeypatch):
+def test_play_counts_are_never_written_to_the_question_files(tmp_path):
     folder = str(tmp_path / "questions")
-    write_category(folder, "geo", [q(1, uses=2), q(2)])
-    monkeypatch.setattr(usage_ledger, "get_totals", lambda: {"Q0001": 5})
-    up = QuestionUploader(folder)
-    up.load_questions()
-    assert up.questions["Q0001"]["use_count"] == 7      # 2 in the file + 5 played
-    assert up.questions["Q0002"]["use_count"] == 0
-
-
-def test_editing_a_question_keeps_only_the_base_count_in_its_file(tmp_path, monkeypatch):
-    folder = str(tmp_path / "questions")
-    write_category(folder, "geo", [q(1, uses=2)])
-    monkeypatch.setattr(usage_ledger, "get_totals", lambda: {"Q0001": 5})
+    old = dict(q(1), use_count=2)                        # a file from before accounts
+    del old["_uses"]
+    write_category(folder, "geo", [old])
+    from contents.accounts import migration
+    assert migration.claim_legacy_usage("admin", [folder], str(tmp_path / "no-ledgers"))   # the old counts were moved
     up = QuestionUploader(folder)
     up.load_questions()
     ok, _ = up.update_question("Q0001", {"question": "Edited?"})
     assert ok
     saved = json.load(open(os.path.join(folder, "geo.json"), encoding="utf-8"))[0]
-    assert saved["question"] == "Edited?" and saved["use_count"] == 2   # not 7: plays stay in the ledger
+    assert saved["question"] == "Edited?" and "use_count" not in saved
 
 
 def test_least_used_first_and_ties_are_shuffled():
     pool = [q(i, uses=0) for i in range(30)] + [q(100, uses=3), q(101, uses=1)]
-    orders = {tuple(x["id"] for x in gbc.least_used_first(pool)[:30]) for _ in range(5)}
+    counts = counts_of(pool)
+    orders = {tuple(x["id"] for x in gbc.least_used_first(pool, use_counts=counts)[:30]) for _ in range(5)}
     assert len(orders) > 1                                   # ties come out in different orders
-    ranked = gbc.least_used_first(pool)
-    assert [x["use_count"] for x in ranked] == sorted(x["use_count"] for x in ranked)
+    ranked = gbc.least_used_first(pool, use_counts=counts)
+    assert [x["_uses"] for x in ranked] == sorted(x["_uses"] for x in ranked)
+
+
+def test_each_account_has_its_own_counts_and_unplayed_questions_come_first():
+    pool = [q(i) for i in range(6)]
+    for i in range(4):
+        usage.record_use("host-a", f"Q{i:04d}")
+    # Host A has played 0-3, so 4 and 5 (absent from the counts = 0) come first.
+    assert {x["id"] for x in gbc.least_used_first(pool, "host-a")[:2]} == {"Q0004", "Q0005"}
+    # Host B has played nothing: host A's plays do not touch B's order.
+    assert usage.counts("host-b") == {}
+    assert usage.count("host-a", "Q0000") == 1 and usage.count("host-a", "Q0005") == 0
+
+
+def test_counts_survive_a_restart_and_a_game_without_a_host_uses_the_guest_counter():
+    usage.record_use("host-a", "Q0001")
+    usage.record_use("host-a", "Q0001")
+    usage.record_use(None, "Q0002")
+    usage.reset_cache()                                      # as after a restart: read from the store
+    assert usage.counts("host-a") == {"Q0001": 2}
+    assert usage.counts(None) == usage.counts(usage.GUEST) == {"Q0002": 1}
+
+
+def test_the_just_played_question_goes_last_among_equals():
+    pool = [q(i) for i in range(5)]
+    for x in pool:
+        usage.record_use("host-a", x["id"])
+    usage.record_use("host-a", "Q0002")
+    usage.record_use("host-a", "Q0003")
+    usage.record_use("host-a", "Q0003")
+    assert [x["id"] for x in gbc.least_used_first(pool, "host-a")][-2:] == ["Q0002", "Q0003"]
 
 
 def test_consecutive_boards_differ_when_many_questions_are_equally_fresh():

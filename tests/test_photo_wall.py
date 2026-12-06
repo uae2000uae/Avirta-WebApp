@@ -2,6 +2,7 @@
 sources and the AI photo-card generator (Wikipedia and the AI are mocked)."""
 import pytest
 
+from contents.accounts import usage
 from contents.game_room import room_store
 from contents.photowall import photowall_game_room as game
 from contents.photowall.photowall_game_room import PhotoWallRoom
@@ -25,8 +26,7 @@ def card(subject, points=100, bonus=True, qtype="multiple_choice"):
 
 @pytest.fixture()
 def store(tmp_path, monkeypatch):
-    monkeypatch.setattr("questionmanagement.usage_ledger.get_totals", lambda: {})
-    monkeypatch.setattr(game, "record_use", lambda card_id: None)
+    monkeypatch.setattr(game, "record_use", lambda *a, **k: None)
     s = PhotoCardStore(str(tmp_path / "photo_cards"))
     for i, points in enumerate([100, 200, 300, 400, 500, 100]):
         assert s.add_card("Test Sights", card(f"Sight {i}", points), JPEG, ".jpg")
@@ -153,7 +153,7 @@ def test_same_cards_can_be_reused_and_random_ignores_play_counts(store):
                           reuse_cards=first.play_again_args()["reuse_cards"])
     assert again.create_board(store)[1] and set(again.tile_numbers) == set(first.tile_numbers)
     for card_id in list(store.questions)[:3]:
-        store.questions[card_id]["use_count"] = 50
+        usage.record_use(None, card_id, 50)
     picked = set()
     for _ in range(12):
         picked |= set(new_room(store, cards="random").tile_numbers)

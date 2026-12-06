@@ -98,7 +98,8 @@ class FastestGameRoom(GameRoom):
             question_uploader, 
             questions_per_category, 
             self.point_values,
-            self.question_types
+            self.question_types,
+            account_id=self.owner_account_id
         )
 
         # Calculate total number of questions
@@ -173,12 +174,11 @@ class FastestGameRoom(GameRoom):
         if not unanswered_questions:
             return None
 
-        # Sort questions by use_count (prioritize least used questions)
-        sorted_questions = sorted(unanswered_questions, key=lambda q: q.get("use_count", 0))
-
-        # Get all questions with the minimum use_count
-        min_use_count = sorted_questions[0].get("use_count", 0)
-        least_used_questions = [q for q in sorted_questions if q.get("use_count", 0) == min_use_count]
+        # Prioritize the questions the host's account has played least (unplayed = 0)
+        from contents.accounts import usage
+        use_counts = usage.counts(self.owner_account_id)
+        min_use_count = min(use_counts.get(q['id'], 0) for q in unanswered_questions)
+        least_used_questions = [q for q in unanswered_questions if use_counts.get(q['id'], 0) == min_use_count]
 
         # Randomly select a question from the least used questions
         selected_question = random.choice(least_used_questions)
@@ -333,7 +333,7 @@ class FastestGameRoom(GameRoom):
         try:
             qid = self.current_question.get('id') if isinstance(self.current_question, dict) else None
             if qid and not self.current_question.get('_use_count_updated'):
-                increment_use_count(qid)
+                increment_use_count(qid, self.owner_account_id)
                 # Mark as updated to avoid double counting if points later get awarded unexpectedly
                 self.current_question['_use_count_updated'] = True
         except Exception:
@@ -368,7 +368,7 @@ class FastestGameRoom(GameRoom):
         try:
             qid = self.current_question.get('id') if isinstance(self.current_question, dict) else None
             if qid and not self.current_question.get('_use_count_updated'):
-                increment_use_count(qid)
+                increment_use_count(qid, self.owner_account_id)
                 # Mark as updated to prevent double counting
                 self.current_question['_use_count_updated'] = True
         except Exception:

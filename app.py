@@ -259,7 +259,21 @@ admin_setup.add_admin("admin", "ADMIN")
 # every room a request changes is saved to Firestore and reloaded after a
 # restart or redeploy, so live games survive deploys.
 from contents.game_room.room_store import PersistentRooms, backend_from_env
-game_rooms = PersistentRooms(backend_from_env())
+from contents.accounts import session as account_session, usage as account_usage  # noqa: E402
+
+_GAME_NAMES = {
+    'GameRoom': 'Knowledge Columns', 'FastestGameRoom': 'Who is the fastest', 'HexGameRoom': 'The Hive',
+    'SurvivalGameRoom': 'Survival', 'LadderGameRoom': 'The Ladder', 'PhotoWallRoom': 'Photo Wall',
+}
+
+
+def _count_hosted_game(room):
+    """A new room was stored: count it on its host's account."""
+    name = type(room).__name__
+    account_session.record_game_hosted(getattr(room, 'owner_account_id', None), _GAME_NAMES.get(name, name))
+
+
+game_rooms = PersistentRooms(backend_from_env(), on_new_room=_count_hosted_game)
 
 
 @app.before_request
@@ -297,6 +311,10 @@ register_photowall_routes(app, game_rooms, game_status_manager, add_game_event, 
 # Admin page that creates photo cards with the built-in AI (free photos, encyclopedia text).
 from contents.admin_controls.photo_routes import register_photo_card_routes  # noqa: E402
 register_photo_card_routes(app, admin_setup=admin_setup, request_sync=_request_github_sync)
+# Google sign-in, the account page and the "hosts sign in" rule.
+from contents.accounts.routes import register_account_routes  # noqa: E402
+register_account_routes(app, admin_setup, question_bank, category_manager, reported_question_manager,
+                        request_sync=_request_github_sync)
 
 @app.route('/')
 def index():
@@ -842,7 +860,7 @@ def settle_answer(room_id, game_room, question, player, answer=None, is_correct=
         })
 
     if question.get('id'):
-        increment_use_count(question['id'])
+        increment_use_count(question['id'], getattr(game_room, 'owner_account_id', None))
 
     game_room.open_question = None
     game_room.question_active = False
@@ -1236,6 +1254,12 @@ def report_question():
     success, report_id = reported_question_manager.report_question(question_data, reporter=player_name)
 
     if success:
+        # Keep the report on the account it came from: the signed-in reporter,
+        # otherwise the host of the game it was reported in.
+        _report_room = game_rooms.peek(room_id) if hasattr(game_rooms, 'peek') else None
+        account_session.record_report(
+            account_session.current_account_id() or getattr(_report_room, 'owner_account_id', None),
+            report_id, question_id, reporter=player_name or '')
         admin_setup.record_stat('questions_reported')
         admin_setup.log_event(
             f"Question reported by {player_name or 'a player'} (report {report_id})",
@@ -1714,6 +1738,9 @@ def question_bank_page():
     for category_id in categories:
         category_use_counts[category_id] = 0
 
+    # Play counts belong to accounts: this page shows the viewer's own.
+    use_counts = account_usage.counts(account_session.current_account_id())
+
     # Calculate points distribution and question types
     for question_id, question in question_bank.questions.items():
         # Count active questions
@@ -1739,7 +1766,7 @@ def question_bank_page():
         stats['question_types'][q_type] += 1
 
         # Add to total uses count
-        use_count = question.get('use_count', 0)
+        use_count = use_counts.get(question_id, 0)
         stats['total_uses'] += use_count
 
         # Add to category use count
@@ -1766,7 +1793,8 @@ def question_bank_page():
     # Dashboard figures and charts (questionmanagement/bank_stats.py).
     from questionmanagement.bank_stats import bank_dashboard
     dash = bank_dashboard(question_bank.questions.values(), categories, category_tags, tag_defs,
-                          per_game=admin_setup.game_settings.get('questions_per_category', 10))
+                          per_game=admin_setup.game_settings.get('questions_per_category', 10),
+                          use_counts=use_counts)
     return render_template('question_bank.html', categories=categories, stats=stats, dash=dash,
                            tag_groups=ctags.tags_by_group(), tag_defs=tag_defs,
                            category_tags=category_tags, tag_usage=tag_usage)
@@ -1912,11 +1940,12 @@ def view_questions(category_id):
 
     category = category_manager.get_category(category_id)
     questions = question_bank.get_questions_by_category(category_id)
+    use_counts = account_usage.counts(account_session.current_account_id())
 
     # Calculate category statistics
     stats = {
         'total_questions': len(questions),
-        'total_usage': sum(q.get('use_count', 0) for q in questions),
+        'total_usage': sum(use_counts.get(q.get('id'), 0) for q in questions),
         'by_type': {},
         'by_points': {}
     }
@@ -1939,7 +1968,8 @@ def view_questions(category_id):
     # Sort the points for display
     stats['points_sorted'] = sorted(stats['by_points'].keys())
 
-    return render_template('view_questions.html', category=category, questions=questions, stats=stats)
+    return render_template('view_questions.html', category=category, questions=questions, stats=stats,
+                           use_counts=use_counts)
 
 @app.route('/question_bank/edit/<question_id>')
 def edit_question(question_id):
@@ -2445,15 +2475,14 @@ def admin_controls():
     """Admin controls page with authentication."""
     # Check if user is already authenticated
     is_authenticated = session.get('admin_authenticated', False)
-    login_error = None
 
     if request.method == 'POST':
         action = request.form.get('action')
 
         # Handle logout
         if action == 'logout':
-            session['admin_authenticated'] = False
-            flash('You have been logged out.', 'success')
+            account_session.sign_out(session)
+            flash('You have been signed out.', 'success')
             return redirect(url_for('index'))
 
         # Handle general settings update
@@ -2478,31 +2507,14 @@ def admin_controls():
 
             flash('Game settings updated successfully.', 'success')
 
-        # Handle login
-        else:
-            password = request.form.get('password')
-
-            # Password only, checked against ADMIN_PASSWORD in Secret Manager (see
-            # contents/admin_controls/admin_auth.py); repeated failures lock out.
-            from contents.admin_controls import admin_auth
-            login_ok, login_message = admin_auth.check_login(
-                admin_auth.client_key(request), password)
-            if login_ok:
-                session['admin_authenticated'] = True
-                admin_setup.record_stat('logins')
-                admin_setup.log_event("Admin user logged in", level='SUCCESS', category='AUTH')
-                flash('Login successful.', 'success')
-                return redirect(url_for('admin_controls'))
-            else:
-                login_error = login_message
-                is_authenticated = False
-                admin_setup.record_stat('failed_logins')
-                admin_setup.log_event("Failed admin login attempt", level='WARNING', category='AUTH')
+        # Admin access comes from signing in with the admin Google account
+        # (contents/accounts); there is no password.
+        elif not is_authenticated:
+            return redirect(url_for('signin', next=url_for('admin_controls')))
 
     return render_template(
         'admin_controls.html',
         is_authenticated=is_authenticated,
-        login_error=login_error,
         admin_setup=admin_setup,
         system_stats=admin_setup.get_stats(),
     )

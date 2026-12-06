@@ -36,19 +36,15 @@ LOWEST_SHARE = 0.25               # a question is never worth less than this sha
 
 
 class _CardsFor:
-    """A view of the card store with only the cards that have the game's
-    language. With ``shuffled`` every card looks unplayed, so the board creator
-    picks at random instead of least-played first."""
+    """A view of the card store with only the cards that have the game's language."""
 
-    def __init__(self, store, language, shuffled=False):
+    def __init__(self, store, language):
         self.store = store
         self.language = language
-        self.shuffled = shuffled
 
     def get_questions_by_category(self, category_id):
-        cards = [card for card in self.store.get_questions_by_category(category_id)
-                 if has_language(card, self.language)]
-        return [dict(card, use_count=0) for card in cards] if self.shuffled else cards
+        return [card for card in self.store.get_questions_by_category(category_id)
+                if has_language(card, self.language)]
 
 
 class PhotoWallRoom(QuizStageRoom):
@@ -129,8 +125,10 @@ class PhotoWallRoom(QuizStageRoom):
             self.total_questions = len(reused)
             result = (True, True, {})
         else:
-            source = _CardsFor(store, self.language, shuffled=self.cards == 'random')
-            result = super().create_board(source, self.tiles)
+            # 'random' ignores play counts, so the board creator picks at random
+            # instead of the host's least-played cards first.
+            self.ignore_usage = self.cards == 'random'
+            result = super().create_board(_CardsFor(store, self.language), self.tiles)
         if hasattr(store, 'category_name'):
             self.category_names = {category: store.category_name(category, self.language) for category in self.board}
         # Number the tiles: category by category, hardest first (PRJ-005).
@@ -243,7 +241,7 @@ class PhotoWallRoom(QuizStageRoom):
         self.question_active = False
         self.zoom = 1
         if self.stage == 'main':
-            record_use(self.card['id'])
+            record_use(self.card['id'], self.owner_account_id)
         if self.answering == 'phones':
             self.last_results = {p: bool(self.answers.get(p, {}).get('correct')) for p in self.players}
             right = [p for p, ok in self.last_results.items() if ok]

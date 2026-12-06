@@ -163,9 +163,10 @@ def backend_from_env():
 class PersistentRooms(dict):
     """A ``dict`` of room_id -> room that saves to and reloads from a store."""
 
-    def __init__(self, backend=None, max_age: float = MAX_AGE_SECONDS):
+    def __init__(self, backend=None, max_age: float = MAX_AGE_SECONDS, on_new_room=None):
         super().__init__()
         self.backend = backend
+        self.on_new_room = on_new_room      # called once when a room is first stored
         self.max_age = max_age
         self._digests: Dict[str, str] = {}
         self._lock = threading.RLock()
@@ -209,9 +210,15 @@ class PersistentRooms(dict):
         return dict.__getitem__(self, room_id)
 
     def __setitem__(self, room_id, room) -> None:
+        is_new = not dict.__contains__(self, room_id)
         dict.__setitem__(self, room_id, room)
         self._touch(room_id)
         self.save(room_id)
+        if is_new and self.on_new_room is not None:
+            try:
+                self.on_new_room(room)
+            except Exception as exc:
+                log.error("Room %s: new-room hook failed: %s", room_id, exc)
 
     def __delitem__(self, room_id) -> None:
         dict.__delitem__(self, room_id)

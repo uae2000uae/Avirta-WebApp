@@ -41,7 +41,8 @@ def _month_range(first, last):
             y, m = y + 1, 1
 
 
-def bank_dashboard(questions, categories, category_tags=None, tag_defs=None, per_game=5, today=None):
+def bank_dashboard(questions, categories, category_tags=None, tag_defs=None, per_game=5, today=None,
+                   use_counts=None):
     """Everything the Question Bank dashboard shows.
 
     questions      -- iterable of question dicts (question_bank.questions.values())
@@ -52,6 +53,7 @@ def bank_dashboard(questions, categories, category_tags=None, tag_defs=None, per
     today          -- date used for "added in the last 30 days" (tests pass one)
     """
     questions = [q for q in questions if isinstance(q, dict)]
+    use_counts = use_counts or {}       # {question_id: plays} of the account viewing the page
     category_tags = category_tags or {}
     tag_defs = tag_defs or {}
     total = len(questions)
@@ -63,7 +65,7 @@ def bank_dashboard(questions, categories, category_tags=None, tag_defs=None, per
     since = (today or date.today()) - timedelta(days=30)
 
     for q in questions:
-        uses = _int(q.get("use_count"))
+        uses = _int(use_counts.get(q.get("id")))
         total_plays += uses
         active += 1 if _truthy(q.get("active", True)) else 0
         reported += 1 if _truthy(q.get("reported", False)) else 0

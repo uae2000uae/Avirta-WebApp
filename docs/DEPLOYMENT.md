@@ -21,23 +21,70 @@ Cloud Run reads these from **Secret Manager** (mapped in `cloudbuild.yaml`
 | `CUSTOM_AI_API_KEY` | AI option "Your own AI key" (read directly from Secret Manager; not in `--set-secrets`) |
 | `GITHUB_TOKEN` | Pushing question, report and usage data back to GitHub |
 | `SECRET_KEY` | Signs session cookies, so admin logins survive restarts |
-| `ADMIN_PASSWORD` | The admin password (admin access is password only) |
+| `GOOGLE_CLIENT_ID` | Google sign-in: the OAuth client ID |
+| `GOOGLE_CLIENT_SECRET` | Google sign-in: the OAuth client secret |
+| `ADMIN_GOOGLE_EMAIL` | The Google account that gets admin access (several: comma separated) |
 
-### Admin login
+### Sign-in and admin access
 
-Admin access needs only the password; there is no username. The password is
-checked against the `ADMIN_PASSWORD` secret; if that secret is missing, admin
-login is refused. After 5 failed attempts in 15 minutes, that address is locked
-out for 15 minutes.
+People sign in with Google (`contents/accounts/`). Hosts must sign in to start
+a game; players who join from their phones only type a name. There is no admin
+password: the Google account named in `ADMIN_GOOGLE_EMAIL` is the admin, and
+nobody is admin when that secret is missing. If the two client secrets are
+missing, sign-in is hidden and anyone can host (plays then go to one shared
+guest counter).
 
-To change the password, add a new version of the secret, then redeploy (or
-restart the service) so the new value is read:
+One-time setup in the Google Cloud Console (project `avirta-461720`):
+
+1. **APIs & Services → OAuth consent screen**: app name Avirta, your email as
+   support and developer contact, audience External, then publish the app.
+   Only the default scopes are used (`openid`, `email`, `profile`), so Google
+   needs no review.
+2. **APIs & Services → Credentials → Create credentials → OAuth client ID**,
+   type **Web application**. Under **Authorised redirect URIs** add the site
+   address followed by `/auth/google/callback`, once for every address the
+   site is opened at (the Cloud Run `...run.app` address and any custom
+   domain), for example `https://YOUR-SITE/auth/google/callback`.
+3. Store the three values as secrets:
 
 ```bash
-printf '%s' 'NEW-PASSWORD' | gcloud secrets versions add ADMIN_PASSWORD --project=avirta-461720 --data-file=-
+printf '%s' 'CLIENT-ID'     | gcloud secrets create GOOGLE_CLIENT_ID     --project=avirta-461720 --data-file=-
+printf '%s' 'CLIENT-SECRET' | gcloud secrets create GOOGLE_CLIENT_SECRET --project=avirta-461720 --data-file=-
+printf '%s' 'you@gmail.com' | gcloud secrets create ADMIN_GOOGLE_EMAIL   --project=avirta-461720 --data-file=-
 ```
 
-The older `ADMIN_PASSWORD_HASH` secret is no longer used.
+The Cloud Run service account needs **Secret Manager Secret Accessor** on each
+(the same as the existing secrets). The deploy fails if a secret named in
+`cloudbuild.yaml` does not exist, so create them before pushing.
+
+If the site is opened at more than one address, or a proxy changes the host,
+set `PUBLIC_BASE_URL` (for example `https://avirta.example`) so the return
+address sent to Google is always the same.
+
+Running locally with no Google client, the sign-in page offers a **local test
+sign-in** instead. It works only from the same computer, never on Cloud Run,
+and has admin access.
+
+### Accounts and play counts
+
+Each account has its own data store: a profile (name, email, sign-ins, games
+hosted, the questions reported from its games, and room for settings opened to
+users later) and its play counts. On Cloud Run (`ACCOUNT_STORE=firestore`)
+these are the Firestore collections `accounts`, `account_usage` and
+`account_system` in the `avirta-state` database. Locally they are JSON files in
+`datastore/accounts/`, which is never committed or deployed.
+
+A question's play count belongs to the account that hosts the game, and it is
+written the moment the question is used. A question missing from an account's
+counts has never been played by it and counts as 0, so it is among the least
+used. The question files hold no counts.
+
+The first time the admin signs in on the live site, the old shared counts (the
+`use_count` in the question and photo card files plus the old ledgers in
+`datastore/usage/`) are added to the admin account, once. The server then
+removes `use_count` from its own data files and syncs them to GitHub; run
+`git pull` afterwards. The old ledger files are no longer read or written and
+can be deleted from the repository once the admin's counts look right.
 
 ### Tests before deploy
 
@@ -87,8 +134,7 @@ in `nam5`; the app does not touch it.
 The running app commits its own data to `Avirta-1` through one sync
 (`contents/admin_controls/github_sync.py`):
 
-- **What:** every changed data file - questions, reported questions, usage
-  counts (`datastore/usage/`), game logs (`contents/game_events/`), AI batches,
+- **What:** every changed data file - questions, reported questions, game logs (`contents/game_events/`), AI batches,
   and admin settings/presets - in one commit. Unchanged files are skipped;
   source code is never pushed from the server, and nothing is deleted on GitHub.
 - **When:** the **Sync to GitHub** button (Admin → Question Management), every
@@ -111,7 +157,6 @@ contents/questions/**
 questionmanagement/reported_questions/**
 questionmanagement/ai_generated_questions/**
 contents/game_events/**
-datastore/usage/**
 contents/admin_controls/*.json
 ```
 

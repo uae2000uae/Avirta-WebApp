@@ -29,6 +29,7 @@ This document defines the core specifications, design guidelines, and system cod
    - [PRJ-013: Who is the Fastest Game Mode](#prj-013-who-is-the-fastest-game-mode)
    - [PRJ-017: Turn-Based Quiz Stage Games (Survival, The Ladder)](#prj-017-turn-based-quiz-stage-games-survival-the-ladder)
    - [PRJ-019: Photo Wall Game and Photo Cards](#prj-019-photo-wall-game-and-photo-cards)
+   - [PRJ-020: Accounts, Google Sign-in and Per-Account Data](#prj-020-accounts-google-sign-in-and-per-account-data)
 5. [Frontend Polling, Navigation & UI Rules](#5-frontend-polling-navigation--ui-rules)
    - [PRJ-008: Guest Player Navigation Restrictions](#prj-008-guest-player-navigation-restrictions)
    - [PRJ-009: Dynamic Game Board Updates](#prj-009-dynamic-game-board-updates)
@@ -177,7 +178,7 @@ This document defines the core specifications, design guidelines, and system cod
   * **Invalid**: Questions are displayed in ascending order of difficulty (easiest to hardest).
   * **Invalid**: A category with ID "general_knowledge" is displayed as "general_knowledge".
 * **Implementation Requirements**:
-  1. Track how many times each question has been used across game sessions (`use_count`).
+  1. Track how many times each question has been used, per account: the play counts of the account that hosts the game ([PRJ-020](#prj-020-accounts-google-sign-in-and-per-account-data)). A question the account never played counts as 0.
   2. When creating the game board, prioritize questions that have been used the least.
   3. Sort questions within each category from most difficult (highest points) to least difficult (lowest points).
   4. Display category names with spaces instead of underscores and proper title case.
@@ -404,7 +405,7 @@ This document defines the core specifications, design guidelines, and system cod
   3. The board comes from `game_board_creator` (PRJ-012). The points shown for a question are always the question's own points (PRJ-004).
   4. Only the host can run actions, and only the buttons the room currently offers (`_actions()`) are accepted.
   5. The correct answer is sent to the page only after it is revealed.
-  6. A question's `use_count` is incremented once, when its answer is revealed.
+  6. A question's play is counted once for the host's account (PRJ-020), when its answer is revealed.
   7. Every action logs its effects through `add_game_event` with the standard event types (PRJ-006) and persists the room (PRJ-011). New room classes must be listed in `_ALLOWED` in `contents/game_room/room_store.py`.
   8. The play page (`templates/QuizStage/play.html`, `static/js/quizstage.js`) is drawn from the room's `get_state()`, which the central `/api/game_updates/<room_id>` endpoint returns as `game_state` (PRJ-009, PRJ-010).
   9. The create form, the game status log and the winner pop-up follow PRJ-018.
@@ -429,7 +430,7 @@ This document defines the core specifications, design guidelines, and system cod
 * **Implementation Requirements**:
   1. Photo cards live in `contents/photo_cards/cards/<category_id>.json` and their photos in `contents/photo_cards/images/<card_id>.<ext>`; all reading and writing goes through `questionmanagement/photo_cards.py` (`PhotoCardStore`). Card ids are `P` followed by 7 digits and are never reused. Photo cards are never put in `contents/questions`.
   2. Categories are derived from the cards (PRJ-003). A card without its photo file is not playable.
-  3. The wall is built by the central board creator (PRJ-012) from the store, which offers the uploader's reading methods. Play counts go to the usage ledgers (`record_use`), once per card, when its main answer is revealed.
+  3. The wall is built by the central board creator (PRJ-012) from the store, which offers the uploader's reading methods. Play counts go to the host's account (`record_use(card_id, account_id)`, PRJ-020), once per card, when its main answer is revealed.
   4. A photo is served by card id only (`/photowall/photo/<card_id>`). The subject's name, the photo's file name and the credit are never sent to the page before the answer is revealed; the credit (author, licence, source) comes with the answer, behind a small see-through "!" icon in the bottom right corner of the photo that shows it on hover or focus.
   5. The question timer starts when the photo has loaded on the host's screen (`photo_ready`), not when the tile is picked. Zoom, hint and each player's answer are server state in the room, so every screen shows the same thing. A player may only do what `PhotoWallRoom.allows` permits; everything else is the host's.
   6. Only freely reusable photos are stored: public domain, CC0, CC BY or CC BY-SA. Every card keeps the photo's author, licence and source address. Photos are fetched only over https from the hosts listed in `photo_sources.DOWNLOAD_HOSTS`, only as JPEG, PNG or WebP, and only up to `MAX_PHOTO_BYTES`.
@@ -449,6 +450,26 @@ This document defines the core specifications, design guidelines, and system cod
   * Checking licences and keeping credits lets the app reuse photos lawfully.
 
 ---
+
+### PRJ-020: Accounts, Google Sign-in and Per-Account Data
+
+* **Rule**: People sign in with Google, and every account has its own private data store. Everything about accounts lives in `contents/accounts/`.
+* **Who signs in**: hosts must be signed in to open any create-game page (`HOST_ENDPOINTS` in `contents/accounts/routes.py`). Players who join a game never sign in. When Google sign-in is not configured, the rule is off and games use the shared `guest` counter.
+* **Admin**: there is no password. The Google account named in `ADMIN_GOOGLE_EMAIL` is the admin; signing in with it sets `session['admin_authenticated']`, which stays the one flag admin pages check. With no admin email configured, nobody is admin.
+* **Examples**:
+  * **Valid**: Sara hosts a game; the questions played raise only Sara's counts, including when a player answers from a phone.
+  * **Valid**: A host who has never played question Q0000042 has no entry for it; it counts as 0 and is picked before any played question.
+  * **Invalid**: Writing `use_count` into a question or photo card file, or reading it from one.
+  * **Invalid**: Counting a play against whoever sent the request instead of the room's `owner_account_id`.
+* **Implementation Requirements**:
+  1. Sign-in is the server-side redirect flow (`google_auth.py`) with a `state` and a `nonce`; the ID token's audience, issuer, expiry, nonce and verified email are checked. Secrets: `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `ADMIN_GOOGLE_EMAIL`.
+  2. The account store (`store.py`) is Firestore on Cloud Run (`ACCOUNT_STORE=firestore`) and JSON files in `datastore/accounts/` elsewhere. Account data is never committed, synced to GitHub or deployed.
+  3. A profile holds: id, email, name, picture, locale, role, created_at, last_login_at, login_count, games_hosted, games_by_type, last_game_at, reports, settings and game_settings. `settings` and `game_settings` are the place for anything opened to users later (`session.game_setting()` reads an account's own value, falling back to the site-wide one).
+  4. Play counts are `{question_id: plays}` per account (`usage.py`). Entries are created only when a question is first played; a missing entry is 0. Photo card ids share the same map.
+  5. Every room stores `owner_account_id` (set from the signed-in host when the room is created; it is saved and restored with the room). Counting and least-used selection always use it: `increment_use_count(question_id, account_id)`, `record_use(card_id, account_id)`, `least_used_first(questions, account_id)`.
+  6. Pages that show play counts (Question Bank, the category list, Photo Cards, My account) show the counts of the account viewing them.
+  7. The old shared counts are moved into the admin account once, at the admin's first sign-in (`migration.py`), guarded by a flag in the store. Only then, and only on the live server, is `use_count` removed from the data files.
+  8. The local test sign-in (`/auth/local`) must stay refused on Cloud Run, when Google sign-in is configured, and from any other computer.
 
 ## 5. Frontend Polling, Navigation & UI Rules
 
@@ -608,7 +629,7 @@ This document defines the core specifications, design guidelines, and system cod
   * `push_all_amended_questions_async(commit_message=None, detach=True)` — push all `contents/questions/*.json` via the API. Fire-and-forget when `detach=True`.
   * `push_files_async(rel_paths, commit_message=None, detach=True)` — push an explicit list of files.
   * `push_reports_async(commit_message=None, detach=True, include_questions=True)` — push all `questionmanagement/reported_questions/*.json` (plus the question files carrying the `reported` flag).
-  * `push_usage_ledger_async(commit_message=None, detach=True)` — push ONLY this instance's usage-count ledger (`datastore/usage/usage_<INSTANCE_ID>.json`). Conflict-free; used by end/reset game.
+  * `push_usage_ledger_async(commit_message=None, detach=True)` — kept for the end/reset game call sites; it now runs the general data sync (play counts are no longer files, see PRJ-020).
   * `push_to_github(commit_message=None, detach=False)` — one-call convenience helper.
   * `GitHubIntegration` — client class; always check `.token` before pushing.
   * `get_push_progress()` — thread-safe progress dict used for status polling.
@@ -646,7 +667,7 @@ This document defines the core specifications, design guidelines, and system cod
   4. Question-sync and full-source pushes must keep separate progress state and separate status endpoints.
   5. This Trigger Map must be updated whenever a call site is added or removed.
   6. Every commit this module makes carries a `[skip ci]` token so question-data syncs never trigger a Cloud Run redeploy — defense-in-depth alongside the Cloud Build `ignoredFiles` filter for `contents/questions/**`. The native full-source push (`git_push_helper.py`) intentionally omits it so code pushes still deploy.
-  7. `use_count` is NOT stored via whole-file replace. It lives in per-instance grow-only ledgers under `datastore/usage/` (`usage_<INSTANCE_ID>.json`); each instance writes only its own file (conflict-free), and effective `use_count` = file base + sum of all ledgers (applied in memory by `QuestionBank.load_questions`). Increments go through `usage_ledger.increment()`; question files no longer churn on play. `datastore/usage/**` is in the trigger `ignoredFiles`. An optional single-writer `usage_ledger.rollup_into_question_files()` folds ledgers back into the question files and compacts them.
+  7. Play counts are not in the repository at all. They belong to accounts (PRJ-020) and live in the account store; the question and photo card files hold no `use_count`. The old ledgers under `datastore/usage/` are history only: nothing writes them.
   8. Pushing is only half of the sync: because data commits carry `[skip ci]`, a running server never gets them by redeploy. Reading them back is required by [PRJ-017](#prj-017-github-data-is-live-in-every-session).
 * **Rationale**:
   * The token-based REST API works on Cloud Run, where the `git` binary and credentials are unavailable.

@@ -29,7 +29,7 @@ A card:
       "photo": {"file", "width", "height", "focus": [x, y],   # focus 0..1: where a zoomed view looks
                 "author", "license", "license_url", "source_url"},
       "source": {"title", "url"},       # the encyclopedia article the questions come from
-      "language": "english", "active": true, "use_count": 0, "created_at": "..."
+      "language": "english", "active": true, "created_at": "..."
       "ar": {"question", "options", "correct_answer", "acceptable_answers", "explanation", "hint",
              "bonus": {"question", "options", "correct_answer", "acceptable_answers", "explanation"}}
     }
@@ -242,13 +242,6 @@ class PhotoCardStore:
                     if isinstance(card, dict) and ID_PATTERN.match(str(card.get('id', ''))):
                         card['category_id'] = name[:-5]
                         cards[card['id']] = card
-        try:
-            from questionmanagement.usage_ledger import get_totals
-            totals = get_totals()
-        except Exception:
-            totals = {}
-        for card_id, card in cards.items():
-            card['use_count'] = int(card.get('use_count', 0) or 0) + int(totals.get(card_id, 0) or 0)
         with self._lock:
             self.questions = cards
         return len(cards)
@@ -349,7 +342,7 @@ class PhotoCardStore:
                 'bonus': bonus, 'photo': photo,
                 'source': card.get('source') or {},
                 'language': str(card.get('language') or 'english'),
-                'active': True, 'use_count': 0,
+                'active': True,
                 'created_at': datetime.now().isoformat(timespec='seconds'),
             }
             # The same questions in the other language, when given and consistent.
@@ -466,19 +459,17 @@ class PhotoCardStore:
             return True
 
     def _write_category(self, category_id: str, extra: Optional[Dict[str, Any]] = None) -> None:
-        """Rewrite one category file from memory (plus ``extra``). Play counts stay in the ledgers."""
-        try:
-            from questionmanagement.usage_ledger import get_totals
-            totals = get_totals()
-        except Exception:
-            totals = {}
+        """Rewrite one category file from memory (plus ``extra``). Play counts are
+        kept per account (contents/accounts), never in the card files."""
         cards = [c for c in self.questions.values() if c.get('category_id') == category_id]
         if extra:
             cards.append(extra)
+        # A count from before accounts stays until it has been moved (migration.py).
+        from contents.accounts.migration import counts_moved
+        drop = ('category_id', 'use_count') if counts_moved() else ('category_id',)
         rows = []
         for card in sorted(cards, key=lambda c: c['id']):
-            row = {k: v for k, v in card.items() if k != 'category_id'}
-            row['use_count'] = max(0, int(row.get('use_count', 0) or 0) - int(totals.get(card['id'], 0) or 0))
+            row = {k: v for k, v in card.items() if k not in drop}
             rows.append(row)
         os.makedirs(self.cards_dir, exist_ok=True)
         path = os.path.join(self.cards_dir, f'{category_id}.json')
@@ -490,11 +481,11 @@ class PhotoCardStore:
             json.dump(rows, fh, ensure_ascii=False, indent=1)
 
 
-def record_use(card_id: str) -> None:
-    """Count one play of a card in this instance's usage ledger (never raises)."""
+def record_use(card_id: str, account_id: Optional[str] = None) -> None:
+    """Count one play of a card for the account that hosts the game (never raises)."""
     try:
-        from questionmanagement.usage_ledger import increment
-        increment(card_id, 1)
+        from contents.accounts import usage
+        usage.record_use(account_id, card_id)
     except Exception:
         pass
 

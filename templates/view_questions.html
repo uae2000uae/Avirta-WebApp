@@ -59,7 +59,7 @@
                         <td>{{ question.question }}</td>
                         <td>{{ question.type }}</td>
                         <td>{{ question.points }}</td>
-                        <td>{{ question.use_count|default(0) }}</td>
+                        <td>{{ use_counts.get(question.id, 0) }}</td>
                         <td class="question-actions">
                             <a href="{{ url_for('edit_question', question_id=question.id) }}" class="edit-icon" title="Edit Question">
                                 <i class="fas fa-edit"></i>

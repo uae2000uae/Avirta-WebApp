@@ -35,8 +35,7 @@ def bilingual(subject, points=100, arabic=True, **arabic_changes):
 
 @pytest.fixture()
 def store(tmp_path, monkeypatch):
-    monkeypatch.setattr("questionmanagement.usage_ledger.get_totals", lambda: {})
-    monkeypatch.setattr(game, "record_use", lambda card_id: None)
+    monkeypatch.setattr(game, "record_use", lambda *a, **k: None)
     s = PhotoCardStore(str(tmp_path / "photo_cards"))
     for i, points in enumerate([100, 200, 300]):
         assert s.add_card("sights", bilingual(f"Sight {i}", points), JPEG, ".jpg")

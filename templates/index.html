@@ -47,4 +47,11 @@
             <p>Turn over a photo and answer a question about it. Zoom out or take a hint for fewer points.</p>
         </a>
     </div></div>
+
+    {# Shown by static/js/install.js only where the app can be installed. #}
+    <div class="install-bar" data-install-wrap hidden>
+        <i class="fas fa-mobile-screen-button install-bar-icon" aria-hidden="true"></i>
+        <span class="install-bar-text">{{ bi('Play Avirta as an app on your phone', 'العب أفيرتا كتطبيق على هاتفك') }}</span>
+        <button type="button" class="button primary" data-action="install-app" hidden>{{ bi('Install app', 'ثبّت التطبيق') }}</button>
+    </div>
 {% endblock %}

@@ -37,7 +37,7 @@ def quiet(monkeypatch):
     monkeypatch.setattr(gsm, "add_event", lambda *a, **k: True)
     monkeypatch.setattr(gsm, "persist_game_room", lambda *a, **k: True)
     monkeypatch.setattr(app_module, "increment_use_count", lambda *a, **k: None)
-    monkeypatch.setattr("contents.quiz_stage.quiz_room.increment_use_count", lambda qid: None)
+    monkeypatch.setattr("contents.quiz_stage.quiz_room.increment_use_count", lambda *a, **k: None)
     monkeypatch.setattr("contents.fastest.fastest_game_room.increment_use_count", lambda *a, **k: None)
     monkeypatch.setattr("contents.thehive.hex_game_room.increment_use_count", lambda *a, **k: None)
 
@@ -202,8 +202,7 @@ def test_photo_wall_shows_the_open_photo_on_phones(table, tmp_path, monkeypatch)
     from contents.photowall.photowall_game_room import PhotoWallRoom
     from questionmanagement.photo_cards import PhotoCardStore
     from tests.test_photo_wall import JPEG, card
-    monkeypatch.setattr("questionmanagement.usage_ledger.get_totals", lambda: {})
-    monkeypatch.setattr(game, "record_use", lambda card_id: None)
+    monkeypatch.setattr(game, "record_use", lambda *a, **k: None)
     store = PhotoCardStore(str(tmp_path / "photo_cards"))
     for i, points in enumerate([100, 200, 300]):
         assert store.add_card("Test Sights", card(f"Sight {i}", points), JPEG, ".jpg")

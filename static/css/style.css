@@ -297,7 +297,6 @@ footer p { margin: 0; }
     justify-content: flex-end;
     gap: var(--s-1) var(--s-2);
 }
-.admin-login-container { position: relative; }
 .zoom-controls { display: inline-flex; align-items: center; gap: 2px; }
 .zoom-controls .zoom-label { font-size: var(--fs-1); color: var(--muted); margin-inline-end: 4px; }
 
@@ -813,25 +812,6 @@ input[type="file"] { border-style: dashed; cursor: pointer; }
 .actions { margin: var(--s-4); display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; }
 
 /* Admin header login */
-.admin-login-dropdown {
-    position: absolute;
-    top: calc(100% + 6px);
-    right: 0;
-    inset-inline-end: 0;
-    z-index: 1001;
-    display: none;
-    width: 260px;
-    padding: var(--s-3);
-    border-radius: var(--r-6);
-    text-align: start;
-    background: var(--hairline) top / 100% 1px no-repeat, var(--surface);
-    outline: 1px solid var(--line);
-    outline-offset: -1px;
-}
-.admin-login-dropdown.show { display: block; animation: modal-in var(--t-2) var(--ease); }
-.admin-login-dropdown form { display: block; padding: 0; background: none; outline: none; }
-.admin-login-dropdown label { font-size: var(--fs-2); color: var(--muted); }
-.admin-login-dropdown .form-group { display: block; margin-bottom: var(--s-1); }
 
 /* Admin settings helpers */
 .info-icon {
@@ -3312,3 +3292,53 @@ html.same-page body.game h1, html.same-page body.game .fastest-head, html.same-p
 /* Who pressed first, with Right / Wrong for the host: a normal card under the question. */
 .buzz-panel { text-align: center; }
 .buzz-who { margin: 0 0 var(--s-2); font-size: var(--fs-5); }
+
+/* Accounts: the header chip, the sign-in card and the account page
+   (templates/signin.html, templates/account.html). */
+.account-nav { display: inline-flex; align-items: center; gap: var(--s-2); }
+.account-chip {
+    display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 10px 0 2px;
+    border-radius: var(--r-pill); color: var(--text); text-decoration: none; font-size: var(--fs-2);
+    background: var(--raised); outline: 1px solid var(--line); outline-offset: -1px;
+}
+.account-chip:hover { outline-color: var(--accent-1); }
+.account-chip:focus-visible { outline: 2px solid var(--accent-1); outline-offset: 2px; }
+.account-chip img, .account-chip > i { width: 28px; height: 28px; border-radius: 50%; }
+.account-chip > i { display: grid; place-items: center; color: var(--muted); }
+.account-chip-name { max-width: 12ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.signin-card { max-width: 460px; text-align: center; }
+.signin-note { margin: 0 0 var(--s-2); color: var(--muted); }
+.signin-google { display: inline-flex; align-items: center; gap: var(--s-2); margin: var(--s-3) 0; padding: 10px 22px; font-size: var(--fs-4); }
+.signin-hint { margin: var(--s-2) 0 0; font-size: var(--fs-2); color: var(--muted); }
+.account-head {
+    display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); padding: var(--s-3) var(--s-4);
+    border-radius: var(--r-6); background: var(--edge-hi), var(--surface); outline: 1px solid var(--line); outline-offset: -1px;
+}
+.account-photo { width: 64px; height: 64px; border-radius: 50%; flex: none; }
+.account-photo-blank { display: grid; place-items: center; font-size: var(--fs-6); color: var(--muted); background: var(--raised); }
+.account-who { display: flex; flex-direction: column; gap: 2px; flex: 1 1 220px; min-width: 0; overflow-wrap: anywhere; }
+.account-who strong { font-size: var(--fs-5); }
+.account-meta { font-size: var(--fs-2); color: var(--muted); }
+.account-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); }
+.account-lead, .account-empty { color: var(--muted); }
+.account-lead { margin: var(--s-3) 0 0; }
+.table-scroll { overflow-x: auto; }
+.account-table th[scope="row"] { color: var(--text); background: none; font-weight: 600; }
+.account-table .num { text-align: end; font-variant-numeric: tabular-nums; }
+.account-share { display: flex; align-items: center; gap: var(--s-2); min-width: 150px; }
+.account-share .progress-bar-container { flex: 1; margin: 0; height: 8px; }
+.account-share span { min-width: 5ch; text-align: end; font-variant-numeric: tabular-nums; font-size: var(--fs-2); color: var(--muted); }
+.qb-hero .progress-bar-container { margin: var(--s-2) 0 var(--s-1); }
+.account-games { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+
+/* Install as an app (static/js/install.js shows these only where it is possible). */
+.install-bar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--s-2) var(--s-3);
+    max-width: 640px; margin: var(--s-4) auto 0; padding: var(--s-3) var(--s-4); border-radius: var(--r-6);
+    background: var(--edge-hi), var(--surface); outline: 1px solid var(--line); outline-offset: -1px;
+}
+.install-bar[hidden], .install-app[hidden] { display: none; }
+.install-bar-icon { font-size: var(--fs-6); color: var(--accent-ink); }
+.install-bar-text { flex: 1 1 200px; }
+.settings-panel .install-app { display: flex; align-items: center; gap: var(--s-1); width: 100%; margin-bottom: var(--s-2); justify-content: center; }
+.settings-panel .install-app[hidden] { display: none; }

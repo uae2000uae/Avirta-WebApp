@@ -270,21 +270,6 @@ class QuestionUploader:
                     except (json.JSONDecodeError, IOError) as e:
                         print(f"Error loading questions from {filename}: {e}")
 
-        # Add the plays recorded in the usage ledgers. The question files hold
-        # only a base count and are not rewritten on each play, so without this
-        # the boards would always see the same "least used" questions.
-        try:
-            from questionmanagement.usage_ledger import get_totals
-            totals = get_totals()
-            self._ledger_extra = {}
-            for question_id, question in self.questions.items():
-                extra = totals.get(question_id)
-                if extra:
-                    question["use_count"] = int(question.get("use_count", 0) or 0) + int(extra)
-                    self._ledger_extra[question_id] = int(extra)
-        except Exception as e:
-            print(f"usage ledger overlay skipped: {e}")
-
         return count
 
     def remove_duplicate_questions(self):
@@ -410,7 +395,7 @@ class QuestionUploader:
         """
         category_id = question_data.get("category_id", "general")
         file_path = os.path.join(self.storage_path, f"{category_id}.json")
-        question_data = _without_ledger_uses(question_data, getattr(self, "_ledger_extra", {}).get(question_id, 0))
+        question_data = _without_use_count(question_data)
 
         try:
             # Load existing category file if it exists
@@ -442,11 +427,18 @@ class QuestionUploader:
             print(f"Error saving question {question_id}: {e}")
 
 
-def _without_ledger_uses(question_data, extra):
-    """Copy of the question for writing to its file: the plays counted in the
-    usage ledgers are taken off again, so the file keeps only its base count."""
-    if not extra:
+def _without_use_count(question_data):
+    """Copy of the question for writing to its file, without a play count: play
+    counts belong to accounts (contents/accounts), never to the question files.
+
+    One exception: a count from before accounts existed stays in the file until
+    it has been moved into the admin account (contents/accounts/migration.py),
+    so saving a question never drops it."""
+    if "use_count" not in question_data:
+        return question_data
+    from contents.accounts.migration import counts_moved
+    if not counts_moved():
         return question_data
     data = dict(question_data)
-    data["use_count"] = max(0, int(data.get("use_count", 0) or 0) - int(extra))
+    del data["use_count"]
     return data

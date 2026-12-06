@@ -15,6 +15,7 @@
     <meta name="color-scheme" content="light dark">
     {% include "_theme_boot.html" %}
     <title>{% block title %}Avirta{% endblock %}</title>
+    {% include "_app_meta.html" %}
     <!-- Common CSS files --><!-- Common JavaScript files -->
     <meta name="csrf-token" content="{{ csrf_token }}">
     <script src="{{ url_for('static', filename='js/csrf.js') }}"></script>
