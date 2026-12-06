@@ -75,6 +75,7 @@ class PhotoWallRoom(QuizStageRoom):
     GAME_KEY = 'photowall'
     GAME_TITLE = 'Photo Wall | جدار الصور'
     PLAY_ENDPOINT = 'photowall_play'
+    SHOW_PROGRESS = False        # no "Question 3 / 15" row on the game card, on any screen
     # On their turn a player picks the tile and takes the helps (zoom out, hint) themselves.
     PLAYER_ACTIONS = ('pick', 'choose', 'zoom_out', 'hint')
     # Defaults for rooms saved before these settings existed (restored after a deploy).

@@ -268,10 +268,20 @@
 
       if (state.photo) {
         var frame = make('div', 'photo-frame', null, { id: 'stage-photo' });
-        // The frame has the photo's own shape, so zooming crops the same part on every screen.
-        if (state.photo.width && state.photo.height) frame.style.aspectRatio = state.photo.width + ' / ' + state.photo.height;
+        // The frame always has the photo's own shape (style.css sizes it from
+        // --photo-ratio), so zooming crops the same part on every screen.
+        var shape = function (w, h) {
+          if (!w || !h) return;
+          frame.style.aspectRatio = w + ' / ' + h;
+          frame.style.setProperty('--photo-ratio', String(w / h));
+        };
+        shape(state.photo.width, state.photo.height);
         var picture = make('img', '', null, { alt: 'The photo for this question', draggable: 'false' });
-        picture.addEventListener('load', photoReady);
+        picture.addEventListener('load', function () {
+          // The photo's own size wins: the card may not know it, or know it wrongly.
+          shape(picture.naturalWidth, picture.naturalHeight);
+          photoReady();
+        });
         picture.addEventListener('error', photoReady);            // a broken photo must not hold the game
         picture.src = '/photowall/photo/' + encodeURIComponent(state.photo.card)
           + (state.photo.version ? '?v=' + encodeURIComponent(state.photo.version) : '');

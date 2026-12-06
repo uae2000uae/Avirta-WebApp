@@ -16,7 +16,8 @@
     var players = JSON.stringify(state.players);
     if (players !== shown) {
       shown = players;
-      while (list.firstChild) list.removeChild(list.firstChild);
+      // Only the player buttons are redrawn; the note at the top of the box stays.
+      Array.prototype.forEach.call(list.querySelectorAll('.seat-button'), function (b) { list.removeChild(b); });
       state.players.forEach(function (player) {
         var btn = document.createElement('button');
         btn.dir = 'auto';
@@ -32,7 +33,7 @@
           btn.disabled = true;
           btn.setAttribute('aria-disabled', 'true');
         }
-        list.appendChild(btn);
+        list.insertBefore(btn, document.getElementById('seat-none'));   // the buttons stay above the 'all taken' note
       });
     }
     show('seat-none', !state.seats.length);

@@ -1849,6 +1849,10 @@ button.question-button.is-picked.is-picked, button.question-button.is-picked.is-
    see-through with a hairline ring; the credit shows above it while the
    pointer is on it (or it has focus). Light on purpose, so it works on any photo. */
 .photo-frame { position: relative; }
+/* The host's photo: the frame always has the photo's shape. Its height is
+   capped and its width follows from the photo's ratio (--photo-ratio, set by
+   quizstage.js), never wider than the card. */
+#stage-photo { height: auto; aspect-ratio: var(--photo-ratio, 4 / 3); width: min(100%, calc(clamp(180px, 40vh, 440px) * var(--photo-ratio, 1.3333))); }
 .photo-info {
     position: absolute; bottom: var(--s-1); right: var(--s-1); z-index: 1;
     display: grid; place-items: center; width: 13px; height: 13px; min-height: 0; margin: 0; padding: 0;
@@ -1909,7 +1913,7 @@ form.typed-answer input { max-width: 320px; margin: 0; }
    its answers the right, so a photo question still fits one screen. */
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) { display: grid; grid-template-columns: 44% minmax(0, 1fr); column-gap: var(--s-2); align-items: start; }
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) > * { grid-column: 2; }
-html.fit-stage .quiz-page #stage-question > .photo-frame { grid-column: 1; grid-row: 1 / span 7; width: 100%; height: auto; max-height: 200px; margin: 0; }
+html.fit-stage .quiz-page #stage-question > .photo-frame { grid-column: 1; grid-row: 1 / span 7; align-self: center; justify-self: center; width: min(100%, calc(200px * var(--photo-ratio, 1.3333))); height: auto; max-height: none; margin: 0; }
 /* The hint and the credit sit under the photo, where the left column has room. */
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) > #stage-photo-note { grid-column: 1; grid-row: 8; margin-top: var(--s-1); }
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) .question-text { padding: var(--s-1) var(--s-2); font-size: var(--fs-4); }
@@ -1985,10 +1989,16 @@ html.fit-stage .quiz-photowall .question-text { font-size: var(--fs-3); }
     html:not(.fit-stage) .quiz-photowall .has-photo > .quiz-stage:has(.photo-frame) { display: grid; grid-template-columns: minmax(0, 50%) minmax(0, 1fr); column-gap: var(--s-3); align-content: start; }
     html:not(.fit-stage) .quiz-photowall .has-photo > .quiz-stage:has(.photo-frame) > *, html:not(.fit-stage) .quiz-photowall .has-photo #stage-question:has(.photo-frame) > * { grid-column: 2; }
     html:not(.fit-stage) .quiz-photowall .has-photo #stage-question:has(.photo-frame) { display: contents; }
-    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question > .photo-frame { grid-column: 1; grid-row: 1 / span 12; align-self: stretch; width: 100%; height: auto; min-height: min(62vh, 560px); max-height: none; aspect-ratio: auto !important; margin: 0; }
-    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question > .photo-frame img { position: absolute; inset: 0; }   /* fills the card height, never sets it */
+    /* The photo keeps its own shape: as wide as the left half allows, as tall as
+       the screen allows (the width follows from the photo's ratio), centred top to bottom. */
+    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question > .photo-frame { grid-column: 1; grid-row: 1 / span 12; align-self: center; justify-self: center; width: min(100%, calc(min(72vh, 640px) * var(--photo-ratio, 1.3333))); height: auto; min-height: 0; max-height: none; margin: 0; }
     html:not(.fit-stage) .quiz-photowall .has-photo #stage-question:has(.photo-frame) .form-options { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question:has(.photo-frame) .level-row { grid-template-columns: max-content minmax(0, 1fr) max-content; padding-inline: 0; font-size: var(--fs-2); }
+    /* The game card's middle column gets most of the width: the labels on each
+       side take 15% (plus their 10px sides). Difficulty lines up with the Turn
+       and Category rows above it: the same columns, the same text size. */
+    html:not(.fit-stage) .quiz-photowall .has-photo .quiz-stage .info-table th { width: 15%; }
+    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question:has(.photo-frame) .level-row { grid-template-columns: calc(15% + 2 * var(--s-2)) minmax(0, 1fr) calc(15% + 2 * var(--s-2)); column-gap: 0; padding-inline: 0; font-size: var(--fs-3); }
+    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question:has(.photo-frame) .level-row > * { padding-inline: var(--s-2); }
 }
 /* The card grows and shrinks fast (a view transition, quizstage.js). */
 .quiz-photowall .quiz-stage { view-transition-name: pw-stage; }
@@ -3171,7 +3181,10 @@ html.same-page body.game h1, html.same-page body.game .fastest-head, html.same-p
 .player-stage .info-table { margin: 0; }
 .player-question { margin: 0; }
 .player-question:not([hidden]), .player-board:not([hidden]) { animation: enter var(--t-3) var(--ease); }
-.player-stage .question-text { margin: 0; font-size: var(--fs-5); }
+.player-stage .question-text { margin: 0; font-size: 20px; }
+/* The phone's info table (Category, Difficulty, Question, Points): smaller text than the host's. */
+.player-page .info-table th { font-size: var(--fs-2); }
+.player-page .info-table td { font-size: var(--fs-3); }
 .player-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: stretch; gap: var(--s-2); margin-top: var(--s-3); }   /* two answers a row */
 .player-choices .option-button { width: 100%; max-width: none; min-height: 52px; margin: 0; }
 .player-typed { display: flex; gap: var(--s-2); margin-top: var(--s-2); }
@@ -3285,6 +3298,58 @@ html.same-page body.game h1, html.same-page body.game .fastest-head, html.same-p
 /* The end: the winner, with the scores under the name. A long table scrolls inside. */
 .player-winner .winner-banner { display: flex; flex-direction: column; max-height: calc(100dvh - 2 * var(--s-4)); }
 .player-winner-scores { min-height: 0; margin-top: var(--s-3); overflow-y: auto; }
+
+/* Joined players' screens (picking a player, then playing): every space above
+   and below things is 5px, so the phone screen is short. Widths and order stay
+   the same; host pages are not touched (everything is under .seat-picker or
+   .player-page). */
+.join-room-section.seat-picker { margin-bottom: 5px; }
+.seat-picker .page-title { margin-bottom: 5px; }
+.seat-picker p.muted, .seat-picker .field-error { margin-block: 5px; }
+.seat-picker .home-subhead { margin-top: 5px; }
+.seat-picker .seat-list { margin-block: 5px; padding-block: 5px; row-gap: 5px; }
+.seat-picker .seat-waiting { margin-block: 5px; padding-block: 5px; }
+.seat-picker .seat-waiting p { margin-bottom: 5px; }
+.seat-picker .join-form { margin-block: 5px; padding-block: 5px; row-gap: 5px; }
+.seat-picker .join-form input { margin-bottom: 5px; padding-block: 5px; }
+.seat-picker .form-actions { margin-top: 5px; }
+.seat-picker .join-form .form-actions { margin-top: 0; }   /* the form's own 5px gap is the space */
+.seat-picker .seat-list .seat-button { margin-block: 0; }
+.seat-picker .seat-button { min-height: 0; }
+.seat-picker .button, .seat-picker button { margin-block: 0; }
+.player-page .question-button { min-height: 0; padding-block: 5px; }
+.seat-picker .button, .seat-picker button { padding-block: 5px; }
+
+#main:has(> .player-page) { padding-block: 5px; }
+.player-page, .player-stage, .player-actions { row-gap: 5px; }
+.player-page .player-status, .player-page .player-out, .player-page .player-flash { padding-block: 5px; }
+.player-page .player-events .muted { margin-block: 5px; }
+.player-page .player-question { padding-block: 5px; }
+.player-page .question-text { padding-block: 5px; }
+.player-page .player-choices { margin-top: 5px; row-gap: 5px; }
+.player-page .player-choices .option-button { min-height: 40px; padding-block: 5px; }
+.player-page .player-actions > * { min-height: 40px; padding-block: 5px; }
+.player-page .player-tools .tool-group-label { margin-block: 0; }
+.player-page .player-tools { row-gap: 5px; }
+.player-page .player-buzz-btn { margin-block: 5px; }
+.player-page .player-buzz-note { margin-block: 5px; padding-block: 5px; }
+.player-page .player-timer .timer-container p, .player-page .player-timer .timer-container h4 { margin-block: 5px; }
+.player-page .player-typed, .player-page .player-hint, .player-page .player-answer { margin-top: 5px; }
+.player-page .player-hint, .player-page .player-answer { padding-block: 5px; }
+.player-page .player-hex-legend { margin-bottom: 5px; }
+.player-page .player-hex { padding-block: 5px; }
+
+/* The note at the top of a seat picker box: one full row, above the buttons or the name. */
+.seat-picker p.seat-note { grid-column: 1 / -1; margin: 0; }
+.seat-picker #seat-none { text-align: center; }
+
+/* Every card on the joined players' screens: 20px above and below, outside and inside. */
+.seat-picker .seat-list, .seat-picker .join-form, .seat-picker .seat-waiting,
+.player-page .player-out, .player-page .player-flash, .player-page .player-answer,
+.player-page .player-buzz-note, .player-page .player-hex { margin-block: 20px; padding-block: 20px; }
+/* The board's category column and the Tools box keep the tighter spacing above
+   (no outer margin, 5px inside); the status box and the question card get 10px inside. */
+.player-page .player-status, .player-page .player-question { padding-block: 10px; }
 
 /* A phone on its side: the stage on the left, the game status on the right. */
 @media (orientation: landscape) and (max-height: 520px) {

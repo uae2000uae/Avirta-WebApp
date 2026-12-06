@@ -23,8 +23,8 @@
     <p class="field-error" id="seat-rejected" role="alert" {% if not state.request or state.request.status != 'rejected' %}hidden{% endif %}>{{ bi('The host did not let you in.', 'لم يوافق المضيف على انضمامك.') }}</p>
 
     <h2 class="home-subhead">{% if teams %}{{ bi('Play for a team', 'العب عن فريق') }}{% else %}{{ bi('Take over a player', 'تحكّم بلاعب') }}{% endif %}</h2>
-    <p class="muted">{% if teams %}One phone controls each team.{% else %}Everyone in the game. Tap a free player to play as them right away; grey ones are taken.{% endif %}</p>
     <form action="{{ url_for('join_claim', room_id=room_id) }}" method="post" class="seat-list" id="seat-list">
+        <p class="muted seat-note">{% if teams %}One phone controls each team.{% else %}Everyone in the game. Tap a free player to play as them right away; grey ones are taken.{% endif %}</p>
         {# Every player in the game; one the host plays or another phone holds is grey and cannot be tapped. #}
         {% for player in state.players %}
         {% if player.free %}
@@ -33,14 +33,14 @@
         <button type="button" class="button secondary seat-button" dir="auto" disabled aria-disabled="true">{{ player.name }}</button>
         {% endif %}
         {% endfor %}
+        <p class="muted seat-note" id="seat-none" {% if state.seats %}hidden{% endif %}>{{ bi('Every player is taken right now.', 'كل اللاعبين مأخوذون الآن.') }}</p>
     </form>
-    <p class="muted" id="seat-none" {% if state.seats %}hidden{% endif %}>{{ bi('Every player is taken right now.', 'كل اللاعبين مأخوذون الآن.') }}</p>
 
     {% if not teams %}
     <div id="seat-new" {% if not state.can_request or (state.request and state.request.status == 'waiting') %}hidden{% endif %}>
         <h2 class="home-subhead">{{ bi('Join as a new player', 'انضم كلاعب جديد') }}</h2>
-        <p class="muted">The host gets a request and lets you in from their screen.</p>
         <form action="{{ url_for('join_request', room_id=room_id) }}" method="post" class="join-form" novalidate>
+            <p class="muted seat-note">The host gets a request and lets you in from their screen.</p>
             <div class="field">
                 <label for="player_name">Your name</label>
                 <input type="text" id="player_name" name="player_name" required maxlength="24" placeholder="Enter your name"

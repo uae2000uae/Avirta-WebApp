@@ -42,7 +42,7 @@
                 <table class="info-table room-info">
                     <tbody>
                         <tr><th scope="row" class="info-en">Host</th><td dir="auto">{{ room.host }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">المضيف</th></tr>
-                        <tr><th scope="row" class="info-en">Question</th><td id="stage-progress"></td><th scope="row" class="info-ar" lang="ar" dir="rtl">السؤال</th></tr>
+                        <tr{% if not state.progress %} hidden{% endif %}><th scope="row" class="info-en">Question</th><td id="stage-progress"></td><th scope="row" class="info-ar" lang="ar" dir="rtl">السؤال</th></tr>
                     </tbody>
                     <tbody id="stage-chips"></tbody>
                 </table>

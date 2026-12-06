@@ -25,6 +25,8 @@
   var joinedCount = (view.joined || []).length;   // who is in the game; more later: the join sound
   var holdUntil = 0;
   var TOOL_ICONS = { change: 'fa-shuffle', extend: 'fa-stopwatch', pull: 'fa-hand', double: 'fa-angles-up' };
+  // Moves drawn as the main (primary) button on the phone: The Ladder's Climb.
+  var PRIMARY_ACTIONS = { climb: true };
 
   /* ---- small helpers ------------------------------------------------------ */
   function byId(id) { return document.getElementById(id); }
@@ -367,7 +369,7 @@
         tools.appendChild(tool);
         return;
       }
-      var btn = makeBi('button', kinds[item.kind] || 'button', item.label, { type: 'button' });
+      var btn = makeBi('button', PRIMARY_ACTIONS[item.id] ? 'button primary' : (kinds[item.kind] || 'button'), item.label, { type: 'button' });
       press(btn);
       box.appendChild(btn);
     });

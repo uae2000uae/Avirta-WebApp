@@ -46,6 +46,7 @@ class FastestGameRoom(GameRoom):
     buzz_locked = ()            # players who answered this question wrong: they sit it out
     question_started_at = 0     # when the question was revealed (the clock the phones show)
     buzz_paused_at = 0          # the clock stands still while a player answers
+    buzz_judged_right = False   # the host pressed Correct for the player who pressed first
     finished = False            # the host closed the last question
     awarded_to = None           # who got the current question's points
 
@@ -210,6 +211,7 @@ class FastestGameRoom(GameRoom):
         self.buzz_winner = None
         self.buzz_locked = []
         self.buzz_paused_at = 0
+        self.buzz_judged_right = False
 
     def buzz_open(self):
         """True while the question is showing and nobody is answering."""
@@ -241,6 +243,7 @@ class FastestGameRoom(GameRoom):
         if not player or self.answer_revealed:
             return None
         self.reveal_answer()
+        self.buzz_judged_right = True
         return player
 
     def everyone_locked(self):

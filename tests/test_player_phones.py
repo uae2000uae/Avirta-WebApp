@@ -300,11 +300,31 @@ def test_fastest_first_press_wins_and_a_wrong_answer_reopens_the_button(table):
     host.post("/fastest/buzz_result", room_id="fastest_p1", result="correct")
     assert room.answer_revealed and room.player_scores.get("Omar", 0) == 0     # the answer shows first
     page = host.client.get("/fastest/play/fastest_p1").get_data(as_text=True)
-    assert "data-auto-award" in page                               # the host's page presses Omar's name
+    assert 'data-sfx="points" data-auto-award' in page                               # the host's page presses Omar's name
     host.post("/fastest/award_points", room_id="fastest_p1", player_name="Omar")
     over = omar.view()
     assert room.player_scores["Omar"] == 100 and over["question"]["answer"] == "A"
     assert over["over"] and over["winners"] == ["Omar"] and over["winner_score"] == 100
+
+
+def test_fastest_a_plain_reveal_leaves_every_name_to_the_host(table):
+    room = FastestGameRoom("fastest_p2", "Test", "Ali", ["geo"])
+    room.add_player("Sara")
+    room.add_player("Omar")
+    room.board = {"geo": {100: [q(1, 100)]}}
+    room.total_questions = 1
+    phone = table(room)
+    host, sara = phone().host("Ali"), phone()
+    sara.claim("Sara")
+    room.get_next_question()
+    room.reveal_question()
+    assert sara.act("buzz")["done"]
+    host.post("/fastest/reveal_answer", room_id="fastest_p2")    # no Correct or Wrong first
+    assert room.answer_revealed
+    page = host.client.get("/fastest/play/fastest_p2").get_data(as_text=True)
+    assert 'data-sfx="points" data-auto-award' not in page                         # nobody is pressed for the host
+    host.post("/fastest/award_points", room_id="fastest_p2", player_name="Omar")
+    assert room.player_scores["Omar"] == 100 and room.player_scores.get("Sara", 0) == 0
 
 
 def test_hive_one_captain_per_team_plays_on_their_turn(table):

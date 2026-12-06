@@ -112,7 +112,7 @@ def test_the_timer_waits_for_the_photo_and_the_gauge_shows_the_current_worth(sto
     assert room.perform("photo_ready") and not room.perform("photo_ready")
     state = room.get_state(True, "Ali")
     assert not state["timer_waiting"] and state["time_left"] == room.time_limit
-    assert state["progress"] == "1 / 3" and all(chip["label"] != "Worth" for chip in state["chips"])
+    assert state["progress"] is None and all(chip["label"] != "Worth" for chip in state["chips"])
     points = room.card["points"]
     room.perform("zoom_out")
     assert room.get_state(True, "Ali")["question"]["points"] == int(points * 0.75)

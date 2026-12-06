@@ -205,8 +205,10 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
                               is_host=is_host,
                               current_question=current_question,
                               stats=stats,
-                              # The player the host just marked right: their name is pressed for them.
+                              # The player the host just marked Correct: their name is pressed for them.
+                              # Only after Correct: a plain reveal leaves every name to the host.
                               auto_award=(game_room.buzz_winner if is_host and stats.get('answer_revealed')
+                                          and getattr(game_room, 'buzz_judged_right', False)
                                           and not getattr(game_room, 'points_awarded', False) else None),
                               time_limit=time_limit,
                               # The clock as it stands, so it shows at once (paused or running).
