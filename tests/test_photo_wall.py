@@ -108,6 +108,17 @@ def test_zoom_and_hint_lower_what_the_question_is_worth(store):
     assert room.get_state(False, "Sara")["photo"]["credit"]["license"] == "CC BY 4.0"
 
 
+def test_the_credit_says_what_was_edited_and_names_every_photo(store):
+    room = new_room(store)
+    assert room.perform("pick", first_tile(room))
+    parts = [{"label": "A", "author": "X", "license": "CC0", "license_url": "", "source_url": "https://example.com/x"}]
+    room.card["photo"].update(edited="emblem removed", parts=parts)
+    assert "credit" not in room.get_state(True, "Ali")["photo"]
+    assert room.perform("choose", room.current_question["correct_answer"])
+    credit = room.get_state(True, "Ali")["photo"]["credit"]
+    assert credit["edited"] == "emblem removed" and credit["parts"] == parts
+
+
 def test_only_photos_above_200_zoom_out_in_two_steps(store):
     room = new_room(store)
     room.perform("pick", first_tile(room))

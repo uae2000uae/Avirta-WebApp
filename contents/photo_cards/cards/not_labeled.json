@@ -1,0 +1,3538 @@
+[
+ {
+  "id": "P0000920",
+  "points": 100,
+  "subject": "Camel warning sign (UAE)",
+  "type": "multiple_choice",
+  "question": "What does this road sign in Abu Dhabi warn drivers about?",
+  "options": [
+   "Camels on the road",
+   "A camel race track",
+   "Sandstorms",
+   "A desert safari camp"
+  ],
+  "correct_answer": "Camels on the road",
+  "acceptable_answers": [],
+  "explanation": "The sign warns that camels may walk onto the road. This one stands in the countryside of Abu Dhabi.",
+  "hint": "Keep your eyes on the road, not on the sand.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A camel's hump is filled with water.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The hump is made of fat held together by tissue.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 720,
+   "author": "Jerry \"Woody\" from Edmonton, Canada",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:UAE_rural_Abu_Dhabi_camel_crossing_sign_-_Flickr_-_woody1778a.jpg",
+   "focus": [
+    0.57,
+    0.42
+   ],
+   "edited": "cropped",
+   "file": "P0000920_7ea9bb64.jpg"
+  },
+  "source": {
+   "title": "Dromedary",
+   "url": "https://en.wikipedia.org/wiki/Dromedary"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "ممَّ تحذّر هذه اللافتة السائقين في أبوظبي؟",
+   "options": [
+    "جِمال على الطريق",
+    "ميدان لسباق الهجن",
+    "عواصف رملية",
+    "مخيّم سفاري صحراوي"
+   ],
+   "correct_answer": "جِمال على الطريق",
+   "acceptable_answers": [],
+   "explanation": "تحذّر اللافتة من احتمال عبور الجِمال للطريق، وهذه اللافتة في ريف أبوظبي.",
+   "hint": "راقب الطريق لا الرمال.",
+   "bonus": {
+    "question": "سنام الجمل مليء بالماء.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "السنام مكوَّن من الدهون، لا من الماء."
+   }
+  }
+ },
+ {
+  "id": "P0000921",
+  "points": 100,
+  "subject": "Kangaroo warning sign (Australia)",
+  "type": "multiple_choice",
+  "question": "In which country do drivers see this sign?",
+  "options": [
+   "New Zealand",
+   "South Africa",
+   "Australia",
+   "Argentina"
+  ],
+  "correct_answer": "Australia",
+  "acceptable_answers": [],
+  "explanation": "It warns of kangaroos. Australia uses yellow diamonds for its warning signs, like the United States.",
+  "hint": "It is a country and a continent.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Besides this country, where are kangaroos native?",
+   "options": [
+    "Madagascar",
+    "New Guinea",
+    "Fiji",
+    "Sri Lanka"
+   ],
+   "correct_answer": "New Guinea",
+   "acceptable_answers": [],
+   "explanation": "Kangaroos are native to Australia and New Guinea.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 760,
+   "author": "Chris Olszewski",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kangaroo_warning_road_sign_with_bullet_hole_in_Queensland,_Australia,_2026,_01.jpg",
+   "focus": [
+    0.5,
+    0.48
+   ],
+   "edited": "damage retouched, cropped",
+   "file": "P0000921_c6610ecd.jpg"
+  },
+  "source": {
+   "title": "Road signs in Australia",
+   "url": "https://en.wikipedia.org/wiki/Road_signs_in_Australia"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "في أي دولة يرى السائقون هذه اللافتة؟",
+   "options": [
+    "نيوزيلندا",
+    "جنوب أفريقيا",
+    "أستراليا",
+    "الأرجنتين"
+   ],
+   "correct_answer": "أستراليا",
+   "acceptable_answers": [],
+   "explanation": "تحذّر اللافتة من الكناغر. وتستخدم أستراليا المعيّن الأصفر في لافتات التحذير مثل الولايات المتحدة.",
+   "hint": "هي دولة وقارة في آن واحد.",
+   "bonus": {
+    "question": "أين تعيش الكناغر أصلًا غير هذه الدولة؟",
+    "options": [
+     "مدغشقر",
+     "غينيا الجديدة",
+     "فيجي",
+     "سريلانكا"
+    ],
+    "correct_answer": "غينيا الجديدة",
+    "acceptable_answers": [],
+    "explanation": "الموطن الأصلي للكناغر أستراليا وغينيا الجديدة."
+   }
+  }
+ },
+ {
+  "id": "P0000922",
+  "points": 100,
+  "subject": "Coca-Cola bottle",
+  "type": "multiple_choice",
+  "question": "The label is blank, but the shape is famous. Which drink is this?",
+  "options": [
+   "Pepsi",
+   "RC Cola",
+   "Dr Pepper",
+   "Coca-Cola"
+  ],
+  "correct_answer": "Coca-Cola",
+  "acceptable_answers": [],
+  "explanation": "The curvy bottle belongs to Coca-Cola. The name comes from coca leaves and kola nuts.",
+  "hint": "Its recipe is a famous trade secret.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which American city was this drink invented?",
+   "options": [
+    "Atlanta",
+    "New York",
+    "Chicago",
+    "New Orleans"
+   ],
+   "correct_answer": "Atlanta",
+   "acceptable_answers": [],
+   "explanation": "John Pemberton invented it in Atlanta in the late 1800s.",
+   "points": 100
+  },
+  "photo": {
+   "width": 578,
+   "height": 1024,
+   "author": "Ralf Roletschek",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0098_-_Coca-Cola_glass_bottle_(Germany).jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "edited": "lettering removed",
+   "file": "P0000922_5a1be412.jpg"
+  },
+  "source": {
+   "title": "Coca-Cola",
+   "url": "https://en.wikipedia.org/wiki/Coca-Cola"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "الملصق فارغ لكن الشكل مشهور. ما هذا المشروب؟",
+   "options": [
+    "بيبسي",
+    "آر سي كولا",
+    "دكتور بيبر",
+    "كوكاكولا"
+   ],
+   "correct_answer": "كوكاكولا",
+   "acceptable_answers": [],
+   "explanation": "هذه القارورة المنحنية لكوكاكولا، واسمها مأخوذ من أوراق الكوكا وجوز الكولا.",
+   "hint": "وصفته سرّ تجاري شهير.",
+   "bonus": {
+    "question": "في أي مدينة أمريكية اختُرع هذا المشروب؟",
+    "options": [
+     "أتلانتا",
+     "نيويورك",
+     "شيكاغو",
+     "نيو أورلينز"
+    ],
+    "correct_answer": "أتلانتا",
+    "acceptable_answers": [],
+    "explanation": "اخترعه جون بمبرتون في أتلانتا أواخر القرن التاسع عشر."
+   }
+  }
+ },
+ {
+  "id": "P0000923",
+  "points": 100,
+  "subject": "Starbucks Frappuccino",
+  "type": "multiple_choice",
+  "question": "The green logo is gone from the cup. Which coffee chain is this?",
+  "options": [
+   "Costa Coffee",
+   "Starbucks",
+   "Tim Hortons",
+   "Dunkin'"
+  ],
+  "correct_answer": "Starbucks",
+  "acceptable_answers": [],
+  "explanation": "This is a Frappuccino, the blended iced coffee sold by Starbucks.",
+  "hint": "Its logo is a green mermaid.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Every Frappuccino contains coffee.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "There are also Frappuccinos with a coffee-free base.",
+   "points": 100
+  },
+  "photo": {
+   "width": 940,
+   "height": 920,
+   "author": "ajay_suresh",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Starbucks_-_Coffee_Frappuccino_(51259869202).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "logo removed, cropped",
+   "file": "P0000923_b3e22c73.jpg"
+  },
+  "source": {
+   "title": "Frappuccino",
+   "url": "https://en.wikipedia.org/wiki/Frappuccino"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "اختفى الشعار الأخضر من الكوب. أي سلسلة مقاهٍ هذه؟",
+   "options": [
+    "كوستا كوفي",
+    "ستاربكس",
+    "تيم هورتنز",
+    "دانكن"
+   ],
+   "correct_answer": "ستاربكس",
+   "acceptable_answers": [],
+   "explanation": "هذا «فرابتشينو»، القهوة المثلّجة المخفوقة من ستاربكس.",
+   "hint": "شعارها حورية بحر خضراء.",
+   "bonus": {
+    "question": "كل مشروب فرابتشينو يحتوي على القهوة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "هناك أنواع من الفرابتشينو خالية من القهوة."
+   }
+  }
+ },
+ {
+  "id": "P0000924",
+  "points": 100,
+  "subject": "KitKat",
+  "type": "text",
+  "question": "Four fingers, ready to snap. Which chocolate bar is this?",
+  "options": [],
+  "correct_answer": "KitKat",
+  "acceptable_answers": [
+   "Kit Kat",
+   "Kit-Kat"
+  ],
+  "explanation": "Every finger of a KitKat is three layers of wafer covered with chocolate.",
+  "hint": "Its advert tells you to have a break.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This bar was first sold under a different name.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was launched in 1935 as Rowntree's Chocolate Crisp.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 640,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kit-Kat-Split.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "lettering removed, margin added",
+   "file": "P0000924_52fafd0b.jpg"
+  },
+  "source": {
+   "title": "KitKat",
+   "url": "https://en.wikipedia.org/wiki/KitKat"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "أربعة أصابع جاهزة للكسر. ما لوح الشوكولاتة هذا؟",
+   "options": [],
+   "correct_answer": "كيت كات",
+   "acceptable_answers": [
+    "كتكات",
+    "كيتكات",
+    "كت كات",
+    "KitKat",
+    "Kit Kat"
+   ],
+   "explanation": "كل إصبع من كيت كات مكوَّن من ثلاث طبقات من الويفر المغطّى بالشوكولاتة.",
+   "hint": "إعلانه يدعوك إلى أخذ استراحة.",
+   "bonus": {
+    "question": "بيع هذا اللوح في البداية باسم مختلف.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "طُرح عام 1935 باسم «راونتريز تشوكليت كريسب»."
+   }
+  }
+ },
+ {
+  "id": "P0000925",
+  "points": 100,
+  "subject": "Oreo",
+  "type": "text",
+  "question": "The pattern has been wiped off. Which famous cookie is this?",
+  "options": [],
+  "correct_answer": "Oreo",
+  "acceptable_answers": [
+   "Oreos",
+   "Oreo cookie"
+  ],
+  "explanation": "Oreo is two cocoa biscuits with a sweet white filling. It was introduced in 1912.",
+  "hint": "Its name has four letters and starts and ends with the same one.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was the very first cookie of this kind.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Oreo imitated Hydrox, a similar cookie that came out in 1908.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 623,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Oreo-Two-Cookies.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "lettering removed",
+   "file": "P0000925_4afce834.jpg"
+  },
+  "source": {
+   "title": "Oreo",
+   "url": "https://en.wikipedia.org/wiki/Oreo"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "مُسح النقش عنه. ما هذا البسكويت الشهير؟",
+   "options": [],
+   "correct_answer": "أوريو",
+   "acceptable_answers": [
+    "اوريو",
+    "أوريوه",
+    "Oreo",
+    "Oreos"
+   ],
+   "explanation": "أوريو قطعتا بسكويت بالكاكاو بينهما حشوة بيضاء حلوة، وقد ظهر عام 1912.",
+   "hint": "يبدأ اسمه بالإنجليزية وينتهي بالحرف نفسه.",
+   "bonus": {
+    "question": "كان أول بسكويت من هذا النوع على الإطلاق.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أوريو تقليد لبسكويت «هايدروكس» المشابه الذي ظهر عام 1908."
+   }
+  }
+ },
+ {
+  "id": "P0000926",
+  "points": 100,
+  "subject": "Snickers",
+  "type": "multiple_choice",
+  "question": "Nougat, caramel and peanuts in chocolate. Which bar is this?",
+  "options": [
+   "Snickers",
+   "Mars",
+   "Twix",
+   "Milky Way"
+  ],
+  "correct_answer": "Snickers",
+  "acceptable_answers": [],
+  "explanation": "Snickers was introduced in 1930 and is often called the best-selling candy bar in the world.",
+  "hint": "It is famous for helping when you are hungry.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The bar was named after a horse.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Snickers was the favourite horse of the Mars family.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 640,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Snickers-broken.JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "margin added",
+   "file": "P0000926_497b95dc.jpg"
+  },
+  "source": {
+   "title": "Snickers",
+   "url": "https://en.wikipedia.org/wiki/Snickers"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "نوغا وكراميل وفول سوداني داخل الشوكولاتة. ما هذا اللوح؟",
+   "options": [
+    "سنيكرز",
+    "مارس",
+    "تويكس",
+    "ميلكي واي"
+   ],
+   "correct_answer": "سنيكرز",
+   "acceptable_answers": [],
+   "explanation": "ظهر سنيكرز عام 1930، ويُعدّ أكثر ألواح الشوكولاتة مبيعًا في العالم.",
+   "hint": "يُعرف بأنه الحل عندما تجوع.",
+   "bonus": {
+    "question": "سُمّي هذا اللوح على اسم حصان.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان «سنيكرز» الحصان المفضّل لعائلة مارس."
+   }
+  }
+ },
+ {
+  "id": "P0000927",
+  "points": 100,
+  "subject": "Pringles",
+  "type": "text",
+  "question": "All the same shape and sold in a tube. Which crisps are these?",
+  "options": [],
+  "correct_answer": "Pringles",
+  "acceptable_answers": [
+   "Pringle",
+   "Pringle's"
+  ],
+  "explanation": "Pringles are made from a dough that is pressed into a saddle shape and fried.",
+  "hint": "A man with a big moustache smiles from the tube.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which company invented these crisps in 1968?",
+   "options": [
+    "PepsiCo",
+    "Procter & Gamble",
+    "Nestlé",
+    "Unilever"
+   ],
+   "correct_answer": "Procter & Gamble",
+   "acceptable_answers": [],
+   "explanation": "Procter & Gamble invented them, and they were sold as \"Newfangled Potato Chips\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 870,
+   "height": 887,
+   "author": "Glane23",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pringles_chips.JPG",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "edited": "cropped",
+   "file": "P0000927_6bfac20c.jpg"
+  },
+  "source": {
+   "title": "Pringles",
+   "url": "https://en.wikipedia.org/wiki/Pringles"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "كلها بالشكل نفسه وتُباع في علبة أسطوانية. ما هذه الرقائق؟",
+   "options": [],
+   "correct_answer": "برينجلز",
+   "acceptable_answers": [
+    "برنجلز",
+    "برينغلز",
+    "برنقلز",
+    "Pringles"
+   ],
+   "explanation": "تُصنع برينجلز من عجينة تُشكَّل على هيئة سرج ثم تُقلى.",
+   "hint": "على العلبة رجل ذو شارب كبير.",
+   "bonus": {
+    "question": "أي شركة اخترعت هذه الرقائق عام 1968؟",
+    "options": [
+     "بيبسيكو",
+     "بروكتر آند غامبل",
+     "نستله",
+     "يونيليفر"
+    ],
+    "correct_answer": "بروكتر آند غامبل",
+    "acceptable_answers": [],
+    "explanation": "اخترعتها شركة بروكتر آند غامبل وسوّقتها باسم «رقائق البطاطس العصرية»."
+   }
+  }
+ },
+ {
+  "id": "P0000928",
+  "points": 100,
+  "subject": "Nintendo Switch",
+  "type": "multiple_choice",
+  "question": "The red and blue sides slide off. Which games console is this?",
+  "options": [
+   "PlayStation Vita",
+   "Steam Deck",
+   "Nintendo Switch",
+   "Xbox Series S"
+  ],
+  "correct_answer": "Nintendo Switch",
+  "acceptable_answers": [],
+  "explanation": "The Nintendo Switch came out in 2017. You can play it in your hands or on the TV.",
+  "hint": "Its maker is also the home of Super Mario.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This console replaced one called the Wii U.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Switch was the successor of the Wii U.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 594,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "lettering removed",
+   "file": "P0000928_4c37e676.jpg"
+  },
+  "source": {
+   "title": "Nintendo Switch",
+   "url": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "الجانبان الأحمر والأزرق ينفصلان. ما جهاز الألعاب هذا؟",
+   "options": [
+    "بلايستيشن فيتا",
+    "ستيم ديك",
+    "نينتندو سويتش",
+    "إكس بوكس سيريس إس"
+   ],
+   "correct_answer": "نينتندو سويتش",
+   "acceptable_answers": [],
+   "explanation": "صدر نينتندو سويتش عام 2017، ويمكن اللعب به في اليد أو على التلفاز.",
+   "hint": "الشركة التي صنعته هي موطن سوبر ماريو.",
+   "bonus": {
+    "question": "حلّ هذا الجهاز محل جهاز اسمه «وي يو».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "جاء سويتش خلفًا لجهاز «وي يو»."
+   }
+  }
+ },
+ {
+  "id": "P0000929",
+  "points": 100,
+  "subject": "PlayStation (first model)",
+  "type": "multiple_choice",
+  "question": "Which company made this grey games console in the 1990s?",
+  "options": [
+   "Nintendo",
+   "Sega",
+   "Atari",
+   "Sony"
+  ],
+  "correct_answer": "Sony",
+  "acceptable_answers": [],
+  "explanation": "It is the first PlayStation, which Sony released in Japan in December 1994.",
+  "hint": "The same company made the Walkman.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This console was born after a failed project with Nintendo.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Sony and Nintendo had tried to build a CD-ROM add-on together, but the plan failed.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 470,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:PSX-Console-wController.jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "edited": "lettering removed",
+   "file": "P0000929_641a4843.jpg"
+  },
+  "source": {
+   "title": "PlayStation (console)",
+   "url": "https://en.wikipedia.org/wiki/PlayStation_(console)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "أي شركة صنعت جهاز الألعاب الرمادي هذا في التسعينيات؟",
+   "options": [
+    "نينتندو",
+    "سيغا",
+    "أتاري",
+    "سوني"
+   ],
+   "correct_answer": "سوني",
+   "acceptable_answers": [],
+   "explanation": "إنه أول بلايستيشن، وقد أصدرته سوني في اليابان في ديسمبر 1994.",
+   "hint": "الشركة نفسها صنعت جهاز «ووكمان».",
+   "bonus": {
+    "question": "وُلد هذا الجهاز بعد مشروع فاشل مع نينتندو.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "حاولت سوني ونينتندو تطوير مشغّل أقراص معًا، لكن المشروع فشل."
+   }
+  }
+ },
+ {
+  "id": "P0000930",
+  "points": 100,
+  "subject": "McDonald's",
+  "type": "text",
+  "question": "The name is gone, but the arches stay. Which restaurant chain is this?",
+  "options": [],
+  "correct_answer": "McDonald's",
+  "acceptable_answers": [
+   "McDonalds",
+   "Mc Donalds",
+   "MacDonalds",
+   "Mac Donald's"
+  ],
+  "explanation": "Arches like these were real parts of the restaurants before they became the logo.",
+  "hint": "Today its logo is one big yellow letter.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Businessman Ray Kroc opened the very first restaurant of this chain.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Brothers Richard and Maurice McDonald opened it in 1940. Kroc only joined in 1955.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 690,
+   "author": "Anthony92931",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:McDonalds_Golden_Arches.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "edited": "lettering removed",
+   "file": "P0000930_d0f6f3fa.jpg"
+  },
+  "source": {
+   "title": "Golden Arches",
+   "url": "https://en.wikipedia.org/wiki/Golden_Arches"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "اختفى الاسم وبقيت الأقواس. أي سلسلة مطاعم هذه؟",
+   "options": [],
+   "correct_answer": "ماكدونالدز",
+   "acceptable_answers": [
+    "ماكدونالد",
+    "مكدونالدز",
+    "ماك",
+    "McDonald's",
+    "McDonalds"
+   ],
+   "explanation": "كانت هذه الأقواس جزءًا حقيقيًا من مباني المطاعم قبل أن تصبح شعارًا.",
+   "hint": "شعارها اليوم حرف أصفر كبير.",
+   "bonus": {
+    "question": "رجل الأعمال راي كروك هو من افتتح أول مطعم لهذه السلسلة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "افتتحه الأخوان ريتشارد وموريس ماكدونالد عام 1940، ولم ينضم كروك إلا عام 1955."
+   }
+  }
+ },
+ {
+  "id": "P0000931",
+  "points": 100,
+  "subject": "Shell service station",
+  "type": "text",
+  "question": "This old petrol station is shaped like its company name. Which company?",
+  "options": [],
+  "correct_answer": "Shell",
+  "acceptable_answers": [
+   "Shell plc",
+   "Royal Dutch Shell",
+   "Shell Oil"
+  ],
+  "explanation": "This Shell station in North Carolina was built in 1930.",
+  "hint": "You can find one on the beach.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This company was formed when a Dutch and a British company joined together.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Royal Dutch Petroleum and the British \"Shell\" Transport and Trading Company merged in 1907.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "David Bjorgen",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shell_Station-1.jpg",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "edited": "names removed from the pumps",
+   "file": "P0000931_daad91a7.jpg"
+  },
+  "source": {
+   "title": "Shell Service Station (Winston-Salem, North Carolina)",
+   "url": "https://en.wikipedia.org/wiki/Shell_Service_Station_(Winston-Salem,_North_Carolina)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "محطة وقود قديمة على شكل اسم شركتها. ما الشركة؟",
+   "options": [],
+   "correct_answer": "شل",
+   "acceptable_answers": [
+    "شيل",
+    "شركة شل",
+    "Shell"
+   ],
+   "explanation": "بُنيت محطة شل هذه في ولاية كارولاينا الشمالية عام 1930 على شكل صدفة.",
+   "hint": "تجدها على شاطئ البحر.",
+   "bonus": {
+    "question": "نشأت هذه الشركة من اندماج شركة هولندية وأخرى بريطانية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "اندمجت شركة البترول الملكية الهولندية مع شركة «شل» البريطانية عام 1907."
+   }
+  }
+ },
+ {
+  "id": "P0000932",
+  "points": 100,
+  "subject": "LEGO bricks",
+  "type": "text",
+  "question": "Which brand are these colourful bricks?",
+  "options": [],
+  "correct_answer": "LEGO",
+  "acceptable_answers": [
+   "Legos",
+   "Lego bricks"
+  ],
+  "explanation": "The company has made interlocking LEGO bricks since 1949.",
+  "hint": "Stepping on one barefoot hurts a lot.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which country does this toy come from?",
+   "options": [
+    "Denmark",
+    "Sweden",
+    "Germany",
+    "Netherlands"
+   ],
+   "correct_answer": "Denmark",
+   "acceptable_answers": [],
+   "explanation": "The LEGO Group is based in Billund, Denmark.",
+   "points": 100
+  },
+  "photo": {
+   "width": 900,
+   "height": 675,
+   "author": "Alan Chia",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lego_Color_Bricks.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "lettering removed, cropped",
+   "file": "P0000932_970d7953.jpg"
+  },
+  "source": {
+   "title": "Lego",
+   "url": "https://en.wikipedia.org/wiki/Lego"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "ما ماركة هذه المكعبات الملوّنة؟",
+   "options": [],
+   "correct_answer": "ليغو",
+   "acceptable_answers": [
+    "ليقو",
+    "ليجو",
+    "لوغو",
+    "LEGO",
+    "Lego"
+   ],
+   "explanation": "تصنع الشركة مكعبات ليغو المتشابكة منذ عام 1949.",
+   "hint": "المشي عليها حافيًا مؤلم جدًا.",
+   "bonus": {
+    "question": "من أي دولة جاءت هذه اللعبة؟",
+    "options": [
+     "الدنمارك",
+     "السويد",
+     "ألمانيا",
+     "هولندا"
+    ],
+    "correct_answer": "الدنمارك",
+    "acceptable_answers": [],
+    "explanation": "مقر مجموعة ليغو في بيلوند بالدنمارك."
+   }
+  }
+ },
+ {
+  "id": "P0000933",
+  "points": 100,
+  "subject": "Rubik's Cube",
+  "type": "true_false",
+  "question": "The man who invented this puzzle was a professor of architecture.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Ernő Rubik, a Hungarian sculptor and professor of architecture, invented it in 1974.",
+  "hint": "Building in three dimensions was his daily work.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was this puzzle first called?",
+   "options": [
+    "Colour Box",
+    "Brain Block",
+    "Magic Cube",
+    "Twist Cube"
+   ],
+   "correct_answer": "Magic Cube",
+   "acceptable_answers": [],
+   "explanation": "It was the Magic Cube before it became the Rubik's Cube.",
+   "points": 100
+  },
+  "photo": {
+   "width": 920,
+   "height": 690,
+   "author": "Acdx",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rubik%27s_Cube.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0000933_581d4d12.jpg"
+  },
+  "source": {
+   "title": "Rubik's Cube",
+   "url": "https://en.wikipedia.org/wiki/Rubik's_Cube"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "كان مخترع هذه الأحجية أستاذًا في الهندسة المعمارية.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "اخترعها عام 1974 إرنو روبيك، وهو نحّات مجري وأستاذ في الهندسة المعمارية.",
+   "hint": "كان البناء بالأبعاد الثلاثة عمله اليومي.",
+   "bonus": {
+    "question": "ماذا كان الاسم الأول لهذه الأحجية؟",
+    "options": [
+     "صندوق الألوان",
+     "كتلة الذكاء",
+     "المكعب السحري",
+     "المكعب الدوّار"
+    ],
+    "correct_answer": "المكعب السحري",
+    "acceptable_answers": [],
+    "explanation": "كان اسمها «المكعب السحري» قبل أن تصبح مكعب روبيك."
+   }
+  }
+ },
+ {
+  "id": "P0000934",
+  "points": 100,
+  "subject": "Ferrero Rocher",
+  "type": "multiple_choice",
+  "question": "The foil is open. Which chocolate is this?",
+  "options": [
+   "Lindt Lindor",
+   "Ferrero Rocher",
+   "Raffaello",
+   "Galaxy Jewels"
+  ],
+  "correct_answer": "Ferrero Rocher",
+  "acceptable_answers": [],
+  "explanation": "Ferrero Rocher is a chocolate and hazelnut ball wrapped in foil. It was created in 1979.",
+  "hint": "Every ball sits in a little paper cup.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which country does this chocolate come from?",
+   "options": [
+    "Belgium",
+    "Switzerland",
+    "Italy",
+    "France"
+   ],
+   "correct_answer": "Italy",
+   "acceptable_answers": [],
+   "explanation": "It is made by the Italian company Ferrero.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 720,
+   "author": "Famartin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2019-05-23_17_39_17_Ferrero_Rocher_individual_chocolate_after_being_unwrapped_in_Chantilly,_Fairfax_County,_Virginia.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "edited": "cropped",
+   "file": "P0000934_c7a5e8b0.jpg"
+  },
+  "source": {
+   "title": "Ferrero Rocher",
+   "url": "https://en.wikipedia.org/wiki/Ferrero_Rocher"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "فُتح الغلاف المعدني. ما هذه الشوكولاتة؟",
+   "options": [
+    "ليندت ليندور",
+    "فيريرو روشيه",
+    "رافايلو",
+    "جالاكسي جولز"
+   ],
+   "correct_answer": "فيريرو روشيه",
+   "acceptable_answers": [],
+   "explanation": "فيريرو روشيه كرة من الشوكولاتة والبندق ملفوفة بورق معدني، وقد ابتُكرت عام 1979.",
+   "hint": "كل حبة موضوعة في كأس ورقي صغير.",
+   "bonus": {
+    "question": "من أي دولة جاءت هذه الشوكولاتة؟",
+    "options": [
+     "بلجيكا",
+     "سويسرا",
+     "إيطاليا",
+     "فرنسا"
+    ],
+    "correct_answer": "إيطاليا",
+    "acceptable_answers": [],
+    "explanation": "تصنعها شركة فيريرو الإيطالية."
+   }
+  }
+ },
+ {
+  "id": "P0000935",
+  "points": 200,
+  "subject": "Elderly people sign (United Kingdom)",
+  "type": "multiple_choice",
+  "question": "What does this British road sign warn about?",
+  "options": [
+   "Pickpockets",
+   "Elderly people crossing",
+   "A hiking trail",
+   "A steep footpath"
+  ],
+  "correct_answer": "Elderly people crossing",
+  "acceptable_answers": [],
+  "explanation": "It tells drivers that elderly people may be crossing the road, so they should slow down.",
+  "hint": "Look at the walking stick.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Distances on British road signs are given in kilometres.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "British signs use miles and yards.",
+   "points": 100
+  },
+  "photo": {
+   "width": 800,
+   "height": 600,
+   "author": "Kolforn",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:-2018-11-01_Elderly_people_crossing_warning_sign,_Munhaven_Close,_Mundesley.JPG",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0000935_fd1a86b2.jpg"
+  },
+  "source": {
+   "title": "Road signs in the United Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Road_signs_in_the_United_Kingdom"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "ممَّ تحذّر هذه اللافتة البريطانية؟",
+   "options": [
+    "نشّالين",
+    "عبور كبار السن",
+    "مسار للمشي",
+    "ممر شديد الانحدار"
+   ],
+   "correct_answer": "عبور كبار السن",
+   "acceptable_answers": [],
+   "explanation": "تنبّه السائقين إلى أن كبار السن قد يعبرون الطريق، فعليهم التمهّل.",
+   "hint": "انظر إلى العصا.",
+   "bonus": {
+    "question": "المسافات على لافتات الطرق البريطانية مكتوبة بالكيلومتر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تستخدم اللافتات البريطانية الأميال والياردات."
+   }
+  }
+ },
+ {
+  "id": "P0000936",
+  "points": 200,
+  "subject": "Moose warning sign (Norway)",
+  "type": "multiple_choice",
+  "question": "Which animal does this sign in Norway warn about?",
+  "options": [
+   "Moose",
+   "Reindeer",
+   "Wild goat",
+   "Horse"
+  ],
+  "correct_answer": "Moose",
+  "acceptable_answers": [],
+  "explanation": "The sign warns of moose. The males have broad antlers shaped like an open hand.",
+  "hint": "It loves cold forests and has very long legs.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It is the largest member of the deer family in the world.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The moose is the tallest, largest and heaviest kind of deer alive.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "LHOON from Mechelen, Belgium",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Elk_warning,_Alta,_Norge.jpg",
+   "focus": [
+    0.45,
+    0.42
+   ],
+   "edited": "lettering removed",
+   "file": "P0000936_78debb06.jpg"
+  },
+  "source": {
+   "title": "Moose",
+   "url": "https://en.wikipedia.org/wiki/Moose"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "من أي حيوان تحذّر هذه اللافتة في النرويج؟",
+   "options": [
+    "الموظ",
+    "الرنّة",
+    "الماعز البري",
+    "الحصان"
+   ],
+   "correct_answer": "الموظ",
+   "acceptable_answers": [],
+   "explanation": "تحذّر اللافتة من الموظ، ولذكوره قرون عريضة تشبه الكف المفتوحة.",
+   "hint": "يعيش في الغابات الباردة وأرجله طويلة جدًا.",
+   "bonus": {
+    "question": "إنه أكبر أفراد فصيلة الأيائل في العالم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الموظ أطول الأيائل الحية وأكبرها وأثقلها."
+   }
+  }
+ },
+ {
+  "id": "P0000937",
+  "points": 200,
+  "subject": "Duck crossing sign (Austria)",
+  "type": "multiple_choice",
+  "question": "What should drivers expect at this sign in Austria?",
+  "options": [
+   "A poultry farm",
+   "Low-flying birds",
+   "A bird market",
+   "Ducks crossing the road"
+  ],
+  "correct_answer": "Ducks crossing the road",
+  "acceptable_answers": [],
+  "explanation": "It warns that a duck family may cross. This one stands in the Austrian village of Fresach.",
+  "hint": "A mother is walking with her little ones.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which wild duck is the ancestor of most farm ducks?",
+   "options": [
+    "Teal",
+    "Mallard",
+    "Eider",
+    "Pintail"
+   ],
+   "correct_answer": "Mallard",
+   "acceptable_answers": [],
+   "explanation": "Most breeds of domestic duck come from the mallard.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Herzi Pinki",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ducks_crossing_the_road_sign,_Fresach.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "edited": "cropped",
+   "file": "P0000937_d30408a9.jpg"
+  },
+  "source": {
+   "title": "Mallard",
+   "url": "https://en.wikipedia.org/wiki/Mallard"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "ماذا يتوقع السائق عند هذه اللافتة في النمسا؟",
+   "options": [
+    "مزرعة دواجن",
+    "طيورًا تحلّق منخفضة",
+    "سوقًا للطيور",
+    "بطًّا يعبر الطريق"
+   ],
+   "correct_answer": "بطًّا يعبر الطريق",
+   "acceptable_answers": [],
+   "explanation": "تحذّر من عبور عائلة من البط، وهذه اللافتة في قرية فريساخ النمساوية.",
+   "hint": "أمٌّ تمشي مع صغارها.",
+   "bonus": {
+    "question": "أي بط بري هو أصل معظم بط المزارع؟",
+    "options": [
+     "الحذف",
+     "الخضيري",
+     "العيدر",
+     "البلبول"
+    ],
+    "correct_answer": "الخضيري",
+    "acceptable_answers": [],
+    "explanation": "تنحدر معظم سلالات البط الداجن من البط الخضيري."
+   }
+  }
+ },
+ {
+  "id": "P0000938",
+  "points": 200,
+  "subject": "Fanta",
+  "type": "text",
+  "question": "An orange fizzy drink from the Coca-Cola family. Which one is it?",
+  "options": [],
+  "correct_answer": "Fanta",
+  "acceptable_answers": [
+   "Fanta Orange",
+   "Orange Fanta"
+  ],
+  "explanation": "It is Fanta. The brand has more than 200 flavours around the world.",
+  "hint": "Its name has five letters and starts with F.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country was this brand created?",
+   "options": [
+    "Poland",
+    "Spain",
+    "Germany",
+    "United States"
+   ],
+   "correct_answer": "Germany",
+   "acceptable_answers": [],
+   "explanation": "It was created by Coca-Cola's German company, under Max Keith.",
+   "points": 100
+  },
+  "photo": {
+   "width": 432,
+   "height": 1024,
+   "author": "Ayakln",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fanta_Orange_Glass_Bottle.jpg",
+   "focus": [
+    0.57,
+    0.5
+   ],
+   "edited": "names and logo removed, cropped",
+   "file": "P0000938_d04c27e6.jpg"
+  },
+  "source": {
+   "title": "Fanta",
+   "url": "https://en.wikipedia.org/wiki/Fanta"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "مشروب غازي بالبرتقال من عائلة كوكاكولا. ما هو؟",
+   "options": [],
+   "correct_answer": "فانتا",
+   "acceptable_answers": [
+    "فنتا",
+    "فانتا برتقال",
+    "Fanta"
+   ],
+   "explanation": "إنه فانتا، وله أكثر من 200 نكهة حول العالم.",
+   "hint": "يبدأ اسمه بحرف الفاء.",
+   "bonus": {
+    "question": "في أي دولة ابتُكرت هذه العلامة؟",
+    "options": [
+     "بولندا",
+     "إسبانيا",
+     "ألمانيا",
+     "الولايات المتحدة"
+    ],
+    "correct_answer": "ألمانيا",
+    "acceptable_answers": [],
+    "explanation": "ابتكره فرع كوكاكولا في ألمانيا بقيادة ماكس كيث."
+   }
+  }
+ },
+ {
+  "id": "P0000939",
+  "points": 200,
+  "subject": "Red Bull",
+  "type": "multiple_choice",
+  "question": "Blue and silver, but no name. Which energy drink is this?",
+  "options": [
+   "Monster",
+   "Rockstar",
+   "Red Bull",
+   "Burn"
+  ],
+  "correct_answer": "Red Bull",
+  "acceptable_answers": [],
+  "explanation": "It is a Red Bull can. The drink was launched in 1987 by an Austrian company.",
+  "hint": "Two animals are missing from the picture.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "It was adapted from a drink sold in which country?",
+   "options": [
+    "Japan",
+    "India",
+    "Thailand",
+    "South Korea"
+   ],
+   "correct_answer": "Thailand",
+   "acceptable_answers": [],
+   "explanation": "It comes from the Thai drink Krating Daeng.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 759,
+   "author": "Connor J Williams",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Redbull_zero_1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "names and logo removed, cropped",
+   "file": "P0000939_500dc7c9.jpg"
+  },
+  "source": {
+   "title": "Red Bull",
+   "url": "https://en.wikipedia.org/wiki/Red_Bull"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "أزرق وفضي من دون اسم. ما مشروب الطاقة هذا؟",
+   "options": [
+    "مونستر",
+    "روكستار",
+    "ريد بول",
+    "بيرن"
+   ],
+   "correct_answer": "ريد بول",
+   "acceptable_answers": [],
+   "explanation": "هذه علبة ريد بول، وقد أطلقته شركة نمساوية عام 1987.",
+   "hint": "اختفى حيوانان من الصورة.",
+   "bonus": {
+    "question": "من أي دولة جاء المشروب الذي اقتُبس منه؟",
+    "options": [
+     "اليابان",
+     "الهند",
+     "تايلاند",
+     "كوريا الجنوبية"
+    ],
+    "correct_answer": "تايلاند",
+    "acceptable_answers": [],
+    "explanation": "أصله المشروب التايلاندي «كراتينغ داينغ»."
+   }
+  }
+ },
+ {
+  "id": "P0000940",
+  "points": 200,
+  "subject": "Toblerone",
+  "type": "multiple_choice",
+  "question": "Which mountain gave this chocolate its shape?",
+  "options": [
+   "Mont Blanc",
+   "Eiger",
+   "Mount Everest",
+   "Matterhorn"
+  ],
+  "correct_answer": "Matterhorn",
+  "acceptable_answers": [],
+  "explanation": "The triangles of Toblerone were inspired by the Matterhorn in the Alps.",
+  "hint": "It looks like a sharp pyramid.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Its name mixes the surname Tobler with the Italian word for what?",
+   "options": [
+    "Honey",
+    "Almond",
+    "Triangle",
+    "Nougat"
+   ],
+   "correct_answer": "Nougat",
+   "acceptable_answers": [],
+   "explanation": "\"Torrone\" is Italian for nougat.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 640,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Toblerone-Split.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "margin added, lettering removed",
+   "file": "P0000940_84f5951a.jpg"
+  },
+  "source": {
+   "title": "Toblerone",
+   "url": "https://en.wikipedia.org/wiki/Toblerone"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "أي جبل استُوحي منه شكل هذه الشوكولاتة؟",
+   "options": [
+    "مون بلان",
+    "آيغر",
+    "إيفرست",
+    "ماترهورن"
+   ],
+   "correct_answer": "ماترهورن",
+   "acceptable_answers": [],
+   "explanation": "مثلثات توبليرون مستوحاة من جبل ماترهورن في الألب.",
+   "hint": "يشبه هرمًا حادًّا.",
+   "bonus": {
+    "question": "يمزج اسمها لقب «توبلر» بكلمة إيطالية تعني ماذا؟",
+    "options": [
+     "العسل",
+     "اللوز",
+     "المثلث",
+     "النوغا"
+    ],
+    "correct_answer": "النوغا",
+    "acceptable_answers": [],
+    "explanation": "كلمة «تورّوني» الإيطالية تعني النوغا."
+   }
+  }
+ },
+ {
+  "id": "P0000941",
+  "points": 200,
+  "subject": "Bounty",
+  "type": "multiple_choice",
+  "question": "Snow-white inside. Which chocolate bar is this?",
+  "options": [
+   "Bounty",
+   "Milky Way",
+   "Galaxy",
+   "Lion"
+  ],
+  "correct_answer": "Bounty",
+  "acceptable_answers": [],
+  "explanation": "It is a Bounty. Mars has made this bar since 1951.",
+  "hint": "Think of palm trees and a beach.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the white filling made of?",
+   "options": [
+    "Almonds",
+    "Coconut",
+    "Marshmallow",
+    "Rice"
+   ],
+   "correct_answer": "Coconut",
+   "acceptable_answers": [],
+   "explanation": "Bounty is filled with coconut.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 640,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bounty-Split.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "margin added",
+   "file": "P0000941_7f2ad7de.jpg"
+  },
+  "source": {
+   "title": "Bounty (chocolate bar)",
+   "url": "https://en.wikipedia.org/wiki/Bounty_(chocolate_bar)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "أبيض كالثلج من الداخل. ما لوح الشوكولاتة هذا؟",
+   "options": [
+    "باونتي",
+    "ميلكي واي",
+    "جالاكسي",
+    "ليون"
+   ],
+   "correct_answer": "باونتي",
+   "acceptable_answers": [],
+   "explanation": "إنه باونتي، وتصنعه شركة مارس منذ عام 1951.",
+   "hint": "تخيّل النخيل والشاطئ.",
+   "bonus": {
+    "question": "ممَّ تتكوّن الحشوة البيضاء؟",
+    "options": [
+     "اللوز",
+     "جوز الهند",
+     "المارشميلو",
+     "الأرز"
+    ],
+    "correct_answer": "جوز الهند",
+    "acceptable_answers": [],
+    "explanation": "باونتي محشو بجوز الهند."
+   }
+  }
+ },
+ {
+  "id": "P0000942",
+  "points": 200,
+  "subject": "iPod",
+  "type": "text",
+  "question": "A screen, a wheel and your whole music collection. Which device is this?",
+  "options": [],
+  "correct_answer": "iPod",
+  "acceptable_answers": [
+   "iPod Classic",
+   "Apple iPod",
+   "i pod"
+  ],
+  "explanation": "Apple sold an estimated 450 million iPods. The first one came out in 2001.",
+  "hint": "Its name starts with the same small letter as a famous phone.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Apple stopped making these before 2015.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Apple only ended the iPod line in May 2022.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 910,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ipod-classic-6th-gen.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "lettering removed",
+   "file": "P0000942_9c8e179e.jpg"
+  },
+  "source": {
+   "title": "IPod",
+   "url": "https://en.wikipedia.org/wiki/IPod"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "شاشة وعجلة وكل أغانيك. ما هذا الجهاز؟",
+   "options": [],
+   "correct_answer": "آيبود",
+   "acceptable_answers": [
+    "ايبود",
+    "آي بود",
+    "اي بود",
+    "iPod"
+   ],
+   "explanation": "باعت أبل نحو 450 مليون جهاز آيبود، وصدر أولها عام 2001.",
+   "hint": "يبدأ اسمه بالحرف الصغير نفسه الذي يبدأ به هاتف شهير.",
+   "bonus": {
+    "question": "توقفت أبل عن إنتاج هذه الأجهزة قبل عام 2015.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لم تُنهِ أبل إنتاج آيبود إلا في مايو 2022."
+   }
+  }
+ },
+ {
+  "id": "P0000943",
+  "points": 200,
+  "subject": "Game Boy",
+  "type": "text",
+  "question": "Grey box, purple buttons. Which handheld games console is this?",
+  "options": [],
+  "correct_answer": "Game Boy",
+  "acceptable_answers": [
+   "Gameboy",
+   "Nintendo Game Boy",
+   "Nintendo Gameboy"
+  ],
+  "explanation": "The Game Boy came out in Japan in April 1989. Its screen showed no colours.",
+  "hint": "Its maker is Nintendo. The second half of the name is a child.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which game came in the box in Europe and North America?",
+   "options": [
+    "Super Mario Land",
+    "Tetris",
+    "Pac-Man",
+    "Donkey Kong"
+   ],
+   "correct_answer": "Tetris",
+   "acceptable_answers": [],
+   "explanation": "It was sold together with Tetris, which many non-gamers loved too.",
+   "points": 100
+  },
+  "photo": {
+   "width": 845,
+   "height": 1024,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.jpg",
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "edited": "lettering removed",
+   "file": "P0000943_2deabf60.jpg"
+  },
+  "source": {
+   "title": "Game Boy",
+   "url": "https://en.wikipedia.org/wiki/Game_Boy"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "صندوق رمادي وأزرار بنفسجية. ما جهاز الألعاب المحمول هذا؟",
+   "options": [],
+   "correct_answer": "جيم بوي",
+   "acceptable_answers": [
+    "قيم بوي",
+    "غيم بوي",
+    "جيمبوي",
+    "Game Boy",
+    "Gameboy"
+   ],
+   "explanation": "صدر جيم بوي في اليابان في أبريل 1989، ولم تكن شاشته ملوّنة.",
+   "hint": "صنعته نينتندو، والكلمة الثانية في اسمه تعني «ولد».",
+   "bonus": {
+    "question": "أي لعبة كانت تأتي مع الجهاز في أوروبا وأمريكا الشمالية؟",
+    "options": [
+     "سوبر ماريو لاند",
+     "تتريس",
+     "باك مان",
+     "دونكي كونغ"
+    ],
+    "correct_answer": "تتريس",
+    "acceptable_answers": [],
+    "explanation": "بيع الجهاز مع لعبة تتريس التي أحبها حتى غير هواة الألعاب."
+   }
+  }
+ },
+ {
+  "id": "P0000944",
+  "points": 200,
+  "subject": "Nokia 3310",
+  "type": "multiple_choice",
+  "question": "Which company sold 126 million of this tough little phone?",
+  "options": [
+   "Motorola",
+   "Siemens",
+   "Nokia",
+   "Ericsson"
+  ],
+  "correct_answer": "Nokia",
+  "acceptable_answers": [],
+  "explanation": "It is the Nokia 3310 from the year 2000, loved for its strength and long battery life.",
+  "hint": "The company comes from Finland.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It replaced a phone called the 3210.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The 3310 took over from the popular Nokia 3210.",
+   "points": 100
+  },
+  "photo": {
+   "width": 840,
+   "height": 630,
+   "author": "Santeri Viinamäki",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nokia_3310_mobile_phone.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "label removed, cropped",
+   "file": "P0000944_b4d0b1dd.jpg"
+  },
+  "source": {
+   "title": "Nokia 3310",
+   "url": "https://en.wikipedia.org/wiki/Nokia_3310"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "أي شركة باعت 126 مليونًا من هذا الهاتف المتين؟",
+   "options": [
+    "موتورولا",
+    "سيمنز",
+    "نوكيا",
+    "إريكسون"
+   ],
+   "correct_answer": "نوكيا",
+   "acceptable_answers": [],
+   "explanation": "إنه نوكيا 3310 من عام 2000، المشهور بمتانته وبطاريته.",
+   "hint": "الشركة من فنلندا.",
+   "bonus": {
+    "question": "حلّ هذا الهاتف محل هاتف اسمه 3210.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "جاء 3310 خلفًا لهاتف نوكيا 3210 الشهير."
+   }
+  }
+ },
+ {
+  "id": "P0000945",
+  "points": 200,
+  "subject": "Pizza Hut",
+  "type": "multiple_choice",
+  "question": "Which restaurant chain was famous for buildings with this red roof?",
+  "options": [
+   "Domino's",
+   "Pizza Hut",
+   "Papa John's",
+   "Little Caesars"
+  ],
+  "correct_answer": "Pizza Hut",
+  "acceptable_answers": [],
+  "explanation": "It is an old Pizza Hut. Architect George Lindstrom designed this building style in 1963.",
+  "hint": "The word for a small simple house is in its name.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was founded by two brothers who were still students.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Dan and Frank Carney opened it in 1958 while studying in Wichita, Kansas.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 706,
+   "author": "Ed! (talk) (Hall of Fame)",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pizza_Hut_Athens_OH_USA.JPG",
+   "focus": [
+    0.42,
+    0.45
+   ],
+   "edited": "lettering removed, cropped",
+   "file": "P0000945_fd8cea4d.jpg"
+  },
+  "source": {
+   "title": "Pizza Hut",
+   "url": "https://en.wikipedia.org/wiki/Pizza_Hut"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "أي سلسلة مطاعم اشتهرت بمبانٍ ذات هذا السقف الأحمر؟",
+   "options": [
+    "دومينوز",
+    "بيتزا هت",
+    "بابا جونز",
+    "ليتل سيزرز"
+   ],
+   "correct_answer": "بيتزا هت",
+   "acceptable_answers": [],
+   "explanation": "إنه مطعم بيتزا هت قديم، وقد صمّم هذا الطراز المعماري جورج ليندستروم عام 1963.",
+   "hint": "في اسمها كلمة إنجليزية تعني «كوخ».",
+   "bonus": {
+    "question": "أسّسها أخوان كانا لا يزالان طالبين.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "افتتحها دان وفرانك كارني عام 1958 أثناء دراستهما في ويتشيتا بولاية كانساس."
+   }
+  }
+ },
+ {
+  "id": "P0000946",
+  "points": 200,
+  "subject": "IKEA",
+  "type": "multiple_choice",
+  "question": "A huge blue box, but the yellow letters are gone. Which shop is this?",
+  "options": [
+   "IKEA",
+   "Decathlon",
+   "Carrefour",
+   "Best Buy"
+  ],
+  "correct_answer": "IKEA",
+  "acceptable_answers": [],
+  "explanation": "It is an IKEA store in Exeter, England. IKEA has been the biggest furniture seller in the world since 2008.",
+  "hint": "You have to build most of what you buy there.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The first two letters of the name are the founder's initials. And the last two?",
+   "options": [
+    "His wife and daughter",
+    "Two Swedish kings",
+    "Easy and affordable",
+    "His farm and home town"
+   ],
+   "correct_answer": "His farm and home town",
+   "acceptable_answers": [],
+   "explanation": "Ingvar Kamprad grew up on the farm Elmtaryd in Agunnaryd.",
+   "points": 100
+  },
+  "photo": {
+   "width": 938,
+   "height": 704,
+   "author": "David Smith",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blue_IKEA_store_and_a_blue_sky,_Exeter_-_geograph.org.uk_-_7921801.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "edited": "lettering removed, cropped",
+   "file": "P0000946_2e01ecba.jpg"
+  },
+  "source": {
+   "title": "IKEA",
+   "url": "https://en.wikipedia.org/wiki/IKEA"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "صندوق أزرق ضخم اختفت حروفه الصفراء. ما هذا المتجر؟",
+   "options": [
+    "إيكيا",
+    "ديكاتلون",
+    "كارفور",
+    "بست باي"
+   ],
+   "correct_answer": "إيكيا",
+   "acceptable_answers": [],
+   "explanation": "إنه متجر إيكيا في مدينة إكستر الإنجليزية، وإيكيا أكبر بائع أثاث في العالم منذ عام 2008.",
+   "hint": "عليك أن تركّب معظم ما تشتريه منه.",
+   "bonus": {
+    "question": "أول حرفين من الاسم هما حرفا اسم المؤسس. وماذا عن الأخيرين؟",
+    "options": [
+     "زوجته وابنته",
+     "ملكان سويديان",
+     "سهل ورخيص",
+     "مزرعته وبلدته"
+    ],
+    "correct_answer": "مزرعته وبلدته",
+    "acceptable_answers": [],
+    "explanation": "نشأ إنغفار كامبراد في مزرعة «إلمتاريد» ببلدة «أغوناريد»."
+   }
+  }
+ },
+ {
+  "id": "P0000947",
+  "points": 200,
+  "subject": "UNO",
+  "type": "text",
+  "question": "The word on the back is missing. Which card game is this?",
+  "options": [],
+  "correct_answer": "UNO",
+  "acceptable_answers": [
+   "Uno cards"
+  ],
+  "explanation": "UNO is based on the game crazy eights. It was developed in 1971.",
+  "hint": "You must shout its name when you have a single card left.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This game was invented in Spain.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Merle Robbins invented it in Ohio, USA.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 720,
+   "author": "Derk29",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Uno_cards_2026.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "edited": "lettering removed, cropped",
+   "file": "P0000947_de1e8ad3.jpg"
+  },
+  "source": {
+   "title": "Uno (card game)",
+   "url": "https://en.wikipedia.org/wiki/Uno_(card_game)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "اختفت الكلمة من ظهر البطاقة. ما لعبة الورق هذه؟",
+   "options": [],
+   "correct_answer": "أونو",
+   "acceptable_answers": [
+    "اونو",
+    "أنو",
+    "UNO",
+    "Uno"
+   ],
+   "explanation": "تعتمد أونو على لعبة «كريزي إيتس»، وقد ظهرت عام 1971.",
+   "hint": "تصرخ باسمها حين تبقى معك بطاقة واحدة.",
+   "bonus": {
+    "question": "اختُرعت هذه اللعبة في إسبانيا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "اخترعها ميرل روبنز في ولاية أوهايو الأمريكية."
+   }
+  }
+ },
+ {
+  "id": "P0000948",
+  "points": 200,
+  "subject": "KFC",
+  "type": "multiple_choice",
+  "question": "Red and white stripes, but the old man is missing. Which chain is this?",
+  "options": [
+   "Popeyes",
+   "Jollibee",
+   "Hardee's",
+   "KFC"
+  ],
+  "correct_answer": "KFC",
+  "acceptable_answers": [],
+  "explanation": "It is a KFC. Its founder, Colonel Harland Sanders, is still the face of the brand.",
+  "hint": "Finger lickin' ... chicken.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Its first franchise restaurant opened in Kentucky.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The first franchise opened in Utah in 1952.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 744,
+   "author": "Harrison Keely",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_modern_KFC_restaurant_in_Murphy,_North_Carolina.jpg",
+   "focus": [
+    0.65,
+    0.5
+   ],
+   "edited": "names and logos removed",
+   "file": "P0000948_26fba570.jpg"
+  },
+  "source": {
+   "title": "KFC",
+   "url": "https://en.wikipedia.org/wiki/KFC"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "خطوط حمراء وبيضاء لكن الرجل العجوز اختفى. أي سلسلة هذه؟",
+   "options": [
+    "بوبايز",
+    "جوليبي",
+    "هارديز",
+    "كنتاكي"
+   ],
+   "correct_answer": "كنتاكي",
+   "acceptable_answers": [],
+   "explanation": "إنه مطعم كنتاكي، ولا يزال مؤسسه الكولونيل هارلاند ساندرز وجه العلامة.",
+   "hint": "دجاج تُلعق بعده الأصابع.",
+   "bonus": {
+    "question": "افتُتح أول مطعم امتياز لها في ولاية كنتاكي.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "افتُتح أول مطعم امتياز في ولاية يوتا عام 1952."
+   }
+  }
+ },
+ {
+  "id": "P0000949",
+  "points": 200,
+  "subject": "Connect Four",
+  "type": "true_false",
+  "question": "In this game, a perfect player who goes first can always win.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Connect Four has been solved: with the right moves, the first player wins every time.",
+  "hint": "Computers have worked out every possible move.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many holes does the board have?",
+   "options": [
+    "36",
+    "42",
+    "48",
+    "49"
+   ],
+   "correct_answer": "42",
+   "acceptable_answers": [],
+   "explanation": "Six rows of seven holes make 42.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 775,
+   "author": "Popperipopp",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Connect_Four.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "maker's marks removed, cropped",
+   "file": "P0000949_d7fa82fb.jpg"
+  },
+  "source": {
+   "title": "Connect Four",
+   "url": "https://en.wikipedia.org/wiki/Connect_Four"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "في هذه اللعبة، يستطيع من يبدأ أولًا أن يفوز دائمًا إن لعب بإتقان.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "لعبة «كونكت فور» محلولة رياضيًا: من يبدأ ويلعب بالحركات الصحيحة يفوز دائمًا.",
+   "hint": "حسبت الحواسيب كل الحركات الممكنة.",
+   "bonus": {
+    "question": "كم فتحة في لوح اللعبة؟",
+    "options": [
+     "36",
+     "42",
+     "48",
+     "49"
+    ],
+    "correct_answer": "42",
+    "acceptable_answers": [],
+    "explanation": "ستة صفوف في كل منها سبع فتحات، أي 42."
+   }
+  }
+ },
+ {
+  "id": "P0000950",
+  "points": 300,
+  "subject": "Stop sign (Japan)",
+  "type": "multiple_choice",
+  "question": "The white letters are gone. What does this sign mean in Japan?",
+  "options": [
+   "No entry",
+   "Stop",
+   "Give way",
+   "Danger ahead"
+  ],
+  "correct_answer": "Stop",
+  "acceptable_answers": [],
+  "explanation": "It is Japan's stop sign: a red triangle that points down.",
+  "hint": "Your wheels should not be moving.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many sides does the stop sign have in many other countries?",
+   "options": [
+    "Six",
+    "Seven",
+    "Eight",
+    "Ten"
+   ],
+   "correct_answer": "Eight",
+   "acceptable_answers": [],
+   "explanation": "In many countries it is a red octagon, a shape with eight sides.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "円周率３パーセント",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tomare_%26_Stop_20171213.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "edited": "lettering removed",
+   "file": "P0000950_998c356e.jpg"
+  },
+  "source": {
+   "title": "Stop sign",
+   "url": "https://en.wikipedia.org/wiki/Stop_sign"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "اختفت الحروف البيضاء. ماذا تعني هذه اللافتة في اليابان؟",
+   "options": [
+    "ممنوع الدخول",
+    "قف",
+    "أعطِ الأولوية",
+    "خطر أمامك"
+   ],
+   "correct_answer": "قف",
+   "acceptable_answers": [],
+   "explanation": "إنها لافتة «قف» اليابانية: مثلث أحمر رأسه إلى الأسفل.",
+   "hint": "يجب ألا تتحرك عجلاتك.",
+   "bonus": {
+    "question": "كم ضلعًا للافتة «قف» في كثير من الدول الأخرى؟",
+    "options": [
+     "ستة",
+     "سبعة",
+     "ثمانية",
+     "عشرة"
+    ],
+    "correct_answer": "ثمانية",
+    "acceptable_answers": [],
+    "explanation": "في كثير من الدول تكون مثمّنًا أحمر، أي بثمانية أضلاع."
+   }
+  }
+ },
+ {
+  "id": "P0000951",
+  "points": 300,
+  "subject": "Wombat sign (Nullarbor, Australia)",
+  "type": "multiple_choice",
+  "question": "Which animal is on the middle one of these three signs?",
+  "options": [
+   "Koala",
+   "Echidna",
+   "Tasmanian devil",
+   "Wombat"
+  ],
+  "correct_answer": "Wombat",
+  "acceptable_answers": [],
+  "explanation": "The sign warns of camels, wombats and kangaroos on the road across the Nullarbor Plain.",
+  "hint": "It is a short-legged relative of the kangaroo that looks like a little bear.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The plain is called Nullarbor. What does that mean in Latin?",
+   "options": [
+    "No trees",
+    "No water",
+    "No people",
+    "Red sand"
+   ],
+   "correct_answer": "No trees",
+   "acceptable_answers": [],
+   "explanation": "\"Nulla arbor\" is Latin for \"no tree\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 666,
+   "author": "Bahnfrend",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Warning_sign,_Nullarbor,_2017_(01).jpg",
+   "focus": [
+    0.44,
+    0.42
+   ],
+   "edited": "lettering removed",
+   "file": "P0000951_b9e77fc8.jpg"
+  },
+  "source": {
+   "title": "Wombat",
+   "url": "https://en.wikipedia.org/wiki/Wombat"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "ما الحيوان على اللافتة الوسطى؟",
+   "options": [
+    "الكوالا",
+    "النضناض",
+    "شيطان تسمانيا",
+    "الومبت"
+   ],
+   "correct_answer": "الومبت",
+   "acceptable_answers": [],
+   "explanation": "تحذّر اللافتة من الجِمال والومبت والكناغر على طريق سهل نولاربور.",
+   "hint": "جرابي قصير الأرجل يشبه دبًّا صغيرًا.",
+   "bonus": {
+    "question": "يُسمّى السهل «نولاربور». ماذا يعني ذلك باللاتينية؟",
+    "options": [
+     "بلا أشجار",
+     "بلا ماء",
+     "بلا بشر",
+     "رمل أحمر"
+    ],
+    "correct_answer": "بلا أشجار",
+    "acceptable_answers": [],
+    "explanation": "«نولا أربور» باللاتينية تعني «لا شجرة»."
+   }
+  }
+ },
+ {
+  "id": "P0000952",
+  "points": 300,
+  "subject": "Quayside warning sign (Germany)",
+  "type": "true_false",
+  "question": "This German road sign means that a car ferry is ahead.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "It warns of an open edge by the water, where a car could fall in.",
+  "hint": "Look at the angle of the car.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Where do warning triangles have a yellow background instead of white?",
+   "options": [
+    "Austria",
+    "Germany",
+    "United Kingdom",
+    "Sweden"
+   ],
+   "correct_answer": "Sweden",
+   "acceptable_answers": [],
+   "explanation": "Sweden uses a yellow-amber background inside the red triangle.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 899,
+   "author": "German road traffic regulations (StVO)",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zeichen_129_-_Ufer,_StVO_1992.svg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "edited": "cropped",
+   "file": "P0000952_afa10087.jpg"
+  },
+  "source": {
+   "title": "Road signs in Germany",
+   "url": "https://en.wikipedia.org/wiki/Road_signs_in_Germany"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:49",
+  "ar": {
+   "question": "تعني هذه اللافتة الألمانية أن عبّارة سيارات أمامك.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "تحذّر من حافة مكشوفة على الماء قد تسقط منها السيارة.",
+   "hint": "انظر إلى ميل السيارة.",
+   "bonus": {
+    "question": "أين تكون خلفية مثلثات التحذير صفراء بدل البيضاء؟",
+    "options": [
+     "النمسا",
+     "ألمانيا",
+     "المملكة المتحدة",
+     "السويد"
+    ],
+    "correct_answer": "السويد",
+    "acceptable_answers": [],
+    "explanation": "تستخدم السويد خلفية صفراء داخل المثلث الأحمر."
+   }
+  }
+ },
+ {
+  "id": "P0000953",
+  "points": 300,
+  "subject": "Perrier",
+  "type": "multiple_choice",
+  "question": "Which sparkling water is sold in this round green bottle?",
+  "options": [
+   "Perrier",
+   "San Pellegrino",
+   "Gerolsteiner",
+   "Borjomi"
+  ],
+  "correct_answer": "Perrier",
+  "acceptable_answers": [],
+  "explanation": "It is a Perrier bottle. Nestlé bought the company in 1992.",
+  "hint": "The name sounds French.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Its spring is in the Swiss Alps.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The source is in Vergèze, in the Gard area of France.",
+   "points": 100
+  },
+  "photo": {
+   "width": 704,
+   "height": 1024,
+   "author": "Dinkun Chen",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:PERRIER.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "edited": "label removed, cropped",
+   "file": "P0000953_798c460c.jpg"
+  },
+  "source": {
+   "title": "Perrier",
+   "url": "https://en.wikipedia.org/wiki/Perrier"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "أي مياه غازية تُباع في هذه القارورة الخضراء؟",
+   "options": [
+    "بيرييه",
+    "سان بيليغرينو",
+    "غيرولشتاينر",
+    "بورجومي"
+   ],
+   "correct_answer": "بيرييه",
+   "acceptable_answers": [],
+   "explanation": "إنها قارورة بيرييه، وقد اشترت نستله الشركة عام 1992.",
+   "hint": "الاسم ذو وقع فرنسي.",
+   "bonus": {
+    "question": "يقع نبعها في جبال الألب السويسرية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يقع النبع في بلدة فيرجيز بمنطقة غار في فرنسا."
+   }
+  }
+ },
+ {
+  "id": "P0000954",
+  "points": 300,
+  "subject": "Nespresso capsules",
+  "type": "multiple_choice",
+  "question": "Coffee in colourful metal capsules. Which brand are they?",
+  "options": [
+   "Lavazza",
+   "Illy",
+   "Nespresso",
+   "Segafredo"
+  ],
+  "correct_answer": "Nespresso",
+  "acceptable_answers": [],
+  "explanation": "They are Nespresso capsules. The name joins \"Nestlé\" and \"espresso\".",
+  "hint": "It belongs to Nestlé.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The brand packs its coffee in factories in Italy.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The coffee is roasted, ground and packed in Switzerland.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Chepry 💬 ( Andrzej Barabasz ) 📷 🇵🇱",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nespresso-capsules_AB-01.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "edited": "names and logos removed",
+   "file": "P0000954_60cd9cad.jpg"
+  },
+  "source": {
+   "title": "Nespresso",
+   "url": "https://en.wikipedia.org/wiki/Nespresso"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "قهوة في كبسولات معدنية ملوّنة. ما علامتها؟",
+   "options": [
+    "لافاتزا",
+    "إيلي",
+    "نسبريسو",
+    "سيغافريدو"
+   ],
+   "correct_answer": "نسبريسو",
+   "acceptable_answers": [],
+   "explanation": "إنها كبسولات نسبريسو، ويجمع الاسم بين «نستله» و«إسبريسو».",
+   "hint": "تملكها شركة نستله.",
+   "bonus": {
+    "question": "تعبّئ هذه العلامة قهوتها في مصانع بإيطاليا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تُحمَّص القهوة وتُطحن وتُعبّأ في سويسرا."
+   }
+  }
+ },
+ {
+  "id": "P0000955",
+  "points": 300,
+  "subject": "Capri-Sun",
+  "type": "text",
+  "question": "A silver pouch and a straw. Which juice drink is this?",
+  "options": [],
+  "correct_answer": "Capri-Sun",
+  "acceptable_answers": [
+   "Capri Sun",
+   "CapriSun",
+   "Capri-Sonne",
+   "Capri Sonne"
+  ],
+  "explanation": "Capri-Sun has come in foil pouches since it was launched in 1969.",
+  "hint": "The second half of its name shines in the sky.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country was it invented?",
+   "options": [
+    "United States",
+    "Italy",
+    "Australia",
+    "West Germany"
+   ],
+   "correct_answer": "West Germany",
+   "acceptable_answers": [],
+   "explanation": "Rudolf Wild introduced it in West Germany as Capri-Sonne.",
+   "points": 100
+  },
+  "photo": {
+   "width": 726,
+   "height": 1024,
+   "author": "Tamzin Hadasa Kelly",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Capri_Sun_pouch_standing.jpg",
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "edited": "date code removed, cropped",
+   "file": "P0000955_9e803bf1.jpg"
+  },
+  "source": {
+   "title": "Capri-Sun",
+   "url": "https://en.wikipedia.org/wiki/Capri-Sun"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "كيس فضي وماصّة. ما مشروب العصير هذا؟",
+   "options": [],
+   "correct_answer": "كابري صن",
+   "acceptable_answers": [
+    "كابري سن",
+    "كابريصن",
+    "كابري زون",
+    "كابري سون",
+    "Capri-Sun",
+    "Capri Sun"
+   ],
+   "explanation": "يُباع كابري صن في أكياس معدنية منذ إطلاقه عام 1969.",
+   "hint": "الجزء الثاني من اسمه يشرق في السماء.",
+   "bonus": {
+    "question": "في أي دولة اختُرع؟",
+    "options": [
+     "الولايات المتحدة",
+     "إيطاليا",
+     "أستراليا",
+     "ألمانيا الغربية"
+    ],
+    "correct_answer": "ألمانيا الغربية",
+    "acceptable_answers": [],
+    "explanation": "طرحه رودولف فيلد في ألمانيا الغربية باسم «كابري زونه»."
+   }
+  }
+ },
+ {
+  "id": "P0000956",
+  "points": 300,
+  "subject": "Cadbury Flake",
+  "type": "multiple_choice",
+  "question": "Thin folded layers that crumble everywhere. Which chocolate is this?",
+  "options": [
+   "Twirl",
+   "Flake",
+   "Ripple",
+   "Wispa"
+  ],
+  "correct_answer": "Flake",
+  "acceptable_answers": [],
+  "explanation": "It is a Flake, a British bar made of thinly folded milk chocolate.",
+  "hint": "Its name is also the word for one piece of falling snow.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which company makes it?",
+   "options": [
+    "Mars",
+    "Nestlé",
+    "Cadbury",
+    "Lindt"
+   ],
+   "correct_answer": "Cadbury",
+   "acceptable_answers": [],
+   "explanation": "Flake is made by Cadbury.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 640,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cadbury-Flake-Split.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "margin added",
+   "file": "P0000956_2c51a179.jpg"
+  },
+  "source": {
+   "title": "Flake (chocolate bar)",
+   "url": "https://en.wikipedia.org/wiki/Flake_(chocolate_bar)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "طبقات رقيقة مطوية تتفتّت بسهولة. ما هذه الشوكولاتة؟",
+   "options": [
+    "تويرل",
+    "فليك",
+    "ريبل",
+    "ويسبا"
+   ],
+   "correct_answer": "فليك",
+   "acceptable_answers": [],
+   "explanation": "إنها فليك، لوح بريطاني من شوكولاتة الحليب المطوية في طبقات رقيقة.",
+   "hint": "اسمها بالإنجليزية يعني أيضًا ندفة ثلج.",
+   "bonus": {
+    "question": "أي شركة تصنعها؟",
+    "options": [
+     "مارس",
+     "نستله",
+     "كادبوري",
+     "ليندت"
+    ],
+    "correct_answer": "كادبوري",
+    "acceptable_answers": [],
+    "explanation": "تصنعها شركة كادبوري."
+   }
+  }
+ },
+ {
+  "id": "P0000957",
+  "points": 300,
+  "subject": "Wii Remote",
+  "type": "text",
+  "question": "You swing it like a racket. For which games console was it made?",
+  "options": [],
+  "correct_answer": "Wii",
+  "acceptable_answers": [
+   "Nintendo Wii",
+   "The Wii"
+  ],
+  "explanation": "It is the Wii Remote. Sensors inside it feel how you move your hand.",
+  "hint": "A Nintendo console that sounds like \"we\".",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "A second piece for the other hand came in the box. What is it called?",
+   "options": [
+    "Nunchuk",
+    "Joy-Con",
+    "Zapper",
+    "Classic"
+   ],
+   "correct_answer": "Nunchuk",
+   "acceptable_answers": [],
+   "explanation": "The Nunchuk plugs into the remote and has its own control stick.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 779,
+   "author": "Greyson Orlando",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wii_Remote_Image.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "edited": "lettering removed",
+   "file": "P0000957_aabc1c3e.jpg"
+  },
+  "source": {
+   "title": "Wii Remote",
+   "url": "https://en.wikipedia.org/wiki/Wii_Remote"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "تلوّح بها كالمضرب. لأي جهاز ألعاب صُنعت؟",
+   "options": [],
+   "correct_answer": "وي",
+   "acceptable_answers": [
+    "نينتندو وي",
+    "ويي",
+    "Wii",
+    "Nintendo Wii"
+   ],
+   "explanation": "إنها ذراع تحكم «وي»، وفيها حساسات ترصد حركة يدك.",
+   "hint": "جهاز من نينتندو يُلفظ اسمه ككلمة «نحن» بالإنجليزية.",
+   "bonus": {
+    "question": "كانت تأتي معها قطعة ثانية لليد الأخرى. ما اسمها؟",
+    "options": [
+     "نانتشاك",
+     "جوي كون",
+     "زابر",
+     "كلاسيك"
+    ],
+    "correct_answer": "نانتشاك",
+    "acceptable_answers": [],
+    "explanation": "تُوصل «نانتشاك» بذراع التحكم ولها عصا توجيه خاصة."
+   }
+  }
+ },
+ {
+  "id": "P0000958",
+  "points": 300,
+  "subject": "Apple Fifth Avenue",
+  "type": "multiple_choice",
+  "question": "Which company built this glass cube as a shop entrance in New York?",
+  "options": [
+   "Microsoft",
+   "Samsung",
+   "Google",
+   "Apple"
+  ],
+  "correct_answer": "Apple",
+  "acceptable_answers": [],
+  "explanation": "It is the Apple Store on Fifth Avenue. The cube is almost 10 metres high.",
+  "hint": "Its logo, usually hanging inside, is a fruit.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The shop itself is underground.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Customers go down a spiral staircase or by lift to the shop below the plaza.",
+   "points": 100
+  },
+  "photo": {
+   "width": 950,
+   "height": 712,
+   "author": "Fletcher6",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Apple_Store_Fifth_Avenue.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "edited": "logo removed, cropped",
+   "file": "P0000958_b1b8fb94.jpg"
+  },
+  "source": {
+   "title": "Apple Fifth Avenue",
+   "url": "https://en.wikipedia.org/wiki/Apple_Fifth_Avenue"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "أي شركة بنت هذا المكعب الزجاجي مدخلًا لمتجرها في نيويورك؟",
+   "options": [
+    "مايكروسوفت",
+    "سامسونج",
+    "جوجل",
+    "أبل"
+   ],
+   "correct_answer": "أبل",
+   "acceptable_answers": [],
+   "explanation": "إنه متجر أبل في الجادة الخامسة، ويبلغ ارتفاع المكعب نحو 10 أمتار.",
+   "hint": "شعارها، المعلّق عادةً في الداخل، فاكهة.",
+   "bonus": {
+    "question": "المتجر نفسه يقع تحت الأرض.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "ينزل الزبائن بدرج حلزوني أو بالمصعد إلى المتجر أسفل الساحة."
+   }
+  }
+ },
+ {
+  "id": "P0000959",
+  "points": 300,
+  "subject": "Maltesers",
+  "type": "multiple_choice",
+  "question": "Which chocolate balls have this airy centre?",
+  "options": [
+   "Maltesers",
+   "Minstrels",
+   "Smarties",
+   "Rolo"
+  ],
+  "correct_answer": "Maltesers",
+  "acceptable_answers": [],
+  "explanation": "They are Maltesers, launched in Britain in 1937 and made by Mars.",
+  "hint": "Their slogan calls them the lighter way to enjoy chocolate.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the crunchy centre made of?",
+   "options": [
+    "Wafer",
+    "Toffee",
+    "Puffed rice",
+    "Malted milk"
+   ],
+   "correct_answer": "Malted milk",
+   "acceptable_answers": [],
+   "explanation": "The centre is malted milk, and the name starts with \"malt\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 640,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Maltesers-Pile-and-Split.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "margin added",
+   "file": "P0000959_6bd1d797.jpg"
+  },
+  "source": {
+   "title": "Maltesers",
+   "url": "https://en.wikipedia.org/wiki/Maltesers"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "أي كرات شوكولاتة لها هذا القلب الهش؟",
+   "options": [
+    "مالتيزرز",
+    "مينسترلز",
+    "سمارتيز",
+    "رولو"
+   ],
+   "correct_answer": "مالتيزرز",
+   "acceptable_answers": [],
+   "explanation": "إنها مالتيزرز، ظهرت في بريطانيا عام 1937 وتصنعها شركة مارس.",
+   "hint": "شعارها أنها الطريقة الأخف للاستمتاع بالشوكولاتة.",
+   "bonus": {
+    "question": "ممَّ يتكوّن القلب المقرمش؟",
+    "options": [
+     "ويفر",
+     "توفي",
+     "أرز منفوش",
+     "حليب مملّت (بالشعير)"
+    ],
+    "correct_answer": "حليب مملّت (بالشعير)",
+    "acceptable_answers": [],
+    "explanation": "القلب من الحليب المملّت، ومن كلمة «مالت» يبدأ الاسم."
+   }
+  }
+ },
+ {
+  "id": "P0000960",
+  "points": 400,
+  "subject": "Autobahn sign (Germany)",
+  "type": "true_false",
+  "question": "After this sign in Germany, driving faster than 130 km/h is always illegal.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "Much of the German motorway network has no fixed limit for cars. There, 130 km/h is only advice.",
+  "hint": "Fans of fast cars travel there on purpose.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What do Germans call this kind of road?",
+   "options": [
+    "Autobahn",
+    "Autostrada",
+    "Autopista",
+    "Autoroute"
+   ],
+   "correct_answer": "Autobahn",
+   "acceptable_answers": [],
+   "explanation": "\"Autobahn\" is the German word. The others are Italian, Spanish and French.",
+   "points": 100
+  },
+  "photo": {
+   "width": 880,
+   "height": 640,
+   "author": "Rüdiger Wölk This photo was taken by Rüdiger Wölk . Please credit this photo Rüdiger Wölk, Münster . View all photos (la",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster_Autobahn_4670.jpg",
+   "focus": [
+    0.42,
+    0.45
+   ],
+   "edited": "lettering removed, cropped",
+   "file": "P0000960_d3f18ddc.jpg"
+  },
+  "source": {
+   "title": "Autobahn",
+   "url": "https://en.wikipedia.org/wiki/Autobahn"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "بعد هذه اللافتة في ألمانيا، تُعدّ القيادة بأسرع من 130 كم/س مخالفة دائمًا.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "أجزاء كبيرة من الطرق السريعة الألمانية بلا حدّ ثابت للسيارات، وسرعة 130 كم/س فيها مجرد نصيحة.",
+   "hint": "يقصدها محبو السيارات السريعة.",
+   "bonus": {
+    "question": "ماذا يسمّي الألمان هذا النوع من الطرق؟",
+    "options": [
+     "أوتوبان",
+     "أوتوسترادا",
+     "أوتوبيستا",
+     "أوتوروت"
+    ],
+    "correct_answer": "أوتوبان",
+    "acceptable_answers": [],
+    "explanation": "«أوتوبان» هي الكلمة الألمانية، والبقية إيطالية وإسبانية وفرنسية."
+   }
+  }
+ },
+ {
+  "id": "P0000961",
+  "points": 400,
+  "subject": "Evian",
+  "type": "multiple_choice",
+  "question": "Pink cap, no label: this French water comes from the shore of which lake?",
+  "options": [
+   "Lake Annecy",
+   "Lake Como",
+   "Lake Geneva",
+   "Lake Constance"
+  ],
+  "correct_answer": "Lake Geneva",
+  "acceptable_answers": [],
+  "explanation": "It is Evian, from springs near Évian-les-Bains on the south shore of Lake Geneva.",
+  "hint": "The lake lies between France and Switzerland.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The same brand name is also used for skin-care products.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Its owner, Danone, also uses the Evian name for skin care and a luxury resort.",
+   "points": 100
+  },
+  "photo": {
+   "width": 517,
+   "height": 1024,
+   "author": "James Tamim",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Evian_Label-Free_Bottle.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "edited": "name removed, cropped",
+   "file": "P0000961_b6544bac.jpg"
+  },
+  "source": {
+   "title": "Evian",
+   "url": "https://en.wikipedia.org/wiki/Evian"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "غطاء وردي بلا ملصق: من ضفة أي بحيرة تأتي هذه المياه الفرنسية؟",
+   "options": [
+    "بحيرة آنسي",
+    "بحيرة كومو",
+    "بحيرة جنيف",
+    "بحيرة كونستانس"
+   ],
+   "correct_answer": "بحيرة جنيف",
+   "acceptable_answers": [],
+   "explanation": "إنها إيفيان، من ينابيع قرب إيفيان ليبان على الضفة الجنوبية لبحيرة جنيف.",
+   "hint": "تقع البحيرة بين فرنسا وسويسرا.",
+   "bonus": {
+    "question": "يُستخدم اسم العلامة نفسه لمنتجات العناية بالبشرة أيضًا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تستخدم دانون المالكة اسم إيفيان لمنتجات البشرة ولمنتجع فاخر."
+   }
+  }
+ },
+ {
+  "id": "P0000962",
+  "points": 400,
+  "subject": "Pocky",
+  "type": "text",
+  "question": "Which Japanese snack are these dipped biscuit sticks?",
+  "options": [],
+  "correct_answer": "Pocky",
+  "acceptable_answers": [
+   "Pocky sticks",
+   "Glico Pocky",
+   "Poky",
+   "Pokey"
+  ],
+  "explanation": "Pocky was first sold in 1966 by the Japanese company Glico.",
+  "hint": "It is named after the sound when you snap it. It starts with P.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The strawberry version came out before the almond version.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Almond came in 1971, strawberry only in 1977.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 640,
+   "author": "Evan-Amos",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pocky-Sticks.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "edited": "margin added",
+   "file": "P0000962_499c907d.jpg"
+  },
+  "source": {
+   "title": "Pocky",
+   "url": "https://en.wikipedia.org/wiki/Pocky"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "ما اسم هذه الوجبة اليابانية من أعواد البسكويت المغمّسة؟",
+   "options": [],
+   "correct_answer": "بوكي",
+   "acceptable_answers": [
+    "بوكى",
+    "بوكي ستيكس",
+    "Pocky"
+   ],
+   "explanation": "بيع بوكي أول مرة عام 1966 من شركة غليكو اليابانية.",
+   "hint": "سُمّي على صوت انكساره، ويبدأ بحرف الباء.",
+   "bonus": {
+    "question": "ظهرت نكهة الفراولة قبل نكهة اللوز.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "ظهر اللوز عام 1971 والفراولة عام 1977."
+   }
+  }
+ },
+ {
+  "id": "P0000963",
+  "points": 400,
+  "subject": "Polaroid SX-70",
+  "type": "text",
+  "question": "It folds flat and gives you the photo at once. Which brand is this camera?",
+  "options": [],
+  "correct_answer": "Polaroid",
+  "acceptable_answers": [
+   "Polaroid SX-70",
+   "SX-70",
+   "Polaroid SX70"
+  ],
+  "explanation": "It is the Polaroid SX-70, a folding camera that helped to make instant photos popular.",
+  "hint": "People use its name for any instant photo.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This model first came out in the 1970s.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was made from 1972 to 1981.",
+   "points": 100
+  },
+  "photo": {
+   "width": 855,
+   "height": 1024,
+   "author": "en:User:Cburnett",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Polaroid_SX-70.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "edited": "lettering removed",
+   "file": "P0000963_c4cc0012.jpg"
+  },
+  "source": {
+   "title": "Polaroid SX-70",
+   "url": "https://en.wikipedia.org/wiki/Polaroid_SX-70"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "تُطوى وتعطيك الصورة فورًا. ما علامة هذه الكاميرا؟",
+   "options": [],
+   "correct_answer": "بولارويد",
+   "acceptable_answers": [
+    "بولورويد",
+    "بولارويد إس إكس 70",
+    "Polaroid",
+    "Polaroid SX-70"
+   ],
+   "explanation": "إنها بولارويد SX-70، كاميرا قابلة للطي ساعدت على انتشار التصوير الفوري.",
+   "hint": "يستخدم الناس اسمها لكل صورة فورية.",
+   "bonus": {
+    "question": "ظهر هذا الطراز أول مرة في السبعينيات.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صُنع من عام 1972 حتى عام 1981."
+   }
+  }
+ },
+ {
+  "id": "P0000964",
+  "points": 400,
+  "subject": "Jenga",
+  "type": "multiple_choice",
+  "question": "The name of this game means \"build\". From which language is it?",
+  "options": [
+   "Japanese",
+   "Swahili",
+   "Hindi",
+   "Zulu"
+  ],
+  "correct_answer": "Swahili",
+  "acceptable_answers": [],
+  "explanation": "Jenga comes from \"kujenga\", Swahili for \"to build\". Its creator is Leslie Scott.",
+  "hint": "The language is spoken in Kenya and Tanzania.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many blocks are in a full game?",
+   "options": [
+    "36",
+    "42",
+    "48",
+    "54"
+   ],
+   "correct_answer": "54",
+   "acceptable_answers": [],
+   "explanation": "The tower starts with 54 blocks.",
+   "points": 100
+  },
+  "photo": {
+   "width": 703,
+   "height": 1024,
+   "author": "Guma89",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jenga_distorted.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "names removed from the blocks, cropped",
+   "file": "P0000964_2da0aa7c.jpg"
+  },
+  "source": {
+   "title": "Jenga",
+   "url": "https://en.wikipedia.org/wiki/Jenga"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "اسم هذه اللعبة يعني «البناء». من أي لغة جاء؟",
+   "options": [
+    "اليابانية",
+    "السواحيلية",
+    "الهندية",
+    "الزولو"
+   ],
+   "correct_answer": "السواحيلية",
+   "acceptable_answers": [],
+   "explanation": "اسم «جينغا» من «كوجينغا»، أي «يبني» بالسواحيلية، ومبتكرة اللعبة ليزلي سكوت.",
+   "hint": "تُحكى هذه اللغة في كينيا وتنزانيا.",
+   "bonus": {
+    "question": "كم قطعة في اللعبة الكاملة؟",
+    "options": [
+     "36",
+     "42",
+     "48",
+     "54"
+    ],
+    "correct_answer": "54",
+    "acceptable_answers": [],
+    "explanation": "يبدأ البرج بـ 54 قطعة."
+   }
+  }
+ },
+ {
+  "id": "P0000965",
+  "points": 500,
+  "subject": "Polar bear sign (Svalbard)",
+  "type": "text",
+  "question": "On which group of Arctic islands does this sign stand?",
+  "options": [],
+  "correct_answer": "Svalbard",
+  "acceptable_answers": [
+   "Spitsbergen",
+   "Spitzbergen",
+   "Svalbard, Norway",
+   "Svalbard Islands"
+  ],
+  "explanation": "It warns of polar bears on Svalbard, halfway between Norway and the North Pole.",
+  "hint": "The islands belong to Norway and hold a famous seed vault.",
+  "bonus": {
+   "type": "true_false",
+   "question": "You can drive from town to town on these islands.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "No roads connect the settlements. People use snowmobiles, aircraft and boats.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1000,
+   "height": 750,
+   "author": "Sprok",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Polar_bear_sign_Svalbard_(cropped_4x3).jpg",
+   "focus": [
+    0.48,
+    0.45
+   ],
+   "edited": "lettering removed",
+   "file": "P0000965_44479f0a.jpg"
+  },
+  "source": {
+   "title": "Svalbard",
+   "url": "https://en.wikipedia.org/wiki/Svalbard"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "في أي مجموعة جزر قطبية توجد هذه اللافتة؟",
+   "options": [],
+   "correct_answer": "سفالبارد",
+   "acceptable_answers": [
+    "سفالبار",
+    "سبيتسبيرغن",
+    "جزر سفالبارد",
+    "سفالبرد",
+    "Svalbard",
+    "Spitsbergen"
+   ],
+   "explanation": "تحذّر من الدببة القطبية في سفالبارد، بين النرويج والقطب الشمالي.",
+   "hint": "تتبع الجزر النرويج وفيها قبو البذور الشهير.",
+   "bonus": {
+    "question": "يمكنك التنقل بالسيارة بين بلدات هذه الجزر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لا طرق تربط البلدات، ويتنقل الناس بمركبات الثلج والطائرات والقوارب."
+   }
+  }
+ },
+ {
+  "id": "P0000966",
+  "points": 500,
+  "subject": "Ramune",
+  "type": "multiple_choice",
+  "question": "The man who introduced this drink in Japan in 1884 came from where?",
+  "options": [
+   "Scotland",
+   "Germany",
+   "United States",
+   "Netherlands"
+  ],
+  "correct_answer": "Scotland",
+  "acceptable_answers": [],
+  "explanation": "The Scottish pharmacist Alexander Cameron Sim introduced Ramune, a kind of lemonade, in Kobe.",
+  "hint": "Think of kilts and bagpipes.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What closes the neck of this bottle?",
+   "options": [
+    "A cork",
+    "A wax plug",
+    "A wooden ball",
+    "A glass marble"
+   ],
+   "correct_answer": "A glass marble",
+   "acceptable_answers": [],
+   "explanation": "A glass marble is held against a rubber seal in the neck.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "katorisi",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ramune-lemonade,japan.JPG",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "edited": "label removed",
+   "file": "P0000966_4d72e114.jpg"
+  },
+  "source": {
+   "title": "Ramune",
+   "url": "https://en.wikipedia.org/wiki/Ramune"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "من أين جاء الرجل الذي قدّم هذا المشروب في اليابان عام 1884؟",
+   "options": [
+    "اسكتلندا",
+    "ألمانيا",
+    "الولايات المتحدة",
+    "هولندا"
+   ],
+   "correct_answer": "اسكتلندا",
+   "acceptable_answers": [],
+   "explanation": "قدّم الصيدلي الاسكتلندي ألكسندر كاميرون سيم مشروب الليمونادة «راموني» في مدينة كوبي.",
+   "hint": "فكّر في التنانير الرجالية والقِرَب الموسيقية.",
+   "bonus": {
+    "question": "ما الذي يسدّ عنق هذه القارورة؟",
+    "options": [
+     "فلّينة",
+     "سدادة شمع",
+     "كرة خشبية",
+     "كرة زجاجية"
+    ],
+    "correct_answer": "كرة زجاجية",
+    "acceptable_answers": [],
+    "explanation": "كرة زجاجية مضغوطة على حلقة مطاطية في عنق القارورة."
+   }
+  }
+ },
+ {
+  "id": "P0000967",
+  "points": 500,
+  "subject": "Sony Walkman",
+  "type": "multiple_choice",
+  "question": "In which year did Sony start selling this pocket cassette player?",
+  "options": [
+   "1971",
+   "1975",
+   "1979",
+   "1984"
+  ],
+  "correct_answer": "1979",
+  "acceptable_answers": [],
+  "explanation": "The Walkman came out in 1979. Sony sold about 220 million cassette models.",
+  "hint": "It was one year before the 1980s began.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Its brand name became a word in the Oxford English Dictionary.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "\"Walkman\" was added to the dictionary in 1986.",
+   "points": 100
+  },
+  "photo": {
+   "width": 645,
+   "height": 1024,
+   "author": "Binarysequence",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Original_Sony_Walkman_TPS-L2.JPG",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "edited": "lettering removed",
+   "file": "P0000967_d124ca03.jpg"
+  },
+  "source": {
+   "title": "Walkman",
+   "url": "https://en.wikipedia.org/wiki/Walkman"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "في أي عام بدأت سوني بيع مشغّل الأشرطة هذا؟",
+   "options": [
+    "1971",
+    "1975",
+    "1979",
+    "1984"
+   ],
+   "correct_answer": "1979",
+   "acceptable_answers": [],
+   "explanation": "ظهر «ووكمان» عام 1979، وباعت سوني نحو 220 مليون جهاز يعمل بالأشرطة.",
+   "hint": "قبل بداية الثمانينيات بعام واحد.",
+   "bonus": {
+    "question": "أصبح اسمه التجاري كلمة في قاموس أكسفورد الإنجليزي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أُضيفت كلمة «ووكمان» إلى القاموس عام 1986."
+   }
+  }
+ },
+ {
+  "id": "P0000968",
+  "points": 500,
+  "subject": "Yakult",
+  "type": "true_false",
+  "question": "The name of this little milk drink comes from Esperanto, an invented language.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Yakult was coined from \"jahurto\", the Esperanto word for yogurt.",
+  "hint": "It is not from the language of its own country.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which country does this drink come from?",
+   "options": [
+    "Japan",
+    "South Korea",
+    "Taiwan",
+    "Malaysia"
+   ],
+   "correct_answer": "Japan",
+   "acceptable_answers": [],
+   "explanation": "It is a Japanese drink, sold by a company from Tokyo.",
+   "points": 100
+  },
+  "photo": {
+   "width": 717,
+   "height": 1024,
+   "author": "Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yakult_drink.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "edited": "lettering removed",
+   "file": "P0000968_6612a237.jpg"
+  },
+  "source": {
+   "title": "Yakult",
+   "url": "https://en.wikipedia.org/wiki/Yakult"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:50",
+  "ar": {
+   "question": "اسم مشروب الحليب الصغير هذا مأخوذ من لغة الإسبرانتو المصطنعة.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "اشتُقّ اسم «ياكولت» من «ياهورتو»، أي الزبادي بالإسبرانتو.",
+   "hint": "ليس من لغة بلده.",
+   "bonus": {
+    "question": "من أي دولة جاء هذا المشروب؟",
+    "options": [
+     "اليابان",
+     "كوريا الجنوبية",
+     "تايوان",
+     "ماليزيا"
+    ],
+    "correct_answer": "اليابان",
+    "acceptable_answers": [],
+    "explanation": "إنه مشروب ياباني تبيعه شركة مقرها طوكيو."
+   }
+  }
+ },
+ {
+  "id": "P0000969",
+  "points": 500,
+  "subject": "Tamagotchi",
+  "type": "multiple_choice",
+  "question": "This toy's name joins the Japanese word for \"egg\" with which other word?",
+  "options": [
+   "Friend",
+   "Pet",
+   "Chicken",
+   "Watch"
+  ],
+  "correct_answer": "Watch",
+  "acceptable_answers": [],
+  "explanation": "Tamagotchi joins \"tamago\" (egg) and \"uotchi\" (watch), says its maker, Bandai.",
+  "hint": "The second word was borrowed from English.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It first went on sale in the 1980s.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The first one was sold in Japan in 1996.",
+   "points": 100
+  },
+  "photo": {
+   "width": 900,
+   "height": 694,
+   "author": "Tomasz Sienicki",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tamagotchi_0124_ubt.jpeg",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "edited": "lettering removed",
+   "file": "P0000969_635e5404.jpg"
+  },
+  "source": {
+   "title": "Tamagotchi",
+   "url": "https://en.wikipedia.org/wiki/Tamagotchi"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:51",
+  "ar": {
+   "question": "اسم هذه اللعبة يجمع كلمة «بيضة» اليابانية مع أي كلمة أخرى؟",
+   "options": [
+    "صديق",
+    "حيوان أليف",
+    "دجاجة",
+    "ساعة"
+   ],
+   "correct_answer": "ساعة",
+   "acceptable_answers": [],
+   "explanation": "تقول شركة بانداي إن «تاماغوتشي» يجمع «تاماغو» (بيضة) و«أوتشي» (ساعة يد).",
+   "hint": "الكلمة الثانية مستعارة من الإنجليزية.",
+   "bonus": {
+    "question": "طُرحت للبيع أول مرة في الثمانينيات.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "بيعت أول مرة في اليابان عام 1996."
+   }
+  }
+ }
+]

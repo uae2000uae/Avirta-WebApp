@@ -31,6 +31,10 @@
   "en": "Guess the Location",
   "ar": "خمّن المكان"
  },
+ "hollywood_movies": {
+  "en": "Hollywood Movies",
+  "ar": "أفلام هوليوود"
+ },
  "movies_and_tv": {
   "en": "Movies & TV",
   "ar": "أفلام ومسلسلات"
@@ -42,6 +46,18 @@
  "nature": {
   "en": "Nature",
   "ar": "الطبيعة"
+ },
+ "not_labeled": {
+  "en": "Not Labeled",
+  "ar": "بلا ملصق"
+ },
+ "puzzles_and_iq": {
+  "en": "Puzzles & IQ",
+  "ar": "ألغاز وذكاء"
+ },
+ "rank_the_four": {
+  "en": "Rank the 4 by…",
+  "ar": "رتّب الأربعة حسب…"
  },
  "science_and_space": {
   "en": "Science & Space",
@@ -62,6 +78,14 @@
  "transportation": {
   "en": "Transportation",
   "ar": "وسائل النقل"
+ },
+ "unbadged_cars": {
+  "en": "Name That Car (No Badge)",
+  "ar": "اعرف السيارة (بلا شعار)"
+ },
+ "western_celebrities": {
+  "en": "Western Celebrities",
+  "ar": "مشاهير الغرب"
  },
  "world_landmarks": {
   "en": "World Landmarks",

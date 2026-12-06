@@ -353,5 +353,6 @@ class PhotoWallRoom(QuizStageRoom):
             }
             if self.phase == PHASE_ANSWER:      # the credit names the file, so it waits for the answer
                 state['photo']['credit'] = {key: photo.get(key, '') for key in
-                                            ('author', 'license', 'license_url', 'source_url')}
+                                            ('author', 'license', 'license_url', 'source_url', 'edited')}
+                state['photo']['credit']['parts'] = photo.get('parts') or []
         return state

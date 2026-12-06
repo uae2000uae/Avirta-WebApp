@@ -1,0 +1,3596 @@
+[
+ {
+  "id": "P0000770",
+  "points": 100,
+  "subject": "Volkswagen Beetle",
+  "type": "multiple_choice",
+  "question": "What is this famous little car called?",
+  "options": [
+   "Volkswagen Beetle",
+   "Fiat 600",
+   "Renault 4CV",
+   "Morris Minor"
+  ],
+  "correct_answer": "Volkswagen Beetle",
+  "acceptable_answers": [],
+  "explanation": "It is the Volkswagen Beetle. More than 21 million were built between 1938 and 2003.",
+  "hint": "It shares its name with an insect.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which engineer led the team that designed this car?",
+   "options": [
+    "Ettore Bugatti",
+    "Enzo Ferrari",
+    "Henry Royce",
+    "Ferdinand Porsche"
+   ],
+   "correct_answer": "Ferdinand Porsche",
+   "acceptable_answers": [],
+   "explanation": "Ferdinand Porsche and his team began designing the Beetle in the early 1930s.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 710,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1972_Volkswagen_Beetle_1600_Rear.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000770_8f34b095.jpg"
+  },
+  "source": {
+   "title": "Volkswagen Beetle",
+   "url": "https://en.wikipedia.org/wiki/Volkswagen_Beetle"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "ما اسم هذه السيارة الصغيرة الشهيرة؟",
+   "options": [
+    "فولكس فاجن بيتل",
+    "فيات 600",
+    "رينو 4CV",
+    "موريس ماينر"
+   ],
+   "correct_answer": "فولكس فاجن بيتل",
+   "acceptable_answers": [],
+   "explanation": "إنها فولكس فاجن بيتل (الخنفساء). صُنع منها أكثر من 21 مليون سيارة بين عامي 1938 و2003.",
+   "hint": "اسمها هو اسم حشرة.",
+   "bonus": {
+    "question": "من المهندس الذي قاد فريق تصميم هذه السيارة؟",
+    "options": [
+     "إيتوري بوغاتي",
+     "إنزو فيراري",
+     "هنري رويس",
+     "فرديناند بورشه"
+    ],
+    "correct_answer": "فرديناند بورشه",
+    "acceptable_answers": [],
+    "explanation": "بدأ فرديناند بورشه وفريقه تصميم «الخنفساء» في أوائل الثلاثينيات."
+   }
+  }
+ },
+ {
+  "id": "P0000771",
+  "points": 100,
+  "subject": "Jeep Wrangler",
+  "type": "text",
+  "question": "Name this off-road car.",
+  "options": [],
+  "correct_answer": "Jeep Wrangler",
+  "acceptable_answers": [
+   "Wrangler",
+   "Jeep Wrangler Unlimited",
+   "Wrangler Unlimited"
+  ],
+  "explanation": "It is the Jeep Wrangler, made since 1986.",
+  "hint": "Its ancestors carried soldiers in the Second World War.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This car can be driven with its doors taken off.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Like the early Jeeps, the Wrangler can be driven without doors, and its windscreen folds flat.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 746,
+   "author": "Fiver, der Hellseher",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jepp_Wrangler_(TJ)_Sahara_side_(2).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000771_9fa7be7c.jpg"
+  },
+  "source": {
+   "title": "Jeep Wrangler",
+   "url": "https://en.wikipedia.org/wiki/Jeep_Wrangler"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "ما اسم سيارة الطرق الوعرة هذه؟",
+   "options": [],
+   "correct_answer": "جيب رانجلر",
+   "acceptable_answers": [
+    "رانجلر",
+    "رانغلر",
+    "جيب رانغلر",
+    "Jeep Wrangler",
+    "Wrangler"
+   ],
+   "explanation": "إنها جيب رانجلر التي تُصنع منذ عام 1986.",
+   "hint": "نقلت أسلافها الجنود في الحرب العالمية الثانية.",
+   "bonus": {
+    "question": "يمكن قيادة هذه السيارة بعد نزع أبوابها.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "مثل سيارات جيب الأولى، يمكن قيادة رانجلر دون أبواب، كما يُطوى زجاجها الأمامي."
+   }
+  }
+ },
+ {
+  "id": "P0000772",
+  "points": 100,
+  "subject": "Mercedes-Benz G-Class",
+  "type": "multiple_choice",
+  "question": "Which car is this?",
+  "options": [
+   "Land Rover Defender",
+   "Suzuki Jimny",
+   "Mercedes-Benz G-Class",
+   "Toyota Land Cruiser 70"
+  ],
+  "correct_answer": "Mercedes-Benz G-Class",
+  "acceptable_answers": [],
+  "explanation": "It is the Mercedes-Benz G-Class, also called the G-Wagon.",
+  "hint": "It is a box on wheels, and a German luxury car.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "For whom was this car first developed?",
+   "options": [
+    "Farmers",
+    "The military",
+    "Mountain rescue teams",
+    "Desert rally drivers"
+   ],
+   "correct_answer": "The military",
+   "acceptable_answers": [],
+   "explanation": "The G-Class began as a military off-roader; the luxury versions came later.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 752,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2018_Mercedes-AMG_G_63_4MATIC_Automatic_4.0_Rear.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000772_32ae401e.jpg"
+  },
+  "source": {
+   "title": "Mercedes-Benz G-Class",
+   "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "ما هذه السيارة؟",
+   "options": [
+    "لاند روفر ديفندر",
+    "سوزوكي جيمني",
+    "مرسيدس بنز الفئة G",
+    "تويوتا لاند كروزر 70"
+   ],
+   "correct_answer": "مرسيدس بنز الفئة G",
+   "acceptable_answers": [],
+   "explanation": "إنها مرسيدس بنز الفئة G، وتُعرف أيضًا باسم «جي واغن».",
+   "hint": "صندوق على عجلات، وهي سيارة ألمانية فاخرة.",
+   "bonus": {
+    "question": "لمن طُوِّرت هذه السيارة في البداية؟",
+    "options": [
+     "للمزارعين",
+     "للجيش",
+     "لفرق الإنقاذ الجبلي",
+     "لسائقي الراليات الصحراوية"
+    ],
+    "correct_answer": "للجيش",
+    "acceptable_answers": [],
+    "explanation": "بدأت الفئة G سيارة عسكرية للطرق الوعرة، ثم جاءت النسخ الفاخرة لاحقًا."
+   }
+  }
+ },
+ {
+  "id": "P0000773",
+  "points": 100,
+  "subject": "Mini Hatch",
+  "type": "text",
+  "question": "What is the name of this small car?",
+  "options": [],
+  "correct_answer": "Mini",
+  "acceptable_answers": [
+   "Mini Cooper",
+   "Mini Hatch",
+   "Cooper",
+   "New Mini",
+   "Mini One"
+  ],
+  "explanation": "It is the modern Mini, often called the Mini Cooper. It has been made since 2001.",
+  "hint": "Its name simply says that it is little.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which German carmaker is behind the modern version of this car?",
+   "options": [
+    "BMW",
+    "Volkswagen",
+    "Audi",
+    "Mercedes-Benz"
+   ],
+   "correct_answer": "BMW",
+   "acceptable_answers": [],
+   "explanation": "BMW kept the rights to the Mini name when it sold the rest of the Rover Group in 2000.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 697,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2017_Mini_Cooper_S_2.0_Rear.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000773_43137d62.jpg"
+  },
+  "source": {
+   "title": "Mini Hatch",
+   "url": "https://en.wikipedia.org/wiki/Mini_Hatch"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "ما اسم هذه السيارة الصغيرة؟",
+   "options": [],
+   "correct_answer": "ميني",
+   "acceptable_answers": [
+    "ميني كوبر",
+    "كوبر",
+    "ميني هاتش",
+    "Mini",
+    "Mini Cooper",
+    "Cooper"
+   ],
+   "explanation": "إنها سيارة ميني الحديثة، وتُعرف باسم ميني كوبر، وتُصنع منذ عام 2001.",
+   "hint": "اسمها يدل على صغر حجمها.",
+   "bonus": {
+    "question": "أي شركة ألمانية تقف وراء النسخة الحديثة من هذه السيارة؟",
+    "options": [
+     "بي إم دبليو",
+     "فولكس فاجن",
+     "أودي",
+     "مرسيدس بنز"
+    ],
+    "correct_answer": "بي إم دبليو",
+    "acceptable_answers": [],
+    "explanation": "احتفظت بي إم دبليو بحقوق اسم ميني عندما باعت بقية مجموعة روفر عام 2000."
+   }
+  }
+ },
+ {
+  "id": "P0000774",
+  "points": 100,
+  "subject": "Toyota Land Cruiser",
+  "type": "multiple_choice",
+  "question": "Which desert favourite is this?",
+  "options": [
+   "Nissan Patrol",
+   "Toyota Land Cruiser",
+   "Chevrolet Tahoe",
+   "Ford Expedition"
+  ],
+  "correct_answer": "Toyota Land Cruiser",
+  "acceptable_answers": [],
+  "explanation": "It is the Toyota Land Cruiser. The first one was built in 1951.",
+  "hint": "It comes from Japan.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In the wilderness of which country does Toyota test this car extensively?",
+   "options": [
+    "Mongolia",
+    "Iceland",
+    "Australia",
+    "Namibia"
+   ],
+   "correct_answer": "Australia",
+   "acceptable_answers": [],
+   "explanation": "Toyota tests the Land Cruiser in the Australian outback, one of the toughest places to drive.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 554,
+   "author": "EurovisionNim",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2017_Toyota_Land_Cruiser_(VDJ200R)_VX_wagon_(2018-02-21)_02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000774_ef106d00.jpg"
+  },
+  "source": {
+   "title": "Toyota Land Cruiser",
+   "url": "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "ما هذه السيارة المحبوبة في الصحراء؟",
+   "options": [
+    "نيسان باترول",
+    "تويوتا لاند كروزر",
+    "شفروليه تاهو",
+    "فورد إكسبيديشن"
+   ],
+   "correct_answer": "تويوتا لاند كروزر",
+   "acceptable_answers": [],
+   "explanation": "إنها تويوتا لاند كروزر، وصُنعت أول نسخة منها عام 1951.",
+   "hint": "جاءت من اليابان.",
+   "bonus": {
+    "question": "في براري أي بلد تختبر تويوتا هذه السيارة على نطاق واسع؟",
+    "options": [
+     "منغوليا",
+     "آيسلندا",
+     "أستراليا",
+     "ناميبيا"
+    ],
+    "correct_answer": "أستراليا",
+    "acceptable_answers": [],
+    "explanation": "تختبر تويوتا لاند كروزر في براري أستراليا، وهي من أصعب أماكن القيادة."
+   }
+  }
+ },
+ {
+  "id": "P0000775",
+  "points": 100,
+  "subject": "Nissan Patrol",
+  "type": "multiple_choice",
+  "question": "Which company makes this big 4x4?",
+  "options": [
+   "Toyota",
+   "Mitsubishi",
+   "GMC",
+   "Nissan"
+  ],
+  "correct_answer": "Nissan",
+  "acceptable_answers": [],
+  "explanation": "It is the Nissan Patrol, the longest-running model series of its maker.",
+  "hint": "Its great rival in the dunes is the Land Cruiser.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In Japan this car has also been sold under the name \"Safari\".",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "From 1980 the Patrol was also sold in Japan as the Nissan Safari.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 685,
+   "author": "OSX",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2014_Nissan_Patrol_(Y62)_ST-L_wagon_(2015-08-07)_02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000775_ffcb0717.jpg"
+  },
+  "source": {
+   "title": "Nissan Patrol",
+   "url": "https://en.wikipedia.org/wiki/Nissan_Patrol"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "أي شركة تصنع سيارة الدفع الرباعي الكبيرة هذه؟",
+   "options": [
+    "تويوتا",
+    "ميتسوبيشي",
+    "جي إم سي",
+    "نيسان"
+   ],
+   "correct_answer": "نيسان",
+   "acceptable_answers": [],
+   "explanation": "إنها نيسان باترول، أقدم طراز مستمر لدى الشركة.",
+   "hint": "منافستها الكبرى على الكثبان هي لاند كروزر.",
+   "bonus": {
+    "question": "بيعت هذه السيارة في اليابان أيضًا باسم «سفاري».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "منذ عام 1980 بيعت باترول في اليابان أيضًا باسم نيسان سفاري."
+   }
+  }
+ },
+ {
+  "id": "P0000776",
+  "points": 100,
+  "subject": "Toyota FJ Cruiser",
+  "type": "text",
+  "question": "Name this retro-looking off-roader.",
+  "options": [],
+  "correct_answer": "Toyota FJ Cruiser",
+  "acceptable_answers": [
+   "FJ Cruiser",
+   "FJ",
+   "Toyota FJ"
+  ],
+  "explanation": "It is the Toyota FJ Cruiser, built from 2006 to 2022.",
+  "hint": "Its name starts with two letters.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Sales of this car ended in the Middle East before they ended in the USA.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was the other way round: 2014 was its last model year in the USA, but the Middle East got it until the end of 2022.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 649,
+   "author": "OSX",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2011_Toyota_FJ_Cruiser_(GSJ15R)_wagon_(2011-11-08)_02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000776_a6bcb57a.jpg"
+  },
+  "source": {
+   "title": "Toyota FJ Cruiser",
+   "url": "https://en.wikipedia.org/wiki/Toyota_FJ_Cruiser"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "ما اسم سيارة الطرق الوعرة هذه ذات الطابع القديم؟",
+   "options": [],
+   "correct_answer": "تويوتا إف جي كروزر",
+   "acceptable_answers": [
+    "إف جي",
+    "إف جي كروزر",
+    "اف جي",
+    "اف جي كروزر",
+    "FJ",
+    "FJ Cruiser",
+    "Toyota FJ Cruiser"
+   ],
+   "explanation": "إنها تويوتا إف جي كروزر، وصُنعت من 2006 إلى 2022.",
+   "hint": "يبدأ اسمها بحرفين.",
+   "bonus": {
+    "question": "توقف بيع هذه السيارة في الشرق الأوسط قبل أن يتوقف في الولايات المتحدة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "العكس هو الصحيح: كان 2014 آخر طراز لها في أمريكا، بينما استمر بيعها في الشرق الأوسط حتى نهاية 2022."
+   }
+  }
+ },
+ {
+  "id": "P0000777",
+  "points": 100,
+  "subject": "Range Rover",
+  "type": "multiple_choice",
+  "question": "Which luxury 4x4 is this?",
+  "options": [
+   "Range Rover",
+   "Bentley Bentayga",
+   "Lincoln Navigator",
+   "Volvo XC90"
+  ],
+  "correct_answer": "Range Rover",
+  "acceptable_answers": [],
+  "explanation": "It is a Range Rover, a luxury 4x4 from Jaguar Land Rover.",
+  "hint": "It is British, and its name sounds like a wanderer.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year was the first one launched?",
+   "options": [
+    "1958",
+    "1984",
+    "1995",
+    "1970"
+   ],
+   "correct_answer": "1970",
+   "acceptable_answers": [],
+   "explanation": "The Range Rover was launched in 1970 by British Leyland.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 561,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2014_Land_Rover_Range_Rover_Autobiography_5.0_Rear.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000777_ff135c55.jpg"
+  },
+  "source": {
+   "title": "Range Rover",
+   "url": "https://en.wikipedia.org/wiki/Range_Rover"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "ما سيارة الدفع الرباعي الفاخرة هذه؟",
+   "options": [
+    "رنج روفر",
+    "بنتلي بينتايجا",
+    "لينكولن نافيجيتور",
+    "فولفو XC90"
+   ],
+   "correct_answer": "رنج روفر",
+   "acceptable_answers": [],
+   "explanation": "إنها رنج روفر، سيارة دفع رباعي فاخرة من جاكوار لاند روفر.",
+   "hint": "إنها بريطانية، واسمها يوحي بالتجوال.",
+   "bonus": {
+    "question": "في أي عام أُطلقت النسخة الأولى منها؟",
+    "options": [
+     "1958",
+     "1984",
+     "1995",
+     "1970"
+    ],
+    "correct_answer": "1970",
+    "acceptable_answers": [],
+    "explanation": "أُطلقت رنج روفر عام 1970 على يد شركة بريتش ليلاند."
+   }
+  }
+ },
+ {
+  "id": "P0000778",
+  "points": 100,
+  "subject": "Tesla Cybertruck",
+  "type": "text",
+  "question": "Name this pickup truck.",
+  "options": [],
+  "correct_answer": "Tesla Cybertruck",
+  "acceptable_answers": [
+   "Cybertruck",
+   "Cyber truck",
+   "Tesla Cyber truck",
+   "Cyberbeast"
+  ],
+  "explanation": "It is the Tesla Cybertruck, first shown in 2019 and delivered from November 2023.",
+  "hint": "It is fully electric and looks like a low-resolution drawing.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What are its outer body panels made of?",
+   "options": [
+    "Painted aluminium",
+    "Unpainted stainless steel",
+    "Carbon fibre",
+    "Titanium"
+   ],
+   "correct_answer": "Unpainted stainless steel",
+   "acceptable_answers": [],
+   "explanation": "Its flat body panels are unpainted stainless steel.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 607,
+   "author": "Mr.choppers",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series,_front_left_(Greenwich).jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000778_5c432849.jpg"
+  },
+  "source": {
+   "title": "Tesla Cybertruck",
+   "url": "https://en.wikipedia.org/wiki/Tesla_Cybertruck"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "ما اسم شاحنة البيك أب هذه؟",
+   "options": [],
+   "correct_answer": "تسلا سايبرترك",
+   "acceptable_answers": [
+    "سايبرترك",
+    "سايبر ترك",
+    "تسلا سايبر ترك",
+    "Cybertruck",
+    "Tesla Cybertruck",
+    "Cyber truck"
+   ],
+   "explanation": "إنها تسلا سايبرترك، عُرضت أول مرة عام 2019 وبدأ تسليمها في نوفمبر 2023.",
+   "hint": "كهربائية بالكامل، وتبدو كرسم حاسوبي بسيط.",
+   "bonus": {
+    "question": "مم صُنعت ألواح هيكلها الخارجي؟",
+    "options": [
+     "ألمنيوم مطلي",
+     "فولاذ مقاوم للصدأ غير مطلي",
+     "ألياف الكربون",
+     "التيتانيوم"
+    ],
+    "correct_answer": "فولاذ مقاوم للصدأ غير مطلي",
+    "acceptable_answers": [],
+    "explanation": "ألواحها المسطحة من الفولاذ المقاوم للصدأ من دون طلاء."
+   }
+  }
+ },
+ {
+  "id": "P0000779",
+  "points": 100,
+  "subject": "Porsche 911",
+  "type": "multiple_choice",
+  "question": "Which sports car is this?",
+  "options": [
+   "Audi TT",
+   "Jaguar F-Type",
+   "Porsche 911",
+   "Nissan 370Z"
+  ],
+  "correct_answer": "Porsche 911",
+  "acceptable_answers": [],
+  "explanation": "It is the Porsche 911. It has kept the same basic idea since 1964.",
+  "hint": "Its name is a number.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which German city is the maker of this car based?",
+   "options": [
+    "Stuttgart",
+    "Munich",
+    "Wolfsburg",
+    "Ingolstadt"
+   ],
+   "correct_answer": "Stuttgart",
+   "acceptable_answers": [],
+   "explanation": "Porsche is at home in Stuttgart.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 552,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2019_Porsche_911_Carrera_S_S-A_3.0_Rear.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed, lettering and number plate blanked",
+   "file": "P0000779_057cb766.jpg"
+  },
+  "source": {
+   "title": "Porsche 911",
+   "url": "https://en.wikipedia.org/wiki/Porsche_911"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "ما هذه السيارة الرياضية؟",
+   "options": [
+    "أودي TT",
+    "جاكوار F-Type",
+    "بورشه 911",
+    "نيسان 370Z"
+   ],
+   "correct_answer": "بورشه 911",
+   "acceptable_answers": [],
+   "explanation": "إنها بورشه 911، وقد حافظت على فكرتها الأساسية منذ عام 1964.",
+   "hint": "اسمها رقم.",
+   "bonus": {
+    "question": "في أي مدينة ألمانية يقع مقر الشركة المصنعة؟",
+    "options": [
+     "شتوتغارت",
+     "ميونخ",
+     "فولفسبورغ",
+     "إنغولشتات"
+    ],
+    "correct_answer": "شتوتغارت",
+    "acceptable_answers": [],
+    "explanation": "موطن بورشه هو مدينة شتوتغارت."
+   }
+  }
+ },
+ {
+  "id": "P0000780",
+  "points": 100,
+  "subject": "Ford Mustang",
+  "type": "text",
+  "question": "Name this American muscle car.",
+  "options": [],
+  "correct_answer": "Ford Mustang",
+  "acceptable_answers": [
+   "Mustang",
+   "Ford Mustang GT",
+   "Mustang GT"
+  ],
+  "explanation": "It is the Ford Mustang, the car that gave the \"pony car\" class its name.",
+  "hint": "It is named after a wild horse.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which decade was the first one introduced?",
+   "options": [
+    "1950s",
+    "1970s",
+    "1960s",
+    "1980s"
+   ],
+   "correct_answer": "1960s",
+   "acceptable_answers": [],
+   "explanation": "The first Mustang was introduced on 17 April 1964.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 640,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2018_Ford_Mustang_GT_5.0_Rear_(1).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000780_b3fb0540.jpg"
+  },
+  "source": {
+   "title": "Ford Mustang",
+   "url": "https://en.wikipedia.org/wiki/Ford_Mustang"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "ما اسم سيارة العضلات الأمريكية هذه؟",
+   "options": [],
+   "correct_answer": "فورد موستانج",
+   "acceptable_answers": [
+    "موستانج",
+    "موستنج",
+    "موستانغ",
+    "فورد موستنج",
+    "فورد موستانغ",
+    "Mustang",
+    "Ford Mustang"
+   ],
+   "explanation": "إنها فورد موستانج، ومنها جاءت تسمية فئة «سيارات المهر».",
+   "hint": "سُميت على اسم حصان بري.",
+   "bonus": {
+    "question": "في أي عقد ظهرت النسخة الأولى منها؟",
+    "options": [
+     "الخمسينيات",
+     "السبعينيات",
+     "الستينيات",
+     "الثمانينيات"
+    ],
+    "correct_answer": "الستينيات",
+    "acceptable_answers": [],
+    "explanation": "ظهرت أول موستانج في 17 أبريل 1964."
+   }
+  }
+ },
+ {
+  "id": "P0000781",
+  "points": 100,
+  "subject": "Lamborghini Aventador",
+  "type": "multiple_choice",
+  "question": "Which company built this supercar?",
+  "options": [
+   "Ferrari",
+   "Lamborghini",
+   "McLaren",
+   "Maserati"
+  ],
+  "correct_answer": "Lamborghini",
+  "acceptable_answers": [],
+  "explanation": "It is the Lamborghini Aventador, built in Italy from 2011 to 2022.",
+  "hint": "Its emblem shows an angry animal with horns.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the Aventador named after?",
+   "options": [
+    "A desert wind",
+    "A race track",
+    "An Italian village",
+    "A fighting bull"
+   ],
+   "correct_answer": "A fighting bull",
+   "acceptable_answers": [],
+   "explanation": "Aventador was a fighting bull that fought in Zaragoza, Spain.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 473,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2018_Lamborghini_Aventador_LP740-4_S_6.5_Rear.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000781_f3cb2327.jpg"
+  },
+  "source": {
+   "title": "Lamborghini Aventador",
+   "url": "https://en.wikipedia.org/wiki/Lamborghini_Aventador"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "أي شركة صنعت هذه السيارة الخارقة؟",
+   "options": [
+    "فيراري",
+    "لامبورغيني",
+    "ماكلارين",
+    "مازيراتي"
+   ],
+   "correct_answer": "لامبورغيني",
+   "acceptable_answers": [],
+   "explanation": "إنها لامبورغيني أفينتادور، وصُنعت في إيطاليا من 2011 إلى 2022.",
+   "hint": "شعارها حيوان غاضب له قرون.",
+   "bonus": {
+    "question": "على اسم ماذا سُميت أفينتادور؟",
+    "options": [
+     "رياح صحراوية",
+     "حلبة سباق",
+     "قرية إيطالية",
+     "ثور مصارعة"
+    ],
+    "correct_answer": "ثور مصارعة",
+    "acceptable_answers": [],
+    "explanation": "أفينتادور هو اسم ثور مصارعة ظهر في سرقسطة بإسبانيا."
+   }
+  }
+ },
+ {
+  "id": "P0000782",
+  "points": 100,
+  "subject": "Rolls-Royce Phantom",
+  "type": "multiple_choice",
+  "question": "Which luxury brand made this car?",
+  "options": [
+   "Bentley",
+   "Maybach",
+   "Cadillac",
+   "Rolls-Royce"
+  ],
+  "correct_answer": "Rolls-Royce",
+  "acceptable_answers": [],
+  "explanation": "It is the Rolls-Royce Phantom that was launched in 2003.",
+  "hint": "A little winged lady usually stands on its bonnet.",
+  "bonus": {
+   "type": "true_false",
+   "question": "From 2003 until 2009 this was the only car that its maker built.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Phantom was the only Rolls-Royce until the smaller Ghost arrived in 2009.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 453,
+   "author": "Alexandre Prévot from Nancy, France",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Phantom_-_Flickr_-_Alexandre_Pr%C3%A9vot_(5)_(cropped).jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000782_ccdea758.jpg"
+  },
+  "source": {
+   "title": "Rolls-Royce Phantom VII",
+   "url": "https://en.wikipedia.org/wiki/Rolls-Royce_Phantom_VII"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "أي علامة فاخرة صنعت هذه السيارة؟",
+   "options": [
+    "بنتلي",
+    "مايباخ",
+    "كاديلاك",
+    "رولز رويس"
+   ],
+   "correct_answer": "رولز رويس",
+   "acceptable_answers": [],
+   "explanation": "إنها رولز رويس فانتوم التي أُطلقت عام 2003.",
+   "hint": "عادةً ما يقف على غطاء محركها تمثال صغير لسيدة مجنحة.",
+   "bonus": {
+    "question": "من 2003 إلى 2009 كانت هذه السيارة الوحيدة التي تصنعها شركتها.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كانت فانتوم سيارة رولز رويس الوحيدة حتى وصول «غوست» الأصغر عام 2009."
+   }
+  }
+ },
+ {
+  "id": "P0000783",
+  "points": 100,
+  "subject": "Volkswagen Type 2",
+  "type": "multiple_choice",
+  "question": "Which company made this beloved old van?",
+  "options": [
+   "Volkswagen",
+   "Citroën",
+   "Fiat",
+   "Ford"
+  ],
+  "correct_answer": "Volkswagen",
+  "acceptable_answers": [],
+  "explanation": "It is the Volkswagen Type 2, called the Bus, Kombi or Bulli. It was introduced in 1950.",
+  "hint": "The same company made the Beetle.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The engine of this old van is at the front.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Its engine is at the back, and it comes from the Beetle.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Sicnag",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1956_Volkswagen_Type_2_T1_Kombi_(21273219124).jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000783_82041615.jpg"
+  },
+  "source": {
+   "title": "Volkswagen Type 2",
+   "url": "https://en.wikipedia.org/wiki/Volkswagen_Type_2"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "أي شركة صنعت هذه الحافلة الصغيرة القديمة المحبوبة؟",
+   "options": [
+    "فولكس فاجن",
+    "سيتروين",
+    "فيات",
+    "فورد"
+   ],
+   "correct_answer": "فولكس فاجن",
+   "acceptable_answers": [],
+   "explanation": "إنها فولكس فاجن تايب 2، المعروفة باسم «كومبي» أو «الباص»، وظهرت عام 1950.",
+   "hint": "الشركة نفسها صنعت سيارة «الخنفساء».",
+   "bonus": {
+    "question": "يقع محرك هذه الحافلة القديمة في المقدمة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "محركها في الخلف، وهو مأخوذ من سيارة «الخنفساء»."
+   }
+  }
+ },
+ {
+  "id": "P0000784",
+  "points": 100,
+  "subject": "Hummer H2",
+  "type": "true_false",
+  "question": "True or false: this big 4x4 was made by Jeep.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "It is a Hummer H2, built from 2002 to 2009.",
+  "hint": "Look how wide it is: this brand grew out of an army vehicle.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which American car group was behind this car?",
+   "options": [
+    "Ford",
+    "General Motors",
+    "Chrysler",
+    "Studebaker"
+   ],
+   "correct_answer": "General Motors",
+   "acceptable_answers": [],
+   "explanation": "The H2 was built under contract from General Motors.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 646,
+   "author": "Alexandre Prevot from Nancy, France",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hummer_H2_(52891415542)_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000784_126eb8bb.jpg"
+  },
+  "source": {
+   "title": "Hummer H2",
+   "url": "https://en.wikipedia.org/wiki/Hummer_H2"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "صح أم خطأ: سيارة الدفع الرباعي الكبيرة هذه من صنع شركة جيب.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "إنها هامر H2، وصُنعت من 2002 إلى 2009.",
+   "hint": "انظر كم هي عريضة: نشأت هذه العلامة من مركبة عسكرية.",
+   "bonus": {
+    "question": "أي مجموعة سيارات أمريكية كانت وراء هذه السيارة؟",
+    "options": [
+     "فورد",
+     "جنرال موتورز",
+     "كرايسلر",
+     "ستوديبيكر"
+    ],
+    "correct_answer": "جنرال موتورز",
+    "acceptable_answers": [],
+    "explanation": "صُنعت H2 بعقد من شركة جنرال موتورز."
+   }
+  }
+ },
+ {
+  "id": "P0000785",
+  "points": 200,
+  "subject": "Smart Fortwo",
+  "type": "text",
+  "question": "Name this tiny two-seater.",
+  "options": [],
+  "correct_answer": "Smart Fortwo",
+  "acceptable_answers": [
+   "Smart",
+   "Fortwo",
+   "Smart car",
+   "Smart For two"
+  ],
+  "explanation": "It is the Smart Fortwo, a two-seat city car sold from 1998 to 2024.",
+  "hint": "The name is another word for \"clever\".",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which watchmaker was the partner of Mercedes in this project?",
+   "options": [
+    "Swatch",
+    "Casio",
+    "Seiko",
+    "Omega"
+   ],
+   "correct_answer": "Swatch",
+   "acceptable_answers": [],
+   "explanation": "The first Smart was a joint project of Mercedes-Benz and Swatch.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 735,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2011_Smart_Fortwo_Passion_MHD_Automatic_1.0_Rear.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000785_ca3d1fd7.jpg"
+  },
+  "source": {
+   "title": "Smart Fortwo",
+   "url": "https://en.wikipedia.org/wiki/Smart_Fortwo"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "ما اسم هذه السيارة الصغيرة جدًا ذات المقعدين؟",
+   "options": [],
+   "correct_answer": "سمارت فورتو",
+   "acceptable_answers": [
+    "سمارت",
+    "فورتو",
+    "سيارة سمارت",
+    "سمارت فور تو",
+    "Smart",
+    "Smart Fortwo",
+    "Fortwo"
+   ],
+   "explanation": "إنها سمارت فورتو، سيارة مدينة بمقعدين بيعت من 1998 إلى 2024.",
+   "hint": "اسمها كلمة إنجليزية تعني «ذكي».",
+   "bonus": {
+    "question": "أي شركة ساعات كانت شريكة مرسيدس في هذا المشروع؟",
+    "options": [
+     "سواتش",
+     "كاسيو",
+     "سيكو",
+     "أوميغا"
+    ],
+    "correct_answer": "سواتش",
+    "acceptable_answers": [],
+    "explanation": "كانت سمارت الأولى مشروعًا مشتركًا بين مرسيدس بنز وسواتش."
+   }
+  }
+ },
+ {
+  "id": "P0000786",
+  "points": 200,
+  "subject": "Toyota Camry",
+  "type": "multiple_choice",
+  "question": "Which family sedan is this?",
+  "options": [
+   "Honda Accord",
+   "Nissan Altima",
+   "Toyota Camry",
+   "Hyundai Sonata"
+  ],
+  "correct_answer": "Toyota Camry",
+  "acceptable_answers": [],
+  "explanation": "It is the Toyota Camry, sold around the world since 1982.",
+  "hint": "It has the same maker as the Corolla.",
+  "bonus": {
+   "type": "true_false",
+   "question": "More than 20 million of these cars have been sold.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Worldwide sales have passed 22 million, so it is one of the best-selling cars of all time.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 459,
+   "author": "EurovisionNim",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Camry_(ASV70R)_Ascent_sedan_(2018-08-27)_02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000786_f88f401f.jpg"
+  },
+  "source": {
+   "title": "Toyota Camry",
+   "url": "https://en.wikipedia.org/wiki/Toyota_Camry"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "ما سيارة السيدان العائلية هذه؟",
+   "options": [
+    "هوندا أكورد",
+    "نيسان ألتيما",
+    "تويوتا كامري",
+    "هيونداي سوناتا"
+   ],
+   "correct_answer": "تويوتا كامري",
+   "acceptable_answers": [],
+   "explanation": "إنها تويوتا كامري، وتُباع حول العالم منذ عام 1982.",
+   "hint": "شركتها هي صانعة كورولا.",
+   "bonus": {
+    "question": "بيع من هذه السيارة أكثر من 20 مليون نسخة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تجاوزت مبيعاتها العالمية 22 مليونًا، وهي من أكثر السيارات مبيعًا في التاريخ."
+   }
+  }
+ },
+ {
+  "id": "P0000787",
+  "points": 200,
+  "subject": "DMC DeLorean",
+  "type": "multiple_choice",
+  "question": "In which film series did this car become a star?",
+  "options": [
+   "Fast & Furious",
+   "Back to the Future",
+   "James Bond",
+   "Transformers"
+  ],
+  "correct_answer": "Back to the Future",
+  "acceptable_answers": [],
+  "explanation": "It is the DeLorean, the time machine of the Back to the Future films.",
+  "hint": "It took its driver to another year.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This was the only car that its maker ever brought to market.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The DeLorean Motor Company filed for bankruptcy in 1982, with only this one car.",
+   "points": 100
+  },
+  "photo": {
+   "width": 800,
+   "height": 571,
+   "author": "Kevin Abato , www.grenexmedia.com",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Delorean_DMC-12_side.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "edited": "emblems removed",
+   "file": "P0000787_3e4c0fa0.jpg"
+  },
+  "source": {
+   "title": "DMC DeLorean",
+   "url": "https://en.wikipedia.org/wiki/DMC_DeLorean"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "في أي سلسلة أفلام اشتهرت هذه السيارة؟",
+   "options": [
+    "السرعة والغضب",
+    "العودة إلى المستقبل",
+    "جيمس بوند",
+    "المتحولون"
+   ],
+   "correct_answer": "العودة إلى المستقبل",
+   "acceptable_answers": [],
+   "explanation": "إنها ديلوريان، آلة الزمن في أفلام «العودة إلى المستقبل».",
+   "hint": "كانت تنقل سائقها إلى سنة أخرى.",
+   "bonus": {
+    "question": "كانت هذه السيارة الوحيدة التي طرحتها شركتها في الأسواق.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أفلست شركة ديلوريان عام 1982 ولم تطرح سوى هذه السيارة."
+   }
+  }
+ },
+ {
+  "id": "P0000788",
+  "points": 200,
+  "subject": "Bugatti Veyron",
+  "type": "multiple_choice",
+  "question": "In which country was this supercar built?",
+  "options": [
+   "Italy",
+   "Germany",
+   "Sweden",
+   "France"
+  ],
+  "correct_answer": "France",
+  "acceptable_answers": [],
+  "explanation": "It is the Bugatti Veyron, built in Molsheim, France.",
+  "hint": "Its maker has an Italian-sounding name, but that is a trap.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Pierre Veyron gave the car its name. Who was he?",
+   "options": [
+    "A clock maker",
+    "A fighter pilot",
+    "A racing driver",
+    "An architect"
+   ],
+   "correct_answer": "A racing driver",
+   "acceptable_answers": [],
+   "explanation": "Pierre Veyron was a racing driver.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 655,
+   "author": "M 93",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_16.4_%E2%80%93_Frontansicht_(1),_5._April_2012,_D%C3%BCsseldorf.jpg",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "edited": "emblems removed, sign blanked",
+   "file": "P0000788_7cf123fb.jpg"
+  },
+  "source": {
+   "title": "Bugatti Veyron",
+   "url": "https://en.wikipedia.org/wiki/Bugatti_Veyron"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "في أي بلد صُنعت هذه السيارة الخارقة؟",
+   "options": [
+    "إيطاليا",
+    "ألمانيا",
+    "السويد",
+    "فرنسا"
+   ],
+   "correct_answer": "فرنسا",
+   "acceptable_answers": [],
+   "explanation": "إنها بوغاتي فيرون، وصُنعت في مدينة مولسهايم الفرنسية.",
+   "hint": "اسم شركتها يبدو إيطاليًا، لكنه فخ.",
+   "bonus": {
+    "question": "سُميت السيارة على اسم بيير فيرون، فمن هو؟",
+    "options": [
+     "صانع ساعات",
+     "طيار مقاتل",
+     "سائق سباقات",
+     "مهندس معماري"
+    ],
+    "correct_answer": "سائق سباقات",
+    "acceptable_answers": [],
+    "explanation": "كان بيير فيرون سائق سباقات."
+   }
+  }
+ },
+ {
+  "id": "P0000789",
+  "points": 200,
+  "subject": "Nissan GT-R",
+  "type": "text",
+  "question": "Name this Japanese sports car.",
+  "options": [],
+  "correct_answer": "Nissan GT-R",
+  "acceptable_answers": [
+   "GT-R",
+   "GTR",
+   "Nissan GTR",
+   "R35",
+   "Nissan R35"
+  ],
+  "explanation": "It is the Nissan GT-R (R35), built from 2007 to 2025.",
+  "hint": "Its name is just three letters.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The engine of this car drives only the rear wheels.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It has all-wheel drive: the engine drives all four wheels.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 486,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2010_Nissan_GT-R_3.8_Rear.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000789_5f61c831.jpg"
+  },
+  "source": {
+   "title": "Nissan GT-R",
+   "url": "https://en.wikipedia.org/wiki/Nissan_GT-R"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "ما اسم هذه السيارة الرياضية اليابانية؟",
+   "options": [],
+   "correct_answer": "نيسان جي تي آر",
+   "acceptable_answers": [
+    "جي تي آر",
+    "جي تي ار",
+    "نيسان جي تي ار",
+    "GT-R",
+    "GTR",
+    "Nissan GT-R",
+    "Nissan GTR"
+   ],
+   "explanation": "إنها نيسان جي تي آر (R35)، وصُنعت من 2007 إلى 2025.",
+   "hint": "اسمها ثلاثة أحرف فقط.",
+   "bonus": {
+    "question": "يدير محرك هذه السيارة العجلات الخلفية فقط.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "هي سيارة دفع كلي: يدير المحرك العجلات الأربع."
+   }
+  }
+ },
+ {
+  "id": "P0000790",
+  "points": 200,
+  "subject": "Tesla Model 3",
+  "type": "multiple_choice",
+  "question": "Which electric car is this?",
+  "options": [
+   "Tesla Model 3",
+   "Polestar 2",
+   "Lucid Air",
+   "BYD Seal"
+  ],
+  "correct_answer": "Tesla Model 3",
+  "acceptable_answers": [],
+  "explanation": "It is the Tesla Model 3, introduced in 2017.",
+  "hint": "It is American, and its name ends with a number.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In 2021 it was the first electric car to pass which sales number?",
+   "options": [
+    "100,000",
+    "10 million",
+    "50 million",
+    "1 million"
+   ],
+   "correct_answer": "1 million",
+   "acceptable_answers": [],
+   "explanation": "In June 2021 it became the first electric car with 1 million sales worldwide.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 485,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2019_Tesla_Model_3_Performance_AWD_Rear.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000790_e23e1f06.jpg"
+  },
+  "source": {
+   "title": "Tesla Model 3",
+   "url": "https://en.wikipedia.org/wiki/Tesla_Model_3"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "ما هذه السيارة الكهربائية؟",
+   "options": [
+    "تسلا موديل 3",
+    "بولستار 2",
+    "لوسيد إير",
+    "بي واي دي سيل"
+   ],
+   "correct_answer": "تسلا موديل 3",
+   "acceptable_answers": [],
+   "explanation": "إنها تسلا موديل 3 التي ظهرت عام 2017.",
+   "hint": "أمريكية، وينتهي اسمها برقم.",
+   "bonus": {
+    "question": "في عام 2021 كانت أول سيارة كهربائية تتجاوز مبيعاتها كم؟",
+    "options": [
+     "100 ألف سيارة",
+     "10 ملايين سيارة",
+     "50 مليون سيارة",
+     "مليون سيارة"
+    ],
+    "correct_answer": "مليون سيارة",
+    "acceptable_answers": [],
+    "explanation": "في يونيو 2021 أصبحت أول سيارة كهربائية تبلغ مبيعاتها مليون نسخة."
+   }
+  }
+ },
+ {
+  "id": "P0000791",
+  "points": 200,
+  "subject": "Dodge Challenger",
+  "type": "multiple_choice",
+  "question": "Which muscle car is this?",
+  "options": [
+   "Chevrolet Camaro",
+   "Ford Mustang",
+   "Dodge Challenger",
+   "Pontiac GTO"
+  ],
+  "correct_answer": "Dodge Challenger",
+  "acceptable_answers": [],
+  "explanation": "It is the Dodge Challenger. This generation was introduced in 2008.",
+  "hint": "Its name means someone who dares you to a contest.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Around 1980 a car with this name was really a Mitsubishi.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The second Challenger (1978 to 1983) was a Mitsubishi Galant Lambda with another badge.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 633,
+   "author": "Ermell",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dodge_Challenger_SRT8_(2015)_Hirschaid-20220709-RM-120221_(cropped).jpg",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "edited": "emblems and number plate removed",
+   "file": "P0000791_5e453f76.jpg"
+  },
+  "source": {
+   "title": "Dodge Challenger",
+   "url": "https://en.wikipedia.org/wiki/Dodge_Challenger"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "ما سيارة العضلات هذه؟",
+   "options": [
+    "شفروليه كامارو",
+    "فورد موستانج",
+    "دودج تشالنجر",
+    "بونتياك GTO"
+   ],
+   "correct_answer": "دودج تشالنجر",
+   "acceptable_answers": [],
+   "explanation": "إنها دودج تشالنجر، وقد ظهر هذا الجيل منها عام 2008.",
+   "hint": "اسمها يعني «المتحدي».",
+   "bonus": {
+    "question": "نحو عام 1980 كانت السيارة التي تحمل هذا الاسم في الحقيقة سيارة ميتسوبيشي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان الجيل الثاني من تشالنجر (1978 – 1983) سيارة ميتسوبيشي غالانت لامبدا بشعار مختلف."
+   }
+  }
+ },
+ {
+  "id": "P0000792",
+  "points": 200,
+  "subject": "Chevrolet Corvette C8",
+  "type": "text",
+  "question": "Name this American sports car.",
+  "options": [],
+  "correct_answer": "Chevrolet Corvette",
+  "acceptable_answers": [
+   "Corvette",
+   "Corvette C8",
+   "Chevy Corvette",
+   "Chevrolet Corvette C8",
+   "C8"
+  ],
+  "explanation": "It is the Chevrolet Corvette, here the eighth generation (C8).",
+  "hint": "Its name has been in use since 1953.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What did this generation have that the seven before it did not?",
+   "options": [
+    "Four doors",
+    "The engine behind the seats",
+    "A folding roof",
+    "A V8 engine"
+   ],
+   "correct_answer": "The engine behind the seats",
+   "acceptable_answers": [],
+   "explanation": "The C8 is the first Corvette with a rear mid-engine.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 534,
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_C8_IAA_2021_1X7A0156.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed, sign blanked",
+   "file": "P0000792_7023fa77.jpg"
+  },
+  "source": {
+   "title": "Chevrolet Corvette (C8)",
+   "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "ما اسم هذه السيارة الرياضية الأمريكية؟",
+   "options": [],
+   "correct_answer": "شفروليه كورفيت",
+   "acceptable_answers": [
+    "كورفيت",
+    "كورفت",
+    "شيفروليه كورفيت",
+    "Corvette",
+    "Chevrolet Corvette",
+    "C8"
+   ],
+   "explanation": "إنها شفروليه كورفيت، وهذا جيلها الثامن (C8).",
+   "hint": "يُستخدم اسمها منذ عام 1953.",
+   "bonus": {
+    "question": "ما الذي ميّز هذا الجيل عن الأجيال السبعة قبله؟",
+    "options": [
+     "أربعة أبواب",
+     "المحرك خلف المقاعد",
+     "سقف قابل للطي",
+     "محرك بثماني أسطوانات"
+    ],
+    "correct_answer": "المحرك خلف المقاعد",
+    "acceptable_answers": [],
+    "explanation": "C8 هي أول كورفيت محركها وسطي خلف المقاعد."
+   }
+  }
+ },
+ {
+  "id": "P0000793",
+  "points": 200,
+  "subject": "Fiat 500",
+  "type": "true_false",
+  "question": "True or false: this little classic comes from France.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "It is the Fiat 500, made in Italy from 1957 to 1975.",
+  "hint": "Think of narrow streets and espresso.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "About how long is the classic version of this car?",
+   "options": [
+    "3 metres",
+    "2 metres",
+    "4 metres",
+    "5 metres"
+   ],
+   "correct_answer": "3 metres",
+   "acceptable_answers": [],
+   "explanation": "It is only 2.97 metres long.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 872,
+   "author": "IFCAR",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1970_Fiat_500_L_--_2011_DC_1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000793_ad29cd42.jpg"
+  },
+  "source": {
+   "title": "Fiat 500",
+   "url": "https://en.wikipedia.org/wiki/Fiat_500"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "صح أم خطأ: هذه السيارة الكلاسيكية الصغيرة فرنسية.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "إنها فيات 500 الإيطالية، وصُنعت من 1957 إلى 1975.",
+   "hint": "فكّر في الشوارع الضيقة وقهوة الإسبريسو.",
+   "bonus": {
+    "question": "كم يبلغ طول النسخة الكلاسيكية من هذه السيارة تقريبًا؟",
+    "options": [
+     "3 أمتار",
+     "متران",
+     "4 أمتار",
+     "5 أمتار"
+    ],
+    "correct_answer": "3 أمتار",
+    "acceptable_answers": [],
+    "explanation": "طولها 2.97 متر فقط."
+   }
+  }
+ },
+ {
+  "id": "P0000794",
+  "points": 200,
+  "subject": "Toyota Supra",
+  "type": "text",
+  "question": "Name this Japanese sports car of the 1990s.",
+  "options": [],
+  "correct_answer": "Toyota Supra",
+  "acceptable_answers": [
+   "Supra",
+   "Supra A80",
+   "Toyota Supra A80",
+   "Supra Mk4",
+   "Supra MK IV"
+  ],
+  "explanation": "It is the Toyota Supra of the fourth generation.",
+  "hint": "Its maker is better known for the Corolla.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The name comes from Latin. What does it mean?",
+   "options": [
+    "Lightning",
+    "Arrow",
+    "Above",
+    "Tiger"
+   ],
+   "correct_answer": "Above",
+   "acceptable_answers": [],
+   "explanation": "\"Supra\" means above, or going beyond.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Ethan Llamas",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_Supra_A80_Turbo_yellow,_front_left,_01-27-2024.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000794_ee0c15e9.jpg"
+  },
+  "source": {
+   "title": "Toyota Supra",
+   "url": "https://en.wikipedia.org/wiki/Toyota_Supra"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "ما اسم هذه السيارة الرياضية اليابانية من التسعينيات؟",
+   "options": [],
+   "correct_answer": "تويوتا سوبرا",
+   "acceptable_answers": [
+    "سوبرا",
+    "تويوتا سوبرا A80",
+    "Supra",
+    "Toyota Supra"
+   ],
+   "explanation": "إنها تويوتا سوبرا من الجيل الرابع.",
+   "hint": "تشتهر شركتها أكثر بسيارة كورولا.",
+   "bonus": {
+    "question": "اسمها من اللاتينية، فماذا يعني؟",
+    "options": [
+     "برق",
+     "سهم",
+     "فوق",
+     "نمر"
+    ],
+    "correct_answer": "فوق",
+    "acceptable_answers": [],
+    "explanation": "كلمة «سوبرا» تعني فوق أو ما يتجاوز."
+   }
+  }
+ },
+ {
+  "id": "P0000795",
+  "points": 200,
+  "subject": "Land Rover Defender",
+  "type": "multiple_choice",
+  "question": "Which classic off-roader is this?",
+  "options": [
+   "Mercedes-Benz G-Class",
+   "Land Rover Defender",
+   "Toyota Land Cruiser 40",
+   "Jeep Wrangler"
+  ],
+  "correct_answer": "Land Rover Defender",
+  "acceptable_answers": [],
+  "explanation": "It is the Land Rover Defender, which has its roots in the first Land Rover of 1948.",
+  "hint": "It is British, and its name protects you.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The bodywork of this car is made of steel.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The frame under it is steel, but the bodywork is aluminium alloy.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 742,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2015_Land_Rover_Defender_90_XS_TD_2.2_Rear.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000795_0a4e5e48.jpg"
+  },
+  "source": {
+   "title": "Land Rover Defender",
+   "url": "https://en.wikipedia.org/wiki/Land_Rover_Defender"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "ما سيارة الطرق الوعرة الكلاسيكية هذه؟",
+   "options": [
+    "مرسيدس بنز الفئة G",
+    "لاند روفر ديفندر",
+    "تويوتا لاند كروزر 40",
+    "جيب رانجلر"
+   ],
+   "correct_answer": "لاند روفر ديفندر",
+   "acceptable_answers": [],
+   "explanation": "إنها لاند روفر ديفندر، وتعود جذورها إلى أول لاند روفر عام 1948.",
+   "hint": "إنها بريطانية، واسمها يعني «المُدافع».",
+   "bonus": {
+    "question": "ألواح هيكل هذه السيارة مصنوعة من الفولاذ.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "الشاصي من الفولاذ، أما ألواح الهيكل فمن سبيكة الألمنيوم."
+   }
+  }
+ },
+ {
+  "id": "P0000796",
+  "points": 200,
+  "subject": "Cadillac Escalade",
+  "type": "multiple_choice",
+  "question": "Which American brand makes this SUV?",
+  "options": [
+   "Lincoln",
+   "Dodge",
+   "Jeep",
+   "Cadillac"
+  ],
+  "correct_answer": "Cadillac",
+  "acceptable_answers": [],
+  "explanation": "It is the Cadillac Escalade, introduced for the 1999 model year.",
+  "hint": "It is the luxury brand of General Motors.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which medieval action does the word \"escalade\" describe?",
+   "options": [
+    "Crossing a river",
+    "Riding in a tournament",
+    "Crowning a king",
+    "Climbing castle walls"
+   ],
+   "correct_answer": "Climbing castle walls",
+   "acceptable_answers": [],
+   "explanation": "An escalade is an attack on castle walls with ladders.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 648,
+   "author": "Kevauto",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2021_Cadillac_Escalade_Premium_Luxury,_rear_3.7.22.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000796_c7f842f0.jpg"
+  },
+  "source": {
+   "title": "Cadillac Escalade",
+   "url": "https://en.wikipedia.org/wiki/Cadillac_Escalade"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "أي علامة أمريكية تصنع هذه السيارة؟",
+   "options": [
+    "لينكولن",
+    "دودج",
+    "جيب",
+    "كاديلاك"
+   ],
+   "correct_answer": "كاديلاك",
+   "acceptable_answers": [],
+   "explanation": "إنها كاديلاك إسكاليد التي ظهرت كطراز 1999.",
+   "hint": "إنها العلامة الفاخرة لدى جنرال موتورز.",
+   "bonus": {
+    "question": "أي عمل من العصور الوسطى تصفه كلمة «إسكاليد»؟",
+    "options": [
+     "عبور نهر",
+     "المبارزة على الخيل",
+     "تتويج ملك",
+     "تسلق أسوار القلاع"
+    ],
+    "correct_answer": "تسلق أسوار القلاع",
+    "acceptable_answers": [],
+    "explanation": "تعني الكلمة اقتحام أسوار القلاع بالسلالم."
+   }
+  }
+ },
+ {
+  "id": "P0000797",
+  "points": 200,
+  "subject": "BMW i8",
+  "type": "text",
+  "question": "Name this futuristic hybrid sports car.",
+  "options": [],
+  "correct_answer": "BMW i8",
+  "acceptable_answers": [
+   "i8",
+   "BMW i 8"
+  ],
+  "explanation": "It is the BMW i8, a plug-in hybrid built until 2020.",
+  "hint": "Its name is one small letter and one number.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was never offered as an open-top car.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "An open-top Roadster version was launched in May 2018.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 690,
+   "author": "Rutger van der Maar",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BMW_i8_(front).jpg",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "edited": "emblems removed",
+   "file": "P0000797_2fa96b49.jpg"
+  },
+  "source": {
+   "title": "BMW i8",
+   "url": "https://en.wikipedia.org/wiki/BMW_i8"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "ما اسم هذه السيارة الرياضية الهجينة المستقبلية؟",
+   "options": [],
+   "correct_answer": "بي إم دبليو i8",
+   "acceptable_answers": [
+    "i8",
+    "آي 8",
+    "بي ام دبليو i8",
+    "بي إم دبليو آي 8",
+    "BMW i8"
+   ],
+   "explanation": "إنها بي إم دبليو i8، سيارة هجينة قابلة للشحن صُنعت حتى عام 2020.",
+   "hint": "اسمها حرف صغير ورقم.",
+   "bonus": {
+    "question": "لم تُطرح منها أي نسخة مكشوفة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أُطلقت نسخة «رودستر» المكشوفة في مايو 2018."
+   }
+  }
+ },
+ {
+  "id": "P0000798",
+  "points": 200,
+  "subject": "Audi R8",
+  "type": "multiple_choice",
+  "question": "Which German sports car is this?",
+  "options": [
+   "Audi R8",
+   "Porsche Cayman",
+   "BMW Z4",
+   "Mercedes-AMG GT"
+  ],
+  "correct_answer": "Audi R8",
+  "acceptable_answers": [],
+  "explanation": "It is the Audi R8, built from 2006 to 2024.",
+  "hint": "Under the skin it is a cousin of a Lamborghini.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was the first production car with full-LED headlamps.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "When it arrived in 2006, the R8 was the first production car with full-LED headlamps.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 519,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2018_Audi_R8_Coupe_V10_plus_Rear.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000798_45275bb7.jpg"
+  },
+  "source": {
+   "title": "Audi R8",
+   "url": "https://en.wikipedia.org/wiki/Audi_R8"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "ما هذه السيارة الرياضية الألمانية؟",
+   "options": [
+    "أودي R8",
+    "بورشه كايمان",
+    "بي إم دبليو Z4",
+    "مرسيدس AMG GT"
+   ],
+   "correct_answer": "أودي R8",
+   "acceptable_answers": [],
+   "explanation": "إنها أودي R8، وصُنعت من 2006 إلى 2024.",
+   "hint": "تقنيًا هي قريبة إحدى سيارات لامبورغيني.",
+   "bonus": {
+    "question": "كانت أول سيارة إنتاجية بمصابيح أمامية كلها LED.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "عند ظهورها عام 2006 كانت R8 أول سيارة إنتاجية بمصابيح أمامية كاملة من نوع LED."
+   }
+  }
+ },
+ {
+  "id": "P0000799",
+  "points": 200,
+  "subject": "Ford F-150",
+  "type": "multiple_choice",
+  "question": "Which pickup truck is this?",
+  "options": [
+   "Ram 1500",
+   "Chevrolet Silverado",
+   "Ford F-150",
+   "Toyota Tundra"
+  ],
+  "correct_answer": "Ford F-150",
+  "acceptable_answers": [],
+  "explanation": "It is the Ford F-150, the most popular model of the F-Series.",
+  "hint": "Its name is a letter and a number.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Since which decade has Ford made this pickup series?",
+   "options": [
+    "1920s",
+    "1940s",
+    "1960s",
+    "1980s"
+   ],
+   "correct_answer": "1940s",
+   "acceptable_answers": [],
+   "explanation": "The F-Series began with the 1948 model year.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 674,
+   "author": "Kevauto",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2021_Ford_F-150_Raptor,_rear_4.23.22.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000799_95562593.jpg"
+  },
+  "source": {
+   "title": "Ford F-Series",
+   "url": "https://en.wikipedia.org/wiki/Ford_F-Series"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "ما شاحنة البيك أب هذه؟",
+   "options": [
+    "رام 1500",
+    "شفروليه سيلفرادو",
+    "فورد F-150",
+    "تويوتا تندرا"
+   ],
+   "correct_answer": "فورد F-150",
+   "acceptable_answers": [],
+   "explanation": "إنها فورد F-150، أشهر طراز في سلسلة F.",
+   "hint": "اسمها حرف ورقم.",
+   "bonus": {
+    "question": "منذ أي عقد تصنع فورد هذه السلسلة من الشاحنات؟",
+    "options": [
+     "العشرينيات",
+     "الأربعينيات",
+     "الستينيات",
+     "الثمانينيات"
+    ],
+    "correct_answer": "الأربعينيات",
+    "acceptable_answers": [],
+    "explanation": "بدأت سلسلة F بطراز عام 1948."
+   }
+  }
+ },
+ {
+  "id": "P0000800",
+  "points": 300,
+  "subject": "Ferrari F40",
+  "type": "text",
+  "question": "Name this legendary supercar of the 1980s.",
+  "options": [],
+  "correct_answer": "Ferrari F40",
+  "acceptable_answers": [
+   "F40",
+   "F 40",
+   "Ferrari F 40"
+  ],
+  "explanation": "It is the Ferrari F40, built from 1987.",
+  "hint": "The number in its name marks a birthday of its maker.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Fewer than 500 of these cars were built.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Only 400 were planned, but more than 1,300 were built in the end.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 526,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1990_Ferrari_F40_2.9_Rear.jpg",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000800_b08ee802.jpg"
+  },
+  "source": {
+   "title": "Ferrari F40",
+   "url": "https://en.wikipedia.org/wiki/Ferrari_F40"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "ما اسم هذه السيارة الخارقة الأسطورية من الثمانينيات؟",
+   "options": [],
+   "correct_answer": "فيراري F40",
+   "acceptable_answers": [
+    "F40",
+    "إف 40",
+    "اف 40",
+    "فيراري إف 40",
+    "فيراري اف 40",
+    "Ferrari F40"
+   ],
+   "explanation": "إنها فيراري F40، وصُنعت منذ عام 1987.",
+   "hint": "الرقم في اسمها يشير إلى ذكرى تأسيس الشركة.",
+   "bonus": {
+    "question": "صُنع من هذه السيارة أقل من 500 نسخة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان المخطط 400 نسخة فقط، لكن صُنع في النهاية أكثر من 1300."
+   }
+  }
+ },
+ {
+  "id": "P0000801",
+  "points": 300,
+  "subject": "Mercedes-Benz 300 SL",
+  "type": "multiple_choice",
+  "question": "Which 1950s dream car is this?",
+  "options": [
+   "Jaguar XK120",
+   "Mercedes-Benz 300 SL",
+   "Porsche 356",
+   "BMW 507"
+  ],
+  "correct_answer": "Mercedes-Benz 300 SL",
+  "acceptable_answers": [],
+  "explanation": "It is the Mercedes-Benz 300 SL \"Gullwing\", built as a coupé from 1954 to 1957.",
+  "hint": "Its doors open like wings.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was the fastest production car of its time.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "With the right equipment the 300 SL could reach 260 km/h.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Sicnag",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1956_Mercedes_Benz_W198_300_SL_Gullwing_(32781811530).jpg",
+   "focus": [
+    0.4,
+    0.62
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000801_2d2de8ea.jpg"
+  },
+  "source": {
+   "title": "Mercedes-Benz 300 SL",
+   "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "ما سيارة الأحلام هذه من الخمسينيات؟",
+   "options": [
+    "جاكوار XK120",
+    "مرسيدس بنز 300 SL",
+    "بورشه 356",
+    "بي إم دبليو 507"
+   ],
+   "correct_answer": "مرسيدس بنز 300 SL",
+   "acceptable_answers": [],
+   "explanation": "إنها مرسيدس بنز 300 SL «جناح النورس»، وصُنعت نسختها المغلقة من 1954 إلى 1957.",
+   "hint": "تُفتح أبوابها كالأجنحة.",
+   "bonus": {
+    "question": "كانت أسرع سيارة إنتاجية في زمنها.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كانت 300 SL قادرة على بلوغ 260 كم/س مع التجهيز المناسب."
+   }
+  }
+ },
+ {
+  "id": "P0000802",
+  "points": 300,
+  "subject": "Citroën 2CV",
+  "type": "multiple_choice",
+  "question": "Which French classic is this?",
+  "options": [
+   "Renault 4",
+   "Peugeot 203",
+   "Simca 1000",
+   "Citroën 2CV"
+  ],
+  "correct_answer": "Citroën 2CV",
+  "acceptable_answers": [],
+  "explanation": "It is the Citroën 2CV; the name means \"two horses\". It was made from 1948 to 1990.",
+  "hint": "People called it an umbrella on wheels.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "It had to cross a ploughed field without breaking a basket of what?",
+   "options": [
+    "Eggs",
+    "Glasses",
+    "Plates",
+    "Tomatoes"
+   ],
+   "correct_answer": "Eggs",
+   "acceptable_answers": [],
+   "explanation": "Its very soft suspension had to carry a basket of eggs over a field without breaking them.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 724,
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Citroen_2CV_1X7A7979.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "edited": "emblems removed, lettering removed",
+   "file": "P0000802_59058251.jpg"
+  },
+  "source": {
+   "title": "Citroën 2CV",
+   "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_2CV"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "ما هذه السيارة الفرنسية الكلاسيكية؟",
+   "options": [
+    "رينو 4",
+    "بيجو 203",
+    "سيمكا 1000",
+    "سيتروين 2CV"
+   ],
+   "correct_answer": "سيتروين 2CV",
+   "acceptable_answers": [],
+   "explanation": "إنها سيتروين 2CV، ويعني اسمها «حصانان». صُنعت من 1948 إلى 1990.",
+   "hint": "وصفها الناس بأنها مظلة على عجلات.",
+   "bonus": {
+    "question": "كان عليها عبور حقل محروث دون أن تكسر سلة من ماذا؟",
+    "options": [
+     "البيض",
+     "الكؤوس",
+     "الصحون",
+     "الطماطم"
+    ],
+    "correct_answer": "البيض",
+    "acceptable_answers": [],
+    "explanation": "صُمم نظام تعليقها الناعم جدًا ليحمل سلة بيض عبر الحقل دون كسرها."
+   }
+  }
+ },
+ {
+  "id": "P0000803",
+  "points": 300,
+  "subject": "Lexus LX",
+  "type": "multiple_choice",
+  "question": "This SUV comes from the luxury brand of which company?",
+  "options": [
+   "Toyota",
+   "Nissan",
+   "Honda",
+   "General Motors"
+  ],
+  "correct_answer": "Toyota",
+  "acceptable_answers": [],
+  "explanation": "It is the Lexus LX. Lexus is the luxury division of Toyota.",
+  "hint": "The same company builds the Camry.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Every generation of this car has been based on the Land Cruiser.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "All four generations of the LX, from 1995 to the one shown in 2021, are based on the Toyota Land Cruiser.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 554,
+   "author": "Kevauto",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2018_Lexus_LX_570_(facelift),_front_3.24.23.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000803_fae15488.jpg"
+  },
+  "source": {
+   "title": "Lexus LX",
+   "url": "https://en.wikipedia.org/wiki/Lexus_LX"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "هذه السيارة من العلامة الفاخرة التابعة لأي شركة؟",
+   "options": [
+    "تويوتا",
+    "نيسان",
+    "هوندا",
+    "جنرال موتورز"
+   ],
+   "correct_answer": "تويوتا",
+   "acceptable_answers": [],
+   "explanation": "إنها لكزس LX، ولكزس هي العلامة الفاخرة لتويوتا.",
+   "hint": "الشركة نفسها تصنع كامري.",
+   "bonus": {
+    "question": "بُنيت كل أجيال هذه السيارة على لاند كروزر.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "بُنيت أجيال LX الأربعة، من 1995 حتى الجيل الذي ظهر عام 2021، على تويوتا لاند كروزر."
+   }
+  }
+ },
+ {
+  "id": "P0000804",
+  "points": 300,
+  "subject": "Chevrolet Camaro",
+  "type": "multiple_choice",
+  "question": "Which brand made this muscle car?",
+  "options": [
+   "Dodge",
+   "Ford",
+   "Chevrolet",
+   "Pontiac"
+  ],
+  "correct_answer": "Chevrolet",
+  "acceptable_answers": [],
+  "explanation": "It is the Chevrolet Camaro, created in the 1960s to fight the Ford Mustang.",
+  "hint": "Its emblem is called the \"bowtie\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "No cars with this name were built for several years in the 2000s.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Production ended in 2002 and began again in March 2009.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 489,
+   "author": "Kevauto",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Camaro_base,_rear_11.9.19.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000804_1f1e96a6.jpg"
+  },
+  "source": {
+   "title": "Chevrolet Camaro",
+   "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "أي علامة صنعت سيارة العضلات هذه؟",
+   "options": [
+    "دودج",
+    "فورد",
+    "شفروليه",
+    "بونتياك"
+   ],
+   "correct_answer": "شفروليه",
+   "acceptable_answers": [],
+   "explanation": "إنها شفروليه كامارو التي ظهرت في الستينيات لمنافسة فورد موستانج.",
+   "hint": "شعارها يشبه ربطة عنق الفراشة.",
+   "bonus": {
+    "question": "توقف صنع السيارات التي تحمل هذا الاسم عدة سنوات في العقد الأول من الألفية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "توقف الإنتاج عام 2002 ثم عاد في مارس 2009."
+   }
+  }
+ },
+ {
+  "id": "P0000805",
+  "points": 300,
+  "subject": "Porsche Cayenne",
+  "type": "true_false",
+  "question": "True or false: the maker of this SUV is most famous for the 911 sports car.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "It is the Porsche Cayenne, and the 911 is the famous sports car of Porsche.",
+  "hint": "It is named after a hot pepper.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The Cayenne was the first production Porsche with what?",
+   "options": [
+    "A radio",
+    "Air conditioning",
+    "Four doors",
+    "An automatic gearbox"
+   ],
+   "correct_answer": "Four doors",
+   "acceptable_answers": [],
+   "explanation": "When it came in 2002, it was the first production Porsche with four doors.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 514,
+   "author": "Makizox",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2015_Porsche_Cayenne_V6_Diesel_Triptonic_S_3.0_Rear.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000805_cddbd447.jpg"
+  },
+  "source": {
+   "title": "Porsche Cayenne",
+   "url": "https://en.wikipedia.org/wiki/Porsche_Cayenne"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "صح أم خطأ: أشهر سيارات صانع هذه السيارة هي 911 الرياضية.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "إنها بورشه كايين، و911 هي سيارة بورشه الرياضية الشهيرة.",
+   "hint": "اسمها اسم فلفل حار.",
+   "bonus": {
+    "question": "كانت كايين أول سيارة بورشه إنتاجية لها ماذا؟",
+    "options": [
+     "مذياع",
+     "مكيف هواء",
+     "أربعة أبواب",
+     "ناقل حركة أوتوماتيكي"
+    ],
+    "correct_answer": "أربعة أبواب",
+    "acceptable_answers": [],
+    "explanation": "عند ظهورها عام 2002 كانت أول سيارة بورشه إنتاجية بأربعة أبواب."
+   }
+  }
+ },
+ {
+  "id": "P0000806",
+  "points": 300,
+  "subject": "Mitsubishi Pajero",
+  "type": "text",
+  "question": "Name this 4x4, a common sight in the Gulf.",
+  "options": [],
+  "correct_answer": "Mitsubishi Pajero",
+  "acceptable_answers": [
+   "Pajero",
+   "Montero",
+   "Shogun",
+   "Mitsubishi Montero",
+   "Mitsubishi Shogun"
+  ],
+  "explanation": "It is the Mitsubishi Pajero. In its first 40 years more than 3.3 million were sold.",
+  "hint": "Its maker comes from Japan and has three diamonds as its emblem.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Under which name was this car sold in the United Kingdom?",
+   "options": [
+    "Samurai",
+    "Katana",
+    "Ninja",
+    "Shogun"
+   ],
+   "correct_answer": "Shogun",
+   "acceptable_answers": [],
+   "explanation": "In the UK the Pajero is called the Shogun.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 564,
+   "author": "DY5W-sport",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_V98_Pajero_Long_Body_Super_Exceed_3200_DI-D.JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000806_9344ebb9.jpg"
+  },
+  "source": {
+   "title": "Mitsubishi Pajero",
+   "url": "https://en.wikipedia.org/wiki/Mitsubishi_Pajero"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "ما اسم سيارة الدفع الرباعي هذه المألوفة في الخليج؟",
+   "options": [],
+   "correct_answer": "ميتسوبيشي باجيرو",
+   "acceptable_answers": [
+    "باجيرو",
+    "بجيرو",
+    "متسوبيشي باجيرو",
+    "Pajero",
+    "Mitsubishi Pajero"
+   ],
+   "explanation": "إنها ميتسوبيشي باجيرو، وبيع منها في أول 40 عامًا أكثر من 3.3 مليون.",
+   "hint": "شركتها يابانية وشعارها ثلاث ماسات.",
+   "bonus": {
+    "question": "بأي اسم بيعت هذه السيارة في المملكة المتحدة؟",
+    "options": [
+     "ساموراي",
+     "كاتانا",
+     "نينجا",
+     "شوغن"
+    ],
+    "correct_answer": "شوغن",
+    "acceptable_answers": [],
+    "explanation": "تُعرف باجيرو في بريطانيا باسم شوغن."
+   }
+  }
+ },
+ {
+  "id": "P0000807",
+  "points": 300,
+  "subject": "Jaguar E-Type",
+  "type": "multiple_choice",
+  "question": "Which British beauty of the 1960s is this?",
+  "options": [
+   "Aston Martin DB4",
+   "Jaguar E-Type",
+   "Triumph Spitfire",
+   "Lotus Elan"
+  ],
+  "correct_answer": "Jaguar E-Type",
+  "acceptable_answers": [],
+  "explanation": "It is the Jaguar E-Type, made from 1961 to 1974.",
+  "hint": "Its maker is named after a big cat.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "On which racing car was it based?",
+   "options": [
+    "Jaguar XJ220",
+    "Jaguar D-Type",
+    "Lotus 49",
+    "Ford GT40"
+   ],
+   "correct_answer": "Jaguar D-Type",
+   "acceptable_answers": [],
+   "explanation": "It was based on the D-Type, which won Le Mans three years in a row from 1955.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 490,
+   "author": "DeFacto",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed, lettering removed, cropped",
+   "file": "P0000807_dd724426.jpg"
+  },
+  "source": {
+   "title": "Jaguar E-Type",
+   "url": "https://en.wikipedia.org/wiki/Jaguar_E-Type"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "ما هذه السيارة البريطانية الجميلة من الستينيات؟",
+   "options": [
+    "أستون مارتن DB4",
+    "جاكوار E-Type",
+    "ترايمف سبيتفاير",
+    "لوتس إيلان"
+   ],
+   "correct_answer": "جاكوار E-Type",
+   "acceptable_answers": [],
+   "explanation": "إنها جاكوار E-Type، وصُنعت من 1961 إلى 1974.",
+   "hint": "شركتها تحمل اسم أحد السنوريات الكبيرة.",
+   "bonus": {
+    "question": "على أي سيارة سباق بُنيت؟",
+    "options": [
+     "جاكوار XJ220",
+     "جاكوار D-Type",
+     "لوتس 49",
+     "فورد GT40"
+    ],
+    "correct_answer": "جاكوار D-Type",
+    "acceptable_answers": [],
+    "explanation": "بُنيت على D-Type التي فازت بسباق لومان ثلاث سنوات متتالية منذ 1955."
+   }
+  }
+ },
+ {
+  "id": "P0000808",
+  "points": 300,
+  "subject": "Mazda MX-5",
+  "type": "multiple_choice",
+  "question": "Which little roadster is this?",
+  "options": [
+   "Honda S2000",
+   "BMW Z3",
+   "Toyota MR2",
+   "Mazda MX-5"
+  ],
+  "correct_answer": "Mazda MX-5",
+  "acceptable_answers": [],
+  "explanation": "It is the Mazda MX-5, called Miata in America and Roadster in Japan.",
+  "hint": "It is built in Hiroshima.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This car was first shown in Tokyo.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It made its debut in 1989 at the Chicago Auto Show.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 694,
+   "author": "Makizox",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1993_Mazda_MX-5_1.6_Rear.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000808_10dccdbd.jpg"
+  },
+  "source": {
+   "title": "Mazda MX-5",
+   "url": "https://en.wikipedia.org/wiki/Mazda_MX-5"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:42",
+  "ar": {
+   "question": "ما هذه السيارة المكشوفة الصغيرة؟",
+   "options": [
+    "هوندا S2000",
+    "بي إم دبليو Z3",
+    "تويوتا MR2",
+    "مازدا MX-5"
+   ],
+   "correct_answer": "مازدا MX-5",
+   "acceptable_answers": [],
+   "explanation": "إنها مازدا MX-5، وتُسمى «مياتا» في أمريكا و«رودستر» في اليابان.",
+   "hint": "تُصنع في هيروشيما.",
+   "bonus": {
+    "question": "عُرضت هذه السيارة أول مرة في طوكيو.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "ظهرت أول مرة عام 1989 في معرض شيكاغو للسيارات."
+   }
+  }
+ },
+ {
+  "id": "P0000809",
+  "points": 300,
+  "subject": "Honda Civic",
+  "type": "true_false",
+  "question": "True or false: this car is a Toyota Corolla.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "It is a Honda Civic, one of the best-selling cars in history.",
+  "hint": "The big rear lights curve like the letter C.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which decade was the first car of this name introduced?",
+   "options": [
+    "1970s",
+    "1950s",
+    "1980s",
+    "1990s"
+   ],
+   "correct_answer": "1970s",
+   "acceptable_answers": [],
+   "explanation": "The first Civic was introduced in July 1972.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 490,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2018_Honda_Civic_Saloon_Rear.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000809_efa2628d.jpg"
+  },
+  "source": {
+   "title": "Honda Civic",
+   "url": "https://en.wikipedia.org/wiki/Honda_Civic"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "صح أم خطأ: هذه السيارة هي تويوتا كورولا.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "إنها هوندا سيفيك، إحدى أكثر السيارات مبيعًا في التاريخ.",
+   "hint": "مصابيحها الخلفية الكبيرة منحنية مثل الحرف C.",
+   "bonus": {
+    "question": "في أي عقد ظهرت أول سيارة بهذا الاسم؟",
+    "options": [
+     "السبعينيات",
+     "الخمسينيات",
+     "الثمانينيات",
+     "التسعينيات"
+    ],
+    "correct_answer": "السبعينيات",
+    "acceptable_answers": [],
+    "explanation": "ظهرت أول سيفيك في يوليو 1972."
+   }
+  }
+ },
+ {
+  "id": "P0000810",
+  "points": 400,
+  "subject": "Aston Martin DB5",
+  "type": "text",
+  "question": "Name the exact model of this British classic.",
+  "options": [],
+  "correct_answer": "Aston Martin DB5",
+  "acceptable_answers": [
+   "DB5",
+   "DB 5",
+   "Aston Martin DB 5"
+  ],
+  "explanation": "It is the Aston Martin DB5, built from 1963 to 1965.",
+  "hint": "A fictional secret agent made it famous.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which James Bond film did Bond first drive this car?",
+   "options": [
+    "Dr. No",
+    "Skyfall",
+    "Goldfinger",
+    "Moonraker"
+   ],
+   "correct_answer": "Goldfinger",
+   "acceptable_answers": [],
+   "explanation": "Bond first drove the DB5 in Goldfinger (1964).",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 650,
+   "author": "DeFacto",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB5_(Skyfall).jpg",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000810_90a1c077.jpg"
+  },
+  "source": {
+   "title": "Aston Martin DB5",
+   "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB5"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "ما الطراز الدقيق لهذه السيارة البريطانية الكلاسيكية؟",
+   "options": [],
+   "correct_answer": "أستون مارتن DB5",
+   "acceptable_answers": [
+    "DB5",
+    "دي بي 5",
+    "أستون مارتن دي بي 5",
+    "استون مارتن DB5",
+    "Aston Martin DB5"
+   ],
+   "explanation": "إنها أستون مارتن DB5، وصُنعت من 1963 إلى 1965.",
+   "hint": "اشتهرت بفضل عميل سري خيالي.",
+   "bonus": {
+    "question": "في أي فيلم من أفلام جيمس بوند قاد بوند هذه السيارة أول مرة؟",
+    "options": [
+     "دكتور نو",
+     "سكايفول",
+     "غولدفينغر",
+     "مونريكر"
+    ],
+    "correct_answer": "غولدفينغر",
+    "acceptable_answers": [],
+    "explanation": "قاد بوند DB5 أول مرة في فيلم «غولدفينغر» عام 1964."
+   }
+  }
+ },
+ {
+  "id": "P0000811",
+  "points": 400,
+  "subject": "Citroën DS",
+  "type": "multiple_choice",
+  "question": "Which futuristic car of the 1950s is this?",
+  "options": [
+   "Citroën DS",
+   "Panhard Dyna Z",
+   "Tatra 603",
+   "Peugeot 403"
+  ],
+  "correct_answer": "Citroën DS",
+  "acceptable_answers": [],
+  "explanation": "It is the Citroën DS, made from 1955 to 1975 and known for its streamlined body.",
+  "hint": "Its maker also built the 2CV.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This car was built only in France.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Most were built in Paris, but the DS was made in six countries.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 517,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1973_Citroen_DS_20_2.0_Rear.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000811_dbd03919.jpg"
+  },
+  "source": {
+   "title": "Citroën DS",
+   "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_DS"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "ما هذه السيارة ذات الطابع المستقبلي من الخمسينيات؟",
+   "options": [
+    "سيتروين DS",
+    "بانهارد داينا Z",
+    "تاترا 603",
+    "بيجو 403"
+   ],
+   "correct_answer": "سيتروين DS",
+   "acceptable_answers": [],
+   "explanation": "إنها سيتروين DS، وصُنعت من 1955 إلى 1975 واشتهرت بهيكلها الانسيابي.",
+   "hint": "شركتها صنعت أيضًا سيارة 2CV.",
+   "bonus": {
+    "question": "صُنعت هذه السيارة في فرنسا وحدها.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "صُنع معظمها في باريس، لكنها صُنعت في ست دول."
+   }
+  }
+ },
+ {
+  "id": "P0000812",
+  "points": 400,
+  "subject": "BMW Isetta",
+  "type": "multiple_choice",
+  "question": "What is this bubble car called?",
+  "options": [
+   "Messerschmitt KR200",
+   "Goggomobil",
+   "Isetta",
+   "Peel P50"
+  ],
+  "correct_answer": "Isetta",
+  "acceptable_answers": [],
+  "explanation": "It is the Isetta; its best-known version was built by BMW.",
+  "hint": "Its name ends like an Italian \"little one\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "The first cars of this kind were made in Germany.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The first were made in Italy in 1953 by the firm Iso; BMW built them later under licence.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 858,
+   "author": "Mick from Northamptonshire, England",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BMW_Isetta_-_Flickr_-_mick_-_Lumix.jpg",
+   "focus": [
+    0.48,
+    0.5
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000812_9fb2b386.jpg"
+  },
+  "source": {
+   "title": "Isetta",
+   "url": "https://en.wikipedia.org/wiki/Isetta"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "ما اسم «سيارة الفقاعة» هذه؟",
+   "options": [
+    "ميسرشميت KR200",
+    "غوغوموبيل",
+    "إيزيتا",
+    "بيل P50"
+   ],
+   "correct_answer": "إيزيتا",
+   "acceptable_answers": [],
+   "explanation": "إنها إيزيتا، وأشهر نسخها صنعتها بي إم دبليو.",
+   "hint": "ينتهي اسمها بصيغة تصغير إيطالية.",
+   "bonus": {
+    "question": "صُنعت أولى هذه السيارات في ألمانيا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "صُنعت أولًا في إيطاليا عام 1953 لدى شركة إيزو، ثم صنعتها بي إم دبليو بترخيص."
+   }
+  }
+ },
+ {
+  "id": "P0000813",
+  "points": 400,
+  "subject": "McLaren F1",
+  "type": "multiple_choice",
+  "question": "Where does the driver sit in this supercar?",
+  "options": [
+   "On the left",
+   "In the middle",
+   "On the right",
+   "Behind the passenger"
+  ],
+  "correct_answer": "In the middle",
+  "acceptable_answers": [],
+  "explanation": "It is the McLaren F1: the driver sits in the middle, with a passenger on each side.",
+  "hint": "There are three seats.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which company made the V12 engine of this car?",
+   "options": [
+    "Ferrari",
+    "Honda",
+    "Renault",
+    "BMW"
+   ],
+   "correct_answer": "BMW",
+   "acceptable_answers": [],
+   "explanation": "BMW developed its V12 engine only for the McLaren F1.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 557,
+   "author": "Chelsea Jay",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1996_McLaren_F1_Chassis_No_63_6.1_Front.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000813_d88e165b.jpg"
+  },
+  "source": {
+   "title": "McLaren F1",
+   "url": "https://en.wikipedia.org/wiki/McLaren_F1"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "أين يجلس السائق في هذه السيارة الخارقة؟",
+   "options": [
+    "على اليسار",
+    "في الوسط",
+    "على اليمين",
+    "خلف الراكب"
+   ],
+   "correct_answer": "في الوسط",
+   "acceptable_answers": [],
+   "explanation": "إنها ماكلارين F1: يجلس السائق في الوسط وعلى كل جانب راكب.",
+   "hint": "فيها ثلاثة مقاعد.",
+   "bonus": {
+    "question": "أي شركة صنعت محرك هذه السيارة ذا الاثنتي عشرة أسطوانة؟",
+    "options": [
+     "فيراري",
+     "هوندا",
+     "رينو",
+     "بي إم دبليو"
+    ],
+    "correct_answer": "بي إم دبليو",
+    "acceptable_answers": [],
+    "explanation": "طوّرت بي إم دبليو هذا المحرك خصيصًا لماكلارين F1."
+   }
+  }
+ },
+ {
+  "id": "P0000814",
+  "points": 400,
+  "subject": "Dodge Viper",
+  "type": "text",
+  "question": "Name this wild American sports car.",
+  "options": [],
+  "correct_answer": "Dodge Viper",
+  "acceptable_answers": [
+   "Viper",
+   "SRT Viper",
+   "Dodge Viper SRT",
+   "Dodge Viper GTS",
+   "Viper GTS"
+  ],
+  "explanation": "It is the Dodge Viper, built between 1991 and 2017.",
+  "hint": "It is named after a venomous snake.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The first cars of this model had many electronic aids to help the driver.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The early Viper had no driver aids at all and was known as an intimidating car to drive.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 530,
+   "author": "Patrick Corcoran",
+   "license": "CC BY 2.0 it",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/it/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%22_14_Fiat-Chrysler_SRT_Viper_GTS_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "edited": "emblems removed",
+   "file": "P0000814_d196128e.jpg"
+  },
+  "source": {
+   "title": "Dodge Viper",
+   "url": "https://en.wikipedia.org/wiki/Dodge_Viper"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "ما اسم هذه السيارة الرياضية الأمريكية الشرسة؟",
+   "options": [],
+   "correct_answer": "دودج فايبر",
+   "acceptable_answers": [
+    "فايبر",
+    "فيبر",
+    "دودج فيبر",
+    "Viper",
+    "Dodge Viper"
+   ],
+   "explanation": "إنها دودج فايبر، وصُنعت بين 1991 و2017.",
+   "hint": "سُميت على اسم أفعى سامة.",
+   "bonus": {
+    "question": "زُودت أولى سيارات هذا الطراز بأنظمة إلكترونية كثيرة لمساعدة السائق.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خلت فايبر الأولى من أي أنظمة مساعدة، وعُرفت بأن قيادتها مخيفة."
+   }
+  }
+ },
+ {
+  "id": "P0000815",
+  "points": 500,
+  "subject": "Koenigsegg Agera",
+  "type": "multiple_choice",
+  "question": "Which country does this hypercar come from?",
+  "options": [
+   "Italy",
+   "Germany",
+   "Denmark",
+   "Sweden"
+  ],
+  "correct_answer": "Sweden",
+  "acceptable_answers": [],
+  "explanation": "It is the Koenigsegg Agera from Sweden.",
+  "hint": "The furniture giant IKEA comes from the same country.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The name Agera is a verb. What does it mean?",
+   "options": [
+    "To fly",
+    "To act",
+    "To win",
+    "To burn"
+   ],
+   "correct_answer": "To act",
+   "acceptable_answers": [],
+   "explanation": "In Swedish, \"agera\" means \"to act\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 498,
+   "author": "MrWalkr",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Agera_RST_Koenigsegg.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "edited": "emblems removed",
+   "file": "P0000815_fa440c40.jpg"
+  },
+  "source": {
+   "title": "Koenigsegg Agera",
+   "url": "https://en.wikipedia.org/wiki/Koenigsegg_Agera"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "من أي بلد جاءت هذه السيارة الخارقة؟",
+   "options": [
+    "إيطاليا",
+    "ألمانيا",
+    "الدنمارك",
+    "السويد"
+   ],
+   "correct_answer": "السويد",
+   "acceptable_answers": [],
+   "explanation": "إنها كوينيجسيج أجيرا من السويد.",
+   "hint": "من البلد نفسه جاءت شركة الأثاث العملاقة إيكيا.",
+   "bonus": {
+    "question": "اسم أجيرا فعل في لغة بلدها، فما معناه؟",
+    "options": [
+     "يطير",
+     "يتصرف",
+     "يفوز",
+     "يحترق"
+    ],
+    "correct_answer": "يتصرف",
+    "acceptable_answers": [],
+    "explanation": "كلمة «agera» السويدية تعني «يتصرف»."
+   }
+  }
+ },
+ {
+  "id": "P0000816",
+  "points": 500,
+  "subject": "Reliant Robin",
+  "type": "multiple_choice",
+  "question": "What is this British three-wheeler called?",
+  "options": [
+   "Reliant Robin",
+   "Bond Bug",
+   "Morgan 3-Wheeler",
+   "Bond Minicar"
+  ],
+  "correct_answer": "Reliant Robin",
+  "acceptable_answers": [],
+  "explanation": "It is the Reliant Robin, made in Tamworth, England.",
+  "hint": "It shares its name with a little bird.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It is the most popular fibreglass car in history.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is the second-most popular fibreglass car, after the Chevrolet Corvette.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 714,
+   "author": "Niels de Wit from Lunteren, The Netherlands",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1977_Reliant_Robin_850_(14136529926)_(cropped).jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "edited": "emblems removed, number plate and sign blanked",
+   "file": "P0000816_ec865b95.jpg"
+  },
+  "source": {
+   "title": "Reliant Robin",
+   "url": "https://en.wikipedia.org/wiki/Reliant_Robin"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "ما اسم هذه السيارة البريطانية ذات العجلات الثلاث؟",
+   "options": [
+    "ريليانت روبن",
+    "بوند باغ",
+    "مورغان 3 ويلر",
+    "بوند ميني كار"
+   ],
+   "correct_answer": "ريليانت روبن",
+   "acceptable_answers": [],
+   "explanation": "إنها ريليانت روبن، وصُنعت في تامورث بإنجلترا.",
+   "hint": "اسمها اسم طائر صغير.",
+   "bonus": {
+    "question": "هي أكثر سيارات الألياف الزجاجية رواجًا في التاريخ.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "هي الثانية في الرواج بين سيارات الألياف الزجاجية بعد شفروليه كورفيت."
+   }
+  }
+ },
+ {
+  "id": "P0000817",
+  "points": 500,
+  "subject": "Lexus LFA",
+  "type": "text",
+  "question": "Name this very rare Japanese supercar.",
+  "options": [],
+  "correct_answer": "Lexus LFA",
+  "acceptable_answers": [
+   "LFA",
+   "Lexus LF-A",
+   "LF-A"
+  ],
+  "explanation": "It is the Lexus LFA. Only 500 were built, from 2010 to 2012.",
+  "hint": "Its name is three letters, and its maker belongs to Toyota.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which company, also a maker of pianos, helped to build its V10 engine?",
+   "options": [
+    "Yamaha",
+    "Kawai",
+    "Roland",
+    "Casio"
+   ],
+   "correct_answer": "Yamaha",
+   "acceptable_answers": [],
+   "explanation": "Toyota built the V10 of the LFA together with Yamaha.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 480,
+   "author": "Tennen-Gas",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lexus_LFA_001.JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "emblems removed",
+   "file": "P0000817_b89816cc.jpg"
+  },
+  "source": {
+   "title": "Lexus LFA",
+   "url": "https://en.wikipedia.org/wiki/Lexus_LFA"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "ما اسم هذه السيارة اليابانية الخارقة النادرة جدًا؟",
+   "options": [],
+   "correct_answer": "لكزس LFA",
+   "acceptable_answers": [
+    "LFA",
+    "إل إف إيه",
+    "ال اف ايه",
+    "لكزس إل إف إيه",
+    "Lexus LFA"
+   ],
+   "explanation": "إنها لكزس LFA، وصُنع منها 500 نسخة فقط من 2010 إلى 2012.",
+   "hint": "اسمها ثلاثة أحرف، وشركتها تابعة لتويوتا.",
+   "bonus": {
+    "question": "أي شركة تصنع البيانو أيضًا ساعدت في صنع محركها ذي العشر أسطوانات؟",
+    "options": [
+     "ياماها",
+     "كاواي",
+     "رولاند",
+     "كاسيو"
+    ],
+    "correct_answer": "ياماها",
+    "acceptable_answers": [],
+    "explanation": "صنعت تويوتا محرك LFA بالتعاون مع ياماها."
+   }
+  }
+ },
+ {
+  "id": "P0000818",
+  "points": 500,
+  "subject": "Pagani Huayra",
+  "type": "multiple_choice",
+  "question": "Which rare hypercar is this?",
+  "options": [
+   "Ferrari LaFerrari",
+   "Koenigsegg Jesko",
+   "Pagani Huayra",
+   "Aston Martin Valkyrie"
+  ],
+  "correct_answer": "Pagani Huayra",
+  "acceptable_answers": [],
+  "explanation": "It is the Pagani Huayra, an Italian car that followed the Pagani Zonda.",
+  "hint": "It is Italian, but its name comes from the Andes.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Its engine comes from Mercedes-AMG.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Mercedes-AMG supplies the engine, and agreed to only 100 cars at first.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Matti Blume",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pagani,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0023).jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "edited": "emblems and signs removed",
+   "file": "P0000818_6a35ce1f.jpg"
+  },
+  "source": {
+   "title": "Pagani Huayra",
+   "url": "https://en.wikipedia.org/wiki/Pagani_Huayra"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "ما هذه السيارة الخارقة النادرة؟",
+   "options": [
+    "فيراري لافيراري",
+    "كوينيجسيج جيسكو",
+    "باغاني هوايرا",
+    "أستون مارتن فالكيري"
+   ],
+   "correct_answer": "باغاني هوايرا",
+   "acceptable_answers": [],
+   "explanation": "إنها باغاني هوايرا الإيطالية التي خلفت باغاني زوندا.",
+   "hint": "إيطالية، لكن اسمها من جبال الأنديز.",
+   "bonus": {
+    "question": "محركها من صنع مرسيدس AMG.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تورّد مرسيدس AMG المحرك، وكان الاتفاق في البداية على 100 سيارة فقط."
+   }
+  }
+ },
+ {
+  "id": "P0000819",
+  "points": 500,
+  "subject": "Fiat Multipla",
+  "type": "true_false",
+  "question": "True or false: six people can sit in this short car.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "It is the Fiat Multipla: it has two rows of three seats.",
+  "hint": "It is wider than its rivals.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Its name was first used for a car in the 1950s.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The first Multipla was a version of the Fiat 600.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 614,
+   "author": "Aboutdamnavantime.wiki",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2002_(02)_Fiat_Multipla_110_ELX_JTD.jpg",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "edited": "emblems removed, number plate blanked",
+   "file": "P0000819_ad2cbcf0.jpg"
+  },
+  "source": {
+   "title": "Fiat Multipla",
+   "url": "https://en.wikipedia.org/wiki/Fiat_Multipla"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "صح أم خطأ: تتسع هذه السيارة القصيرة لستة أشخاص.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "إنها فيات مولتيبلا: فيها صفّان في كل منهما ثلاثة مقاعد.",
+   "hint": "هي أعرض من منافساتها.",
+   "bonus": {
+    "question": "استُخدم اسمها أول مرة لسيارة في الخمسينيات.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كانت أول مولتيبلا نسخة من فيات 600."
+   }
+  }
+ }
+]

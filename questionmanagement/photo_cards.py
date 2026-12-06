@@ -27,7 +27,10 @@ A card:
       "hint": "...",                    # optional text clue
       "bonus": {"type", "question", "options", "correct_answer", "explanation", "points"},
       "photo": {"file", "width", "height", "focus": [x, y],   # focus 0..1: where a zoomed view looks
-                "author", "license", "license_url", "source_url"},
+                "author", "license", "license_url", "source_url",
+                "edited": "emblem removed",        # only when the photo was changed: what was done
+                "parts": [{"label": "A", "author", "license", "license_url", "source_url"}]},
+                                                   # only for a picture made of several photos: each one's credit
       "source": {"title", "url"},       # the encyclopedia article the questions come from
       "language": "english", "active": true, "created_at": "..."
       "ar": {"question", "options", "correct_answer", "acceptable_answers", "explanation", "hint",
@@ -422,6 +425,8 @@ class PhotoCardStore:
                 prepared = prepare_photo(image)
                 if not prepared:
                     return 'The new photo could not be read. Upload a JPEG, PNG or WebP picture.'
+                for key in ('edited', 'parts'):     # they described the old picture
+                    photo.pop(key, None)
                 photo.update(file=f"{card_id}_{hashlib.sha1(prepared['image']).hexdigest()[:8]}.jpg",
                              width=prepared['width'], height=prepared['height'])
                 os.makedirs(self.images_dir, exist_ok=True)

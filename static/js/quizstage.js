@@ -213,8 +213,20 @@
       if (photo.credit) {
         var info = make('button', 'photo-info', null, { type: 'button', 'aria-label': 'Photo source', 'aria-describedby': 'stage-photo-credit' });
         info.appendChild(icon('fas fa-exclamation'));
-        var tip = make('p', 'photo-info-tip', 'Photo: ' + photo.credit.author + ' · ' + photo.credit.license + ' · ', { id: 'stage-photo-credit', role: 'tooltip' });
-        tip.appendChild(make('a', '', 'source', { href: photo.credit.source_url, target: '_blank', rel: 'noopener noreferrer' }));
+        var tip = make('p', 'photo-info-tip', '', { id: 'stage-photo-credit', role: 'tooltip' });
+        // A picture made of several photos ("parts") credits each of them.
+        var parts = photo.credit.parts && photo.credit.parts.length ? photo.credit.parts : [photo.credit];
+        parts.forEach(function (part, i) {
+          if (i) tip.appendChild(document.createElement('br'));
+          tip.appendChild(document.createTextNode((part.label || 'Photo') + ': ' + part.author + ' · ' + part.license));
+          if (!part.source_url) return;
+          tip.appendChild(document.createTextNode(' · '));
+          tip.appendChild(make('a', '', 'source', { href: part.source_url, target: '_blank', rel: 'noopener noreferrer' }));
+        });
+        if (photo.credit.edited) {
+          tip.appendChild(document.createElement('br'));
+          tip.appendChild(document.createTextNode('Edited: ' + photo.credit.edited));
+        }
         frame.appendChild(info);
         frame.appendChild(tip);
       }

@@ -1,0 +1,5112 @@
+[
+ {
+  "id": "P0000820",
+  "points": 100,
+  "subject": "Rank: famous towers by height",
+  "type": "multiple_choice",
+  "question": "Rank these four from tallest to shortest.",
+  "options": [
+   "C, B, D, A",
+   "D, C, A, B",
+   "C, D, A, B",
+   "D, A, B, C"
+  ],
+  "correct_answer": "D, C, A, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Burj Khalifa: 828 m, C Eiffel Tower: 330 m, A Big Ben: 96 m, B Tower of Pisa: about 56 m.",
+  "hint": "The one that leans is the shortest by far: under 60 metres.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: the Tower of Pisa leaned more in 1990 than it does today.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. Its tilt had reached 5.5 degrees; the repair work of 1993 to 2001 brought it back to about 4 degrees.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Christian David, Arne Müseler, Benh LIEU SONG, Laika ac",
+   "license": "CC BY-SA 4.0, CC BY-SA 3.0 de, Public domain, CC BY-SA 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Christian David",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Arne Müseler",
+     "license": "CC BY-SA 3.0 de",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Benh LIEU SONG",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg"
+    },
+    {
+     "label": "D",
+     "author": "Laika ac",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(16260269606).jpg"
+    }
+   ],
+   "file": "P0000820_fe3c8a67.jpg"
+  },
+  "source": {
+   "title": "Burj Khalifa",
+   "url": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "رتّب هذه المباني من الأطول إلى الأقصر.",
+   "options": [
+    "C, B, D, A",
+    "D, C, A, B",
+    "C, D, A, B",
+    "D, A, B, C"
+   ],
+   "correct_answer": "D, C, A, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D برج خليفة: 828 م، C برج إيفل: 330 م، A بيغ بن: 96 م، B برج بيزا المائل: نحو 56 م.",
+   "hint": "البرج المائل هو الأقصر بفارق كبير: أقل من 60 متراً.",
+   "bonus": {
+    "question": "صح أم خطأ: كان ميلان برج بيزا عام 1990 أكبر من ميلانه اليوم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. بلغ ميلانه 5.5 درجات، ثم أعادته أعمال الترميم بين 1993 و2001 إلى نحو 4 درجات."
+   }
+  }
+ },
+ {
+  "id": "P0000821",
+  "points": 100,
+  "subject": "Rank: animals by weight",
+  "type": "multiple_choice",
+  "question": "Rank these animals from heaviest to lightest (adult males).",
+  "options": [
+   "A, D, C, B",
+   "B, A, C, D",
+   "B, A, D, C",
+   "A, D, B, C"
+  ],
+  "correct_answer": "B, A, D, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Blue whale: 72 to 135 tonnes, A African elephant: 5 to 7 tonnes, D Polar bear: 300 to 800 kg, C Red kangaroo: 55 to 90 kg.",
+  "hint": "The heaviest animal of all lives in the sea. The lightest one jumps.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "About how much does the heart of a blue whale weigh?",
+   "options": [
+    "18 kg",
+    "60 kg",
+    "180 kg",
+    "2,000 kg"
+   ],
+   "correct_answer": "180 kg",
+   "acceptable_answers": [],
+   "explanation": "The heart of one stranded blue whale weighed 180 kg, the largest known in any animal.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Giles Laurent, NOAA Photo Library, Bidgee, Alan Wilson",
+   "license": "CC BY-SA 4.0, Public domain, CC BY 3.0, CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Giles Laurent",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+     "label": "B",
+     "author": "NOAA Photo Library",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Bidgee",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Female_Red_Kangaroo_(Macropus_rufus).jpg"
+    },
+    {
+     "label": "D",
+     "author": "Alan Wilson",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska_(cropped).jpg"
+    }
+   ],
+   "file": "P0000821_572014ea.jpg"
+  },
+  "source": {
+   "title": "Blue whale",
+   "url": "https://en.wikipedia.org/wiki/Blue_whale"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "رتّب هذه الحيوانات من الأثقل إلى الأخف (الذكور البالغة).",
+   "options": [
+    "A, D, C, B",
+    "B, A, C, D",
+    "B, A, D, C",
+    "A, D, B, C"
+   ],
+   "correct_answer": "B, A, D, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B الحوت الأزرق: 72 إلى 135 طناً، A الفيل الأفريقي: 5 إلى 7 أطنان، D الدب القطبي: 300 إلى 800 كغ، C الكنغر الأحمر: 55 إلى 90 كغ.",
+   "hint": "أثقل حيوان على الإطلاق يعيش في البحر، والأخف بينها يقفز.",
+   "bonus": {
+    "question": "كم يبلغ وزن قلب الحوت الأزرق تقريباً؟",
+    "options": [
+     "18 كغ",
+     "60 كغ",
+     "180 كغ",
+     "2,000 كغ"
+    ],
+    "correct_answer": "180 كغ",
+    "acceptable_answers": [],
+    "explanation": "بلغ وزن قلب حوت أزرق جنح إلى الشاطئ 180 كغ، وهو أكبر قلب معروف لحيوان."
+   }
+  }
+ },
+ {
+  "id": "P0000822",
+  "points": 100,
+  "subject": "Rank: dog breeds by weight",
+  "type": "multiple_choice",
+  "question": "Rank these dogs from lightest to heaviest (adults).",
+  "options": [
+   "B, C, A, D",
+   "D, B, A, C",
+   "D, C, B, A",
+   "B, D, A, C"
+  ],
+  "correct_answer": "B, D, A, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Chihuahua: 1 to 3 kg, D Beagle: about 10 kg, A German Shepherd: 22 to 40 kg, C Great Dane: over 45 kg.",
+  "hint": "The smallest one fits in a handbag; the police dog is third.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: the Great Dane is a dog breed from Denmark.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. In spite of its English name, the Great Dane comes from Germany.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "gomagoti, Niewiadomek, Lilly M, Unknown",
+   "license": "CC BY-SA 2.5, Public domain, CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:German_Shepherd_-_DSC_0346_(10096362833).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "gomagoti",
+     "license": "CC BY-SA 2.5",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "source_url": "https://commons.wikimedia.org/wiki/File:German_Shepherd_-_DSC_0346_(10096362833).jpg"
+    },
+    {
+     "label": "B",
+     "author": "Niewiadomek",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Chihuahua_dog.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Lilly M",
+     "license": "CC BY-SA 2.5",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dog_niemiecki_%C5%BC%C3%B3%C5%82ty_LM980.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Unknown",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Beagle_600.jpg"
+    }
+   ],
+   "file": "P0000822_6c5fcf1d.jpg"
+  },
+  "source": {
+   "title": "Great Dane",
+   "url": "https://en.wikipedia.org/wiki/Great_Dane"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "رتّب هذه الكلاب من الأخف إلى الأثقل (البالغة).",
+   "options": [
+    "B, C, A, D",
+    "D, B, A, C",
+    "D, C, B, A",
+    "B, D, A, C"
+   ],
+   "correct_answer": "B, D, A, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B تشيواوا: 1 إلى 3 كغ، D بيغل: نحو 10 كغ، A الراعي الألماني: 22 إلى 40 كغ، C الدرواس الألماني: أكثر من 45 كغ.",
+   "hint": "أصغرها يدخل في حقيبة يد، وكلب الشرطة في المركز الثالث.",
+   "bonus": {
+    "question": "صح أم خطأ: كلب «غريت دين» سلالة أصلها من الدنمارك.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. رغم اسمه الإنجليزي (الدنماركي العظيم) فإن أصله من ألمانيا."
+   }
+  }
+ },
+ {
+  "id": "P0000823",
+  "points": 100,
+  "subject": "Rank: Gulf countries by area",
+  "type": "multiple_choice",
+  "question": "Rank the countries of these four landmarks from largest to smallest area.",
+  "options": [
+   "A, C, B, D",
+   "A, B, D, C",
+   "C, D, A, B",
+   "C, A, B, D"
+  ],
+  "correct_answer": "A, C, B, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Saudi Arabia: 2.15 million km², C Oman: about 310,000 km², B UAE: 83,600 km², D Bahrain: under 800 km².",
+  "hint": "A Saudi Arabia, B UAE, C Oman, D Bahrain.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: Saudi Arabia has coasts on two different seas.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. It has the Red Sea in the west and the Arabian Gulf in the east.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Hamza A. Durrani, Tim Reckmann from Hamm, Deutschland, Tristan, B.alotaby",
+   "license": "CC BY-SA 4.0, CC BY-SA 3.0, CC BY 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre_Riyadh_2024.jpeg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Hamza A. Durrani",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre_Riyadh_2024.jpeg"
+    },
+    {
+     "label": "B",
+     "author": "Tim Reckmann from Hamm, Deutschland",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(cropped).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Tristan",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Al_Alam_Palace.jpg"
+    },
+    {
+     "label": "D",
+     "author": "B.alotaby",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Bahrain_World_trade_Center_.jpg"
+    }
+   ],
+   "file": "P0000823_7dab3aeb.jpg"
+  },
+  "source": {
+   "title": "Saudi Arabia",
+   "url": "https://en.wikipedia.org/wiki/Saudi_Arabia"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "رتّب دول هذه المعالم الأربعة من الأكبر مساحة إلى الأصغر.",
+   "options": [
+    "A, C, B, D",
+    "A, B, D, C",
+    "C, D, A, B",
+    "C, A, B, D"
+   ],
+   "correct_answer": "A, C, B, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A السعودية: 2.15 مليون كم²، C عُمان: نحو 310 آلاف كم²، B الإمارات: 83,600 كم²، D البحرين: أقل من 800 كم².",
+   "hint": "A السعودية، B الإمارات، C عُمان، D البحرين.",
+   "bonus": {
+    "question": "صح أم خطأ: للسعودية سواحل على بحرين مختلفين.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. يحدها البحر الأحمر غرباً والخليج العربي شرقاً."
+   }
+  }
+ },
+ {
+  "id": "P0000824",
+  "points": 100,
+  "subject": "Rank: animals by lifespan",
+  "type": "multiple_choice",
+  "question": "Rank these animals from longest life to shortest life.",
+  "options": [
+   "C, D, A, B",
+   "C, D, B, A",
+   "D, B, C, A",
+   "D, B, A, C"
+  ],
+  "correct_answer": "D, B, C, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Giant tortoise: well over 100 years, B Elephant: 60 to 70 years, C Dog: about 13 years, A Mouse: 2 to 3 years.",
+  "hint": "The slowest walker lives the longest.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How long is an African elephant pregnant?",
+   "options": [
+    "9 months",
+    "12 months",
+    "15 months",
+    "22 months"
+   ],
+   "correct_answer": "22 months",
+   "acceptable_answers": [],
+   "explanation": "About 22 months, the longest pregnancy of any mammal.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "DiegoDiegoDiego555, Bernard DUPONT from FRANCE, Losch, Yotcmdr",
+   "license": "CC BY-SA 4.0, CC BY-SA 2.0, CC BY-SA 3.0, Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HouseMouse.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "DiegoDiegoDiego555",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:HouseMouse.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Bernard DUPONT from FRANCE",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:African_Elephant_(Loxodonta_africana)_male_(17289351322).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Losch",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Black_Labrador_Retriever_-_Male_IMG_3323_(cropped).jpg"
+    },
+    {
+     "label": "D",
+     "author": "Yotcmdr",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Giant_Tortoise.JPG"
+    }
+   ],
+   "file": "P0000824_c9f5ac12.jpg"
+  },
+  "source": {
+   "title": "Aldabra giant tortoise",
+   "url": "https://en.wikipedia.org/wiki/Aldabra_giant_tortoise"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "رتّب هذه الحيوانات من الأطول عمراً إلى الأقصر عمراً.",
+   "options": [
+    "C, D, A, B",
+    "C, D, B, A",
+    "D, B, C, A",
+    "D, B, A, C"
+   ],
+   "correct_answer": "D, B, C, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D السلحفاة العملاقة: أكثر من 100 سنة بكثير، B الفيل: 60 إلى 70 سنة، C الكلب: نحو 13 سنة، A الفأر: سنتان إلى 3 سنوات.",
+   "hint": "أبطأها مشياً أطولها عمراً.",
+   "bonus": {
+    "question": "كم تدوم فترة حمل أنثى الفيل الأفريقي؟",
+    "options": [
+     "9 أشهر",
+     "12 شهراً",
+     "15 شهراً",
+     "22 شهراً"
+    ],
+    "correct_answer": "22 شهراً",
+    "acceptable_answers": [],
+    "explanation": "نحو 22 شهراً، وهي أطول فترة حمل بين الثدييات."
+   }
+  }
+ },
+ {
+  "id": "P0000825",
+  "points": 100,
+  "subject": "Rank: mobile phones by release",
+  "type": "multiple_choice",
+  "question": "Rank these mobile phones from oldest to newest.",
+  "options": [
+   "A, C, B, D",
+   "B, A, C, D",
+   "B, D, A, C",
+   "A, B, D, C"
+  ],
+  "correct_answer": "B, A, C, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Motorola DynaTAC: 1983, A Nokia 3310: 2000, C First iPhone: 2007, D Galaxy Fold: 2019.",
+  "hint": "The \"brick\" comes first and the folding screen comes last.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "About how many Nokia 3310 phones were sold?",
+   "options": [
+    "6 million",
+    "126 million",
+    "26 million",
+    "900 million"
+   ],
+   "correct_answer": "126 million",
+   "acceptable_answers": [],
+   "explanation": "About 126 million, which makes it one of the best-selling phones ever.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Multicherry, Redrum0486, Carl Berkeley from Riverside California, KKPCW",
+   "license": "CC BY-SA 4.0, CC BY-SA 3.0, CC BY-SA 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nokia_3310_grey_all_sides.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Multicherry",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Nokia_3310_grey_all_sides.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Redrum0486",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:DynaTAC8000X.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Carl Berkeley from Riverside California",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:IPhone_First_Generation_8GB_(3677961514).jpg"
+    },
+    {
+     "label": "D",
+     "author": "KKPCW",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Galaxy_Fold_-_1.jpg"
+    }
+   ],
+   "file": "P0000825_714d1048.jpg"
+  },
+  "source": {
+   "title": "Nokia 3310",
+   "url": "https://en.wikipedia.org/wiki/Nokia_3310"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "رتّب هذه الهواتف المحمولة من الأقدم إلى الأحدث.",
+   "options": [
+    "A, C, B, D",
+    "B, A, C, D",
+    "B, D, A, C",
+    "A, B, D, C"
+   ],
+   "correct_answer": "B, A, C, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B موتورولا دايناتاك: 1983، A نوكيا 3310: 2000، C أول آيفون: 2007، D غالاكسي فولد: 2019.",
+   "hint": "الهاتف «الطوبة» هو الأول، والشاشة القابلة للطي هي الأخيرة.",
+   "bonus": {
+    "question": "كم هاتفاً من نوكيا 3310 بيع تقريباً؟",
+    "options": [
+     "6 ملايين",
+     "126 مليوناً",
+     "26 مليوناً",
+     "900 مليون"
+    ],
+    "correct_answer": "126 مليوناً",
+    "acceptable_answers": [],
+    "explanation": "نحو 126 مليون جهاز، وهو من أكثر الهواتف مبيعاً في التاريخ."
+   }
+  }
+ },
+ {
+  "id": "P0000826",
+  "points": 100,
+  "subject": "Rank: world landmarks by age",
+  "type": "multiple_choice",
+  "question": "Rank these landmarks from oldest to newest.",
+  "options": [
+   "B, A, C, D",
+   "C, B, D, A",
+   "B, A, D, C",
+   "C, B, A, D"
+  ],
+  "correct_answer": "C, B, A, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Great Pyramid: about 2600 BC, B Colosseum: AD 80, A Taj Mahal: 1653, D Sydney Opera House: 1973.",
+  "hint": "First the pharaohs, then the Romans.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: the Great Pyramid was the world's tallest structure for more than 3,000 years.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. It held the record from about 2600 BC until the Middle Ages.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Yann ; edited by Jim Carter, FeaturedPics, Douwe C. van der Zee, BAVhah",
+   "license": "CC BY-SA 4.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Yann ; edited by Jim Carter",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"
+    },
+    {
+     "label": "B",
+     "author": "FeaturedPics",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Douwe C. van der Zee",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg"
+    },
+    {
+     "label": "D",
+     "author": "BAVhah",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_2026.jpg"
+    }
+   ],
+   "file": "P0000826_21c3a519.jpg"
+  },
+  "source": {
+   "title": "Great Pyramid of Giza",
+   "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "رتّب هذه المعالم من الأقدم إلى الأحدث.",
+   "options": [
+    "B, A, C, D",
+    "C, B, D, A",
+    "B, A, D, C",
+    "C, B, A, D"
+   ],
+   "correct_answer": "C, B, A, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C الهرم الأكبر: نحو 2600 ق.م، B الكولوسيوم: 80 م، A تاج محل: 1653، D دار أوبرا سيدني: 1973.",
+   "hint": "الفراعنة أولاً، ثم الرومان.",
+   "bonus": {
+    "question": "صح أم خطأ: ظل الهرم الأكبر أعلى بناء في العالم أكثر من 3000 سنة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. احتفظ بالرقم القياسي من نحو 2600 ق.م حتى العصور الوسطى."
+   }
+  }
+ },
+ {
+  "id": "P0000827",
+  "points": 100,
+  "subject": "Rank: ways to play music by age",
+  "type": "multiple_choice",
+  "question": "Rank these ways to play music from oldest to newest.",
+  "options": [
+   "C, B, D, A",
+   "C, D, A, B",
+   "B, D, C, A",
+   "B, D, A, C"
+  ],
+  "correct_answer": "C, B, D, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Phonograph: 1877, B Cassette: 1963, D Compact disc: 1982, A iPod: 2001.",
+  "hint": "Tape came before the disc that a laser reads.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The first iPod promised how many songs \"in your pocket\"?",
+   "options": [
+    "1,000",
+    "100",
+    "25,000",
+    "50"
+   ],
+   "correct_answer": "1,000",
+   "acceptable_answers": [],
+   "explanation": "Apple launched it in 2001 with the slogan \"1,000 songs in your pocket\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "e29616, Thegreenj, Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326 ), derivative work: Dzucconi ( talk ) CD_autolev_crop.jpg : Ubern00b",
+   "license": "CC BY 2.0, CC BY-SA 3.0, Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ipodclassic80gb.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "e29616",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ipodclassic80gb.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Thegreenj",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Compactcassette.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326 )",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit1.jpg"
+    },
+    {
+     "label": "D",
+     "author": "derivative work: Dzucconi ( talk ) CD_autolev_crop.jpg : Ubern00b",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:CD_autolev_crop_new.jpg"
+    }
+   ],
+   "file": "P0000827_e8ba59cb.jpg"
+  },
+  "source": {
+   "title": "Phonograph",
+   "url": "https://en.wikipedia.org/wiki/Phonograph"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "رتّب وسائل سماع الموسيقى هذه من الأقدم إلى الأحدث.",
+   "options": [
+    "C, B, D, A",
+    "C, D, A, B",
+    "B, D, C, A",
+    "B, D, A, C"
+   ],
+   "correct_answer": "C, B, D, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C الفونوغراف: 1877، B شريط الكاسيت: 1963، D القرص المدمج: 1982، A الآيبود: 2001.",
+   "hint": "الشريط سبق القرص الذي يُقرأ بالليزر.",
+   "bonus": {
+    "question": "بكم أغنية «في جيبك» وعد جهاز آيبود الأول؟",
+    "options": [
+     "1,000",
+     "100",
+     "25,000",
+     "50"
+    ],
+    "correct_answer": "1,000",
+    "acceptable_answers": [],
+    "explanation": "أطلقته آبل عام 2001 بشعار «1000 أغنية في جيبك»."
+   }
+  }
+ },
+ {
+  "id": "P0000828",
+  "points": 100,
+  "subject": "Rank: football stars by age",
+  "type": "multiple_choice",
+  "question": "Rank these football stars by birth year, oldest first.",
+  "options": [
+   "D, A, B, C",
+   "C, B, D, A",
+   "C, D, A, B",
+   "D, C, A, B"
+  ],
+  "correct_answer": "C, D, A, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Pelé: 1940, D Maradona: 1960, A Cristiano Ronaldo: 1985, B Mbappé: 1998.",
+  "hint": "The Brazilian won his last World Cup in 1970.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many World Cups did Pelé win as a player?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "correct_answer": "Three",
+   "acceptable_answers": [],
+   "explanation": "Pelé is the only player to have won three World Cups: 1958, 1962 and 1970.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Bryan Berlin, Unknown author Unknown author",
+   "license": "CC BY-SA 4.0, Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg"
+    },
+    {
+     "label": "B",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Unknown author Unknown author",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg"
+    },
+    {
+     "label": "D",
+     "author": "Unknown author Unknown author",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Maradona-Mundial_86_con_la_copa.JPG"
+    }
+   ],
+   "file": "P0000828_17f0c54b.jpg"
+  },
+  "source": {
+   "title": "Pelé",
+   "url": "https://en.wikipedia.org/wiki/Pelé"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:43",
+  "ar": {
+   "question": "رتّب نجوم كرة القدم هؤلاء حسب سنة الميلاد، الأكبر سناً أولاً.",
+   "options": [
+    "D, A, B, C",
+    "C, B, D, A",
+    "C, D, A, B",
+    "D, C, A, B"
+   ],
+   "correct_answer": "C, D, A, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C بيليه: 1940، D مارادونا: 1960، A كريستيانو رونالدو: 1985، B مبابي: 1998.",
+   "hint": "البرازيلي فاز بآخر كأس عالم له عام 1970.",
+   "bonus": {
+    "question": "كم مرة فاز بيليه بكأس العالم لاعباً؟",
+    "options": [
+     "مرة واحدة",
+     "مرتين",
+     "ثلاث مرات",
+     "أربع مرات"
+    ],
+    "correct_answer": "ثلاث مرات",
+    "acceptable_answers": [],
+    "explanation": "بيليه هو اللاعب الوحيد الذي فاز بثلاث كؤوس عالم: 1958 و1962 و1970."
+   }
+  }
+ },
+ {
+  "id": "P0000829",
+  "points": 100,
+  "subject": "Rank: runners by top speed",
+  "type": "multiple_choice",
+  "question": "Rank these four from fastest to slowest (top speed on the ground).",
+  "options": [
+   "D, A, B, C",
+   "D, A, C, B",
+   "A, C, B, D",
+   "A, D, C, B"
+  ],
+  "correct_answer": "A, D, C, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Cheetah: 104 km/h, D Ostrich: 70 km/h, C Usain Bolt: nearly 45 km/h, B Sloth: about 2 km/h at most.",
+  "hint": "One of the animals is a bird, and it runs faster than any human.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: the emu, not the ostrich, lays the largest eggs of all living birds.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. The ostrich lays the largest eggs of any living bird.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "AfricanConservation, Daniella Maraschiello, Stephane Kempinaire, Yathin S Krishnappa",
+   "license": "CC BY-SA 4.0, CC BY 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "AfricanConservation",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Daniella Maraschiello",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Bicho-pregui%C3%A7a_3.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Stephane Kempinaire",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Usain_Bolt_2011-09-04_001.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Yathin S Krishnappa",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_(3).jpg"
+    }
+   ],
+   "file": "P0000829_ba080d95.jpg"
+  },
+  "source": {
+   "title": "Cheetah",
+   "url": "https://en.wikipedia.org/wiki/Cheetah"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هؤلاء الأربعة من الأسرع إلى الأبطأ (أقصى سرعة على الأرض).",
+   "options": [
+    "D, A, B, C",
+    "D, A, C, B",
+    "A, C, B, D",
+    "A, D, C, B"
+   ],
+   "correct_answer": "A, D, C, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A الفهد: 104 كم/س، D النعامة: 70 كم/س، C يوسين بولت: نحو 45 كم/س، B الكسلان: نحو 2 كم/س على الأكثر.",
+   "hint": "أحدها طائر، وهو يجري أسرع من أي إنسان.",
+   "bonus": {
+    "question": "صح أم خطأ: طائر الإيمو، لا النعامة، يضع أكبر بيض بين الطيور الحية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. النعامة هي التي تضع أكبر بيض بين الطيور الحية."
+   }
+  }
+ },
+ {
+  "id": "P0000830",
+  "points": 100,
+  "subject": "Rank: small animals by number of legs",
+  "type": "multiple_choice",
+  "question": "Rank these animals by number of legs, most legs first.",
+  "options": [
+   "D, A, C, B",
+   "D, A, B, C",
+   "A, D, B, C",
+   "A, C, D, B"
+  ],
+  "correct_answer": "D, A, C, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Millipede: dozens or more, A Crab: 10 with the claws, C Spider: 8, B Ant: 6.",
+  "hint": "Count the claws as legs too. Insects have six.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the record number of legs found on one millipede?",
+   "options": [
+    "100",
+    "Over 1,300",
+    "350",
+    "Exactly 1,000"
+   ],
+   "correct_answer": "Over 1,300",
+   "acceptable_answers": [],
+   "explanation": "A species discovered in Australia in 2020, Eumillipes persephone, can have over 1,300 legs.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Hans Hillewaert, Samantha Henneke from Seagrove, North Carolina, USA, Michael Gäbler, Totodu74",
+   "license": "CC BY-SA 4.0, CC BY 2.0, CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cancer_pagurus.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Hans Hillewaert",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Cancer_pagurus.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Samantha Henneke from Seagrove, North Carolina, USA",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Red_Ant_-_March_2025.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Michael Gäbler",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Araneus_diadematus_(Clerck,_1757).JPG"
+    },
+    {
+     "label": "D",
+     "author": "Totodu74",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Anadenobolus_monilicornis_03.JPG"
+    }
+   ],
+   "file": "P0000830_d19eb8bf.jpg"
+  },
+  "source": {
+   "title": "Millipede",
+   "url": "https://en.wikipedia.org/wiki/Millipede"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هذه الحيوانات حسب عدد الأرجل، الأكثر أولاً.",
+   "options": [
+    "D, A, C, B",
+    "D, A, B, C",
+    "A, D, B, C",
+    "A, C, D, B"
+   ],
+   "correct_answer": "D, A, C, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D ألفية الأرجل: عشرات الأرجل أو أكثر، A السلطعون: 10 مع الكلابات، C العنكبوت: 8، B النملة: 6.",
+   "hint": "احسب الكلابات أرجلاً أيضاً. وللحشرات ست أرجل.",
+   "bonus": {
+    "question": "ما أكبر عدد أرجل وُجد لدى حيوان واحد من ألفيات الأرجل؟",
+    "options": [
+     "100",
+     "أكثر من 1,300",
+     "350",
+     "1,000 تماماً"
+    ],
+    "correct_answer": "أكثر من 1,300",
+    "acceptable_answers": [],
+    "explanation": "نوع اكتُشف في أستراليا عام 2020 اسمه Eumillipes persephone قد يكون له أكثر من 1300 رجل."
+   }
+  }
+ },
+ {
+  "id": "P0000831",
+  "points": 100,
+  "subject": "Rank: machines by speed",
+  "type": "multiple_choice",
+  "question": "Rank these machines from fastest to slowest.",
+  "options": [
+   "C, A, B, D",
+   "B, C, A, D",
+   "C, B, D, A",
+   "B, D, C, A"
+  ],
+  "correct_answer": "B, C, A, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Space Station: about 28,000 km/h, C Concorde: about 2,150 km/h, A Bullet train: up to 320 km/h, D Bicycle: about 20 km/h.",
+  "hint": "The fastest one never lands and has no need of roads or air.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many times a day does the Space Station go round the Earth?",
+   "options": [
+    "Once",
+    "About 4 times",
+    "About 8 times",
+    "15 to 16 times"
+   ],
+   "correct_answer": "15 to 16 times",
+   "acceptable_answers": [],
+   "explanation": "One trip takes about 93 minutes, so it makes 15 to 16 a day.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "MaedaAkihiko, NASA, Eduard Marmet, 齐健 from Peking, People's Republic of China",
+   "license": "CC BY-SA 4.0, Public domain, CC BY-SA 3.0, CC BY 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Series-N700S-J2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "MaedaAkihiko",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Series-N700S-J2.jpg"
+    },
+    {
+     "label": "B",
+     "author": "NASA",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Eduard Marmet",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg"
+    },
+    {
+     "label": "D",
+     "author": "齐健 from Peking, People's Republic of China",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Left_side_of_Flying_Pigeon.jpg"
+    }
+   ],
+   "file": "P0000831_e0c19440.jpg"
+  },
+  "source": {
+   "title": "Concorde",
+   "url": "https://en.wikipedia.org/wiki/Concorde"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هذه الآلات من الأسرع إلى الأبطأ.",
+   "options": [
+    "C, A, B, D",
+    "B, C, A, D",
+    "C, B, D, A",
+    "B, D, C, A"
+   ],
+   "correct_answer": "B, C, A, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B محطة الفضاء الدولية: نحو 28,000 كم/س، C طائرة الكونكورد: نحو 2,150 كم/س، A القطار السريع: حتى 320 كم/س، D الدراجة الهوائية: نحو 20 كم/س.",
+   "hint": "أسرعها لا تهبط أبداً ولا تحتاج إلى طريق ولا هواء.",
+   "bonus": {
+    "question": "كم مرة تدور محطة الفضاء الدولية حول الأرض في اليوم؟",
+    "options": [
+     "مرة واحدة",
+     "نحو 4 مرات",
+     "نحو 8 مرات",
+     "15 إلى 16 مرة"
+    ],
+    "correct_answer": "15 إلى 16 مرة",
+    "acceptable_answers": [],
+    "explanation": "تستغرق الدورة الواحدة نحو 93 دقيقة، أي 15 إلى 16 دورة في اليوم."
+   }
+  }
+ },
+ {
+  "id": "P0000832",
+  "points": 100,
+  "subject": "Rank: fruit by calories",
+  "type": "multiple_choice",
+  "question": "Rank these by calories per 100 g, most calories first.",
+  "options": [
+   "B, D, A, C",
+   "B, C, A, D",
+   "A, B, C, D",
+   "A, B, D, C"
+  ],
+  "correct_answer": "A, B, D, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Avocado: 160 kcal, B Banana: 89 kcal, D Apple: 52 kcal, C Cucumber: 15 kcal.",
+  "hint": "The creamy green one is full of fat; the crunchy green one is mostly water.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: in botany, a banana counts as a berry.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. Botanically the banana is a berry.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Ivar Leidus, Steve Hopson, www.stevehopson.com, Stephen Ausmus, USDA ARS, Abhijit Tembhekar from Mumbai, India",
+   "license": "CC BY-SA 4.0, CC BY-SA 2.5, Public domain, CC BY 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Avocado_Hass_-_single_and_halved.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Ivar Leidus",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Avocado_Hass_-_single_and_halved.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Steve Hopson, www.stevehopson.com",
+     "license": "CC BY-SA 2.5",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Bananas.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Stephen Ausmus, USDA ARS",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Abhijit Tembhekar from Mumbai, India",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg"
+    }
+   ],
+   "file": "P0000832_604103bc.jpg"
+  },
+  "source": {
+   "title": "Avocado",
+   "url": "https://en.wikipedia.org/wiki/Avocado"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هذه حسب السعرات في كل 100 غرام، الأكثر سعرات أولاً.",
+   "options": [
+    "B, D, A, C",
+    "B, C, A, D",
+    "A, B, C, D",
+    "A, B, D, C"
+   ],
+   "correct_answer": "A, B, D, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A الأفوكادو: 160 سعرة، B الموز: 89 سعرة، D التفاح: 52 سعرة، C الخيار: 15 سعرة.",
+   "hint": "الأخضر الطري مليء بالدهون، والأخضر المقرمش معظمه ماء.",
+   "bonus": {
+    "question": "صح أم خطأ: الموزة في علم النبات تُعد من الثمار العنبية (التوتيات).",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. الموز من الناحية النباتية ثمرة عنبية."
+   }
+  }
+ },
+ {
+  "id": "P0000833",
+  "points": 100,
+  "subject": "Rank: foods by calories",
+  "type": "multiple_choice",
+  "question": "Rank these foods by calories per 100 g, fewest calories first.",
+  "options": [
+   "A, D, B, C",
+   "D, A, C, B",
+   "D, B, A, C",
+   "A, D, C, B"
+  ],
+  "correct_answer": "A, D, B, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Strawberries: 32 kcal, D Eggs: 155 kcal, B Dates: 282 kcal, C Chocolate: about 535 kcal.",
+  "hint": "A fresh red fruit first, the sweet bar last.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country was milk chocolate invented?",
+   "options": [
+    "Belgium",
+    "Switzerland",
+    "England",
+    "Mexico"
+   ],
+   "correct_answer": "Switzerland",
+   "acceptable_answers": [],
+   "explanation": "The Swiss inventor Daniel Peter made it in 1875 from cocoa and condensed milk.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Ivar Leidus, Lynnereal, Timothy Titus",
+   "license": "CC BY-SA 4.0, CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Ivar Leidus",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Ivar Leidus",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Mazafati_dates_-_whole,_halved_and_seed.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Lynnereal",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Three_Bars_(1).jpg"
+    },
+    {
+     "label": "D",
+     "author": "Timothy Titus",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Egg_colours.jpg"
+    }
+   ],
+   "file": "P0000833_09580891.jpg"
+  },
+  "source": {
+   "title": "Chocolate",
+   "url": "https://en.wikipedia.org/wiki/Chocolate"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هذه الأطعمة حسب السعرات في كل 100 غرام، الأقل سعرات أولاً.",
+   "options": [
+    "A, D, B, C",
+    "D, A, C, B",
+    "D, B, A, C",
+    "A, D, C, B"
+   ],
+   "correct_answer": "A, D, B, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A الفراولة: 32 سعرة، D البيض: 155 سعرة، B التمر: 282 سعرة، C الشوكولاتة: نحو 535 سعرة.",
+   "hint": "الفاكهة الحمراء الطازجة أولاً، ولوح الحلوى أخيراً.",
+   "bonus": {
+    "question": "في أي دولة اختُرعت شوكولاتة الحليب؟",
+    "options": [
+     "بلجيكا",
+     "سويسرا",
+     "إنجلترا",
+     "المكسيك"
+    ],
+    "correct_answer": "سويسرا",
+    "acceptable_answers": [],
+    "explanation": "صنعها المخترع السويسري دانيال بيتر عام 1875 من الكاكاو والحليب المكثف."
+   }
+  }
+ },
+ {
+  "id": "P0000834",
+  "points": 100,
+  "subject": "Rank: countries by population",
+  "type": "multiple_choice",
+  "question": "Rank the countries of these landmarks by population, largest first.",
+  "options": [
+   "D, C, B, A",
+   "C, D, B, A",
+   "D, A, C, B",
+   "C, A, B, D"
+  ],
+  "correct_answer": "C, D, B, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: C India: over 1.4 billion, D United States: over 330 million, B Japan: over 120 million, A Iceland: about 0.4 million.",
+  "hint": "A Iceland, B Japan, C India, D United States.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: the whole mainland of Iceland lies inside the Arctic Circle.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. Only the small island of Grímsey touches the Arctic Circle.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Steinninn, Nikos Kitsakis, David Castor, AskALotl",
+   "license": "CC BY 4.0, CC BY-SA 4.0, Public domain, CC0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hallgrimskirkja_mai_2026.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Steinninn",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Hallgrimskirkja_mai_2026.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Nikos Kitsakis",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg"
+    },
+    {
+     "label": "C",
+     "author": "David Castor",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal-03.jpg"
+    },
+    {
+     "label": "D",
+     "author": "AskALotl",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg"
+    }
+   ],
+   "file": "P0000834_e6d896d0.jpg"
+  },
+  "source": {
+   "title": "India",
+   "url": "https://en.wikipedia.org/wiki/India"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب دول هذه المعالم حسب عدد السكان، الأكثر سكاناً أولاً.",
+   "options": [
+    "D, C, B, A",
+    "C, D, B, A",
+    "D, A, C, B",
+    "C, A, B, D"
+   ],
+   "correct_answer": "C, D, B, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C الهند: أكثر من 1.4 مليار، D الولايات المتحدة: أكثر من 330 مليوناً، B اليابان: أكثر من 120 مليوناً، A آيسلندا: نحو 0.4 مليون.",
+   "hint": "A آيسلندا، B اليابان، C الهند، D الولايات المتحدة.",
+   "bonus": {
+    "question": "صح أم خطأ: تقع جزيرة آيسلندا الرئيسية كلها داخل الدائرة القطبية الشمالية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. جزيرة غريمسي الصغيرة وحدها تقع على الدائرة القطبية."
+   }
+  }
+ },
+ {
+  "id": "P0000835",
+  "points": 200,
+  "subject": "Rank: planets by size",
+  "type": "multiple_choice",
+  "question": "Rank these planets from largest to smallest.",
+  "options": [
+   "D, C, B, A",
+   "C, A, B, D",
+   "C, A, D, B",
+   "D, C, A, B"
+  ],
+  "correct_answer": "C, A, D, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Jupiter: 140,000 km across, A Neptune: 49,000 km, D Earth: 12,700 km, B Mars: 6,800 km.",
+  "hint": "A Neptune, B Mars, C Jupiter, D Earth.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the tallest volcano on Mars called?",
+   "options": [
+    "Mauna Kea",
+    "Etna",
+    "Krakatoa",
+    "Olympus Mons"
+   ],
+   "correct_answer": "Olympus Mons",
+   "acceptable_answers": [],
+   "explanation": "Olympus Mons is about 21.9 km high, more than twice as high as Mount Everest.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "NASA / Voyager 2 / PDS / OPUS / Ardenau4, Kevin Gill from Los Angeles, CA, United States, NASA/STSCI (S.T.A.R.S), Harrison Schmitt / Apollo 17",
+   "license": "CC0, CC BY 2.0, Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "NASA / Voyager 2 / PDS / OPUS / Ardenau4",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png"
+    },
+    {
+     "label": "B",
+     "author": "Kevin Gill from Los Angeles, CA, United States",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png"
+    },
+    {
+     "label": "C",
+     "author": "NASA/STSCI (S.T.A.R.S)",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png"
+    },
+    {
+     "label": "D",
+     "author": "Harrison Schmitt / Apollo 17",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"
+    }
+   ],
+   "file": "P0000835_5f48d943.jpg"
+  },
+  "source": {
+   "title": "Jupiter",
+   "url": "https://en.wikipedia.org/wiki/Jupiter"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هذه الكواكب من الأكبر إلى الأصغر.",
+   "options": [
+    "D, C, B, A",
+    "C, A, B, D",
+    "C, A, D, B",
+    "D, C, A, B"
+   ],
+   "correct_answer": "C, A, D, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C المشتري: قطره 140,000 كم، A نبتون: 49,000 كم، D الأرض: 12,700 كم، B المريخ: 6,800 كم.",
+   "hint": "A نبتون، B المريخ، C المشتري، D الأرض.",
+   "bonus": {
+    "question": "ما اسم أعلى بركان على المريخ؟",
+    "options": [
+     "ماونا كيا",
+     "إتنا",
+     "كراكاتوا",
+     "أوليمبوس مونس"
+    ],
+    "correct_answer": "أوليمبوس مونس",
+    "acceptable_answers": [],
+    "explanation": "يبلغ ارتفاع أوليمبوس مونس نحو 21.9 كم، أي أكثر من ضعفي ارتفاع إيفرست."
+   }
+  }
+ },
+ {
+  "id": "P0000836",
+  "points": 200,
+  "subject": "Rank: mountains by height",
+  "type": "multiple_choice",
+  "question": "Rank these mountains from highest to lowest (above sea level).",
+  "options": [
+   "B, C, A, D",
+   "C, A, B, D",
+   "B, C, D, A",
+   "C, A, D, B"
+  ],
+  "correct_answer": "C, A, B, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Everest: 8,849 m, A Kilimanjaro: 5,895 m, B Fuji: 3,776 m, D Vesuvius: 1,281 m.",
+  "hint": "A Kilimanjaro, B Fuji, C Everest, D Vesuvius.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country is Kilimanjaro?",
+   "options": [
+    "Tanzania",
+    "Kenya",
+    "Uganda",
+    "Ethiopia"
+   ],
+   "correct_answer": "Tanzania",
+   "acceptable_answers": [],
+   "explanation": "It stands in Tanzania and is the highest mountain in Africa.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Sergey Pesterev, Suicasmo, Rdevany, This Photo was taken by Wolfgang Moroder . Feel free to use my photos, but please mention me as the author and send me a",
+   "license": "CC BY-SA 4.0, CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Sergey Pesterev",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Suicasmo",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Rdevany",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg"
+    },
+    {
+     "label": "D",
+     "author": "This Photo was taken by Wolfgang Moroder . Feel free to use my photos, but please mention me as the author and send me a",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Naples_from_the_Castello_Sant_Elmo_with_Abbazia_San_Martino_the_port_and_the_Vesuv.jpg"
+    }
+   ],
+   "file": "P0000836_c1e792f6.jpg"
+  },
+  "source": {
+   "title": "Mount Kilimanjaro",
+   "url": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هذه الجبال من الأعلى إلى الأدنى (فوق سطح البحر).",
+   "options": [
+    "B, C, A, D",
+    "C, A, B, D",
+    "B, C, D, A",
+    "C, A, D, B"
+   ],
+   "correct_answer": "C, A, B, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C إيفرست: 8,849 م، A كليمنجارو: 5,895 م، B فوجي: 3,776 م، D فيزوف: 1,281 م.",
+   "hint": "A كليمنجارو، B فوجي، C إيفرست، D فيزوف.",
+   "bonus": {
+    "question": "في أي دولة يقع جبل كليمنجارو؟",
+    "options": [
+     "تنزانيا",
+     "كينيا",
+     "أوغندا",
+     "إثيوبيا"
+    ],
+    "correct_answer": "تنزانيا",
+    "acceptable_answers": [],
+    "explanation": "يقع في تنزانيا، وهو أعلى جبل في أفريقيا."
+   }
+  }
+ },
+ {
+  "id": "P0000837",
+  "points": 200,
+  "subject": "Rank: birds by wingspan",
+  "type": "multiple_choice",
+  "question": "Rank these birds by wingspan, widest first.",
+  "options": [
+   "B, D, C, A",
+   "D, B, C, A",
+   "B, D, A, C",
+   "D, A, B, C"
+  ],
+  "correct_answer": "D, A, B, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Wandering albatross: about 3.1 m, A Bald eagle: 1.8 to 2.3 m, B Pigeon: about 65 cm, C Hummingbird: about 10 cm.",
+  "hint": "The widest wings belong to the white sea bird, not to the eagle.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: this hummingbird is too small to fly across a sea.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. Some ruby-throated hummingbirds cross the Gulf of Mexico without stopping.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Andy Morffew from Itchen Abbas, Hampshire, UK, william_stephens, Joe Schneid , Louisville, Kentucky, JJ Harrison ( https://www.jjharrison.com.au/ )",
+   "license": "CC BY 2.0, CC BY 4.0, CC BY 3.0, CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bald_eagle_about_to_fly_in_Alaska_(2016).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Bald_eagle_about_to_fly_in_Alaska_(2016).jpg"
+    },
+    {
+     "label": "B",
+     "author": "william_stephens",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Columba_livia_(Rock_Dove,_wild),_Duncansby_Head,_Caithness,_Scotland_1.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Joe Schneid , Louisville, Kentucky",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:RubyThroatedHummingbird(Crop).jpg"
+    },
+    {
+     "label": "D",
+     "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans_-_SE_Tasmania.jpg"
+    }
+   ],
+   "file": "P0000837_730be0b0.jpg"
+  },
+  "source": {
+   "title": "Snowy albatross",
+   "url": "https://en.wikipedia.org/wiki/Snowy_albatross"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هذه الطيور حسب امتداد الجناحين، الأعرض أولاً.",
+   "options": [
+    "B, D, C, A",
+    "D, B, C, A",
+    "B, D, A, C",
+    "D, A, B, C"
+   ],
+   "correct_answer": "D, A, B, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D القطرس الجوّال: نحو 3.1 م، A العقاب الأصلع: 1.8 إلى 2.3 م، B الحمامة: نحو 65 سم، C الطائر الطنان: نحو 10 سم.",
+   "hint": "أعرض الأجنحة للطائر البحري الأبيض، لا للعقاب.",
+   "bonus": {
+    "question": "صح أم خطأ: هذا الطائر الطنان أصغر من أن يعبر بحراً.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. بعض أفراده تعبر خليج المكسيك طيراناً دون توقف."
+   }
+  }
+ },
+ {
+  "id": "P0000838",
+  "points": 200,
+  "subject": "Rank: game consoles by release",
+  "type": "multiple_choice",
+  "question": "Rank these game consoles from oldest to newest.",
+  "options": [
+   "B, D, C, A",
+   "B, A, C, D",
+   "C, D, B, A",
+   "C, B, A, D"
+  ],
+  "correct_answer": "B, D, C, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Game Boy: 1989, D PlayStation: 1994, C Wii: 2006, A Nintendo Switch: 2017.",
+  "hint": "The grey box with the cable came in the 1990s; the white one in the 2000s.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which game was sold together with the Game Boy and made it a hit?",
+   "options": [
+    "Pac-Man",
+    "Tetris",
+    "Pokémon",
+    "Sonic"
+   ],
+   "correct_answer": "Tetris",
+   "acceptable_answers": [],
+   "explanation": "Tetris came with the Game Boy and attracted people who had never played video games.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Evan-Amos, Transfrom JPEG version and remove white background. Original by Evan-Amos .",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Evan-Amos",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Transfrom JPEG version and remove white background. Original by Evan-Amos .",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png"
+    },
+    {
+     "label": "C",
+     "author": "Evan-Amos",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Wii-Console.png"
+    },
+    {
+     "label": "D",
+     "author": "Evan-Amos",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:PlayStation-SCPH-1000-with-Controller.jpg"
+    }
+   ],
+   "file": "P0000838_8a08e024.jpg"
+  },
+  "source": {
+   "title": "Game Boy",
+   "url": "https://en.wikipedia.org/wiki/Game_Boy"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب أجهزة الألعاب هذه من الأقدم إلى الأحدث.",
+   "options": [
+    "B, D, C, A",
+    "B, A, C, D",
+    "C, D, B, A",
+    "C, B, A, D"
+   ],
+   "correct_answer": "B, D, C, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B غيم بوي: 1989، D بلايستيشن: 1994، C وي: 2006، A نينتندو سويتش: 2017.",
+   "hint": "الجهاز الرمادي ذو السلك من التسعينيات، والأبيض من العقد الأول بعد 2000.",
+   "bonus": {
+    "question": "ما اللعبة التي بيعت مع غيم بوي وجعلته ناجحاً؟",
+    "options": [
+     "باك مان",
+     "تتريس",
+     "بوكيمون",
+     "سونيك"
+    ],
+    "correct_answer": "تتريس",
+    "acceptable_answers": [],
+    "explanation": "جاءت تتريس مع غيم بوي وجذبت أناساً لم يلعبوا ألعاب الفيديو من قبل."
+   }
+  }
+ },
+ {
+  "id": "P0000839",
+  "points": 200,
+  "subject": "Rank: ways to travel by first journey",
+  "type": "multiple_choice",
+  "question": "Rank these ways to travel by the year of their first real journey, oldest first.",
+  "options": [
+   "C, D, B, A",
+   "C, D, A, B",
+   "B, C, D, A",
+   "B, C, A, D"
+  ],
+  "correct_answer": "B, C, D, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Hot-air balloon: 1783, C Steam train: 1804, D Petrol car: 1886, A Aeroplane: 1903.",
+  "hint": "People flew by balloon before they travelled by train.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How long did the first flight of the Wright brothers' aeroplane last?",
+   "options": [
+    "12 minutes",
+    "2 hours",
+    "12 seconds",
+    "45 minutes"
+   ],
+   "correct_answer": "12 seconds",
+   "acceptable_answers": [],
+   "explanation": "Only 12 seconds, on 17 December 1903. It covered about 37 metres.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "John T. Daniels, Kropsoq, David Brossard, supplied by Carl Benz to William Worby Beaumont",
+   "license": "Public domain, CC BY-SA 3.0, CC BY-SA 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "John T. Daniels",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Kropsoq",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:2006_Ojiya_balloon_festival_011.jpg"
+    },
+    {
+     "label": "C",
+     "author": "David Brossard",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Foremarke_Hall_Steam_Locomotive_at_Winchcombe_on_the_Gloucestershire_Warwickshire_Railway,_October_2021.jpg"
+    },
+    {
+     "label": "D",
+     "author": "supplied by Carl Benz to William Worby Beaumont",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Benz_Patent-Motorwagen_Nr_2.jpg"
+    }
+   ],
+   "file": "P0000839_ea4a1099.jpg"
+  },
+  "source": {
+   "title": "Hot air balloon",
+   "url": "https://en.wikipedia.org/wiki/Hot_air_balloon"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب وسائل النقل هذه حسب سنة أول رحلة حقيقية لها، الأقدم أولاً.",
+   "options": [
+    "C, D, B, A",
+    "C, D, A, B",
+    "B, C, D, A",
+    "B, C, A, D"
+   ],
+   "correct_answer": "B, C, D, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B منطاد الهواء الساخن: 1783، C القطار البخاري: 1804، D سيارة البنزين: 1886، A الطائرة: 1903.",
+   "hint": "طار الناس بالمنطاد قبل أن يركبوا القطار.",
+   "bonus": {
+    "question": "كم دامت أول رحلة لطائرة الأخوين رايت؟",
+    "options": [
+     "12 دقيقة",
+     "ساعتين",
+     "12 ثانية",
+     "45 دقيقة"
+    ],
+    "correct_answer": "12 ثانية",
+    "acceptable_answers": [],
+    "explanation": "12 ثانية فقط في 17 ديسمبر 1903، وقطعت نحو 37 متراً."
+   }
+  }
+ },
+ {
+  "id": "P0000840",
+  "points": 200,
+  "subject": "Rank: famous cars by first year",
+  "type": "multiple_choice",
+  "question": "Rank these car models by the year they were first built, oldest first.",
+  "options": [
+   "D, A, B, C",
+   "D, C, A, B",
+   "A, B, D, C",
+   "A, C, D, B"
+  ],
+  "correct_answer": "A, C, D, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Ford Model T: 1908, C VW Beetle: 1938, D Mini: 1959, B Tesla Model S: 2012.",
+  "hint": "The round German car is older than the tiny British one.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: fewer than 10 million VW Beetles were built in all.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. More than 21.5 million were built, until 2003.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "ModelTMitch, Peteratkins, Vwexport1300, DeFacto",
+   "license": "Public domain, CC BY-SA 4.0, CC BY-SA 3.0, CC BY-SA 2.5",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "ModelTMitch",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Peteratkins",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_(Facelift_ab_04-2016)_(cropped).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Vwexport1300",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg"
+    },
+    {
+     "label": "D",
+     "author": "DeFacto",
+     "license": "CC BY-SA 2.5",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg"
+    }
+   ],
+   "file": "P0000840_482cbe28.jpg"
+  },
+  "source": {
+   "title": "Ford Model T",
+   "url": "https://en.wikipedia.org/wiki/Ford_Model_T"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب طرازات السيارات هذه حسب أول سنة إنتاج، الأقدم أولاً.",
+   "options": [
+    "D, A, B, C",
+    "D, C, A, B",
+    "A, B, D, C",
+    "A, C, D, B"
+   ],
+   "correct_answer": "A, C, D, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A فورد موديل T: 1908، C فولكس واغن بيتل: 1938، D ميني: 1959، B تسلا موديل S: 2012.",
+   "hint": "السيارة الألمانية المستديرة أقدم من البريطانية الصغيرة.",
+   "bonus": {
+    "question": "صح أم خطأ: صُنع أقل من 10 ملايين سيارة بيتل إجمالاً.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. صُنع منها أكثر من 21.5 مليون سيارة حتى عام 2003."
+   }
+  }
+ },
+ {
+  "id": "P0000841",
+  "points": 200,
+  "subject": "Rank: space history",
+  "type": "multiple_choice",
+  "question": "Rank these space events from first to last.",
+  "options": [
+   "D, B, A, C",
+   "D, C, A, B",
+   "A, D, B, C",
+   "A, D, C, B"
+  ],
+  "correct_answer": "D, B, A, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Sputnik 1: 1957, B Man on the Moon: 1969, A First Space Shuttle flight: 1981, C Webb telescope launch: 2021.",
+  "hint": "The metal ball with four antennas started the space age.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: Sputnik 1 sent radio signals to Earth for three years.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. Its batteries ran out after only three weeks.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "NASA, Neil A. Armstrong, NASA/MSFC/David Higginbotham/Emmett Given, Andrey Butko",
+   "license": "Public domain, CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:STS-109_launch.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "NASA",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:STS-109_launch.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Neil A. Armstrong",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon,_AS11-40-5903_(cropped).jpg"
+    },
+    {
+     "label": "C",
+     "author": "NASA/MSFC/David Higginbotham/Emmett Given",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Mirror37.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Andrey Butko",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg"
+    }
+   ],
+   "file": "P0000841_cb6eb919.jpg"
+  },
+  "source": {
+   "title": "Sputnik 1",
+   "url": "https://en.wikipedia.org/wiki/Sputnik_1"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هذه الأحداث الفضائية من الأول إلى الأخير.",
+   "options": [
+    "D, B, A, C",
+    "D, C, A, B",
+    "A, D, B, C",
+    "A, D, C, B"
+   ],
+   "correct_answer": "D, B, A, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D سبوتنيك 1: 1957، B الهبوط على القمر: 1969، A أول رحلة لمكوك الفضاء: 1981، C إطلاق تلسكوب جيمس ويب: 2021.",
+   "hint": "الكرة المعدنية ذات الهوائيات الأربعة بدأت عصر الفضاء.",
+   "bonus": {
+    "question": "صح أم خطأ: ظل سبوتنيك 1 يرسل إشارات لاسلكية إلى الأرض ثلاث سنوات.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. نفدت بطارياته بعد ثلاثة أسابيع فقط."
+   }
+  }
+ },
+ {
+  "id": "P0000842",
+  "points": 200,
+  "subject": "Rank: Gulf landmarks by opening",
+  "type": "multiple_choice",
+  "question": "Rank these Gulf landmarks by opening year, oldest first.",
+  "options": [
+   "B, C, A, D",
+   "D, C, A, B",
+   "D, B, C, A",
+   "B, D, C, A"
+  ],
+  "correct_answer": "D, B, C, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Kuwait Towers: 1979, B Burj Al Arab: 1999, C Sheikh Zayed Grand Mosque: 2007, A Museum of the Future: 2022.",
+  "hint": "A Museum of the Future, B Burj Al Arab, C Sheikh Zayed Grand Mosque, D Kuwait Towers.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: Burj Al Arab stands on an artificial island.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. The island is 280 metres from Jumeirah Beach, joined to it by a bridge.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Александр Сигачёв, Marco Becerra from Lewisville, TX, USA, Guilhem Vellut from Annecy, France, radiant guy from Den Haag, The Netherlands",
+   "license": "CC BY-SA 4.0, CC BY 2.0, CC BY-SA 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Museum_of_the_Future.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Александр Сигачёв",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Museum_of_the_Future.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Marco Becerra from Lewisville, TX, USA",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Burj_Al-Arab_(13996844503).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Guilhem Vellut from Annecy, France",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Grand_Mosque_@_Abu_Dhabi_(15856602738).jpg"
+    },
+    {
+     "label": "D",
+     "author": "radiant guy from Den Haag, The Netherlands",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Kuwait_towers_-2005_2006_Winter-_(302658101).jpg"
+    }
+   ],
+   "file": "P0000842_81f00b14.jpg"
+  },
+  "source": {
+   "title": "Kuwait Towers",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_Towers"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هذه المعالم الخليجية حسب سنة الافتتاح، الأقدم أولاً.",
+   "options": [
+    "B, C, A, D",
+    "D, C, A, B",
+    "D, B, C, A",
+    "B, D, C, A"
+   ],
+   "correct_answer": "D, B, C, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D أبراج الكويت: 1979، B برج العرب: 1999، C جامع الشيخ زايد الكبير: 2007، A متحف المستقبل: 2022.",
+   "hint": "A متحف المستقبل، B برج العرب، C جامع الشيخ زايد الكبير، D أبراج الكويت.",
+   "bonus": {
+    "question": "صح أم خطأ: يقف برج العرب على جزيرة صناعية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. تبعد الجزيرة 280 متراً عن شاطئ جميرا ويصلها به جسر."
+   }
+  }
+ },
+ {
+  "id": "P0000843",
+  "points": 200,
+  "subject": "Rank: hours of sleep a day",
+  "type": "multiple_choice",
+  "question": "Rank these by hours of sleep a day, longest sleep first.",
+  "options": [
+   "C, A, D, B",
+   "C, B, D, A",
+   "B, D, C, A",
+   "B, C, A, D"
+  ],
+  "correct_answer": "C, B, D, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Koala: about 20 hours, B Cat: about 13 hours, D Human: about 8 hours, A Horse: about 3 hours.",
+  "hint": "The big animal that eats grass sleeps much less than you do.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: horses can sleep standing up.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. They can sleep both standing up and lying down.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Nokota_Horses.jpg : François Marchal derivative work: Dana boomer ( talk ), Orange_tabby_cat_sitting_on_fallen_leaves-Hisashi-01.jpg : Hisashi from Japan derivative work: Caspian blue, Diliff, Vincent van Gogh",
+   "license": "CC BY-SA 3.0, CC BY-SA 2.0, Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Nokota_Horses.jpg : François Marchal derivative work: Dana boomer ( talk )",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Orange_tabby_cat_sitting_on_fallen_leaves-Hisashi-01.jpg : Hisashi from Japan derivative work: Caspian blue",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Orange_tabby_cat_sitting_on_fallen_leaves-Hisashi-01A.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Diliff",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Vincent van Gogh",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Noon,_rest_from_work_-_Van_Gogh.jpeg"
+    }
+   ],
+   "file": "P0000843_f93b7678.jpg"
+  },
+  "source": {
+   "title": "Sleep in animals",
+   "url": "https://en.wikipedia.org/wiki/Sleep_in_animals"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هؤلاء حسب ساعات النوم في اليوم، الأطول نوماً أولاً.",
+   "options": [
+    "C, A, D, B",
+    "C, B, D, A",
+    "B, D, C, A",
+    "B, C, A, D"
+   ],
+   "correct_answer": "C, B, D, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C الكوالا: نحو 20 ساعة، B القطة: نحو 13 ساعة، D الإنسان: نحو 8 ساعات، A الحصان: نحو 3 ساعات.",
+   "hint": "الحيوان الكبير آكل العشب ينام أقل منك بكثير.",
+   "bonus": {
+    "question": "صح أم خطأ: تستطيع الخيول النوم وهي واقفة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. تستطيع النوم واقفة ومستلقية."
+   }
+  }
+ },
+ {
+  "id": "P0000844",
+  "points": 200,
+  "subject": "Rank: sport stars by Olympic gold medals",
+  "type": "multiple_choice",
+  "question": "Rank these sport stars by Olympic gold medals won, most first.",
+  "options": [
+   "A, B, D, C",
+   "D, B, A, C",
+   "A, D, C, B",
+   "D, C, A, B"
+  ],
+  "correct_answer": "D, B, A, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Michael Phelps: 23, B Usain Bolt: 8, A Nadia Comăneci: 5, C Muhammad Ali: 1.",
+  "hint": "The swimmer has more than the other three together; the boxer has only one.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How old was Nadia Comăneci when she got the first perfect 10 at the Olympics?",
+   "options": [
+    "14",
+    "18",
+    "21",
+    "24"
+   ],
+   "correct_answer": "14",
+   "acceptable_answers": [],
+   "explanation": "She was 14, at the 1976 Games in Montreal.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Unknown (Comitetul Olimpic si Sportiv Roman), Nick Webb from London, United Kingdom, Ira Rosenberg, Agência Brasil Fotografias",
+   "license": "Public domain, CC BY 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nadia_Com%C4%83neci_Montreal1976c.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Unknown (Comitetul Olimpic si Sportiv Roman)",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Nadia_Com%C4%83neci_Montreal1976c.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Nick Webb from London, United Kingdom",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Usain_Bolt_2012_Olympics_2.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Ira Rosenberg",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Agência Brasil Fotografias",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Phelps_Rio_Olympics_2016.jpg"
+    }
+   ],
+   "file": "P0000844_52263a64.jpg"
+  },
+  "source": {
+   "title": "Michael Phelps",
+   "url": "https://en.wikipedia.org/wiki/Michael_Phelps"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب نجوم الرياضة هؤلاء حسب عدد ذهبياتهم الأولمبية، الأكثر أولاً.",
+   "options": [
+    "A, B, D, C",
+    "D, B, A, C",
+    "A, D, C, B",
+    "D, C, A, B"
+   ],
+   "correct_answer": "D, B, A, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D مايكل فيلبس: 23، B يوسين بولت: 8، A ناديا كومانتشي: 5، C محمد علي كلاي: 1.",
+   "hint": "لدى السبّاح أكثر من الثلاثة الآخرين مجتمعين، ولدى الملاكم ذهبية واحدة.",
+   "bonus": {
+    "question": "كم كان عمر ناديا كومانتشي حين نالت أول علامة كاملة (10) في الأولمبياد؟",
+    "options": [
+     "14",
+     "18",
+     "21",
+     "24"
+    ],
+    "correct_answer": "14",
+    "acceptable_answers": [],
+    "explanation": "كان عمرها 14 سنة في أولمبياد مونتريال 1976."
+   }
+  }
+ },
+ {
+  "id": "P0000845",
+  "points": 200,
+  "subject": "Rank: countries by World Cups won",
+  "type": "multiple_choice",
+  "question": "Rank these landmarks' countries by men's World Cups won (1930 to 2026), most first.",
+  "options": [
+   "B, C, A, D",
+   "B, C, D, A",
+   "C, D, A, B",
+   "C, B, A, D"
+  ],
+  "correct_answer": "C, B, A, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Brazil: 5, B Germany: 4, A Argentina: 3, D Spain: 2.",
+  "hint": "A Argentina, B Germany, C Brazil, D Spain.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: Brazil is the only team that has played in every men's World Cup.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. Brazil has not missed a single tournament since 1930.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "user:Sking, Thomas Wolf , www.foto-tw.de, Arne Müseler, Canaan",
+   "license": "CC BY-SA 4.0, CC BY-SA 3.0, CC BY-SA 3.0 de",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:9_de_julio_(Buenos_Aires).JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "user:Sking",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:9_de_julio_(Buenos_Aires).JPG"
+    },
+    {
+     "label": "B",
+     "author": "Thomas Wolf , www.foto-tw.de",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Arne Müseler",
+     "license": "CC BY-SA 3.0 de",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Canaan",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:SF_maig_2_cropped.jpg"
+    }
+   ],
+   "file": "P0000845_3a3967a0.jpg"
+  },
+  "source": {
+   "title": "FIFA World Cup",
+   "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب دول هذه المعالم حسب عدد كؤوس العالم للرجال (1930 إلى 2026)، الأكثر أولاً.",
+   "options": [
+    "B, C, A, D",
+    "B, C, D, A",
+    "C, D, A, B",
+    "C, B, A, D"
+   ],
+   "correct_answer": "C, B, A, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C البرازيل: 5، B ألمانيا: 4، A الأرجنتين: 3، D إسبانيا: 2.",
+   "hint": "A الأرجنتين، B ألمانيا، C البرازيل، D إسبانيا.",
+   "bonus": {
+    "question": "صح أم خطأ: البرازيل هي المنتخب الوحيد الذي شارك في كل كؤوس العالم للرجال.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. لم تغب البرازيل عن أي بطولة منذ 1930."
+   }
+  }
+ },
+ {
+  "id": "P0000846",
+  "points": 200,
+  "subject": "Rank: foods by sugar",
+  "type": "multiple_choice",
+  "question": "Rank these foods by sugar per 100 g, most sugar first.",
+  "options": [
+   "C, B, D, A",
+   "C, B, A, D",
+   "A, C, B, D",
+   "A, C, D, B"
+  ],
+  "correct_answer": "A, C, B, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Honey: 82 g, C Dates: 63 g, B Grapes: 15 g, D Lemon: 2.5 g.",
+  "hint": "What bees make is sweeter than what palms give.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: properly stored honey can stay good to eat for thousands of years.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. Honey found by archaeologists was still edible after thousands of years.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Scott Bauer, USDA ARS, Vyacheslav Argenberg, M. Dhifallah, Elena Chochkova",
+   "license": "Public domain, CC BY 4.0, CC BY-SA 3.0, CC BY-SA 4.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Scott Bauer, USDA ARS",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg"
+    },
+    {
+     "label": "C",
+     "author": "M. Dhifallah",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dattes_deglet_from_Biskra.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Elena Chochkova",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:P1030323.JPG"
+    }
+   ],
+   "file": "P0000846_6f88a22d.jpg"
+  },
+  "source": {
+   "title": "Honey",
+   "url": "https://en.wikipedia.org/wiki/Honey"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هذه الأطعمة حسب كمية السكر في كل 100 غرام، الأكثر أولاً.",
+   "options": [
+    "C, B, D, A",
+    "C, B, A, D",
+    "A, C, B, D",
+    "A, C, D, B"
+   ],
+   "correct_answer": "A, C, B, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A العسل: 82 غ، C التمر: 63 غ، B العنب: 15 غ، D الليمون: 2.5 غ.",
+   "hint": "ما يصنعه النحل أحلى مما تعطيه النخلة.",
+   "bonus": {
+    "question": "صح أم خطأ: يمكن أن يبقى العسل المحفوظ جيداً صالحاً للأكل آلاف السنين.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. وجد علماء الآثار عسلاً ظل صالحاً للأكل بعد آلاف السنين."
+   }
+  }
+ },
+ {
+  "id": "P0000847",
+  "points": 200,
+  "subject": "Rank: drinks by caffeine",
+  "type": "multiple_choice",
+  "question": "Rank these drinks by caffeine per 100 ml, strongest first.",
+  "options": [
+   "B, C, A, D",
+   "A, B, C, D",
+   "A, B, D, C",
+   "B, A, D, C"
+  ],
+  "correct_answer": "B, C, A, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Espresso: about 170 mg or more, C Filter coffee: about 60 mg, A Black tea: about 20 mg, D Cola: about 10 mg.",
+  "hint": "The smallest cup is the strongest; the cold drink is the weakest.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: espresso comes from France.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. Espresso comes from Italy.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "AntanO, Lemone, Julius Schorzman, Simon Cousins from High Wycombe, England",
+   "license": "CC BY-SA 4.0, CC BY-SA 2.0, CC BY 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cup_of_black_tea.JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "AntanO",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Cup_of_black_tea.JPG"
+    },
+    {
+     "label": "B",
+     "author": "Lemone",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Julius Schorzman",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG"
+    },
+    {
+     "label": "D",
+     "author": "Simon Cousins from High Wycombe, England",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Tumbler_of_cola_with_ice.jpg"
+    }
+   ],
+   "file": "P0000847_a889b5c0.jpg"
+  },
+  "source": {
+   "title": "Caffeine",
+   "url": "https://en.wikipedia.org/wiki/Caffeine"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هذه المشروبات حسب الكافيين في كل 100 مل، الأقوى أولاً.",
+   "options": [
+    "B, C, A, D",
+    "A, B, C, D",
+    "A, B, D, C",
+    "B, A, D, C"
+   ],
+   "correct_answer": "B, C, A, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B الإسبريسو: نحو 170 ملغ أو أكثر، C القهوة المقطّرة: نحو 60 ملغ، A الشاي الأسود: نحو 20 ملغ، D الكولا: نحو 10 ملغ.",
+   "hint": "أصغر فنجان هو الأقوى، والمشروب البارد هو الأضعف.",
+   "bonus": {
+    "question": "صح أم خطأ: أصل قهوة الإسبريسو من فرنسا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. أصلها من إيطاليا."
+   }
+  }
+ },
+ {
+  "id": "P0000848",
+  "points": 200,
+  "subject": "Rank: foods by protein",
+  "type": "multiple_choice",
+  "question": "Rank these by protein per 100 g, most protein first.",
+  "options": [
+   "D, B, A, C",
+   "A, D, C, B",
+   "D, C, A, B",
+   "A, D, B, C"
+  ],
+  "correct_answer": "A, D, B, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Chicken: 25 g, D Eggs: 13 g, B Milk: 3.4 g, C Apple: 0.3 g.",
+  "hint": "The bird beats its own egg, and fruit has almost none.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: apple seeds contain nothing harmful at all.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. They contain small amounts of amygdalin, a cyanide compound.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "TreblRebl at English Wikipedia, NIAID, Jonathunder, George Chernilevsky",
+   "license": "CC BY-SA 3.0, CC BY 2.0, CC BY-SA 4.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rosemary_chicken.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "TreblRebl at English Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Rosemary_chicken.jpg"
+    },
+    {
+     "label": "B",
+     "author": "NIAID",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Glass_of_Milk_(33657535532).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Jonathunder",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Honeycrisp.jpg"
+    },
+    {
+     "label": "D",
+     "author": "George Chernilevsky",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Eggs_in_basket_2020_G1.jpg"
+    }
+   ],
+   "file": "P0000848_088a17a3.jpg"
+  },
+  "source": {
+   "title": "Chicken as food",
+   "url": "https://en.wikipedia.org/wiki/Chicken_as_food"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هذه حسب البروتين في كل 100 غرام، الأكثر أولاً.",
+   "options": [
+    "D, B, A, C",
+    "A, D, C, B",
+    "D, C, A, B",
+    "A, D, B, C"
+   ],
+   "correct_answer": "A, D, B, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A الدجاج: 25 غ، D البيض: 13 غ، B الحليب: 3.4 غ، C التفاح: 0.3 غ.",
+   "hint": "الطائر يتفوق على بيضته، والفاكهة لا تكاد تحوي شيئاً.",
+   "bonus": {
+    "question": "صح أم خطأ: لا تحتوي بذور التفاح على أي مادة ضارة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. تحتوي على كميات صغيرة من الأميغدالين، وهو مركّب سيانيد."
+   }
+  }
+ },
+ {
+  "id": "P0000849",
+  "points": 200,
+  "subject": "Rank: cities by population",
+  "type": "multiple_choice",
+  "question": "Rank these cities by population (the city itself, no suburbs), largest first.",
+  "options": [
+   "B, A, D, C",
+   "A, C, D, B",
+   "A, B, D, C",
+   "B, A, C, D"
+  ],
+  "correct_answer": "A, B, D, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Istanbul: over 15 million, B Dubai: over 3.5 million, D Paris: about 2 million, C Venice: about 250,000.",
+  "hint": "A Istanbul, B Dubai, C Venice, D Paris.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "On how many islands is Venice built?",
+   "options": [
+    "Only 2",
+    "About 12",
+    "More than 100",
+    "More than 2,000"
+   ],
+   "correct_answer": "More than 100",
+   "acceptable_answers": [],
+   "explanation": "Venice is built on a group of more than 100 islands, joined by over 400 bridges.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Hunanuk, Norlando Pobre, Martin Falbisoner, Yann Caradec from Paris, France",
+   "license": "CC0, CC BY 2.0, CC BY-SA 4.0, CC BY-SA 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Hunanuk",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Norlando Pobre",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dubai_Marina_Skyline.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Martin Falbisoner",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Yann Caradec from Paris, France",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg"
+    }
+   ],
+   "file": "P0000849_a8bf60bb.jpg"
+  },
+  "source": {
+   "title": "Istanbul",
+   "url": "https://en.wikipedia.org/wiki/Istanbul"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هذه المدن حسب عدد السكان (المدينة نفسها دون الضواحي)، الأكبر أولاً.",
+   "options": [
+    "B, A, D, C",
+    "A, C, D, B",
+    "A, B, D, C",
+    "B, A, C, D"
+   ],
+   "correct_answer": "A, B, D, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A إسطنبول: أكثر من 15 مليوناً، B دبي: أكثر من 3.5 ملايين، D باريس: نحو مليونين، C البندقية: نحو 250 ألفاً.",
+   "hint": "A إسطنبول، B دبي، C البندقية، D باريس.",
+   "bonus": {
+    "question": "على كم جزيرة بُنيت مدينة البندقية؟",
+    "options": [
+     "جزيرتين فقط",
+     "نحو 12",
+     "أكثر من 100",
+     "أكثر من 2,000"
+    ],
+    "correct_answer": "أكثر من 100",
+    "acceptable_answers": [],
+    "explanation": "بُنيت البندقية على أكثر من 100 جزيرة يصل بينها أكثر من 400 جسر."
+   }
+  }
+ },
+ {
+  "id": "P0000850",
+  "points": 300,
+  "subject": "Rank: dinosaurs by length",
+  "type": "multiple_choice",
+  "question": "Rank these dinosaurs from longest to shortest.",
+  "options": [
+   "B, C, A, D",
+   "B, C, D, A",
+   "C, B, D, A",
+   "C, B, A, D"
+  ],
+  "correct_answer": "B, C, D, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Diplodocus: 24 to 26 m, C Tyrannosaurus: about 12 m, D Stegosaurus: 6.5 to 9 m, A Velociraptor: 1.5 to 2 m.",
+  "hint": "A Velociraptor, B Diplodocus, C Tyrannosaurus, D Stegosaurus.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: Velociraptor had feathers.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. It was a feathered meat-eater with a big sickle claw on each foot.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Eduard Solà Vázquez, ScottRobertAnselmo, Susannah Maidment et al. & Natural History Museum, London",
+   "license": "CC BY 3.0, CC BY-SA 3.0, CC BY 4.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Velociraptor_skeleton_white_background.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Eduard Solà Vázquez",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Velociraptor_skeleton_white_background.jpg"
+    },
+    {
+     "label": "B",
+     "author": "ScottRobertAnselmo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:CM_Diplodocus.jpg"
+    },
+    {
+     "label": "C",
+     "author": "ScottRobertAnselmo",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_Holotype.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Susannah Maidment et al. & Natural History Museum, London",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Journal.pone.0138352.g001A.jpg"
+    }
+   ],
+   "file": "P0000850_ad0dc6d8.jpg"
+  },
+  "source": {
+   "title": "Diplodocus",
+   "url": "https://en.wikipedia.org/wiki/Diplodocus"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:44",
+  "ar": {
+   "question": "رتّب هذه الديناصورات من الأطول إلى الأقصر.",
+   "options": [
+    "B, C, A, D",
+    "B, C, D, A",
+    "C, B, D, A",
+    "C, B, A, D"
+   ],
+   "correct_answer": "B, C, D, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B ديبلودوكس: 24 إلى 26 م، C تيرانوصور: نحو 12 م، D ستيغوصور: 6.5 إلى 9 م، A فيلوسيرابتور: 1.5 إلى 2 م.",
+   "hint": "A فيلوسيرابتور، B ديبلودوكس، C تيرانوصور، D ستيغوصور.",
+   "bonus": {
+    "question": "صح أم خطأ: كان لفيلوسيرابتور ريش.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. كان مفترساً مكسواً بالريش له مخلب منجلي كبير في كل قدم."
+   }
+  }
+ },
+ {
+  "id": "P0000851",
+  "points": 300,
+  "subject": "Rank: waterfalls by height",
+  "type": "multiple_choice",
+  "question": "Rank these waterfalls from highest to lowest.",
+  "options": [
+   "D, C, A, B",
+   "C, D, A, B",
+   "D, A, B, C",
+   "C, A, B, D"
+  ],
+  "correct_answer": "D, C, A, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Angel Falls: 979 m, C Yosemite Falls: 739 m, A Victoria Falls: 108 m, B Niagara Falls: 51 m.",
+  "hint": "A Victoria Falls, B Niagara Falls, C Yosemite Falls, D Angel Falls.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country are the Angel Falls?",
+   "options": [
+    "Brazil",
+    "Venezuela",
+    "Colombia",
+    "Peru"
+   ],
+   "correct_answer": "Venezuela",
+   "acceptable_answers": [],
+   "explanation": "They are in Venezuela and have the tallest single drop in the world.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Bernard Gagnon, Ujjwal Kumar, Mike McBey, Rich Childs",
+   "license": "CC BY-SA 4.0, Public domain, CC BY 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Victoria_Falls,_Zimbabwe_04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Bernard Gagnon",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Victoria_Falls,_Zimbabwe_04.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Ujjwal Kumar",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Canadian_Horseshoe_Falls_with_city_of_Niagara_Falls,_Ontario_in_background.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Mike McBey",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Yosemite_Falls_(Upper_%26_Lower)_(25069347367).jpg"
+    },
+    {
+     "label": "D",
+     "author": "Rich Childs",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:SaltoAngel1.jpg"
+    }
+   ],
+   "file": "P0000851_ea6131e9.jpg"
+  },
+  "source": {
+   "title": "Angel Falls",
+   "url": "https://en.wikipedia.org/wiki/Angel_Falls"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:45",
+  "ar": {
+   "question": "رتّب هذه الشلالات من الأعلى إلى الأدنى.",
+   "options": [
+    "D, C, A, B",
+    "C, D, A, B",
+    "D, A, B, C",
+    "C, A, B, D"
+   ],
+   "correct_answer": "D, C, A, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D شلالات آنخل: 979 م، C شلالات يوسيميتي: 739 م، A شلالات فيكتوريا: 108 م، B شلالات نياغارا: 51 م.",
+   "hint": "A شلالات فيكتوريا، B شلالات نياغارا، C شلالات يوسيميتي، D شلالات آنخل.",
+   "bonus": {
+    "question": "في أي دولة تقع شلالات آنخل؟",
+    "options": [
+     "البرازيل",
+     "فنزويلا",
+     "كولومبيا",
+     "بيرو"
+    ],
+    "correct_answer": "فنزويلا",
+    "acceptable_answers": [],
+    "explanation": "تقع في فنزويلا، وهي صاحبة أعلى سقوط منفرد في العالم."
+   }
+  }
+ },
+ {
+  "id": "P0000852",
+  "points": 300,
+  "subject": "Rank: skyscrapers by height",
+  "type": "multiple_choice",
+  "question": "Rank these towers from tallest to shortest.",
+  "options": [
+   "B, A, C, D",
+   "D, B, C, A",
+   "B, D, C, A",
+   "D, A, B, C"
+  ],
+  "correct_answer": "B, D, C, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Makkah Clock Tower: 601 m, D Petronas Towers: 452 m, C Burj Al Arab: 321 m, A Space Needle: 184 m.",
+  "hint": "A Space Needle, B Makkah Clock Tower, C Burj Al Arab, D Petronas Towers.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: the Petronas Towers were still the world's tallest buildings in 2009.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. They held the title from 1998 to 2004.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Jordon Kalilich, King Eliot, Heba Hashem, James Kerwin from Tbilisi",
+   "license": "Public domain, CC BY-SA 4.0, CC BY 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Space_Needle_2011-07-04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Jordon Kalilich",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Space_Needle_2011-07-04.jpg"
+    },
+    {
+     "label": "B",
+     "author": "King Eliot",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Abraj_Al_Bait_Tower_2017.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Heba Hashem",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Burj_Al_Arab,_Dubai.jpg"
+    },
+    {
+     "label": "D",
+     "author": "James Kerwin from Tbilisi",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_Twins_SE_Asia_2019_(49171985716)_(cropped)_2.jpg"
+    }
+   ],
+   "file": "P0000852_b674df15.jpg"
+  },
+  "source": {
+   "title": "The Clock Towers",
+   "url": "https://en.wikipedia.org/wiki/The_Clock_Towers"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:45",
+  "ar": {
+   "question": "رتّب هذه الأبراج من الأطول إلى الأقصر.",
+   "options": [
+    "B, A, C, D",
+    "D, B, C, A",
+    "B, D, C, A",
+    "D, A, B, C"
+   ],
+   "correct_answer": "B, D, C, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B برج الساعة في مكة: 601 م، D برجا بتروناس: 452 م، C برج العرب: 321 م، A إبرة الفضاء (سياتل): 184 م.",
+   "hint": "A إبرة الفضاء (سياتل)، B برج الساعة في مكة، C برج العرب، D برجا بتروناس.",
+   "bonus": {
+    "question": "صح أم خطأ: كان برجا بتروناس لا يزالان أعلى مباني العالم عام 2009.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. حملا اللقب من 1998 إلى 2004."
+   }
+  }
+ },
+ {
+  "id": "P0000853",
+  "points": 300,
+  "subject": "Rank: film icons by first film",
+  "type": "multiple_choice",
+  "question": "Rank these film icons by the year they first appeared on screen, oldest first.",
+  "options": [
+   "D, A, C, B",
+   "A, D, B, C",
+   "A, D, C, B",
+   "D, A, B, C"
+  ],
+  "correct_answer": "D, A, B, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: D R2-D2 (Star Wars): 1977, A DeLorean (Back to the Future): 1985, B Jurassic Park car: 1993, C Hogwarts Express (Harry Potter): 2001.",
+  "hint": "A DeLorean (Back to the Future), B Jurassic Park car, C Hogwarts Express (Harry Potter), D R2-D2 (Star Wars).",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How fast must the DeLorean go to travel through time?",
+   "options": [
+    "55 mph",
+    "100 mph",
+    "121 mph",
+    "88 mph"
+   ],
+   "correct_answer": "88 mph",
+   "acceptable_answers": [],
+   "explanation": "It must reach 88 miles per hour (about 142 km/h) and needs 1.21 gigawatts.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Dwurban, https://www.flickr.com/photos/rebelcan/, Bill Peloquin, National Library of Medicine - History of Medicine",
+   "license": "CC BY-SA 4.0, CC BY-SA 2.0, Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DeLorean_Replica_Kovacs_Time_Machine.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Dwurban",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:DeLorean_Replica_Kovacs_Time_Machine.png"
+    },
+    {
+     "label": "B",
+     "author": "https://www.flickr.com/photos/rebelcan/",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Jeep_Wrangler_Jurassic_Park.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Bill Peloquin",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Hogwarts_Express_at_Harry_Potter_Experience_at_Leavesden.jpg"
+    },
+    {
+     "label": "D",
+     "author": "National Library of Medicine - History of Medicine",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Parents_of_Earth,_are_your_children_fully_immunized_(4647268251)_(cropped)_auto_color_(cropped_to_R2-D2).jpg"
+    }
+   ],
+   "file": "P0000853_acbb9925.jpg"
+  },
+  "source": {
+   "title": "DeLorean time machine",
+   "url": "https://en.wikipedia.org/wiki/DeLorean_time_machine"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:45",
+  "ar": {
+   "question": "رتّب هذه الأيقونات السينمائية حسب سنة أول ظهور لها، الأقدم أولاً.",
+   "options": [
+    "D, A, C, B",
+    "A, D, B, C",
+    "A, D, C, B",
+    "D, A, B, C"
+   ],
+   "correct_answer": "D, A, B, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D R2-D2 (حرب النجوم): 1977، A ديلوريان (العودة إلى المستقبل): 1985، B سيارة «جوراسيك بارك»: 1993، C قطار هوغوورتس (هاري بوتر): 2001.",
+   "hint": "A ديلوريان (العودة إلى المستقبل)، B سيارة «جوراسيك بارك»، C قطار هوغوورتس (هاري بوتر)، D R2-D2 (حرب النجوم).",
+   "bonus": {
+    "question": "ما السرعة التي يجب أن تبلغها الديلوريان كي تسافر عبر الزمن؟",
+    "options": [
+     "55 ميلاً/ساعة",
+     "100 ميل/ساعة",
+     "121 ميلاً/ساعة",
+     "88 ميلاً/ساعة"
+    ],
+    "correct_answer": "88 ميلاً/ساعة",
+    "acceptable_answers": [],
+    "explanation": "يجب أن تبلغ 88 ميلاً في الساعة (نحو 142 كم/س) وتحتاج إلى 1.21 غيغاواط."
+   }
+  }
+ },
+ {
+  "id": "P0000854",
+  "points": 300,
+  "subject": "Rank: the companies behind these products",
+  "type": "multiple_choice",
+  "question": "Which company made each? Rank the four companies by founding year, oldest first.",
+  "options": [
+   "C, D, A, B",
+   "D, C, B, A",
+   "C, D, B, A",
+   "D, A, C, B"
+  ],
+  "correct_answer": "C, D, A, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Nintendo: 1889, D Lego: 1932, A Sony: 1946, B Apple: 1976.",
+  "hint": "A Sony, B Apple, C Nintendo, D Lego.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What did Nintendo make when it was founded?",
+   "options": [
+    "Playing cards",
+    "Radios",
+    "Wooden toys",
+    "Sewing machines"
+   ],
+   "correct_answer": "Playing cards",
+   "acceptable_answers": [],
+   "explanation": "It started in Kyoto with handmade hanafuda playing cards.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Binarysequence, Sailko, Evan-Amos, Christian Ursilva from København, Danmark",
+   "license": "CC BY-SA 4.0, CC BY 3.0, CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Original_Sony_Walkman_TPS-L2.JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Binarysequence",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Original_Sony_Walkman_TPS-L2.JPG"
+    },
+    {
+     "label": "B",
+     "author": "Sailko",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Computer_macintosh_128k,_1984_(all_about_Apple_onlus).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Evan-Amos",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:SNES-Mod1-Console-Set.png"
+    },
+    {
+     "label": "D",
+     "author": "Christian Ursilva from København, Danmark",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Lego_by_Christian_Ursilva_(2025).jpg"
+    }
+   ],
+   "file": "P0000854_7c5da716.jpg"
+  },
+  "source": {
+   "title": "Nintendo",
+   "url": "https://en.wikipedia.org/wiki/Nintendo"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:45",
+  "ar": {
+   "question": "ما الشركة الصانعة لكل منها؟ رتّب الشركات الأربع حسب سنة التأسيس، الأقدم أولاً.",
+   "options": [
+    "C, D, A, B",
+    "D, C, B, A",
+    "C, D, B, A",
+    "D, A, C, B"
+   ],
+   "correct_answer": "C, D, A, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C نينتندو: 1889، D ليغو: 1932، A سوني: 1946، B آبل: 1976.",
+   "hint": "A سوني، B آبل، C نينتندو، D ليغو.",
+   "bonus": {
+    "question": "ماذا كانت نينتندو تصنع عند تأسيسها؟",
+    "options": [
+     "أوراق اللعب",
+     "أجهزة الراديو",
+     "ألعاباً خشبية",
+     "آلات الخياطة"
+    ],
+    "correct_answer": "أوراق اللعب",
+    "acceptable_answers": [],
+    "explanation": "بدأت في كيوتو بأوراق لعب «هانافودا» المصنوعة يدوياً."
+   }
+  }
+ },
+ {
+  "id": "P0000855",
+  "points": 300,
+  "subject": "Rank: foods by water needed",
+  "type": "multiple_choice",
+  "question": "Rank these foods by the water needed to produce 1 kg, most water first.",
+  "options": [
+   "D, B, A, C",
+   "A, D, C, B",
+   "D, A, B, C",
+   "A, C, D, B"
+  ],
+  "correct_answer": "A, D, C, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Beef: 15,415 litres, D Chicken: 4,325 litres, C Rice: 2,497 litres, B Potatoes: 287 litres.",
+  "hint": "Meat needs more water than plants, because animals eat plants too.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Where were potatoes first grown by people?",
+   "options": [
+    "Ireland",
+    "Southern Peru and Bolivia",
+    "Northern China",
+    "Russia"
+   ],
+   "correct_answer": "Southern Peru and Bolivia",
+   "acceptable_answers": [],
+   "explanation": "They were domesticated there 7,000 to 10,000 years ago.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "J. Samuel Burner, Scott Bauer, USDA ARS, Ocdp, Evan Swigart from Chicago, USA",
+   "license": "CC BY 2.0, Public domain, CC0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Raw_beef_slices.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "J. Samuel Burner",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Raw_beef_slices.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Scott Bauer, USDA ARS",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Patates.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Ocdp",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Meshi_001.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Evan Swigart from Chicago, USA",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg"
+    }
+   ],
+   "file": "P0000855_938d8b81.jpg"
+  },
+  "source": {
+   "title": "Water footprint",
+   "url": "https://en.wikipedia.org/wiki/Water_footprint"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:45",
+  "ar": {
+   "question": "رتّب هذه الأطعمة حسب كمية الماء اللازمة لإنتاج 1 كغ، الأكثر أولاً.",
+   "options": [
+    "D, B, A, C",
+    "A, D, C, B",
+    "D, A, B, C",
+    "A, C, D, B"
+   ],
+   "correct_answer": "A, D, C, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A لحم البقر: 15,415 لتراً، D الدجاج: 4,325 لتراً، C الأرز: 2,497 لتراً، B البطاطس: 287 لتراً.",
+   "hint": "اللحوم تحتاج إلى ماء أكثر من النباتات، لأن الحيوانات تأكل النباتات أيضاً.",
+   "bonus": {
+    "question": "أين زُرعت البطاطس أول مرة؟",
+    "options": [
+     "أيرلندا",
+     "جنوب بيرو وبوليفيا",
+     "شمال الصين",
+     "روسيا"
+    ],
+    "correct_answer": "جنوب بيرو وبوليفيا",
+    "acceptable_answers": [],
+    "explanation": "دُجّنت هناك قبل 7000 إلى 10000 سنة."
+   }
+  }
+ },
+ {
+  "id": "P0000856",
+  "points": 300,
+  "subject": "Rank: films by money earned",
+  "type": "multiple_choice",
+  "question": "Which film does each make you think of? Rank the films by money earned worldwide, most first.",
+  "options": [
+   "C, A, B, D",
+   "C, A, D, B",
+   "A, B, C, D",
+   "A, D, C, B"
+  ],
+  "correct_answer": "C, A, B, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Avatar (2009): $2.9 billion, A Titanic: $2.26 billion, B Frozen: $1.28 billion, D Jaws: $495 million.",
+  "hint": "A Titanic, B Frozen, C Avatar (2009), D Jaws.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who wrote the fairy tale that inspired Frozen?",
+   "options": [
+    "Lewis Carroll",
+    "The Brothers Grimm",
+    "Hans Christian Andersen",
+    "Charles Perrault"
+   ],
+   "correct_answer": "Hans Christian Andersen",
+   "acceptable_answers": [],
+   "explanation": "The film is based on his tale \"The Snow Queen\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Francis Godolphin Osbourne Stuart, MaddyInDisneyland, elisfkc from Orlando, FL, United States, cplbeaudoin",
+   "license": "Public domain, CC BY 2.0, CC BY-SA 2.0, CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Francis Godolphin Osbourne Stuart",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg"
+    },
+    {
+     "label": "B",
+     "author": "MaddyInDisneyland",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:ElsaAnnaFrozen.jpg"
+    },
+    {
+     "label": "C",
+     "author": "elisfkc from Orlando, FL, United States",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Floating_Mountain_in_the_Valley_of_Mo%27ara_(34676247636).jpg"
+    },
+    {
+     "label": "D",
+     "author": "cplbeaudoin",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:UniversalStudiosJawsSharkCloseup.JPG"
+    }
+   ],
+   "file": "P0000856_4a55f2f2.jpg"
+  },
+  "source": {
+   "title": "List of highest-grossing films",
+   "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:45",
+  "ar": {
+   "question": "أي فيلم تذكّرك به كل صورة؟ رتّب الأفلام حسب إيراداتها العالمية، الأعلى أولاً.",
+   "options": [
+    "C, A, B, D",
+    "C, A, D, B",
+    "A, B, C, D",
+    "A, D, C, B"
+   ],
+   "correct_answer": "C, A, B, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C أفاتار (2009): 2.9 مليار دولار، A تايتانيك: 2.26 مليار دولار، B فروزن (ملكة الثلج): 1.28 مليار دولار، D الفك المفترس: 495 مليون دولار.",
+   "hint": "A تايتانيك، B فروزن (ملكة الثلج)، C أفاتار (2009)، D الفك المفترس.",
+   "bonus": {
+    "question": "من كتب الحكاية التي استُلهم منها فيلم «فروزن»؟",
+    "options": [
+     "لويس كارول",
+     "الأخوان غريم",
+     "هانس كريستيان أندرسن",
+     "شارل بيرو"
+    ],
+    "correct_answer": "هانس كريستيان أندرسن",
+    "acceptable_answers": [],
+    "explanation": "الفيلم مستوحى من حكايته «ملكة الثلج»."
+   }
+  }
+ },
+ {
+  "id": "P0000857",
+  "points": 300,
+  "subject": "Rank: tennis stars by Grand Slam titles",
+  "type": "multiple_choice",
+  "question": "Rank these tennis players by Grand Slam singles titles, most first.",
+  "options": [
+   "C, D, B, A",
+   "A, D, B, C",
+   "A, C, D, B",
+   "C, A, D, B"
+  ],
+  "correct_answer": "A, C, D, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Roger Federer: 20, C Pete Sampras: 14, D Andre Agassi: 8, B Andy Murray: 3.",
+  "hint": "A Roger Federer, B Andy Murray, C Pete Sampras, D Andre Agassi.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which tennis champion did Andre Agassi marry in 2001?",
+   "options": [
+    "Martina Hingis",
+    "Steffi Graf",
+    "Monica Seles",
+    "Anna Kournikova"
+   ],
+   "correct_answer": "Steffi Graf",
+   "acceptable_answers": [],
+   "explanation": "He married the German champion Steffi Graf.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Tatiana from Moscow, Russia, Brendan Dennis, Shinya Suzuki, Shinya Suzuki from New York, U.S.A.",
+   "license": "CC BY-SA 2.0, CC BY-SA 4.0, CC BY 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Roger_Federer_2015_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Tatiana from Moscow, Russia",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Roger_Federer_2015_(cropped).jpg"
+    },
+    {
+     "label": "B",
+     "author": "Brendan Dennis",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:2015_Australian_Open_-_Andy_Murray_12_(cropped).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Shinya Suzuki",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pete_Sampras_Champions_Shootout_2.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Shinya Suzuki from New York, U.S.A.",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Andre_Agassi_(2011).jpg"
+    }
+   ],
+   "file": "P0000857_dac490e2.jpg"
+  },
+  "source": {
+   "title": "List of Grand Slam men's singles champions",
+   "url": "https://en.wikipedia.org/wiki/List_of_Grand_Slam_men's_singles_champions"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:45",
+  "ar": {
+   "question": "رتّب لاعبي التنس هؤلاء حسب ألقاب الفردي في البطولات الأربع الكبرى، الأكثر أولاً.",
+   "options": [
+    "C, D, B, A",
+    "A, D, B, C",
+    "A, C, D, B",
+    "C, A, D, B"
+   ],
+   "correct_answer": "A, C, D, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A روجر فيدرر: 20، C بيت سامبراس: 14، D أندريه أغاسي: 8، B آندي موراي: 3.",
+   "hint": "A روجر فيدرر، B آندي موراي، C بيت سامبراس، D أندريه أغاسي.",
+   "bonus": {
+    "question": "من بطلة التنس التي تزوجها أندريه أغاسي عام 2001؟",
+    "options": [
+     "مارتينا هينغيس",
+     "شتيفي غراف",
+     "مونيكا سيليش",
+     "آنا كورنيكوفا"
+    ],
+    "correct_answer": "شتيفي غراف",
+    "acceptable_answers": [],
+    "explanation": "تزوج البطلة الألمانية شتيفي غراف."
+   }
+  }
+ },
+ {
+  "id": "P0000858",
+  "points": 300,
+  "subject": "Rank: peppers by heat",
+  "type": "multiple_choice",
+  "question": "Rank these peppers from hottest to mildest.",
+  "options": [
+   "A, C, B, D",
+   "B, D, C, A",
+   "A, C, D, B",
+   "B, A, C, D"
+  ],
+  "correct_answer": "B, A, C, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Carolina Reaper: 1.6 million Scoville units, A Habanero: 100,000 to 350,000, C Jalapeño: 4,000 to 8,500, D Bell pepper: 0.",
+  "hint": "A Habanero, B Carolina Reaper, C Jalapeño, D Bell pepper.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: a red bell pepper is simply a ripe green one.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. Unripe fruits are usually green and turn red as they ripen.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "JIP, Dale Thurber, Unknown, Kham Tran - www.khamtran.com",
+   "license": "CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Habanero_chilies_from_Stockmann.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "JIP",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Habanero_chilies_from_Stockmann.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Dale Thurber",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Carolina_Reaper_pepper_pods_(cropped).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Unknown",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Immature_jalapeno_capsicum_annuum_var_annuum.jpeg"
+    },
+    {
+     "label": "D",
+     "author": "Kham Tran - www.khamtran.com",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Green-Yellow-Red-Pepper-2009.jpg"
+    }
+   ],
+   "file": "P0000858_5eb9b943.jpg"
+  },
+  "source": {
+   "title": "Scoville scale",
+   "url": "https://en.wikipedia.org/wiki/Scoville_scale"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:45",
+  "ar": {
+   "question": "رتّب هذه الأنواع من الفلفل من الأشد حرارة إلى الألطف.",
+   "options": [
+    "A, C, B, D",
+    "B, D, C, A",
+    "A, C, D, B",
+    "B, A, C, D"
+   ],
+   "correct_answer": "B, A, C, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B كارولينا ريبر: 1.6 مليون وحدة سكوفيل، A هابانيرو: 100 إلى 350 ألفاً، C هالبينو: 4,000 إلى 8,500، D الفلفل الحلو: 0.",
+   "hint": "A هابانيرو، B كارولينا ريبر، C هالبينو، D الفلفل الحلو.",
+   "bonus": {
+    "question": "صح أم خطأ: الفلفل الحلو الأحمر ما هو إلا فلفل أخضر ناضج.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. الثمار غير الناضجة خضراء عادة ثم تحمرّ عند النضج."
+   }
+  }
+ },
+ {
+  "id": "P0000859",
+  "points": 300,
+  "subject": "Rank: Middle Eastern foods by calories",
+  "type": "multiple_choice",
+  "question": "Rank these by calories per 100 g, most calories first.",
+  "options": [
+   "C, A, D, B",
+   "D, A, C, B",
+   "D, B, A, C",
+   "C, D, B, A"
+  ],
+  "correct_answer": "D, A, C, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Tahini: about 590 kcal, A Falafel: about 330 kcal, C Hummus: about 240 kcal, B Tomato: 18 kcal.",
+  "hint": "The fried balls have more than the dip, but the pure sesame paste beats both.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the main ingredient of hummus?",
+   "options": [
+    "Lentils",
+    "Fava beans",
+    "White beans",
+    "Chickpeas"
+   ],
+   "correct_answer": "Chickpeas",
+   "acceptable_answers": [],
+   "explanation": "Hummus is a puree of chickpeas.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Popo le Chien, Softeis, Beyrouthhh at English Wikipedia, Gilabrand",
+   "license": "CC BY-SA 3.0, CC BY 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Falafels_2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Popo le Chien",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Falafels_2.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Softeis",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Beyrouthhh at English Wikipedia",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Gilabrand",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Tahina.JPG"
+    }
+   ],
+   "file": "P0000859_397d9047.jpg"
+  },
+  "source": {
+   "title": "Falafel",
+   "url": "https://en.wikipedia.org/wiki/Falafel"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:45",
+  "ar": {
+   "question": "رتّب هذه حسب السعرات في كل 100 غرام، الأكثر سعرات أولاً.",
+   "options": [
+    "C, A, D, B",
+    "D, A, C, B",
+    "D, B, A, C",
+    "C, D, B, A"
+   ],
+   "correct_answer": "D, A, C, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D الطحينة: نحو 590 سعرة، A الفلافل: نحو 330 سعرة، C الحمّص: نحو 240 سعرة، B الطماطم: 18 سعرة.",
+   "hint": "الأقراص المقلية أكثر من الغموس، لكن معجون السمسم الصافي يتفوق عليهما.",
+   "bonus": {
+    "question": "ما المكوّن الرئيسي لطبق الحمّص بالطحينة؟",
+    "options": [
+     "العدس",
+     "الفول",
+     "الفاصولياء البيضاء",
+     "حبوب الحمّص"
+    ],
+    "correct_answer": "حبوب الحمّص",
+    "acceptable_answers": [],
+    "explanation": "هذا الطبق هو هريس حبوب الحمّص."
+   }
+  }
+ },
+ {
+  "id": "P0000860",
+  "points": 400,
+  "subject": "Rank: islands by area",
+  "type": "multiple_choice",
+  "question": "These islands are seen from space, not at the same scale. Rank them from largest to smallest.",
+  "options": [
+   "B, A, C, D",
+   "B, A, D, C",
+   "A, C, B, D",
+   "A, B, D, C"
+  ],
+  "correct_answer": "B, A, D, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Greenland: 2.17 million km², A Madagascar: about 590,000 km², D Iceland: 103,000 km², C Sri Lanka: about 67,000 km².",
+  "hint": "A Madagascar, B Greenland, C Sri Lanka, D Iceland.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Greenland is a self-governing part of which kingdom?",
+   "options": [
+    "Norway",
+    "Sweden",
+    "Denmark",
+    "United Kingdom"
+   ],
+   "correct_answer": "Denmark",
+   "acceptable_answers": [],
+   "explanation": "Greenland is an autonomous territory of Denmark.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Unknown author Unknown author, NASA / Ames Research Center, MODIS Land Rapid Response Team, NASA GSFC, Jeff Schmaltz",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_Madagascar_in_September_2003.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Unknown author Unknown author",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_Madagascar_in_September_2003.jpg"
+    },
+    {
+     "label": "B",
+     "author": "NASA / Ames Research Center",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Greenland_42.74746W_71.57394N.jpg"
+    },
+    {
+     "label": "C",
+     "author": "MODIS Land Rapid Response Team, NASA GSFC",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_(MODIS_2025-02-22).jpg"
+    },
+    {
+     "label": "D",
+     "author": "Jeff Schmaltz",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Iceland_satellite.jpg"
+    }
+   ],
+   "file": "P0000860_f2685a8c.jpg"
+  },
+  "source": {
+   "title": "Madagascar",
+   "url": "https://en.wikipedia.org/wiki/Madagascar"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:45",
+  "ar": {
+   "question": "هذه جزر من الفضاء وليست بمقياس واحد. رتّبها من الأكبر مساحة إلى الأصغر.",
+   "options": [
+    "B, A, C, D",
+    "B, A, D, C",
+    "A, C, B, D",
+    "A, B, D, C"
+   ],
+   "correct_answer": "B, A, D, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B غرينلاند: 2.17 مليون كم²، A مدغشقر: نحو 590 ألف كم²، D آيسلندا: 103 آلاف كم²، C سريلانكا: نحو 67 ألف كم².",
+   "hint": "A مدغشقر، B غرينلاند، C سريلانكا، D آيسلندا.",
+   "bonus": {
+    "question": "غرينلاند إقليم يتمتع بالحكم الذاتي ويتبع أي مملكة؟",
+    "options": [
+     "النرويج",
+     "السويد",
+     "الدنمارك",
+     "المملكة المتحدة"
+    ],
+    "correct_answer": "الدنمارك",
+    "acceptable_answers": [],
+    "explanation": "غرينلاند إقليم ذاتي الحكم تابع للدنمارك."
+   }
+  }
+ },
+ {
+  "id": "P0000861",
+  "points": 400,
+  "subject": "Rank: ancient sites by age",
+  "type": "multiple_choice",
+  "question": "Rank these famous buildings from oldest to newest.",
+  "options": [
+   "C, D, B, A",
+   "A, D, C, B",
+   "C, A, D, B",
+   "A, D, B, C"
+  ],
+  "correct_answer": "C, A, D, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Parthenon: 432 BC, A Hagia Sophia: 537, D Angkor Wat: about 1150, B Machu Picchu: about 1450.",
+  "hint": "A Hagia Sophia, B Machu Picchu, C Parthenon, D Angkor Wat.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which American explorer reached Machu Picchu in 1911 and made it famous?",
+   "options": [
+    "Howard Carter",
+    "Hiram Bingham",
+    "Robert Peary",
+    "Roald Amundsen"
+   ],
+   "correct_answer": "Hiram Bingham",
+   "acceptable_answers": [],
+   "explanation": "Hiram Bingham came there in 1911; a local man, Agustín Lizárraga, had been there in 1902.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Adli Wahid, Draceane, Steve Swayne, Bjørn Christian Tørrissen",
+   "license": "CC BY-SA 3.0, CC BY-SA 4.0, CC BY 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Adli Wahid",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg"
+    },
+    {
+     "label": "B",
+     "author": "Draceane",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Steve Swayne",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Bjørn Christian Tørrissen",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg"
+    }
+   ],
+   "file": "P0000861_83f4a3e0.jpg"
+  },
+  "source": {
+   "title": "Hagia Sophia",
+   "url": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:45",
+  "ar": {
+   "question": "رتّب هذه المباني الشهيرة من الأقدم إلى الأحدث.",
+   "options": [
+    "C, D, B, A",
+    "A, D, C, B",
+    "C, A, D, B",
+    "A, D, B, C"
+   ],
+   "correct_answer": "C, A, D, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C البارثينون: 432 ق.م، A آيا صوفيا: 537 م، D أنغكور وات: نحو 1150، B ماتشو بيتشو: نحو 1450.",
+   "hint": "A آيا صوفيا، B ماتشو بيتشو، C البارثينون، D أنغكور وات.",
+   "bonus": {
+    "question": "من المستكشف الأمريكي الذي بلغ ماتشو بيتشو عام 1911 وجعلها مشهورة؟",
+    "options": [
+     "هوارد كارتر",
+     "هايرم بينغهام",
+     "روبرت بيري",
+     "رولد أموندسن"
+    ],
+    "correct_answer": "هايرم بينغهام",
+    "acceptable_answers": [],
+    "explanation": "وصل إليها هايرم بينغهام عام 1911، وكان أغوستين ليساراغا قد زارها عام 1902."
+   }
+  }
+ },
+ {
+  "id": "P0000862",
+  "points": 400,
+  "subject": "Rank: footballers by World Cup goals",
+  "type": "multiple_choice",
+  "question": "Rank these retired footballers by goals scored at World Cups, most first.",
+  "options": [
+   "B, D, A, C",
+   "D, A, C, B",
+   "D, A, B, C",
+   "B, D, C, A"
+  ],
+  "correct_answer": "B, D, A, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Klose: 16, D Batistuta: 10, A Henry: 6, C Zidane: 5.",
+  "hint": "A Henry, B Klose, C Zidane, D Batistuta.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: Zidane was sent off in a World Cup final.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. In the 2006 final he headbutted Italy's Marco Materazzi.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Web Summit, Michael Kranewitter, Hadi Abyar, Roberto Vicario",
+   "license": "CC BY 2.0, CC BY-SA 3.0, CC BY 4.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Thierry_Henry_(51649035951)_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Web Summit",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Thierry_Henry_(51649035951)_(cropped).jpg"
+    },
+    {
+     "label": "B",
+     "author": "Michael Kranewitter",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:FIFA_WC-qualification_2014_-_Austria_vs._Germany_2012-09-11_-_Miroslav_Klose_01.JPG"
+    },
+    {
+     "label": "C",
+     "author": "Hadi Abyar",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Roberto Vicario",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Omar_Batistuta_(2).jpg"
+    }
+   ],
+   "file": "P0000862_ed78c6ac.jpg"
+  },
+  "source": {
+   "title": "List of FIFA World Cup top goalscorers",
+   "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_top_goalscorers"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:45",
+  "ar": {
+   "question": "رتّب هؤلاء اللاعبين المعتزلين حسب أهدافهم في كؤوس العالم، الأكثر أولاً.",
+   "options": [
+    "B, D, A, C",
+    "D, A, C, B",
+    "D, A, B, C",
+    "B, D, C, A"
+   ],
+   "correct_answer": "B, D, A, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B كلوزه: 16، D باتيستوتا: 10، A هنري: 6، C زيدان: 5.",
+   "hint": "A هنري، B كلوزه، C زيدان، D باتيستوتا.",
+   "bonus": {
+    "question": "صح أم خطأ: طُرد زيدان في مباراة نهائية لكأس العالم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. في نهائي 2006 نطح الإيطالي ماركو ماتيراتزي."
+   }
+  }
+ },
+ {
+  "id": "P0000863",
+  "points": 400,
+  "subject": "Rank: fruit by vitamin C",
+  "type": "multiple_choice",
+  "question": "Rank these fruits by vitamin C per 100 g, most first.",
+  "options": [
+   "D, B, C, A",
+   "D, C, A, B",
+   "C, A, D, B",
+   "C, D, B, A"
+  ],
+  "correct_answer": "C, D, B, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Guava: 228 mg, D Kiwi: about 93 mg, B Orange: 53 mg, A Banana: 9 mg.",
+  "hint": "The orange is famous for vitamin C, but two of the others have more.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: the kiwi fruit first came from New Zealand.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. It comes from China and was brought to New Zealand later.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Evan-Amos, Ivar Leidus, André Karwath aka Aka",
+   "license": "CC BY-SA 3.0, CC BY-SA 4.0, CC BY-SA 2.5",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Banana-Single.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Evan-Amos",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Banana-Single.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Ivar Leidus",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Ivar Leidus",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Guava_pink_fruit.jpg"
+    },
+    {
+     "label": "D",
+     "author": "André Karwath aka Aka",
+     "license": "CC BY-SA 2.5",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Kiwi_aka.jpg"
+    }
+   ],
+   "file": "P0000863_83babd9e.jpg"
+  },
+  "source": {
+   "title": "Guava",
+   "url": "https://en.wikipedia.org/wiki/Guava"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:45",
+  "ar": {
+   "question": "رتّب هذه الفواكه حسب فيتامين C في كل 100 غرام، الأكثر أولاً.",
+   "options": [
+    "D, B, C, A",
+    "D, C, A, B",
+    "C, A, D, B",
+    "C, D, B, A"
+   ],
+   "correct_answer": "C, D, B, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C الجوافة: 228 ملغ، D الكيوي: نحو 93 ملغ، B البرتقال: 53 ملغ، A الموز: 9 ملغ.",
+   "hint": "البرتقال مشهور بفيتامين C، لكن اثنتين من البقية تتفوقان عليه.",
+   "bonus": {
+    "question": "صح أم خطأ: موطن فاكهة الكيوي الأصلي هو نيوزيلندا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. موطنها الصين ثم نُقلت إلى نيوزيلندا لاحقاً."
+   }
+  }
+ },
+ {
+  "id": "P0000864",
+  "points": 400,
+  "subject": "Rank: Formula 1 champions by titles",
+  "type": "multiple_choice",
+  "question": "Rank these Formula 1 drivers by world titles won, most first.",
+  "options": [
+   "B, C, A, D",
+   "B, C, D, A",
+   "C, A, B, D",
+   "C, B, D, A"
+  ],
+  "correct_answer": "C, A, B, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Schumacher: 7, A Prost: 4, B Senna: 3, D Nico Rosberg: 1.",
+  "hint": "A Prost, B Senna, C Schumacher, D Nico Rosberg.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: Nico Rosberg's father was a Formula 1 world champion too.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. Keke Rosberg won the title in 1982.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Thesupermat, Instituto Ayrton Senna derivative work: Karpouzi, Original: Aécio Neves – Wellington Pedro/Imprensa MG / Derivative work: F1fans , FMSky, Joaquin.ignacio.mc",
+   "license": "CC BY-SA 4.0, CC BY 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2015_-_Photocall_-_065_(cropped3).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Thesupermat",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2015_-_Photocall_-_065_(cropped3).jpg"
+    },
+    {
+     "label": "B",
+     "author": "Instituto Ayrton Senna derivative work: Karpouzi",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Senna_1992_Monaco_cropped.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Original: Aécio Neves – Wellington Pedro/Imprensa MG / Derivative work: F1fans , FMSky",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Schumacher,_September_2005.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Joaquin.ignacio.mc",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Nico_Rosberg_obtuvo_el_segundo_lugar.jpg"
+    }
+   ],
+   "file": "P0000864_13c4fda3.jpg"
+  },
+  "source": {
+   "title": "List of Formula One World Drivers' Champions",
+   "url": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:45",
+  "ar": {
+   "question": "رتّب سائقي الفورمولا 1 هؤلاء حسب عدد ألقابهم العالمية، الأكثر أولاً.",
+   "options": [
+    "B, C, A, D",
+    "B, C, D, A",
+    "C, A, B, D",
+    "C, B, D, A"
+   ],
+   "correct_answer": "C, A, B, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C شوماخر: 7، A بروست: 4، B سينا: 3، D نيكو روزبرغ: 1.",
+   "hint": "A بروست، B سينا، C شوماخر، D نيكو روزبرغ.",
+   "bonus": {
+    "question": "صح أم خطأ: كان والد نيكو روزبرغ بطلاً للعالم في الفورمولا 1 أيضاً.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. فاز كيكي روزبرغ باللقب عام 1982."
+   }
+  }
+ },
+ {
+  "id": "P0000865",
+  "points": 500,
+  "subject": "Rank: lakes by depth",
+  "type": "multiple_choice",
+  "question": "Rank these lakes by greatest depth, deepest first.",
+  "options": [
+   "A, B, C, D",
+   "A, B, D, C",
+   "B, D, A, C",
+   "B, C, A, D"
+  ],
+  "correct_answer": "A, B, D, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Baikal: 1,642 m, B Crater Lake: 594 m, D Dead Sea: about 300 m, C Loch Ness: 230 m.",
+  "hint": "A Baikal, B Crater Lake, C Loch Ness, D Dead Sea.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: several large rivers feed Crater Lake.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. No river flows in or out: the lake fills the hole left by a collapsed volcano.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Ludger Heide, John Manard, Sam Fentress, MENA Water Review",
+   "license": "CC BY-SA 2.0, CC BY 4.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lake_Baikal_I_(30000703600).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Ludger Heide",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Lake_Baikal_I_(30000703600).jpg"
+    },
+    {
+     "label": "B",
+     "author": "John Manard",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Crater_Lake_National_Park_(2023).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Sam Fentress",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:LochNessUrquhart.jpg"
+    },
+    {
+     "label": "D",
+     "author": "MENA Water Review",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Salt_crust_on_the_Dead_Sea_shore,_Jordan,_2023.jpg"
+    }
+   ],
+   "file": "P0000865_792ccc45.jpg"
+  },
+  "source": {
+   "title": "Lake Baikal",
+   "url": "https://en.wikipedia.org/wiki/Lake_Baikal"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "رتّب هذه البحيرات حسب أقصى عمق، الأعمق أولاً.",
+   "options": [
+    "A, B, C, D",
+    "A, B, D, C",
+    "B, D, A, C",
+    "B, C, A, D"
+   ],
+   "correct_answer": "A, B, D, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A بحيرة بايكال: 1,642 م، B بحيرة كريتر: 594 م، D البحر الميت: نحو 300 م، C بحيرة لوخ نس: 230 م.",
+   "hint": "A بحيرة بايكال، B بحيرة كريتر، C بحيرة لوخ نس، D البحر الميت.",
+   "bonus": {
+    "question": "صح أم خطأ: تصب عدة أنهار كبيرة في بحيرة كريتر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. لا يصب فيها نهر ولا يخرج منها نهر: إنها تملأ فوهة بركان منهار."
+   }
+  }
+ },
+ {
+  "id": "P0000866",
+  "points": 500,
+  "subject": "Rank: Lamborghinis by age",
+  "type": "multiple_choice",
+  "question": "Rank these Lamborghini models from oldest to newest.",
+  "options": [
+   "C, B, A, D",
+   "C, D, A, B",
+   "B, A, D, C",
+   "B, C, A, D"
+  ],
+  "correct_answer": "C, B, A, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Miura: 1966, B Countach: 1974, A Diablo: 1990, D Murciélago: 2001.",
+  "hint": "A Diablo, B Countach, C Miura, D Murciélago.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the Spanish word \"murciélago\" mean?",
+   "options": [
+    "Bat",
+    "Storm",
+    "Wolf",
+    "Shark"
+   ],
+   "correct_answer": "Bat",
+   "acceptable_answers": [],
+   "explanation": "It is the Spanish word for bat.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "MrWalkr, Brian Snelson from Hockley, Essex, England, Chelsea Jay, Alexandre Prévot from Nancy, France",
+   "license": "CC BY-SA 4.0, CC BY 2.0, CC BY-SA 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1995_Lamborghini_Diablo_SE_30.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "MrWalkr",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:1995_Lamborghini_Diablo_SE_30.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Brian Snelson from Hockley, Essex, England",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_-_Flickr_-_exfordy_(2)_(cropped-2).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Chelsea Jay",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:1971_Lamborghini_Miura_P400_SV.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Alexandre Prévot from Nancy, France",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Murci%C3%A9lago_LP-640_-_Flickr_-_Alexandre_Pr%C3%A9vot_(40).jpg"
+    }
+   ],
+   "file": "P0000866_d25871a1.jpg"
+  },
+  "source": {
+   "title": "Lamborghini Miura",
+   "url": "https://en.wikipedia.org/wiki/Lamborghini_Miura"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "رتّب طرازات لامبورغيني هذه من الأقدم إلى الأحدث.",
+   "options": [
+    "C, B, A, D",
+    "C, D, A, B",
+    "B, A, D, C",
+    "B, C, A, D"
+   ],
+   "correct_answer": "C, B, A, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C ميورا: 1966، B كونتاش: 1974، A ديابلو: 1990، D مورسيلاغو: 2001.",
+   "hint": "A ديابلو، B كونتاش، C ميورا، D مورسيلاغو.",
+   "bonus": {
+    "question": "ماذا تعني الكلمة الإسبانية «مورسيلاغو»؟",
+    "options": [
+     "خفاش",
+     "عاصفة",
+     "ذئب",
+     "قرش"
+    ],
+    "correct_answer": "خفاش",
+    "acceptable_answers": [],
+    "explanation": "تعني «خفاش» بالإسبانية."
+   }
+  }
+ },
+ {
+  "id": "P0000867",
+  "points": 500,
+  "subject": "Rank: trains by top speed",
+  "type": "multiple_choice",
+  "question": "Rank these trains by the top speed they reached, fastest first.",
+  "options": [
+   "A, D, B, C",
+   "D, C, B, A",
+   "D, A, C, B",
+   "A, D, C, B"
+  ],
+  "correct_answer": "A, D, C, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: A French TGV (2007): 574.8 km/h, D German ICE 3: 368 km/h in tests, C Mallard (1938): 203 km/h, B Rocket (1829): 48 km/h.",
+  "hint": "A French TGV (2007), B Rocket (1829), C Mallard (1938), D German ICE 3.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: another steam locomotive has since beaten Mallard's speed record.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. Its steam record of 126 mph (203 km/h) still stands.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Alain Stoll, Benjamin Smith, PTG Dudva, Sebastian Terfloth User:Sese_Ingolstadt",
+   "license": "CC BY-SA 2.0, CC BY-SA 4.0, CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:TGV_World_Speed_Record_574_km_per_hour.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Alain Stoll",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:TGV_World_Speed_Record_574_km_per_hour.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Benjamin Smith",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:York_-_National_Railway_Museum_-_1934_replica_of_Rocket_-_1.jpg"
+    },
+    {
+     "label": "C",
+     "author": "PTG Dudva",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Sebastian Terfloth User:Sese_Ingolstadt",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:ICE_3_Oberhaider-Wald-Tunnel.jpg"
+    }
+   ],
+   "file": "P0000867_f973b2d7.jpg"
+  },
+  "source": {
+   "title": "LNER Class A4 4468 Mallard",
+   "url": "https://en.wikipedia.org/wiki/LNER_Class_A4_4468_Mallard"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "رتّب هذه القطارات حسب أقصى سرعة بلغتها، الأسرع أولاً.",
+   "options": [
+    "A, D, B, C",
+    "D, C, B, A",
+    "D, A, C, B",
+    "A, D, C, B"
+   ],
+   "correct_answer": "A, D, C, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A تي جي في الفرنسي (2007): 574.8 كم/س، D قطار ICE 3 الألماني: 368 كم/س في التجارب، C مالارد (1938): 203 كم/س، B روكيت (1829): 48 كم/س.",
+   "hint": "A تي جي في الفرنسي (2007)، B روكيت (1829)، C مالارد (1938)، D قطار ICE 3 الألماني.",
+   "bonus": {
+    "question": "صح أم خطأ: حطّمت قاطرة بخارية أخرى رقم مالارد لاحقاً.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. لا يزال رقمها القياسي للقاطرات البخارية (203 كم/س) قائماً."
+   }
+  }
+ },
+ {
+  "id": "P0000868",
+  "points": 500,
+  "subject": "Rank: paintings by price",
+  "type": "multiple_choice",
+  "question": "Rank these paintings by the price they were sold for (1990 to 2017), dearest first.",
+  "options": [
+   "C, B, A, D",
+   "C, B, D, A",
+   "B, A, D, C",
+   "B, A, C, D"
+  ],
+  "correct_answer": "B, A, C, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Salvator Mundi: $450 million, A When Will You Marry?: about $210 million, C The Scream (pastel): $120 million, D Dr. Gachet: $82.5 million.",
+  "hint": "A When Will You Marry?, B Salvator Mundi, C The Scream (pastel), D Dr. Gachet.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who painted the Portrait of Dr. Gachet?",
+   "options": [
+    "Claude Monet",
+    "Paul Cézanne",
+    "Edgar Degas",
+    "Vincent van Gogh"
+   ],
+   "correct_answer": "Vincent van Gogh",
+   "acceptable_answers": [],
+   "explanation": "Vincent van Gogh painted it in 1890.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Paul Gauguin, Leonardo da Vinci, Edvard Munch, Vincent van Gogh",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin,_Nafea_Faa_Ipoipo%3F_1892,_oil_on_canvas,_101_x_77_cm.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Paul Gauguin",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin,_Nafea_Faa_Ipoipo%3F_1892,_oil_on_canvas,_101_x_77_cm.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Leonardo da Vinci",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci,_Salvator_Mundi,_c.1500,_oil_on_walnut,_45.4_%C3%97_65.6_cm.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Edvard Munch",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_Scream_Pastel.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Vincent van Gogh",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Dr._Gachet.jpg"
+    }
+   ],
+   "file": "P0000868_f996bbe7.jpg"
+  },
+  "source": {
+   "title": "List of most expensive paintings",
+   "url": "https://en.wikipedia.org/wiki/List_of_most_expensive_paintings"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "رتّب هذه اللوحات حسب السعر الذي بيعت به (1990 إلى 2017)، الأغلى أولاً.",
+   "options": [
+    "C, B, A, D",
+    "C, B, D, A",
+    "B, A, D, C",
+    "B, A, C, D"
+   ],
+   "correct_answer": "B, A, C, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B سالفاتور مندي: 450 مليون دولار، A متى ستتزوجين؟: نحو 210 ملايين دولار، C الصرخة (باستيل): 120 مليون دولار، D الدكتور غاشيه: 82.5 مليون دولار.",
+   "hint": "A متى ستتزوجين؟، B سالفاتور مندي، C الصرخة (باستيل)، D الدكتور غاشيه.",
+   "bonus": {
+    "question": "من رسم لوحة «الدكتور غاشيه»؟",
+    "options": [
+     "كلود مونيه",
+     "بول سيزان",
+     "إدغار ديغا",
+     "فينسنت فان غوخ"
+    ],
+    "correct_answer": "فينسنت فان غوخ",
+    "acceptable_answers": [],
+    "explanation": "رسمها فينسنت فان غوخ عام 1890."
+   }
+  }
+ },
+ {
+  "id": "P0000869",
+  "points": 500,
+  "subject": "Rank: film legends by Oscars",
+  "type": "multiple_choice",
+  "question": "Rank these film legends by competitive Oscars won, most first.",
+  "options": [
+   "D, C, B, A",
+   "C, A, D, B",
+   "C, B, D, A",
+   "D, C, A, B"
+  ],
+  "correct_answer": "C, B, D, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Walt Disney: 22, B Katharine Hepburn: 4, D Ingrid Bergman: 3, A Audrey Hepburn: 1.",
+  "hint": "A Audrey Hepburn, B Katharine Hepburn, C Walt Disney, D Ingrid Bergman.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "For which film did Audrey Hepburn win her Oscar?",
+   "options": [
+    "Breakfast at Tiffany's",
+    "Roman Holiday",
+    "My Fair Lady",
+    "Sabrina"
+   ],
+   "correct_answer": "Roman Holiday",
+   "acceptable_answers": [],
+   "explanation": "She won it for Roman Holiday (1953), with Gregory Peck.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Bud Fraker (1916-2002) [1], Metro-Goldwyn-Mayer Studios ; Restored by Adam Cuerden, Boy Scouts of America, Whitey Schafer",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:AudreyKHepburn.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Bud Fraker (1916-2002) [1]",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:AudreyKHepburn.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Metro-Goldwyn-Mayer Studios ; Restored by Adam Cuerden",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Katharine_Hepburn_publicity_photograph.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Boy Scouts of America",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Walt_Disney_1946_(cropped2).JPG"
+    },
+    {
+     "label": "D",
+     "author": "Whitey Schafer",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ingrid_Bergman_by_Whitey_Schafer_1940.jpg"
+    }
+   ],
+   "file": "P0000869_d391e575.jpg"
+  },
+  "source": {
+   "title": "Walt Disney",
+   "url": "https://en.wikipedia.org/wiki/Walt_Disney"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "رتّب أساطير السينما هؤلاء حسب جوائز الأوسكار التنافسية، الأكثر أولاً.",
+   "options": [
+    "D, C, B, A",
+    "C, A, D, B",
+    "C, B, D, A",
+    "D, C, A, B"
+   ],
+   "correct_answer": "C, B, D, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C والت ديزني: 22، B كاثرين هيبورن: 4، D إنغريد برغمان: 3، A أودري هيبورن: 1.",
+   "hint": "A أودري هيبورن، B كاثرين هيبورن، C والت ديزني، D إنغريد برغمان.",
+   "bonus": {
+    "question": "عن أي فيلم فازت أودري هيبورن بالأوسكار؟",
+    "options": [
+     "إفطار عند تيفاني",
+     "عطلة رومانية",
+     "سيدتي الجميلة",
+     "سابرينا"
+    ],
+    "correct_answer": "عطلة رومانية",
+    "acceptable_answers": [],
+    "explanation": "فازت به عن «عطلة رومانية» (1953) مع غريغوري بيك."
+   }
+  }
+ }
+]

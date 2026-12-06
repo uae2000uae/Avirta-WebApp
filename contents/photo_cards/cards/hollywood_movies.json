@@ -1,0 +1,3528 @@
+[
+ {
+  "id": "P0000970",
+  "points": 100,
+  "subject": "Back to the Future",
+  "type": "text",
+  "question": "This car is a time machine. Which movie is it from?",
+  "options": [],
+  "correct_answer": "Back to the Future",
+  "acceptable_answers": [
+   "Back to the Future Part I",
+   "Back to the Future 1"
+  ],
+  "explanation": "It is the DeLorean from Back to the Future (1985), built into a time machine by Doc Brown.",
+  "hint": "The title says you are coming home to a time that has not happened yet.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "To which year does Marty travel by accident in this car?",
+   "options": [
+    "1885",
+    "1955",
+    "1945",
+    "1965"
+   ],
+   "correct_answer": "1955",
+   "acceptable_answers": [],
+   "explanation": "Marty goes from 1985 back to 1955 and meets his own parents as teenagers.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Ed g2s",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Delorean_DMC-12_Time_Machine_in_San_Francisco.JPG",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "file": "P0000970_9ad68ef4.jpg"
+  },
+  "source": {
+   "title": "Back to the Future",
+   "url": "https://en.wikipedia.org/wiki/Back_to_the_Future"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:56",
+  "ar": {
+   "question": "هذه السيارة آلة زمن. من أي فيلم هي؟",
+   "options": [],
+   "correct_answer": "العودة إلى المستقبل",
+   "acceptable_answers": [
+    "باك تو ذا فيوتشر",
+    "عودة إلى المستقبل",
+    "Back to the Future"
+   ],
+   "explanation": "إنها سيارة ديلوريان من فيلم «العودة إلى المستقبل» (1985)، وقد حوّلها الدكتور براون إلى آلة زمن.",
+   "hint": "عنوان الفيلم يتحدث عن الرجوع إلى زمن لم يأتِ بعد.",
+   "bonus": {
+    "question": "إلى أي عام يسافر مارتي بالخطأ في هذه السيارة؟",
+    "options": [
+     "1885",
+     "1955",
+     "1945",
+     "1965"
+    ],
+    "correct_answer": "1955",
+    "acceptable_answers": [],
+    "explanation": "ينتقل مارتي من عام 1985 إلى عام 1955، ويلتقي والديه وهما في سن المراهقة."
+   }
+  }
+ },
+ {
+  "id": "P0000971",
+  "points": 100,
+  "subject": "Ghostbusters",
+  "type": "multiple_choice",
+  "question": "Which movie team races to its jobs in this car?",
+  "options": [
+   "Men in Black",
+   "The A-Team",
+   "The Ghostbusters",
+   "The Incredibles"
+  ],
+  "correct_answer": "The Ghostbusters",
+  "acceptable_answers": [],
+  "explanation": "The car is called Ecto-1. It is an old Cadillac that carries the Ghostbusters around New York.",
+  "hint": "Look closely at the red sign on the door.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who sang the hit theme song of this 1984 movie?",
+   "options": [
+    "Lionel Richie",
+    "Stevie Wonder",
+    "Phil Collins",
+    "Ray Parker Jr."
+   ],
+   "correct_answer": "Ray Parker Jr.",
+   "acceptable_answers": [],
+   "explanation": "Ray Parker Jr. sang \"Ghostbusters\", and it reached number one.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 670,
+   "author": "allen watkin",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ecto_1_-_Wheels_2008.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000971_f9eca089.jpg"
+  },
+  "source": {
+   "title": "Ectomobile",
+   "url": "https://en.wikipedia.org/wiki/Ectomobile"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:56",
+  "ar": {
+   "question": "أي فريق سينمائي ينطلق إلى مهماته بهذه السيارة؟",
+   "options": [
+    "رجال في ملابس سوداء",
+    "الفريق إيه",
+    "صائدو الأشباح",
+    "الخارقون"
+   ],
+   "correct_answer": "صائدو الأشباح",
+   "acceptable_answers": [],
+   "explanation": "اسم السيارة «إكتو-1»، وهي كاديلاك قديمة تنقل صائدي الأشباح في نيويورك.",
+   "hint": "انظروا جيداً إلى الشعار الأحمر على الباب.",
+   "bonus": {
+    "question": "من غنّى الأغنية الشهيرة لهذا الفيلم عام 1984؟",
+    "options": [
+     "ليونيل ريتشي",
+     "ستيفي وندر",
+     "فيل كولينز",
+     "راي باركر جونيور"
+    ],
+    "correct_answer": "راي باركر جونيور",
+    "acceptable_answers": [],
+    "explanation": "غنّى راي باركر جونيور أغنية الفيلم، ووصلت إلى المركز الأول."
+   }
+  }
+ },
+ {
+  "id": "P0000972",
+  "points": 100,
+  "subject": "Jurassic Park",
+  "type": "multiple_choice",
+  "question": "What lives in the movie park where this jeep drives?",
+  "options": [
+   "Dinosaurs",
+   "Giant apes",
+   "Talking lions",
+   "Dragons"
+  ],
+  "correct_answer": "Dinosaurs",
+  "acceptable_answers": [],
+  "explanation": "This is the red and grey jeep of Jurassic Park (1993), where dinosaurs live again.",
+  "hint": "They had all died out millions of years ago.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This 1993 movie became the biggest earner in cinema history at that time.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. Jurassic Park beat the old record, and kept first place until Titanic.",
+   "points": 100
+  },
+  "photo": {
+   "width": 885,
+   "height": 750,
+   "author": "Pat Loika",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:LBCC_2013_-_Jurassic_Park_Jeep_Wrangler_Sahara_(11028192894).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "title logos removed, cropped",
+   "file": "P0000972_46d9ba15.jpg"
+  },
+  "source": {
+   "title": "Jurassic Park (film)",
+   "url": "https://en.wikipedia.org/wiki/Jurassic_Park_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:56",
+  "ar": {
+   "question": "ماذا يعيش في الحديقة السينمائية التي تسير فيها هذه السيارة؟",
+   "options": [
+    "ديناصورات",
+    "قردة عملاقة",
+    "أسود ناطقة",
+    "تنانين"
+   ],
+   "correct_answer": "ديناصورات",
+   "acceptable_answers": [],
+   "explanation": "هذه السيارة الحمراء والرمادية من فيلم «الحديقة الجوراسية» (1993) حيث تعود الديناصورات إلى الحياة.",
+   "hint": "انقرضت كلها قبل ملايين السنين.",
+   "bonus": {
+    "question": "أصبح هذا الفيلم عند عرضه عام 1993 الأعلى دخلاً في تاريخ السينما.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. حطّم «الحديقة الجوراسية» الرقم القياسي وبقي في الصدارة حتى جاء فيلم «تايتانيك»."
+   }
+  }
+ },
+ {
+  "id": "P0000973",
+  "points": 100,
+  "subject": "Home Alone",
+  "type": "multiple_choice",
+  "question": "Which family comedy was filmed at this house?",
+  "options": [
+   "Elf",
+   "Matilda",
+   "Jumanji",
+   "Home Alone"
+  ],
+  "correct_answer": "Home Alone",
+  "acceptable_answers": [],
+  "explanation": "This is the house in Winnetka, Illinois, that Kevin defends from two robbers in Home Alone (1990).",
+  "hint": "A boy fills the rooms with traps for two robbers.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "To which city does the family fly without the boy?",
+   "options": [
+    "Paris",
+    "London",
+    "Rome",
+    "Madrid"
+   ],
+   "correct_answer": "Paris",
+   "acceptable_answers": [],
+   "explanation": "The McCallisters fly to Paris for their holiday and leave Kevin behind.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Ben Schumin from Montgomery Village, Maryland, USA",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Home_Alone_house_-01-_(9807303934).jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "file": "P0000973_e9b4411c.jpg"
+  },
+  "source": {
+   "title": "Home Alone",
+   "url": "https://en.wikipedia.org/wiki/Home_Alone"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:56",
+  "ar": {
+   "question": "أي فيلم كوميدي عائلي شهير صُوِّر في هذا المنزل؟",
+   "options": [
+    "إلف",
+    "ماتيلدا",
+    "جومانجي",
+    "وحيد في المنزل"
+   ],
+   "correct_answer": "وحيد في المنزل",
+   "acceptable_answers": [],
+   "explanation": "هذا هو المنزل في ولاية إلينوي الذي يدافع عنه كيفن ضد لصّين في فيلم «وحيد في المنزل» (1990).",
+   "hint": "صبي يملأ الغرف بالفخاخ للإيقاع بلصّين.",
+   "bonus": {
+    "question": "إلى أي مدينة تسافر العائلة وتنسى ابنها؟",
+    "options": [
+     "باريس",
+     "لندن",
+     "روما",
+     "مدريد"
+    ],
+    "correct_answer": "باريس",
+    "acceptable_answers": [],
+    "explanation": "تسافر عائلة مكاليستر إلى باريس في العطلة وتترك كيفن وحده."
+   }
+  }
+ },
+ {
+  "id": "P0000974",
+  "points": 100,
+  "subject": "Harry Potter and the Philosopher's Stone",
+  "type": "multiple_choice",
+  "question": "Which school does the train behind this wall go to?",
+  "options": [
+   "Durmstrang",
+   "Hogwarts",
+   "Beauxbatons",
+   "Xavier's School"
+  ],
+  "correct_answer": "Hogwarts",
+  "acceptable_answers": [],
+  "explanation": "At King's Cross station in London, Harry Potter runs through the wall to reach the train to Hogwarts.",
+  "hint": "Harry, Ron and Hermione take this train.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In America, the first Harry Potter film has a different title.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. In the United States it is called Harry Potter and the Sorcerer's Stone.",
+   "points": 100
+  },
+  "photo": {
+   "width": 713,
+   "height": 1024,
+   "author": "Bert Seghers",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Platform_9_3-4_(King%27s_Cross_station,_London,_2014).jpg",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "edited": "cropped",
+   "file": "P0000974_d4c6ac2b.jpg"
+  },
+  "source": {
+   "title": "Harry Potter and the Philosopher's Stone (film)",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:56",
+  "ar": {
+   "question": "إلى أي مدرسة ينطلق القطار من خلف هذا الجدار؟",
+   "options": [
+    "دورمسترانغ",
+    "هوغوورتس",
+    "بوباتون",
+    "مدرسة إكزافييه"
+   ],
+   "correct_answer": "هوغوورتس",
+   "acceptable_answers": [],
+   "explanation": "في محطة كينغز كروس بلندن، يعبر هاري بوتر الجدار ليصل إلى القطار المتجه إلى هوغوورتس.",
+   "hint": "يركب هذا القطار هاري ورون وهيرميوني.",
+   "bonus": {
+    "question": "يحمل أول أفلام هاري بوتر عنواناً مختلفاً في أمريكا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. عنوانه في الولايات المتحدة يقول «حجر الساحر» بدلاً من «حجر الفيلسوف»."
+   }
+  }
+ },
+ {
+  "id": "P0000975",
+  "points": 100,
+  "subject": "Pirates of the Caribbean: The Curse of the Black Pearl",
+  "type": "text",
+  "question": "Which movie pirate captain is this fan dressed as?",
+  "options": [],
+  "correct_answer": "Jack Sparrow",
+  "acceptable_answers": [
+   "Captain Jack Sparrow",
+   "Sparrow"
+  ],
+  "explanation": "Captain Jack Sparrow first sailed in Pirates of the Caribbean: The Curse of the Black Pearl (2003).",
+  "hint": "His family name is a small brown bird.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The first film of this series is based on a novel.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. It is based on a ride in the Disney theme parks.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 830,
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Captain_Jack_Sparrow_(5764018454).jpg",
+   "focus": [
+    0.56,
+    0.35
+   ],
+   "file": "P0000975_b1530cd5.jpg"
+  },
+  "source": {
+   "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+   "url": "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:56",
+  "ar": {
+   "question": "بزيّ أي قبطان قراصنة سينمائي يظهر هذا المعجب؟",
+   "options": [],
+   "correct_answer": "جاك سبارو",
+   "acceptable_answers": [
+    "القبطان جاك سبارو",
+    "الكابتن جاك سبارو",
+    "سبارو",
+    "Jack Sparrow"
+   ],
+   "explanation": "ظهر القبطان جاك سبارو أول مرة في «قراصنة الكاريبي: لعنة اللؤلؤة السوداء» (2003).",
+   "hint": "اسم عائلته بالإنجليزية يعني طائراً صغيراً.",
+   "bonus": {
+    "question": "الفيلم الأول من هذه السلسلة مأخوذ من رواية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. الفيلم مأخوذ من لعبة في مدن ملاهي ديزني."
+   }
+  }
+ },
+ {
+  "id": "P0000976",
+  "points": 100,
+  "subject": "Spider-Man",
+  "type": "multiple_choice",
+  "question": "Who played this hero in the 2002 movie?",
+  "options": [
+   "Andrew Garfield",
+   "Tobey Maguire",
+   "Tom Holland",
+   "James Franco"
+  ],
+  "correct_answer": "Tobey Maguire",
+  "acceptable_answers": [],
+  "explanation": "Tobey Maguire was Peter Parker in Spider-Man (2002), directed by Sam Raimi.",
+  "hint": "His first name starts with a T, but he is not Tom.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who is the villain in that 2002 movie?",
+   "options": [
+    "Doctor Octopus",
+    "Venom",
+    "Green Goblin",
+    "Sandman"
+   ],
+   "correct_answer": "Green Goblin",
+   "acceptable_answers": [],
+   "explanation": "Willem Dafoe played the Green Goblin.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Cristian Bortes / bortescristian",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Madame_Tussauds_London_-_Spider-Man_statue.jpg",
+   "focus": [
+    0.53,
+    0.4
+   ],
+   "file": "P0000976_3308c105.jpg"
+  },
+  "source": {
+   "title": "Spider-Man (2002 film)",
+   "url": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:56",
+  "ar": {
+   "question": "من أدّى دور هذا البطل في فيلم عام 2002؟",
+   "options": [
+    "أندرو غارفيلد",
+    "توبي ماغواير",
+    "توم هولاند",
+    "جيمس فرانكو"
+   ],
+   "correct_answer": "توبي ماغواير",
+   "acceptable_answers": [],
+   "explanation": "أدّى توبي ماغواير دور بيتر باركر في فيلم «سبايدرمان» (2002) للمخرج سام ريمي.",
+   "hint": "يبدأ اسمه الأول بحرف التاء، لكنه ليس توم.",
+   "bonus": {
+    "question": "من هو الشرير في ذلك الفيلم؟",
+    "options": [
+     "دكتور أوكتوبوس",
+     "فينوم",
+     "الغوبلن الأخضر",
+     "رجل الرمال"
+    ],
+    "correct_answer": "الغوبلن الأخضر",
+    "acceptable_answers": [],
+    "explanation": "أدّى ويليم دافو دور الغوبلن الأخضر."
+   }
+  }
+ },
+ {
+  "id": "P0000977",
+  "points": 100,
+  "subject": "Cars",
+  "type": "multiple_choice",
+  "question": "What is the name of this movie race car?",
+  "options": [
+   "Chick Hicks",
+   "Doc Hudson",
+   "The King",
+   "Lightning McQueen"
+  ],
+  "correct_answer": "Lightning McQueen",
+  "acceptable_answers": [],
+  "explanation": "Lightning McQueen is the star of the Pixar film Cars (2006).",
+  "hint": "His first name flashes in a storm.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Actor Owen Wilson gives this car its voice in the English film.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. Owen Wilson is the voice of McQueen.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Broadbandito",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lightning_McQueen_at_Sonoma.jpg",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "edited": "name on the roof removed",
+   "file": "P0000977_f2394205.jpg"
+  },
+  "source": {
+   "title": "Cars (film)",
+   "url": "https://en.wikipedia.org/wiki/Cars_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:56",
+  "ar": {
+   "question": "ما اسم سيارة السباق السينمائية هذه؟",
+   "options": [
+    "تشيك هيكس",
+    "دوك هدسون",
+    "الملك",
+    "لايتنينغ ماكوين"
+   ],
+   "correct_answer": "لايتنينغ ماكوين",
+   "acceptable_answers": [],
+   "explanation": "لايتنينغ ماكوين هو بطل فيلم بيكسار «سيارات» (2006).",
+   "hint": "اسمه الأول بالإنجليزية يلمع في العاصفة.",
+   "bonus": {
+    "question": "الممثل أوين ويلسون هو صوت هذه السيارة في النسخة الإنجليزية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. أدّى أوين ويلسون صوت ماكوين."
+   }
+  }
+ },
+ {
+  "id": "P0000978",
+  "points": 100,
+  "subject": "E.T. the Extra-Terrestrial",
+  "type": "text",
+  "question": "Which 1982 movie is this little visitor from?",
+  "options": [],
+  "correct_answer": "E.T. the Extra-Terrestrial",
+  "acceptable_answers": [
+   "E.T.",
+   "ET",
+   "E.T. the Extraterrestrial"
+  ],
+  "explanation": "E.T. is the friendly alien who is left behind on Earth and becomes a friend of the boy Elliott.",
+  "hint": "People call the film by just two letters.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which director got the idea from his imaginary childhood friend?",
+   "options": [
+    "George Lucas",
+    "James Cameron",
+    "Robert Zemeckis",
+    "Steven Spielberg"
+   ],
+   "correct_answer": "Steven Spielberg",
+   "acceptable_answers": [],
+   "explanation": "Steven Spielberg invented an alien friend after his parents divorced, and E.T. grew from that.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Steven Miller",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Goodbye_E.T.jpg",
+   "focus": [
+    0.43,
+    0.45
+   ],
+   "file": "P0000978_4cb9aeaa.jpg"
+  },
+  "source": {
+   "title": "E.T. the Extra-Terrestrial",
+   "url": "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:56",
+  "ar": {
+   "question": "من أي فيلم عام 1982 جاء هذا الزائر الصغير؟",
+   "options": [],
+   "correct_answer": "إي تي",
+   "acceptable_answers": [
+    "إي.تي",
+    "اي تي",
+    "ET",
+    "E.T.",
+    "E.T. the Extra-Terrestrial"
+   ],
+   "explanation": "«إي تي» كائن فضائي لطيف تُرك على الأرض فصادق الصبي إليوت.",
+   "hint": "يُعرف الفيلم بحرفين فقط.",
+   "bonus": {
+    "question": "أي مخرج استوحى الفكرة من صديق خيالي في طفولته؟",
+    "options": [
+     "جورج لوكاس",
+     "جيمس كاميرون",
+     "روبرت زيميكس",
+     "ستيفن سبيلبرغ"
+    ],
+    "correct_answer": "ستيفن سبيلبرغ",
+    "acceptable_answers": [],
+    "explanation": "تخيّل ستيفن سبيلبرغ صديقاً فضائياً بعد انفصال والديه، ومنه وُلد الفيلم."
+   }
+  }
+ },
+ {
+  "id": "P0000979",
+  "points": 100,
+  "subject": "Iron Man",
+  "type": "multiple_choice",
+  "question": "Which film character invented these suits?",
+  "options": [
+   "Tony Stark",
+   "Bruce Wayne",
+   "Bruce Banner",
+   "Peter Parker"
+  ],
+  "correct_answer": "Tony Stark",
+  "acceptable_answers": [],
+  "explanation": "Tony Stark built his first armour to escape his kidnappers, and became Iron Man.",
+  "hint": "He is played by Robert Downey Jr.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The first film about this hero came out after The Avengers.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. Iron Man (2008) was the very first film of the Marvel Cinematic Universe.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 749,
+   "author": "Higher Further Faster",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Iron_Man%27s_Armor_(2024_Exhibition).jpg",
+   "focus": [
+    0.52,
+    0.35
+   ],
+   "edited": "cropped",
+   "file": "P0000979_9bc5c15f.jpg"
+  },
+  "source": {
+   "title": "Iron Man (2008 film)",
+   "url": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:56",
+  "ar": {
+   "question": "أي شخصية سينمائية اخترعت هذه البدلات؟",
+   "options": [
+    "توني ستارك",
+    "بروس واين",
+    "بروس بانر",
+    "بيتر باركر"
+   ],
+   "correct_answer": "توني ستارك",
+   "acceptable_answers": [],
+   "explanation": "صنع توني ستارك درعه الأولى ليهرب من خاطفيه، فأصبح «الرجل الحديدي».",
+   "hint": "يؤدي دوره روبرت داوني جونيور.",
+   "bonus": {
+    "question": "عُرض أول فيلم عن هذا البطل بعد فيلم «المنتقمون».",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. فيلم «الرجل الحديدي» (2008) هو أول أفلام عالم مارفل السينمائي."
+   }
+  }
+ },
+ {
+  "id": "P0000980",
+  "points": 100,
+  "subject": "Avatar",
+  "type": "multiple_choice",
+  "question": "This theme park copies a movie world. Which one?",
+  "options": [
+   "Wakanda",
+   "Middle-earth",
+   "Pandora",
+   "Tatooine"
+  ],
+  "correct_answer": "Pandora",
+  "acceptable_answers": [],
+  "explanation": "These floating mountains of Pandora, from Avatar (2009), stand at Disney's Animal Kingdom in Florida.",
+  "hint": "Tall blue people live there.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What do humans want to mine in that world?",
+   "options": [
+    "Vibranium",
+    "Unobtanium",
+    "Kryptonite",
+    "Gold"
+   ],
+   "correct_answer": "Unobtanium",
+   "acceptable_answers": [],
+   "explanation": "In Avatar, people come for the valuable mineral unobtanium.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Theme Park Tourist",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Floating_Mountain_(34537473301).jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0000980_9dd699e0.jpg"
+  },
+  "source": {
+   "title": "Pandora – The World of Avatar",
+   "url": "https://en.wikipedia.org/wiki/Pandora_%E2%80%93_The_World_of_Avatar"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:56",
+  "ar": {
+   "question": "هذه الملاهي تقلّد عالماً سينمائياً. ما هو؟",
+   "options": [
+    "واكاندا",
+    "الأرض الوسطى",
+    "باندورا",
+    "تاتوين"
+   ],
+   "correct_answer": "باندورا",
+   "acceptable_answers": [],
+   "explanation": "هذه جبال باندورا الطائرة من فيلم «أفاتار» (2009)، وتوجد في حديقة ديزني بولاية فلوريدا.",
+   "hint": "يعيش فيه قوم طوال زرق البشرة.",
+   "bonus": {
+    "question": "ما المعدن الذي يريد البشر استخراجه من ذلك العالم؟",
+    "options": [
+     "فيبرانيوم",
+     "أنوبتانيوم",
+     "كريبتونايت",
+     "الذهب"
+    ],
+    "correct_answer": "أنوبتانيوم",
+    "acceptable_answers": [],
+    "explanation": "في فيلم «أفاتار» يأتي البشر طمعاً في معدن ثمين اسمه «أنوبتانيوم»."
+   }
+  }
+ },
+ {
+  "id": "P0000981",
+  "points": 100,
+  "subject": "Toy Story",
+  "type": "true_false",
+  "question": "This famous movie toy is named Woody.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "He is Buzz Lightyear, the space toy of Toy Story (1995). Woody is the cowboy.",
+  "hint": "One of the two friends is a cowboy. Is this one?",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who gives this toy its voice in the English film?",
+   "options": [
+    "Tom Hanks",
+    "Billy Crystal",
+    "Tim Allen",
+    "Jim Carrey"
+   ],
+   "correct_answer": "Tim Allen",
+   "acceptable_answers": [],
+   "explanation": "Tim Allen is the voice of Buzz. Billy Crystal was asked and said no.",
+   "points": 100
+  },
+  "photo": {
+   "width": 600,
+   "height": 800,
+   "author": "Edo-biscuit",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Buzz_Lightyear_sculpture_of_Toy_Story_Hotel_Shanghai.jpg",
+   "focus": [
+    0.42,
+    0.25
+   ],
+   "edited": "cropped",
+   "file": "P0000981_d08043f8.jpg"
+  },
+  "source": {
+   "title": "Toy Story",
+   "url": "https://en.wikipedia.org/wiki/Toy_Story"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:56",
+  "ar": {
+   "question": "اسم هذه اللعبة السينمائية الشهيرة «وودي».",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذا «باز لايتيير»، لعبة الفضاء في «حكاية لعبة» (1995). أما وودي فهو راعي البقر.",
+   "hint": "أحد الصديقين راعي بقر. فهل هذا هو؟",
+   "bonus": {
+    "question": "من أدّى صوت هذه اللعبة في النسخة الإنجليزية؟",
+    "options": [
+     "توم هانكس",
+     "بيلي كريستال",
+     "تيم ألين",
+     "جيم كاري"
+    ],
+    "correct_answer": "تيم ألين",
+    "acceptable_answers": [],
+    "explanation": "أدّى تيم ألين صوت باز، بعد أن رفض بيلي كريستال الدور."
+   }
+  }
+ },
+ {
+  "id": "P0000982",
+  "points": 100,
+  "subject": "Transformers",
+  "type": "multiple_choice",
+  "question": "In the 2007 movie, which robot does this car turn into?",
+  "options": [
+   "Optimus Prime",
+   "Megatron",
+   "Barricade",
+   "Bumblebee"
+  ],
+  "correct_answer": "Bumblebee",
+  "acceptable_answers": [],
+  "explanation": "In Transformers (2007), Sam's yellow Camaro is really the robot Bumblebee.",
+  "hint": "Its colours are those of an insect.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In the old cartoon, this robot also turned into a Camaro.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. In the first toys and cartoon he was a small yellow Volkswagen Beetle.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "TaurusEmerald",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2007_Chevrolet_Camaro_Concept_Prop_Car_Bumblebee_Transformers_Petersen_Automotive_Museum.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "file": "P0000982_101c30d4.jpg"
+  },
+  "source": {
+   "title": "Transformers (film)",
+   "url": "https://en.wikipedia.org/wiki/Transformers_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "في فيلم عام 2007، إلى أي روبوت تتحول هذه السيارة؟",
+   "options": [
+    "أوبتيموس برايم",
+    "ميغاترون",
+    "باريكيد",
+    "بامبلبي"
+   ],
+   "correct_answer": "بامبلبي",
+   "acceptable_answers": [],
+   "explanation": "في فيلم «المتحولون» (2007)، سيارة سام الصفراء هي في الحقيقة الروبوت بامبلبي.",
+   "hint": "ألوانه تشبه ألوان حشرة.",
+   "bonus": {
+    "question": "في الرسوم المتحركة القديمة كان هذا الروبوت يتحول أيضاً إلى كامارو.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. في الألعاب والرسوم الأولى كان سيارة فولكس فاغن «خنفساء» صفراء صغيرة."
+   }
+  }
+ },
+ {
+  "id": "P0000983",
+  "points": 100,
+  "subject": "Frozen",
+  "type": "text",
+  "question": "Which Disney queen is this performer playing?",
+  "options": [],
+  "correct_answer": "Elsa",
+  "acceptable_answers": [
+   "Queen Elsa"
+  ],
+  "explanation": "Elsa is the snow queen of Frozen (2013), a film inspired by a Hans Christian Andersen tale.",
+  "hint": "She can turn everything to ice.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the name of the talking snowman in her movie?",
+   "options": [
+    "Olaf",
+    "Sven",
+    "Hans",
+    "Kristoff"
+   ],
+   "correct_answer": "Olaf",
+   "acceptable_answers": [],
+   "explanation": "Olaf is the cheerful snowman. Sven is the reindeer.",
+   "points": 100
+  },
+  "photo": {
+   "width": 853,
+   "height": 780,
+   "author": "Another one of my pictures: This photograph was taken by Medium69 (William Crochot) and released under the license state",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Elsa_-_La_Reine_des_neiges_-_20150804_15h20_(10905).jpg",
+   "focus": [
+    0.48,
+    0.3
+   ],
+   "edited": "cropped",
+   "file": "P0000983_7e1123f3.jpg"
+  },
+  "source": {
+   "title": "Frozen (2013 film)",
+   "url": "https://en.wikipedia.org/wiki/Frozen_(2013_film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "أي ملكة من ملكات ديزني تمثّلها هذه المؤدية؟",
+   "options": [],
+   "correct_answer": "إلسا",
+   "acceptable_answers": [
+    "السا",
+    "الملكة إلسا",
+    "إيلسا",
+    "Elsa"
+   ],
+   "explanation": "إلسا هي ملكة الثلج في فيلم «فروزن» (2013) المستوحى من حكاية للكاتب أندرسن.",
+   "hint": "تستطيع أن تحوّل كل شيء إلى جليد.",
+   "bonus": {
+    "question": "ما اسم رجل الثلج الناطق في فيلمها؟",
+    "options": [
+     "أولاف",
+     "سفين",
+     "هانز",
+     "كريستوف"
+    ],
+    "correct_answer": "أولاف",
+    "acceptable_answers": [],
+    "explanation": "أولاف هو رجل الثلج المرح، أما سفين فهو الرنّة."
+   }
+  }
+ },
+ {
+  "id": "P0000984",
+  "points": 100,
+  "subject": "The Lord of the Rings: The Fellowship of the Ring",
+  "type": "multiple_choice",
+  "question": "In the movies, who lives in this house in the hill?",
+  "options": [
+   "A troll",
+   "An elf",
+   "A hobbit",
+   "A dwarf"
+  ],
+  "correct_answer": "A hobbit",
+  "acceptable_answers": [],
+  "explanation": "This is Bag End, the hobbit home in The Lord of the Rings. The film set can be visited.",
+  "hint": "Frodo is one of them.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country was this movie village built?",
+   "options": [
+    "New Zealand",
+    "Ireland",
+    "Scotland",
+    "Iceland"
+   ],
+   "correct_answer": "New Zealand",
+   "acceptable_answers": [],
+   "explanation": "Hobbiton stands on a family farm near Matamata in New Zealand.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 678,
+   "author": "Joe Ross from Lansing, Michigan",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bag_End,_Bilbo_Baggins_House,_Hobbiton_Movie_Set,_Matamata,_New_Zealand_2016_(50797408707).jpg",
+   "focus": [
+    0.53,
+    0.5
+   ],
+   "file": "P0000984_4f99b1e8.jpg"
+  },
+  "source": {
+   "title": "Hobbiton Movie Set",
+   "url": "https://en.wikipedia.org/wiki/Hobbiton_Movie_Set"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "من يسكن في الأفلام هذا البيت المبني داخل التل؟",
+   "options": [
+    "غول",
+    "إلف",
+    "هوبيت",
+    "قزم"
+   ],
+   "correct_answer": "هوبيت",
+   "acceptable_answers": [],
+   "explanation": "هذا بيت الهوبيت «باغ إند» في أفلام «سيد الخواتم»، ويمكن زيارة موقع التصوير.",
+   "hint": "فرودو واحد منهم.",
+   "bonus": {
+    "question": "في أي بلد بُنيت هذه القرية السينمائية؟",
+    "options": [
+     "نيوزيلندا",
+     "أيرلندا",
+     "اسكتلندا",
+     "آيسلندا"
+    ],
+    "correct_answer": "نيوزيلندا",
+    "acceptable_answers": [],
+    "explanation": "تقع القرية في مزرعة عائلية قرب ماتاماتا في نيوزيلندا."
+   }
+  }
+ },
+ {
+  "id": "P0000985",
+  "points": 200,
+  "subject": "Batman (1989)",
+  "type": "multiple_choice",
+  "question": "Who played the hero that drove this car in 1989?",
+  "options": [
+   "Michael Keaton",
+   "Val Kilmer",
+   "George Clooney",
+   "Christian Bale"
+  ],
+  "correct_answer": "Michael Keaton",
+  "acceptable_answers": [],
+  "explanation": "This is the Batmobile of the 1989 film Batman, with Michael Keaton in the mask.",
+  "hint": "His first and last names start with M and K.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who played the Joker in that film?",
+   "options": [
+    "Heath Ledger",
+    "Jim Carrey",
+    "Jack Nicholson",
+    "Danny DeVito"
+   ],
+   "correct_answer": "Jack Nicholson",
+   "acceptable_answers": [],
+   "explanation": "Jack Nicholson played the Joker in 1989.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 645,
+   "author": "TaurusEmerald",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1989_Batmobile_Petersen_Automotive_Museum.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "edited": "sign removed",
+   "file": "P0000985_dc95689a.jpg"
+  },
+  "source": {
+   "title": "Batman (1989 film)",
+   "url": "https://en.wikipedia.org/wiki/Batman_(1989_film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "من أدّى دور البطل الذي قاد هذه السيارة عام 1989؟",
+   "options": [
+    "مايكل كيتون",
+    "فال كيلمر",
+    "جورج كلوني",
+    "كريستيان بيل"
+   ],
+   "correct_answer": "مايكل كيتون",
+   "acceptable_answers": [],
+   "explanation": "هذه سيارة باتمان من فيلم عام 1989 الذي لعب بطولته مايكل كيتون.",
+   "hint": "يبدأ اسمه الأول بحرف الميم واسم عائلته بحرف الكاف.",
+   "bonus": {
+    "question": "من أدّى دور الجوكر في ذلك الفيلم؟",
+    "options": [
+     "هيث ليدجر",
+     "جيم كاري",
+     "جاك نيكلسون",
+     "داني ديفيتو"
+    ],
+    "correct_answer": "جاك نيكلسون",
+    "acceptable_answers": [],
+    "explanation": "أدّى جاك نيكلسون دور الجوكر عام 1989."
+   }
+  }
+ },
+ {
+  "id": "P0000986",
+  "points": 200,
+  "subject": "The Dark Knight",
+  "type": "text",
+  "question": "Which superhero rides this machine?",
+  "options": [],
+  "correct_answer": "Batman",
+  "acceptable_answers": [
+   "The Batman",
+   "The Dark Knight"
+  ],
+  "explanation": "It is the Batpod, the motorbike that Batman rides in The Dark Knight (2008).",
+  "hint": "In real life he is the rich Bruce Wayne.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Tim Burton directed the 2008 film with this machine.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. The Dark Knight was directed by Christopher Nolan.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Tokumeigakarinoaoshima",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BATPOD_in_The_Dark_Knight_(1).jpg",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "file": "P0000986_f02ed3bb.jpg"
+  },
+  "source": {
+   "title": "The Dark Knight",
+   "url": "https://en.wikipedia.org/wiki/The_Dark_Knight"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "أي بطل خارق يقود هذه الآلة؟",
+   "options": [],
+   "correct_answer": "باتمان",
+   "acceptable_answers": [
+    "الرجل الوطواط",
+    "الوطواط",
+    "بات مان",
+    "فارس الظلام",
+    "Batman"
+   ],
+   "explanation": "إنها «باتبود»، الدراجة التي يقودها باتمان في فيلم «فارس الظلام» (2008).",
+   "hint": "هو في حياته العادية الثري بروس واين.",
+   "bonus": {
+    "question": "تيم برتون هو مخرج فيلم عام 2008 الذي ظهرت فيه هذه الآلة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. مخرج «فارس الظلام» هو كريستوفر نولان."
+   }
+  }
+ },
+ {
+  "id": "P0000987",
+  "points": 200,
+  "subject": "Joker",
+  "type": "multiple_choice",
+  "question": "Which film character danced down these steps?",
+  "options": [
+   "Rocky Balboa",
+   "The Joker",
+   "Mary Poppins",
+   "Willy Wonka"
+  ],
+  "correct_answer": "The Joker",
+  "acceptable_answers": [],
+  "explanation": "These steps in the Bronx, New York, are now called the Joker Stairs after the 2019 film.",
+  "hint": "He wore a bright suit and clown make-up.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who played that character in the 2019 movie?",
+   "options": [
+    "Jared Leto",
+    "Robert De Niro",
+    "Willem Dafoe",
+    "Joaquin Phoenix"
+   ],
+   "correct_answer": "Joaquin Phoenix",
+   "acceptable_answers": [],
+   "explanation": "Joaquin Phoenix played Arthur Fleck, the man who becomes the Joker.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 938,
+   "author": "Moviebuff1921",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jokerstairstourists.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "edited": "cropped",
+   "file": "P0000987_97032736.jpg"
+  },
+  "source": {
+   "title": "Joker Stairs",
+   "url": "https://en.wikipedia.org/wiki/Joker_Stairs"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "أي شخصية سينمائية رقصت على هذه الدرجات؟",
+   "options": [
+    "روكي بالبوا",
+    "الجوكر",
+    "ماري بوبينز",
+    "ويلي وونكا"
+   ],
+   "correct_answer": "الجوكر",
+   "acceptable_answers": [],
+   "explanation": "هذه الدرجات في حي برونكس بنيويورك صارت تسمى «درج الجوكر» بعد فيلم عام 2019.",
+   "hint": "كان يرتدي بدلة زاهية ويضع مكياج مهرج.",
+   "bonus": {
+    "question": "من أدّى تلك الشخصية في فيلم عام 2019؟",
+    "options": [
+     "جاريد ليتو",
+     "روبرت دي نيرو",
+     "ويليم دافو",
+     "خواكين فينيكس"
+    ],
+    "correct_answer": "خواكين فينيكس",
+    "acceptable_answers": [],
+    "explanation": "أدّى خواكين فينيكس دور آرثر فليك الذي يتحول إلى الجوكر."
+   }
+  }
+ },
+ {
+  "id": "P0000988",
+  "points": 200,
+  "subject": "Forrest Gump",
+  "type": "multiple_choice",
+  "question": "Which movie hero ran along this road?",
+  "options": [
+   "Forrest Gump",
+   "Rocky Balboa",
+   "Mad Max",
+   "Jason Bourne"
+  ],
+  "correct_answer": "Forrest Gump",
+  "acceptable_answers": [],
+  "explanation": "The long run in Forrest Gump (1994) was partly filmed here, at Monument Valley in Utah.",
+  "hint": "Tom Hanks played him.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This film won the Oscar for Best Picture.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. It won six Oscars, and Best Picture was one of them.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 640,
+   "author": "King of Hearts",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Forrest_Gump_Point_Monument_Valley_November_2018_001.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000988_bfaebf73.jpg"
+  },
+  "source": {
+   "title": "Forrest Gump",
+   "url": "https://en.wikipedia.org/wiki/Forrest_Gump"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "أي بطل سينمائي ركض على هذا الطريق؟",
+   "options": [
+    "فورست غامب",
+    "روكي بالبوا",
+    "ماكس المجنون",
+    "جيسون بورن"
+   ],
+   "correct_answer": "فورست غامب",
+   "acceptable_answers": [],
+   "explanation": "صُوّر جزء من الركض الطويل في فيلم «فورست غامب» (1994) هنا في وادي النصب بولاية يوتا.",
+   "hint": "أدّى دوره توم هانكس.",
+   "bonus": {
+    "question": "فاز هذا الفيلم بجائزة الأوسكار لأفضل فيلم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. فاز بست جوائز أوسكار، منها جائزة أفضل فيلم."
+   }
+  }
+ },
+ {
+  "id": "P0000989",
+  "points": 200,
+  "subject": "Harry Potter and the Chamber of Secrets",
+  "type": "multiple_choice",
+  "question": "Which two friends fly to school in this movie car?",
+  "options": [
+   "Harry and Hermione",
+   "Fred and George",
+   "Ron and Neville",
+   "Harry and Ron"
+  ],
+  "correct_answer": "Harry and Ron",
+  "acceptable_answers": [],
+  "explanation": "It is the Weasley family's flying Ford Anglia from Harry Potter and the Chamber of Secrets (2002).",
+  "hint": "They are two boys who could not get to their train.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the flying car crash into at the school?",
+   "options": [
+    "A lake",
+    "A tree",
+    "A tower",
+    "A bridge"
+   ],
+   "correct_answer": "A tree",
+   "acceptable_answers": [],
+   "explanation": "They crash into the Whomping Willow, a magic tree.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "sv1ambo",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Anglia_105E_Deluxe_sedan_-_Harry_Potter_Flying_Car_(6940516983).jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "file": "P0000989_af927696.jpg"
+  },
+  "source": {
+   "title": "Harry Potter and the Chamber of Secrets (film)",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "أي صديقين يطيران إلى المدرسة بهذه السيارة السينمائية؟",
+   "options": [
+    "هاري وهيرميوني",
+    "فريد وجورج",
+    "رون ونيفيل",
+    "هاري ورون"
+   ],
+   "correct_answer": "هاري ورون",
+   "acceptable_answers": [],
+   "explanation": "إنها سيارة عائلة ويزلي الطائرة من فيلم «هاري بوتر وحجرة الأسرار» (2002).",
+   "hint": "هما ولدان لم يتمكنا من الوصول إلى القطار.",
+   "bonus": {
+    "question": "بماذا تصطدم السيارة الطائرة في المدرسة؟",
+    "options": [
+     "بحيرة",
+     "شجرة",
+     "برج",
+     "جسر"
+    ],
+    "correct_answer": "شجرة",
+    "acceptable_answers": [],
+    "explanation": "تصطدم السيارة بشجرة صفصاف سحرية."
+   }
+  }
+ },
+ {
+  "id": "P0000990",
+  "points": 200,
+  "subject": "The Matrix",
+  "type": "text",
+  "question": "Which science-fiction film series gave us this coat and tiny glasses?",
+  "options": [],
+  "correct_answer": "The Matrix",
+  "acceptable_answers": [
+   "Matrix"
+  ],
+  "explanation": "Laurence Fishburne wore it as Morpheus, a hero of the Matrix films since 1999.",
+  "hint": "Keanu Reeves learns that the world is only a computer program.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which pill shows Neo the truth in the first film?",
+   "options": [
+    "The blue one",
+    "The green one",
+    "The red one",
+    "The white one"
+   ],
+   "correct_answer": "The red one",
+   "acceptable_answers": [],
+   "explanation": "The red pill shows the truth. The blue one takes you back to normal life.",
+   "points": 100
+  },
+  "photo": {
+   "width": 853,
+   "height": 940,
+   "author": "Fred Cherrygarden",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Morpheus_Costume.jpg",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "edited": "cropped",
+   "file": "P0000990_899a29ae.jpg"
+  },
+  "source": {
+   "title": "The Matrix",
+   "url": "https://en.wikipedia.org/wiki/The_Matrix"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "من أي سلسلة أفلام خيال علمي هذا المعطف والنظارة الصغيرة؟",
+   "options": [],
+   "correct_answer": "ذا ماتريكس",
+   "acceptable_answers": [
+    "ماتريكس",
+    "المصفوفة",
+    "Matrix",
+    "The Matrix"
+   ],
+   "explanation": "ارتدى لورنس فيشبورن هذا الزي في دور مورفيوس، أحد أبطال أفلام «ذا ماتريكس» منذ عام 1999.",
+   "hint": "يكتشف كيانو ريفز أن العالم مجرد برنامج حاسوب.",
+   "bonus": {
+    "question": "أي حبة تكشف الحقيقة لنيو في الفيلم الأول؟",
+    "options": [
+     "الزرقاء",
+     "الخضراء",
+     "الحمراء",
+     "البيضاء"
+    ],
+    "correct_answer": "الحمراء",
+    "acceptable_answers": [],
+    "explanation": "الحبة الحمراء تكشف الحقيقة، والزرقاء تعيدك إلى حياتك العادية."
+   }
+  }
+ },
+ {
+  "id": "P0000991",
+  "points": 200,
+  "subject": "Maleficent",
+  "type": "multiple_choice",
+  "question": "Who played this horned fairy in the 2014 movie?",
+  "options": [
+   "Charlize Theron",
+   "Angelina Jolie",
+   "Nicole Kidman",
+   "Elle Fanning"
+  ],
+  "correct_answer": "Angelina Jolie",
+  "acceptable_answers": [],
+  "explanation": "The fan is dressed as Maleficent, whom Angelina Jolie played in 2014.",
+  "hint": "She was also in Gone in 60 Seconds.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The movie retells the story of Snow White.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. It retells Sleeping Beauty from the side of the dark fairy.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1016,
+   "height": 870,
+   "author": "Amy from United States",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2014_Dragon_Con_Cosplay_-_Maleficent_(14937417038).jpg",
+   "focus": [
+    0.48,
+    0.3
+   ],
+   "edited": "cropped",
+   "file": "P0000991_6e408556.jpg"
+  },
+  "source": {
+   "title": "Maleficent (film)",
+   "url": "https://en.wikipedia.org/wiki/Maleficent_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "من أدّت دور هذه الجنية ذات القرنين في فيلم عام 2014؟",
+   "options": [
+    "تشارليز ثيرون",
+    "أنجلينا جولي",
+    "نيكول كيدمان",
+    "إيل فانينغ"
+   ],
+   "correct_answer": "أنجلينا جولي",
+   "acceptable_answers": [],
+   "explanation": "ترتدي المعجبة زي ماليفيسنت التي أدّت دورها أنجلينا جولي عام 2014.",
+   "hint": "شاركت أيضاً في فيلم «رحل في ستين ثانية».",
+   "bonus": {
+    "question": "يعيد الفيلم رواية قصة «بياض الثلج».",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. يعيد رواية «الجميلة النائمة» من وجهة نظر الجنية الشريرة."
+   }
+  }
+ },
+ {
+  "id": "P0000992",
+  "points": 200,
+  "subject": "Alice in Wonderland",
+  "type": "text",
+  "question": "Which Alice in Wonderland character is this fan dressed as?",
+  "options": [],
+  "correct_answer": "The Mad Hatter",
+  "acceptable_answers": [
+   "Mad Hatter",
+   "The Hatter",
+   "Hatter"
+  ],
+  "explanation": "He is the Mad Hatter as seen in Alice in Wonderland (2010).",
+  "hint": "His name tells you what he makes for a living.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Jim Carrey played him in the 2010 movie.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. Johnny Depp played the part, in a film by Tim Burton.",
+   "points": 100
+  },
+  "photo": {
+   "width": 720,
+   "height": 840,
+   "author": "Miguel Discart",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cosplay_of_the_Mad_Hatter_at_Japan_Expo_2016_(27684075694).jpg",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "edited": "cropped",
+   "file": "P0000992_a311a40d.jpg"
+  },
+  "source": {
+   "title": "Alice in Wonderland (2010 film)",
+   "url": "https://en.wikipedia.org/wiki/Alice_in_Wonderland_(2010_film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "بزيّ أي شخصية من «أليس في بلاد العجائب» يظهر هذا المعجب؟",
+   "options": [],
+   "correct_answer": "صانع القبعات المجنون",
+   "acceptable_answers": [
+    "صانع القبعات",
+    "ماد هاتر",
+    "Mad Hatter",
+    "Hatter",
+    "The Mad Hatter"
+   ],
+   "explanation": "إنه صانع القبعات المجنون كما ظهر في «أليس في بلاد العجائب» (2010).",
+   "hint": "اسمه يدل على الشيء الذي يصنعه.",
+   "bonus": {
+    "question": "أدّى جيم كاري دوره في فيلم عام 2010.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. أدّى الدور جوني ديب في فيلم من إخراج تيم برتون."
+   }
+  }
+ },
+ {
+  "id": "P0000993",
+  "points": 200,
+  "subject": "Charlie and the Chocolate Factory",
+  "type": "multiple_choice",
+  "question": "Who played this strange factory owner in the 2005 movie?",
+  "options": [
+   "Gene Wilder",
+   "Jim Carrey",
+   "Johnny Depp",
+   "Robin Williams"
+  ],
+  "correct_answer": "Johnny Depp",
+  "acceptable_answers": [],
+  "explanation": "The costume is Willy Wonka from Charlie and the Chocolate Factory (2005), played by Johnny Depp.",
+  "hint": "He was also a pirate captain.",
+  "bonus": {
+   "type": "true_false",
+   "question": "One single actor played all the little factory workers.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. Deep Roy played every Oompa-Loompa, one by one.",
+   "points": 100
+  },
+  "photo": {
+   "width": 700,
+   "height": 840,
+   "author": "Omarukai from Paris, France",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Willy_Wonka_cosplay.jpg",
+   "focus": [
+    0.45,
+    0.2
+   ],
+   "edited": "cropped",
+   "file": "P0000993_4f5277ea.jpg"
+  },
+  "source": {
+   "title": "Charlie and the Chocolate Factory (film)",
+   "url": "https://en.wikipedia.org/wiki/Charlie_and_the_Chocolate_Factory_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "من أدّى دور صاحب المصنع الغريب هذا في فيلم عام 2005؟",
+   "options": [
+    "جين وايلدر",
+    "جيم كاري",
+    "جوني ديب",
+    "روبن ويليامز"
+   ],
+   "correct_answer": "جوني ديب",
+   "acceptable_answers": [],
+   "explanation": "هذا زي ويلي وونكا من «تشارلي ومصنع الشوكولاتة» (2005)، وقد أدّى دوره جوني ديب.",
+   "hint": "أدّى أيضاً دور قبطان قراصنة.",
+   "bonus": {
+    "question": "ممثل واحد فقط أدّى أدوار جميع عمال المصنع الصغار.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. أدّى ديب روي أدوار جميع عمال «الأومبا لومبا» واحداً واحداً."
+   }
+  }
+ },
+ {
+  "id": "P0000994",
+  "points": 200,
+  "subject": "The Mask",
+  "type": "text",
+  "question": "Which 1994 comedy is this green face from?",
+  "options": [],
+  "correct_answer": "The Mask",
+  "acceptable_answers": [
+   "Mask"
+  ],
+  "explanation": "In The Mask, Jim Carrey turns into this green trickster with cartoon powers.",
+  "hint": "The title is the thing he puts on his face.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is his job when his face is not green?",
+   "options": [
+    "Bank clerk",
+    "Teacher",
+    "Taxi driver",
+    "Postman"
+   ],
+   "correct_answer": "Bank clerk",
+   "acceptable_answers": [],
+   "explanation": "Stanley Ipkiss is a shy bank teller.",
+   "points": 100
+  },
+  "photo": {
+   "width": 720,
+   "height": 840,
+   "author": "Miguel Discart / Kiri Karma",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Japan_Expo_2024_-_Cosplay_of_The_Mask.jpg",
+   "focus": [
+    0.6,
+    0.25
+   ],
+   "edited": "cropped",
+   "file": "P0000994_480fafc5.jpg"
+  },
+  "source": {
+   "title": "The Mask (1994 film)",
+   "url": "https://en.wikipedia.org/wiki/The_Mask_(1994_film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "من أي فيلم كوميدي عام 1994 هذا الوجه الأخضر؟",
+   "options": [],
+   "correct_answer": "القناع",
+   "acceptable_answers": [
+    "ذا ماسك",
+    "قناع",
+    "Mask",
+    "The Mask"
+   ],
+   "explanation": "في فيلم «القناع» يتحول جيم كاري إلى هذا المشاغب الأخضر ذي القدرات الكرتونية.",
+   "hint": "العنوان هو الشيء الذي يضعه على وجهه.",
+   "bonus": {
+    "question": "ما وظيفته عندما لا يكون وجهه أخضر؟",
+    "options": [
+     "موظف بنك",
+     "معلّم",
+     "سائق أجرة",
+     "ساعي بريد"
+    ],
+    "correct_answer": "موظف بنك",
+    "acceptable_answers": [],
+    "explanation": "ستانلي إبكيس موظف بنك خجول."
+   }
+  }
+ },
+ {
+  "id": "P0000995",
+  "points": 200,
+  "subject": "Captain America: The First Avenger",
+  "type": "multiple_choice",
+  "question": "In the movies, which metal is this shield made of?",
+  "options": [
+   "Adamantium",
+   "Mithril",
+   "Vibranium",
+   "Titanium"
+  ],
+  "correct_answer": "Vibranium",
+  "acceptable_answers": [],
+  "explanation": "Captain America's shield is made of vibranium, a rare metal that is almost impossible to break.",
+  "hint": "It is an invented metal whose name sounds like shaking.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In his very first comic book, this hero already had a round shield.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. The first one, in 1941, was pointed like a knight's shield. It became round in issue 2.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Fred Cherrygarden",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Captain_America%E2%80%99s_Shield.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000995_5c5cf675.jpg"
+  },
+  "source": {
+   "title": "Captain America: The First Avenger",
+   "url": "https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "من أي معدن صُنع هذا الدرع في الأفلام؟",
+   "options": [
+    "أدمانتيوم",
+    "ميثريل",
+    "فيبرانيوم",
+    "تيتانيوم"
+   ],
+   "correct_answer": "فيبرانيوم",
+   "acceptable_answers": [],
+   "explanation": "درع كابتن أمريكا مصنوع من الفيبرانيوم، وهو معدن خيالي نادر يكاد لا ينكسر.",
+   "hint": "معدن خيالي يشبه اسمه بالإنجليزية كلمة «اهتزاز».",
+   "bonus": {
+    "question": "في أول عدد من قصصه المصورة كان درع هذا البطل مستديراً.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. كان الدرع الأول عام 1941 على شكل دروع الفرسان، ثم صار مستديراً في العدد الثاني."
+   }
+  }
+ },
+ {
+  "id": "P0000996",
+  "points": 200,
+  "subject": "Star Wars: The Force Awakens",
+  "type": "text",
+  "question": "What is the name of this rolling movie robot?",
+  "options": [],
+  "correct_answer": "BB-8",
+  "acceptable_answers": [
+   "BB8",
+   "BB 8",
+   "BeeBee-Ate"
+  ],
+  "explanation": "BB-8 is the ball-shaped droid of the pilot Poe Dameron in Star Wars: The Force Awakens (2015).",
+  "hint": "The name is one letter, twice, and a number under ten.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Scenes of this robot's first film were shot in the UAE.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. Abu Dhabi was one of the main places used.",
+   "points": 100
+  },
+  "photo": {
+   "width": 735,
+   "height": 1024,
+   "author": "Luke Rauscher",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BB-8_figure_at_Madame_Tussauds_London.jpg",
+   "focus": [
+    0.52,
+    0.25
+   ],
+   "edited": "cropped",
+   "file": "P0000996_2ee79a63.jpg"
+  },
+  "source": {
+   "title": "Star Wars: The Force Awakens",
+   "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "ما اسم هذا الروبوت السينمائي المتدحرج؟",
+   "options": [],
+   "correct_answer": "بي بي-8",
+   "acceptable_answers": [
+    "بي بي 8",
+    "بي بي ثمانية",
+    "بي بي إيت",
+    "BB8",
+    "BB-8"
+   ],
+   "explanation": "«بي بي-8» هو الروبوت الكروي للطيار بو داميرون في «حرب النجوم: القوة تنهض» (2015).",
+   "hint": "الاسم حرف مكرر ورقم أقل من عشرة.",
+   "bonus": {
+    "question": "صُوّرت مشاهد من أول أفلام هذا الروبوت في الإمارات.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. كانت أبوظبي من أهم مواقع التصوير."
+   }
+  }
+ },
+ {
+  "id": "P0000997",
+  "points": 200,
+  "subject": "The Terminator",
+  "type": "true_false",
+  "question": "In the first film, this character comes to protect Sarah Connor.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "In The Terminator (1984) he is a machine sent from 2029 to kill her. Kyle Reese comes to protect her.",
+  "hint": "Arnold Schwarzenegger was the bad one in 1984.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who directed that 1984 film?",
+   "options": [
+    "Ridley Scott",
+    "James Cameron",
+    "Steven Spielberg",
+    "Richard Donner"
+   ],
+   "correct_answer": "James Cameron",
+   "acceptable_answers": [],
+   "explanation": "James Cameron got the idea from a dream he had while ill with a fever.",
+   "points": 100
+  },
+  "photo": {
+   "width": 750,
+   "height": 860,
+   "author": "Luke Rauscher",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_as_Terminator_figure_at_Madame_Tussauds_London_(31103391906).jpg",
+   "focus": [
+    0.43,
+    0.15
+   ],
+   "edited": "cropped",
+   "file": "P0000997_cfd0005a.jpg"
+  },
+  "source": {
+   "title": "The Terminator",
+   "url": "https://en.wikipedia.org/wiki/The_Terminator"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "في الفيلم الأول تأتي هذه الشخصية لحماية سارة كونور.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "في فيلم «ذا ترمنايتور» (1984) هو آلة أُرسلت من عام 2029 لقتلها، أما كايل ريس فجاء ليحميها.",
+   "hint": "كان أرنولد شوارزنيغر هو الشرير عام 1984.",
+   "bonus": {
+    "question": "من أخرج ذلك الفيلم عام 1984؟",
+    "options": [
+     "ريدلي سكوت",
+     "جيمس كاميرون",
+     "ستيفن سبيلبرغ",
+     "ريتشارد دونر"
+    ],
+    "correct_answer": "جيمس كاميرون",
+    "acceptable_answers": [],
+    "explanation": "استوحى جيمس كاميرون الفكرة من حلم رآه وهو مصاب بالحمى."
+   }
+  }
+ },
+ {
+  "id": "P0000998",
+  "points": 200,
+  "subject": "The Fast and the Furious",
+  "type": "multiple_choice",
+  "question": "Who made this car, a star of the 2001 film The Fast and the Furious?",
+  "options": [
+   "Nissan",
+   "Toyota",
+   "Mazda",
+   "Honda"
+  ],
+  "correct_answer": "Toyota",
+  "acceptable_answers": [],
+  "explanation": "It is a Toyota Supra. In the film, Brian gives its keys to Dom at the end.",
+  "hint": "This Japanese model is called Supra.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In this film, Vin Diesel plays a secret policeman.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. Paul Walker plays the undercover policeman. Vin Diesel leads the street racers.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 623,
+   "author": "Poudou99",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fast_and_the_Furious_-_CC_Villab%C3%A9_A6_-_2018-03-02_-_IMG_7147.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "edited": "name removed, cropped",
+   "file": "P0000998_3b33f649.jpg"
+  },
+  "source": {
+   "title": "The Fast and the Furious (2001 film)",
+   "url": "https://en.wikipedia.org/wiki/The_Fast_and_the_Furious_(2001_film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "أي شركة صنعت هذه السيارة، نجمة فيلم «السريع والغاضب» عام 2001؟",
+   "options": [
+    "نيسان",
+    "تويوتا",
+    "مازدا",
+    "هوندا"
+   ],
+   "correct_answer": "تويوتا",
+   "acceptable_answers": [],
+   "explanation": "إنها تويوتا سوبرا، وفي نهاية الفيلم يعطي برايان مفاتيحها لدوم.",
+   "hint": "هذا الطراز الياباني اسمه «سوبرا».",
+   "bonus": {
+    "question": "في هذا الفيلم يؤدي فين ديزل دور شرطي متخفٍّ.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. بول ووكر هو الشرطي المتخفي، أما فين ديزل فيقود فريق سباقات الشوارع."
+   }
+  }
+ },
+ {
+  "id": "P0000999",
+  "points": 200,
+  "subject": "The Flintstones",
+  "type": "true_false",
+  "question": "The movie family that drives this car lives in a town called Bedrock.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "It is the car of The Flintstones, whose 1994 film takes place in Stone Age Bedrock.",
+  "hint": "Think of a family from the Stone Age.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who played the father, Fred, in the 1994 movie?",
+   "options": [
+    "Rick Moranis",
+    "Dan Aykroyd",
+    "Danny DeVito",
+    "John Goodman"
+   ],
+   "correct_answer": "John Goodman",
+   "acceptable_answers": [],
+   "explanation": "John Goodman played Fred. Rick Moranis was his friend Barney.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 618,
+   "author": "Amaury Laporte",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flintstones_Cars_(16727889887).jpg",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0000999_04c77259.jpg"
+  },
+  "source": {
+   "title": "The Flintstones (film)",
+   "url": "https://en.wikipedia.org/wiki/The_Flintstones_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "العائلة السينمائية التي تقود هذه السيارة تعيش في بلدة اسمها «بيدروك».",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "إنها سيارة عائلة فلينستون، وتدور أحداث فيلم عام 1994 في بلدة «بيدروك» في العصر الحجري.",
+   "hint": "فكروا في عائلة من العصر الحجري.",
+   "bonus": {
+    "question": "من أدّى دور الأب فريد في فيلم عام 1994؟",
+    "options": [
+     "ريك مورانيس",
+     "دان أكرويد",
+     "داني ديفيتو",
+     "جون غودمان"
+    ],
+    "correct_answer": "جون غودمان",
+    "acceptable_answers": [],
+    "explanation": "أدّى جون غودمان دور فريد، وأدّى ريك مورانيس دور صديقه بارني."
+   }
+  }
+ },
+ {
+  "id": "P0001000",
+  "points": 300,
+  "subject": "Troy",
+  "type": "text",
+  "question": "This wooden horse was made for a 2004 film. Which one?",
+  "options": [],
+  "correct_answer": "Troy",
+  "acceptable_answers": [
+   "Troy (film)",
+   "Troy 2004"
+  ],
+  "explanation": "The horse from Troy (2004), with Brad Pitt as Achilles, now stands by the sea in Çanakkale, Turkey.",
+  "hint": "The film tells of an ancient war over Helen.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The old city seen in this movie was built on the island of Malta.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. The city of Troy was built at Fort Ricasoli in Malta.",
+   "points": 100
+  },
+  "photo": {
+   "width": 760,
+   "height": 920,
+   "author": "Wiki leylek",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Troy_Horse_in_%C3%87anakkale_4.09.2023_02.jpg",
+   "focus": [
+    0.35,
+    0.35
+   ],
+   "edited": "cropped",
+   "file": "P0001000_b70f1658.jpg"
+  },
+  "source": {
+   "title": "Troy (film)",
+   "url": "https://en.wikipedia.org/wiki/Troy_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:57",
+  "ar": {
+   "question": "صُنع هذا الحصان الخشبي لفيلم عام 2004. ما هو؟",
+   "options": [],
+   "correct_answer": "طروادة",
+   "acceptable_answers": [
+    "تروي",
+    "فيلم طروادة",
+    "Troy"
+   ],
+   "explanation": "الحصان من فيلم «طروادة» (2004) الذي أدّى فيه براد بيت دور أخيل، ويقف الآن على شاطئ جناق قلعة في تركيا.",
+   "hint": "يحكي الفيلم عن حرب قديمة بسبب هيلين.",
+   "bonus": {
+    "question": "بُنيت المدينة القديمة في هذا الفيلم في جزيرة مالطا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. بُنيت مدينة طروادة السينمائية عند حصن ريكاسولي في مالطا."
+   }
+  }
+ },
+ {
+  "id": "P0001001",
+  "points": 300,
+  "subject": "Indiana Jones and the Last Crusade",
+  "type": "multiple_choice",
+  "question": "Which Indiana Jones movie ends at this place?",
+  "options": [
+   "Raiders of the Lost Ark",
+   "The Temple of Doom",
+   "Kingdom of the Crystal Skull",
+   "The Last Crusade"
+  ],
+  "correct_answer": "The Last Crusade",
+  "acceptable_answers": [],
+  "explanation": "Al-Khazneh in Petra, Jordan, is the secret temple in The Last Crusade (1989).",
+  "hint": "It is the third film, where Indy looks for his father.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who plays the hero's father in that film?",
+   "options": [
+    "Roger Moore",
+    "Sean Connery",
+    "Michael Caine",
+    "Anthony Hopkins"
+   ],
+   "correct_answer": "Sean Connery",
+   "acceptable_answers": [],
+   "explanation": "Sean Connery played Henry Jones, the father of Indiana.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 937,
+   "author": "Faraheed",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Petra_,_Al-Khazneh_2.jpg",
+   "focus": [
+    0.58,
+    0.55
+   ],
+   "file": "P0001001_ad0c9776.jpg"
+  },
+  "source": {
+   "title": "Indiana Jones and the Last Crusade",
+   "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Last_Crusade"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:58",
+  "ar": {
+   "question": "أي فيلم من أفلام إنديانا جونز ينتهي في هذا المكان؟",
+   "options": [
+    "سارقو التابوت الضائع",
+    "معبد الهلاك",
+    "مملكة الجمجمة البلورية",
+    "الحملة الأخيرة"
+   ],
+   "correct_answer": "الحملة الأخيرة",
+   "acceptable_answers": [],
+   "explanation": "الخزنة في البتراء بالأردن هي المعبد السري في فيلم «الحملة الأخيرة» (1989).",
+   "hint": "هو الفيلم الثالث، وفيه يبحث إندي عن والده.",
+   "bonus": {
+    "question": "من أدّى دور والد البطل في ذلك الفيلم؟",
+    "options": [
+     "روجر مور",
+     "شون كونري",
+     "مايكل كين",
+     "أنتوني هوبكنز"
+    ],
+    "correct_answer": "شون كونري",
+    "acceptable_answers": [],
+    "explanation": "أدّى شون كونري دور هنري جونز والد إنديانا."
+   }
+  }
+ },
+ {
+  "id": "P0001002",
+  "points": 300,
+  "subject": "Furious 7",
+  "type": "multiple_choice",
+  "question": "In which 2015 film is this car driven through three towers?",
+  "options": [
+   "Furious 7",
+   "Mad Max: Fury Road",
+   "The Transporter Refueled",
+   "Mission: Impossible – Rogue Nation"
+  ],
+  "correct_answer": "Furious 7",
+  "acceptable_answers": [],
+  "explanation": "In Furious 7, Dom and Brian drive the Lykan HyperSport through the Etihad Towers in Abu Dhabi.",
+  "hint": "Vin Diesel is behind the wheel.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This was the last film role of Paul Walker.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. He died before the film was finished.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 698,
+   "author": "emperornie",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lykan_HyperSport_(17674415112).jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0001002_a11fe7d2.jpg"
+  },
+  "source": {
+   "title": "Etihad Towers",
+   "url": "https://en.wikipedia.org/wiki/Etihad_Towers"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:58",
+  "ar": {
+   "question": "في أي فيلم عام 2015 تخترق هذه السيارة ثلاثة أبراج؟",
+   "options": [
+    "الغاضب 7",
+    "ماد ماكس: طريق الغضب",
+    "الناقل: إعادة التزود بالوقود",
+    "مهمة مستحيلة: الأمة المارقة"
+   ],
+   "correct_answer": "الغاضب 7",
+   "acceptable_answers": [],
+   "explanation": "في فيلم «الغاضب 7» يقود دوم وبرايان سيارة لايكن هايبرسبورت عبر أبراج الاتحاد في أبوظبي.",
+   "hint": "يجلس فين ديزل خلف المقود.",
+   "bonus": {
+    "question": "كان هذا الفيلم آخر أدوار بول ووكر السينمائية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. رحل قبل اكتمال تصوير الفيلم."
+   }
+  }
+ },
+ {
+  "id": "P0001003",
+  "points": 300,
+  "subject": "Spectre",
+  "type": "multiple_choice",
+  "question": "This car was made specially for one James Bond film. Which?",
+  "options": [
+   "Skyfall",
+   "Spectre",
+   "Casino Royale",
+   "No Time to Die"
+  ],
+  "correct_answer": "Spectre",
+  "acceptable_answers": [],
+  "explanation": "It is the Aston Martin DB10, developed for Spectre (2015). Only ten were made.",
+  "hint": "The film carries the name of a secret criminal group.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Through which city is this car chased in the film?",
+   "options": [
+    "Rome",
+    "London",
+    "Mexico City",
+    "Paris"
+   ],
+   "correct_answer": "Rome",
+   "acceptable_answers": [],
+   "explanation": "The chase runs along the River Tiber in Rome.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 712,
+   "author": "DeFacto",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB10_2015.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "file": "P0001003_00533cb4.jpg"
+  },
+  "source": {
+   "title": "Spectre (2015 film)",
+   "url": "https://en.wikipedia.org/wiki/Spectre_(2015_film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:58",
+  "ar": {
+   "question": "صُنعت هذه السيارة خصيصاً لفيلم واحد من أفلام جيمس بوند. ما هو؟",
+   "options": [
+    "سكايفول",
+    "سبكتر",
+    "كازينو رويال",
+    "لا وقت للموت"
+   ],
+   "correct_answer": "سبكتر",
+   "acceptable_answers": [],
+   "explanation": "إنها أستون مارتن «دي بي 10» التي صُنعت لفيلم «سبكتر» (2015)، ولم يُنتج منها سوى عشر سيارات.",
+   "hint": "يحمل الفيلم اسم منظمة إجرامية سرية.",
+   "bonus": {
+    "question": "في أي مدينة تدور مطاردة هذه السيارة في الفيلم؟",
+    "options": [
+     "روما",
+     "لندن",
+     "مكسيكو سيتي",
+     "باريس"
+    ],
+    "correct_answer": "روما",
+    "acceptable_answers": [],
+    "explanation": "تجري المطاردة على ضفاف نهر التيبر في روما."
+   }
+  }
+ },
+ {
+  "id": "P0001004",
+  "points": 300,
+  "subject": "The Hunger Games",
+  "type": "text",
+  "question": "Which film heroine does this wax figure show?",
+  "options": [],
+  "correct_answer": "Katniss Everdeen",
+  "acceptable_answers": [
+   "Katniss",
+   "Catniss",
+   "Katniss Everdene"
+  ],
+  "explanation": "Katniss Everdeen is the girl with the bow in The Hunger Games films.",
+  "hint": "She fights in the Hunger Games. Her first name starts with K.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which actress plays her in the 2012 film?",
+   "options": [
+    "Emma Stone",
+    "Shailene Woodley",
+    "Kristen Stewart",
+    "Jennifer Lawrence"
+   ],
+   "correct_answer": "Jennifer Lawrence",
+   "acceptable_answers": [],
+   "explanation": "Jennifer Lawrence was the star of The Hunger Games.",
+   "points": 100
+  },
+  "photo": {
+   "width": 793,
+   "height": 840,
+   "author": "big-ashb",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jennifer_Lawrence_as_Katniss_Everdeen_(33694624814).jpg",
+   "focus": [
+    0.48,
+    0.28
+   ],
+   "edited": "cropped",
+   "file": "P0001004_d7773272.jpg"
+  },
+  "source": {
+   "title": "The Hunger Games (film)",
+   "url": "https://en.wikipedia.org/wiki/The_Hunger_Games_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:58",
+  "ar": {
+   "question": "أي بطلة سينمائية يمثّل هذا التمثال الشمعي؟",
+   "options": [],
+   "correct_answer": "كاتنيس إيفردين",
+   "acceptable_answers": [
+    "كاتنيس",
+    "كاتنس",
+    "كاتنيس افردين",
+    "Katniss",
+    "Katniss Everdeen"
+   ],
+   "explanation": "كاتنيس إيفردين هي الفتاة صاحبة القوس في أفلام «مباريات الجوع».",
+   "hint": "تقاتل في «مباريات الجوع»، ويبدأ اسمها بحرف الكاف.",
+   "bonus": {
+    "question": "من الممثلة التي أدّت دورها في فيلم عام 2012؟",
+    "options": [
+     "إيما ستون",
+     "شايلين وودلي",
+     "كريستن ستيوارت",
+     "جينيفر لورانس"
+    ],
+    "correct_answer": "جينيفر لورانس",
+    "acceptable_answers": [],
+    "explanation": "جينيفر لورانس هي بطلة «مباريات الجوع»."
+   }
+  }
+ },
+ {
+  "id": "P0001005",
+  "points": 300,
+  "subject": "Rocky III",
+  "type": "multiple_choice",
+  "question": "For which of his films was this statue of Rocky made?",
+  "options": [
+   "Rocky III",
+   "Rocky II",
+   "Rocky IV",
+   "Rocky V"
+  ],
+  "correct_answer": "Rocky III",
+  "acceptable_answers": [],
+  "explanation": "Sylvester Stallone ordered the bronze statue for Rocky III (1982). It still stands in Philadelphia.",
+  "hint": "The film came out in 1982, and its song is Eye of the Tiger.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which boxer does Rocky fight in that film?",
+   "options": [
+    "Ivan Drago",
+    "Tommy Gunn",
+    "Clubber Lang",
+    "Mason Dixon"
+   ],
+   "correct_answer": "Clubber Lang",
+   "acceptable_answers": [],
+   "explanation": "Clubber Lang was played by Mr. T.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "AramilFeraxa",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Rocky_Statue.jpg",
+   "focus": [
+    0.48,
+    0.3
+   ],
+   "file": "P0001005_228675a7.jpg"
+  },
+  "source": {
+   "title": "Rocky Steps",
+   "url": "https://en.wikipedia.org/wiki/Rocky_Steps"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:58",
+  "ar": {
+   "question": "لأي فيلم من أفلام روكي صُنع هذا التمثال؟",
+   "options": [
+    "روكي 3",
+    "روكي 2",
+    "روكي 4",
+    "روكي 5"
+   ],
+   "correct_answer": "روكي 3",
+   "acceptable_answers": [],
+   "explanation": "طلب سيلفستر ستالون صنع التمثال البرونزي لفيلم «روكي 3» (1982)، ولا يزال في فيلادلفيا.",
+   "hint": "عُرض الفيلم عام 1982، وأغنيته الشهيرة «عين النمر».",
+   "bonus": {
+    "question": "أي ملاكم يواجهه روكي في ذلك الفيلم؟",
+    "options": [
+     "إيفان دراغو",
+     "تومي غان",
+     "كلابر لانغ",
+     "ميسون ديكسون"
+    ],
+    "correct_answer": "كلابر لانغ",
+    "acceptable_answers": [],
+    "explanation": "أدّى «مستر تي» دور كلابر لانغ."
+   }
+  }
+ },
+ {
+  "id": "P0001006",
+  "points": 300,
+  "subject": "Beetlejuice",
+  "type": "text",
+  "question": "Which 1988 film is this man in stripes from?",
+  "options": [],
+  "correct_answer": "Beetlejuice",
+  "acceptable_answers": [
+   "Beetle Juice",
+   "Betelgeuse"
+  ],
+  "explanation": "The fan is dressed as the noisy ghost of Beetlejuice, a comedy by Tim Burton.",
+  "hint": "The title joins an insect and a fruit drink.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The film won an Oscar for its make-up.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. It won the Academy Award for Best Makeup.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Beetlejuice_cosplayer_at_WonderCon_2025.jpg",
+   "focus": [
+    0.52,
+    0.25
+   ],
+   "file": "P0001006_7df5abcd.jpg"
+  },
+  "source": {
+   "title": "Beetlejuice",
+   "url": "https://en.wikipedia.org/wiki/Beetlejuice"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:58",
+  "ar": {
+   "question": "من أي فيلم عام 1988 هذا الرجل ذو البدلة المخططة؟",
+   "options": [],
+   "correct_answer": "بيتلجوس",
+   "acceptable_answers": [
+    "بيتل جوس",
+    "بيتلجويس",
+    "Beetle Juice",
+    "Betelgeuse",
+    "Beetlejuice"
+   ],
+   "explanation": "يظهر المعجب بزي الشبح المشاغب في الفيلم الكوميدي «بيتلجوس» للمخرج تيم برتون.",
+   "hint": "العنوان بالإنجليزية يجمع بين حشرة وعصير.",
+   "bonus": {
+    "question": "فاز الفيلم بجائزة الأوسكار عن المكياج.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. نال أوسكار أفضل مكياج."
+   }
+  }
+ },
+ {
+  "id": "P0001007",
+  "points": 300,
+  "subject": "Mrs. Doubtfire",
+  "type": "multiple_choice",
+  "question": "Which Robin Williams film used this house?",
+  "options": [
+   "Jumanji",
+   "Hook",
+   "Mrs. Doubtfire",
+   "Flubber"
+  ],
+  "correct_answer": "Mrs. Doubtfire",
+  "acceptable_answers": [],
+  "explanation": "This is the family home of Mrs. Doubtfire (1993), at 2640 Steiner Street.",
+  "hint": "A father dresses up as an old lady to be near his children.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which American city is this house?",
+   "options": [
+    "San Francisco",
+    "Boston",
+    "Chicago",
+    "Seattle"
+   ],
+   "correct_answer": "San Francisco",
+   "acceptable_answers": [],
+   "explanation": "The film was made in San Francisco in 1993.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 784,
+   "author": "rulenumberone2 from San Francisco, CA, USA",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mrs_doubtfire_house_san_francisco.jpg",
+   "focus": [
+    0.25,
+    0.4
+   ],
+   "edited": "cropped",
+   "file": "P0001007_3582c6ca.jpg"
+  },
+  "source": {
+   "title": "Mrs. Doubtfire",
+   "url": "https://en.wikipedia.org/wiki/Mrs._Doubtfire"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:58",
+  "ar": {
+   "question": "أي فيلم لروبن ويليامز ظهر فيه هذا المنزل؟",
+   "options": [
+    "جومانجي",
+    "هوك",
+    "السيدة داوتفاير",
+    "فلابر"
+   ],
+   "correct_answer": "السيدة داوتفاير",
+   "acceptable_answers": [],
+   "explanation": "هذا منزل العائلة في فيلم «السيدة داوتفاير» (1993)، وعنوانه 2640 شارع ستاينر.",
+   "hint": "أب يتنكر بزي سيدة مسنّة ليكون قريباً من أبنائه.",
+   "bonus": {
+    "question": "في أي مدينة أمريكية يقع هذا المنزل؟",
+    "options": [
+     "سان فرانسيسكو",
+     "بوسطن",
+     "شيكاغو",
+     "سياتل"
+    ],
+    "correct_answer": "سان فرانسيسكو",
+    "acceptable_answers": [],
+    "explanation": "صُوّر الفيلم في سان فرانسيسكو عام 1993."
+   }
+  }
+ },
+ {
+  "id": "P0001008",
+  "points": 300,
+  "subject": "The Shawshank Redemption",
+  "type": "true_false",
+  "question": "This building was the prison in The Shawshank Redemption.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "It is the Ohio State Reformatory in Mansfield, where nearly all of the 1994 film was shot.",
+  "hint": "It looks like a castle, but it stands in Ohio and really was a prison.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which author wrote the story behind that film?",
+   "options": [
+    "John Grisham",
+    "Michael Crichton",
+    "Dan Brown",
+    "Stephen King"
+   ],
+   "correct_answer": "Stephen King",
+   "acceptable_answers": [],
+   "explanation": "It comes from a short novel by Stephen King.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 425,
+   "author": "Niagara66",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ohio_State_Reformatory_Mansfield_08.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001008_5d537f30.jpg"
+  },
+  "source": {
+   "title": "The Shawshank Redemption",
+   "url": "https://en.wikipedia.org/wiki/The_Shawshank_Redemption"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:58",
+  "ar": {
+   "question": "هذا المبنى هو السجن في فيلم «الخلاص من شوشانك».",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "إنه إصلاحية ولاية أوهايو في مانسفيلد، حيث صُوّر معظم فيلم عام 1994 في المدينة.",
+   "hint": "يشبه القلعة، لكنه في أوهايو وكان سجناً حقيقياً.",
+   "bonus": {
+    "question": "أي كاتب ألّف القصة التي أُخذ منها ذلك الفيلم؟",
+    "options": [
+     "جون غريشام",
+     "مايكل كرايتون",
+     "دان براون",
+     "ستيفن كينغ"
+    ],
+    "correct_answer": "ستيفن كينغ",
+    "acceptable_answers": [],
+    "explanation": "الفيلم مأخوذ من رواية قصيرة لستيفن كينغ."
+   }
+  }
+ },
+ {
+  "id": "P0001009",
+  "points": 300,
+  "subject": "Lara Croft: Tomb Raider",
+  "type": "multiple_choice",
+  "question": "Which film heroine made this temple famous in 2001?",
+  "options": [
+   "Evelyn O'Connell",
+   "Marion Ravenwood",
+   "Jane Porter",
+   "Lara Croft"
+  ],
+  "correct_answer": "Lara Croft",
+  "acceptable_answers": [],
+  "explanation": "Ta Prohm is often called the Tomb Raider temple, after the 2001 film with Angelina Jolie.",
+  "hint": "She comes from a video game.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This temple is in Thailand.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. It is in Cambodia, near the city of Siem Reap.",
+   "points": 100
+  },
+  "photo": {
+   "width": 850,
+   "height": 900,
+   "author": "Dennis G. Jarvis",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ruins_of_Ta_Prohm,_Cambodia.jpg",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "edited": "cropped",
+   "file": "P0001009_35512a8b.jpg"
+  },
+  "source": {
+   "title": "Ta Prohm",
+   "url": "https://en.wikipedia.org/wiki/Ta_Prohm"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:58",
+  "ar": {
+   "question": "أي بطلة سينمائية اشتهر بها هذا المعبد عام 2001؟",
+   "options": [
+    "إيفلين أوكونيل",
+    "ماريون رايفنوود",
+    "جين بورتر",
+    "لارا كروفت"
+   ],
+   "correct_answer": "لارا كروفت",
+   "acceptable_answers": [],
+   "explanation": "يُعرف معبد تا بروم باسم «معبد تومب رايدر» نسبة إلى فيلم عام 2001 من بطولة أنجلينا جولي.",
+   "hint": "جاءت من لعبة فيديو.",
+   "bonus": {
+    "question": "يقع هذا المعبد في تايلاند.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. يقع في كمبوديا قرب مدينة سيام ريب."
+   }
+  }
+ },
+ {
+  "id": "P0001010",
+  "points": 400,
+  "subject": "Gone in 60 Seconds",
+  "type": "text",
+  "question": "Car thieves in a 2000 film gave this car a female name. Which?",
+  "options": [],
+  "correct_answer": "Eleanor",
+  "acceptable_answers": [
+   "Elenor",
+   "Eleanore",
+   "Elinor"
+  ],
+  "explanation": "In Gone in 60 Seconds, the 1967 Shelby Mustang is code-named Eleanor, and Memphis leaves it for last.",
+  "hint": "The film is Gone in 60 Seconds, and the name starts with E.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This 2000 film is a remake of an older movie.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. The first Gone in 60 Seconds came out in 1974.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "More Cars from Berlin, Germany",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_Shelby_GT500_Eleanor_(34506444244).jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "file": "P0001010_0519f6bd.jpg"
+  },
+  "source": {
+   "title": "Gone in 60 Seconds (2000 film)",
+   "url": "https://en.wikipedia.org/wiki/Gone_in_60_Seconds_(2000_film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:58",
+  "ar": {
+   "question": "لصوص سيارات في فيلم عام 2000 أطلقوا على هذه السيارة اسم امرأة. ما هو؟",
+   "options": [],
+   "correct_answer": "إليانور",
+   "acceptable_answers": [
+    "اليانور",
+    "إلينور",
+    "الينور",
+    "Eleanor"
+   ],
+   "explanation": "في فيلم «رحل في ستين ثانية» تحمل سيارة شيلبي موستانغ (1967) الاسم السري «إليانور»، ويتركها ممفيس للنهاية.",
+   "hint": "الفيلم هو «رحل في ستين ثانية»، والاسم يبدأ بحرف الألف.",
+   "bonus": {
+    "question": "فيلم عام 2000 هذا إعادة لفيلم أقدم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. عُرض الفيلم الأصلي عام 1974."
+   }
+  }
+ },
+ {
+  "id": "P0001011",
+  "points": 400,
+  "subject": "Star Wars: Episode I – The Phantom Menace",
+  "type": "multiple_choice",
+  "question": "In which country does this Star Wars town stand?",
+  "options": [
+   "Morocco",
+   "Jordan",
+   "Egypt",
+   "Tunisia"
+  ],
+  "correct_answer": "Tunisia",
+  "acceptable_answers": [],
+  "explanation": "It is the Mos Espa set of The Phantom Menace (1999), in the Tunisian desert.",
+  "hint": "Its capital city has almost the same name as the country.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which planet is this town on in the film?",
+   "options": [
+    "Naboo",
+    "Jakku",
+    "Tatooine",
+    "Endor"
+   ],
+   "correct_answer": "Tatooine",
+   "acceptable_answers": [],
+   "explanation": "Mos Espa is on the desert planet Tatooine.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 584,
+   "author": "Habib M'henni",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mos_Espa,_site_du_tournage_de_Starwars,_Tunisie,_20220324_112456.jpg",
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "edited": "cropped",
+   "file": "P0001011_988cd60e.jpg"
+  },
+  "source": {
+   "title": "Star Wars: Episode I – The Phantom Menace",
+   "url": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:58",
+  "ar": {
+   "question": "في أي بلد توجد هذه البلدة من «حرب النجوم»؟",
+   "options": [
+    "المغرب",
+    "الأردن",
+    "مصر",
+    "تونس"
+   ],
+   "correct_answer": "تونس",
+   "acceptable_answers": [],
+   "explanation": "إنه موقع «موس إسبا» من فيلم «تهديد الشبح» (1999) في صحراء تونس.",
+   "hint": "عاصمته تحمل اسم البلد نفسه.",
+   "bonus": {
+    "question": "على أي كوكب تقع هذه البلدة في الفيلم؟",
+    "options": [
+     "نابو",
+     "جاكو",
+     "تاتوين",
+     "إندور"
+    ],
+    "correct_answer": "تاتوين",
+    "acceptable_answers": [],
+    "explanation": "تقع «موس إسبا» على كوكب تاتوين الصحراوي."
+   }
+  }
+ },
+ {
+  "id": "P0001012",
+  "points": 400,
+  "subject": "Top Gun",
+  "type": "multiple_choice",
+  "question": "Which 1986 hit film used this house in California?",
+  "options": [
+   "The Karate Kid Part II",
+   "Top Gun",
+   "Ferris Bueller's Day Off",
+   "Short Circuit"
+  ],
+  "correct_answer": "Top Gun",
+  "acceptable_answers": [],
+  "explanation": "This house in Oceanside was the home of Charlie, Maverick's teacher and love.",
+  "hint": "The red motorbike belongs to a pilot.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This film earned more than any other film of 1986.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. It was the highest-grossing film of the year.",
+   "points": 100
+  },
+  "photo": {
+   "width": 920,
+   "height": 690,
+   "author": "DarkNight0917",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Top_Gun_House_Oceanside_2023_from_road.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "edited": "signs removed, cropped",
+   "file": "P0001012_252f8c16.jpg"
+  },
+  "source": {
+   "title": "Top Gun",
+   "url": "https://en.wikipedia.org/wiki/Top_Gun"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:58",
+  "ar": {
+   "question": "أي فيلم شهير عام 1986 ظهر فيه هذا المنزل في كاليفورنيا؟",
+   "options": [
+    "فتى الكاراتيه 2",
+    "توب غان",
+    "يوم عطلة فيريس بيولر",
+    "ماس كهربائي"
+   ],
+   "correct_answer": "توب غان",
+   "acceptable_answers": [],
+   "explanation": "هذا المنزل في مدينة أوشنسايد كان بيت تشارلي، معلمة مافريك وحبيبته.",
+   "hint": "الدراجة النارية الحمراء تخص طياراً.",
+   "bonus": {
+    "question": "حقق هذا الفيلم أعلى إيرادات بين أفلام عام 1986.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. كان الأعلى دخلاً في ذلك العام."
+   }
+  }
+ },
+ {
+  "id": "P0001013",
+  "points": 400,
+  "subject": "Blade Runner",
+  "type": "text",
+  "question": "Police fly this car in a 1982 science-fiction film. Which one?",
+  "options": [],
+  "correct_answer": "Blade Runner",
+  "acceptable_answers": [
+   "Bladerunner",
+   "The Blade Runner"
+  ],
+  "explanation": "The flying cars of Blade Runner, directed by Ridley Scott, are called spinners.",
+  "hint": "Harrison Ford hunts robots that look like people.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which city of the future does the film take place?",
+   "options": [
+    "New York",
+    "Los Angeles",
+    "Tokyo",
+    "Hong Kong"
+   ],
+   "correct_answer": "Los Angeles",
+   "acceptable_answers": [],
+   "explanation": "The film shows Los Angeles in 2019.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1000,
+   "height": 502,
+   "author": "Tydence Davis",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blade_Runner_Spinner.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "edited": "cropped",
+   "file": "P0001013_cb95f737.jpg"
+  },
+  "source": {
+   "title": "Blade Runner",
+   "url": "https://en.wikipedia.org/wiki/Blade_Runner"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:58",
+  "ar": {
+   "question": "تطير الشرطة بهذه السيارة في فيلم خيال علمي عام 1982. ما هو؟",
+   "options": [],
+   "correct_answer": "بليد رانر",
+   "acceptable_answers": [
+    "بلايد رانر",
+    "بليدرانر",
+    "Bladerunner",
+    "Blade Runner"
+   ],
+   "explanation": "السيارات الطائرة في فيلم «بليد رانر» للمخرج ريدلي سكوت تسمى «سبينر».",
+   "hint": "هاريسون فورد يطارد روبوتات تشبه البشر.",
+   "bonus": {
+    "question": "في أي مدينة مستقبلية تدور أحداث الفيلم؟",
+    "options": [
+     "نيويورك",
+     "لوس أنجلوس",
+     "طوكيو",
+     "هونغ كونغ"
+    ],
+    "correct_answer": "لوس أنجلوس",
+    "acceptable_answers": [],
+    "explanation": "يصوّر الفيلم لوس أنجلوس في عام 2019."
+   }
+  }
+ },
+ {
+  "id": "P0001014",
+  "points": 400,
+  "subject": "Fury",
+  "type": "multiple_choice",
+  "question": "Who played the commander of this battered tank in a 2014 film?",
+  "options": [
+   "Brad Pitt",
+   "Tom Hanks",
+   "Matt Damon",
+   "George Clooney"
+  ],
+  "correct_answer": "Brad Pitt",
+  "acceptable_answers": [],
+  "explanation": "This Sherman tank is from Fury, with Brad Pitt as its commander, nicknamed Wardaddy.",
+  "hint": "His first and last names start with B and P.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This war film was shot in Germany.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. The story takes place in Germany, but it was filmed in England.",
+   "points": 100
+  },
+  "photo": {
+   "width": 855,
+   "height": 810,
+   "author": "Michael Gaylard from Horsham, UK",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:M4_A2_Sherman_%22Fury%22_(54434385373).jpg",
+   "focus": [
+    0.48,
+    0.35
+   ],
+   "edited": "cropped",
+   "file": "P0001014_b578251f.jpg"
+  },
+  "source": {
+   "title": "Fury (2014 film)",
+   "url": "https://en.wikipedia.org/wiki/Fury_(2014_film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:58",
+  "ar": {
+   "question": "من أدّى دور قائد هذه الدبابة المتهالكة في فيلم عام 2014؟",
+   "options": [
+    "براد بيت",
+    "توم هانكس",
+    "مات ديمون",
+    "جورج كلوني"
+   ],
+   "correct_answer": "براد بيت",
+   "acceptable_answers": [],
+   "explanation": "هذه دبابة شيرمان من فيلم «فيوري»، وقائدها الملقب «وورد دادي» يؤدي دوره براد بيت.",
+   "hint": "يبدأ اسمه الأول واسم عائلته بحرف الباء.",
+   "bonus": {
+    "question": "صُوّر هذا الفيلم الحربي في ألمانيا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. تدور القصة في ألمانيا، لكن الفيلم صُوّر في إنجلترا."
+   }
+  }
+ },
+ {
+  "id": "P0001015",
+  "points": 500,
+  "subject": "The Goonies",
+  "type": "multiple_choice",
+  "question": "Which 1985 adventure film used this house in Oregon?",
+  "options": [
+   "Explorers",
+   "Return to Oz",
+   "The Goonies",
+   "Young Sherlock Holmes"
+  ],
+  "correct_answer": "The Goonies",
+  "acceptable_answers": [],
+  "explanation": "The Goonies live in Astoria, Oregon. Fans still come to see this house.",
+  "hint": "A group of children follow an old treasure map.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Whose treasure do the children look for?",
+   "options": [
+    "Captain Hook",
+    "Blackbeard",
+    "Long John Silver",
+    "One-Eyed Willy"
+   ],
+   "correct_answer": "One-Eyed Willy",
+   "acceptable_answers": [],
+   "explanation": "One-Eyed Willy is a pirate of the 1600s.",
+   "points": 100
+  },
+  "photo": {
+   "width": 908,
+   "height": 853,
+   "author": "daveynin from United States",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Goonies_House_(29437461078).jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "edited": "cropped",
+   "file": "P0001015_6845f9ab.jpg"
+  },
+  "source": {
+   "title": "The Goonies",
+   "url": "https://en.wikipedia.org/wiki/The_Goonies"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:58",
+  "ar": {
+   "question": "أي فيلم مغامرات عام 1985 ظهر فيه هذا المنزل في ولاية أوريغون؟",
+   "options": [
+    "المستكشفون",
+    "العودة إلى أوز",
+    "ذا غونيز",
+    "شرلوك هولمز الشاب"
+   ],
+   "correct_answer": "ذا غونيز",
+   "acceptable_answers": [],
+   "explanation": "يعيش أبطال «ذا غونيز» في مدينة أستوريا بولاية أوريغون، ولا يزال المعجبون يزورون هذا المنزل.",
+   "hint": "مجموعة أطفال يتبعون خريطة كنز قديمة.",
+   "bonus": {
+    "question": "كنز مَن يبحث عنه الأطفال؟",
+    "options": [
+     "القبطان هوك",
+     "ذو اللحية السوداء",
+     "لونغ جون سيلفر",
+     "ويلي ذو العين الواحدة"
+    ],
+    "correct_answer": "ويلي ذو العين الواحدة",
+    "acceptable_answers": [],
+    "explanation": "ويلي ذو العين الواحدة قرصان من القرن السابع عشر."
+   }
+  }
+ },
+ {
+  "id": "P0001016",
+  "points": 500,
+  "subject": "Groundhog Day",
+  "type": "text",
+  "question": "In which 1993 comedy does the hero keep waking up in this house?",
+  "options": [],
+  "correct_answer": "Groundhog Day",
+  "acceptable_answers": [
+   "Ground Hog Day",
+   "Groundhogs Day"
+  ],
+  "explanation": "Bill Murray lives the same day again and again. This house in Woodstock, Illinois, was his guesthouse.",
+  "hint": "The title names a small furry animal.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which date does he live through again and again?",
+   "options": [
+    "February 2",
+    "January 1",
+    "April 1",
+    "March 21"
+   ],
+   "correct_answer": "February 2",
+   "acceptable_answers": [],
+   "explanation": "He is stuck in February 2.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Hans Haase",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Groundhog_day_movie_1992_location_2007-03-18_IMG_4313.JPG",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "file": "P0001016_b0f79982.jpg"
+  },
+  "source": {
+   "title": "Groundhog Day (film)",
+   "url": "https://en.wikipedia.org/wiki/Groundhog_Day_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:59",
+  "ar": {
+   "question": "في أي فيلم كوميدي عام 1993 يستيقظ البطل مراراً في هذا المنزل؟",
+   "options": [],
+   "correct_answer": "يوم غراوندهوغ",
+   "acceptable_answers": [
+    "غراوندهوغ داي",
+    "يوم جرذ الأرض",
+    "يوم فأر الأرض",
+    "جراوندهوج داي",
+    "Groundhog Day"
+   ],
+   "explanation": "يعيش بيل موراي اليوم نفسه مراراً وتكراراً، وهذا المنزل في وودستوك بولاية إلينوي هو النُّزل الذي يقيم فيه.",
+   "hint": "في العنوان اسم حيوان صغير ذي فراء.",
+   "bonus": {
+    "question": "أي تاريخ يعيشه مراراً وتكراراً؟",
+    "options": [
+     "2 فبراير",
+     "1 يناير",
+     "1 أبريل",
+     "21 مارس"
+    ],
+    "correct_answer": "2 فبراير",
+    "acceptable_answers": [],
+    "explanation": "هو عالق في يوم 2 فبراير."
+   }
+  }
+ },
+ {
+  "id": "P0001017",
+  "points": 500,
+  "subject": "A Christmas Story",
+  "type": "multiple_choice",
+  "question": "This house is now a museum about a 1983 film. Which one?",
+  "options": [
+   "Trading Places",
+   "A Christmas Story",
+   "WarGames",
+   "National Lampoon's Vacation"
+  ],
+  "correct_answer": "A Christmas Story",
+  "acceptable_answers": [],
+  "explanation": "The outside of the Parker family home in A Christmas Story was filmed here.",
+  "hint": "A boy called Ralphie wants one special present.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This house is in New York.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "False. It is in Cleveland, Ohio.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Erik Drost",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_Christmas_Story_House_(24734904340).jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0001017_f8623db7.jpg"
+  },
+  "source": {
+   "title": "A Christmas Story",
+   "url": "https://en.wikipedia.org/wiki/A_Christmas_Story"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:59",
+  "ar": {
+   "question": "أصبح هذا المنزل متحفاً عن فيلم عام 1983. ما هو؟",
+   "options": [
+    "تبادل الأماكن",
+    "قصة عيد الميلاد",
+    "ألعاب الحرب",
+    "إجازة ناشونال لامبون"
+   ],
+   "correct_answer": "قصة عيد الميلاد",
+   "acceptable_answers": [],
+   "explanation": "صُوّر هنا منزل عائلة باركر في فيلم «قصة عيد الميلاد».",
+   "hint": "صبي اسمه رالفي يتمنى هدية واحدة مميزة.",
+   "bonus": {
+    "question": "يقع هذا المنزل في نيويورك.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "خطأ. يقع في كليفلاند بولاية أوهايو."
+   }
+  }
+ },
+ {
+  "id": "P0001018",
+  "points": 500,
+  "subject": "The Life Aquatic with Steve Zissou",
+  "type": "multiple_choice",
+  "question": "Which director's film about the sea used this uniform and red cap?",
+  "options": [
+   "Tim Burton",
+   "Spike Jonze",
+   "Sofia Coppola",
+   "Wes Anderson"
+  ],
+  "correct_answer": "Wes Anderson",
+  "acceptable_answers": [],
+  "explanation": "It is from The Life Aquatic with Steve Zissou (2004), in which Bill Murray is an explorer of the sea.",
+  "hint": "His first name is short and starts with W.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The film honours the French sea explorer Jacques Cousteau.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "True. The film is dedicated to Cousteau.",
+   "points": 100
+  },
+  "photo": {
+   "width": 740,
+   "height": 940,
+   "author": "Fred Cherrygarden",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Steve_Zissou%E2%80%99s_Uniform.jpg",
+   "focus": [
+    0.42,
+    0.2
+   ],
+   "edited": "name patch removed, cropped",
+   "file": "P0001018_00214915.jpg"
+  },
+  "source": {
+   "title": "The Life Aquatic with Steve Zissou",
+   "url": "https://en.wikipedia.org/wiki/The_Life_Aquatic_with_Steve_Zissou"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:59",
+  "ar": {
+   "question": "أي مخرج ظهر هذا الزي والقبعة الحمراء في فيلمه عن البحر؟",
+   "options": [
+    "تيم برتون",
+    "سبايك جونز",
+    "صوفيا كوبولا",
+    "ويس أندرسون"
+   ],
+   "correct_answer": "ويس أندرسون",
+   "acceptable_answers": [],
+   "explanation": "الزي من فيلم «الحياة المائية مع ستيف زيسو» (2004) الذي يؤدي فيه بيل موراي دور مستكشف بحار.",
+   "hint": "اسمه الأول قصير ويبدأ بحرف الواو.",
+   "bonus": {
+    "question": "يكرّم الفيلم مستكشف البحار الفرنسي جاك كوستو.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحيح. الفيلم مُهدى إلى كوستو."
+   }
+  }
+ },
+ {
+  "id": "P0001019",
+  "points": 500,
+  "subject": "Django Unchained",
+  "type": "true_false",
+  "question": "This suit from a 2012 western was inspired by a famous old painting.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Jamie Foxx wears it in Django Unchained. The designer used The Blue Boy, painted around 1770.",
+  "hint": "An English painter once showed a boy in blue.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who directed this western?",
+   "options": [
+    "Clint Eastwood",
+    "Martin Scorsese",
+    "Quentin Tarantino",
+    "Ridley Scott"
+   ],
+   "correct_answer": "Quentin Tarantino",
+   "acceptable_answers": [],
+   "explanation": "Quentin Tarantino wrote and directed Django Unchained.",
+   "points": 100
+  },
+  "photo": {
+   "width": 780,
+   "height": 960,
+   "author": "BakedintheHole",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DJANGO_COSTUME_ACADEMY_museum.jpg",
+   "focus": [
+    0.45,
+    0.3
+   ],
+   "edited": "cropped",
+   "file": "P0001019_a926df72.jpg"
+  },
+  "source": {
+   "title": "Django Unchained",
+   "url": "https://en.wikipedia.org/wiki/Django_Unchained"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:41:59",
+  "ar": {
+   "question": "هذه البدلة من فيلم غربي عام 2012 مستوحاة من لوحة قديمة شهيرة.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "يرتديها جيمي فوكس في فيلم «جانغو الحر»، وقد استلهمتها المصممة من لوحة «الصبي الأزرق» المرسومة نحو عام 1770.",
+   "hint": "رسم فنان إنجليزي ذات يوم صبياً بملابس زرقاء.",
+   "bonus": {
+    "question": "من أخرج هذا الفيلم الغربي؟",
+    "options": [
+     "كلينت إيستوود",
+     "مارتن سكورسيزي",
+     "كوينتن تارانتينو",
+     "ريدلي سكوت"
+    ],
+    "correct_answer": "كوينتن تارانتينو",
+    "acceptable_answers": [],
+    "explanation": "كتب كوينتن تارانتينو الفيلم وأخرجه."
+   }
+  }
+ }
+]

@@ -1,0 +1,3563 @@
+[
+ {
+  "id": "P0000870",
+  "points": 100,
+  "subject": "Sequence: growing sides",
+  "type": "multiple_choice",
+  "question": "Which shape comes next?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "D",
+  "acceptable_answers": [],
+  "explanation": "Each shape has one side more than the one before: 3, 4, 5, then 6.",
+  "hint": "Count the sides of each shape.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The shape with 8 sides is called a hexagon.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "A shape with 8 sides is an octagon; a hexagon has 6.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000870_3c475c50.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "أي شكل يأتي بعد ذلك؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "D",
+   "acceptable_answers": [],
+   "explanation": "كل شكل يزيد ضلعًا واحدًا على الذي قبله: 3 ثم 4 ثم 5 ثم 6.",
+   "hint": "عُدّ أضلاع كل شكل.",
+   "bonus": {
+    "question": "الشكل الذي له 8 أضلاع يسمى سداسيًا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "الشكل ذو الأضلاع الثمانية يسمى مثمنًا، أما السداسي فله 6 أضلاع."
+   }
+  }
+ },
+ {
+  "id": "P0000871",
+  "points": 100,
+  "subject": "Overlapping shapes",
+  "type": "multiple_choice",
+  "question": "Which number is inside the circle and the triangle, but not inside the rectangle?",
+  "options": [
+   "7",
+   "2",
+   "9",
+   "5"
+  ],
+  "correct_answer": "7",
+  "acceptable_answers": [],
+  "explanation": "Only 7 lies in both the circle and the triangle and outside the rectangle.",
+  "hint": "Rule out every number in the brown rectangle first.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which number lies in all three shapes?",
+   "options": [
+    "1",
+    "4",
+    "8",
+    "9"
+   ],
+   "correct_answer": "9",
+   "acceptable_answers": [],
+   "explanation": "9 sits where the circle, the triangle and the rectangle all overlap.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000871_3f1d3847.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "أي رقم يقع داخل الدائرة والمثلث معًا، لكن خارج المستطيل؟",
+   "options": [
+    "7",
+    "2",
+    "9",
+    "5"
+   ],
+   "correct_answer": "7",
+   "acceptable_answers": [],
+   "explanation": "الرقم 7 وحده يقع داخل الدائرة والمثلث وخارج المستطيل.",
+   "hint": "استبعد أولًا كل الأرقام داخل المستطيل البني.",
+   "bonus": {
+    "question": "أي رقم يقع داخل الأشكال الثلاثة معًا؟",
+    "options": [
+     "1",
+     "4",
+     "8",
+     "9"
+    ],
+    "correct_answer": "9",
+    "acceptable_answers": [],
+    "explanation": "الرقم 9 يقع حيث تتداخل الدائرة والمثلث والمستطيل."
+   }
+  }
+ },
+ {
+  "id": "P0000872",
+  "points": 100,
+  "subject": "Symbol sums",
+  "type": "text",
+  "question": "What number replaces the question mark?",
+  "options": [],
+  "correct_answer": "15",
+  "acceptable_answers": [
+   "fifteen",
+   "١٥"
+  ],
+  "explanation": "The circle is 5, the triangle is 7 and the square is 3: 5 + 7 + 3 = 15.",
+  "hint": "Start with the first line: two equal circles make 10.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is circle × square?",
+   "options": [
+    "8",
+    "12",
+    "15",
+    "21"
+   ],
+   "correct_answer": "15",
+   "acceptable_answers": [],
+   "explanation": "The circle is 5 and the square is 3, so 5 × 3 = 15.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000872_35867a60.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "ما العدد الذي يحل محل علامة الاستفهام؟",
+   "options": [],
+   "correct_answer": "15",
+   "acceptable_answers": [
+    "١٥",
+    "خمسة عشر",
+    "خمس عشرة",
+    "fifteen"
+   ],
+   "explanation": "الدائرة 5 والمثلث 7 والمربع 3، فالمجموع 5 + 7 + 3 = 15.",
+   "hint": "ابدأ بالسطر الأول: دائرتان متساويتان مجموعهما 10.",
+   "bonus": {
+    "question": "كم يساوي الدائرة × المربع؟",
+    "options": [
+     "8",
+     "12",
+     "15",
+     "21"
+    ],
+    "correct_answer": "15",
+    "acceptable_answers": [],
+    "explanation": "الدائرة 5 والمربع 3، إذن 5 × 3 = 15."
+   }
+  }
+ },
+ {
+  "id": "P0000873",
+  "points": 100,
+  "subject": "Pipes and buckets",
+  "type": "multiple_choice",
+  "question": "The red plugs stop the water. Which bucket gets water?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "C",
+  "acceptable_answers": [],
+  "explanation": "The water goes left, down, through the lower pipe to the right, and into bucket C.",
+  "hint": "Follow the water from the tap; it cannot pass a red plug.",
+  "bonus": {
+   "type": "true_false",
+   "question": "If the plug above bucket B were removed, bucket B would get water too.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The water already reaches that plug, so it would run straight into B.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000873_1dd3ec2a.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "السدادات الحمراء توقف الماء. أي دلو يصل إليه الماء؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "C",
+   "acceptable_answers": [],
+   "explanation": "يذهب الماء يسارًا ثم نزولًا، ثم عبر الأنبوب السفلي يمينًا إلى الدلو C.",
+   "hint": "تتبّع الماء من الصنبور؛ فهو لا يعبر السدادة الحمراء.",
+   "bonus": {
+    "question": "لو أزيلت السدادة التي فوق الدلو B لوصل الماء إليه أيضًا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الماء يصل إلى تلك السدادة أصلًا، فينزل مباشرة في B."
+   }
+  }
+ },
+ {
+  "id": "P0000874",
+  "points": 100,
+  "subject": "Shape sudoku",
+  "type": "multiple_choice",
+  "question": "Each shape appears once in every row and column. What goes in the marked box?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "B",
+  "acceptable_answers": [],
+  "explanation": "The marked row already has a star, a triangle and a square, so the circle is missing.",
+  "hint": "Look along the row: which shape is not there yet?",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which shape goes in the empty box in the top row?",
+   "options": [
+    "Circle",
+    "Star",
+    "Square",
+    "Triangle"
+   ],
+   "correct_answer": "Triangle",
+   "acceptable_answers": [],
+   "explanation": "The top row has a circle, a star and a square, so the triangle is missing.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000874_f5d01857.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "كل شكل يظهر مرة واحدة في كل صف وعمود. ماذا نضع في الخانة المحددة؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "B",
+   "acceptable_answers": [],
+   "explanation": "في الصف نجمة ومثلث ومربع، فالناقص هو الدائرة.",
+   "hint": "انظر إلى الصف: أي شكل ليس فيه بعد؟",
+   "bonus": {
+    "question": "أي شكل يوضع في الخانة الفارغة في الصف العلوي؟",
+    "options": [
+     "دائرة",
+     "نجمة",
+     "مربع",
+     "مثلث"
+    ],
+    "correct_answer": "مثلث",
+    "acceptable_answers": [],
+    "explanation": "في الصف العلوي دائرة ونجمة ومربع، فالناقص هو المثلث."
+   }
+  }
+ },
+ {
+  "id": "P0000875",
+  "points": 100,
+  "subject": "Two red lines",
+  "type": "true_false",
+  "question": "True or false: the two red lines are exactly the same length.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "They are equal. The arrow tips turned in or out trick the eye (the Müller-Lyer illusion).",
+  "hint": "Do not trust your eyes; look where the ends stand.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many straight dark lines touch the two red lines?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "correct_answer": "8",
+   "acceptable_answers": [],
+   "explanation": "Each red line has two dark lines at each end: 2 × 4 = 8.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000875_d6b45365.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "صح أم خطأ: الخطان الأحمران متساويان تمامًا في الطول؟",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هما متساويان، لكن رؤوس الأسهم المتجهة للداخل أو للخارج تخدع العين (خداع مولر-لاير).",
+   "hint": "لا تثق بعينيك؛ انظر أين تقع الأطراف.",
+   "bonus": {
+    "question": "كم خطًا داكنًا يلامس الخطين الأحمرين؟",
+    "options": [
+     "4",
+     "6",
+     "8",
+     "10"
+    ],
+    "correct_answer": "8",
+    "acceptable_answers": [],
+    "explanation": "عند كل طرف من الخط الأحمر خطان داكنان: 2 × 4 = 8."
+   }
+  }
+ },
+ {
+  "id": "P0000876",
+  "points": 100,
+  "subject": "Seesaws: heaviest shape",
+  "type": "multiple_choice",
+  "question": "Which shape is the heaviest?",
+  "options": [
+   "Circle",
+   "Square",
+   "Triangle",
+   "Star"
+  ],
+  "correct_answer": "Star",
+  "acceptable_answers": [],
+  "explanation": "The square is heavier than the circle and the triangle, and the star is heavier than the square.",
+  "hint": "The heavier side of a seesaw goes down.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The circle is heavier than the triangle.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "On their seesaw the triangle goes down, so the triangle is heavier.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000876_4946b7e2.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "أي شكل هو الأثقل؟",
+   "options": [
+    "دائرة",
+    "مربع",
+    "مثلث",
+    "نجمة"
+   ],
+   "correct_answer": "نجمة",
+   "acceptable_answers": [],
+   "explanation": "المربع أثقل من الدائرة والمثلث، والنجمة أثقل من المربع.",
+   "hint": "الجانب الأثقل من الأرجوحة ينزل إلى أسفل.",
+   "bonus": {
+    "question": "الدائرة أثقل من المثلث.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "على أرجوحتهما ينزل المثلث، فهو الأثقل."
+   }
+  }
+ },
+ {
+  "id": "P0000877",
+  "points": 100,
+  "subject": "Shadow of the hornbill",
+  "type": "multiple_choice",
+  "question": "Which shadow belongs to this bird?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "A",
+  "acceptable_answers": [],
+  "explanation": "Only A has the big curved beak and the long straight tail.",
+  "hint": "Look at the shape of the beak.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many of the four shadow birds fly to the right?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct_answer": "3",
+   "acceptable_answers": [],
+   "explanation": "Only A faces left; B, C and D fly to the right.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Charles J. Sharp, Frank Schulenburg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Malabar_pied_hornbill_(Anthracoceros_coronatus)_female_in_flight.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "combined into a puzzle",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Charles J. Sharp",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Malabar_pied_hornbill_(Anthracoceros_coronatus)_female_in_flight.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Frank Schulenburg",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Greater_white-fronted_goose_in_flight-1045.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Charles J. Sharp",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dalmatian_pelican_(Pelecanus_crispus)_in_flight_Danube_delta.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Frank Schulenburg",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Grus_canadensis_in_flight-2618.jpg"
+    }
+   ],
+   "file": "P0000877_33fd6109.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Shadow of the hornbill",
+   "url": "https://commons.wikimedia.org/wiki/File:Malabar_pied_hornbill_(Anthracoceros_coronatus)_female_in_flight.jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "أي ظل يعود إلى هذا الطائر؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "A",
+   "acceptable_answers": [],
+   "explanation": "الظل A وحده فيه المنقار الكبير المقوس والذيل الطويل المستقيم.",
+   "hint": "انظر إلى شكل المنقار.",
+   "bonus": {
+    "question": "كم طائرًا من الظلال الأربعة يطير نحو اليمين؟",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "correct_answer": "3",
+    "acceptable_answers": [],
+    "explanation": "الظل A وحده يتجه يسارًا، أما B وC وD فتطير يمينًا."
+   }
+  }
+ },
+ {
+  "id": "P0000878",
+  "points": 100,
+  "subject": "Shuffled tiles",
+  "type": "multiple_choice",
+  "question": "The photo is cut up and mixed. Which animal is it?",
+  "options": [
+   "Tiger",
+   "Zebra",
+   "Cheetah",
+   "Lynx"
+  ],
+  "correct_answer": "Tiger",
+  "acceptable_answers": [],
+  "explanation": "Orange fur with dark stripes and a ringed tail: it is a tiger.",
+  "hint": "It is orange, and it has stripes.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Into how many tiles was the photo cut?",
+   "options": [
+    "9",
+    "10",
+    "12",
+    "16"
+   ],
+   "correct_answer": "12",
+   "acceptable_answers": [],
+   "explanation": "Three rows of four tiles make 12.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "made into a puzzle",
+   "file": "P0000878_1558d587.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Bengal tiger (Panthera tigris tigris) female 3 crop.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "قُطّعت الصورة وخُلطت. أي حيوان هذا؟",
+   "options": [
+    "نمر",
+    "حمار وحشي",
+    "فهد",
+    "وشق"
+   ],
+   "correct_answer": "نمر",
+   "acceptable_answers": [],
+   "explanation": "فرو برتقالي بخطوط داكنة وذيل مخطط: إنه نمر.",
+   "hint": "لونه برتقالي وعليه خطوط.",
+   "bonus": {
+    "question": "إلى كم قطعة قُسمت الصورة؟",
+    "options": [
+     "9",
+     "10",
+     "12",
+     "16"
+    ],
+    "correct_answer": "12",
+    "acceptable_answers": [],
+    "explanation": "ثلاثة صفوف في كل منها أربع قطع، أي 12 قطعة."
+   }
+  }
+ },
+ {
+  "id": "P0000879",
+  "points": 100,
+  "subject": "Strips in order: canal houses",
+  "type": "multiple_choice",
+  "question": "Put the strips in the right order, from left to right.",
+  "options": [
+   "B D A C",
+   "A C D B",
+   "B A D C",
+   "D B C A"
+  ],
+  "correct_answer": "B D A C",
+  "acceptable_answers": [],
+  "explanation": "The two halves of the tower join B and D; the white and red houses join D to A, then C.",
+  "hint": "Start with the tower: it is cut in two.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In how many different orders can four strips be laid?",
+   "options": [
+    "8",
+    "12",
+    "16",
+    "24"
+   ],
+   "correct_answer": "24",
+   "acceptable_answers": [],
+   "explanation": "4 × 3 × 2 × 1 = 24.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "kallerna",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Burano_Venice_17.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "made into a puzzle",
+   "file": "P0000879_b9f5510f.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Burano Venice 17.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Burano_Venice_17.jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "رتّب الشرائح ترتيبًا صحيحًا من اليسار إلى اليمين.",
+   "options": [
+    "B D A C",
+    "A C D B",
+    "B A D C",
+    "D B C A"
+   ],
+   "correct_answer": "B D A C",
+   "acceptable_answers": [],
+   "explanation": "نصفا البرج يصلان B بـD، ثم تتصل البيوت البيضاء والحمراء بـA ثم C.",
+   "hint": "ابدأ بالبرج، فهو مقسوم إلى نصفين.",
+   "bonus": {
+    "question": "بكم ترتيب مختلف يمكن وضع أربع شرائح؟",
+    "options": [
+     "8",
+     "12",
+     "16",
+     "24"
+    ],
+    "correct_answer": "24",
+    "acceptable_answers": [],
+    "explanation": "4 × 3 × 2 × 1 = 24."
+   }
+  }
+ },
+ {
+  "id": "P0000880",
+  "points": 100,
+  "subject": "Eggs in the box",
+  "type": "text",
+  "question": "All the brown eggs are taken out of the box. How many eggs are left?",
+  "options": [],
+  "correct_answer": "5",
+  "acceptable_answers": [
+   "five",
+   "٥"
+  ],
+  "explanation": "There are ten eggs, five brown and five white, so five white ones are left.",
+  "hint": "Just count the white ones.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many boxes like this full one hold 60 eggs?",
+   "options": [
+    "5",
+    "6",
+    "8",
+    "12"
+   ],
+   "correct_answer": "6",
+   "acceptable_answers": [],
+   "explanation": "One box holds 10 eggs: 60 ÷ 10 = 6.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Photograph: Frank C. Müller , Frankfurt am Main",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Eierkarton_10_(fcm).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "made into a puzzle",
+   "file": "P0000880_42a1a3c6.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Eierkarton 10 (fcm).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Eierkarton_10_(fcm).jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "أُخرج كل البيض البني من العلبة. كم بيضة تبقى؟",
+   "options": [],
+   "correct_answer": "5",
+   "acceptable_answers": [
+    "٥",
+    "خمس",
+    "خمسة",
+    "five"
+   ],
+   "explanation": "في العلبة عشر بيضات: خمس بنية وخمس بيضاء، فتبقى خمس بيضاء.",
+   "hint": "يكفي أن تعد البيض الأبيض.",
+   "bonus": {
+    "question": "كم علبة ممتلئة مثل هذه تتسع لستين بيضة؟",
+    "options": [
+     "5",
+     "6",
+     "8",
+     "12"
+    ],
+    "correct_answer": "6",
+    "acceptable_answers": [],
+    "explanation": "العلبة تتسع لعشر بيضات: 60 ÷ 10 = 6."
+   }
+  }
+ },
+ {
+  "id": "P0000881",
+  "points": 100,
+  "subject": "Missing piece: the oryx",
+  "type": "multiple_choice",
+  "question": "Which piece fits the hole?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "B",
+  "acceptable_answers": [],
+  "explanation": "Piece B has the face, the ears and the start of the two horns.",
+  "hint": "What grows between the horns and the nose?",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "From which part of the photo was piece D cut?",
+   "options": [
+    "The sky",
+    "The animal",
+    "The bushes",
+    "The stones"
+   ],
+   "correct_answer": "The sky",
+   "acceptable_answers": [],
+   "explanation": "Piece D shows almost only blue sky.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "made into a puzzle",
+   "file": "P0000881_26a820f4.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Arabian oryx (oryx leucoryx).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "أي قطعة تناسب الفراغ؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "B",
+   "acceptable_answers": [],
+   "explanation": "القطعة B فيها الوجه والأذنان وبداية القرنين.",
+   "hint": "ماذا يوجد بين القرنين والأنف؟",
+   "bonus": {
+    "question": "من أي جزء من الصورة قُصّت القطعة D؟",
+    "options": [
+     "السماء",
+     "الحيوان",
+     "الشجيرات",
+     "الحجارة"
+    ],
+    "correct_answer": "السماء",
+    "acceptable_answers": [],
+    "explanation": "القطعة D لا يكاد يظهر فيها إلا السماء الزرقاء."
+   }
+  }
+ },
+ {
+  "id": "P0000882",
+  "points": 100,
+  "subject": "Odd one out: birds",
+  "type": "multiple_choice",
+  "question": "Three of these birds cannot fly. Which one can?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "B",
+  "acceptable_answers": [],
+  "explanation": "The eagle flies; ostriches, penguins and emus are flightless birds.",
+  "hint": "Look for the big spread wings.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The bird in picture C cannot fly, but it is an excellent swimmer.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Penguins use their flippers to swim and dive.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Yathin S Krishnappa, Andy Morffew from Itchen Abbas, Hampshire, UK, Ian Duffy from UK, JJ Harrison ( https://www.jjharrison.com.au/ )",
+   "license": "CC BY-SA 4.0, CC BY 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_(3).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Yathin S Krishnappa",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_(3).jpg"
+    },
+    {
+     "label": "B",
+     "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Bald_eagle_about_to_fly_in_Alaska_(2016).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Ian Duffy from UK",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg"
+    },
+    {
+     "label": "D",
+     "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg"
+    }
+   ],
+   "file": "P0000882_dc02bba2.jpg"
+  },
+  "source": {
+   "title": "Flightless bird",
+   "url": "https://en.wikipedia.org/wiki/Flightless_bird"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "ثلاثة من هذه الطيور لا تطير. أيها يطير؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "B",
+   "acceptable_answers": [],
+   "explanation": "العقاب يطير، أما النعام والبطريق والإمو فطيور لا تطير.",
+   "hint": "ابحث عن الجناحين الكبيرين المفتوحين.",
+   "bonus": {
+    "question": "الطائر في الصورة C لا يطير لكنه سباح ماهر.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يستخدم البطريق جناحيه كالزعانف للسباحة والغوص."
+   }
+  }
+ },
+ {
+  "id": "P0000883",
+  "points": 100,
+  "subject": "Odd one out: six legs",
+  "type": "multiple_choice",
+  "question": "Three of these animals are insects. Which one is not?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "D",
+  "acceptable_answers": [],
+  "explanation": "A spider has eight legs; insects have six.",
+  "hint": "Count the legs.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many legs do the four animals have together?",
+   "options": [
+    "24",
+    "26",
+    "28",
+    "32"
+   ],
+   "correct_answer": "26",
+   "acceptable_answers": [],
+   "explanation": "Three insects with 6 legs and one spider with 8: 18 + 8 = 26.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Photographer: Dominik Stodulski Graphic Processing: User:MathKnight, Samantha Henneke from Seagrove, North Carolina, USA, Andreas Trepte, Nikhil More",
+   "license": "CC BY-SA 3.0, CC BY 2.0, CC BY-SA 2.5, CC BY-SA 4.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Photographer: Dominik Stodulski Graphic Processing: User:MathKnight",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Samantha Henneke from Seagrove, North Carolina, USA",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Red_Ant_-_March_2025.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Andreas Trepte",
+     "license": "CC BY-SA 2.5",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Nikhil More",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Spider_macro_shot.jpg"
+    }
+   ],
+   "file": "P0000883_a92ce689.jpg"
+  },
+  "source": {
+   "title": "Insect",
+   "url": "https://en.wikipedia.org/wiki/Insect"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "ثلاثة من هذه الحيوانات حشرات. أيها ليس حشرة؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "D",
+   "acceptable_answers": [],
+   "explanation": "للعنكبوت ثماني أرجل، أما الحشرات فلها ست.",
+   "hint": "عُدّ الأرجل.",
+   "bonus": {
+    "question": "كم رجلًا للحيوانات الأربعة معًا؟",
+    "options": [
+     "24",
+     "26",
+     "28",
+     "32"
+    ],
+    "correct_answer": "26",
+    "acceptable_answers": [],
+    "explanation": "ثلاث حشرات لكل منها 6 أرجل وعنكبوت له 8: 18 + 8 = 26."
+   }
+  }
+ },
+ {
+  "id": "P0000884",
+  "points": 100,
+  "subject": "Nesting dolls",
+  "type": "multiple_choice",
+  "question": "Each doll fits inside the next bigger one. If all are put away, how many dolls can you see?",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "5"
+  ],
+  "correct_answer": "1",
+  "acceptable_answers": [],
+  "explanation": "Every doll disappears inside a bigger one, so only the biggest can be seen.",
+  "hint": "The dolls are hollow and can be opened.",
+  "bonus": {
+   "type": "true_false",
+   "question": "To reach the smallest doll you must open four dolls.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "There are five dolls, so four must be opened before the smallest appears.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "No machine-readable author provided. Fanghong assumed (based on copyright claims).",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Russian-Matroshka.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "made into a puzzle",
+   "file": "P0000884_26f898f8.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Russian-Matroshka.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Russian-Matroshka.jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "كل دمية تدخل في الدمية الأكبر منها. إذا وُضعت كلها في الداخل، فكم دمية ترى؟",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ],
+   "correct_answer": "1",
+   "acceptable_answers": [],
+   "explanation": "تختفي كل دمية داخل الأكبر منها، فلا تبقى ظاهرة إلا الكبرى.",
+   "hint": "الدمى مجوفة ويمكن فتحها.",
+   "bonus": {
+    "question": "للوصول إلى أصغر دمية يجب فتح أربع دمى.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "عدد الدمى خمس، فيجب فتح أربع قبل ظهور الصغرى."
+   }
+  }
+ },
+ {
+  "id": "P0000885",
+  "points": 200,
+  "subject": "Matrix: turning arrows",
+  "type": "multiple_choice",
+  "question": "Which arrow belongs in the empty box?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "B",
+  "acceptable_answers": [],
+  "explanation": "From box to box along a row the arrow makes a quarter turn clockwise, so it must point right.",
+  "hint": "Watch how far the arrow turns at each step.",
+  "bonus": {
+   "type": "true_false",
+   "question": "After three quarter turns an arrow points the opposite way.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Two quarter turns make it point the opposite way; three make it point sideways.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000885_2b93549c.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "أي سهم يكمل المربع الفارغ؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "B",
+   "acceptable_answers": [],
+   "explanation": "في كل صف يدور السهم ربع دورة مع عقارب الساعة من مربع إلى آخر، فيجب أن يشير إلى اليمين.",
+   "hint": "لاحظ مقدار دوران السهم في كل خطوة.",
+   "bonus": {
+    "question": "بعد ثلاثة أرباع دورة يشير السهم إلى الاتجاه المعاكس.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "ربعا دورة يجعلانه في الاتجاه المعاكس، أما ثلاثة أرباع فتجعله إلى الجانب."
+   }
+  }
+ },
+ {
+  "id": "P0000886",
+  "points": 200,
+  "subject": "Stack of cubes",
+  "type": "text",
+  "question": "How many cubes are in this stack? There are no gaps under the cubes.",
+  "options": [],
+  "correct_answer": "21",
+  "acceptable_answers": [
+   "twenty-one",
+   "twenty one",
+   "٢١"
+  ],
+  "explanation": "From the top: 1 + 3 + 6 + 11 = 21 cubes.",
+  "hint": "Count layer by layer, including the cubes hidden underneath.",
+  "bonus": {
+   "type": "true_false",
+   "question": "More than half of the cubes are in the bottom layer.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The bottom layer has 11 of the 21 cubes.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000886_e38d6044.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "كم مكعبًا في هذه الكومة؟ لا توجد فراغات تحت المكعبات.",
+   "options": [],
+   "correct_answer": "21",
+   "acceptable_answers": [
+    "٢١",
+    "واحد وعشرون",
+    "واحد وعشرين",
+    "twenty-one"
+   ],
+   "explanation": "من الأعلى: 1 + 3 + 6 + 11 = 21 مكعبًا.",
+   "hint": "عُدّ طبقة بعد طبقة، ولا تنسَ المكعبات المخفية تحتها.",
+   "bonus": {
+    "question": "أكثر من نصف المكعبات في الطبقة السفلى.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "في الطبقة السفلى 11 مكعبًا من 21."
+   }
+  }
+ },
+ {
+  "id": "P0000887",
+  "points": 200,
+  "subject": "Chain of gears",
+  "type": "true_false",
+  "question": "True or false: gear B turns in the same direction as gear A.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "Neighbouring gears turn opposite ways. B is the sixth gear, so it turns the other way.",
+  "hint": "Two gears that touch always turn in opposite directions.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which gears turn fastest?",
+   "options": [
+    "The biggest",
+    "The smallest",
+    "The first",
+    "All the same"
+   ],
+   "correct_answer": "The smallest",
+   "acceptable_answers": [],
+   "explanation": "Smaller gears with fewer teeth make more turns in the same time.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000887_19e39c24.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "صح أم خطأ: الترس B يدور في اتجاه الترس A نفسه؟",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "كل ترسين متجاورين يدوران في اتجاهين متعاكسين، وB هو السادس فيدور بالعكس.",
+   "hint": "الترسان المتلامسان يدوران دائمًا في اتجاهين متعاكسين.",
+   "bonus": {
+    "question": "أي التروس يدور أسرع؟",
+    "options": [
+     "الأكبر",
+     "الأصغر",
+     "الأول",
+     "كلها بالسرعة نفسها"
+    ],
+    "correct_answer": "الأصغر",
+    "acceptable_answers": [],
+    "explanation": "الترس الأصغر أسنانه أقل، فيدور دورات أكثر في الوقت نفسه."
+   }
+  }
+ },
+ {
+  "id": "P0000888",
+  "points": 200,
+  "subject": "Maze with four exits",
+  "type": "multiple_choice",
+  "question": "You enter at the red arrow. Which exit can you reach?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "C",
+  "acceptable_answers": [],
+  "explanation": "Only exit C is connected to the entrance.",
+  "hint": "Try going backwards from each exit: dead ends show up quickly.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In a maze where all the walls are joined together, keeping one hand on the wall always leads you out.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "If all walls are connected, following one wall leads to the exit.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000888_62e3cb68.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "تدخل من عند السهم الأحمر. إلى أي مخرج تستطيع الوصول؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "C",
+   "acceptable_answers": [],
+   "explanation": "المخرج C وحده متصل بالمدخل.",
+   "hint": "جرّب السير عكسيًا من كل مخرج، فالطرق المسدودة تظهر بسرعة.",
+   "bonus": {
+    "question": "في متاهة جدرانها كلها متصلة، إذا أبقيت يدك على الجدار خرجت دائمًا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "إذا كانت الجدران كلها متصلة فإن تتبع جدار واحد يوصلك إلى المخرج."
+   }
+  }
+ },
+ {
+  "id": "P0000889",
+  "points": 200,
+  "subject": "Clock sequence",
+  "type": "multiple_choice",
+  "question": "Which clock comes next?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "B",
+  "acceptable_answers": [],
+  "explanation": "Each clock is an hour and a half later: 1:00, 2:30, 4:00, 5:30.",
+  "hint": "How much time passes between one clock and the next?",
+  "bonus": {
+   "type": "true_false",
+   "question": "At half past five the two hands point in exactly the same direction.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The minute hand is on 6, but the hour hand is only halfway between 5 and 6.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000889_74320fb9.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:46",
+  "ar": {
+   "question": "أي ساعة تأتي بعد ذلك؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "B",
+   "acceptable_answers": [],
+   "explanation": "كل ساعة تزيد ساعة ونصفًا: 1:00 ثم 2:30 ثم 4:00 ثم 5:30.",
+   "hint": "كم يمضي من الوقت بين ساعة وأخرى؟",
+   "bonus": {
+    "question": "في الخامسة والنصف يشير العقربان إلى الاتجاه نفسه تمامًا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "عقرب الدقائق عند 6، أما عقرب الساعات ففي منتصف المسافة بين 5 و6."
+   }
+  }
+ },
+ {
+  "id": "P0000890",
+  "points": 200,
+  "subject": "Fold into matching halves",
+  "type": "multiple_choice",
+  "question": "Which shape can NOT be folded into two matching halves?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "B",
+  "acceptable_answers": [],
+  "explanation": "The slanted shape has no mirror line; its halves never cover each other when folded.",
+  "hint": "Imagine a fold line down the middle of each shape.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many fold lines like that does a square have?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "correct_answer": "4",
+   "acceptable_answers": [],
+   "explanation": "Two lines through the corners and two through the middles of the sides.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000890_dd080946.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "أي شكل لا يمكن طيّه إلى نصفين متطابقين؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "B",
+   "acceptable_answers": [],
+   "explanation": "الشكل المائل ليس له خط تماثل، فلا ينطبق نصفاه عند الطي.",
+   "hint": "تخيّل خط طيّ في منتصف كل شكل.",
+   "bonus": {
+    "question": "كم خط طيّ من هذا النوع للمربع؟",
+    "options": [
+     "1",
+     "2",
+     "4",
+     "8"
+    ],
+    "correct_answer": "4",
+    "acceptable_answers": [],
+    "explanation": "خطان يمران بالزوايا وخطان يمران بمنتصفات الأضلاع."
+   }
+  }
+ },
+ {
+  "id": "P0000891",
+  "points": 200,
+  "subject": "Number pyramid",
+  "type": "text",
+  "question": "Each brick is the sum of the two bricks under it. What is the missing number?",
+  "options": [],
+  "correct_answer": "7",
+  "acceptable_answers": [
+   "seven",
+   "٧"
+  ],
+  "explanation": "With 7 the middle bricks are 11 and 16, and 11 + 16 = 27.",
+  "hint": "The missing number is counted twice on the way to the top.",
+  "bonus": {
+   "type": "true_false",
+   "question": "If every number in the bottom row is doubled, the top number becomes four times as big.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The top is a sum of the bottom numbers, so it only doubles.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000891_5bb947b8.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "كل حجر هو مجموع الحجرين تحته. ما العدد الناقص؟",
+   "options": [],
+   "correct_answer": "7",
+   "acceptable_answers": [
+    "٧",
+    "سبعة",
+    "سبع",
+    "seven"
+   ],
+   "explanation": "مع العدد 7 يصبح الحجران في الوسط 11 و16، ومجموعهما 27.",
+   "hint": "العدد الناقص يُحسب مرتين في الطريق إلى القمة.",
+   "bonus": {
+    "question": "إذا ضاعفنا كل أعداد الصف السفلي أصبح العدد العلوي أربعة أمثاله.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "العدد العلوي ناتج عن جمع الأعداد السفلية، فيتضاعف مرتين فقط."
+   }
+  }
+ },
+ {
+  "id": "P0000892",
+  "points": 200,
+  "subject": "Missing piece: bridge tower",
+  "type": "multiple_choice",
+  "question": "Which piece fits the hole?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "D",
+  "acceptable_answers": [],
+  "explanation": "In D the bright cable comes in from the left and the walkway leaves to the right, as in the photo.",
+  "hint": "The cable reaches the tower from the left side.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which piece is the right one seen in a mirror?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "B",
+   "acceptable_answers": [],
+   "explanation": "B is the same piece with left and right exchanged.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Fuzzypiggy",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "made into a puzzle",
+   "file": "P0000892_a335cdc3.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Tower Bridge at Dawn.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "أي قطعة تناسب الفراغ؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "D",
+   "acceptable_answers": [],
+   "explanation": "في D يدخل الحبل المضيء من اليسار ويخرج الممر إلى اليمين كما في الصورة.",
+   "hint": "الحبل المضيء يصل إلى البرج من جهة اليسار.",
+   "bonus": {
+    "question": "أي قطعة هي القطعة الصحيحة معكوسة في المرآة؟",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "correct_answer": "B",
+    "acceptable_answers": [],
+    "explanation": "القطعة B هي نفسها بعد تبديل اليمين واليسار."
+   }
+  }
+ },
+ {
+  "id": "P0000893",
+  "points": 200,
+  "subject": "Find the detail: rooftops",
+  "type": "multiple_choice",
+  "question": "The round picture is turned upside down. Which frame does it come from?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "B",
+  "acceptable_answers": [],
+  "explanation": "The five small windows in a white wall beside a dark roof are in frame B.",
+  "hint": "Turn the circle round: look for small windows in a white wall.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A picture turned upside down three times looks normal again.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "After two turns it is normal, after three it is upside down again.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "European Commission",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Nyhavn_Canal_3.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "made into a puzzle",
+   "file": "P0000893_54023e32.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: The Nyhavn Canal 3.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Nyhavn_Canal_3.jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "الصورة المستديرة مقلوبة رأسًا على عقب. من أي إطار أُخذت؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "B",
+   "acceptable_answers": [],
+   "explanation": "النوافذ الخمس الصغيرة في الجدار الأبيض بجانب السقف الداكن موجودة في الإطار B.",
+   "hint": "اقلب الدائرة في ذهنك وابحث عن نوافذ صغيرة في جدار أبيض.",
+   "bonus": {
+    "question": "الصورة التي تُقلب رأسًا على عقب ثلاث مرات تعود كما كانت.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "بعد مرتين تعود كما كانت، وبعد الثالثة تصبح مقلوبة من جديد."
+   }
+  }
+ },
+ {
+  "id": "P0000894",
+  "points": 200,
+  "subject": "Find the difference: castle",
+  "type": "multiple_choice",
+  "question": "Something is missing from the lower photo. In which column?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "C",
+  "acceptable_answers": [],
+  "explanation": "The small round tower behind the roofs in column C is gone.",
+  "hint": "Count the towers.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The top of the tallest tower is cut off in both photos.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The tall tower on the line between A and B runs out of the top of both photos.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "AuHaidhausen",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "small tower removed, made into a puzzle",
+   "file": "P0000894_eae2fdc8.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Schloss Neuschwanstein (45 mm).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "شيء ما ناقص في الصورة السفلى. في أي عمود؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "C",
+   "acceptable_answers": [],
+   "explanation": "اختفى البرج المستدير الصغير خلف السقوف في العمود C.",
+   "hint": "عُدّ الأبراج.",
+   "bonus": {
+    "question": "قمة أعلى برج مقطوعة في الصورتين.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "البرج العالي بين A وB يتجاوز الحافة العليا في الصورتين."
+   }
+  }
+ },
+ {
+  "id": "P0000895",
+  "points": 200,
+  "subject": "Ring of pencils",
+  "type": "text",
+  "question": "How many pencils are in this photo?",
+  "options": [],
+  "correct_answer": "11",
+  "acceptable_answers": [
+   "eleven",
+   "١١"
+  ],
+  "explanation": "Counting the coloured tips gives 11: six from left to top, and five more on the right.",
+  "hint": "Count the coloured tips, not the wood.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Two of the pencils have green tips.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "There is a green tip at the top and a darker green one on the right.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Buntstifte_--_2021_--_9156.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "made into a puzzle",
+   "file": "P0000895_a79d85a0.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Buntstifte -- 2021 -- 9156.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Buntstifte_--_2021_--_9156.jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "كم قلمًا في هذه الصورة؟",
+   "options": [],
+   "correct_answer": "11",
+   "acceptable_answers": [
+    "١١",
+    "أحد عشر",
+    "احد عشر",
+    "eleven"
+   ],
+   "explanation": "بعدّ الرؤوس الملونة نجد 11 قلمًا: ستة من اليسار إلى الأعلى وخمسة في اليمين.",
+   "hint": "عُدّ الرؤوس الملونة لا الخشب.",
+   "bonus": {
+    "question": "قلمان من الأقلام رأساهما أخضران.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "هناك رأس أخضر في الأعلى ورأس أخضر أغمق في اليمين."
+   }
+  }
+ },
+ {
+  "id": "P0000896",
+  "points": 200,
+  "subject": "Mirror image: red panda",
+  "type": "multiple_choice",
+  "question": "You hold the big photo up to a bathroom mirror. Which picture do you see?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "B",
+  "acceptable_answers": [],
+  "explanation": "A wall mirror exchanges left and right only, so the tail is on the right and the animal upright.",
+  "hint": "The animal stays upright, but the tail changes sides.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "And which picture is its reflection in a calm lake below it?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "A",
+   "acceptable_answers": [],
+   "explanation": "Water below exchanges up and down only, so the tail stays on the left.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Mathias Appel",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "made into a puzzle",
+   "file": "P0000896_6b681cc4.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Red Panda (24986761703).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "ترفع الصورة الكبيرة أمام مرآة على الحائط. أي صورة ترى؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "B",
+   "acceptable_answers": [],
+   "explanation": "مرآة الحائط تبدّل اليمين واليسار فقط، فيصبح الذيل يمينًا ويبقى الحيوان معتدلًا.",
+   "hint": "يبقى الحيوان معتدلًا لكن الذيل ينتقل إلى الجهة الأخرى.",
+   "bonus": {
+    "question": "وأي صورة هي انعكاسه في بحيرة هادئة تحته؟",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "correct_answer": "A",
+    "acceptable_answers": [],
+    "explanation": "الماء تحته يبدّل الأعلى والأسفل فقط، فيبقى الذيل على اليسار."
+   }
+  }
+ },
+ {
+  "id": "P0000897",
+  "points": 200,
+  "subject": "Two tiles swapped",
+  "type": "multiple_choice",
+  "question": "Two tiles have changed places. Which ones?",
+  "options": [
+   "6 and 11",
+   "5 and 8",
+   "7 and 10",
+   "2 and 3"
+  ],
+  "correct_answer": "6 and 11",
+  "acceptable_answers": [],
+  "explanation": "Tile 6 shows garden plants among the houses, and tile 11 shows houses in the garden.",
+  "hint": "One tile of houses has landed in the garden.",
+  "bonus": {
+   "type": "true_false",
+   "question": "At least two swaps are needed to put the picture right.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "One swap of the two tiles is enough.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Badr Rachadi",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chefchaouen-the-blue-city-of-morocco-with-palm-trees-and-the-mountain-view-in-the-backrgound.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "sign removed, made into a puzzle",
+   "file": "P0000897_f0ae180e.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Chefchaouen-the-blue-city-of-morocco-with-palm-trees-and-the-mountain-view-in-the-backrgound.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Chefchaouen-the-blue-city-of-morocco-with-palm-trees-and-the-mountain-view-in-the-backrgound.jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "قطعتان تبادلتا مكانيهما. أيهما؟",
+   "options": [
+    "6 و11",
+    "5 و8",
+    "7 و10",
+    "2 و3"
+   ],
+   "correct_answer": "6 و11",
+   "acceptable_answers": [],
+   "explanation": "القطعة 6 فيها نباتات الحديقة بين البيوت، والقطعة 11 فيها بيوت وسط الحديقة.",
+   "hint": "قطعة من البيوت وقعت في الحديقة.",
+   "bonus": {
+    "question": "يلزم مبادلتان على الأقل لإعادة الصورة صحيحة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تكفي مبادلة واحدة بين القطعتين."
+   }
+  }
+ },
+ {
+  "id": "P0000898",
+  "points": 200,
+  "subject": "Station clock",
+  "type": "multiple_choice",
+  "question": "A train leaves 45 minutes after the time on this clock. When does it leave?",
+  "options": [
+   "3:15",
+   "2:45",
+   "3:45",
+   "4:15"
+  ],
+  "correct_answer": "3:15",
+  "acceptable_answers": [],
+  "explanation": "The clock shows 2:30, and 45 minutes later it is 3:15.",
+  "hint": "The long hand points straight down: it is half past.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many degrees does the minute hand turn in 45 minutes?",
+   "options": [
+    "90",
+    "180",
+    "270",
+    "360"
+   ],
+   "correct_answer": "270",
+   "acceptable_answers": [],
+   "explanation": "45 minutes is three quarters of a full turn of 360 degrees.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "August Geyler",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:FOT0766_Hausbahnsteig_Bahnhof_Moldava.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "cropped, made into a puzzle",
+   "file": "P0000898_2561407e.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: FOT0766 Hausbahnsteig Bahnhof Moldava.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:FOT0766_Hausbahnsteig_Bahnhof_Moldava.jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "يغادر القطار بعد 45 دقيقة من الوقت الظاهر على الساعة. متى يغادر؟",
+   "options": [
+    "3:15",
+    "2:45",
+    "3:45",
+    "4:15"
+   ],
+   "correct_answer": "3:15",
+   "acceptable_answers": [],
+   "explanation": "الساعة تشير إلى 2:30، وبعد 45 دقيقة تصبح 3:15.",
+   "hint": "العقرب الطويل يشير إلى الأسفل تمامًا، أي والنصف.",
+   "bonus": {
+    "question": "كم درجة يدور عقرب الدقائق في 45 دقيقة؟",
+    "options": [
+     "90",
+     "180",
+     "270",
+     "360"
+    ],
+    "correct_answer": "270",
+    "acceptable_answers": [],
+    "explanation": "45 دقيقة هي ثلاثة أرباع دورة كاملة من 360 درجة."
+   }
+  }
+ },
+ {
+  "id": "P0000899",
+  "points": 200,
+  "subject": "Tile upside down",
+  "type": "multiple_choice",
+  "question": "One tile is upside down. Which one?",
+  "options": [
+   "3",
+   "6",
+   "7",
+   "8"
+  ],
+  "correct_answer": "8",
+  "acceptable_answers": [],
+  "explanation": "In tile 8 the houses stand on their heads and the roofs are at the bottom.",
+  "hint": "Look at the edges of the tiles: one does not match its neighbours.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Turning tile 4 upside down would be just as easy to notice.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Tile 4 is almost only plain sky, so a turn can hardly be seen.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Arian Zwegers from Brussels, Belgium",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cappadocia_balloon_trip,_Ortahisar_Castle_(11893715185).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "lettering removed, made into a puzzle",
+   "file": "P0000899_70d8b9cf.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Cappadocia balloon trip, Ortahisar Castle (11893715185).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Cappadocia_balloon_trip,_Ortahisar_Castle_(11893715185).jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "قطعة واحدة مقلوبة رأسًا على عقب. أيها؟",
+   "options": [
+    "3",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct_answer": "8",
+   "acceptable_answers": [],
+   "explanation": "في القطعة 8 البيوت مقلوبة والسقوف في الأسفل.",
+   "hint": "انظر إلى حواف القطع: واحدة لا تتصل بجاراتها.",
+   "bonus": {
+    "question": "لو قُلبت القطعة 4 لسهل ملاحظتها بالقدر نفسه.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "القطعة 4 سماء شبه خالية، فلا يكاد القلب يُلاحظ."
+   }
+  }
+ },
+ {
+  "id": "P0000900",
+  "points": 300,
+  "subject": "Matrix: shapes and dots",
+  "type": "multiple_choice",
+  "question": "Which picture completes the square?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "D",
+  "acceptable_answers": [],
+  "explanation": "Each row has every shape and every colour once, and the third column always has three dots.",
+  "hint": "Check three things: the shape, the colour and the dots.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many dots would the finished 3 × 3 square have in total?",
+   "options": [
+    "12",
+    "15",
+    "18",
+    "21"
+   ],
+   "correct_answer": "18",
+   "acceptable_answers": [],
+   "explanation": "Each row has 1 + 2 + 3 = 6 dots, and there are three rows.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000900_7516c40e.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "أي صورة تكمل المربع؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "D",
+   "acceptable_answers": [],
+   "explanation": "في كل صف يظهر كل شكل وكل لون مرة واحدة، والعمود الثالث فيه دائمًا ثلاث نقاط.",
+   "hint": "انتبه إلى ثلاثة أشياء: الشكل واللون والنقاط.",
+   "bonus": {
+    "question": "كم نقطة في المربع كله بعد إكماله؟",
+    "options": [
+     "12",
+     "15",
+     "18",
+     "21"
+    ],
+    "correct_answer": "18",
+    "acceptable_answers": [],
+    "explanation": "في كل صف 1 + 2 + 3 = 6 نقاط، وهناك ثلاثة صفوف."
+   }
+  }
+ },
+ {
+  "id": "P0000901",
+  "points": 300,
+  "subject": "Odd one out: the mirrored figure",
+  "type": "multiple_choice",
+  "question": "Three figures are the same one, only turned. Which one is different?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "C",
+  "acceptable_answers": [],
+  "explanation": "C is a mirror image; however you turn it, it never matches the others.",
+  "hint": "Turn each figure in your mind until the long bar stands up.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many of the capital letters A, B, C, D look the same in a mirror standing beside them?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct_answer": "1",
+   "acceptable_answers": [],
+   "explanation": "Only A has the same left and right halves.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000901_c2638b93.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "ثلاثة أشكال هي الشكل نفسه بعد تدويره. أيها المختلف؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "C",
+   "acceptable_answers": [],
+   "explanation": "الشكل C صورة معكوسة في المرآة، ومهما أدرته لا يطابق البقية.",
+   "hint": "أدر كل شكل في ذهنك حتى يقف العمود الطويل.",
+   "bonus": {
+    "question": "كم حرفًا من الحروف A وB وC وD لا يتغير في مرآة موضوعة إلى جانبه؟",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "correct_answer": "1",
+    "acceptable_answers": [],
+    "explanation": "الحرف A وحده نصفه الأيمن يطابق نصفه الأيسر."
+   }
+  }
+ },
+ {
+  "id": "P0000902",
+  "points": 300,
+  "subject": "Cube net",
+  "type": "multiple_choice",
+  "question": "Fold this into a cube. Which shape is opposite the star?",
+  "options": [
+   "Circle",
+   "Triangle",
+   "Cross",
+   "Heart"
+  ],
+  "correct_answer": "Cross",
+  "acceptable_answers": [],
+  "explanation": "When the staircase is folded up, the cross ends up on the side facing the star.",
+  "hint": "Two squares that touch can never be opposite each other.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "And which shape is opposite the circle?",
+   "options": [
+    "Triangle",
+    "Cross",
+    "Heart",
+    "Moon"
+   ],
+   "correct_answer": "Heart",
+   "acceptable_answers": [],
+   "explanation": "The circle and the heart end up on facing sides.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000902_519d2f1f.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "اطوِ هذا الشكل ليصبح مكعبًا. أي رسم يقابل النجمة؟",
+   "options": [
+    "دائرة",
+    "مثلث",
+    "علامة زائد",
+    "قلب"
+   ],
+   "correct_answer": "علامة زائد",
+   "acceptable_answers": [],
+   "explanation": "عند الطي تصبح علامة الزائد في الوجه المقابل للنجمة.",
+   "hint": "المربعان المتلامسان لا يكونان متقابلين أبدًا.",
+   "bonus": {
+    "question": "وأي رسم يقابل الدائرة؟",
+    "options": [
+     "مثلث",
+     "علامة زائد",
+     "قلب",
+     "هلال"
+    ],
+    "correct_answer": "قلب",
+    "acceptable_answers": [],
+    "explanation": "الدائرة والقلب يصبحان في وجهين متقابلين."
+   }
+  }
+ },
+ {
+  "id": "P0000903",
+  "points": 300,
+  "subject": "Scales: balance the star",
+  "type": "text",
+  "question": "All the scales are level. How many circles weigh as much as one star?",
+  "options": [],
+  "correct_answer": "5",
+  "acceptable_answers": [
+   "five",
+   "٥"
+  ],
+  "explanation": "A square is 3 circles, so two squares are 6. Star + 1 circle = 6, so the star is 5.",
+  "hint": "First swap every square for circles.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Two stars weigh less than three squares.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Two stars are 10 circles and three squares are only 9, so the stars are heavier.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000903_d922fb2b.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "كل الموازين متعادلة. كم دائرة تزن مثل نجمة واحدة؟",
+   "options": [],
+   "correct_answer": "5",
+   "acceptable_answers": [
+    "٥",
+    "خمسة",
+    "خمس",
+    "five"
+   ],
+   "explanation": "المربع يساوي 3 دوائر، فالمربعان 6. والنجمة مع دائرة تساوي 6، إذن النجمة 5.",
+   "hint": "استبدل أولًا كل مربع بدوائر.",
+   "bonus": {
+    "question": "نجمتان أخف من ثلاثة مربعات.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "النجمتان تساويان 10 دوائر والمربعات الثلاثة 9 فقط، فالنجمتان أثقل."
+   }
+  }
+ },
+ {
+  "id": "P0000904",
+  "points": 300,
+  "subject": "Folded paper with a hole",
+  "type": "multiple_choice",
+  "question": "The paper is folded twice and a hole is punched. How does it look unfolded?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "D",
+  "acceptable_answers": [],
+  "explanation": "Unfolding mirrors the hole across both folds: four holes, close to the upright fold line.",
+  "hint": "How many layers does the punch go through?",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Fold a sheet in half three times and punch one hole. How many holes when unfolded?",
+   "options": [
+    "3",
+    "6",
+    "8",
+    "9"
+   ],
+   "correct_answer": "8",
+   "acceptable_answers": [],
+   "explanation": "Three folds make 2 × 2 × 2 = 8 layers.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000904_aa3fee35.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "طُويت الورقة مرتين ثم ثُقبت. كيف تبدو بعد فتحها؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "D",
+   "acceptable_answers": [],
+   "explanation": "عند الفتح ينعكس الثقب حول خطي الطي: أربعة ثقوب قريبة من خط الطي العمودي.",
+   "hint": "كم طبقة يخترقها الثقب؟",
+   "bonus": {
+    "question": "إذا طويت ورقة نصفين ثلاث مرات وثقبتها مرة، فكم ثقبًا يظهر بعد فتحها؟",
+    "options": [
+     "3",
+     "6",
+     "8",
+     "9"
+    ],
+    "correct_answer": "8",
+    "acceptable_answers": [],
+    "explanation": "ثلاث طيات تعطي 2 × 2 × 2 = 8 طبقات."
+   }
+  }
+ },
+ {
+  "id": "P0000905",
+  "points": 300,
+  "subject": "Cubes from the side",
+  "type": "multiple_choice",
+  "question": "You look along the arrow. What do you see?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "C",
+  "acceptable_answers": [],
+  "explanation": "From the arrow you see a tower of 2 on the left, a low middle, and the tower of 3 on the right.",
+  "hint": "Stand at the arrow: which tower is on your left hand?",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many cubes is it built of, with no gaps underneath?",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "correct_answer": "11",
+   "acceptable_answers": [],
+   "explanation": "The towers have 3 and 2 cubes, and six more places have one each: 3 + 2 + 6 = 11.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000905_32a69268.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "تنظر في اتجاه السهم. ماذا ترى؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "C",
+   "acceptable_answers": [],
+   "explanation": "من جهة السهم ترى برجًا من مكعبين يسارًا، ووسطًا منخفضًا، وبرجًا من ثلاثة يمينًا.",
+   "hint": "قف مكان السهم: أي برج يكون على يسارك؟",
+   "bonus": {
+    "question": "كم مكعبًا في هذا البناء، علمًا أنه لا فراغات تحته؟",
+    "options": [
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    "correct_answer": "11",
+    "acceptable_answers": [],
+    "explanation": "في البرجين 3 و2 من المكعبات، وفي ستة مواضع أخرى مكعب واحد: 3 + 2 + 6 = 11."
+   }
+  }
+ },
+ {
+  "id": "P0000906",
+  "points": 300,
+  "subject": "Clock in the mirror",
+  "type": "multiple_choice",
+  "question": "You see this clock in a mirror. What time is it really?",
+  "options": [
+   "9:40",
+   "8:20",
+   "4:10",
+   "2:20"
+  ],
+  "correct_answer": "2:20",
+  "acceptable_answers": [],
+  "explanation": "A mirror exchanges left and right: the hands that seem to show 9:40 really show 2:20.",
+  "hint": "Swap left and right in your mind.",
+  "bonus": {
+   "type": "true_false",
+   "question": "At 6 o'clock a clock without numbers looks the same in a mirror.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Both hands then stand on the upright middle line, which a mirror does not change.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Retired electrician",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_MCC_Streshnevo,_station_clock,_Oct_2026_01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "logos removed, mirrored, made into a puzzle",
+   "file": "P0000906_ddf76c91.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Moscow, MCC Streshnevo, station clock, Oct 2026 01.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Moscow,_MCC_Streshnevo,_station_clock,_Oct_2026_01.jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "ترى هذه الساعة في المرآة. كم الوقت الحقيقي؟",
+   "options": [
+    "9:40",
+    "8:20",
+    "4:10",
+    "2:20"
+   ],
+   "correct_answer": "2:20",
+   "acceptable_answers": [],
+   "explanation": "المرآة تبدّل اليمين واليسار: العقربان اللذان يبدوان عند 9:40 يشيران في الحقيقة إلى 2:20.",
+   "hint": "بدّل اليمين واليسار في ذهنك.",
+   "bonus": {
+    "question": "عند الساعة السادسة تمامًا تبدو الساعة الخالية من الأرقام كما هي في المرآة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يكون العقربان عندها على الخط العمودي الأوسط الذي لا تغيّره المرآة."
+   }
+  }
+ },
+ {
+  "id": "P0000907",
+  "points": 300,
+  "subject": "Mirrored tile: macaw",
+  "type": "multiple_choice",
+  "question": "One tile is mirrored, left for right. Which one?",
+  "options": [
+   "1",
+   "3",
+   "4",
+   "9"
+  ],
+  "correct_answer": "4",
+  "acceptable_answers": [],
+  "explanation": "The twigs and the sky in tile 4 do not continue into tile 3.",
+  "hint": "Follow the twigs from tile to tile.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The bird appears in more than five of the twelve tiles.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Parts of the bird are in tiles 1, 2, 6, 7, 11 and 12, and a sliver in 5.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "made into a puzzle",
+   "file": "P0000907_00b6deee.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Scarlet macaw (Ara macao cyanopterus) Copan.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "قطعة واحدة معكوسة يمينًا ويسارًا. أيها؟",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "9"
+   ],
+   "correct_answer": "4",
+   "acceptable_answers": [],
+   "explanation": "الأغصان والسماء في القطعة 4 لا تتصل بالقطعة 3.",
+   "hint": "تتبّع الأغصان من قطعة إلى أخرى.",
+   "bonus": {
+    "question": "يظهر الطائر في أكثر من خمس قطع من الاثنتي عشرة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أجزاء الطائر في القطع 1 و2 و6 و7 و11 و12، وجزء صغير جدًا في 5."
+   }
+  }
+ },
+ {
+  "id": "P0000908",
+  "points": 300,
+  "subject": "Fruit sums",
+  "type": "text",
+  "question": "What number replaces the question mark?",
+  "options": [],
+  "correct_answer": "22",
+  "acceptable_answers": [
+   "twenty-two",
+   "twenty two",
+   "٢٢"
+  ],
+  "explanation": "Apple 4, mandarin 5, strawberry 2. Multiply first: 2 + 4 × 5 = 22.",
+  "hint": "Multiplication comes before addition.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Two strawberries are worth more than one apple.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "They are worth the same: two strawberries are 2 + 2 = 4, like one apple.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "robin_24, Paolo Neo, Ivar Leidus",
+   "license": "CC BY 2.0, Public domain, CC BY-SA 4.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wet_apple_isolated_on_white.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "combined into a puzzle",
+   "parts": [
+    {
+     "label": "1",
+     "author": "robin_24",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Wet_apple_isolated_on_white.jpg"
+    },
+    {
+     "label": "2",
+     "author": "Paolo Neo",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Mandarin_fruit_on_white_background.jpg"
+    },
+    {
+     "label": "3",
+     "author": "Ivar Leidus",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg"
+    }
+   ],
+   "file": "P0000908_3452e702.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Fruit sums",
+   "url": "https://commons.wikimedia.org/wiki/File:Wet_apple_isolated_on_white.jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "ما العدد الذي يحل محل علامة الاستفهام؟",
+   "options": [],
+   "correct_answer": "22",
+   "acceptable_answers": [
+    "٢٢",
+    "اثنان وعشرون",
+    "اثنين وعشرين",
+    "twenty-two"
+   ],
+   "explanation": "التفاحة 4 واليوسفي 5 والفراولة 2. الضرب أولًا: 2 + 4 × 5 = 22.",
+   "hint": "الضرب قبل الجمع.",
+   "bonus": {
+    "question": "حبتا فراولة تساويان أكثر من تفاحة واحدة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "القيمة متساوية: حبتا الفراولة 2 + 2 = 4 مثل التفاحة."
+   }
+  }
+ },
+ {
+  "id": "P0000909",
+  "points": 300,
+  "subject": "Missing piece: train wheel",
+  "type": "multiple_choice",
+  "question": "Which piece fits the hole?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "C",
+  "acceptable_answers": [],
+  "explanation": "Only in C do the rim on the left, the spokes and the part on the right meet the edges of the hole.",
+  "hint": "Look where the rim of the wheel runs below the hole.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Piece A is the right piece, only mirrored.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Piece B is the mirrored one; A shows a different wheel.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "PTG Dudva",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "made into a puzzle",
+   "file": "P0000909_c210e717.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Number 4468 Mallard in York.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "أي قطعة تناسب الفراغ؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "C",
+   "acceptable_answers": [],
+   "explanation": "في C وحدها تتصل حافة العجلة يسارًا والأسلاك والجزء الأيمن بحواف الفراغ.",
+   "hint": "انظر أين تمر حافة العجلة تحت الفراغ.",
+   "bonus": {
+    "question": "القطعة A هي القطعة الصحيحة لكنها معكوسة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "القطعة المعكوسة هي B، أما A فتُظهر عجلة أخرى."
+   }
+  }
+ },
+ {
+  "id": "P0000910",
+  "points": 400,
+  "subject": "Matchstick sum",
+  "type": "multiple_choice",
+  "question": "Move one match to make the sum true. Which number then stands after the equals sign?",
+  "options": [
+   "9",
+   "1",
+   "6",
+   "3"
+  ],
+  "correct_answer": "9",
+  "acceptable_answers": [],
+  "explanation": "Take the lower left match from the 8 to make a 9, and turn the minus into a plus: 5 + 4 = 9.",
+  "hint": "The sign between the numbers may change too.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many matches make the numbers and signs in this sum?",
+   "options": [
+    "17",
+    "19",
+    "21",
+    "23"
+   ],
+   "correct_answer": "19",
+   "acceptable_answers": [],
+   "explanation": "5 + 1 + 4 + 2 + 7 = 19 matches.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000910_a655ad11.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "حرّك عود ثقاب واحدًا لتصبح المسألة صحيحة. أي رقم يصبح بعد علامة يساوي؟",
+   "options": [
+    "9",
+    "1",
+    "6",
+    "3"
+   ],
+   "correct_answer": "9",
+   "acceptable_answers": [],
+   "explanation": "خذ العود السفلي الأيسر من 8 فتصبح 9، وحوّل الناقص إلى زائد: 5 + 4 = 9.",
+   "hint": "قد تتغير الإشارة بين العددين أيضًا.",
+   "bonus": {
+    "question": "كم عود ثقاب في هذه المسألة كلها؟",
+    "options": [
+     "17",
+     "19",
+     "21",
+     "23"
+    ],
+    "correct_answer": "19",
+    "acceptable_answers": [],
+    "explanation": "5 + 1 + 4 + 2 + 7 = 19 عودًا."
+   }
+  }
+ },
+ {
+  "id": "P0000911",
+  "points": 400,
+  "subject": "Map colouring",
+  "type": "multiple_choice",
+  "question": "Neighbours with a shared border need different colours. How few colours are enough for this map?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "correct_answer": "4",
+  "acceptable_answers": [],
+  "explanation": "The centre touches a ring of five countries. An odd ring needs three colours, plus one for the centre.",
+  "hint": "Start in the centre, then colour the ring around it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many countries are on this map?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "correct_answer": "9",
+   "acceptable_answers": [],
+   "explanation": "One in the centre, five around it and three outside.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000911_adc276d2.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:47",
+  "ar": {
+   "question": "يجب أن تختلف ألوان البلدان المتجاورة. ما أقل عدد من الألوان يكفي لهذه الخريطة؟",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct_answer": "4",
+   "acceptable_answers": [],
+   "explanation": "الوسط يلامس حلقة من خمسة بلدان، والحلقة الفردية تحتاج ثلاثة ألوان ويضاف لون للوسط.",
+   "hint": "ابدأ بالوسط ثم لوّن الحلقة حوله.",
+   "bonus": {
+    "question": "كم بلدًا في هذه الخريطة؟",
+    "options": [
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "correct_answer": "9",
+    "acceptable_answers": [],
+    "explanation": "واحد في الوسط وخمسة حوله وثلاثة في الخارج."
+   }
+  }
+ },
+ {
+  "id": "P0000912",
+  "points": 400,
+  "subject": "Number triangles",
+  "type": "text",
+  "question": "All three triangles follow the same rule. What is the missing number?",
+  "options": [],
+  "correct_answer": "32",
+  "acceptable_answers": [
+   "thirty-two",
+   "thirty two",
+   "٣٢"
+  ],
+  "explanation": "Add the two bottom numbers and multiply by the top: 4 × (2 + 6) = 32.",
+  "hint": "The top number multiplies something.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "By the same rule: top 5, bottom 3 and 3. What is in the middle?",
+   "options": [
+    "15",
+    "25",
+    "30",
+    "45"
+   ],
+   "correct_answer": "30",
+   "acceptable_answers": [],
+   "explanation": "5 × (3 + 3) = 30.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000912_67c05e3b.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "المثلثات الثلاثة تتبع القاعدة نفسها. ما العدد الناقص؟",
+   "options": [],
+   "correct_answer": "32",
+   "acceptable_answers": [
+    "٣٢",
+    "اثنان وثلاثون",
+    "اثنين وثلاثين",
+    "thirty-two"
+   ],
+   "explanation": "اجمع العددين السفليين واضرب في العلوي: 4 × (2 + 6) = 32.",
+   "hint": "العدد العلوي مضروب في شيء ما.",
+   "bonus": {
+    "question": "بالقاعدة نفسها: في الأعلى 5 وفي الأسفل 3 و3، فما العدد في الوسط؟",
+    "options": [
+     "15",
+     "25",
+     "30",
+     "45"
+    ],
+    "correct_answer": "30",
+    "acceptable_answers": [],
+    "explanation": "5 × (3 + 3) = 30."
+   }
+  }
+ },
+ {
+  "id": "P0000913",
+  "points": 400,
+  "subject": "Draw in one stroke",
+  "type": "true_false",
+  "question": "True or false: you can draw this without lifting the pen or repeating a line.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "Four corners have three lines each. A one-stroke drawing allows at most two such odd points.",
+  "hint": "Count how many lines meet at each dot.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many of the five dots have an even number of lines?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "correct_answer": "1",
+   "acceptable_answers": [],
+   "explanation": "Only the middle dot: four lines meet there.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000913_cc76c099.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "صح أم خطأ: يمكن رسم هذا الشكل دون رفع القلم ودون تكرار أي خط؟",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "في أربع زوايا تلتقي ثلاثة خطوط، والرسم بخط واحد لا يسمح بأكثر من نقطتين فرديتين.",
+   "hint": "عُدّ الخطوط التي تلتقي عند كل نقطة.",
+   "bonus": {
+    "question": "كم نقطة من النقاط الخمس يلتقي عندها عدد زوجي من الخطوط؟",
+    "options": [
+     "0",
+     "1",
+     "2",
+     "4"
+    ],
+    "correct_answer": "1",
+    "acceptable_answers": [],
+    "explanation": "نقطة الوسط وحدها، إذ تلتقي عندها أربعة خطوط."
+   }
+  }
+ },
+ {
+  "id": "P0000914",
+  "points": 400,
+  "subject": "Find the difference: under water",
+  "type": "multiple_choice",
+  "question": "One fish is missing from the lower photo. In which column?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "A",
+  "acceptable_answers": [],
+  "explanation": "A small fish in front of and below the shark's nose, in column A, has gone.",
+  "hint": "Compare the small fish row by row.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The shark's eye is in column B.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The nose is in column A, but the eye is just right of the line, in column B.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Pterantula (Terry Goss) at en.wikipedia",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:White_shark.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "one fish removed, made into a puzzle",
+   "file": "P0000914_2a89d2c2.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: White shark.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:White_shark.jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "سمكة واحدة ناقصة في الصورة السفلى. في أي عمود؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "A",
+   "acceptable_answers": [],
+   "explanation": "اختفت سمكة صغيرة أسفل أنف القرش في العمود A.",
+   "hint": "قارن الأسماك الصغيرة صفًا صفًا.",
+   "bonus": {
+    "question": "عين القرش في العمود B.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الأنف في العمود A، أما العين فبعد الخط مباشرة في العمود B."
+   }
+  }
+ },
+ {
+  "id": "P0000915",
+  "points": 500,
+  "subject": "Matrix: black squares",
+  "type": "multiple_choice",
+  "question": "Which picture completes the square?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "C",
+  "acceptable_answers": [],
+  "explanation": "A box is dark in the third picture only if it is dark in exactly one of the first two.",
+  "hint": "Lay the first two pictures of a row on top of each other.",
+  "bonus": {
+   "type": "true_false",
+   "question": "By this rule, two identical pictures would give a completely dark third picture.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Dark on dark cancels out, so the third picture would be completely white.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000915_2cf77715.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "أي صورة تكمل المربع؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "C",
+   "acceptable_answers": [],
+   "explanation": "تكون الخانة داكنة في الصورة الثالثة فقط إذا كانت داكنة في واحدة من الأوليين لا في كلتيهما.",
+   "hint": "ضع أول صورتين في الصف إحداهما فوق الأخرى.",
+   "bonus": {
+    "question": "بهذه القاعدة، إذا كانت الصورتان متطابقتين كانت الثالثة داكنة كلها.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "الداكن مع الداكن يُلغى، فتكون الصورة الثالثة بيضاء كلها."
+   }
+  }
+ },
+ {
+  "id": "P0000916",
+  "points": 500,
+  "subject": "Tower of dice",
+  "type": "text",
+  "question": "Opposite faces of a die add up to 7. What do the five hidden top and bottom faces total?",
+  "options": [],
+  "correct_answer": "17",
+  "acceptable_answers": [
+   "seventeen",
+   "١٧"
+  ],
+  "explanation": "Three dice have 3 × 7 = 21 on tops and bottoms. Only the 4 on top is visible: 21 - 4 = 17.",
+  "hint": "Each die has 7 on its top and bottom together.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many dots does one die have on all six faces together?",
+   "options": [
+    "18",
+    "20",
+    "21",
+    "24"
+   ],
+   "correct_answer": "21",
+   "acceptable_answers": [],
+   "explanation": "1 + 2 + 3 + 4 + 5 + 6 = 21.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000916_cbb3c85c.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "الوجهان المتقابلان في النرد مجموعهما 7. ما مجموع الأوجه الخمسة المخفية أعلى وأسفل كل حجر؟",
+   "options": [],
+   "correct_answer": "17",
+   "acceptable_answers": [
+    "١٧",
+    "سبعة عشر",
+    "سبع عشرة",
+    "seventeen"
+   ],
+   "explanation": "لثلاثة أحجار 3 × 7 = 21 في الأعلى والأسفل، ولا يظهر إلا 4 في القمة: 21 - 4 = 17.",
+   "hint": "مجموع الوجه العلوي والسفلي لكل حجر 7.",
+   "bonus": {
+    "question": "كم نقطة على أوجه حجر النرد الستة معًا؟",
+    "options": [
+     "18",
+     "20",
+     "21",
+     "24"
+    ],
+    "correct_answer": "21",
+    "acceptable_answers": [],
+    "explanation": "1 + 2 + 3 + 4 + 5 + 6 = 21."
+   }
+  }
+ },
+ {
+  "id": "P0000917",
+  "points": 500,
+  "subject": "Hidden triangles",
+  "type": "text",
+  "question": "How many triangles of all sizes are in this figure?",
+  "options": [],
+  "correct_answer": "18",
+  "acceptable_answers": [
+   "eighteen",
+   "١٨"
+  ],
+  "explanation": "Any two of the four slanted lines make a triangle with any of the three level lines: 6 × 3 = 18.",
+  "hint": "Every triangle has its tip at the top. Count by level line.",
+  "bonus": {
+   "type": "true_false",
+   "question": "One more level line across the figure would add 6 triangles.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Each level line makes 6 triangles with the four slanted lines.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000917_e78b5c34.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "كم مثلثًا من جميع الأحجام في هذا الشكل؟",
+   "options": [],
+   "correct_answer": "18",
+   "acceptable_answers": [
+    "١٨",
+    "ثمانية عشر",
+    "ثماني عشرة",
+    "eighteen"
+   ],
+   "explanation": "كل خطين من الخطوط المائلة الأربعة يصنعان مثلثًا مع كل خط أفقي من الثلاثة: 6 × 3 = 18.",
+   "hint": "كل مثلث رأسه في القمة. عُدّ عند كل خط أفقي.",
+   "bonus": {
+    "question": "إضافة خط أفقي آخر عبر الشكل تزيد 6 مثلثات.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كل خط أفقي يصنع 6 مثلثات مع الخطوط المائلة الأربعة."
+   }
+  }
+ },
+ {
+  "id": "P0000918",
+  "points": 500,
+  "subject": "Roads from A to B",
+  "type": "text",
+  "question": "You may only go right or down. How many different ways lead from A to B?",
+  "options": [],
+  "correct_answer": "10",
+  "acceptable_answers": [
+   "ten",
+   "١٠"
+  ],
+  "explanation": "Every way has 3 steps right and 2 steps down, and these can be ordered in 10 ways.",
+  "hint": "Write at each crossing how many ways lead to it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "One of these ways is shorter than the others.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Every way has exactly five steps.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000918_87ce157a.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "يُسمح لك بالسير يمينًا أو نزولًا فقط. كم طريقًا مختلفًا من A إلى B؟",
+   "options": [],
+   "correct_answer": "10",
+   "acceptable_answers": [
+    "١٠",
+    "عشرة",
+    "عشر",
+    "ten"
+   ],
+   "explanation": "كل طريق فيه 3 خطوات يمينًا وخطوتان نزولًا، ويمكن ترتيبها بعشر طرق.",
+   "hint": "اكتب عند كل تقاطع عدد الطرق المؤدية إليه.",
+   "bonus": {
+    "question": "أحد هذه الطرق أقصر من غيره.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كل طريق يتكون من خمس خطوات بالضبط."
+   }
+  }
+ },
+ {
+  "id": "P0000919",
+  "points": 500,
+  "subject": "Puzzle cube",
+  "type": "text",
+  "question": "How many of the small pieces of this cube have exactly two colours?",
+  "options": [],
+  "correct_answer": "12",
+  "acceptable_answers": [
+   "twelve",
+   "١٢"
+  ],
+  "explanation": "Two-coloured pieces sit in the middle of the edges, and a cube has 12 edges.",
+  "hint": "Corner pieces have three colours, centre pieces one.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many coloured squares are on all six sides together?",
+   "options": [
+    "27",
+    "36",
+    "48",
+    "54"
+   ],
+   "correct_answer": "54",
+   "acceptable_answers": [],
+   "explanation": "Six sides with nine squares each: 6 × 9 = 54.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Mike Gonzalez ( TheCoffee )",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rubiks_cube_solved.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "made into a puzzle",
+   "file": "P0000919_64aebd44.jpg"
+  },
+  "source": {
+   "title": "Wikimedia Commons: Rubiks cube solved.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Rubiks_cube_solved.jpg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:48",
+  "ar": {
+   "question": "كم قطعة صغيرة في هذا المكعب لها لونان فقط؟",
+   "options": [],
+   "correct_answer": "12",
+   "acceptable_answers": [
+    "١٢",
+    "اثنا عشر",
+    "اثنتا عشرة",
+    "اثني عشر",
+    "twelve"
+   ],
+   "explanation": "القطع ذات اللونين تقع في منتصف الأحرف، وللمكعب 12 حرفًا.",
+   "hint": "قطع الزوايا لها ثلاثة ألوان، وقطع الوسط لون واحد.",
+   "bonus": {
+    "question": "كم مربعًا ملونًا على الأوجه الستة معًا؟",
+    "options": [
+     "27",
+     "36",
+     "48",
+     "54"
+    ],
+    "correct_answer": "54",
+    "acceptable_answers": [],
+    "explanation": "ستة أوجه في كل منها تسعة مربعات: 6 × 9 = 54."
+   }
+  }
+ }
+]

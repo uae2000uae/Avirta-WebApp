@@ -444,6 +444,9 @@ This document defines the core specifications, design guidelines, and system cod
   14. The AI photo-card generator writes every card in English with its Arabic in `ar` in one request; the admin picks the category (from tags of the existing ones, or a new name) and a point value (100-500, or mixed). A card whose Arabic does not match is not offered.
   15. A typed category name means the existing category with that id or name (`PhotoCardStore.category_id_for`), so "Movies & TV" is `movies_and_tv`; only an unknown name makes a new category.
   16. Saved cards are edited on `/photo_cards/edit/<id>` through `PhotoCardStore.update_card`, which applies the same checks as adding (both languages, bonus, zoom point); a new photo is resized like the others and gets a new file name, so the game asks for it at a new address and no browser shows the old one.
+  17. **Edited photos** (a name, emblem or label removed, a crop, a puzzle made from a photo) keep the original's author, licence and source, and `photo.edited` says what was changed; the credit shows it. A picture made of several photos lists every one in `photo.parts` (label, author, licence, source), and the credit shows them all. Replacing the photo on the edit page clears both.
+  18. **Pictures drawn by the app's own code** (puzzles) are credited "Avirta", licence "Own work", with no source address.
+  19. Words are never drawn into a picture: the same picture serves both languages. Choices inside a picture are marked A, B, C, D, and "Rank the 4" answers are orders of those letters ("B, D, A, C"), the same in both languages.
 * **Rationale**:
   * A separate store keeps photo questions out of the other games, where they would appear without their photo.
   * Serving photos by card id and holding back the credit keeps the answer off the page.

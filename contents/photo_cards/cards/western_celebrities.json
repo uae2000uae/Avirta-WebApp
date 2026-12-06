@@ -1,0 +1,3621 @@
+[
+ {
+  "id": "P0000720",
+  "points": 100,
+  "subject": "Taylor Swift",
+  "type": "text",
+  "question": "What is the name of this singer?",
+  "options": [],
+  "correct_answer": "Taylor Swift",
+  "acceptable_answers": [
+   "Swift",
+   "Taylor"
+  ],
+  "explanation": "This is Taylor Swift, the American singer of \"Love Story\" and \"Shake It Off\".",
+  "hint": "Her huge world tour of 2023 and 2024 was called the Eras Tour.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which style of music did she start her career?",
+   "options": [
+    "Jazz",
+    "Hip hop",
+    "Country",
+    "Rock"
+   ],
+   "correct_answer": "Country",
+   "acceptable_answers": [],
+   "explanation": "Her first albums, from 2006 and 2008, were country music. She moved to pop later.",
+   "points": 100
+  },
+  "photo": {
+   "width": 901,
+   "height": 690,
+   "author": "iHeartRadioCA",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png",
+   "focus": [
+    0.6,
+    0.57
+   ],
+   "edited": "cropped",
+   "file": "P0000720_99b5426f.jpg"
+  },
+  "source": {
+   "title": "Taylor Swift",
+   "url": "https://en.wikipedia.org/wiki/Taylor_Swift"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "ما اسم هذه المغنية؟",
+   "options": [],
+   "correct_answer": "تايلور سويفت",
+   "acceptable_answers": [
+    "سويفت",
+    "تايلور",
+    "تيلور سويفت",
+    "Taylor Swift",
+    "Swift",
+    "Taylor"
+   ],
+   "explanation": "هذه تايلور سويفت، المغنية الأمريكية صاحبة أغنيتي «Love Story» و«Shake It Off».",
+   "hint": "جولتها العالمية الضخمة في 2023 و2024 حملت اسم «ذا إيراس تور».",
+   "bonus": {
+    "question": "بأي نوع من الموسيقى بدأت مسيرتها؟",
+    "options": [
+     "الجاز",
+     "الهيب هوب",
+     "الكانتري",
+     "الروك"
+    ],
+    "correct_answer": "الكانتري",
+    "acceptable_answers": [],
+    "explanation": "كان ألبوماها الأولان، في 2006 و2008، من موسيقى الكانتري، ثم انتقلت إلى البوب."
+   }
+  }
+ },
+ {
+  "id": "P0000721",
+  "points": 100,
+  "subject": "Adele",
+  "type": "multiple_choice",
+  "question": "Which James Bond song did this singer record?",
+  "options": [
+   "No Time to Die",
+   "Skyfall",
+   "Writing's on the Wall",
+   "GoldenEye"
+  ],
+  "correct_answer": "Skyfall",
+  "acceptable_answers": [],
+  "explanation": "This is Adele. \"Skyfall\" won her the Oscar for best original song in 2013.",
+  "hint": "She also sang \"Hello\" and \"Someone Like You\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "Each of her first three albums has a number as its title.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "They are called 19, 21 and 25.",
+   "points": 100
+  },
+  "photo": {
+   "width": 771,
+   "height": 1024,
+   "author": "Marc E.",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Adele_2016.jpg",
+   "focus": [
+    0.52,
+    0.4
+   ],
+   "file": "P0000721_6eef4e87.jpg"
+  },
+  "source": {
+   "title": "Adele",
+   "url": "https://en.wikipedia.org/wiki/Adele"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "أي أغنية من أفلام جيمس بوند سجّلتها هذه المغنية؟",
+   "options": [
+    "No Time to Die",
+    "Skyfall",
+    "Writing's on the Wall",
+    "GoldenEye"
+   ],
+   "correct_answer": "Skyfall",
+   "acceptable_answers": [],
+   "explanation": "هذه أديل. فازت أغنيتها «Skyfall» بجائزة الأوسكار لأفضل أغنية أصلية عام 2013.",
+   "hint": "غنّت أيضًا «Hello» و«Someone Like You».",
+   "bonus": {
+    "question": "يحمل كل ألبوم من ألبوماتها الثلاثة الأولى رقمًا عنوانًا له.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أسماؤها هي 19 و21 و25."
+   }
+  }
+ },
+ {
+  "id": "P0000722",
+  "points": 100,
+  "subject": "Justin Bieber",
+  "type": "multiple_choice",
+  "question": "Who is this pop singer?",
+  "options": [
+   "Shawn Mendes",
+   "Charlie Puth",
+   "Nick Jonas",
+   "Justin Bieber"
+  ],
+  "correct_answer": "Justin Bieber",
+  "acceptable_answers": [],
+  "explanation": "This is Justin Bieber, who became a teen idol with the song \"Baby\".",
+  "hint": "His hits include \"Baby\" and \"Sorry\".",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which country is he from?",
+   "options": [
+    "Australia",
+    "Canada",
+    "Ireland",
+    "United States"
+   ],
+   "correct_answer": "Canada",
+   "acceptable_answers": [],
+   "explanation": "He is Canadian.",
+   "points": 100
+  },
+  "photo": {
+   "width": 996,
+   "height": 760,
+   "author": "Lou Stejskal",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Justin_Bieber_in_Rosemont,_Illinois_(2015)_(cropped).jpg",
+   "focus": [
+    0.4,
+    0.42
+   ],
+   "edited": "cropped",
+   "file": "P0000722_501ac445.jpg"
+  },
+  "source": {
+   "title": "Justin Bieber",
+   "url": "https://en.wikipedia.org/wiki/Justin_Bieber"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "من هذا المغني؟",
+   "options": [
+    "شون مينديز",
+    "تشارلي بوث",
+    "نيك جوناس",
+    "جاستن بيبر"
+   ],
+   "correct_answer": "جاستن بيبر",
+   "acceptable_answers": [],
+   "explanation": "هذا جاستن بيبر، الذي صار نجم المراهقين بأغنية «Baby».",
+   "hint": "من أشهر أغانيه «Baby» و«Sorry».",
+   "bonus": {
+    "question": "من أي بلد هو؟",
+    "options": [
+     "أستراليا",
+     "كندا",
+     "أيرلندا",
+     "الولايات المتحدة"
+    ],
+    "correct_answer": "كندا",
+    "acceptable_answers": [],
+    "explanation": "إنه كندي."
+   }
+  }
+ },
+ {
+  "id": "P0000723",
+  "points": 100,
+  "subject": "Emma Watson",
+  "type": "multiple_choice",
+  "question": "Which Harry Potter character did this actress play?",
+  "options": [
+   "Hermione Granger",
+   "Ginny Weasley",
+   "Luna Lovegood",
+   "Cho Chang"
+  ],
+  "correct_answer": "Hermione Granger",
+  "acceptable_answers": [],
+  "explanation": "This is Emma Watson. Hermione Granger was her first professional acting role.",
+  "hint": "Her character was the cleverest pupil in the class.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which 2017 fairy-tale film did she star?",
+   "options": [
+    "Cinderella",
+    "Maleficent",
+    "Beauty and the Beast",
+    "The Little Mermaid"
+   ],
+   "correct_answer": "Beauty and the Beast",
+   "acceptable_answers": [],
+   "explanation": "She played Belle in the live-action Beauty and the Beast.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "David Shankbone",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Emma_Watson_2012_Shankbone_(cropped).JPG",
+   "focus": [
+    0.49,
+    0.47
+   ],
+   "file": "P0000723_44bd0f18.jpg"
+  },
+  "source": {
+   "title": "Emma Watson",
+   "url": "https://en.wikipedia.org/wiki/Emma_Watson"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "أي شخصية من «هاري بوتر» أدّتها هذه الممثلة؟",
+   "options": [
+    "هيرميون غرينجر",
+    "جيني ويزلي",
+    "لونا لوفغود",
+    "تشو تشانغ"
+   ],
+   "correct_answer": "هيرميون غرينجر",
+   "acceptable_answers": [],
+   "explanation": "هذه إيما واتسون، وكان دور هيرميون غرينجر أول دور احترافي لها.",
+   "hint": "كانت شخصيتها أذكى تلميذة في الصف.",
+   "bonus": {
+    "question": "في أي فيلم خيالي من عام 2017 لعبت دور البطولة؟",
+    "options": [
+     "سندريلا",
+     "ماليفسنت",
+     "الجميلة والوحش",
+     "حورية البحر الصغيرة"
+    ],
+    "correct_answer": "الجميلة والوحش",
+    "acceptable_answers": [],
+    "explanation": "أدّت دور بيل في النسخة الحية من «الجميلة والوحش»."
+   }
+  }
+ },
+ {
+  "id": "P0000724",
+  "points": 100,
+  "subject": "Daniel Radcliffe",
+  "type": "text",
+  "question": "Who is this actor, a film star since he was a boy?",
+  "options": [],
+  "correct_answer": "Daniel Radcliffe",
+  "acceptable_answers": [
+   "Radcliffe",
+   "Daniel Radclif",
+   "Radclife"
+  ],
+  "explanation": "This is Daniel Radcliffe, the English actor who played Harry Potter.",
+  "hint": "On screen he wore round glasses and carried a wand.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Another actor replaced him in the last two Harry Potter films.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He played Harry Potter in all eight films, from 2001 to 2011.",
+   "points": 100
+  },
+  "photo": {
+   "width": 682,
+   "height": 1024,
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DanielRadcliffe-byPhilipRomano.jpg",
+   "focus": [
+    0.5,
+    0.46
+   ],
+   "file": "P0000724_e76b4149.jpg"
+  },
+  "source": {
+   "title": "Daniel Radcliffe",
+   "url": "https://en.wikipedia.org/wiki/Daniel_Radcliffe"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "من هذا الممثل الذي صار نجمًا سينمائيًا منذ طفولته؟",
+   "options": [],
+   "correct_answer": "دانيال رادكليف",
+   "acceptable_answers": [
+    "رادكليف",
+    "دانييل رادكليف",
+    "رادكلف",
+    "Daniel Radcliffe",
+    "Radcliffe",
+    "Daniel Radclif",
+    "Radclife"
+   ],
+   "explanation": "هذا دانيال رادكليف، الممثل الإنجليزي الذي أدّى دور هاري بوتر.",
+   "hint": "على الشاشة ارتدى نظارة مستديرة وحمل عصا سحرية.",
+   "bonus": {
+    "question": "حلّ ممثل آخر مكانه في آخر فيلمين من سلسلة «هاري بوتر».",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أدّى دور هاري بوتر في الأفلام الثمانية كلها من 2001 إلى 2011."
+   }
+  }
+ },
+ {
+  "id": "P0000725",
+  "points": 100,
+  "subject": "Chris Hemsworth",
+  "type": "true_false",
+  "question": "This actor played the hero Thor in the Marvel films.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This is Chris Hemsworth, who first played Thor in 2011.",
+  "hint": "His hero carries a heavy hammer.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which country is he from?",
+   "options": [
+    "England",
+    "South Africa",
+    "Ireland",
+    "Australia"
+   ],
+   "correct_answer": "Australia",
+   "acceptable_answers": [],
+   "explanation": "He is Australian and first became known in the Australian series Home and Away.",
+   "points": 100
+  },
+  "photo": {
+   "width": 819,
+   "height": 1024,
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg",
+   "focus": [
+    0.5,
+    0.38
+   ],
+   "file": "P0000725_38630715.jpg"
+  },
+  "source": {
+   "title": "Chris Hemsworth",
+   "url": "https://en.wikipedia.org/wiki/Chris_Hemsworth"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "أدّى هذا الممثل دور البطل ثور في أفلام مارفل.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذا كريس هيمسورث، الذي أدّى دور ثور لأول مرة عام 2011.",
+   "hint": "يحمل بطله مطرقة ثقيلة.",
+   "bonus": {
+    "question": "من أي بلد هو؟",
+    "options": [
+     "إنجلترا",
+     "جنوب أفريقيا",
+     "أيرلندا",
+     "أستراليا"
+    ],
+    "correct_answer": "أستراليا",
+    "acceptable_answers": [],
+    "explanation": "إنه أسترالي، وعُرف أولًا في المسلسل الأسترالي «هوم آند أواي»."
+   }
+  }
+ },
+ {
+  "id": "P0000726",
+  "points": 100,
+  "subject": "Scarlett Johansson",
+  "type": "multiple_choice",
+  "question": "Which Hollywood actress is this?",
+  "options": [
+   "Margot Robbie",
+   "Scarlett Johansson",
+   "Emma Stone",
+   "Brie Larson"
+  ],
+  "correct_answer": "Scarlett Johansson",
+  "acceptable_answers": [],
+  "explanation": "This is Scarlett Johansson, who played Black Widow in eight Marvel films.",
+  "hint": "She played a Russian spy in the Avengers films.",
+  "bonus": {
+   "type": "true_false",
+   "question": "She was once nominated for two acting Oscars in the same year.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "She was nominated as best actress for Marriage Story and as best supporting actress for Jojo Rabbit.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg",
+   "focus": [
+    0.49,
+    0.37
+   ],
+   "file": "P0000726_7bbc6dc5.jpg"
+  },
+  "source": {
+   "title": "Scarlett Johansson",
+   "url": "https://en.wikipedia.org/wiki/Scarlett_Johansson"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "من هذه الممثلة في هوليوود؟",
+   "options": [
+    "مارغو روبي",
+    "سكارليت جوهانسون",
+    "إيما ستون",
+    "بري لارسون"
+   ],
+   "correct_answer": "سكارليت جوهانسون",
+   "acceptable_answers": [],
+   "explanation": "هذه سكارليت جوهانسون، التي أدّت دور «بلاك ويدو» في ثمانية أفلام من مارفل.",
+   "hint": "أدّت دور جاسوسة روسية في أفلام «المنتقمون».",
+   "bonus": {
+    "question": "رُشّحت مرة لجائزتي أوسكار في التمثيل في العام نفسه.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "رُشّحت لجائزة أفضل ممثلة عن «قصة زواج» وأفضل ممثلة مساعدة عن «جوجو رابيت»."
+   }
+  }
+ },
+ {
+  "id": "P0000727",
+  "points": 100,
+  "subject": "Cristiano Ronaldo",
+  "type": "multiple_choice",
+  "question": "Which club bought this footballer for a world-record fee in 2009?",
+  "options": [
+   "Barcelona",
+   "Chelsea",
+   "Juventus",
+   "Real Madrid"
+  ],
+  "correct_answer": "Real Madrid",
+  "acceptable_answers": [],
+  "explanation": "This is Cristiano Ronaldo. Real Madrid paid Manchester United about 94 million euros for him.",
+  "hint": "The club plays in white.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He began his career at the Portuguese club Benfica.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He began at Sporting CP, then joined Manchester United in 2003.",
+   "points": 100
+  },
+  "photo": {
+   "width": 852,
+   "height": 960,
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.36
+   ],
+   "edited": "cropped",
+   "file": "P0000727_523295a7.jpg"
+  },
+  "source": {
+   "title": "Cristiano Ronaldo",
+   "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "أي نادٍ اشترى هذا اللاعب بمبلغ قياسي عالمي عام 2009؟",
+   "options": [
+    "برشلونة",
+    "تشيلسي",
+    "يوفنتوس",
+    "ريال مدريد"
+   ],
+   "correct_answer": "ريال مدريد",
+   "acceptable_answers": [],
+   "explanation": "هذا كريستيانو رونالدو. دفع ريال مدريد لمانشستر يونايتد نحو 94 مليون يورو لضمّه.",
+   "hint": "يلعب النادي باللون الأبيض.",
+   "bonus": {
+    "question": "بدأ مسيرته في نادي بنفيكا البرتغالي.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "بدأ في سبورتينغ لشبونة ثم انتقل إلى مانشستر يونايتد عام 2003."
+   }
+  }
+ },
+ {
+  "id": "P0000728",
+  "points": 100,
+  "subject": "Rafael Nadal",
+  "type": "text",
+  "question": "Name this tennis champion.",
+  "options": [],
+  "correct_answer": "Rafael Nadal",
+  "acceptable_answers": [
+   "Nadal",
+   "Rafa Nadal",
+   "Rafa"
+  ],
+  "explanation": "This is Rafael Nadal, the Spanish champion who won the French Open 14 times.",
+  "hint": "He was almost unbeatable on clay courts.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He held the racket in his right hand.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He was a left-handed player, famous for his heavy topspin forehand.",
+   "points": 100
+  },
+  "photo": {
+   "width": 760,
+   "height": 1024,
+   "author": "Barcex",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_en_2024_(cropped).jpg",
+   "focus": [
+    0.48,
+    0.32
+   ],
+   "file": "P0000728_f8c45204.jpg"
+  },
+  "source": {
+   "title": "Rafael Nadal",
+   "url": "https://en.wikipedia.org/wiki/Rafael_Nadal"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "ما اسم بطل التنس هذا؟",
+   "options": [],
+   "correct_answer": "رافاييل نادال",
+   "acceptable_answers": [
+    "نادال",
+    "رافائيل نادال",
+    "رافا نادال",
+    "رافا",
+    "Rafael Nadal",
+    "Nadal",
+    "Rafa Nadal",
+    "Rafa"
+   ],
+   "explanation": "هذا رافاييل نادال، البطل الإسباني الذي فاز ببطولة فرنسا المفتوحة 14 مرة.",
+   "hint": "كان لا يُهزم تقريبًا على الملاعب الترابية.",
+   "bonus": {
+    "question": "كان يمسك المضرب بيده اليمنى.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان يلعب بيده اليسرى، واشتهر بضرباته الأمامية الدوّارة القوية."
+   }
+  }
+ },
+ {
+  "id": "P0000729",
+  "points": 100,
+  "subject": "Catherine, Princess of Wales",
+  "type": "text",
+  "question": "Which member of the British royal family is this?",
+  "options": [],
+  "correct_answer": "Catherine, Princess of Wales",
+  "acceptable_answers": [
+   "Kate Middleton",
+   "Catherine",
+   "Kate",
+   "Princess Kate",
+   "Princess Catherine",
+   "Princess of Wales",
+   "Catherine Middleton",
+   "Middleton",
+   "Princess Catherine of Wales"
+  ],
+  "explanation": "This is Catherine, Princess of Wales, also known as Kate Middleton.",
+  "hint": "Her wedding was held at Westminster Abbey in 2011.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "At which university did she meet Prince William?",
+   "options": [
+    "Oxford",
+    "Cambridge",
+    "St Andrews",
+    "Edinburgh"
+   ],
+   "correct_answer": "St Andrews",
+   "acceptable_answers": [],
+   "explanation": "They met in 2001 at the University of St Andrews in Scotland, where she studied art history.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Ian Jones",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2023_Princess_of_Wales_(cropped)02.JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000729_93baf0aa.jpg"
+  },
+  "source": {
+   "title": "Catherine, Princess of Wales",
+   "url": "https://en.wikipedia.org/wiki/Catherine,_Princess_of_Wales"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "من هي هذه الأميرة من العائلة المالكة البريطانية؟",
+   "options": [],
+   "correct_answer": "كاثرين أميرة ويلز",
+   "acceptable_answers": [
+    "كيت ميدلتون",
+    "كاثرين",
+    "كيت",
+    "ميدلتون",
+    "كاثرين ميدلتون",
+    "الأميرة كيت",
+    "الأميرة كاثرين",
+    "أميرة ويلز",
+    "Catherine, Princess of Wales",
+    "Kate Middleton",
+    "Catherine",
+    "Kate",
+    "Princess Kate",
+    "Princess Catherine",
+    "Princess of Wales",
+    "Catherine Middleton",
+    "Middleton",
+    "Princess Catherine of Wales"
+   ],
+   "explanation": "هذه كاثرين أميرة ويلز، المعروفة أيضًا باسم كيت ميدلتون.",
+   "hint": "أقيم حفل زفافها في كنيسة وستمنستر عام 2011.",
+   "bonus": {
+    "question": "في أي جامعة تعرّفت إلى الأمير ويليام؟",
+    "options": [
+     "أكسفورد",
+     "كامبريدج",
+     "سانت أندروز",
+     "إدنبرة"
+    ],
+    "correct_answer": "سانت أندروز",
+    "acceptable_answers": [],
+    "explanation": "التقيا عام 2001 في جامعة سانت أندروز في اسكتلندا، حيث درست تاريخ الفن."
+   }
+  }
+ },
+ {
+  "id": "P0000730",
+  "points": 100,
+  "subject": "Selena Gomez",
+  "type": "multiple_choice",
+  "question": "Who is this singer and actress?",
+  "options": [
+   "Selena Gomez",
+   "Vanessa Hudgens",
+   "Demi Lovato",
+   "Victoria Justice"
+  ],
+  "correct_answer": "Selena Gomez",
+  "acceptable_answers": [],
+  "explanation": "This is Selena Gomez, who became a teen star in Wizards of Waverly Place.",
+  "hint": "She was the star of a Disney Channel series about young wizards.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the name of the make-up company she founded?",
+   "options": [
+    "Fenty Beauty",
+    "Haus Labs",
+    "Kylie Cosmetics",
+    "Rare Beauty"
+   ],
+   "correct_answer": "Rare Beauty",
+   "acceptable_answers": [],
+   "explanation": "She founded the cosmetics company Rare Beauty.",
+   "points": 100
+  },
+  "photo": {
+   "width": 950,
+   "height": 760,
+   "author": "Frank Sun",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_(cropped).jpg",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "edited": "cropped",
+   "file": "P0000730_5b4ce520.jpg"
+  },
+  "source": {
+   "title": "Selena Gomez",
+   "url": "https://en.wikipedia.org/wiki/Selena_Gomez"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "من هذه المغنية والممثلة؟",
+   "options": [
+    "سيلينا غوميز",
+    "فانيسا هادجنز",
+    "ديمي لوفاتو",
+    "فيكتوريا جاستس"
+   ],
+   "correct_answer": "سيلينا غوميز",
+   "acceptable_answers": [],
+   "explanation": "هذه سيلينا غوميز، التي اشتهرت في مراهقتها بمسلسل «سحرة ويفرلي بليس».",
+   "hint": "كانت بطلة مسلسل على قناة ديزني عن سحرة صغار.",
+   "bonus": {
+    "question": "ما اسم شركة مستحضرات التجميل التي أسستها؟",
+    "options": [
+     "Fenty Beauty",
+     "Haus Labs",
+     "Kylie Cosmetics",
+     "Rare Beauty"
+    ],
+    "correct_answer": "Rare Beauty",
+    "acceptable_answers": [],
+    "explanation": "أسست شركة مستحضرات التجميل «رير بيوتي»."
+   }
+  }
+ },
+ {
+  "id": "P0000731",
+  "points": 100,
+  "subject": "Lady Gaga",
+  "type": "text",
+  "question": "What is the stage name of this American singer?",
+  "options": [],
+  "correct_answer": "Lady Gaga",
+  "acceptable_answers": [
+   "Gaga",
+   "Ladygaga"
+  ],
+  "explanation": "This is Lady Gaga, the singer of \"Poker Face\" and \"Bad Romance\".",
+  "hint": "Her first hits were \"Just Dance\" and \"Poker Face\".",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Her hit song \"Shallow\" comes from which film?",
+   "options": [
+    "La La Land",
+    "A Star Is Born",
+    "House of Gucci",
+    "The Greatest Showman"
+   ],
+   "correct_answer": "A Star Is Born",
+   "acceptable_answers": [],
+   "explanation": "She starred in A Star Is Born (2018), and \"Shallow\" is from its soundtrack.",
+   "points": 100
+  },
+  "photo": {
+   "width": 977,
+   "height": 1024,
+   "author": "SMP Entertainment",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_at_interview_in_2016_(cropped).jpg",
+   "focus": [
+    0.41,
+    0.47
+   ],
+   "edited": "cropped",
+   "file": "P0000731_fb152386.jpg"
+  },
+  "source": {
+   "title": "Lady Gaga",
+   "url": "https://en.wikipedia.org/wiki/Lady_Gaga"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "ما الاسم الفني لهذه المغنية الأمريكية؟",
+   "options": [],
+   "correct_answer": "ليدي غاغا",
+   "acceptable_answers": [
+    "ليدي جاجا",
+    "غاغا",
+    "جاجا",
+    "ليدي قاقا",
+    "Lady Gaga",
+    "Gaga",
+    "Ladygaga"
+   ],
+   "explanation": "هذه ليدي غاغا، صاحبة أغنيتي «Poker Face» و«Bad Romance».",
+   "hint": "أولى أغانيها الناجحة «Just Dance» و«Poker Face».",
+   "bonus": {
+    "question": "من أي فيلم جاءت أغنيتها الشهيرة «Shallow»؟",
+    "options": [
+     "لا لا لاند",
+     "مولد نجمة",
+     "آل غوتشي",
+     "أعظم رجل استعراض"
+    ],
+    "correct_answer": "مولد نجمة",
+    "acceptable_answers": [],
+    "explanation": "لعبت بطولة فيلم «مولد نجمة» عام 2018، و«Shallow» من أغانيه."
+   }
+  }
+ },
+ {
+  "id": "P0000732",
+  "points": 100,
+  "subject": "Ed Sheeran",
+  "type": "text",
+  "question": "Which British singer and songwriter is this?",
+  "options": [],
+  "correct_answer": "Ed Sheeran",
+  "acceptable_answers": [
+   "Sheeran",
+   "Ed Sheran",
+   "Edward Sheeran"
+  ],
+  "explanation": "This is Ed Sheeran, the singer of \"Perfect\" and \"Thinking Out Loud\".",
+  "hint": "He had a worldwide hit with \"Shape of You\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "He was born in Dublin, the capital of Ireland.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He was born in Halifax, in the north of England.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Number 10",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_2022_(3x4_crop).jpg",
+   "focus": [
+    0.52,
+    0.42
+   ],
+   "file": "P0000732_d0dde87e.jpg"
+  },
+  "source": {
+   "title": "Ed Sheeran",
+   "url": "https://en.wikipedia.org/wiki/Ed_Sheeran"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "من هذا المغني وكاتب الأغاني البريطاني؟",
+   "options": [],
+   "correct_answer": "إد شيران",
+   "acceptable_answers": [
+    "شيران",
+    "ايد شيران",
+    "إيد شيران",
+    "اد شيران",
+    "Ed Sheeran",
+    "Sheeran",
+    "Ed Sheran",
+    "Edward Sheeran"
+   ],
+   "explanation": "هذا إد شيران، صاحب أغنيتي «Perfect» و«Thinking Out Loud».",
+   "hint": "حقق نجاحًا عالميًا بأغنية «Shape of You».",
+   "bonus": {
+    "question": "وُلد في دبلن عاصمة أيرلندا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "وُلد في هاليفاكس شمال إنجلترا."
+   }
+  }
+ },
+ {
+  "id": "P0000733",
+  "points": 100,
+  "subject": "Tom Holland",
+  "type": "multiple_choice",
+  "question": "Which superhero did this actor play on screen?",
+  "options": [
+   "Batman",
+   "Ant-Man",
+   "Spider-Man",
+   "The Flash"
+  ],
+  "correct_answer": "Spider-Man",
+  "acceptable_answers": [],
+  "explanation": "This is Tom Holland, who first played Spider-Man in Captain America: Civil War (2016).",
+  "hint": "This hero can climb walls.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which musical gave him his first big stage role as a boy?",
+   "options": [
+    "Oliver!",
+    "Billy Elliot",
+    "Matilda",
+    "The Lion King"
+   ],
+   "correct_answer": "Billy Elliot",
+   "acceptable_answers": [],
+   "explanation": "He played the title role in Billy Elliot the Musical in London from 2008 to 2010.",
+   "points": 100
+  },
+  "photo": {
+   "width": 682,
+   "height": 1024,
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:TomHolland-byPhilipRomano.jpg",
+   "focus": [
+    0.4,
+    0.42
+   ],
+   "file": "P0000733_4f85c4ee.jpg"
+  },
+  "source": {
+   "title": "Tom Holland",
+   "url": "https://en.wikipedia.org/wiki/Tom_Holland"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "أي بطل خارق أدّى هذا الممثل دوره على الشاشة؟",
+   "options": [
+    "باتمان",
+    "الرجل النملة",
+    "سبايدرمان",
+    "فلاش"
+   ],
+   "correct_answer": "سبايدرمان",
+   "acceptable_answers": [],
+   "explanation": "هذا توم هولاند، الذي أدّى دور سبايدرمان لأول مرة في «كابتن أمريكا: الحرب الأهلية» عام 2016.",
+   "hint": "يستطيع هذا البطل تسلّق الجدران.",
+   "bonus": {
+    "question": "أي مسرحية غنائية منحته أول دور كبير على المسرح في صغره؟",
+    "options": [
+     "أوليفر!",
+     "بيلي إليوت",
+     "ماتيلدا",
+     "الأسد الملك"
+    ],
+    "correct_answer": "بيلي إليوت",
+    "acceptable_answers": [],
+    "explanation": "أدّى دور البطولة في مسرحية «بيلي إليوت» الغنائية في لندن من 2008 إلى 2010."
+   }
+  }
+ },
+ {
+  "id": "P0000734",
+  "points": 100,
+  "subject": "Kylian Mbappé",
+  "type": "multiple_choice",
+  "question": "In which year did this footballer first win the World Cup?",
+  "options": [
+   "2010",
+   "2014",
+   "2018",
+   "2022"
+  ],
+  "correct_answer": "2018",
+  "acceptable_answers": [],
+  "explanation": "This is Kylian Mbappé. He won the 2018 World Cup with France and scored in the final.",
+  "hint": "He was only 19 years old at the time.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He scored three goals in the 2022 World Cup final.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He scored a hat-trick in that final, but France finished second.",
+   "points": 100
+  },
+  "photo": {
+   "width": 852,
+   "height": 960,
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
+   "focus": [
+    0.52,
+    0.33
+   ],
+   "edited": "cropped",
+   "file": "P0000734_0790f002.jpg"
+  },
+  "source": {
+   "title": "Kylian Mbappé",
+   "url": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "في أي عام فاز هذا اللاعب بكأس العالم لأول مرة؟",
+   "options": [
+    "2010",
+    "2014",
+    "2018",
+    "2022"
+   ],
+   "correct_answer": "2018",
+   "acceptable_answers": [],
+   "explanation": "هذا كيليان مبابي. فاز بكأس العالم 2018 مع فرنسا وسجّل في النهائي.",
+   "hint": "كان عمره حينها 19 عامًا فقط.",
+   "bonus": {
+    "question": "سجّل ثلاثة أهداف في نهائي كأس العالم 2022.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "سجّل ثلاثية في ذلك النهائي، لكن فرنسا حلّت ثانية."
+   }
+  }
+ },
+ {
+  "id": "P0000735",
+  "points": 200,
+  "subject": "Zendaya",
+  "type": "multiple_choice",
+  "question": "Which science-fiction film series did this actress star in?",
+  "options": [
+   "Star Wars",
+   "Dune",
+   "Avatar",
+   "Star Trek"
+  ],
+  "correct_answer": "Dune",
+  "acceptable_answers": [],
+  "explanation": "This is Zendaya, one of the stars of the Dune films.",
+  "hint": "The story takes place on a desert planet.",
+  "bonus": {
+   "type": "true_false",
+   "question": "She won an Emmy Award for her role in the series Euphoria.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Euphoria brought her two Emmy Awards as best lead actress in a drama.",
+   "points": 100
+  },
+  "photo": {
+   "width": 852,
+   "height": 755,
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg",
+   "focus": [
+    0.42,
+    0.54
+   ],
+   "edited": "cropped",
+   "file": "P0000735_ef086032.jpg"
+  },
+  "source": {
+   "title": "Zendaya",
+   "url": "https://en.wikipedia.org/wiki/Zendaya"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:38",
+  "ar": {
+   "question": "في أي سلسلة أفلام خيال علمي شاركت هذه الممثلة؟",
+   "options": [
+    "حرب النجوم",
+    "كثيب (Dune)",
+    "أفاتار",
+    "ستار تريك"
+   ],
+   "correct_answer": "كثيب (Dune)",
+   "acceptable_answers": [],
+   "explanation": "هذه زيندايا، إحدى نجمات أفلام «كثيب».",
+   "hint": "تدور القصة على كوكب صحراوي.",
+   "bonus": {
+    "question": "فازت بجائزة إيمي عن دورها في مسلسل «يوفوريا».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "منحها المسلسل جائزتي إيمي لأفضل ممثلة رئيسية في عمل درامي."
+   }
+  }
+ },
+ {
+  "id": "P0000736",
+  "points": 200,
+  "subject": "Margot Robbie",
+  "type": "multiple_choice",
+  "question": "Look closely: which actress is this?",
+  "options": [
+   "Samara Weaving",
+   "Emma Mackey",
+   "Jaime Pressly",
+   "Margot Robbie"
+  ],
+  "correct_answer": "Margot Robbie",
+  "acceptable_answers": [],
+  "explanation": "This is Margot Robbie, the Australian actress who starred in Barbie (2023).",
+  "hint": "In 2023 she played a famous doll.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which comic-book character did she play in Suicide Squad?",
+   "options": [
+    "Catwoman",
+    "Harley Quinn",
+    "Poison Ivy",
+    "Wonder Woman"
+   ],
+   "correct_answer": "Harley Quinn",
+   "acceptable_answers": [],
+   "explanation": "She played Harley Quinn in three films, starting with Suicide Squad in 2016.",
+   "points": 100
+  },
+  "photo": {
+   "width": 852,
+   "height": 890,
+   "author": "Ondine Goat",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg",
+   "focus": [
+    0.37,
+    0.62
+   ],
+   "edited": "cropped",
+   "file": "P0000736_f189308f.jpg"
+  },
+  "source": {
+   "title": "Margot Robbie",
+   "url": "https://en.wikipedia.org/wiki/Margot_Robbie"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "دقّق النظر: من هذه الممثلة؟",
+   "options": [
+    "سامارا ويفينغ",
+    "إيما ماكي",
+    "جيمي بريسلي",
+    "مارغو روبي"
+   ],
+   "correct_answer": "مارغو روبي",
+   "acceptable_answers": [],
+   "explanation": "هذه مارغو روبي، الممثلة الأسترالية التي لعبت بطولة «باربي» عام 2023.",
+   "hint": "في عام 2023 أدّت دور دمية شهيرة.",
+   "bonus": {
+    "question": "أي شخصية من القصص المصورة أدّتها في فيلم «الفرقة الانتحارية»؟",
+    "options": [
+     "كات وومان",
+     "هارلي كوين",
+     "بويزن آيفي",
+     "وندر وومان"
+    ],
+    "correct_answer": "هارلي كوين",
+    "acceptable_answers": [],
+    "explanation": "أدّت دور هارلي كوين في ثلاثة أفلام بدأت بـ«الفرقة الانتحارية» عام 2016."
+   }
+  }
+ },
+ {
+  "id": "P0000737",
+  "points": 200,
+  "subject": "Jennifer Lawrence",
+  "type": "text",
+  "question": "What is the name of this American actress?",
+  "options": [],
+  "correct_answer": "Jennifer Lawrence",
+  "acceptable_answers": [
+   "Lawrence",
+   "Jenifer Lawrence",
+   "J Law"
+  ],
+  "explanation": "This is Jennifer Lawrence, who played Katniss Everdeen in The Hunger Games.",
+  "hint": "She was the heroine of The Hunger Games.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "For which film did she win the Oscar for best actress?",
+   "options": [
+    "Winter's Bone",
+    "Joy",
+    "American Hustle",
+    "Silver Linings Playbook"
+   ],
+   "correct_answer": "Silver Linings Playbook",
+   "acceptable_answers": [],
+   "explanation": "She won for Silver Linings Playbook (2012), as the second-youngest best actress winner at that time.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 762,
+   "author": "Ciné Zooms 2",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jennifer_Lawrence,_Cannes_Film_Festival_2025.jpg",
+   "focus": [
+    0.4,
+    0.44
+   ],
+   "edited": "cropped",
+   "file": "P0000737_e0ceba3d.jpg"
+  },
+  "source": {
+   "title": "Jennifer Lawrence",
+   "url": "https://en.wikipedia.org/wiki/Jennifer_Lawrence"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "ما اسم هذه الممثلة الأمريكية؟",
+   "options": [],
+   "correct_answer": "جينيفر لورنس",
+   "acceptable_answers": [
+    "لورنس",
+    "جنيفر لورنس",
+    "جنيفر لورانس",
+    "لورانس",
+    "Jennifer Lawrence",
+    "Lawrence",
+    "Jenifer Lawrence",
+    "J Law"
+   ],
+   "explanation": "هذه جينيفر لورنس، التي أدّت دور كاتنيس إيفردين في «مباريات الجوع».",
+   "hint": "كانت بطلة أفلام «مباريات الجوع».",
+   "bonus": {
+    "question": "عن أي فيلم فازت بأوسكار أفضل ممثلة؟",
+    "options": [
+     "عظام الشتاء",
+     "جوي",
+     "احتيال أمريكي",
+     "المعالجة بالسعادة"
+    ],
+    "correct_answer": "المعالجة بالسعادة",
+    "acceptable_answers": [],
+    "explanation": "فازت عن فيلم «المعالجة بالسعادة» (2012)، وكانت حينها ثاني أصغر فائزة بالجائزة."
+   }
+  }
+ },
+ {
+  "id": "P0000738",
+  "points": 200,
+  "subject": "Robert Pattinson",
+  "type": "multiple_choice",
+  "question": "Which vampire role made this actor world-famous?",
+  "options": [
+   "Edward Cullen",
+   "Damon Salvatore",
+   "Count Dracula",
+   "Lestat"
+  ],
+  "correct_answer": "Edward Cullen",
+  "acceptable_answers": [],
+  "explanation": "This is Robert Pattinson, who played Edward Cullen in the five Twilight films.",
+  "hint": "It comes from the Twilight films.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which superhero did he play in a 2022 film?",
+   "options": [
+    "Superman",
+    "Batman",
+    "Green Lantern",
+    "Aquaman"
+   ],
+   "correct_answer": "Batman",
+   "acceptable_answers": [],
+   "explanation": "He played the title role in The Batman (2022).",
+   "points": 100
+  },
+  "photo": {
+   "width": 767,
+   "height": 1024,
+   "author": "Colleen Sturtevant",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival_(3x4_cropped).jpg",
+   "focus": [
+    0.56,
+    0.45
+   ],
+   "file": "P0000738_9bd4e867.jpg"
+  },
+  "source": {
+   "title": "Robert Pattinson",
+   "url": "https://en.wikipedia.org/wiki/Robert_Pattinson"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "أي دور مصاص دماء جعل هذا الممثل مشهورًا عالميًا؟",
+   "options": [
+    "إدوارد كولين",
+    "ديمون سلفاتور",
+    "الكونت دراكولا",
+    "ليستات"
+   ],
+   "correct_answer": "إدوارد كولين",
+   "acceptable_answers": [],
+   "explanation": "هذا روبرت باتينسون، الذي أدّى دور إدوارد كولين في أفلام «الشفق» الخمسة.",
+   "hint": "الدور من سلسلة أفلام «الشفق» (Twilight).",
+   "bonus": {
+    "question": "أي بطل خارق أدّى دوره في فيلم من عام 2022؟",
+    "options": [
+     "سوبرمان",
+     "باتمان",
+     "غرين لانترن",
+     "أكوامان"
+    ],
+    "correct_answer": "باتمان",
+    "acceptable_answers": [],
+    "explanation": "أدّى دور البطولة في فيلم «باتمان» عام 2022."
+   }
+  }
+ },
+ {
+  "id": "P0000739",
+  "points": 200,
+  "subject": "Henry Cavill",
+  "type": "multiple_choice",
+  "question": "Who is this actor?",
+  "options": [
+   "Matt Bomer",
+   "Tom Welling",
+   "Henry Cavill",
+   "Brandon Routh"
+  ],
+  "correct_answer": "Henry Cavill",
+  "acceptable_answers": [],
+  "explanation": "This is Henry Cavill, who played Superman in Man of Steel (2013).",
+  "hint": "He is the British one of the four.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which Netflix fantasy series did he play Geralt of Rivia?",
+   "options": [
+    "The Witcher",
+    "The Sandman",
+    "Shadow and Bone",
+    "Cursed"
+   ],
+   "correct_answer": "The Witcher",
+   "acceptable_answers": [],
+   "explanation": "He starred in The Witcher from 2019 to 2023.",
+   "points": 100
+  },
+  "photo": {
+   "width": 784,
+   "height": 1024,
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Henry_Cavill_(48417913146)_(cropped).jpg",
+   "focus": [
+    0.52,
+    0.36
+   ],
+   "file": "P0000739_45cad882.jpg"
+  },
+  "source": {
+   "title": "Henry Cavill",
+   "url": "https://en.wikipedia.org/wiki/Henry_Cavill"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "من هذا الممثل؟",
+   "options": [
+    "مات بومر",
+    "توم ويلينغ",
+    "هنري كافيل",
+    "براندون راوث"
+   ],
+   "correct_answer": "هنري كافيل",
+   "acceptable_answers": [],
+   "explanation": "هذا هنري كافيل، الذي أدّى دور سوبرمان في «رجل من الفولاذ» عام 2013.",
+   "hint": "إنه البريطاني الوحيد بين الأربعة.",
+   "bonus": {
+    "question": "في أي مسلسل خيالي على نتفليكس أدّى دور غيرالت من ريفيا؟",
+    "options": [
+     "ذا ويتشر",
+     "ساندمان",
+     "الظل والعظام",
+     "ملعون"
+    ],
+    "correct_answer": "ذا ويتشر",
+    "acceptable_answers": [],
+    "explanation": "لعب بطولة «ذا ويتشر» من 2019 إلى 2023."
+   }
+  }
+ },
+ {
+  "id": "P0000740",
+  "points": 200,
+  "subject": "Emilia Clarke",
+  "type": "multiple_choice",
+  "question": "Which Game of Thrones character did this actress play?",
+  "options": [
+   "Sansa Stark",
+   "Cersei Lannister",
+   "Margaery Tyrell",
+   "Daenerys Targaryen"
+  ],
+  "correct_answer": "Daenerys Targaryen",
+  "acceptable_answers": [],
+  "explanation": "This is Emilia Clarke, who played Daenerys Targaryen from 2011 to 2019.",
+  "hint": "Her character owned three dragons and had silver hair.",
+  "bonus": {
+   "type": "true_false",
+   "question": "She also acted in a Star Wars film.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "She played Qi'ra in Solo: A Star Wars Story (2018).",
+   "points": 100
+  },
+  "photo": {
+   "width": 814,
+   "height": 640,
+   "author": "Vengerb3rg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Emilia_Clarke_at_the_2023_Harper%27s_Bazaar_Women_of_the_Year_Awards.jpg",
+   "focus": [
+    0.38,
+    0.48
+   ],
+   "edited": "cropped",
+   "file": "P0000740_0ec0eaa9.jpg"
+  },
+  "source": {
+   "title": "Emilia Clarke",
+   "url": "https://en.wikipedia.org/wiki/Emilia_Clarke"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "أي شخصية من «صراع العروش» أدّتها هذه الممثلة؟",
+   "options": [
+    "سانسا ستارك",
+    "سيرسي لانستر",
+    "مارجري تايريل",
+    "دينيريس تارغاريان"
+   ],
+   "correct_answer": "دينيريس تارغاريان",
+   "acceptable_answers": [],
+   "explanation": "هذه إميليا كلارك، التي أدّت دور دينيريس تارغاريان من 2011 إلى 2019.",
+   "hint": "امتلكت شخصيتها ثلاثة تنانين وكان شعرها فضيًا.",
+   "bonus": {
+    "question": "شاركت أيضًا في أحد أفلام «حرب النجوم».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أدّت دور كيرا في فيلم «سولو: قصة من حرب النجوم» عام 2018."
+   }
+  }
+ },
+ {
+  "id": "P0000741",
+  "points": 200,
+  "subject": "Billie Eilish",
+  "type": "text",
+  "question": "Name this young American singer.",
+  "options": [],
+  "correct_answer": "Billie Eilish",
+  "acceptable_answers": [
+   "Eilish",
+   "Billie",
+   "Billy Eilish",
+   "Billie Ellish"
+  ],
+  "explanation": "This is Billie Eilish, the American singer of \"Bad Guy\".",
+  "hint": "Her hits include \"Bad Guy\" and \"Birds of a Feather\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "Her first single, \"Ocean Eyes\", was written by her sister.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was written and produced by her brother, Finneas.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Raph_PH",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BillieEilishO2140725-39_-_54665577407_(cropped).jpg",
+   "focus": [
+    0.46,
+    0.3
+   ],
+   "file": "P0000741_a173357d.jpg"
+  },
+  "source": {
+   "title": "Billie Eilish",
+   "url": "https://en.wikipedia.org/wiki/Billie_Eilish"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "ما اسم هذه المغنية الأمريكية الشابة؟",
+   "options": [],
+   "correct_answer": "بيلي آيليش",
+   "acceptable_answers": [
+    "بيلي ايليش",
+    "بيلي إيليش",
+    "آيليش",
+    "ايليش",
+    "إيليش",
+    "Billie Eilish",
+    "Eilish",
+    "Billie",
+    "Billy Eilish",
+    "Billie Ellish"
+   ],
+   "explanation": "هذه بيلي آيليش، المغنية الأمريكية صاحبة أغنية «Bad Guy».",
+   "hint": "من أغانيها «Bad Guy» و«Birds of a Feather».",
+   "bonus": {
+    "question": "كتبت أختها أغنيتها الأولى «Ocean Eyes».",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كتبها وأنتجها أخوها فينياس."
+   }
+  }
+ },
+ {
+  "id": "P0000742",
+  "points": 200,
+  "subject": "Dua Lipa",
+  "type": "multiple_choice",
+  "question": "Which of these hits is by this singer?",
+  "options": [
+   "Levitating",
+   "Roar",
+   "Bad Guy",
+   "Flowers"
+  ],
+  "correct_answer": "Levitating",
+  "acceptable_answers": [],
+  "explanation": "This is Dua Lipa. \"Levitating\" is from her album Future Nostalgia.",
+  "hint": "The title means \"floating in the air\".",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which 2023 film did she act for the first time?",
+   "options": [
+    "Wonka",
+    "Barbie",
+    "The Little Mermaid",
+    "The Marvels"
+   ],
+   "correct_answer": "Barbie",
+   "acceptable_answers": [],
+   "explanation": "She made her acting debut in Barbie and sang \"Dance the Night\" for it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 833,
+   "height": 760,
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dua_Lipa-69798_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.64
+   ],
+   "edited": "cropped",
+   "file": "P0000742_c6f6a2a9.jpg"
+  },
+  "source": {
+   "title": "Dua Lipa",
+   "url": "https://en.wikipedia.org/wiki/Dua_Lipa"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "أي من هذه الأغاني لهذه المغنية؟",
+   "options": [
+    "Levitating",
+    "Roar",
+    "Bad Guy",
+    "Flowers"
+   ],
+   "correct_answer": "Levitating",
+   "acceptable_answers": [],
+   "explanation": "هذه دوا ليبا، وأغنية «Levitating» من ألبومها «Future Nostalgia».",
+   "hint": "معنى العنوان «الطفو في الهواء».",
+   "bonus": {
+    "question": "في أي فيلم من عام 2023 مثّلت لأول مرة؟",
+    "options": [
+     "وونكا",
+     "باربي",
+     "حورية البحر الصغيرة",
+     "ذا مارفلز"
+    ],
+    "correct_answer": "باربي",
+    "acceptable_answers": [],
+    "explanation": "كان ظهورها التمثيلي الأول في «باربي»، وغنّت فيه «Dance the Night»."
+   }
+  }
+ },
+ {
+  "id": "P0000743",
+  "points": 200,
+  "subject": "Bruno Mars",
+  "type": "text",
+  "question": "Which singer is this? Give his stage name.",
+  "options": [],
+  "correct_answer": "Bruno Mars",
+  "acceptable_answers": [
+   "Mars",
+   "Bruno",
+   "Peter Hernandez"
+  ],
+  "explanation": "This is Bruno Mars, the American singer of \"Grenade\" and \"Locked Out of Heaven\".",
+  "hint": "He sang \"Just the Way You Are\" and \"Uptown Funk\".",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "As a child in Hawaii he was known for imitating which singer?",
+   "options": [
+    "Michael Jackson",
+    "Elvis Presley",
+    "James Brown",
+    "Stevie Wonder"
+   ],
+   "correct_answer": "Elvis Presley",
+   "acceptable_answers": [],
+   "explanation": "He became known in Hawaii as a child for his impersonation of Elvis Presley.",
+   "points": 100
+  },
+  "photo": {
+   "width": 936,
+   "height": 635,
+   "author": "slgckgc",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BrunoMars24KMagicWorldTourLive_(cropped).jpg",
+   "focus": [
+    0.44,
+    0.48
+   ],
+   "edited": "cropped",
+   "file": "P0000743_88cea7ec.jpg"
+  },
+  "source": {
+   "title": "Bruno Mars",
+   "url": "https://en.wikipedia.org/wiki/Bruno_Mars"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "من هذا المغني؟ اذكر اسمه الفني.",
+   "options": [],
+   "correct_answer": "برونو مارس",
+   "acceptable_answers": [
+    "مارس",
+    "برونو",
+    "برونو مارز",
+    "Bruno Mars",
+    "Mars",
+    "Bruno",
+    "Peter Hernandez"
+   ],
+   "explanation": "هذا برونو مارس، المغني الأمريكي صاحب «Grenade» و«Locked Out of Heaven».",
+   "hint": "غنّى «Just the Way You Are» و«Uptown Funk».",
+   "bonus": {
+    "question": "في طفولته في هاواي، اشتهر بتقليد أي مغنٍّ؟",
+    "options": [
+     "مايكل جاكسون",
+     "إلفيس بريسلي",
+     "جيمس براون",
+     "ستيفي ووندر"
+    ],
+    "correct_answer": "إلفيس بريسلي",
+    "acceptable_answers": [],
+    "explanation": "عُرف في هاواي منذ طفولته بتقليد إلفيس بريسلي."
+   }
+  }
+ },
+ {
+  "id": "P0000744",
+  "points": 200,
+  "subject": "Roger Federer",
+  "type": "true_false",
+  "question": "This tennis player won the Wimbledon singles title eight times.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This is Roger Federer. He won Wimbledon for the eighth time in 2017.",
+  "hint": "Grass was his favourite place to win.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which country did he play for?",
+   "options": [
+    "Switzerland",
+    "Austria",
+    "Germany",
+    "Sweden"
+   ],
+   "correct_answer": "Switzerland",
+   "acceptable_answers": [],
+   "explanation": "He is Swiss, and he won the Davis Cup with Switzerland in 2014.",
+   "points": 100
+  },
+  "photo": {
+   "width": 740,
+   "height": 1024,
+   "author": "Tatiana from Moscow, Russia",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Roger_Federer_2015_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0000744_a43212df.jpg"
+  },
+  "source": {
+   "title": "Roger Federer",
+   "url": "https://en.wikipedia.org/wiki/Roger_Federer"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "فاز لاعب التنس هذا بلقب فردي ويمبلدون ثماني مرات.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذا روجر فيدرر، الذي فاز ببطولة ويمبلدون للمرة الثامنة عام 2017.",
+   "hint": "كان العشب ملعبه المفضل للفوز.",
+   "bonus": {
+    "question": "لأي بلد كان يلعب؟",
+    "options": [
+     "سويسرا",
+     "النمسا",
+     "ألمانيا",
+     "السويد"
+    ],
+    "correct_answer": "سويسرا",
+    "acceptable_answers": [],
+    "explanation": "إنه سويسري، وفاز مع سويسرا بكأس ديفيز عام 2014."
+   }
+  }
+ },
+ {
+  "id": "P0000745",
+  "points": 200,
+  "subject": "Lewis Hamilton",
+  "type": "multiple_choice",
+  "question": "With which team did this driver win his first Formula 1 world title?",
+  "options": [
+   "Ferrari",
+   "McLaren",
+   "Mercedes",
+   "Williams"
+  ],
+  "correct_answer": "McLaren",
+  "acceptable_answers": [],
+  "explanation": "This is Lewis Hamilton. He won his first title with McLaren in 2008.",
+  "hint": "It was in 2008, long before his years with the silver cars.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He was knighted and may be called \"Sir\".",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Queen Elizabeth II made him a knight.",
+   "points": 100
+  },
+  "photo": {
+   "width": 940,
+   "height": 500,
+   "author": "Jen Ross",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lewis_Hamilton,_British_GP_2022_(52382788875)_(cropped).jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0000745_294945d5.jpg"
+  },
+  "source": {
+   "title": "Lewis Hamilton",
+   "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "مع أي فريق فاز هذا السائق بأول لقب عالمي له في الفورمولا 1؟",
+   "options": [
+    "فيراري",
+    "مكلارين",
+    "مرسيدس",
+    "ويليامز"
+   ],
+   "correct_answer": "مكلارين",
+   "acceptable_answers": [],
+   "explanation": "هذا لويس هاميلتون، الذي فاز بلقبه الأول مع مكلارين عام 2008.",
+   "hint": "كان ذلك عام 2008، قبل سنواته مع السيارات الفضية بوقت طويل.",
+   "bonus": {
+    "question": "مُنح لقب فارس، ويمكن مناداته «سير».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "منحته الملكة إليزابيث الثانية لقب فارس."
+   }
+  }
+ },
+ {
+  "id": "P0000746",
+  "points": 200,
+  "subject": "Serena Williams",
+  "type": "text",
+  "question": "Name this tennis champion.",
+  "options": [],
+  "correct_answer": "Serena Williams",
+  "acceptable_answers": [
+   "Serena",
+   "Williams"
+  ],
+  "explanation": "This is Serena Williams of the USA, the Olympic singles champion of 2012.",
+  "hint": "She won her first Grand Slam title at the US Open in 1999.",
+  "bonus": {
+   "type": "true_false",
+   "question": "She once won four Grand Slam finals in a row against her own sister.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "In 2002 and 2003 she beat her elder sister Venus in four Grand Slam finals in a row.",
+   "points": 100
+  },
+  "photo": {
+   "width": 880,
+   "height": 700,
+   "author": "AndrewHenkelman",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Serena-Smiling-2020.png",
+   "focus": [
+    0.39,
+    0.42
+   ],
+   "edited": "cropped",
+   "file": "P0000746_03eb794f.jpg"
+  },
+  "source": {
+   "title": "Serena Williams",
+   "url": "https://en.wikipedia.org/wiki/Serena_Williams"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "ما اسم بطلة التنس هذه؟",
+   "options": [],
+   "correct_answer": "سيرينا ويليامز",
+   "acceptable_answers": [
+    "سيرينا",
+    "ويليامز",
+    "سيرينا وليامز",
+    "سيرينا وليمز",
+    "وليمز",
+    "سيرينا ويليامس",
+    "Serena Williams",
+    "Serena",
+    "Williams"
+   ],
+   "explanation": "هذه الأمريكية سيرينا ويليامز، بطلة فردي التنس في أولمبياد 2012.",
+   "hint": "فازت بأول ألقابها الكبرى في بطولة أمريكا المفتوحة عام 1999.",
+   "bonus": {
+    "question": "فازت مرة بأربع مباريات نهائية كبرى متتالية أمام أختها.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "في عامي 2002 و2003 تغلبت على أختها الكبرى فينوس في أربع مباريات نهائية كبرى متتالية."
+   }
+  }
+ },
+ {
+  "id": "P0000747",
+  "points": 200,
+  "subject": "Luka Modrić",
+  "type": "multiple_choice",
+  "question": "Which country did this captain lead to the 2018 World Cup final?",
+  "options": [
+   "Serbia",
+   "Slovenia",
+   "Croatia",
+   "Czech Republic"
+  ],
+  "correct_answer": "Croatia",
+  "acceptable_answers": [],
+  "explanation": "This is Luka Modrić, the captain of the Croatia team that came second in 2018.",
+  "hint": "Its shirt has red and white squares.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He won the Ballon d'Or in 2018.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He was the first winner other than Messi or Ronaldo since 2007.",
+   "points": 100
+  },
+  "photo": {
+   "width": 853,
+   "height": 735,
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg",
+   "focus": [
+    0.55,
+    0.46
+   ],
+   "edited": "cropped",
+   "file": "P0000747_7a6fc7b1.jpg"
+  },
+  "source": {
+   "title": "Luka Modrić",
+   "url": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "أي منتخب قاده هذا القائد إلى نهائي كأس العالم 2018؟",
+   "options": [
+    "صربيا",
+    "سلوفينيا",
+    "كرواتيا",
+    "التشيك"
+   ],
+   "correct_answer": "كرواتيا",
+   "acceptable_answers": [],
+   "explanation": "هذا لوكا مودريتش، قائد منتخب كرواتيا الذي حلّ ثانيًا عام 2018.",
+   "hint": "قميص المنتخب مربعات حمراء وبيضاء.",
+   "bonus": {
+    "question": "فاز بالكرة الذهبية عام 2018.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان أول فائز بها غير ميسي ورونالدو منذ عام 2007."
+   }
+  }
+ },
+ {
+  "id": "P0000748",
+  "points": 200,
+  "subject": "MrBeast",
+  "type": "text",
+  "question": "By what name is this YouTuber known?",
+  "options": [],
+  "correct_answer": "MrBeast",
+  "acceptable_answers": [
+   "Mr Beast",
+   "Mr. Beast",
+   "Mister Beast",
+   "Beast",
+   "Jimmy Donaldson",
+   "Donaldson",
+   "James Donaldson"
+  ],
+  "explanation": "This is MrBeast, famous for huge challenges and giveaways. His real name is Jimmy Donaldson.",
+  "hint": "An early hit video showed him counting to 100,000.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Team Trees, which he helped to start, raised money for what?",
+   "options": [
+    "Building schools",
+    "Cleaning the sea",
+    "Digging wells",
+    "Planting trees"
+   ],
+   "correct_answer": "Planting trees",
+   "acceptable_answers": [],
+   "explanation": "Team Trees raised more than 24 million dollars for the Arbor Day Foundation, which plants trees.",
+   "points": 100
+  },
+  "photo": {
+   "width": 767,
+   "height": 1024,
+   "author": "Tyren Redd",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:MrBeast_in_2026_(cropped_4).png",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000748_9c6cae63.jpg"
+  },
+  "source": {
+   "title": "MrBeast",
+   "url": "https://en.wikipedia.org/wiki/MrBeast"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "بأي اسم يُعرف نجم يوتيوب هذا؟",
+   "options": [],
+   "correct_answer": "مستر بيست",
+   "acceptable_answers": [
+    "مستربيست",
+    "بيست",
+    "السيد بيست",
+    "جيمي دونالدسون",
+    "دونالدسون",
+    "MrBeast",
+    "Mr Beast",
+    "Mr. Beast",
+    "Mister Beast",
+    "Beast",
+    "Jimmy Donaldson",
+    "Donaldson",
+    "James Donaldson"
+   ],
+   "explanation": "هذا مستر بيست، المشهور بالتحديات الضخمة والجوائز. اسمه الحقيقي جيمي دونالدسون.",
+   "hint": "من أوائل مقاطعه الناجحة مقطع يعدّ فيه حتى 100,000.",
+   "bonus": {
+    "question": "شارك في إطلاق حملة «Team Trees». لأي غرض جمعت المال؟",
+    "options": [
+     "بناء المدارس",
+     "تنظيف البحر",
+     "حفر الآبار",
+     "زراعة الأشجار"
+    ],
+    "correct_answer": "زراعة الأشجار",
+    "acceptable_answers": [],
+    "explanation": "جمعت الحملة أكثر من 24 مليون دولار لمؤسسة «آربور داي» التي تزرع الأشجار."
+   }
+  }
+ },
+ {
+  "id": "P0000749",
+  "points": 200,
+  "subject": "Khaby Lame",
+  "type": "multiple_choice",
+  "question": "What made this man famous on TikTok?",
+  "options": [
+   "Silent reaction videos",
+   "Cooking lessons",
+   "Magic tricks",
+   "Football skills"
+  ],
+  "correct_answer": "Silent reaction videos",
+  "acceptable_answers": [],
+  "explanation": "This is Khaby Lame, who silently mocks over-complicated \"life hack\" videos.",
+  "hint": "He ends by holding out both hands, as if to say \"so easy!\"",
+  "bonus": {
+   "type": "true_false",
+   "question": "He was a judge on the talent show Britain's Got Talent.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He was a judge on Italia's Got Talent, in 2023.",
+   "points": 100
+  },
+  "photo": {
+   "width": 767,
+   "height": 1024,
+   "author": "Web Summit",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Khaby_Lame,_Nov_2025_(cropped1).jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0000749_cefd86e5.jpg"
+  },
+  "source": {
+   "title": "Khaby Lame",
+   "url": "https://en.wikipedia.org/wiki/Khaby_Lame"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "بماذا اشتهر هذا الرجل على تيك توك؟",
+   "options": [
+    "مقاطع ساخرة صامتة",
+    "دروس الطبخ",
+    "ألعاب الخفة",
+    "مهارات كرة القدم"
+   ],
+   "correct_answer": "مقاطع ساخرة صامتة",
+   "acceptable_answers": [],
+   "explanation": "هذا خابي لام، الذي يسخر بصمت من مقاطع «الحيل» المعقدة بلا داعٍ.",
+   "hint": "يختم بمدّ يديه كأنه يقول: «بهذه السهولة!»",
+   "bonus": {
+    "question": "كان عضوًا في لجنة تحكيم برنامج المواهب «بريتنز غوت تالنت».",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان عضوًا في لجنة تحكيم النسخة الإيطالية «إيطاليا غوت تالنت» عام 2023."
+   }
+  }
+ },
+ {
+  "id": "P0000750",
+  "points": 300,
+  "subject": "Timothée Chalamet",
+  "type": "multiple_choice",
+  "question": "Which singer did this actor play in a 2024 film?",
+  "options": [
+   "Elvis Presley",
+   "Elton John",
+   "Johnny Cash",
+   "Bob Dylan"
+  ],
+  "correct_answer": "Bob Dylan",
+  "acceptable_answers": [],
+  "explanation": "This is Timothée Chalamet, who played Bob Dylan in A Complete Unknown.",
+  "hint": "The singer wrote \"Blowin' in the Wind\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "He is French as well as American.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He is both American and French.",
+   "points": 100
+  },
+  "photo": {
+   "width": 758,
+   "height": 1024,
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Chalamet-63482_(cropped).jpg",
+   "focus": [
+    0.48,
+    0.52
+   ],
+   "file": "P0000750_60d46663.jpg"
+  },
+  "source": {
+   "title": "Timothée Chalamet",
+   "url": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "أي مغنٍّ أدّى هذا الممثل دوره في فيلم من عام 2024؟",
+   "options": [
+    "إلفيس بريسلي",
+    "إلتون جون",
+    "جوني كاش",
+    "بوب ديلان"
+   ],
+   "correct_answer": "بوب ديلان",
+   "acceptable_answers": [],
+   "explanation": "هذا تيموثي شالاميه، الذي أدّى دور بوب ديلان في «مجهول تمامًا».",
+   "hint": "كتب المغني أغنية «Blowin' in the Wind».",
+   "bonus": {
+    "question": "هو فرنسي إلى جانب كونه أمريكيًا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "إنه أمريكي وفرنسي معًا."
+   }
+  }
+ },
+ {
+  "id": "P0000751",
+  "points": 300,
+  "subject": "Rami Malek",
+  "type": "text",
+  "question": "Who is this Oscar-winning American actor?",
+  "options": [],
+  "correct_answer": "Rami Malek",
+  "acceptable_answers": [
+   "Malek",
+   "Rami",
+   "Rami Malik",
+   "Malik"
+  ],
+  "explanation": "This is Rami Malek, the first man of Egyptian heritage to win the Oscar for best actor.",
+  "hint": "His parents came to America from Egypt.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Playing which singer won him the Oscar?",
+   "options": [
+    "David Bowie",
+    "Freddie Mercury",
+    "Elton John",
+    "George Michael"
+   ],
+   "correct_answer": "Freddie Mercury",
+   "acceptable_answers": [],
+   "explanation": "He played Freddie Mercury of Queen in Bohemian Rhapsody (2018).",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rami_Malek_at_the_2026_Cannes_Film_Festival-69448.jpg",
+   "focus": [
+    0.53,
+    0.47
+   ],
+   "file": "P0000751_3b34e039.jpg"
+  },
+  "source": {
+   "title": "Rami Malek",
+   "url": "https://en.wikipedia.org/wiki/Rami_Malek"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "من هذا الممثل الأمريكي الحائز على الأوسكار؟",
+   "options": [],
+   "correct_answer": "رامي مالك",
+   "acceptable_answers": [
+    "مالك",
+    "رامي",
+    "رامي سعيد مالك",
+    "Rami Malek",
+    "Malek",
+    "Rami",
+    "Rami Malik",
+    "Malik"
+   ],
+   "explanation": "هذا رامي مالك، أول ممثل من أصل مصري يفوز بأوسكار أفضل ممثل.",
+   "hint": "جاء والداه إلى أمريكا من مصر.",
+   "bonus": {
+    "question": "دور أي مغنٍّ منحه جائزة الأوسكار؟",
+    "options": [
+     "ديفيد بوي",
+     "فريدي ميركوري",
+     "إلتون جون",
+     "جورج مايكل"
+    ],
+    "correct_answer": "فريدي ميركوري",
+    "acceptable_answers": [],
+    "explanation": "أدّى دور فريدي ميركوري مغني فرقة «كوين» في «بوهيميان رابسودي» عام 2018."
+   }
+  }
+ },
+ {
+  "id": "P0000752",
+  "points": 300,
+  "subject": "Harry Styles",
+  "type": "multiple_choice",
+  "question": "With which boy band did this singer become famous?",
+  "options": [
+   "Westlife",
+   "The Wanted",
+   "One Direction",
+   "Take That"
+  ],
+  "correct_answer": "One Direction",
+  "acceptable_answers": [],
+  "explanation": "This is Harry Styles. One Direction was formed in 2010 on the TV show The X Factor.",
+  "hint": "The band was put together on a TV talent show.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which war film did he act?",
+   "options": [
+    "Dunkirk",
+    "1917",
+    "Fury",
+    "Midway"
+   ],
+   "correct_answer": "Dunkirk",
+   "acceptable_answers": [],
+   "explanation": "He played a role in Dunkirk (2017).",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 570,
+   "author": "Raph_PH",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HarryStylesWembley170623_(65_of_93)_(52982678051)_(cropped_2).jpg",
+   "focus": [
+    0.48,
+    0.58
+   ],
+   "edited": "cropped",
+   "file": "P0000752_1fdb31a9.jpg"
+  },
+  "source": {
+   "title": "Harry Styles",
+   "url": "https://en.wikipedia.org/wiki/Harry_Styles"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "مع أي فرقة شبابية اشتهر هذا المغني؟",
+   "options": [
+    "ويستلايف",
+    "ذا وونتد",
+    "ون دايركشن",
+    "تيك ذات"
+   ],
+   "correct_answer": "ون دايركشن",
+   "acceptable_answers": [],
+   "explanation": "هذا هاري ستايلز. تشكّلت «ون دايركشن» عام 2010 في برنامج «إكس فاكتور».",
+   "hint": "تشكّلت الفرقة في برنامج مواهب تلفزيوني.",
+   "bonus": {
+    "question": "في أي فيلم حربي مثّل؟",
+    "options": [
+     "دنكيرك",
+     "1917",
+     "فيوري",
+     "ميدواي"
+    ],
+    "correct_answer": "دنكيرك",
+    "acceptable_answers": [],
+    "explanation": "شارك في فيلم «دنكيرك» عام 2017."
+   }
+  }
+ },
+ {
+  "id": "P0000753",
+  "points": 300,
+  "subject": "The Weeknd",
+  "type": "text",
+  "question": "What is the stage name of this Canadian singer?",
+  "options": [],
+  "correct_answer": "The Weeknd",
+  "acceptable_answers": [
+   "Weeknd",
+   "The Weekend",
+   "Weekend",
+   "Abel Tesfaye",
+   "Tesfaye",
+   "Abel"
+  ],
+  "explanation": "This is The Weeknd. His real name is Abel Tesfaye.",
+  "hint": "His stage name sounds like Saturday and Sunday.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which of these songs is his?",
+   "options": [
+    "Perfect",
+    "As It Was",
+    "Blinding Lights",
+    "Grenade"
+   ],
+   "correct_answer": "Blinding Lights",
+   "acceptable_answers": [],
+   "explanation": "\"Blinding Lights\" is from his 2020 album After Hours.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Brian Ziff",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Weeknd_Portrait_by_Brian_Ziff.jpg",
+   "focus": [
+    0.42,
+    0.32
+   ],
+   "file": "P0000753_bd0e5e54.jpg"
+  },
+  "source": {
+   "title": "The Weeknd",
+   "url": "https://en.wikipedia.org/wiki/The_Weeknd"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:39",
+  "ar": {
+   "question": "ما الاسم الفني لهذا المغني الكندي؟",
+   "options": [],
+   "correct_answer": "ذا ويكند",
+   "acceptable_answers": [
+    "ويكند",
+    "ذا ويكيند",
+    "ذا ويك إند",
+    "ذه ويكند",
+    "أبيل تسفاي",
+    "تسفاي",
+    "The Weeknd",
+    "Weeknd",
+    "The Weekend",
+    "Weekend",
+    "Abel Tesfaye",
+    "Tesfaye",
+    "Abel"
+   ],
+   "explanation": "هذا ذا ويكند، واسمه الحقيقي أبيل تسفاي.",
+   "hint": "اسمه الفني يُنطق مثل عطلة نهاية الأسبوع بالإنجليزية.",
+   "bonus": {
+    "question": "أي من هذه الأغاني له؟",
+    "options": [
+     "Perfect",
+     "As It Was",
+     "Blinding Lights",
+     "Grenade"
+    ],
+    "correct_answer": "Blinding Lights",
+    "acceptable_answers": [],
+    "explanation": "أغنية «Blinding Lights» من ألبومه «After Hours» الصادر عام 2020."
+   }
+  }
+ },
+ {
+  "id": "P0000754",
+  "points": 300,
+  "subject": "Gigi Hadid",
+  "type": "multiple_choice",
+  "question": "Which fashion model is this?",
+  "options": [
+   "Hailey Bieber",
+   "Gigi Hadid",
+   "Kendall Jenner",
+   "Karlie Kloss"
+  ],
+  "correct_answer": "Gigi Hadid",
+  "acceptable_answers": [],
+  "explanation": "This is Gigi Hadid, named International Model of the Year in 2016.",
+  "hint": "Her family name is Arabic.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Her sister Bella, also a model, is older than she is.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Gigi was born in 1995 and Bella in 1996.",
+   "points": 100
+  },
+  "photo": {
+   "width": 900,
+   "height": 760,
+   "author": "Manuela Muniz Feijó Scarpa",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Marina_Ruy_Barbosa_com_Gigi_Hadid_em_Paris_(Gigi_Hadid).jpg",
+   "focus": [
+    0.56,
+    0.6
+   ],
+   "edited": "cropped",
+   "file": "P0000754_06842260.jpg"
+  },
+  "source": {
+   "title": "Gigi Hadid",
+   "url": "https://en.wikipedia.org/wiki/Gigi_Hadid"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:40",
+  "ar": {
+   "question": "من عارضة الأزياء هذه؟",
+   "options": [
+    "هايلي بيبر",
+    "جيجي حديد",
+    "كيندال جينر",
+    "كارلي كلوس"
+   ],
+   "correct_answer": "جيجي حديد",
+   "acceptable_answers": [],
+   "explanation": "هذه جيجي حديد، التي اختيرت عارضة العام العالمية في 2016.",
+   "hint": "اسم عائلتها عربي.",
+   "bonus": {
+    "question": "أختها بيلا، وهي عارضة أيضًا، أكبر منها سنًا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "وُلدت جيجي عام 1995 وبيلا عام 1996."
+   }
+  }
+ },
+ {
+  "id": "P0000755",
+  "points": 300,
+  "subject": "Maria Sharapova",
+  "type": "multiple_choice",
+  "question": "Which former tennis star is this?",
+  "options": [
+   "Maria Sharapova",
+   "Caroline Wozniacki",
+   "Anna Kournikova",
+   "Petra Kvitová"
+  ],
+  "correct_answer": "Maria Sharapova",
+  "acceptable_answers": [],
+  "explanation": "This is Maria Sharapova, winner of five Grand Slam singles titles.",
+  "hint": "She was the first Russian woman to be world number one in singles.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How old was she when she won Wimbledon in 2004?",
+   "options": [
+    "15",
+    "17",
+    "19",
+    "21"
+   ],
+   "correct_answer": "17",
+   "acceptable_answers": [],
+   "explanation": "She was 17, and beat Serena Williams, the champion of the two years before.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "Collision Conf",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Collision_2024_-_VR7_1035_(53801820852)_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.32
+   ],
+   "file": "P0000755_8f069b4a.jpg"
+  },
+  "source": {
+   "title": "Maria Sharapova",
+   "url": "https://en.wikipedia.org/wiki/Maria_Sharapova"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:40",
+  "ar": {
+   "question": "من نجمة التنس السابقة هذه؟",
+   "options": [
+    "ماريا شارابوفا",
+    "كارولين فوزنياكي",
+    "آنا كورنيكوفا",
+    "بترا كفيتوفا"
+   ],
+   "correct_answer": "ماريا شارابوفا",
+   "acceptable_answers": [],
+   "explanation": "هذه ماريا شارابوفا، الفائزة بخمسة ألقاب فردية كبرى.",
+   "hint": "كانت أول روسية تتصدر التصنيف العالمي للفردي.",
+   "bonus": {
+    "question": "كم كان عمرها حين فازت ببطولة ويمبلدون عام 2004؟",
+    "options": [
+     "15",
+     "17",
+     "19",
+     "21"
+    ],
+    "correct_answer": "17",
+    "acceptable_answers": [],
+    "explanation": "كان عمرها 17 عامًا، وتغلبت على سيرينا ويليامز بطلة العامين السابقين."
+   }
+  }
+ },
+ {
+  "id": "P0000756",
+  "points": 300,
+  "subject": "Max Verstappen",
+  "type": "multiple_choice",
+  "question": "Which Formula 1 driver is this?",
+  "options": [
+   "Pierre Gasly",
+   "Kevin Magnussen",
+   "Max Verstappen",
+   "Nico Hülkenberg"
+  ],
+  "correct_answer": "Max Verstappen",
+  "acceptable_answers": [],
+  "explanation": "This is Max Verstappen, world champion four times in a row from 2021 to 2024.",
+  "hint": "He started in Formula 1 at the age of 17.",
+  "bonus": {
+   "type": "true_false",
+   "question": "His father was also a Formula 1 driver.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "His father is Jos Verstappen, a former Formula 1 driver.",
+   "points": 100
+  },
+  "photo": {
+   "width": 900,
+   "height": 620,
+   "author": "Steffen Prößdorf",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "edited": "cropped",
+   "file": "P0000756_f257bd58.jpg"
+  },
+  "source": {
+   "title": "Max Verstappen",
+   "url": "https://en.wikipedia.org/wiki/Max_Verstappen"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:40",
+  "ar": {
+   "question": "من سائق الفورمولا 1 هذا؟",
+   "options": [
+    "بيير غاسلي",
+    "كيفن ماغنوسن",
+    "ماكس فيرستابن",
+    "نيكو هولكنبرغ"
+   ],
+   "correct_answer": "ماكس فيرستابن",
+   "acceptable_answers": [],
+   "explanation": "هذا ماكس فيرستابن، بطل العالم أربع مرات متتالية من 2021 إلى 2024.",
+   "hint": "بدأ في الفورمولا 1 وعمره 17 عامًا.",
+   "bonus": {
+    "question": "كان والده أيضًا سائق فورمولا 1.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "والده هو يوس فيرستابن، سائق فورمولا 1 سابق."
+   }
+  }
+ },
+ {
+  "id": "P0000757",
+  "points": 300,
+  "subject": "Úrsula Corberó",
+  "type": "multiple_choice",
+  "question": "This actress became world-famous in which Spanish series?",
+  "options": [
+   "Elite",
+   "The Pier",
+   "Velvet",
+   "Money Heist"
+  ],
+  "correct_answer": "Money Heist",
+  "acceptable_answers": [],
+  "explanation": "This is Úrsula Corberó, who starred in Money Heist (La casa de papel) from 2017 to 2021.",
+  "hint": "The characters wear red overalls and Dalí masks.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Each robber is named after a city. Which city was she?",
+   "options": [
+    "Tokyo",
+    "Nairobi",
+    "Berlin",
+    "Lisbon"
+   ],
+   "correct_answer": "Tokyo",
+   "acceptable_answers": [],
+   "explanation": "Her character was called Tokyo.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 850,
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%C3%9Arsula_Corber%C3%B3-65339.jpg",
+   "focus": [
+    0.5,
+    0.58
+   ],
+   "edited": "cropped",
+   "file": "P0000757_a7fe79c6.jpg"
+  },
+  "source": {
+   "title": "Úrsula Corberó",
+   "url": "https://en.wikipedia.org/wiki/%C3%9Arsula_Corber%C3%B3"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:40",
+  "ar": {
+   "question": "في أي مسلسل إسباني اشتهرت هذه الممثلة عالميًا؟",
+   "options": [
+    "النخبة",
+    "رصيف الميناء",
+    "فيلفت",
+    "لا كاسا دي بابيل"
+   ],
+   "correct_answer": "لا كاسا دي بابيل",
+   "acceptable_answers": [],
+   "explanation": "هذه أورسولا كوربيرو، بطلة «لا كاسا دي بابيل» (البروفيسور) من 2017 إلى 2021.",
+   "hint": "يرتدي أبطاله بدلات حمراء وأقنعة دالي.",
+   "bonus": {
+    "question": "يحمل كل لص اسم مدينة. ما اسم شخصيتها؟",
+    "options": [
+     "طوكيو",
+     "نيروبي",
+     "برلين",
+     "لشبونة"
+    ],
+    "correct_answer": "طوكيو",
+    "acceptable_answers": [],
+    "explanation": "كان اسم شخصيتها طوكيو."
+   }
+  }
+ },
+ {
+  "id": "P0000758",
+  "points": 300,
+  "subject": "Jenna Ortega",
+  "type": "true_false",
+  "question": "This actress played Wednesday Addams in a Netflix series.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "This is Jenna Ortega, the star of Wednesday, which began in 2022.",
+  "hint": "She is famous for dark, spooky roles.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which 2024 film did she star?",
+   "options": [
+    "Hocus Pocus 2",
+    "Haunted Mansion",
+    "Mean Girls",
+    "Beetlejuice Beetlejuice"
+   ],
+   "correct_answer": "Beetlejuice Beetlejuice",
+   "acceptable_answers": [],
+   "explanation": "She starred in the fantasy film Beetlejuice Beetlejuice.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 840,
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jenna_Ortega-63799_(cropped).jpg",
+   "focus": [
+    0.48,
+    0.56
+   ],
+   "edited": "cropped",
+   "file": "P0000758_4a1410b9.jpg"
+  },
+  "source": {
+   "title": "Jenna Ortega",
+   "url": "https://en.wikipedia.org/wiki/Jenna_Ortega"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:40",
+  "ar": {
+   "question": "أدّت هذه الممثلة دور وينزداي آدامز في مسلسل على نتفليكس.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذه جينا أورتيغا، بطلة مسلسل «وينزداي» الذي بدأ عام 2022.",
+   "hint": "تشتهر بالأدوار القاتمة المخيفة.",
+   "bonus": {
+    "question": "في أي فيلم من عام 2024 شاركت؟",
+    "options": [
+     "هوكس بوكس 2",
+     "القصر المسكون",
+     "فتيات لئيمات",
+     "بيتلجوس بيتلجوس"
+    ],
+    "correct_answer": "بيتلجوس بيتلجوس",
+    "acceptable_answers": [],
+    "explanation": "شاركت في الفيلم الخيالي «بيتلجوس بيتلجوس»."
+   }
+  }
+ },
+ {
+  "id": "P0000759",
+  "points": 300,
+  "subject": "Millie Bobby Brown",
+  "type": "multiple_choice",
+  "question": "Which Stranger Things character did this actress play?",
+  "options": [
+   "Max",
+   "Eleven",
+   "Nancy",
+   "Robin"
+  ],
+  "correct_answer": "Eleven",
+  "acceptable_answers": [],
+  "explanation": "This is Millie Bobby Brown, who played Eleven from 2016 to 2025.",
+  "hint": "The character's name is a number.",
+  "bonus": {
+   "type": "true_false",
+   "question": "She has starred in a film about the giant monster Godzilla.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "She starred in Godzilla: King of the Monsters (2019) and Godzilla vs. Kong (2021).",
+   "points": 100
+  },
+  "photo": {
+   "width": 900,
+   "height": 625,
+   "author": "TheWrap",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png",
+   "focus": [
+    0.59,
+    0.65
+   ],
+   "edited": "cropped",
+   "file": "P0000759_db251fb7.jpg"
+  },
+  "source": {
+   "title": "Millie Bobby Brown",
+   "url": "https://en.wikipedia.org/wiki/Millie_Bobby_Brown"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:40",
+  "ar": {
+   "question": "أي شخصية من «أشياء غريبة» (Stranger Things) أدّتها هذه الممثلة؟",
+   "options": [
+    "ماكس",
+    "إليفن",
+    "نانسي",
+    "روبن"
+   ],
+   "correct_answer": "إليفن",
+   "acceptable_answers": [],
+   "explanation": "هذه ميلي بوبي براون، التي أدّت دور إليفن من 2016 إلى 2025.",
+   "hint": "اسم الشخصية رقم.",
+   "bonus": {
+    "question": "شاركت في فيلم عن الوحش العملاق غودزيلا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "شاركت في «غودزيلا: ملك الوحوش» (2019) و«غودزيلا ضد كونغ» (2021)."
+   }
+  }
+ },
+ {
+  "id": "P0000760",
+  "points": 400,
+  "subject": "Anya Taylor-Joy",
+  "type": "multiple_choice",
+  "question": "In a hit 2020 series, this actress played a genius at which game?",
+  "options": [
+   "Go",
+   "Chess",
+   "Scrabble",
+   "Bridge"
+  ],
+  "correct_answer": "Chess",
+  "acceptable_answers": [],
+  "explanation": "This is Anya Taylor-Joy, who played Beth Harmon in The Queen's Gambit.",
+  "hint": "It is played on a board with 64 squares.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In The Super Mario Bros. Movie (2023) she was the voice of Toad.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "She was the voice of Princess Peach.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 923,
+   "author": "Sara Komatsu",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_(cropped).jpg",
+   "focus": [
+    0.53,
+    0.56
+   ],
+   "edited": "cropped",
+   "file": "P0000760_9eabc468.jpg"
+  },
+  "source": {
+   "title": "Anya Taylor-Joy",
+   "url": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:40",
+  "ar": {
+   "question": "في مسلسل ناجح من عام 2020، أدّت هذه الممثلة دور عبقرية في أي لعبة؟",
+   "options": [
+    "غو",
+    "الشطرنج",
+    "سكرابل",
+    "البريدج"
+   ],
+   "correct_answer": "الشطرنج",
+   "acceptable_answers": [],
+   "explanation": "هذه أنيا تايلور جوي، التي أدّت دور بيث هارمون في «مناورة الملكة».",
+   "hint": "تُلعب على لوح من 64 مربعًا.",
+   "bonus": {
+    "question": "في فيلم «سوبر ماريو براذرز» (2023) أدّت صوت شخصية تود.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أدّت صوت الأميرة بيتش."
+   }
+  }
+ },
+ {
+  "id": "P0000761",
+  "points": 400,
+  "subject": "Bill Skarsgård",
+  "type": "multiple_choice",
+  "question": "Which horror character did this actor play?",
+  "options": [
+   "Freddy Krueger",
+   "The Joker",
+   "Ghostface",
+   "Pennywise the clown"
+  ],
+  "correct_answer": "Pennywise the clown",
+  "acceptable_answers": [],
+  "explanation": "This is Bill Skarsgård, who played Pennywise in the It films of 2017 and 2019.",
+  "hint": "The character carries a red balloon.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He has a brother who is also an actor.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He acted with his brother Alexander in White Water Fury (2000).",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 788,
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bill_Skarsg%C3%A5rd_(43573067882)_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.56
+   ],
+   "edited": "cropped",
+   "file": "P0000761_4cf50655.jpg"
+  },
+  "source": {
+   "title": "Bill Skarsgård",
+   "url": "https://en.wikipedia.org/wiki/Bill_Skarsg%C3%A5rd"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:40",
+  "ar": {
+   "question": "أي شخصية رعب أدّاها هذا الممثل؟",
+   "options": [
+    "فريدي كروغر",
+    "الجوكر",
+    "غوست فيس",
+    "المهرج بيني وايز"
+   ],
+   "correct_answer": "المهرج بيني وايز",
+   "acceptable_answers": [],
+   "explanation": "هذا بيل سكارسغارد، الذي أدّى دور بيني وايز في فيلمي «It» عامي 2017 و2019.",
+   "hint": "تحمل الشخصية بالونًا أحمر.",
+   "bonus": {
+    "question": "لديه أخ ممثل أيضًا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "مثّل مع أخيه ألكسندر في فيلم «White Water Fury» عام 2000."
+   }
+  }
+ },
+ {
+  "id": "P0000762",
+  "points": 400,
+  "subject": "Lorde",
+  "type": "multiple_choice",
+  "question": "Who is this singer, a star since she was a teenager?",
+  "options": [
+   "Lorde",
+   "Birdy",
+   "Lana Del Rey",
+   "Florence Welch"
+  ],
+  "correct_answer": "Lorde",
+  "acceptable_answers": [],
+  "explanation": "This is Lorde, whose first single \"Royals\" was a worldwide hit.",
+  "hint": "Her first hit was called \"Royals\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "She comes from Australia.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "She comes from New Zealand.",
+   "points": 100
+  },
+  "photo": {
+   "width": 900,
+   "height": 860,
+   "author": "Raph_PH",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lorde_Glasto2025-9_(cropped).jpg",
+   "focus": [
+    0.38,
+    0.42
+   ],
+   "edited": "cropped",
+   "file": "P0000762_575f575d.jpg"
+  },
+  "source": {
+   "title": "Lorde",
+   "url": "https://en.wikipedia.org/wiki/Lorde"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:40",
+  "ar": {
+   "question": "من هذه المغنية التي صارت نجمة وهي مراهقة؟",
+   "options": [
+    "لورد",
+    "بيردي",
+    "لانا ديل راي",
+    "فلورنس ويلش"
+   ],
+   "correct_answer": "لورد",
+   "acceptable_answers": [],
+   "explanation": "هذه لورد، التي حققت أغنيتها الأولى «Royals» نجاحًا عالميًا.",
+   "hint": "أولى أغانيها الناجحة اسمها «Royals».",
+   "bonus": {
+    "question": "هي من أستراليا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "هي من نيوزيلندا."
+   }
+  }
+ },
+ {
+  "id": "P0000763",
+  "points": 400,
+  "subject": "Damiano David",
+  "type": "multiple_choice",
+  "question": "This Italian is the voice of which rock band?",
+  "options": [
+   "Lacuna Coil",
+   "Negramaro",
+   "Måneskin",
+   "Pinguini Tattici Nucleari"
+  ],
+  "correct_answer": "Måneskin",
+  "acceptable_answers": [],
+  "explanation": "This is Damiano David, singer of the band Måneskin.",
+  "hint": "The band's name has an unusual letter: an A with a small ring on top.",
+  "bonus": {
+   "type": "true_false",
+   "question": "His band won the Eurovision Song Contest in 2021.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "They won for Italy with the song \"Zitti e buoni\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 997,
+   "author": "Paolo Santambrogio",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Damiano_David_2018_(cropped).jpg",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0000763_a153c170.jpg"
+  },
+  "source": {
+   "title": "Damiano David",
+   "url": "https://en.wikipedia.org/wiki/Damiano_David"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:40",
+  "ar": {
+   "question": "هذا الإيطالي هو صوت أي فرقة روك؟",
+   "options": [
+    "لاكونا كويل",
+    "نيغرامارو",
+    "مونسكين",
+    "بينغويني تاتيتشي نوكلياري"
+   ],
+   "correct_answer": "مونسكين",
+   "acceptable_answers": [],
+   "explanation": "هذا داميانو ديفيد، مغني فرقة «مونسكين».",
+   "hint": "في اسم الفرقة حرف غير مألوف: حرف A فوقه حلقة صغيرة.",
+   "bonus": {
+    "question": "فازت فرقته بمسابقة الأغنية الأوروبية «يوروفيجن» عام 2021.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "فازت باسم إيطاليا بأغنية «Zitti e buoni»."
+   }
+  }
+ },
+ {
+  "id": "P0000764",
+  "points": 400,
+  "subject": "Marques Brownlee",
+  "type": "text",
+  "question": "Under which name does this YouTuber review phones and gadgets?",
+  "options": [],
+  "correct_answer": "MKBHD",
+  "acceptable_answers": [
+   "MKB HD",
+   "Marques Brownlee",
+   "Brownlee",
+   "Marques",
+   "MKBHD Marques"
+  ],
+  "explanation": "This is Marques Brownlee, known as MKBHD: his initials followed by HD for \"high definition\".",
+  "hint": "The name is five capital letters and ends in HD.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He has also been a professional basketball player.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "His sport is ultimate frisbee. He became a world champion in it in 2022.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Marques Brownlee",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Marques_Brownlee_cropped.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "file": "P0000764_1670ce8f.jpg"
+  },
+  "source": {
+   "title": "Marques Brownlee",
+   "url": "https://en.wikipedia.org/wiki/Marques_Brownlee"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:40",
+  "ar": {
+   "question": "بأي اسم يُعرف نجم يوتيوب هذا الذي يقيّم الهواتف والأجهزة؟",
+   "options": [],
+   "correct_answer": "MKBHD",
+   "acceptable_answers": [
+    "ماركيز براونلي",
+    "براونلي",
+    "ماركيز",
+    "ماركس براونلي",
+    "ماركوس براونلي",
+    "ام كي بي اتش دي",
+    "إم كي بي إتش دي",
+    "MKBHD",
+    "MKB HD",
+    "Marques Brownlee",
+    "Brownlee",
+    "Marques",
+    "MKBHD Marques"
+   ],
+   "explanation": "هذا ماركيز براونلي، المعروف باسم MKBHD: أحرف اسمه الأولى ثم HD أي «دقة عالية».",
+   "hint": "اسمه على يوتيوب خمسة أحرف إنجليزية تنتهي بـ HD.",
+   "bonus": {
+    "question": "كان أيضًا لاعب كرة سلة محترفًا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "رياضته هي «ألتيميت فريسبي»، وصار بطل العالم فيها عام 2022."
+   }
+  }
+ },
+ {
+  "id": "P0000765",
+  "points": 500,
+  "subject": "Stromae",
+  "type": "text",
+  "question": "What is the stage name of this Belgian singer?",
+  "options": [],
+  "correct_answer": "Stromae",
+  "acceptable_answers": [
+   "Stromai",
+   "Paul Van Haver",
+   "Van Haver"
+  ],
+  "explanation": "This is Stromae, whose song \"Alors on danse\" was number one in several European countries.",
+  "hint": "In 2009 he told everyone to dance: \"Alors on danse\".",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which of these songs is his?",
+   "options": [
+    "Dernière danse",
+    "Aïcha",
+    "Djadja",
+    "Papaoutai"
+   ],
+   "correct_answer": "Papaoutai",
+   "acceptable_answers": [],
+   "explanation": "\"Papaoutai\" is from his album Racine carrée (2013).",
+   "points": 100
+  },
+  "photo": {
+   "width": 852,
+   "height": 610,
+   "author": "Pierre Huguet",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Le_chanteur_Stromae.jpg",
+   "focus": [
+    0.46,
+    0.32
+   ],
+   "edited": "cropped",
+   "file": "P0000765_cb5978e3.jpg"
+  },
+  "source": {
+   "title": "Stromae",
+   "url": "https://en.wikipedia.org/wiki/Stromae"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:40",
+  "ar": {
+   "question": "ما الاسم الفني لهذا المغني البلجيكي؟",
+   "options": [],
+   "correct_answer": "ستروماي",
+   "acceptable_answers": [
+    "سترومايي",
+    "سترومي",
+    "ستروماى",
+    "بول فان هافر",
+    "Stromae",
+    "Stromai",
+    "Paul Van Haver",
+    "Van Haver"
+   ],
+   "explanation": "هذا ستروماي، الذي تصدّرت أغنيته «Alors on danse» القوائم في عدة دول أوروبية.",
+   "hint": "في عام 2009 دعا الجميع إلى الرقص بأغنية «Alors on danse».",
+   "bonus": {
+    "question": "أي من هذه الأغاني له؟",
+    "options": [
+     "Dernière danse",
+     "Aïcha",
+     "Djadja",
+     "Papaoutai"
+    ],
+    "correct_answer": "Papaoutai",
+    "acceptable_answers": [],
+    "explanation": "أغنية «Papaoutai» من ألبومه «Racine carrée» الصادر عام 2013."
+   }
+  }
+ },
+ {
+  "id": "P0000766",
+  "points": 500,
+  "subject": "Mikaela Shiffrin",
+  "type": "multiple_choice",
+  "question": "In which sport is this American a champion?",
+  "options": [
+   "Snowboarding",
+   "Alpine skiing",
+   "Speed skating",
+   "Biathlon"
+  ],
+  "correct_answer": "Alpine skiing",
+  "acceptable_answers": [],
+  "explanation": "This is Mikaela Shiffrin, an Olympic and world champion in alpine skiing.",
+  "hint": "She races downhill between gates.",
+  "bonus": {
+   "type": "true_false",
+   "question": "She was 25 when she won her first Olympic gold medal.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "She was 18 when she won the slalom in 2014, the youngest slalom champion in Olympic history at the time.",
+   "points": 100
+  },
+  "photo": {
+   "width": 863,
+   "height": 1024,
+   "author": "Manfred Werner (Tsui)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mikaela_Shiffrin_(Portrait).jpg",
+   "focus": [
+    0.48,
+    0.48
+   ],
+   "file": "P0000766_084f3905.jpg"
+  },
+  "source": {
+   "title": "Mikaela Shiffrin",
+   "url": "https://en.wikipedia.org/wiki/Mikaela_Shiffrin"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:40",
+  "ar": {
+   "question": "في أي رياضة هذه الأمريكية بطلة؟",
+   "options": [
+    "التزلج على اللوح",
+    "التزلج الألبي",
+    "التزلج السريع على الجليد",
+    "البياثلون"
+   ],
+   "correct_answer": "التزلج الألبي",
+   "acceptable_answers": [],
+   "explanation": "هذه ميكايلا شيفرين، بطلة أولمبية وعالمية في التزلج الألبي.",
+   "hint": "تنطلق نحو أسفل الجبل بين البوابات.",
+   "bonus": {
+    "question": "كان عمرها 25 عامًا حين فازت بأول ذهبية أولمبية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان عمرها 18 عامًا حين فازت بسباق التعرج عام 2014، وكانت أصغر بطلة أولمبية في هذا السباق حينها."
+   }
+  }
+ },
+ {
+  "id": "P0000767",
+  "points": 500,
+  "subject": "Armand Duplantis",
+  "type": "true_false",
+  "question": "This athlete is an Olympic champion in the high jump.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is Armand Duplantis. He won Olympic gold in the pole vault in Tokyo and in Paris.",
+  "hint": "He takes a long piece of equipment to every competition.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "He competes for Sweden. In which country did he grow up?",
+   "options": [
+    "United States",
+    "Norway",
+    "Canada",
+    "Finland"
+   ],
+   "correct_answer": "United States",
+   "acceptable_answers": [],
+   "explanation": "He was born and raised in Lafayette, Louisiana.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1020,
+   "height": 900,
+   "author": "Quejaytee",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Armand_Duplantis_wins_the_Pole_Vault_at_the_2026_Wanda_Diamond_League%E2%80%99s_Weltklasse_Z%C3%BCrich_athletics_competition.jpg",
+   "focus": [
+    0.54,
+    0.37
+   ],
+   "edited": "cropped",
+   "file": "P0000767_dfb9e185.jpg"
+  },
+  "source": {
+   "title": "Armand Duplantis",
+   "url": "https://en.wikipedia.org/wiki/Armand_Duplantis"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:40",
+  "ar": {
+   "question": "هذا الرياضي بطل أولمبي في الوثب العالي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذا أرماند دوبلانتيس، الفائز بذهبية القفز بالزانة في أولمبياد طوكيو وباريس.",
+   "hint": "يأخذ معه أداة طويلة إلى كل منافسة.",
+   "bonus": {
+    "question": "ينافس باسم السويد. في أي بلد نشأ؟",
+    "options": [
+     "الولايات المتحدة",
+     "النرويج",
+     "كندا",
+     "فنلندا"
+    ],
+    "correct_answer": "الولايات المتحدة",
+    "acceptable_answers": [],
+    "explanation": "وُلد ونشأ في مدينة لافاييت بولاية لويزيانا."
+   }
+  }
+ },
+ {
+  "id": "P0000768",
+  "points": 500,
+  "subject": "Ashleigh Barty",
+  "type": "multiple_choice",
+  "question": "Which former world number one in tennis is this?",
+  "options": [
+   "Ashleigh Barty",
+   "Simona Halep",
+   "Karolína Plíšková",
+   "Angelique Kerber"
+  ],
+  "correct_answer": "Ashleigh Barty",
+  "acceptable_answers": [],
+  "explanation": "This is Ashleigh Barty of Australia, who won Wimbledon in 2021.",
+  "hint": "She retired in 2022 while still number one.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which other sport did she play during a break from tennis?",
+   "options": [
+    "Golf",
+    "Basketball",
+    "Cricket",
+    "Netball"
+   ],
+   "correct_answer": "Cricket",
+   "acceptable_answers": [],
+   "explanation": "She signed with the Brisbane Heat cricket team for the first Women's Big Bash League season.",
+   "points": 100
+  },
+  "photo": {
+   "width": 792,
+   "height": 1024,
+   "author": "Rob Keating from Canberra, Australia, Australia",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sydney_International_WTA_Players_Cruise_(31974227527)_(cropped).jpg",
+   "focus": [
+    0.47,
+    0.5
+   ],
+   "file": "P0000768_3b37f628.jpg"
+  },
+  "source": {
+   "title": "Ashleigh Barty",
+   "url": "https://en.wikipedia.org/wiki/Ashleigh_Barty"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:40",
+  "ar": {
+   "question": "من لاعبة التنس هذه التي كانت الأولى عالميًا؟",
+   "options": [
+    "آشلي بارتي",
+    "سيمونا هاليب",
+    "كارولينا بليشكوفا",
+    "أنجليك كيربر"
+   ],
+   "correct_answer": "آشلي بارتي",
+   "acceptable_answers": [],
+   "explanation": "هذه الأسترالية آشلي بارتي، التي فازت ببطولة ويمبلدون عام 2021.",
+   "hint": "اعتزلت عام 2022 وهي لا تزال الأولى عالميًا.",
+   "bonus": {
+    "question": "أي رياضة أخرى مارستها خلال توقفها عن التنس؟",
+    "options": [
+     "الغولف",
+     "كرة السلة",
+     "الكريكيت",
+     "كرة الشبكة"
+    ],
+    "correct_answer": "الكريكيت",
+    "acceptable_answers": [],
+    "explanation": "انضمت إلى فريق بريزبن هيت للكريكيت في أول موسم لدوري «بيغ باش» للسيدات."
+   }
+  }
+ },
+ {
+  "id": "P0000769",
+  "points": 500,
+  "subject": "Emma Chamberlain",
+  "type": "true_false",
+  "question": "This internet star started her own chocolate company.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is Emma Chamberlain. Her company, started in 2019, sells coffee.",
+  "hint": "Her product is made from beans and helps you wake up.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the name of her podcast?",
+   "options": [
+    "Anything Goes",
+    "Call Her Daddy",
+    "SmartLess",
+    "Serial"
+   ],
+   "correct_answer": "Anything Goes",
+   "acceptable_answers": [],
+   "explanation": "Anything Goes began in 2019 under another name, Stupid Genius.",
+   "points": 100
+  },
+  "photo": {
+   "width": 682,
+   "height": 1024,
+   "author": "John Park",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Emma_Chamberlain_for_Chamberlain_Coffee,_2020_(1).png",
+   "focus": [
+    0.42,
+    0.42
+   ],
+   "file": "P0000769_bf15fddc.jpg"
+  },
+  "source": {
+   "title": "Emma Chamberlain",
+   "url": "https://en.wikipedia.org/wiki/Emma_Chamberlain"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-06T23:27:41",
+  "ar": {
+   "question": "أسست نجمة الإنترنت هذه شركة للشوكولاتة.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه إيما تشامبرلين. شركتها التي أسستها عام 2019 تبيع القهوة.",
+   "hint": "منتجها يُصنع من حبوب ويساعد على الاستيقاظ.",
+   "bonus": {
+    "question": "ما اسم برنامجها الصوتي (البودكاست)؟",
+    "options": [
+     "Anything Goes",
+     "Call Her Daddy",
+     "SmartLess",
+     "Serial"
+    ],
+    "correct_answer": "Anything Goes",
+    "acceptable_answers": [],
+    "explanation": "بدأ «Anything Goes» عام 2019 باسم آخر هو «Stupid Genius»."
+   }
+  }
+ }
+]
