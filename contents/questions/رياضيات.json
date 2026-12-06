@@ -97,11 +97,12 @@
     "points": 100,
     "question": "كم يكون مجموع زوايا مثلث؟",
     "type": "text",
-    "updated_at": "2026-11-30T00:26:21",
+    "updated_at": "2026-12-06T12:32:38.447708",
     "acceptable_answers": [
       "180",
       "180°"
-    ]
+    ],
+    "reported": true
   },
   {
     "active": true,
