@@ -1,0 +1,6 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 2", "is_correct": true, "message": "Player 2 answered correctly: 300 points at risk"}, "timestamp": "2026-12-05T17:14:05.727876"}
+{"type": "score_changed", "data": {"player_name": "Player 2", "old_score": 0, "new_score": 300, "message": "Player 2 stopped climbing and banked 300 points"}, "timestamp": "2026-12-05T17:14:23.070510"}
+{"type": "turn_switch", "data": {"previous_player": "Player 2", "new_player": "Player 3", "message": "Turn switched from Player 2 to Player 3"}, "timestamp": "2026-12-05T17:14:24.362822"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "رياضيات", "points": 100, "message": "Player 3 got a 100-point question from رياضيات"}, "timestamp": "2026-12-05T17:14:27.028615"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": true, "message": "Player 3 answered correctly: 100 points at risk"}, "timestamp": "2026-12-05T17:14:31.444612"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "النحو", "points": 200, "message": "Player 3 got a 200-point question from النحو"}, "timestamp": "2026-12-05T17:14:35.943094"}

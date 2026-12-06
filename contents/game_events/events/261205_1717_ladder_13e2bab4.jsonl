@@ -1,0 +1,5 @@
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "علوم عامة", "points": 100, "message": "Player 3 got a 100-point question from علوم عامة"}, "timestamp": "2026-12-05T17:17:02.459115"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": true, "message": "Player 3 answered correctly: 100 points at risk"}, "timestamp": "2026-12-05T17:17:14.335050"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "علوم عامة", "points": 200, "message": "Player 3 got a 200-point question from علوم عامة"}, "timestamp": "2026-12-05T17:17:22.250471"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": true, "message": "Player 3 answered correctly: 300 points at risk"}, "timestamp": "2026-12-05T17:17:37.607210"}
+{"type": "question_selected", "data": {"player_name": "Player 3", "category": "معلومات عامة", "points": 300, "message": "Player 3 got a 300-point question from معلومات عامة"}, "timestamp": "2026-12-05T17:17:47.515836"}

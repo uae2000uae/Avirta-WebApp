@@ -1,0 +1,4 @@
+{"type": "question_selected", "data": {"player_name": "Player 4", "category": "كلمات_قرآنية", "points": 300, "message": "Player 4 selected a 300-point question from كلمات_قرآنية"}, "timestamp": "2026-12-05T16:50:05.053476"}
+{"type": "tool_used", "data": {"player_name": "Player 1", "tool_name": "change_question", "category": "كلمات_قرآنية", "points": 300, "target_player": "Player 4", "message": "Player 1 used Change Question for Player 4"}, "timestamp": "2026-12-05T16:50:31.497591"}
+{"type": "answer_submitted", "data": {"player_name": "Player 4", "category": "كلمات_قرآنية", "points": 300, "is_correct": true, "message": "Player 4 answered correct and earned 300 points"}, "timestamp": "2026-12-05T16:50:39.461418"}
+{"type": "turn_switch", "data": {"previous_player": "Player 4", "new_player": "Player 1", "message": "Turn switched from Player 4 to Player 1"}, "timestamp": "2026-12-05T16:50:39.461980"}

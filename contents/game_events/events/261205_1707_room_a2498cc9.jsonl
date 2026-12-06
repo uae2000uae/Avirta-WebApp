@@ -1,0 +1,4 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 4", "evaluator": "Player 1", "category": "براندات_عالمية", "points": 300, "is_correct": false, "message": "The Host evaluated Player 4's answer as incorrect and earned 0 points"}, "timestamp": "2026-12-05T17:07:06.384483"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 4", "message": "Turn switched from Player 3 to Player 4"}, "timestamp": "2026-12-05T17:07:06.384691"}
+{"type": "question_selected", "data": {"player_name": "Player 4", "category": "أعلام_الدول", "points": 200, "message": "Player 4 selected a 200-point question from أعلام_الدول"}, "timestamp": "2026-12-05T17:07:24.103009"}
+{"type": "tool_used", "data": {"player_name": "Player 2", "tool_name": "pull_question", "target_player": "Player 4", "category": "أعلام_الدول", "points": 200, "message": "Player 2 pulled the question from Player 4"}, "timestamp": "2026-12-05T17:07:31.985734"}

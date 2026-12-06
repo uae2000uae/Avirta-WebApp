@@ -1,0 +1,8 @@
+{"type": "answer_evaluated", "data": {"player_name": "Player 3", "is_correct": false, "message": "Player 3 answered incorrectly and lost 300 unbanked points"}, "timestamp": "2026-12-05T17:18:20.692804"}
+{"type": "turn_switch", "data": {"previous_player": "Player 3", "new_player": "Player 4", "message": "Turn switched from Player 3 to Player 4"}, "timestamp": "2026-12-05T17:18:24.483534"}
+{"type": "question_selected", "data": {"player_name": "Player 4", "category": "تاريخ الإسلام", "points": 200, "message": "Player 4 got a 200-point question from تاريخ الإسلام"}, "timestamp": "2026-12-05T17:18:26.633315"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 4", "is_correct": false, "message": "Player 4 answered incorrectly"}, "timestamp": "2026-12-05T17:18:32.676233"}
+{"type": "turn_switch", "data": {"previous_player": "Player 4", "new_player": "Player 1", "message": "Turn switched from Player 4 to Player 1"}, "timestamp": "2026-12-05T17:18:35.345479"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "معلومات عامة", "points": 200, "message": "Player 1 got a 200-point question from معلومات عامة"}, "timestamp": "2026-12-05T17:18:39.969048"}
+{"type": "answer_evaluated", "data": {"player_name": "Player 1", "is_correct": true, "message": "Player 1 answered correctly: 200 points at risk"}, "timestamp": "2026-12-05T17:18:48.855215"}
+{"type": "question_selected", "data": {"player_name": "Player 1", "category": "أين يقع", "points": 300, "message": "Player 1 got a 300-point question from أين يقع"}, "timestamp": "2026-12-05T17:18:58.478073"}
