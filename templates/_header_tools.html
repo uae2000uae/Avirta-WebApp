@@ -1,3 +1,5 @@
-{# Light/dark mode and sound toggles (wired up in static/js/ui.js). #}
+{# Light/dark mode and sound toggles (wired up in static/js/ui.js), then the
+   settings link for everyone: signed-out visitors are asked to sign in first. #}
 <button type="button" class="icon-btn" data-action="toggle-theme" title="Switch to dark mode" aria-label="Switch to dark mode"><i class="fas fa-moon" aria-hidden="true"></i></button>
 <button type="button" class="icon-btn" data-action="toggle-sound" aria-pressed="true" title="Mute sounds" aria-label="Mute sounds"><i class="fas fa-volume-high" aria-hidden="true"></i></button>
+{% if account or signin_available %}<a href="{{ url_for('settings_page') }}" class="icon-btn" title="Settings" aria-label="Settings"><i class="fas fa-gear" aria-hidden="true"></i></a>{% endif %}

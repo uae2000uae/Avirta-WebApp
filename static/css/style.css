@@ -472,6 +472,7 @@ footer p { margin: 0; }
     background: transparent;
     outline-color: transparent;
 }
+a.icon-btn, a.icon-btn:hover, a.icon-btn:focus { text-decoration: none; }
 .icon-btn:hover { color: var(--text); }
 .icon-btn[aria-pressed="false"] { color: var(--muted); }
 .site-header .icon-btn { width: 32px; height: 32px; font-size: 14px; }
