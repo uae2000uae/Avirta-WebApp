@@ -127,6 +127,26 @@ def test_a_player_leaving_on_their_turn_hands_a_clean_turn_to_the_next(monkeypat
     assert room.current_player == "Ali" and room.phase == "ready" and room.pot == 0
 
 
+def test_get_ready_shows_the_coming_questions_category_and_difficulty(monkeypatch):
+    """While "Get ready" shows, the category and difficulty of the question that will be dealt show too."""
+    no_usage_writes(monkeypatch)
+    room = SurvivalGameRoom("survival_t9", "Test", "Ali", ["geo"], lives=2)
+    with_board(room, [100, 100, 300])
+    coming = room.get_state(True)["upcoming"]
+    assert coming["level"] == 1 and coming["category"]
+    held = room.upcoming["id"]
+    assert room.get_state(True)["upcoming"] == coming and room.upcoming["id"] == held   # stays the same pick
+    room.perform("show_question")
+    assert room.current_question["id"] == held                                      # the one shown is dealt
+    assert room.get_state(True)["upcoming"] is None                                 # only while getting ready
+
+    ladder = with_board(LadderGameRoom("ladder_t9", "Test", "Ali", ["geo"]), [100, 200, 300])
+    assert ladder.get_state(True)["upcoming"]["level"] == 1
+    play(ladder, correct=True)                     # on the 100 rung: the next must be higher
+    ladder.phase = "ready"; ladder.current_question = None
+    assert ladder.get_state(True)["upcoming"]["level"] == 2
+
+
 def test_ladder_bank_keeps_points_and_a_wrong_answer_loses_the_pot(monkeypatch):
     no_usage_writes(monkeypatch)
     room = LadderGameRoom("ladder_t1", "Test", "Ali", ["geo"], rounds=1)
@@ -258,3 +278,40 @@ def test_top_bar_has_the_game_name_and_commands_are_in_the_logo_menu(client):
             assert command not in rest
     finally:
         app_module.game_rooms.pop("survival_t7", None)
+
+
+def test_phones_show_the_coming_questions_category_and_difficulty(monkeypatch):
+    """The joined screens show the same Category and Difficulty as the host's card, also while getting ready."""
+    from contents.players.adapters import QuizStageAdapter
+    no_usage_writes(monkeypatch)
+    room = with_board(LadderGameRoom("ladder_t10", "Test", "Ali", ["geo"]), [200, 300])
+    rows = {row["label"]: row for row in QuizStageAdapter().view(room, "Ali", None)["info"]}
+    assert rows["Category | الفئة"]["value"]
+    assert rows["Difficulty | الصعوبة"]["level"] == 2 and rows["Difficulty | الصعوبة"]["points"] == 200
+    room.perform("show_question")
+    rows = {row["label"]: row for row in QuizStageAdapter().view(room, "Ali", None)["info"]}
+    assert rows["Difficulty | الصعوبة"]["level"] == 2                       # same question once it is up
+
+
+def test_phone_top_bar_points_to_the_player_whose_turn_it_is(monkeypatch):
+    """After a bank, the next player's phone says it is their turn, not what the last player did."""
+    from contents.players.adapters import QuizStageAdapter
+    no_usage_writes(monkeypatch)
+    room = with_board(LadderGameRoom("ladder_t11", "Test", "Ali", ["geo"]), [100, 200, 300, 400])
+    room.add_player("Sara")
+    play(room, correct=True)
+    assert room.perform("bank")
+    room.perform("next")
+    assert room.notice                                                     # the room still holds Ali's line
+    assert QuizStageAdapter().view(room, "Sara", None)["status"] == "Your turn | دورك"
+    assert QuizStageAdapter().view(room, "Ali", None)["status"]["value"] == "Sara"
+
+
+def test_the_ladder_shows_no_question_count():
+    """The Ladder's game card has no "Question 3 / 15" line, on the host or on phones; Survival keeps it."""
+    from contents.players.adapters import QuizStageAdapter
+    ladder = with_board(LadderGameRoom("ladder_t12", "Test", "Ali", ["geo"]), [100, 200])
+    assert ladder.get_state(True)["progress"] is None
+    assert all(row["label"] != "Question | السؤال" for row in QuizStageAdapter().view(ladder, "Ali", None)["info"])
+    survival = with_board(SurvivalGameRoom("survival_t12", "Test", "Ali", ["geo"]), [100, 200])
+    assert survival.get_state(True)["progress"] == "0 / 2"

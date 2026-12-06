@@ -1,9 +1,26 @@
-{# Bilingual label: English, a quiet separator, then the Arabic marked with
+{# English and Arabic together: the one rule for every game screen (static/js/bitext.js
+   follows the same rule for text drawn by scripts). The Arabic is marked with
    lang/dir so screen readers switch voice and the text shapes correctly.
-   It stays on one line so [frozen] game buttons keep their size.
+     - A short title with nothing added in it: English | Arabic, one line.
+     - A long sentence (English over 24 characters): English, a line break, Arabic. No "|".
+     - A short title with a name or number in it: use bi_value(). No "|";
+       Arabic at the left, English at the right (the turn line is the one exception).
    Use: {% from "_bi.html" import bi %} ... {{ bi('Leaderboard', 'النتائج') }} #}
 {% macro bi(en, ar) -%}
+{%- if en|string|length > 24 -%}
+<span class="bi bi-lines"><span class="bi-en">{{ en }}</span><br><span class="bi-ar" lang="ar" dir="rtl">{{ ar }}</span></span>
+{%- else -%}
 <span class="bi"><span class="bi-en">{{ en }}</span><span class="bi-sep" aria-hidden="true">|</span><span class="bi-ar" lang="ar" dir="rtl">{{ ar }}</span></span>
+{%- endif -%}
+{%- endmacro %}
+
+{# A short title with a name or number in it, on one line, no "|": the value in
+   the middle, Arabic at the left and English at the right. Only the turn line
+   passes ar_first=False (English at the left). value_id names the value for a
+   script that fills it in.
+   Use: {{ bi_value('clicked first', player, 'ضغط أولاً') }} #}
+{% macro bi_value(en, value, ar, ar_first=True, value_id=None) -%}
+<span class="bi bi-value{% if ar_first %} bi-ar-first{% endif %}"><span class="bi-en">{{ en }}</span><strong class="bi-val" dir="auto"{% if value_id %} id="{{ value_id }}"{% endif %}>{{ value }}</strong><span class="bi-ar" lang="ar" dir="rtl">{{ ar }}</span></span>
 {%- endmacro %}
 
 {# Two-line variant for roomy site-page buttons: English first, Arabic below. #}

@@ -194,6 +194,8 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
         current_question = game_room.current_question
         stats = game_room.get_game_stats()
 
+        time_limit = int(admin_setup.game_settings.get('default_time_limit', 30) or 30)
+
         # Render the play template
         return render_template('Fastest/play.html',
                               room=game_room,
@@ -201,7 +203,13 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
                               is_host=is_host,
                               current_question=current_question,
                               stats=stats,
-                              time_limit=int(admin_setup.game_settings.get('default_time_limit', 30) or 30))
+                              # The player the host just marked right: their name is pressed for them.
+                              auto_award=(game_room.buzz_winner if is_host and stats.get('answer_revealed')
+                                          and not getattr(game_room, 'points_awarded', False) else None),
+                              time_limit=time_limit,
+                              # The clock as it stands, so it shows at once (paused or running).
+                              seconds_left=game_room.seconds_left(time_limit),
+                              starts_in=game_room.starts_in())
 
     @app.route('/fastest/reveal_question', methods=['POST'])
     def fastest_reveal_question():
@@ -333,8 +341,17 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
             flash('Only the host can move to the next question.', 'error')
             return redirect(url_for('fastest_play', room_id=room_id))
 
+        # The host pressed "No one": nobody got this question's points.
+        if game_room.current_question and game_room.answer_revealed and not game_room.points_awarded:
+            add_game_event(room_id, 'no_answer', {
+                'player_name': player_name,
+                'message': f'No one answered question {game_room.current_question_number} correctly',
+            })
+
         # Prevent advancing if the board is already completed (server-side safety)
         if game_room.is_board_completed():
+            add_game_event(room_id, 'game_over', {'message': 'Game over: all questions have been answered'})
+            game_room.finished = True        # the last question is closed: the players' phones show the winner
             flash('Game Over! All questions have been answered.')
             return redirect(url_for('fastest_play', room_id=room_id, scores=1))
 
@@ -343,6 +360,7 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
 
         # Check if there are no more questions
         if not next_question:
+            add_game_event(room_id, 'game_over', {'message': 'Game over: all questions have been answered'})
             flash('Game Over! All questions have been answered.')
             return redirect(url_for('fastest_play', room_id=room_id, scores=1))
 
@@ -357,6 +375,37 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
         # Persist the game room to disk
         game_status_manager.persist_game_room(room_id, game_room)
 
+        return redirect(url_for('fastest_play', room_id=room_id))
+
+    @app.route('/fastest/buzz_result', methods=['POST'])
+    def fastest_buzz_result():
+        """The host judges the player who pressed first: right gives them the points,
+        wrong sits them out and opens the button again for the others."""
+        room_id = request.form.get('room_id')
+        if room_id not in game_rooms:
+            flash('Game room not found.', 'error')
+            return redirect(url_for('index'))
+        game_room = game_rooms[room_id]
+        if session.get('player_name') != game_room.host or session.get('seat_room') == room_id:
+            flash('Only the host can judge the answer.', 'error')
+            return redirect(url_for('fastest_play', room_id=room_id))
+
+        player = game_room.buzz_winner
+        if request.form.get('result') == 'correct':
+            # The answer shows; the host's page then presses that player's name by
+            # itself (Fastest/play.html), which gives the points the usual way.
+            if game_room.buzz_right():
+                add_game_event(room_id, 'answer_evaluated', {
+                    'player_name': player, 'is_correct': True,
+                    'message': f'{player} pressed first and answered correctly',
+                })
+                game_status_manager.persist_game_room(room_id, game_room)
+        elif game_room.buzz_wrong():
+            add_game_event(room_id, 'answer_evaluated', {
+                'player_name': player, 'is_correct': False,
+                'message': f'{player} pressed first but answered incorrectly',
+            })
+            game_status_manager.persist_game_room(room_id, game_room)
         return redirect(url_for('fastest_play', room_id=room_id))
 
     @app.route('/fastest/leaderboard/<room_id>')
@@ -415,6 +464,11 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
         # Get the game stats
         stats = game_room.get_game_stats()
 
+        # The answer only leaves the server once it is revealed (players poll this too).
+        if stats['current_question'] and not stats['answer_revealed']:
+            stats['current_question'] = {key: value for key, value in stats['current_question'].items()
+                                         if key not in ('correct_answer', 'explanation', 'acceptable_answers')}
+
         # Get the events for this room
         events = game_status_manager.get_events(room_id)
 
@@ -427,6 +481,13 @@ def register_fastest_routes(app, game_rooms, game_status_manager, question_uploa
             'current_question_number': stats['current_question_number'],
             'total_questions': stats['total_questions'],
             'current_question': stats['current_question'],
+            'seconds_left': game_room.seconds_left(int(admin_setup.game_settings.get('default_time_limit', 30) or 30)),
+            'starts_in': game_room.starts_in(),            # the clock starts a second after the question shows
+            'buzz_winner': game_room.buzz_winner,          # who pressed first and is answering
+            'buzz_locked': list(game_room.buzz_locked),    # who answered this question wrong
+            'everyone_locked': game_room.everyone_locked(),  # nobody is left to answer: the host's page shows the answer
+            # Who is in and their scores: the host's page redraws when a player joins or leaves.
+            'scores': [[player, game_room.player_scores.get(player, 0)] for player in game_room.players],
             'events': events  # Include events for status updates
         })
 

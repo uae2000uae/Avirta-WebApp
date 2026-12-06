@@ -6,8 +6,10 @@ which allows players to compete to answer questions the fastest.
 """
 
 import random
+import time
 
 from contents.game_room.game_room import GameRoom
+from contents.game_room.timing import clock_start, seconds_left, starts_in
 from contents.game_board_creator import (
     create_board as create_game_board,
     get_available_questions as get_board_available_questions
@@ -38,6 +40,14 @@ class FastestGameRoom(GameRoom):
         question_revealed (bool): Whether the current question has been revealed
         answer_revealed (bool): Whether the answer to the current question has been revealed
     """
+
+    # The buzzer (class defaults, so rooms saved before it existed still load):
+    buzz_winner = None          # the player who pressed first and is answering now
+    buzz_locked = ()            # players who answered this question wrong: they sit it out
+    question_started_at = 0     # when the question was revealed (the clock the phones show)
+    buzz_paused_at = 0          # the clock stands still while a player answers
+    finished = False            # the host closed the last question
+    awarded_to = None           # who got the current question's points
 
     def __init__(self, room_id, name, host, categories=None, max_players=10, point_values=None, question_types=None):
         """
@@ -190,8 +200,87 @@ class FastestGameRoom(GameRoom):
         self.answer_revealed = False
         self.points_awarded = False
         self.timer_active = False
+        self.awarded_to = None
+        self._reset_buzzer()
 
         return self.current_question
+
+    # -- the buzzer ------------------------------------------------------------
+    def _reset_buzzer(self):
+        self.buzz_winner = None
+        self.buzz_locked = []
+        self.buzz_paused_at = 0
+
+    def buzz_open(self):
+        """True while the question is showing and nobody is answering."""
+        return bool(self.current_question and self.question_revealed
+                    and not self.answer_revealed and not self.buzz_winner)
+
+    def buzz(self, player_name):
+        """A player pressed the button. The first press wins the right to answer."""
+        if not self.buzz_open() or player_name not in self.players or player_name in self.buzz_locked:
+            return False
+        self.buzz_winner = player_name
+        self.buzz_paused_at = time.time()
+        return True
+
+    def buzz_wrong(self):
+        """The player who pressed first was wrong: they sit this question out and
+        the button opens again for the others."""
+        if not self.buzz_winner or self.answer_revealed:
+            return False
+        self.buzz_locked = list(self.buzz_locked) + [self.buzz_winner]
+        self.buzz_winner = None
+        self._resume_clock()
+        return True
+
+    def buzz_right(self):
+        """The player who pressed first was right: show the answer. They stay the
+        buzz winner, so the host's page can give them the points the usual way."""
+        player = self.buzz_winner
+        if not player or self.answer_revealed:
+            return None
+        self.reveal_answer()
+        return player
+
+    def everyone_locked(self):
+        """True when every player answered this question wrong. The host's own
+        player counts too: they answer by the host pressing their name, so while
+        they are in, the clock runs on for them until the time is up."""
+        return bool(self.players) and all(p in self.buzz_locked for p in self.players)
+
+    def buzz_correct(self):
+        """The player who pressed first was right: show the answer and give them the points."""
+        player = self.buzz_winner
+        if not player or self.answer_revealed:
+            return None
+        self.reveal_answer()
+        self.award_points_to_player(player)
+        return player
+
+    def _resume_clock(self):
+        if self.buzz_paused_at:
+            self.question_started_at += time.time() - self.buzz_paused_at
+            self.buzz_paused_at = 0
+
+    def seconds_left(self, time_limit):
+        """Seconds left on the question's clock, which stands still while a player answers."""
+        if not self.question_revealed or self.answer_revealed or not self.question_started_at:
+            return 0
+        now = self.buzz_paused_at or time.time()
+        return seconds_left(time_limit, self.question_started_at, now)
+
+    def starts_in(self):
+        """Seconds until the revealed question's clock starts."""
+        if not self.question_revealed or self.answer_revealed:
+            return 0.0
+        return starts_in(self.question_started_at, self.buzz_paused_at or None)
+
+    def is_over(self):
+        """True once the last question is closed."""
+        if self.total_questions and len(self.answered_questions) >= self.total_questions:
+            return bool(self.answer_revealed and (self.points_awarded or self.finished))
+        return False
 
     def reveal_question(self):
         """
@@ -218,6 +307,8 @@ class FastestGameRoom(GameRoom):
 
         self.question_revealed = True
         self.timer_active = True
+        self._reset_buzzer()
+        self.question_started_at = clock_start()    # a second after the question shows
         return True
 
     def reveal_answer(self):
@@ -285,6 +376,7 @@ class FastestGameRoom(GameRoom):
             pass
 
         self.points_awarded = True
+        self.awarded_to = player_name
         return True
 
     def get_leaderboard(self):

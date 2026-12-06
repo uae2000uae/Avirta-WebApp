@@ -7,7 +7,7 @@
 {% block game_name %}{{ bi('Knowledge Columns', 'أعمدة المعرفة') }}{% endblock %}
 
 {% block content %}
-<div class="page-section">
+<div class="page-section" data-open-signature='{{ open_signature|tojson }}' data-board-url="{{ url_for('game_room', room_id=room_id) }}">
     <h1 class="visually-hidden">Question</h1>
     {# The game card, as on the other boards: who is answering and what the
        question is worth. Left of the question on wide screens, on top in portrait. #}
@@ -76,7 +76,7 @@
             {% endif %}
     </aside>
 
-    <div class="question-display">
+    <div class="question-display" data-time-left="{{ time_left }}" data-time-max="{{ time_max }}" data-starts-in="{{ time_starts_in }}">
         <div class="question-text" dir="{% if question.question|is_arabic %}rtl{% else %}ltr{% endif %}">{{ question.question }}</div>
 
         {% if question.type == 'text' %}
@@ -89,8 +89,8 @@
                     <div>
 						<form action="{{ url_for('evaluate_answer') }}" method="post" class="form-actions clear">
 							<input type="hidden" name="acting_player" value="{{ acting_player }}">
-							<button type="submit" name="evaluation" value="correct" class="success-button" aria-keyshortcuts="R" title="Shortcut: R"><i class="fas fa-check" aria-hidden="true"></i> {{ bi('Right answer', 'إجابة صحيحة') }}</button>
-							<button type="submit" name="evaluation" value="incorrect" class="delete-button" aria-keyshortcuts="W" title="Shortcut: W"><i class="fas fa-xmark" aria-hidden="true"></i> {{ bi('Wrong answer', 'إجابة خطأ') }}</button>
+							<button type="submit" name="evaluation" value="correct" class="button success-button" aria-keyshortcuts="R" title="Shortcut: R">{{ bi('Correct', 'صحيح') }}</button>
+							<button type="submit" name="evaluation" value="incorrect" class="button red-button" aria-keyshortcuts="W" title="Shortcut: W">{{ bi('Wrong', 'خطأ') }}</button>
 						</form>
                     </div>
                 </div>
@@ -124,6 +124,8 @@
     function showAnswer() {
         // The answer is out: stop the countdown so it no longer runs or ticks.
         if (window.stopQuestionTimer) window.stopQuestionTimer();
+        // The players' phones stop their clocks and show the answer too.
+        fetch("{{ url_for('reveal_open_answer') }}", { method: 'POST' }).catch(() => {});
         document.getElementById('show-answer-btn').style.display = 'none';
         document.getElementById('answer-section').hidden = false;
         // Host shortcuts once the answer is showing: R = right, W = wrong.
@@ -155,6 +157,60 @@
         // Submit the form
         form.submit();
     }
+</script>
+
+<script>
+// This screen follows the players' phones: an answer given there returns to the
+// board, a changed or pulled question shows here, extra time is added to the clock.
+(function () {
+    const page = document.querySelector('.page-section');
+    let mine = null;
+    try { mine = JSON.parse(page.dataset.openSignature); } catch (e) { mine = null; }
+    if (!mine) return;                      // a question opened the old way: nothing to follow
+    let leaving = false;
+    let known = null;                       // the players, as this page drew them
+    window.avirtaExtended = seconds => { mine.extra += seconds; };   // Extend Time used on this screen
+    // Only the Pull question card changes when a player joins: swap it in from the page as it now stands.
+    function redrawPull() {
+        fetch(location.href, { headers: { 'Accept': 'text/html' }, cache: 'no-store' })
+            .then(r => r.ok ? r.text() : null)
+            .then(html => {
+                if (!html || leaving) return;
+                const fresh = new DOMParser().parseFromString(html, 'text/html').getElementById('pull-question-form');
+                const old = document.getElementById('pull-question-form');
+                const tray = document.getElementById('tools-tray');
+                if (fresh && old) old.replaceWith(document.importNode(fresh, true));
+                else if (fresh && tray) tray.appendChild(document.importNode(fresh, true));
+            })
+            .catch(() => {});
+    }
+    document.addEventListener('submit', () => { leaving = true; }, true);
+    setInterval(function () {
+        if (leaving) return;
+        fetch('/api/game_updates/{{ room_id }}', { cache: 'no-store' })
+            .then(response => response.ok ? response.json() : null)
+            .then(data => {
+                if (!data || leaving) return;
+                const now = data.open_question;
+                if (!now) { leaving = true; window.location.href = page.dataset.boardUrl; return; }
+                if (now.id !== mine.id || now.pulled_by !== mine.pulled_by) { leaving = true; window.location.reload(); return; }
+                // A new player joined: as in Survival, the join sound, and their Pull
+                // question button appears without reloading the page.
+                if (data.players && known && data.players.join('') !== known) {
+                    const grew = data.players.length > known.split('').length;
+                    known = data.players.join('');
+                    if (grew && window.AvirtaSFX) AvirtaSFX.play('join');
+                    redrawPull();
+                }
+                if (data.players && !known) known = data.players.join('');
+                if (now.extra > mine.extra) {
+                    if (window.extendQuestionTimer) window.extendQuestionTimer(now.extra - mine.extra);
+                    mine.extra = now.extra;
+                }
+            })
+            .catch(() => {});
+    }, 1000);
+})();
 </script>
 
 <!-- Include the gametools.js script -->

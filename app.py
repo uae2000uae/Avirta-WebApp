@@ -23,6 +23,7 @@ if current_dir not in sys.path:
 
 # Import modules
 from contents.admin_controls.admin_setup import AdminSetup
+from contents.game_room.timing import clock_start, seconds_left, starts_in
 from questionmanagement.categories_questions.category_manager import CategoryManager
 from questionmanagement.categories_questions.question_uploader import QuestionUploader
 from contents.game_room.game_room import GameRoom
@@ -416,6 +417,11 @@ def game_updates(room_id):
     if current_player_tools is not None:
         response_data['current_player_tools'] = current_player_tools
 
+    # Knowledge Columns: the question on the table and the state of the board, so
+    # the host's screen follows what a player does from their phone.
+    response_data['open_question'] = open_question_signature(game_room)
+    response_data['board_signature'] = board_signature(game_room)
+
     # Turn-based quiz games (Survival, The Ladder) publish their whole stage here
     if hasattr(game_room, 'get_state'):
         response_data['game_state'] = game_room.get_state(game_room.is_host(player_name), viewer=player_name)
@@ -531,83 +537,19 @@ def create_room():
 
 
 
-@app.route('/join_room', methods=['GET', 'POST'])
-def join_room():
-    """Join an existing game room.
+# Joining from a phone (the home button or a QR code), taking a player over and
+# the phone page live in contents/players. Knowledge Columns keeps its question
+# helpers here with its routes, so they are handed over.
+from types import SimpleNamespace  # noqa: E402
+from contents.players import register_player_routes  # noqa: E402
+from contents.players.seats import registry as seat_registry  # noqa: E402
+register_player_routes(
+    app, game_rooms, game_status_manager, lambda *a, **k: add_game_event(*a, **k), admin_setup, question_uploader,
+    columns=SimpleNamespace(
+        open=lambda room, question: set_open_question(room, question),
+        settle=lambda *a, **k: settle_answer(*a, **k),
+        seconds_left=lambda room: question_seconds_left(room)))
 
-    Problems are shown inline next to the field and the form keeps what the
-    player typed, so a typo in the Room ID never costs them their name too.
-    An invite link (/join_room?room=<id>) pre-fills the Room ID.
-    """
-    def show_form(room_id='', player_name='', errors=None):
-        return render_template('Columns/join_room.html', room_id=room_id,
-                               player_name=player_name, errors=errors or {})
-
-    if request.method == 'POST':
-        room_id = (request.form.get('room_id') or '').strip()
-        player_name = (request.form.get('player_name') or '').strip()
-
-        errors = {}
-        if not room_id:
-            errors['room_id'] = ('Enter the Room ID from the host.', 'أدخل رقم الغرفة من المضيف.')
-        if not player_name:
-            errors['player_name'] = ('Enter your name.', 'أدخل اسمك.')
-        if errors:
-            return show_form(room_id, player_name, errors)
-
-        # Check if the room exists in memory
-        if room_id not in game_rooms:
-            # Try to load it from persistence
-            game_room = game_status_manager.load_game_room(room_id)
-            if game_room:
-                # Add it to the in-memory dictionary
-                game_rooms[room_id] = game_room
-            else:
-                return show_form(room_id, player_name, {
-                    'room_id': ('No game has this Room ID. Check it with the host.', 'لا توجد لعبة بهذا الرقم. تحقق منه مع المضيف.')})
-
-        # Add the player to the room
-        game_room = game_rooms[room_id]
-
-        # Get the maximum number of players per room from admin settings
-        max_players = admin_setup.game_settings.get('max_players_per_room', 10)
-
-        # A game where players answer on their own phones (Photo Wall) lets a player
-        # take the seat the host typed for them when creating the room.
-        claim_seat = getattr(game_room, 'seat_can_be_claimed', None)
-        if claim_seat and claim_seat(player_name):
-            session['room_id'] = room_id
-            session['player_name'] = player_name
-            return redirect(url_for('joined_room', room_id=room_id))
-
-        # Check if the room is already at maximum capacity
-        if len(game_room.players) >= max_players:
-            return show_form(room_id, player_name, {
-                'room_id': (f'This game is full ({max_players} players).', 'هذه اللعبة ممتلئة.')})
-
-        success = game_room.add_player(player_name)
-
-        if not success:
-            return show_form(room_id, player_name, {
-                'player_name': ('That name is already in this game. Pick another name.', 'هذا الاسم موجود في اللعبة. اختر اسماً آخر.')})
-
-        # Store the room ID and player name in the session
-        session['room_id'] = room_id
-        session['player_name'] = player_name
-
-        # Persist the updated game room to disk
-        game_status_manager.persist_game_room(room_id, game_room)
-
-        # Add a game event for the player joining
-        add_game_event(room_id, 'player_joined', {
-            'player_name': player_name,
-            'message': f'{player_name} joined the room'
-        })
-
-        return redirect(url_for('joined_room', room_id=room_id))
-
-    # GET request: an invite link carries the Room ID.
-    return show_form(room_id=(request.args.get('room') or '').strip())
 
 @app.route('/joined_room/<room_id>')
 def joined_room(room_id):
@@ -630,6 +572,10 @@ def joined_room(room_id):
     if player_name not in game_room.players:
         flash('You are not in this game room.', 'error')
         return redirect(url_for('join_room'))
+
+    # A phone that controls a player plays from the players' page.
+    if session.get('seat_room') == room_id:
+        return redirect(url_for('player_page', room_id=room_id))
 
     # Games with their own play page (Survival, The Ladder) show it to joined players too
     if getattr(game_room, 'PLAY_ENDPOINT', ''):
@@ -740,6 +686,7 @@ def end_game(room_id):
 
     # Clean up room data (remove room and event files)
     game_status_manager.cleanup_room_data(room_id)
+    seat_registry.forget_room(room_id)
 
     # Remove the room from memory
     if room_id in game_rooms:
@@ -800,9 +747,108 @@ def leave_game(room_id):
     flash('You have left the game room.', 'success')
     return redirect(url_for('index'))
 
-def finish_answer(room_id, game_room, player, is_correct):
-    """After an answer: pass the turn on and send everyone back to the board,
-    where the answering screen shows the result in a popup (once)."""
+def current_open_question(game_room):
+    """The question on the table. It lives on the room, so the host's screen and the
+    players' phones all see the same one; a room that never opened a question this
+    way falls back to the host's own session."""
+    tracked = getattr(game_room, 'open_question', False)
+    return session.get('current_question') if tracked is False else tracked
+
+
+def set_open_question(game_room, question):
+    """Put a question on the table and start its clock."""
+    game_room.open_question = question
+    game_room.open_started_at = clock_start()    # a second after the question shows
+    game_room.open_extra = 0
+    game_room.open_revealed_left = None
+    game_room.question_active = True
+
+
+def open_question_signature(game_room):
+    """What identifies the open question to a page: it reloads when this changes."""
+    question = getattr(game_room, 'open_question', False)
+    if not question:
+        return None
+    return {'id': question.get('id'), 'pulled_by': question.get('pulled_by') or '',
+            'extra': getattr(game_room, 'open_extra', 0)}
+
+
+def board_signature(game_room):
+    """Changes whenever the Knowledge Columns board should be drawn again."""
+    tools = (getattr(game_room, 'player_tools', None) or {}).get(game_room.current_player, {})
+    doubled = bool(tools.get('double_points', {}).get('active'))
+    return f"{game_room.current_player}|{len(getattr(game_room, 'answered_questions', ()))}|{int(doubled)}"
+
+
+def question_seconds_left(game_room):
+    """Seconds left on the open question (the admin's time setting plus any Extend Time)."""
+    limit = int(admin_setup.game_settings.get('default_time_limit', 30) or 30)
+    started = getattr(game_room, 'open_started_at', 0)
+    if not started or not getattr(game_room, 'open_question', False):
+        return limit
+    frozen = getattr(game_room, 'open_revealed_left', None)
+    if frozen is not None:                  # the answer is out: the clock stands still
+        return frozen
+    return seconds_left(limit + getattr(game_room, 'open_extra', 0), started)
+
+
+def question_time_max(game_room):
+    """The open question's whole time (the admin's setting plus any Extend Time):
+    the timer bar is measured against it, so a reload shows it as far down as the clock."""
+    limit = int(admin_setup.game_settings.get('default_time_limit', 30) or 30)
+    return limit + getattr(game_room, 'open_extra', 0)
+
+
+def answering_player(game_room, question, player_name, acting_player=None):
+    """Who an answer is credited to: the player who pulled the question, else the
+    player whose turn it is when the host records it, else the player answering."""
+    if question.get('pulled_by') in game_room.players:
+        return question['pulled_by']
+    if game_room.is_host(player_name):
+        return acting_player if acting_player in game_room.players else game_room.current_player
+    return player_name
+
+
+def settle_answer(room_id, game_room, question, player, answer=None, is_correct=None, evaluator=None):
+    """Score the open question for ``player``, close it and pass the turn on.
+
+    Give ``answer`` to have it checked (multiple choice, true/false), or
+    ``is_correct`` when the host judged a spoken answer. Returns True when right.
+    Used by the host's pages and by the players' phones (contents/players).
+    """
+    if 'question_manager' not in game_room.__dict__:
+        game_room.question_manager = QuestionManager()
+    manager = game_room.question_manager
+    if not manager.questions or manager.questions[-1].get('id') != question.get('id'):
+        manager.questions.append(question)
+        manager.current_question_index = len(manager.questions) - 1
+
+    category_id = question.get('category_id', 'Unknown')
+    points = question.get('points', 0)
+    if is_correct is None:
+        is_correct = manager.check_answer(player, answer)
+        add_game_event(room_id, 'answer_submitted', {
+            'player_name': player, 'category': category_id, 'points': points, 'is_correct': is_correct,
+            'message': f'{player} answered {"correct" if is_correct else "incorrect"} and earned {points if is_correct else 0} points'
+        })
+    else:
+        is_correct = bool(is_correct)
+        if is_correct:
+            manager.award_points(player, points)
+        add_game_event(room_id, 'answer_evaluated', {
+            'player_name': player, 'evaluator': evaluator, 'category': category_id, 'points': points,
+            'is_correct': is_correct,
+            'message': f"The Host evaluated {player}'s answer as {'correct' if is_correct else 'incorrect'} and earned {points if is_correct else 0} points"
+        })
+
+    if question.get('id'):
+        increment_use_count(question['id'])
+
+    game_room.open_question = None
+    game_room.question_active = False
+    game_room.last_answer = {'seq': (getattr(game_room, 'last_answer', None) or {}).get('seq', 0) + 1,
+                             'is_correct': is_correct, 'player': player}
+
     previous_player = game_room.current_player
     game_room.advance_turn()
     add_game_event(room_id, 'turn_switch', {
@@ -810,6 +856,14 @@ def finish_answer(room_id, game_room, player, is_correct):
         'new_player': game_room.current_player,
         'message': f'Turn switched from {previous_player} to {game_room.current_player}'
     })
+    return is_correct
+
+
+def finish_answer(room_id, game_room, player, is_correct):
+    """After an answer: send this screen back to the board, where it shows the
+    result in a popup (once)."""
+    session.pop('current_question', None)
+    session.pop('acting_player', None)
     session['answer_result'] = {'room_id': room_id, 'is_correct': bool(is_correct), 'player': player}
     return redirect(url_for('game_room', room_id=room_id))
 
@@ -817,7 +871,14 @@ def finish_answer(room_id, game_room, player, is_correct):
 def pop_answer_result(room_id, game_room):
     """The result popup's content, or None. Shown once: a reload won't repeat it."""
     pending = session.pop('answer_result', None)
-    if not pending or pending.get('room_id') != room_id:
+    if pending and pending.get('room_id') != room_id:
+        pending = None
+    # An answer given from a player's phone shows here too, once per screen.
+    last = getattr(game_room, 'last_answer', None)
+    if last and session.get('answer_seen') != [room_id, last['seq']]:
+        session['answer_seen'] = [room_id, last['seq']]
+        pending = pending or last
+    if not pending:
         return None
     qm = getattr(game_room, 'question_manager', None)
     question = None
@@ -892,7 +953,8 @@ def game_room(room_id):
         current_player=current_player,
         is_current_player_turn=is_current_player_turn,
         is_host=is_host,
-        answer_result=pop_answer_result(room_id, game_room)
+        answer_result=pop_answer_result(room_id, game_room),
+        board_signature=board_signature(game_room)
     )
 
 @app.route('/select_question', methods=['POST'])
@@ -935,11 +997,10 @@ def select_question():
         flash('Question not available.', 'error')
         return redirect(url_for('game_room', room_id=room_id))
 
-    # Store the question in the session
+    # The question goes on the table for every screen; the session keeps a copy
+    # for the tools on this screen.
     session['current_question'] = question
-
-    # Set the question_active property to True
-    game_room.question_active = True
+    set_open_question(game_room, question)
 
     # Add a game event for the question selection
     points = question.get('points', 0)
@@ -960,11 +1021,13 @@ def question(room_id):
         flash('Game room not found.', 'error')
         return redirect(url_for('index'))
 
-    if 'current_question' not in session:
+    question = current_open_question(game_rooms[room_id])
+    if not question:
+        session.pop('current_question', None)
         flash('No question selected.', 'error')
         return redirect(url_for('game_room', room_id=room_id))
 
-    question = session['current_question']
+    session['current_question'] = question      # the tools on this screen read it here
     player_name = session.get('player_name')
     acting_player = session.get('acting_player')
 
@@ -1008,8 +1071,8 @@ def question(room_id):
             for p in game_room.players if p != current_player
         ]
 
-    # Get the default time limit from admin settings
-    default_time_limit = admin_setup.game_settings.get('default_time_limit', 30)
+    # The countdown: what is left of the question's time (a reload does not restart it).
+    default_time_limit = max(1, question_seconds_left(game_room))
 
     # Create response with template
     response = make_response(render_template(
@@ -1022,7 +1085,13 @@ def question(room_id):
         player_tools=player_tools,
         current_player=current_player,
         pulled_by=pulled_by,
-        pull_players=pull_players
+        pull_players=pull_players,
+        open_signature=open_question_signature(game_room),
+        # The clock as it stands, as Survival draws it: time left of the whole time,
+        # and how long until it starts (a reload does not restart it).
+        time_left=default_time_limit,
+        time_max=max(default_time_limit, question_time_max(game_room)),
+        time_starts_in=starts_in(getattr(game_room, 'open_started_at', 0)),
     ))
 
     # Set cookie with default time limit
@@ -1045,69 +1114,38 @@ def answer_question():
         flash('Game room not found.', 'error')
         return redirect(url_for('index'))
 
-    if 'current_question' not in session:
+    game_room = game_rooms[room_id]
+    question = current_open_question(game_room)
+    if not question:
+        session.pop('current_question', None)
         flash('No question selected.', 'error')
         return redirect(url_for('game_room', room_id=room_id))
 
-    game_room = game_rooms[room_id]
-    question = session['current_question']
-
-    # Get the answer from the form
-    answer = request.form.get('answer')
-
-    # Determine the effective player (who will be credited with the answer)
-    effective_player = player_name
-
-    # If acting_player is provided and player_name is the host, use acting_player
-    if acting_player and game_room.is_host(player_name) and acting_player in game_room.players:
-        effective_player = acting_player
-
-    # A pulled question is answered by (and credited to) the player who pulled it.
-    if question.get('pulled_by') in game_room.players:
-        effective_player = question['pulled_by']
-
-    # Create a question manager if it doesn't exist for this room
-    if 'question_manager' not in game_room.__dict__:
-        game_room.question_manager = QuestionManager()
-
-    # Add the current question to the question manager's questions list
-    if not game_room.question_manager.questions or game_room.question_manager.questions[-1].get('id') != question.get('id'):
-        game_room.question_manager.questions.append(question)
-        game_room.question_manager.current_question_index = len(game_room.question_manager.questions) - 1
-
-    # Check the answer
-    is_correct = game_room.question_manager.check_answer(effective_player, answer)
-
-    # Note: Turn switching is now handled in the game_room route when returning from the result page
-
-    # Define events with priority values (lower number = higher priority)
-    event_priority = {
-        1: ('answer_submitted', {
-            'player_name': effective_player,
-            'category': question.get('category_id', 'Unknown'),
-            'points': question.get('points', 0),
-            'is_correct': is_correct,
-            'message': f'{effective_player} answered {"correct" if is_correct else "incorrect"} and earned {question.get("points", 0) if is_correct else 0} points'
-        })
-    }
-
-    # Sort events by priority and process them in order
-    for _, (event_name, event_data) in sorted(event_priority.items()):
-        add_game_event(room_id, event_name, event_data)
-
-    # Increment the use_count for this question
-    if 'id' in question:
-        increment_use_count(question['id'])
-
-    # Clear the current question and acting_player from the session
-    session.pop('current_question', None)
-    session.pop('acting_player', None)
-
-    # Set the question_active property to False
-    game_room.question_active = False
+    effective_player = answering_player(game_room, question, player_name, acting_player)
+    is_correct = settle_answer(room_id, game_room, question, effective_player, answer=request.form.get('answer'))
 
     # Back to the board, which shows the result in a popup.
     return finish_answer(room_id, game_room, effective_player, is_correct)
+
+@app.route('/reveal_open_answer', methods=['POST'])
+def reveal_open_answer():
+    """The host pressed Show Answer: stop the clock and show the answer on every
+    player's phone too. The host still judges the spoken answer afterwards."""
+    room_id = session.get('room_id')
+    game_room = game_rooms.get(room_id) if room_id else None
+    if not game_room or not game_room.is_host(session.get('player_name')) or session.get('seat_room') == room_id:
+        return jsonify({'success': False}), 403
+    question = getattr(game_room, 'open_question', False)
+    if not question:
+        return jsonify({'success': False}), 409
+    if getattr(game_room, 'open_revealed_left', None) is None:
+        game_room.open_revealed_left = question_seconds_left(game_room)
+        add_game_event(room_id, 'answer_revealed', {
+            'player_name': session.get('player_name'),
+            'message': 'The answer was revealed'})
+        game_status_manager.persist_game_room(room_id, game_room)
+    return jsonify({'success': True})
+
 
 @app.route('/evaluate_answer', methods=['POST'])
 def evaluate_answer():
@@ -1124,66 +1162,16 @@ def evaluate_answer():
         flash('Game room not found.', 'error')
         return redirect(url_for('index'))
 
-    if 'current_question' not in session:
+    game_room = game_rooms[room_id]
+    question = current_open_question(game_room)
+    if not question:
+        session.pop('current_question', None)
         flash('No question selected.', 'error')
         return redirect(url_for('game_room', room_id=room_id))
 
-    game_room = game_rooms[room_id]
-    question = session['current_question']
-
-    # Get the evaluation from the form
-    evaluation = request.form.get('evaluation')
-    is_correct = evaluation == 'correct'
-
-    # Determine the effective player (who will be credited with the answer)
-    effective_player = player_name
-
-    # If acting_player is provided and player_name is the host, use acting_player
-    if acting_player and game_room.is_host(player_name) and acting_player in game_room.players:
-        effective_player = acting_player
-
-    # A pulled question is answered by (and credited to) the player who pulled it.
-    if question.get('pulled_by') in game_room.players:
-        effective_player = question['pulled_by']
-
-    # Create a question manager if it doesn't exist for this room
-    if 'question_manager' not in game_room.__dict__:
-        game_room.question_manager = QuestionManager()
-
-    # Add the current question to the question manager's questions list
-    if not game_room.question_manager.questions or game_room.question_manager.questions[-1].get('id') != question.get('id'):
-        game_room.question_manager.questions.append(question)
-        game_room.question_manager.current_question_index = len(game_room.question_manager.questions) - 1
-
-    # Update the player's score based on the evaluation
-    if is_correct:
-        # Award points to the effective player
-        game_room.question_manager.award_points(effective_player, question.get('points', 0))
-
-    # Increment the use_count of the question
-    question_id = question.get('id')
-    if question_id:
-        increment_use_count(question_id)
-
-    # Add a game event for the answer evaluation
-    category_id = question.get('category_id', 'Unknown')
-    points = question.get('points', 0)
-    result_text = 'correct' if is_correct else 'incorrect'
-    add_game_event(room_id, 'answer_evaluated', {
-        'player_name': effective_player,
-        'evaluator': player_name,
-        'category': category_id,
-        'points': points,
-        'is_correct': is_correct,
-        'message': f'The Host evaluated {effective_player}\'s answer as {result_text} and earned {points if is_correct else 0} points'
-    })
-
-    # Clear the current question and acting_player from the session
-    session.pop('current_question', None)
-    session.pop('acting_player', None)
-
-    # Set the question_active property to False
-    game_room.question_active = False
+    effective_player = answering_player(game_room, question, player_name, acting_player)
+    is_correct = settle_answer(room_id, game_room, question, effective_player,
+                               is_correct=request.form.get('evaluation') == 'correct', evaluator=player_name)
 
     # Back to the board, which shows the result in a popup.
     return finish_answer(room_id, game_room, effective_player, is_correct)
@@ -1651,7 +1639,20 @@ def use_tool():
 
     # Use the utility function to process the tool request
     from contents.game_tools.gametoolsutil import process_tool_request
-    return process_tool_request(tool_name, session, game_room, is_ajax, room_id, player_name, question_uploader)
+    from contents.game_tools import GameTools
+    open_now = current_open_question(game_room)
+    if open_now:
+        session['current_question'] = open_now
+    could_extend = game_room.get_player_tools(game_room.current_player).get('extend_time', False)
+    response = process_tool_request(tool_name, session, game_room, is_ajax, room_id, player_name, question_uploader)
+    # What the tool did goes onto the room, so the players' phones follow it.
+    changed = session.get('current_question')
+    if tool_name in ('change_question', 'pull_question') and changed and changed is not open_now and changed != open_now:
+        set_open_question(game_room, changed)
+    elif tool_name == 'extend_time' and could_extend \
+            and not game_room.get_player_tools(game_room.current_player).get('extend_time', False):
+        game_room.open_extra = getattr(game_room, 'open_extra', 0) + GameTools.EXTEND_TIME_SECONDS
+    return response
 
 def get_categories_with_questions():
     """

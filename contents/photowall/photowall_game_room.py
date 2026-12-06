@@ -22,8 +22,10 @@ import random
 import time
 
 from contents.game_board_creator import organize_board
+from contents.game_room.timing import clock_start
 from contents.quiz_stage.quiz_room import (
-    QuizStageRoom, PHASE_ANSWER, PHASE_OVER, PHASE_QUESTION, PHASE_READY, action, display_category)
+    QuizStageRoom, PHASE_ANSWER, PHASE_OVER, PHASE_QUESTION, PHASE_READY, action, display_category, bi_value
+)
 from questionmanagement.ai_engine.textnorm import answers_match
 from questionmanagement.photo_cards import card_texts, has_language, language_code, record_use
 
@@ -72,10 +74,13 @@ class PhotoWallRoom(QuizStageRoom):
         language (str): 'en' or 'ar': the language of every question in the game
         category_names (dict): category id -> its name in the game's language
     """
+    PEEK_NEXT = False   # the player picks a tile; nothing is chosen ahead
 
     GAME_KEY = 'photowall'
     GAME_TITLE = 'Photo Wall | جدار الصور'
     PLAY_ENDPOINT = 'photowall_play'
+    # On their turn a player picks the tile and takes the helps (zoom out, hint) themselves.
+    PLAYER_ACTIONS = ('pick', 'choose', 'zoom_out', 'hint')
     # Defaults for rooms saved before these settings existed (restored after a deploy).
     language = 'en'
     category_names = {}
@@ -181,7 +186,7 @@ class PhotoWallRoom(QuizStageRoom):
         self.answers = {}
         self.last_results = {}
         self.question_seq += 1
-        self.question_started_at = time.time()
+        self.question_started_at = clock_start()
         self.question_active = True
         self.phase = PHASE_QUESTION
         self.notice = ''
@@ -211,7 +216,7 @@ class PhotoWallRoom(QuizStageRoom):
         if not self.photo_pending or self.phase != PHASE_QUESTION:
             return False
         self.photo_pending = False
-        self.question_started_at = time.time()
+        self.question_started_at = clock_start()     # a second after the photo shows
         return True
 
     def time_left(self):
@@ -314,14 +319,16 @@ class PhotoWallRoom(QuizStageRoom):
 
     # -- actions -----------------------------------------------------------------
     def allows(self, player_name, action_id):
-        """Phones mode: players answer themselves, and the player whose turn it is picks the tile."""
-        if self.answering != 'phones':
-            return False
+        """The player whose turn it is picks the tile and takes the helps. In phones
+        mode every player also answers for themselves."""
         if action_id == 'answer':
-            return self.phase == PHASE_QUESTION and player_name not in self.answers
+            return (self.answering == 'phones' and self.phase == PHASE_QUESTION
+                    and player_name not in self.answers)
         if action_id == 'pick':
             return self.phase == PHASE_READY and player_name == self.current_player
-        return False
+        if action_id == 'choose' and self.answering != 'host':
+            return False
+        return super().allows(player_name, action_id)
 
     def perform(self, action_id, value=None, actor=None):
         if action_id == 'pick':
@@ -361,7 +368,7 @@ class PhotoWallRoom(QuizStageRoom):
             closing = [self.next_action()]
             if self._bonus_ready():
                 points = int(self.card['bonus'].get('points', 100))
-                return [action('bonus', f'Bonus Question +{points} | سؤال إضافي', 'success')] + closing
+                return [action('bonus', bi_value('Bonus Question', f'+{points}', 'سؤال إضافي', ar_first=False), 'success')] + closing
             return closing
         return []
 
@@ -415,7 +422,7 @@ class PhotoWallRoom(QuizStageRoom):
             # current player's answer, or (phones mode) each player sends their own.
             'answer_action': None,
             'my_answer': None,
-            'can_pick': self.phase == PHASE_READY and (is_host or (phones and viewer == self.current_player)),
+            'can_pick': self.phase == PHASE_READY and (is_host or viewer == self.current_player),
             'timer_waiting': self.photo_pending and open_question,
             'stage': self.stage,                 # 'bonus' while the bonus question is on (its own sound)
         })

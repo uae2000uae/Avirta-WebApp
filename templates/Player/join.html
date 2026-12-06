@@ -1,0 +1,59 @@
+{# Joining, step two: take over a player nobody controls (at once), or ask the
+   host to join as a new player. Kept up to date by static/js/join.js.
+   Expects: room, room_id, title, state {seats, can_request, request}, error, teams. #}
+{% extends "base.html" %}
+{% from "_bi.html" import bi, bi_value %}
+
+{% block title %}Avirta - Join {{ room.name }}{% endblock %}
+
+{% block content %}
+<div class="join-room-section seat-picker" data-state-url="{{ url_for('api_join', room_id=room_id) }}">
+    <h1 class="page-title" dir="auto">{{ room.name }}</h1>
+    <p class="muted">{{ bi(title.split(' | ')[0], title.split(' | ')[-1]) }} · Room <span class="seat-room-id">{{ room_id }}</span></p>
+
+    {% if error %}<p class="field-error" role="alert">{{ bi(error[0], error[1]) }}</p>{% endif %}
+
+    {# This phone asked to join as a new player: the host answers on their screen. #}
+    <div class="section seat-waiting" id="seat-waiting" role="status" {% if not state.request or state.request.status != 'waiting' %}hidden{% endif %}>
+        <p>{{ bi_value('Waiting for the host', state.request.name if state.request else '', 'بانتظار موافقة المضيف', value_id='seat-waiting-name') }}</p>
+        <form action="{{ url_for('join_cancel', room_id=room_id) }}" method="post" class="form-actions">
+            <button type="submit" class="button secondary">{{ bi('Cancel', 'إلغاء') }}</button>
+        </form>
+    </div>
+    <p class="field-error" id="seat-rejected" role="alert" {% if not state.request or state.request.status != 'rejected' %}hidden{% endif %}>{{ bi('The host did not let you in.', 'لم يوافق المضيف على انضمامك.') }}</p>
+
+    <h2 class="home-subhead">{% if teams %}{{ bi('Play for a team', 'العب عن فريق') }}{% else %}{{ bi('Take over a player', 'تحكّم بلاعب') }}{% endif %}</h2>
+    <p class="muted">{% if teams %}One phone controls each team.{% else %}Everyone in the game. Tap a free player to play as them right away; grey ones are taken.{% endif %}</p>
+    <form action="{{ url_for('join_claim', room_id=room_id) }}" method="post" class="seat-list" id="seat-list">
+        {# Every player in the game; one the host plays or another phone holds is grey and cannot be tapped. #}
+        {% for player in state.players %}
+        {% if player.free %}
+        <button type="submit" name="seat" value="{{ player.name }}" class="button seat-button" dir="auto">{{ player.name }}</button>
+        {% else %}
+        <button type="button" class="button secondary seat-button" dir="auto" disabled aria-disabled="true">{{ player.name }}</button>
+        {% endif %}
+        {% endfor %}
+    </form>
+    <p class="muted" id="seat-none" {% if state.seats %}hidden{% endif %}>{{ bi('Every player is taken right now.', 'كل اللاعبين مأخوذون الآن.') }}</p>
+
+    {% if not teams %}
+    <div id="seat-new" {% if not state.can_request or (state.request and state.request.status == 'waiting') %}hidden{% endif %}>
+        <h2 class="home-subhead">{{ bi('Join as a new player', 'انضم كلاعب جديد') }}</h2>
+        <p class="muted">The host gets a request and lets you in from their screen.</p>
+        <form action="{{ url_for('join_request', room_id=room_id) }}" method="post" class="join-form" novalidate>
+            <div class="field">
+                <label for="player_name">Your name</label>
+                <input type="text" id="player_name" name="player_name" required maxlength="24" placeholder="Enter your name"
+                       autocomplete="nickname" data-remember="avirta-player-name">
+            </div>
+            <div class="form-actions">
+                <button type="submit">{{ bi('Ask to join', 'اطلب الانضمام') }}</button>
+            </div>
+        </form>
+    </div>
+    {% endif %}
+
+    <div class="form-actions"><a href="{{ url_for('index') }}" class="button secondary">{{ bi('Back', 'رجوع') }}</a></div>
+</div>
+<script src="{{ url_for('static', filename='js/join.js') }}" defer></script>
+{% endblock %}

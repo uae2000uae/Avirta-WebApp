@@ -16,7 +16,7 @@
 {% endblock %}
 
 {% block content %}
-<div class="page-section" data-room-id="{{ room.room_id }}" data-player-name="{{ player_name }}" data-is-host="{{ is_host|default('false')|lower }}" data-board-completed="{{ room.is_board_completed()|lower }}">
+<div class="page-section" data-room-id="{{ room.room_id }}" data-player-name="{{ player_name }}" data-is-host="{{ is_host|default('false')|lower }}" data-board-completed="{{ room.is_board_completed()|lower }}" data-board-signature="{{ board_signature }}" data-question-url="{{ url_for('question', room_id=room.room_id) }}">
     <h1 class="text-center text-nomargin">{{ room.name }}</h1>
 	<p class="visually-hidden" role="status" data-announce="It is {{ current_player }}'s turn."></p>
   <div class="section">
@@ -105,6 +105,7 @@
 
 {% block scripts %}
 <script>
+  const PICK_HOLD_MS = 1000;      // a picked question shows this long (as ui.js holds the host's own pick)
   // JavaScript to handle host actions
   document.addEventListener('DOMContentLoaded', function() {
     const actingPlayerInputs = document.querySelectorAll('.acting-player-input');
@@ -115,12 +116,11 @@
       input.value = currentPlayer;
     });
 
-    // The picked question gets a yellow border the moment it is tapped, while
-    // its page opens. Coming back with the browser's Back button clears it.
-    document.querySelectorAll('form.question-box').forEach(form => {
-      form.addEventListener('submit', () => form.querySelector('.question-button')?.classList.add('is-picked'));
-    });
+    // The picked question is highlighted for a second before its page opens
+    // (ui.js marks it and holds the form). Coming back with the browser's Back
+    // button clears it.
     window.addEventListener('pageshow', () => {
+      document.querySelectorAll('form.question-box[data-sfx-sent]').forEach(f => delete f.dataset.sfxSent);
       document.querySelectorAll('.question-button.is-picked').forEach(b => b.classList.remove('is-picked'));
     });
 
@@ -132,12 +132,51 @@
   });
 
 document.addEventListener('DOMContentLoaded', function() {
+    // The board follows what a player does from their phone: a question they
+    // picked opens here too, and a change to the board draws it again.
+    const page = document.querySelector('.page-section');
+    let leaving = false;
+    // The players, as this page drew them (so one who joins before the first check still counts).
+    let known = Array.from(document.querySelectorAll('.turn-players .button')).map(b => b.textContent.trim()).join('') || null;
+    // A new player joined: as in Survival, the join sound, and they appear in the
+    // turn row without reloading the board.
+    function redrawPlayers() {
+        fetch(location.href, { headers: { 'Accept': 'text/html' }, cache: 'no-store' })
+            .then(r => r.ok ? r.text() : null)
+            .then(html => {
+                if (!html || leaving) return;
+                const fresh = new DOMParser().parseFromString(html, 'text/html').querySelector('.turn-players');
+                const old = document.querySelector('.turn-players');
+                if (fresh && old) old.replaceWith(document.importNode(fresh, true));
+            })
+            .catch(() => {});
+    }
     function checkForUpdate() {
-        fetch('/notify_game_room')
-            .then(response => response.json())
+        if (leaving) return;
+        fetch('/api/game_updates/' + encodeURIComponent(page.dataset.roomId), { cache: 'no-store' })
+            .then(response => response.ok ? response.json() : null)
             .then(data => {
-                if (data.refresh) {
-                    window.location.reload();  // Refresh game_room.html when signal is received
+                if (!data || leaving) return;
+                if (data.players) {
+                    const now = data.players.join('');
+                    if (known !== null && now !== known) {
+                        if (data.players.length > known.split('').length && window.AvirtaSFX) AvirtaSFX.play('join');
+                        redrawPlayers();
+                    }
+                    known = now;
+                }
+                if (data.open_question) {
+                    // A player picked from their phone: show which one, then open it.
+                    leaving = true;
+                    const picked = Array.from(document.querySelectorAll('.question-button'))
+                        .find(b => b.dataset.questionId === String(data.open_question.id));
+                    if (picked) picked.classList.add('is-picked');
+                    setTimeout(() => { window.location.href = page.dataset.questionUrl; }, picked ? PICK_HOLD_MS : 0);
+                } else if (data.board_signature && data.board_signature !== page.dataset.boardSignature) {
+                    const popup = document.getElementById('answer-popup');
+                    if (popup && popup.offsetParent !== null) return;   // let the result be read first
+                    leaving = true;
+                    window.location.reload();
                 }
             })
             .catch(error => console.error('Error checking for updates:', error));

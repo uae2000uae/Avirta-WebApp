@@ -80,7 +80,7 @@
     { action: /\/fastest\/award_points/, sound: 'points' },
     { action: /\/fastest\/next_question/, sound: 'noAnswer', submitter: '[data-sfx="noAnswer"]' },
     { action: /\/fastest\/reveal_answer/, sound: 'reveal' },
-    { action: /\/select_question/, sound: 'pick' }                        // Knowledge Columns
+    { action: /\/select_question/, sound: 'pick', hold: 1000 }            // Knowledge Columns: the picked question shows for a second
   ];
   document.addEventListener('submit', function (e) {
     var form = e.target;
@@ -89,6 +89,12 @@
       return r.action.test(form.action) && (!r.submitter || (e.submitter && e.submitter.matches(r.submitter)));
     });
     if (!rule) return;
+    // A live form (Fastest) sends in the background: nothing cuts the sound off.
+    if (form.hasAttribute('data-live')) {
+      if (e.submitter) e.submitter.classList.add('is-picked');
+      sfx(rule.sound);
+      return;
+    }
     e.preventDefault();
     form.dataset.sfxSent = '1';
     if (e.submitter) e.submitter.classList.add('is-picked');
@@ -98,7 +104,7 @@
       hidden.type = 'hidden'; hidden.name = e.submitter.name; hidden.value = e.submitter.value;
       form.appendChild(hidden);
     }
-    setTimeout(function () { HTMLFormElement.prototype.submit.call(form); }, reduceMotion ? 120 : 420);
+    setTimeout(function () { HTMLFormElement.prototype.submit.call(form); }, rule.hold || (reduceMotion ? 120 : 420));
   }, true);
 
   /* -------------------------------------------------------------- motion */
@@ -220,12 +226,21 @@
     var bar = document.querySelector('.timer-bar');
     var fill = bar && bar.querySelector('.timer-bar-fill');
     var say = document.querySelector('[data-timer-announcer]');
-    var max = parseInt(el.textContent, 10) || 15;
+    // The full time (data-max) when the page gives it, so a reload mid-question
+    // shows the bar as far down as the clock (as Survival does).
+    var max = parseInt(el.dataset.max, 10) || parseInt(el.textContent, 10) || 15;
+    var last = null;
     function paint() {
       var n = parseInt(el.textContent, 10);
       if (isNaN(n)) return;
       if (n > max) max = n;                         // timer restarted higher
+      // One second at a time it drains smoothly; a jump (first paint, a reload,
+      // a new question) lands at once, as Survival's bar does.
+      var jump = last === null || Math.abs(n - last) > 1;
+      last = n;
+      if (fill && jump) fill.style.transition = 'none';
       if (fill) fill.style.transform = 'scaleX(' + Math.max(0, n / max) + ')';
+      if (fill && jump) { void fill.offsetWidth; fill.style.transition = ''; }
       if (bar) bar.classList.toggle('is-low', n <= 5);
       if (say && (n === 10 || n === 5)) say.textContent = n + ' seconds left';
       if (say && n === 0) say.textContent = 'Time is up';
@@ -239,7 +254,14 @@
    * Timed here (not with an animation delay) so prefers-reduced-motion
    * never makes them vanish instantly. Hover or focus pauses the timer. */
   function initFlashes() {
+    var stack = window.AvirtaToast && window.AvirtaToast.stack();
     document.querySelectorAll('.flash-message').forEach(function (msg) {
+      // Into the one bottom stack, so they never sit on top of the other pop-ups.
+      if (stack && msg.parentNode !== stack) {
+        var old = msg.parentNode;
+        stack.appendChild(msg);
+        if (old && old.classList.contains('flash-messages') && !old.children.length) old.remove();
+      }
       var timer = null;
       function leave() {
         if (!msg.isConnected) return;
@@ -524,11 +546,12 @@
     var label = btn.innerHTML;
     function done(text) {
       btn.classList.add('is-copied');
-      btn.textContent = text;
+      btn.textContent = '';
+      btn.appendChild(window.AvirtaBi ? window.AvirtaBi.node(text) : document.createTextNode(text));
       setTimeout(function () { btn.classList.remove('is-copied'); btn.innerHTML = label; }, 2200);
     }
     if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(url).then(function () { done('Link copied'); }, function () { window.prompt('Copy this invite link:', url); });
+      navigator.clipboard.writeText(url).then(function () { done('Copied | تم النسخ'); }, function () { window.prompt('Copy this invite link:', url); });
     } else {
       window.prompt('Copy this invite link:', url);
     }
@@ -559,6 +582,8 @@
     setTimeout(function () { if (!e.defaultPrevented) markNavigating(); }, 0);
   });
   document.addEventListener('submit', function (e) {
+    // A game screen's buttons post and come back to the same screen: no dimming.
+    if (document.body.classList.contains('game')) return;
     setTimeout(function () { if (!e.defaultPrevented || (e.target && e.target.dataset.sfxSent)) markNavigating(); }, 0);
   });
   // Coming back with the Back button restores the page as it was left.
@@ -640,6 +665,7 @@
 
     // Timers (Fastest: #timer, Columns question: #time-left).
     ['timer', 'time-left'].forEach(function (id) { var el = document.getElementById(id); if (el) { el.dataset.watched = '1'; watchTimer(el); } });
+    if (fastestTimer && document.querySelector('.timer-bar')) fastestTimer.dataset.barWatched = '1';
     var columnsTimer = document.getElementById('time-left');
     if (columnsTimer && document.querySelector('.timer-bar')) watchTimerBar(columnsTimer);
     var lateTimer = new MutationObserver(function () {
@@ -804,5 +830,17 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', startTitles); else startTitles();
 
-  window.AvirtaUI = { cascade: cascade, sweep: sweep, confetti: confetti, celebrate: celebrate, countUp: countUp, fit: fitStage, setTheme: setTheme, fitTitles: fitTitles };
+  // A page that redraws its game in place (Fastest) hands its new clock and
+  // scores over here.
+  function watchNewTimers() {
+    var el = document.getElementById('timer');
+    if (!el) return;
+    if (!el.dataset.watched) { el.dataset.watched = '1'; watchTimer(el); }
+    if (!el.dataset.barWatched && document.querySelector('.timer-bar')) { el.dataset.barWatched = '1'; watchTimerBar(el); }
+  }
+  function openScores() {
+    var link = document.querySelector('a[data-score-popup]');
+    if (link) openScorePopup(link);
+  }
+  window.AvirtaUI = { watchTimers: watchNewTimers, openScores: openScores, cascade: cascade, sweep: sweep, confetti: confetti, celebrate: celebrate, countUp: countUp, fit: fitStage, setTheme: setTheme, fitTitles: fitTitles };
 })();

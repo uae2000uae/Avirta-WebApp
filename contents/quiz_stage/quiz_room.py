@@ -20,6 +20,7 @@ import random
 import time
 
 from contents.game_room.game_room import GameRoom
+from contents.game_room.timing import clock_start, seconds_left, starts_in
 from questionmanagement.question_bank import increment_use_count
 
 PHASE_READY = 'ready'
@@ -31,6 +32,17 @@ PHASE_OVER = 'over'
 def display_category(category_id):
     """Category name for display: spaces instead of underscores (PRJ-005)."""
     return str(category_id or '').replace('_', ' ').title()
+
+
+def bi_value(en, value, ar, ar_first=True):
+    """A short title with a name or number in it: the value in the middle, Arabic
+    at the left and English at the right (the user's choice for what a player
+    did). ar_first=False keeps English at the left, as the turn line does
+    (static/js/bitext.js). Every other text is "English | Arabic"."""
+    text = {'en': en, 'value': value, 'ar': ar}
+    if ar_first:
+        text['ar_first'] = True
+    return text
 
 
 def action(action_id, label, kind='primary'):
@@ -58,6 +70,13 @@ class QuizStageRoom(GameRoom):
     SCORING = True               # False for games without points (Survival)
     GAME_TITLE = 'Quiz'          # name shown on the page
     PLAY_ENDPOINT = ''           # Flask endpoint of the play page
+    # What the player whose turn it is may do from their own phone, next to the
+    # host: only ever a button that is on the stage right now (see perform).
+    PLAYER_ACTIONS = ('show_question', 'choose')
+    # While "Get ready" shows, the next question is already chosen so its
+    # category and difficulty can show above it. Photo Wall picks a tile instead.
+    PEEK_NEXT = True
+    SHOW_PROGRESS = True         # the "Question 3 / 15" row on the game card
 
     def __init__(self, room_id, name, host, categories=None, max_players=10,
                  question_types=None, time_limit=30):
@@ -137,9 +156,24 @@ class QuizStageRoom(GameRoom):
         return random.choice([q for q in questions if q['points'] == lowest])
 
     # -- hooks each game fills in -------------------------------------------
+    def _question_pool(self):
+        """The questions the current player may get next."""
+        return self.unanswered_questions()
+
     def _pick_question(self):
         """The next question for the current player, or None when none is left."""
-        return self.lowest_points_question(self.unanswered_questions())
+        return self.lowest_points_question(self._question_pool())
+
+    def upcoming_question(self):
+        """The question Show Question will deal: picked once, kept while it is still a fair pick."""
+        held = getattr(self, 'upcoming', None)
+        if held:
+            pool = self._question_pool()
+            lowest = min((q['points'] for q in pool), default=None)
+            if any(q['id'] == held['id'] and q['points'] == lowest for q in pool):
+                return held
+        self.upcoming = self._pick_question()
+        return self.upcoming
 
     def _apply_result(self, is_correct):
         """Score a judged answer and set ``self.notice``."""
@@ -191,7 +225,8 @@ class QuizStageRoom(GameRoom):
         """Show the next question to the current player and start the timer."""
         if self.phase != PHASE_READY:
             return False
-        question = self._pick_question()
+        question = self.upcoming_question()
+        self.upcoming = None
         if not question:
             self.finish()
             return True
@@ -204,7 +239,7 @@ class QuizStageRoom(GameRoom):
         self.result = None
         self.chosen_option = None
         self.question_seq += 1
-        self.question_started_at = time.time()
+        self.question_started_at = clock_start()
         self.question_active = True
         self.phase = PHASE_QUESTION
         self.notice = ''
@@ -245,7 +280,13 @@ class QuizStageRoom(GameRoom):
         self.question_active = False
 
     def allows(self, player_name, action_id):
-        """True when a player who is not the host may run this action now (games with player actions)."""
+        """True when a player who is not the host may run this action now: the
+        player whose turn it is has the PLAYER_ACTIONS; games may add their own."""
+        return (player_name == self.current_player and self.phase != PHASE_OVER
+                and action_id in self.PLAYER_ACTIONS)
+
+    def is_out(self, player_name):
+        """True when the player is out of the game and only watches (Survival)."""
         return False
 
     def perform(self, action_id, value=None, actor=None):
@@ -286,10 +327,14 @@ class QuizStageRoom(GameRoom):
         except (TypeError, ValueError):
             return 1
 
+    def starts_in(self):
+        """Seconds until the open question's clock starts (it starts a second after the question shows)."""
+        return starts_in(self.question_started_at) if self.phase == PHASE_QUESTION else 0.0
+
     def time_left(self):
         if self.phase != PHASE_QUESTION:
             return 0
-        return max(0, int(round(self.time_limit - (time.time() - self.question_started_at))))
+        return seconds_left(self.time_limit, self.question_started_at)
 
     def _actions(self):
         if self.phase == PHASE_READY:
@@ -324,18 +369,28 @@ class QuizStageRoom(GameRoom):
                 question['answer'] = q.get('correct_answer', '')
                 question['explanation'] = q.get('explanation', '')
                 question['chosen'] = self.chosen_option
+        coming = None
+        if self.PEEK_NEXT and self.phase == PHASE_READY:
+            nxt = self.upcoming_question()
+            if nxt:
+                coming = {'category': display_category(nxt.get('category_id')),
+                          'points': nxt.get('points'),
+                          'level': self.difficulty_level(nxt.get('points'))}
         return {
             'game': self.GAME_KEY,
             'scoring': self.SCORING,
             'phase': self.phase,
+            'upcoming': coming,
             'current_player': self.current_player,
             'question': question,
             'question_seq': self.question_seq,
             'result': self.result,
             'time_limit': self.time_limit,
             'time_left': self.time_left(),
+            'starts_in': self.starts_in(),
             'notice': self.notice,
-            'progress': f'{len(self.answered_questions)} / {self.total_questions}',
+            'progress': (f'{len(self.answered_questions)} / {self.total_questions}'
+                         if self.SHOW_PROGRESS else None),
             'chips': self._chips(),
             'columns': self._columns(),
             'players': self._player_rows(),

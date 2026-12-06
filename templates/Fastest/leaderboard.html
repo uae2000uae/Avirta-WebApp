@@ -48,7 +48,7 @@
        every other player, only get the way back to the board. #}
     {% set from_menu = request.args.get('from') == 'menu' %}
     {% if is_host and not from_menu and not room.is_board_completed() %}
-        <form action="{{ url_for('fastest_next_question') }}" method="post" class="form-actions clear">
+        <form action="{{ url_for('fastest_next_question') }}" method="post" class="form-actions clear" data-live>
             <input type="hidden" name="room_id" value="{{ room.room_id }}">
             <button type="submit" class="button">{{ bi('Next Question', 'السؤال التالي') }}</button>
         </form>

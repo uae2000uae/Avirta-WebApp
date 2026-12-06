@@ -17,20 +17,8 @@ if (!window.addStatusUpdate) {
 
 // Helper function to show a flash message and redirect to home page
 function showGameEndedFlashAndRedirect() {
-    // Create a flash message
-    const flashContainer = document.createElement('div');
-    flashContainer.className = 'flash-messages';
-    const flashMessage = document.createElement('div');
-    flashMessage.className = 'flash-message error';
-    flashMessage.setAttribute('role', 'alert');
-    flashMessage.textContent = 'The game has been ended by the host.';
-    flashContainer.appendChild(flashMessage);
-
-    // Insert the flash message at the top of the container
-    const container = document.querySelector('.container');
-    if (container) {
-        container.insertBefore(flashContainer, container.firstChild);
-    }
+    // The bottom pop-up (script.js), like every message with no action button.
+    if (window.AvirtaToast) window.AvirtaToast('The game has been ended by the host | أنهى المضيف اللعبة', 2000);
 
     // Redirect to home page after a short delay
     setTimeout(function() {

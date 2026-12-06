@@ -35,6 +35,9 @@ class SurvivalGameRoom(QuizStageRoom):
         super()._init_player(player_name)
         self.lives.setdefault(player_name, self.starting_lives)
 
+    def is_out(self, player_name):
+        return self.lives.get(player_name, 0) <= 0
+
     def alive_players(self):
         return [p for p in self.players if self.lives.get(p, 0) > 0]
 

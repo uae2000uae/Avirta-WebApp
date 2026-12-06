@@ -11,6 +11,7 @@ from flask import render_template, request, redirect, url_for, session, flash, j
 
 # Import game room class local to the Hive game
 from contents.thehive.hex_game_room import HexGameRoom, hive_question_fits
+from contents.players.seats import registry
 from questionmanagement.category_tags import category_tag_filters, categories_matching_tags
 
 BOARD_CELLS = 25
@@ -47,6 +48,17 @@ def register_hive_routes(app, game_rooms, game_status_manager, question_uploader
             except (TypeError, ValueError):
                 pass
         return n
+
+    def may_play(hex_room, room_id):
+        """Who may pick a cell or answer: the host's screen (the browser that made the
+        room), or the phone that controls the team whose turn it is."""
+        if session.get('room_id') != room_id:
+            return False
+        if session.get('seat_room') != room_id:
+            return session.get('player_name') == hex_room.team_a
+        from contents.players.seats import registry
+        team = session.get('player_name')
+        return team == hex_room.current_team_turn and registry.holds(room_id, team, session.get('seat_key'))
 
     def render_form():
         tag_groups, _ = category_tag_filters(category_ids())
@@ -162,9 +174,13 @@ def register_hive_routes(app, game_rooms, game_status_manager, question_uploader
                 return redirect(url_for('index'))
             game_rooms[room_id] = loaded
         hex_room = game_rooms[room_id]
+        # A phone that controls a team plays from the players' page.
+        if session.get('seat_room') == room_id:
+            return redirect(url_for('player_page', room_id=room_id))
         # Seconds to answer: the admin's time setting, as in the other games.
         seconds = int((admin_setup.game_settings.get('default_time_limit', 30) if admin_setup else 30) or 30)
-        return render_template('thehive/play.html', room=hex_room.to_dict(), hive_seconds=seconds)
+        is_host = session.get('room_id') == room_id and session.get('player_name') == hex_room.team_a
+        return render_template('thehive/play.html', room=hex_room.to_dict(), hive_seconds=seconds, is_host=is_host)
 
     @app.route('/hex/select_cell', methods=['POST'])
     def hex_select_cell():
@@ -173,12 +189,15 @@ def register_hive_routes(app, game_rooms, game_status_manager, question_uploader
         if room_id not in game_rooms:
             return jsonify({'success': False, 'message': 'Room not found'}), 404
         hex_room = game_rooms[room_id]
+        if not may_play(hex_room, room_id):
+            return jsonify({'success': False, 'message': 'Only the host or the team whose turn it is can play.'}), 403
+        if hex_room.current_cell_index is not None and hex_room.current_cell_index != cell_index:
+            return jsonify({'success': False, 'message': 'A question is already open.'})
         result = hex_room.select_cell(cell_index, question_uploader)
         if result.get('success'):
-            add_game_event(room_id, 'question_selected', {
-                'cell_index': cell_index,
-                'points': result['cell']['points']
-            })
+            from contents.players.adapters import hive_pick_event
+            hive_pick_event(add_game_event, room_id, hex_room.current_team_turn, result)
+            result['cell'] = hex_room.public_cell(result['cell'])    # the answer stays on the server
         game_status_manager.persist_game_room(room_id, hex_room)
         return jsonify(result)
 
@@ -190,20 +209,15 @@ def register_hive_routes(app, game_rooms, game_status_manager, question_uploader
         if room_id not in game_rooms:
             return jsonify({'success': False, 'message': 'Room not found'}), 404
         hex_room = game_rooms[room_id]
+        if not may_play(hex_room, room_id):
+            return jsonify({'success': False, 'message': 'Only the host or the team whose turn it is can play.'}), 403
+        team_name = hex_room.current_team_turn        # the answer always counts for the team whose turn it is
         res = hex_room.submit_answer(team_name, answer)
         if res.get('success'):
-            evt = 'answer_correct' if res.get('correct') else 'answer_incorrect'
-            add_game_event(room_id, evt, {
-                'team': team_name,
-                'cell_index': res['cell']['id'] if res.get('cell') else None,
-                'points': res['cell']['points'] if res.get('cell') else None
-            })
-            if res.get('winner'):
-                add_game_event(room_id, 'game_won', {
-                    'team': res['winner']['team'],
-                    'path': res['winner']['path'],
-                    'message': f"{res['winner']['team']} connected their edges and won the game",
-                })
+            res['result_seq'] = (hex_room.last_result or {}).get('seq')
+            from contents.players.adapters import hive_answer_event
+            hive_answer_event(add_game_event, room_id, team_name, res,
+                              timed_out=request.form.get('timed_out') == '1')
         game_status_manager.persist_game_room(room_id, hex_room)
         return jsonify(res)
 
@@ -244,7 +258,12 @@ def register_hive_routes(app, game_rooms, game_status_manager, question_uploader
         hex_room = game_rooms[room_id]
         events = game_status_manager.get_events(room_id)
         data = hex_room.get_board_state()
+        seconds = int((admin_setup.game_settings.get('default_time_limit', 30) if admin_setup else 30) or 30)
+        data['seconds_left'] = hex_room.seconds_left(seconds)
+        data['starts_in'] = hex_room.starts_in()          # the clock starts a second after the question shows
         data['events'] = events
+        # The teams a phone plays for: their box shows it, and a new one gets the join sound.
+        data['phones'] = [team for team in hex_room.teams if registry.is_taken(room_id, team)]
         return jsonify(data)
 
     # Return app for convenience/chaining

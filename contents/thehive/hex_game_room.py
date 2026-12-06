@@ -1,7 +1,9 @@
 import random
+import time
 import unicodedata
 import difflib
 from typing import List, Optional, Dict, Any, Tuple
+from contents.game_room.timing import clock_start, seconds_left, starts_in
 
 from questionmanagement.categories_questions.question_uploader import QuestionUploader
 from questionmanagement.question_bank import question_bank, increment_use_count
@@ -57,6 +59,10 @@ class HexGameRoom:
     - If answered incorrectly, the cell resets to neutral state and a new random question will be used next time.
     - Questions will not repeat across already-answered cells.
     """
+
+    # Class defaults, so rooms saved before these existed still load.
+    question_started_at = 0     # when the open cell's question was shown
+    last_result = None          # {"seq", "cell", "team", "correct", "correct_answer", "answer"}
 
     def __init__(self, room_id: str, name: str, team_a: str, team_b: str,
                  point_values: Optional[List[int]] = None,
@@ -202,6 +208,7 @@ class HexGameRoom:
         cell['question'] = question
         cell['asked'] = True
         self.current_cell_index = cell_index
+        self.question_started_at = clock_start()    # a second after the question shows
         # Remember it for the rest of this game (older saved rooms lack the set).
         if getattr(self, 'asked_question_ids', None) is None:
             self.asked_question_ids = set()
@@ -282,6 +289,12 @@ class HexGameRoom:
             except Exception:
                 pass
 
+        self.last_result = {
+            'seq': ((self.last_result or {}).get('seq', 0)) + 1,
+            'cell': self.current_cell_index, 'team': team_name, 'correct': is_correct,
+            'correct_answer': correct_answer, 'answer': answer or '',
+            'question': q.get('question'), 'options': list(options),
+        }
         if is_correct:
             # Update use_count upon answering
             try:
@@ -402,9 +415,31 @@ class HexGameRoom:
                 return {'team': team, 'color': self.team_colors.get(team), 'path': path, 'edges': edges}
         return None
 
+    @staticmethod
+    def public_cell(cell: Dict[str, Any]) -> Dict[str, Any]:
+        """A cell as a page may see it: its question without the answer."""
+        question = cell.get('question')
+        if question:
+            question = {'id': question.get('id'), 'question': question.get('question'),
+                        'options': list(question.get('options') or [])}
+        return dict(cell, question=question)
+
+    def seconds_left(self, time_limit: int) -> int:
+        if self.current_cell_index is None or not self.question_started_at:
+            return 0
+        return seconds_left(time_limit, self.question_started_at)
+
+    def starts_in(self) -> float:
+        """Seconds until the open question's clock starts."""
+        if self.current_cell_index is None:
+            return 0.0
+        return starts_in(self.question_started_at)
+
     def get_board_state(self) -> Dict[str, Any]:
         return {
-            'grid': self.grid,
+            'grid': [self.public_cell(cell) for cell in self.grid],
+            'current_cell_index': self.current_cell_index,
+            'last_result': self.last_result,
             'current_team_turn': self.current_team_turn,
             'team_colors': self.team_colors,
             'team_a': self.team_a,

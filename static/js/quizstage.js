@@ -38,6 +38,7 @@
   /** A bilingual label ("English | Arabic") in the .bi markup used across the
    *  site: the Arabic part carries lang/dir, like bi() in templates/_bi.html. */
   function bi(text) {
+    if (window.AvirtaBi) return window.AvirtaBi.node(text);     // the game's one rule
     var parts = String(text).split(' | ');
     if (parts.length !== 2) return document.createTextNode(text);
     var node = make('span', 'bi');
@@ -87,7 +88,9 @@
      * At risk...) as rows under Host and Question. */
     function drawChips() {
       if (!changed('chips', [state.chips, state.progress])) return;
-      byId('stage-progress').textContent = state.progress;      // "3 / 15"
+      var progress = byId('stage-progress');
+      progress.textContent = state.progress || '';             // "3 / 15"
+      progress.parentNode.hidden = !state.progress;            // The Ladder has no question count
       var rows = byId('stage-chips');
       rows.replaceChildren();
       state.chips.forEach(function (chip) {
@@ -102,7 +105,7 @@
     /* Turn, category and points in a plain three-column table: the English
      * title on the left, the value in the centre, the Arabic title on the right. */
     function drawTurn() {
-      var q = state.question;
+      var q = state.question || (state.phase === 'ready' && !state.wall ? state.upcoming : null);
       var rows = [['Turn', state.current_player, 'الدور']];
       if (q) {
         rows.push(['Category', q.category, 'الفئة']);
@@ -136,7 +139,12 @@
         null, { 'data-level': q.level, role: 'img', 'aria-label': label });
       for (var i = 1; i <= 5; i++) {
         var bar = make('span', 'level-bar' + (i <= q.level ? ' is-lit' : ''));
-        if (state.scoring && i === q.level) { bar.classList.add('level-points'); bar.textContent = q.points; }
+        // The Ladder shows every rung's points in its lit bar; other games only the question's.
+        var every = state.game === 'ladder';
+        if (state.scoring && (i === q.level || (every && i < q.level))) {
+          bar.classList.add('level-points');
+          bar.textContent = i === q.level ? q.points : Math.round(q.points * i / q.level);
+        }
         gauge.appendChild(bar);
       }
       // A titled row, like Turn and Category above it: English | bars | Arabic.
@@ -196,8 +204,7 @@
       note.replaceChildren();
       if (state.hint) {
         var hint = make('p', 'status-message status-warning text-center', null, { dir: 'auto' });
-        hint.appendChild(bi('Hint | تلميح'));
-        hint.appendChild(document.createTextNode(': ' + state.hint));
+        hint.appendChild(bi({ en: 'Hint', value: state.hint, ar: 'تلميح' }));
         note.appendChild(hint);
       }
       // The photo's source: an "!" in the corner of the photo that shows the
@@ -213,6 +220,23 @@
       }
     }
 
+    /* Photo Wall: while a photo is open the question card takes the whole
+     * width (style.css, .has-photo), growing and shrinking in 200ms. The new
+     * content is drawn inside the transition, so its first picture is the old
+     * screen and its last the new one, never the new content in the old layout. */
+    function photoLayout(on, draw) {
+      var body = document.querySelector('.quiz-body');
+      var swap = function () { draw(); if (body) body.classList.toggle('has-photo', on); };
+      var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!body || body.classList.contains('has-photo') === on || !document.startViewTransition || still || document.hidden) {
+        swap();
+        return;
+      }
+      var root = document.documentElement;
+      root.classList.add('vt-photo');
+      document.startViewTransition(swap).finished.finally(function () { root.classList.remove('vt-photo'); });
+    }
+
     /* Photo Wall: the question timer starts when the photo has loaded on the
      * host's screen, so nobody loses time to a slow picture. */
     function photoReady() {
@@ -224,13 +248,15 @@
       // What a click on an answer does for this viewer. Games without player
       // answers leave it out: there only the host records the answer.
       var answerAction = state.answer_action !== undefined ? state.answer_action : (isHost ? 'choose' : null);
-      if (!changed('question', [state.phase, state.question_seq, q, isHost, answerAction, state.my_answer])) return;
+      if (!changed('question', [state.phase, state.question_seq, q, isHost, answerAction, state.my_answer, state.upcoming])) return;
       var box = byId('stage-question');
       box.replaceChildren();
       shownSeconds = null;
       delete drawn.photo;
       if (!q) {
         if (state.phase === 'ready' && !state.wall) {
+          // The coming question's difficulty shows already (its category is in the Turn table).
+          if (state.upcoming) box.appendChild(levelGauge(state.upcoming));
           box.appendChild(makeBi('p', 'info-text', 'Get ready for your question | استعد للسؤال'));
         } else if (state.phase === 'ready') {
           box.appendChild(makeBi('p', 'info-text', state.can_pick
@@ -296,6 +322,10 @@
         timer.appendChild(count);
         timer.appendChild(make('p', '', 'الوقت المتبقي :', { lang: 'ar', dir: 'rtl' }));
         box.appendChild(timer);
+        // Drains with the countdown, as in Fastest.
+        var bar = make('div', 'timer-bar stage-timer-bar', null, { id: 'stage-timer-bar', 'aria-hidden': 'true' });
+        bar.appendChild(make('span', 'timer-bar-fill'));
+        box.appendChild(bar);
         tick();
       } else {
         var answer = make('div', 'fastest-answer', null, { dir: 'auto' });
@@ -341,8 +371,7 @@
       if (state.columns.some(function (column) { return column.key === 'lives'; })) {
         var still = state.players.filter(function (row) { return !row.out; }).length;
         var caption = table.createCaption();
-        caption.appendChild(bi('Still in | باقون'));
-        caption.appendChild(document.createTextNode(': ' + still + ' / ' + state.players.length));
+        caption.appendChild(bi({ en: 'Still in', value: still + ' / ' + state.players.length, ar: 'باقون' }));
       }
       var body = byId('stage-scores');
       body.replaceChildren();
@@ -512,13 +541,16 @@
       var previous = state;
       state = next;
       if (state.phase === 'question') {
-        var end = Date.now() + state.time_left * 1000;
-        if (timerSeq !== state.question_seq || Math.abs(end - deadline) > 1500) {
+        // The clock starts a second after the question shows (starts_in), then runs.
+        var end = Date.now() + (state.time_left + (state.starts_in || 0)) * 1000;
+        if (timerSeq !== state.question_seq || state.timer_waiting || Math.abs(end - deadline) > 1500) {
           deadline = end;
           timerSeq = state.question_seq;
         }
       }
-      drawChips(); drawTurn(); drawWall(); drawQuestion(); drawPhoto(); drawActions(); drawScores(); drawWinner();
+      photoLayout(!!state.photo, function () {
+        drawChips(); drawTurn(); drawWall(); drawQuestion(); drawPhoto(); drawActions(); drawScores(); drawWinner();
+      });
 
       // The answer pop-up belongs to one judged answer: it goes when the game moves on.
       if (answerPopup && (state.phase !== 'answer' || !previous || state.question_seq !== previous.question_seq)) closeAnswerPopup();
@@ -573,7 +605,7 @@
     function tick() {
       var node = byId('timer');
       if (!state || state.phase !== 'question' || !node) return;
-      var seconds = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      var seconds = Math.max(0, Math.min(state.time_limit, Math.ceil((deadline - Date.now()) / 1000)));
       if (state.timer_waiting) {                // the photo is still loading: the clock has not started
         seconds = state.time_limit;
         var loaded = document.querySelector('#stage-photo img');
@@ -581,7 +613,14 @@
       }
       // Shown only while it runs: not while the photo loads, not once time is up.
       var box = node.closest('.timer-container');
-      if (box) box.classList.toggle('timer-off', !!state.timer_waiting || seconds === 0);
+      var off = !!state.timer_waiting || seconds === 0;
+      if (box) box.classList.toggle('timer-off', off);
+      var bar = byId('stage-timer-bar');
+      if (bar) {
+        bar.classList.toggle('timer-off', off);
+        bar.classList.toggle('is-low', seconds <= 5);
+        bar.firstChild.style.transform = 'scaleX(' + Math.max(0, Math.min(1, seconds / (state.time_limit || seconds || 1))) + ')';
+      }
       if (seconds === shownSeconds) return;
       var first = shownSeconds === null;
       shownSeconds = seconds;

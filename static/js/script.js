@@ -70,6 +70,12 @@ function setupQuestionTimer() {
 
     // Get the default time limit from the cookie or use 30 seconds as fallback
     let timeLeft = getCookie('default_time_limit') ? parseInt(getCookie('default_time_limit')) : 30;
+    // The page gives the clock as it stands (as Survival does): time left, the
+    // whole time (the bar is measured against it) and how long until it starts.
+    const clock = questionSection.dataset;
+    if (clock.timeLeft) timeLeft = parseInt(clock.timeLeft, 10) || timeLeft;
+    const timeMax = parseInt(clock.timeMax, 10) || timeLeft;
+    const lead = clock.startsIn !== undefined && clock.startsIn !== '' ? Math.max(0, parseFloat(clock.startsIn) || 0) * 1000 : 1000;
 
     // Helper function to get cookie value
     function getCookie(name) {
@@ -83,7 +89,7 @@ function setupQuestionTimer() {
     const timerDisplay = document.createElement('div');
     timerDisplay.className = 'fastest-timer-row timer';
     timerDisplay.innerHTML =
-        `<div class="timer-container"><p>Time remaining:</p><h4><span id="time-left">${String(timeLeft).padStart(2, '0')}</span></h4><p lang="ar" dir="rtl">الوقت المتبقي :</p></div>` +
+        `<div class="timer-container"><p>Time remaining:</p><h4><span id="time-left" data-max="${timeMax}">${String(timeLeft).padStart(2, '0')}</span></h4><p lang="ar" dir="rtl">الوقت المتبقي :</p></div>` +
         '<div class="timer-bar" aria-hidden="true"><span class="timer-bar-fill"></span></div>' +
         '<p class="visually-hidden" role="status" data-timer-announcer></p>';
     // Written answers: under the Show Answer box, outside it.
@@ -132,7 +138,8 @@ function setupQuestionTimer() {
         timerDisplay.classList.add('timer-extended');
         return true;
     };
-    timerInterval = setInterval(function() {
+    // The clock starts a second after the question shows (as on the server).
+    setTimeout(function () { timerInterval = setInterval(function() {
         timeLeft--;
         showCount();
 
@@ -171,7 +178,7 @@ function setupQuestionTimer() {
                 }
             }, 2000);
         }
-    }, 1000);
+    }, 1000); }, lead);
 }
 
 /**
@@ -360,14 +367,57 @@ function displayModalNow(message, callback) {
  * @param {Function} callback - Optional callback function to execute after the modal is closed
  */
 function showModal(message, callback) {
-    // If no modal is currently active, display immediately
-    if (!isModalActive) {
-        displayModalNow(message, callback);
-    } else {
-        // Add to queue if a modal is already active
-        modalQueue.push({ message: message, callback: callback });
-    }
+    // A message with no action button: a pop-up at the bottom of the screen that
+    // goes by itself, like every such pop-up (window.AvirtaToast below).
+    window.AvirtaToast(message, 0, callback);
 }
+
+/* Rule: a pop-up with no action button sits at the bottom of the screen, looks
+ * like the action pop-ups (.action-notice) and leaves the way it came. One stack
+ * for the whole page: messages, what a joined player did (joinrequests.js), ...
+ *   content: "English | Arabic", {en, value, ar}, a DOM node, or a message with HTML
+ *   ms:      how long it stays (0: 3 seconds, longer for a long message)
+ *   done:    called once it has gone */
+/* The one bottom stack every such pop-up goes in (flash messages too: ui.js). */
+function noticeStack() {
+    var box = document.querySelector('.action-notices');
+    if (!box) {
+        box = document.createElement('div');
+        box.className = 'action-notices';
+        box.setAttribute('role', 'status');
+        box.setAttribute('aria-live', 'polite');
+        document.body.appendChild(box);
+    }
+    return box;
+}
+
+window.AvirtaToast = function (content, ms, done) {
+    if (!document.body) {
+        document.addEventListener('DOMContentLoaded', function () { window.AvirtaToast(content, ms, done); });
+        return;
+    }
+    var box = noticeStack();
+    var card = document.createElement('p');
+    card.className = 'action-notice';
+    if (content && content.nodeType) card.appendChild(content);
+    else if (typeof content === 'string' && /<[a-z][^>]*>/i.test(content)) card.innerHTML = content;
+    else card.appendChild(window.AvirtaBi ? window.AvirtaBi.node(content) : document.createTextNode(String(content)));
+    box.appendChild(card);
+    var stay = ms || Math.min(6000, 3000 + Math.max(0, card.textContent.length - 60) * 40);
+    var gone = false;
+    function finish() {
+        if (gone) return;
+        gone = true;
+        card.remove();
+        if (typeof done === 'function') done();
+    }
+    setTimeout(function () {
+        card.classList.add('is-leaving');              // the entry animation, backwards
+        card.addEventListener('animationend', finish);
+        setTimeout(finish, 600);                       // no animation (reduced motion): still goes
+    }, stay);
+};
+window.AvirtaToast.stack = noticeStack;
 
 /**
  * This file can be expanded with additional functionality as needed.

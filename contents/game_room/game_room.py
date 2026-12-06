@@ -30,6 +30,15 @@ class GameRoom:
         answered_questions (set): Set of question IDs that have been answered
     """
 
+    # Knowledge Columns: the question on the table, shared by the host's screen and
+    # the players' phones. False = this room has never opened one (older saved
+    # rooms, restored without __init__); None = none is open right now.
+    open_question = False
+    open_started_at = 0        # when its clock started
+    open_extra = 0             # seconds added by Extend Time
+    open_revealed_left = None  # seconds that were left when the host showed the answer (None = not shown)
+    last_answer = None         # {"seq", "is_correct", "player"} of the last answer
+
     def __init__(self, room_id, name, host, categories=None, max_players=10, question_types=None):
         """ Initialize a new game room. """
         self.room_id = room_id

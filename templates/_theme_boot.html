@@ -9,5 +9,20 @@
   }
   d.setAttribute('data-theme', t);
   try { if (localStorage.getItem('avirta-sound') === 'off') d.setAttribute('data-sound', 'off'); } catch (e) {}
+
+  // The same page loading again (a game screen after the host's button, which
+  // posts and comes back): no page-change animation, only a real change of page
+  // fades and turns the logo.
+  var here = location.pathname, last = null;
+  try { last = sessionStorage.getItem('avirta-left'); sessionStorage.removeItem('avirta-left'); } catch (e) {}
+  var same = last === here;
+  if (same) d.classList.add('same-page');
+  addEventListener('pagehide', function () { try { sessionStorage.setItem('avirta-left', here); } catch (e) {} });
+  addEventListener('pageswap', function (e) {
+    try {
+      if (e.viewTransition && e.activation && new URL(e.activation.entry.url).pathname === here) e.viewTransition.skipTransition();
+    } catch (err) {}
+  });
+  addEventListener('pagereveal', function (e) { if (same && e.viewTransition) e.viewTransition.skipTransition(); });
 })();
 </script>

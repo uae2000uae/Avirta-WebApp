@@ -19,7 +19,7 @@ import uuid
 
 from flask import jsonify, redirect, render_template, request, session, url_for
 
-from contents.quiz_stage.quiz_room import PHASE_QUESTION, display_category
+from contents.quiz_stage.quiz_room import PHASE_OVER, PHASE_QUESTION, display_category
 
 
 def categories_with_questions(question_uploader):
@@ -66,13 +66,32 @@ def snapshot(room):
         'result': room.result,
         'scores': dict(room.scores),
         'current_player': room.current_player,
+        'phase': room.phase,
     }
 
 
-def record_events(room_id, room, before, add_game_event):
-    """Log what one host action changed through the central event system (PRJ-006)."""
+# A move that the changes below do not already describe: its own line in the
+# game status, so every action is logged. {player} is the player whose turn it is.
+STAGE_ACTION_LINES = {
+    'reveal_answer': 'The answer was revealed',
+    'hint': '{player} took a hint',
+    'zoom_out': '{player} zoomed the photo out',
+    'bonus': '{player} went for the bonus question',
+    'climb': '{player} climbs for more points',
+    'bank': '{player} banked the points',
+}
+
+
+def record_events(room_id, room, before, add_game_event, action_id=None):
+    """Log what one action changed through the central event system (PRJ-006).
+    Every action leaves at least one line in the game status."""
     player = before['current_player']
     judged = before['result'] is None and room.result is not None
+
+    line = STAGE_ACTION_LINES.get(action_id)
+    if line:
+        add_game_event(room_id, 'action', {'player_name': player, 'action': action_id,
+                                           'message': line.format(player=player)})
 
     if room.question_seq != before['seq'] and room.phase == PHASE_QUESTION:
         question = room.current_question
@@ -105,6 +124,8 @@ def record_events(room_id, room, before, add_game_event):
             'new_player': room.current_player,
             'message': f'Turn switched from {player} to {room.current_player}',
         })
+    if room.phase == PHASE_OVER and before.get('phase') != PHASE_OVER:
+        add_game_event(room_id, 'game_over', {'message': 'Game over: final results'})
 
 
 def register_quiz_game_routes(app, room_cls, game_rooms, game_status_manager, question_uploader,
@@ -241,7 +262,7 @@ def register_quiz_game_routes(app, room_cls, game_rooms, game_status_manager, qu
         before = snapshot(room)
         done = room.perform(action_id, request.form.get('value'), actor=actor)
         if done:
-            record_events(room_id, room, before, add_game_event)
+            record_events(room_id, room, before, add_game_event, action_id)
             game_status_manager.persist_game_room(room_id, room)
         return jsonify({'success': bool(done),
                         'message': '' if done else 'That move is not available right now.',

@@ -39,4 +39,4 @@ def test_the_board_page_has_the_fastest_timer(client):
     assert 'id="hive_timer"' in html and 'class="timer-bar"' in html
     import app as app_module
     seconds = int(app_module.admin_setup.game_settings.get('default_time_limit', 30))
-    assert f'<span id="timer">{seconds:02d}</span>' in html and f"HIVE_SECONDS = {seconds};" in html
+    assert f'<span id="timer" data-max="{seconds}">{seconds:02d}</span>' in html and f"HIVE_SECONDS = {seconds};" in html

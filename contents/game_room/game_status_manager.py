@@ -139,7 +139,14 @@ class GameStatusManager:
         'answer_evaluated',   # Host evaluated an answer
         'tool_used',          # Player used a tool
         'score_changed',      # Player's score changed
-        'game_ended'          # Game has ended
+        'game_ended',         # Game has ended
+        'question_revealed',  # The host showed the question (Fastest)
+        'answer_revealed',    # The answer was shown
+        'points_awarded',     # The host gave a player the points (Fastest)
+        'no_answer',          # Nobody answered the question (Fastest "No one")
+        'next_question',      # The game moved on to the next question
+        'action',             # Any other move on the stage (hint, zoom out, bank, ...)
+        'game_over',          # The last question is closed
     }
 
     # Define required data fields for each event type
@@ -153,7 +160,14 @@ class GameStatusManager:
         'answer_evaluated': ['player_name', 'is_correct', 'message'],
         'tool_used': ['player_name', 'tool_name', 'message'],
         'score_changed': ['player_name', 'old_score', 'new_score', 'message'],
-        'game_ended': ['player_name', 'message']
+        'game_ended': ['player_name', 'message'],
+        'question_revealed': ['message'],
+        'answer_revealed': ['message'],
+        'points_awarded': ['player_name', 'message'],
+        'no_answer': ['message'],
+        'next_question': ['message'],
+        'action': ['message'],
+        'game_over': ['message'],
     }
 
     def __init__(self, max_events_per_room=50, persistence_dir=None):

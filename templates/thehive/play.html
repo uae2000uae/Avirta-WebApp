@@ -25,11 +25,12 @@
 
     <div class="game-board-section">
 <div class="team-color-bar">
+        {# A phone icon shows when a phone plays for the team. #}
         <div class="team-section" id="team-a-section">
-          {{ room.team_a }}
+          {{ room.team_a }} <i class="fas fa-mobile-screen-button team-phone" title="Played from a phone | يُلعب من الهاتف" aria-label="played from a phone" hidden></i>
         </div>
         <div class="team-section" id="team-b-section">
-          {{ room.team_b }}
+          {{ room.team_b }} <i class="fas fa-mobile-screen-button team-phone" title="Played from a phone | يُلعب من الهاتف" aria-label="played from a phone" hidden></i>
         </div>
       </div>
       <div class="board-edge">
@@ -77,7 +78,7 @@
 		{# The Who is the fastest timer: runs while a question is open; at zero the
 		   turn is lost and the right answer shows (handleTimeUp). #}
 		<div class="fastest-timer-row" id="hive_timer" hidden>
-		   <div class="timer-container"><p>Time remaining:</p><h4><span id="timer">{{ '%02d' % hive_seconds }}</span></h4><p lang="ar" dir="rtl">الوقت المتبقي :</p></div>
+		   <div class="timer-container"><p>Time remaining:</p><h4><span id="timer" data-max="{{ hive_seconds }}">{{ '%02d' % hive_seconds }}</span></h4><p lang="ar" dir="rtl">الوقت المتبقي :</p></div>
 		   <div class="timer-bar" aria-hidden="true"><span class="timer-bar-fill"></span></div>
 		   <p class="visually-hidden" role="status" data-timer-announcer></p>
 		</div>
@@ -89,8 +90,8 @@
     </div>
   </div>
 </div>
-{# The Hive is played on one screen: the code opens this board on another device. #}
-{{ qr_tab(url_for('hex_play', room_id=room.room_id, _external=True), 'Scan to open this board', 'امسح لفتح اللوحة', room_id=room.room_id) }}
+{# The code lets a phone take control of a team: its captain picks the cells and answers on their turn. #}
+{{ qr_tab(url_for('join_room', room=room.room_id, _external=True), 'Scan to play for a team', 'امسح لتلعب عن فريق', room_id=room.room_id) }}
 {% endblock %}
 
 {% block scripts %}
@@ -100,6 +101,8 @@
   let lastCell = null;
 
   let lastOwners = null;
+  let lastResultSeq = null;      // the last answer this screen has shown (answers can come from a team's phone)
+  let picking = false;           // a cell picked on this screen is on its way to the server
 
   /* ---- Timer: the Who is the fastest countdown ------------------------- */
   const HIVE_SECONDS = {{ hive_seconds }};
@@ -110,20 +113,26 @@
     el.classList.toggle('timer-pulsating', secondsLeft <= 5 && secondsLeft > 0);
     el.classList.toggle('error-text', secondsLeft <= 5);
   }
-  function startTimer() {
+  // The clock starts a second after the question shows (the server's starts_in;
+  // a question this screen just opened waits the whole second).
+  let timerLead = null;
+  function startTimer(wait) {
     stopTimer();
     timedOut = false;
     secondsLeft = HIVE_SECONDS;
     showSeconds();
     document.getElementById('hive_timer').hidden = false;
-    timerInterval = setInterval(() => {
-      secondsLeft--;
-      showSeconds();
-      if (secondsLeft <= 0) { setTimeout(stopTimer, 0); handleTimeUp(); }   // after the 00 (time-up tune)
-    }, 1000);
+    timerLead = setTimeout(() => {
+      timerInterval = setInterval(() => {
+        secondsLeft--;
+        showSeconds();
+        if (secondsLeft <= 0) { setTimeout(stopTimer, 0); handleTimeUp(); }   // after the 00 (time-up tune)
+      }, 1000);
+    }, Math.max(0, (wait === undefined ? 1 : wait) * 1000));
   }
   // A stopped timer is hidden: it shows only while it counts.
   function stopTimer() {
+    clearTimeout(timerLead);
     if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
     document.getElementById('timer').classList.remove('timer-pulsating');
     document.getElementById('hive_timer').hidden = true;
@@ -144,7 +153,9 @@
         body: new URLSearchParams({ room_id: roomId, team_name: team, answer: '', timed_out: '1' })
       }).then(r => r.json()).then(data => {
         if (!data.success) return;
+        if (data.result_seq) lastResultSeq = data.result_seq;
         opts.classList.add('is-timeout');            // ui.js: no "correct" chime for this
+        markAnswered(false, team);
         const correctBtn = buttons.find(b => b.textContent === data.correct_answer);
         if (correctBtn) correctBtn.classList.add('correct');
         document.getElementById('feedback').textContent = "Time's up | انتهى الوقت";
@@ -333,34 +344,111 @@
     if (cell) cell.classList.add('is-selected');
   }
 
+  // The cell just answered shows the result straight away: its team's colour when
+  // right, grey when wrong. That and the yellow border stay until the next question.
+  function markAnswered(correct, team) {
+    if (!lastCell) return;
+    const root = document.getElementById('hex_root');
+    lastCell.classList.add('is-answered');
+    lastCell.classList.toggle('is-wrong', !correct);
+    // The yellow ring is the cell itself; --tile fills the hexagon inside it (style.css).
+    if (correct) lastCell.style.setProperty('--tile', team === root.dataset.teamA ? root.dataset.colorA : root.dataset.colorB);
+  }
+
   function selectCell(e) {
     if (document.getElementById('hex_root').classList.contains('hive-won')) return;
     const idx = parseInt(e.target.dataset.index);
     if (isNaN(idx)) return;
+    if (currentCellIndex !== null || picking) return;      // one question at a time
     lastCell = e.target;
+    picking = true;
 
     fetch("{{ url_for('hex_select_cell') }}", {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
       body: new URLSearchParams({ room_id: roomId, cell_index: idx })
     }).then(r => r.json()).then(data => {
+      picking = false;
       if (!data.success) {
-        document.getElementById('feedback').textContent = data.message || 'Failed';
+        if (window.showModal && data.message) showModal(data.message);
         if (data.winner) showWinner(data.winner);
         return;
       }
+      showQuestion(idx, data.cell.question);
+    }).catch(() => { picking = false; });
+  }
 
-      currentCellIndex = idx;
-      markSelected(lastCell);
-      // The question in the Knowledge Columns format (brass edge, raised box).
-      const qText = document.getElementById('question_text');
-      qText.textContent = data.cell.question.question;
-      qText.classList.add('question-text');
-      qText.dir = 'auto';
-      renderOptions(data.cell.question.options || []);
-      document.getElementById('feedback').textContent = '';
-      startTimer();
+  // Put a cell's question on the stage and start its clock. Used for a cell picked
+  // on this screen and for one picked on a team's phone.
+  function showQuestion(idx, question, remaining, wait) {
+    currentCellIndex = idx;
+    lastCell = document.querySelector('#board .cell[data-index="' + idx + '"]');
+    markSelected(lastCell);
+    // The question in the Knowledge Columns format (brass edge, raised box).
+    const qText = document.getElementById('question_text');
+    qText.textContent = question.question;
+    qText.classList.add('question-text');
+    qText.dir = 'auto';
+    document.getElementById('options_container').classList.remove('is-timeout');
+    renderOptions(question.options || []);
+    document.getElementById('feedback').textContent = '';
+    document.getElementById('next_container').hidden = true;
+    startTimer(wait);
+    if (typeof remaining === 'number' && remaining < HIVE_SECONDS) { secondsLeft = Math.max(1, remaining); showSeconds(); }
+  }
+
+  // An answer given on a team's phone: show it here as if it was tapped on this screen.
+  function showRemoteResult(result) {
+    stopTimer();
+    const buttons = Array.from(document.querySelectorAll('#options_container .answer-option'));
+    buttons.forEach(b => { b.disabled = true; });
+    const timedOut = !result.answer;
+    if (timedOut) document.getElementById('options_container').classList.add('is-timeout');
+    const chosen = buttons.find(b => b.textContent === result.answer);
+    const correctBtn = buttons.find(b => b.textContent === result.correct_answer);
+    if (result.correct) { if (chosen) chosen.classList.add('correct'); }
+    else { if (chosen) chosen.classList.add('wrong'); if (correctBtn) correctBtn.classList.add('correct'); }
+    document.getElementById('feedback').textContent =
+      result.correct ? 'Correct! | صحيح' : timedOut ? "Time's up | انتهى الوقت" : 'Incorrect | خطأ';
+    markAnswered(result.correct, result.team);
+    document.getElementById('next_container').hidden = false;
+  }
+
+  // A phone took a team (the Hive's way of joining): its box shows it, with the
+  // join sound as in Survival. Not on the first draw.
+  let lastPhones = null;
+  function drawPhones(phones) {
+    if (!phones) return;
+    const root = document.getElementById('hex_root');
+    [['team-a-section', root.dataset.teamA], ['team-b-section', root.dataset.teamB]].forEach(([id, team]) => {
+      const icon = document.querySelector('#' + id + ' .team-phone');
+      if (icon) icon.hidden = !phones.includes(team);
     });
+    if (lastPhones && phones.some(team => !lastPhones.includes(team)) && window.AvirtaSFX) AvirtaSFX.play('join');
+    lastPhones = phones;
+  }
+
+  // Once a second: follow what the teams do from their phones.
+  function follow(state) {
+    if (!state || state.error) return;
+    drawPhones(state.phones);
+    const seq = state.last_result ? state.last_result.seq : 0;
+    if (lastResultSeq === null) lastResultSeq = seq;
+    refreshBoard(state);
+    const open = state.current_cell_index;
+    const resultUp = !document.getElementById('next_container').hidden;
+    if (open !== null && open !== undefined) {
+      if (seq !== lastResultSeq) lastResultSeq = seq;      // an answer this screen never showed: move on
+      if (!picking && (currentCellIndex !== open || resultUp) && state.grid[open].question) {
+        resetQuestion();
+        showQuestion(open, state.grid[open].question, state.seconds_left, state.starts_in);
+      }
+      return;
+    }
+    if (seq !== lastResultSeq) {
+      lastResultSeq = seq;
+      if (currentCellIndex !== null && !resultUp) showRemoteResult(state.last_result);
+    }
   }
 
   function renderOptions(options) {
@@ -403,6 +491,8 @@
         fb.textContent = data.message || 'Error.';
         return;
       }
+      if (data.result_seq) lastResultSeq = data.result_seq;
+      markAnswered(data.correct, team);
 
       if (data.correct) {
         btn.classList.add('correct');
@@ -426,12 +516,21 @@
   }
 
   function handleNextClick() {
+    resetQuestion();
+    fetch(`{{ url_for('hex_game_updates', room_id='__RID__') }}`.replace('__RID__', roomId))
+      .then(r => r.json()).then(state => refreshBoard(state));
+  }
+
+  // Clear the stage for the next cell.
+  function resetQuestion() {
     stopTimer();
     document.getElementById('options_container').classList.remove('is-timeout');
     currentCellIndex = null;
     markSelected(null);
-    fetch(`{{ url_for('hex_game_updates', room_id='__RID__') }}`.replace('__RID__', roomId))
-      .then(r => r.json()).then(state => refreshBoard(state));
+    document.querySelectorAll('#board .cell.is-answered').forEach(c => {
+      c.classList.remove('is-answered', 'is-wrong');
+      c.style.removeProperty('--tile');
+    });
 
     const qText = document.getElementById('question_text');
     qText.textContent = 'Select a cell to load a question | اختر خلية لعرض السؤال';
@@ -460,8 +559,12 @@
   });
   document.getElementById('next_button').addEventListener('click', handleNextClick);
 
-  // Initialize board and glow on page load
-  fetch(`{{ url_for('hex_game_updates', room_id='__RID__') }}`.replace('__RID__', roomId))
-    .then(r => r.json()).then(state => refreshBoard(state));
+  // Draw the board on page load, then keep following the game (a team may play from its phone).
+  function fetchState() {
+    return fetch(`{{ url_for('hex_game_updates', room_id='__RID__') }}`.replace('__RID__', roomId), { cache: 'no-store' })
+      .then(r => r.json()).then(follow).catch(() => {});
+  }
+  fetchState();
+  setInterval(fetchState, 1000);
 </script>
 {% endblock %}

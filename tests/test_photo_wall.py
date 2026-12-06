@@ -376,27 +376,29 @@ def test_admin_page_lists_saved_cards_and_generation_needs_a_category(client):
     assert res.status_code == 404
 
 
-def test_phones_mode_lets_a_typed_player_take_their_seat_but_never_the_hosts(client, store):
+def test_a_typed_player_is_taken_over_from_a_phone_but_never_the_host(client, store):
+    """Joining lists the players nobody controls; taking one over is immediate.
+    The host's own seat is never offered (see tests/test_player_phones.py)."""
     import app as app_module
     room = new_room(store, answering="phones")
-    host_room = new_room(store)
-    assert room.seat_can_be_claimed("Sara") and not room.seat_can_be_claimed("Ali")
-    assert not room.seat_can_be_claimed("Nobody") and not host_room.seat_can_be_claimed("Sara")
     app_module.game_rooms["photowall_t1"] = room
     try:
         client.get("/join_room")
         with client.session_transaction() as sess:
             token = sess["_csrf_token"]
-        join = lambda name: client.post("/join_room", data={"room_id": "photowall_t1", "player_name": name},  # noqa: E731
-                                        headers={"X-CSRFToken": token})
-        assert join("Sara").status_code == 302                       # takes the seat typed for her
+        page = client.get("/join/photowall_t1").get_data(as_text=True)
+        assert 'value="Sara"' in page and 'value="Ali"' not in page
+        claim = lambda name: client.post("/join/photowall_t1/claim", data={"seat": name},  # noqa: E731
+                                         headers={"X-CSRFToken": token})
+        assert claim("Ali").headers["Location"].endswith("/join/photowall_t1")   # the host's seat stays the host's
+        assert claim("Sara").headers["Location"].endswith("/player/photowall_t1")
         with client.session_transaction() as sess:
             assert sess["player_name"] == "Sara"
         assert room.players == ["Ali", "Sara"]                       # no second Sara
-        assert join("Ali").status_code == 200                        # the host's seat stays the host's
     finally:
         app_module.game_rooms.pop("photowall_t1", None)
         app_module.game_status_manager.cleanup_room_data("photowall_t1")
+        app_module.seat_registry.forget_room("photowall_t1")
 
 
 def test_a_photo_card_can_be_reported(client, store, monkeypatch):

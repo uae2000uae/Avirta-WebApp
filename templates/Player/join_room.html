@@ -1,0 +1,27 @@
+{# Joining, step one: the Room ID. A QR code or invite link carries it and skips this page. #}
+{% extends "base.html" %}
+{% from "_bi.html" import bi %}
+
+{% block title %}Avirta - Join a game{% endblock %}
+
+{% block content %}
+<div class="join-room-section">
+    <h1 class="page-title">{{ bi('Join a game', 'انضم إلى لعبة') }}</h1>
+    <p class="muted">Enter the Room ID from the host, or scan the QR code on the host's screen.</p>
+
+    {# novalidate: the server checks the field and answers inline, keeping what was typed. #}
+    <form action="{{ url_for('join_room') }}" method="post" class="join-form" novalidate>
+        <div class="field{% if error %} has-error{% endif %}">
+            <label for="room_id">Room ID</label>
+            <input type="text" id="room_id" name="room_id" required placeholder="e.g. 4cb4ce8c"
+                   value="{{ room_id|default('') }}" autocomplete="off" autocapitalize="off" spellcheck="false" autofocus
+                   {% if error %}aria-invalid="true" aria-describedby="room_id-error"{% endif %}>
+            {% if error %}<p class="field-error" id="room_id-error">{{ bi(error[0], error[1]) }}</p>{% endif %}
+        </div>
+        <div class="form-actions">
+            <button type="submit">{{ bi('Next', 'التالي') }}</button>
+            <a href="{{ url_for('index') }}" class="button secondary">{{ bi('Cancel', 'إلغاء') }}</a>
+        </div>
+    </form>
+</div>
+{% endblock %}

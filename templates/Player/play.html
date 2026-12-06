@@ -1,0 +1,66 @@
+{# The page a joined player plays from, on their own phone: made for a phone held
+   upright, and it works on its side too. The same page serves every game: it is
+   drawn and kept up to date by static/js/player.js from the "view" the game's
+   adapter gives it (contents/players/adapters.py).
+   Expects: room_id, seat, view. #}
+{% extends "gamebase.html" %}
+{% from "_bi.html" import bi %}
+
+{% block title %}Avirta - {{ view.title.split(' | ')[0] }}{% endblock %}
+
+{% block extra_head %}
+    <script src="{{ url_for('static', filename='js/player.js') }}" defer></script>
+{% endblock %}
+
+{% block game_name %}{{ bi(view.title.split(' | ')[0], view.title.split(' | ')[-1]) }}{% endblock %}
+
+{# Scores any time, and leaving (the player stays in the game for someone else). #}
+{% block game_menu %}
+    <button type="button" class="button" data-player-scores>{{ bi('Scores', 'النتائج') }}</button>
+    <form action="{{ url_for('player_leave', room_id=room_id) }}" method="post" class="inline-form" id="player-leave"
+          data-confirm="Stop playing from this phone? Your player stays in the game."
+          data-confirm-ar="التوقف عن اللعب من هذا الهاتف؟ يبقى لاعبك في اللعبة."
+          data-confirm-ok="Leave" data-confirm-ok-ar="مغادرة">
+        <button type="submit" class="button red-button">{{ bi('Leave Game', 'مغادرة اللعبة') }}</button>
+    </form>
+{% endblock %}
+
+{% block content %}
+<div class="player-page" id="player-page" data-room-id="{{ room_id }}"
+     data-state-url="{{ url_for('api_player', room_id=room_id) }}"
+     data-action-url="{{ url_for('api_player_action', room_id=room_id) }}"
+     data-home-url="{{ url_for('index') }}">
+    <h1 class="visually-hidden">{{ view.room_name }}</h1>
+
+    {# Who this phone plays, the scores button, and what is happening now. #}
+    <div class="player-head">
+        <p class="player-seat"><i class="fas fa-user" aria-hidden="true"></i> <strong dir="auto">{{ seat }}</strong></p>
+        <button type="button" class="button secondary player-scores-btn" data-player-scores><i class="fas fa-trophy" aria-hidden="true"></i> {{ bi('Scores', 'النتائج') }}</button>
+    </div>
+    <p class="player-status" id="player-status" role="status" aria-live="polite"></p>
+    <p class="player-out" id="player-out" role="status" hidden><i class="fas fa-heart-crack" aria-hidden="true"></i> {{ bi('You are out of lives. You can keep watching.', 'انتهت أرواحك. يمكنك متابعة اللعبة.') }}</p>
+
+    {# The same parts, in the same order and the same look as the host's screen:
+       the facts, the question and its options, the timer, then the buttons.
+       Who is the fastest: the button sits right under the question. #}
+    <div class="player-stage">
+        <table class="info-table" id="player-info" hidden><tbody></tbody></table>
+        <div id="player-question" class="section player-question" hidden></div>
+        <div id="player-buzz" hidden></div>
+        <div class="player-timer" id="player-timer" hidden>
+            <div class="timer-container"><p>Time remaining:</p><h4><span class="player-timer-count" id="player-timer-count">00</span></h4><p lang="ar" dir="rtl">الوقت المتبقي :</p></div>
+            <div class="timer-bar" id="player-timer-bar" aria-hidden="true"><span class="timer-bar-fill" id="player-timer-fill"></span></div>
+        </div>
+        <div class="player-actions" id="player-actions" hidden></div>
+        <div id="player-board" hidden></div>
+        {# The result of the last question, under the board. #}
+        <div id="player-flash" class="player-flash" role="status" hidden></div>
+    </div>
+
+    <div class="player-events">
+        <p class="muted">{{ bi('Game status', 'حالة اللعبة') }}</p>
+        <div class="status-updates" id="player-events"></div>
+    </div>
+</div>
+<script type="application/json" id="player-view">{{ view|tojson }}</script>
+{% endblock %}

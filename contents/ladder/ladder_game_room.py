@@ -9,7 +9,7 @@ ladder banks the pot automatically. Most banked points after the agreed number
 of rounds wins.
 """
 
-from contents.quiz_stage.quiz_room import QuizStageRoom, PHASE_ANSWER, PHASE_READY, action
+from contents.quiz_stage.quiz_room import QuizStageRoom, PHASE_ANSWER, PHASE_READY, action, bi_value
 
 
 class LadderGameRoom(QuizStageRoom):
@@ -27,6 +27,8 @@ class LadderGameRoom(QuizStageRoom):
     GAME_KEY = 'ladder'
     GAME_TITLE = 'The Ladder | السلّم'
     PLAY_ENDPOINT = 'ladder_play'
+    PLAYER_ACTIONS = ('show_question', 'choose', 'bank', 'climb')
+    SHOW_PROGRESS = False        # turns are counted by Round; no question count
 
     def __init__(self, room_id, name, host, categories=None, max_players=10,
                  question_types=None, time_limit=30, rounds=3):
@@ -46,8 +48,8 @@ class LadderGameRoom(QuizStageRoom):
         """Unanswered questions worth more than the rung the player stands on."""
         return [q for q in self.unanswered_questions() if q['points'] > self.last_points]
 
-    def _pick_question(self):
-        return self.lowest_points_question(self.higher_questions())
+    def _question_pool(self):
+        return self.higher_questions()
 
     def _bank(self, reason):
         player = self.current_player
@@ -75,7 +77,7 @@ class LadderGameRoom(QuizStageRoom):
     def _judged_actions(self):
         if self.turn_over:
             return [self.next_action()]
-        return [action('bank', f'Bank {self.pot} | احفظ النقاط', 'success'),
+        return [action('bank', bi_value('Bank', self.pot, 'احفظ النقاط', ar_first=False), 'success'),
                 action('climb', 'Climb | اصعد')]
 
     def _run_action(self, action_id, value):

@@ -119,6 +119,10 @@
     --t-2: 200ms;
     --t-3: 320ms;
     --ease: cubic-bezier(.2, .7, .2, 1);
+    --ease-back: cubic-bezier(.8, 0, .8, .3);   /* --ease played backwards: an exit that mirrors its entry */
+    /* Rule: every pop-up card is 90% solid, so the screen behind shows faintly through. */
+    --popup-bg: color-mix(in srgb, var(--surface) 90%, transparent);
+    --popup-raised: color-mix(in srgb, var(--raised) 90%, transparent);
 
     /* legacy names still read by inline scripts (gameplay JS) */
     --error-color: var(--danger);
@@ -320,12 +324,16 @@ footer p { margin: 0; }
     .site .actions { margin: var(--s-2) 0; }
 }
 
-/* Flash messages */
+/* Flash messages. Rule: a pop-up with no action button (a message that goes by
+   itself) sits at the bottom of the screen and looks and moves like the action
+   pop-ups (.action-notice); one with action buttons sits in the centre. */
 .flash-messages {
     position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
+    bottom: var(--s-4);
+    left: 50%;
+    width: min(94vw, 460px);
+    transform: translateX(-50%);
+    gap: var(--s-2);
     z-index: 1000;
     display: flex;
     flex-direction: column;
@@ -333,16 +341,19 @@ footer p { margin: 0; }
     pointer-events: none;
 }
 .flash-message {
-    margin: 0 auto;
-    padding: var(--s-1) var(--s-4);
-    max-width: min(640px, 92vw);
-    border-radius: 0 0 var(--r-4) var(--r-4);
-    background: var(--edge-hi), var(--surface);
+    margin: 0;
+    width: 100%;
+    padding: var(--s-2) var(--s-3);
+    border-radius: var(--r-6);
+    text-align: center;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+    background: var(--hairline) top / 100% 1px no-repeat, var(--popup-raised);
     outline: 1px solid var(--line);
     outline-offset: -1px;
     color: var(--text);
     pointer-events: auto;
-    animation: flash-in var(--t-3) var(--ease) backwards;
+    animation: notice-in var(--t-3) var(--ease);
     /* Visible until ui.js removes it (errors: until dismissed). A CSS delay
        would collapse to 0 under prefers-reduced-motion and hide it at once. */
     display: flex;
@@ -350,11 +361,11 @@ footer p { margin: 0; }
     gap: var(--s-2);
     pointer-events: auto;
 }
-.flash-message.is-leaving { animation: flash-out var(--t-3) var(--ease) forwards; }
+.flash-message.is-leaving { animation: notice-out var(--t-3) var(--ease-back) forwards; }   /* leaves the way it came, like .action-notice */
 .flash-message.success,
-.flash-message.result-correct { background: linear-gradient(var(--success-tint), var(--success-tint)), var(--surface); outline-color: var(--success); }
-.flash-message.error { background: linear-gradient(var(--danger-tint), var(--danger-tint)), var(--surface); outline-color: var(--danger); }
-.flash-message.warning { background: var(--veil-2), var(--surface); outline-color: var(--accent-1); }
+.flash-message.result-correct { background: linear-gradient(var(--success-tint), var(--success-tint)), var(--popup-raised); outline-color: var(--success); }
+.flash-message.error { background: linear-gradient(var(--danger-tint), var(--danger-tint)), var(--popup-raised); outline-color: var(--danger); }
+.flash-message.warning { background: var(--veil-2), var(--popup-raised); outline-color: var(--accent-1); }
 .flash-message.info { outline-color: var(--line-strong); }
 .flash-text { flex: 1; }
 .flash-close {
@@ -387,7 +398,9 @@ footer p { margin: 0; }
     outline-offset: -1px;
     transition: outline-color var(--t-1) var(--ease), background-color var(--t-1) var(--ease), color var(--t-1) var(--ease);
 }
-:where(button, .button):hover { outline-color: var(--accent-1); background-image: var(--veil); }
+:where(button, .button):hover { outline-color: var(--accent-1); background-image: var(--veil-2); }
+/* Hover is easy to see: the button also brightens. */
+:where(button, .button):hover:not(:disabled) { filter: brightness(1.14); }
 :where(button, .button):active { outline-color: var(--accent-1); background-image: var(--veil-2); }
 :where(button, .button):focus-visible { outline: 2px solid var(--accent-1); outline-offset: 2px; }
 :where(button, .button):disabled { cursor: not-allowed; }
@@ -616,7 +629,7 @@ input[type="file"] { border-style: dashed; cursor: pointer; }
     margin: 0;
     border-radius: var(--r-2);
     background: var(--raised);
-    border-left: 4px solid var(--accent-1);
+    border-left: 2px solid var(--accent-1);
 }
 .blue-box { padding: var(--s-3); }
 .green-box { padding: var(--s-1); border-left-color: var(--success); }
@@ -629,7 +642,7 @@ input[type="file"] { border-style: dashed; cursor: pointer; }
 .error-message, .warning-message {
     padding: var(--s-2) var(--s-3);
     border-radius: var(--r-4);
-    border-inline-start: 4px solid var(--danger);
+    border-inline-start: 2px solid var(--danger);
     background: var(--danger-tint);
     color: var(--text);
 }
@@ -700,15 +713,20 @@ input[type="file"] { border-style: dashed; cursor: pointer; }
 }
 .modal.fade-out { animation: fade-out var(--t-2) var(--ease) forwards; pointer-events: none; }
 .modal-content {
-    position: relative;
+    position: absolute;             /* the centre of the screen, like every pop-up */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-height: calc(100dvh - 2 * var(--s-4));
+    overflow-y: auto;
     width: 80%;
     max-width: 500px;
-    margin: 15% auto;
+    margin: 0;
     padding: var(--s-4) var(--s-4) var(--s-4);
     border-radius: var(--r-6);
     text-align: center;
     color: var(--text);
-    background: var(--hairline) top / 100% 1px no-repeat, var(--surface);
+    background: var(--hairline) top / 100% 1px no-repeat, var(--popup-bg);
     outline: 1px solid var(--line);
     outline-offset: -1px;
     animation: modal-in var(--t-3) var(--ease);
@@ -729,6 +747,7 @@ input[type="file"] { border-style: dashed; cursor: pointer; }
 
 /* Git push progress modal (admin) */
 .modal-overlay { position: fixed; inset: 0; z-index: 10000; display: none; align-items: center; justify-content: center; background: var(--overlay); }
+.modal-overlay[style*="block"] { display: flex !important; }    /* opened as a block: still centred */
 .modal-container {
     display: flex;
     flex-direction: column;
@@ -737,7 +756,7 @@ input[type="file"] { border-style: dashed; cursor: pointer; }
     padding: var(--s-4);
     border-radius: var(--r-6);
     color: var(--text);
-    background: var(--hairline) top / 100% 1px no-repeat, var(--surface);
+    background: var(--hairline) top / 100% 1px no-repeat, var(--popup-bg);
     outline: 1px solid var(--line);
     outline-offset: -1px;
     animation: modal-in var(--t-3) var(--ease);
@@ -759,7 +778,7 @@ input[type="file"] { border-style: dashed; cursor: pointer; }
     padding: var(--s-4) var(--s-4) var(--s-3);
     border-radius: var(--r-6);
     color: var(--text);
-    background: linear-gradient(var(--danger), var(--danger)) top / 100% 2px no-repeat, var(--surface);
+    background: linear-gradient(var(--danger), var(--danger)) top / 100% 2px no-repeat, var(--popup-bg);
     outline: 1px solid var(--line);
     outline-offset: -1px;
     animation: modal-in var(--t-3) var(--ease);
@@ -909,7 +928,7 @@ input[type="file"] { border-style: dashed; cursor: pointer; }
     border-radius: var(--r-3);
     text-align: center;
     background: var(--raised);
-    border-left: 5px solid var(--accent-1);
+    border-left: 2px solid var(--accent-1);
 }
 .stat-card h3 { margin-top: 0; font-size: 1rem; color: var(--muted); }
 .stat-value { margin: var(--s-2) 0; font-size: 2rem; font-weight: bold; color: var(--text); }
@@ -1214,7 +1233,7 @@ input[type="file"] { border-style: dashed; cursor: pointer; }
     line-height: 1.5;
     color: var(--text);
     background: var(--raised);
-    border-inline-start: 4px solid var(--accent-1);
+    border-inline-start: 2px solid var(--accent-1);
 }
 .ai-status.ok { background: var(--success-tint); border-inline-start-color: var(--success); }
 .ai-status.warn { background: var(--tint-2); border-inline-start-color: var(--accent-1); }
@@ -1391,7 +1410,7 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
     background: var(--edge-hi), var(--surface);
     outline: 1px solid var(--line);
     outline-offset: -1px;
-    border-inline-start: 3px solid var(--accent-1);
+    border-inline-start: 2px solid var(--accent-1);
     transition: opacity var(--t-2) var(--ease);
 }
 .ai-q.is-off { opacity: .5; border-inline-start-color: var(--line); }
@@ -1630,7 +1649,8 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
     outline: 1px solid transparent;
     outline-offset: -1px;
 }
-.question-button:hover, .question-button:active { outline-color: var(--accent-1); background: var(--veil-2), var(--accent); }
+.question-button:hover, .question-button:active { outline: 2px solid var(--accent-ink); outline-offset: -2px; background: var(--veil-2), var(--accent); }
+.question-button:hover:not(:disabled) { filter: brightness(1.2); }
 .question-button:disabled { color: var(--muted); background: var(--raised); outline-color: var(--line); cursor: default; }
 /* Phones: up to 7 columns share the screen width instead of scrolling sideways.
    Desktop sizes above are unchanged. */
@@ -1642,8 +1662,24 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
     .question-box { padding: 2px 1px; }
     .question-button { font-size: 14px; }
 }
-/* The question just tapped: a yellow border while its page opens. */
-.question-button.is-picked, .question-button.is-picked:hover { outline: 1.5px solid var(--select); outline-offset: 0; }
+/* The primary frame: an inner border painted with the primary colour itself
+   (the brass gradient of the primary buttons), drawn inside the box so nothing
+   moves. Used for the question just picked, the action pop-ups, the picked
+   Photo Wall tile and the buzz panel. */
+button.question-button.is-picked, .action-notice, .player-board .photo-tile.is-picked { position: relative; }
+button.question-button.is-picked::after, .action-notice::after, .player-board .photo-tile.is-picked::after {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+    border: 2px solid transparent; background: var(--accent) border-box;
+    -webkit-mask: linear-gradient(#000 0 0) padding-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor; mask-composite: exclude;
+}
+/* The question just picked, for a second, the same on the host's board and on
+   every phone, before anything of the question shows: the primary frame on a
+   dark face, so the frame stands out. */
+button.question-button.is-picked.is-picked, button.question-button.is-picked.is-picked:hover,
+.player-board button.question-button.is-picked.is-picked {
+    color: var(--accent-ink); background: var(--surface); outline: none; filter: none;
+}
 /* Double points: available questions turn green, in regular weight. */
 .question-button.doubled:not(:disabled) {
     color: var(--on-status);
@@ -1680,7 +1716,7 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
     padding: var(--s-1) var(--s-2);
     border-radius: var(--r-2);
     background: var(--surface);
-    border-left: 3px solid var(--line);
+    border-left: 2px solid var(--line);
     animation: fade-in var(--t-2) var(--ease);
 }
 .status-success { color: var(--success); background: var(--success-tint); border-left-color: var(--success); }
@@ -1704,7 +1740,7 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
     font-size: 24px;
     color: var(--text);
     background: var(--raised);
-    border-left: 5px solid var(--accent-1);
+    border-left: 2px solid var(--accent-1);
 }
 .option-button {
     display: flex;
@@ -1759,10 +1795,12 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
 .life.lost { color: var(--muted); }
 /* Player table: the row of the player whose turn it is is highlighted (no
    leader styling on the first row: Survival has no ranking). */
-.turn-table tbody tr:first-child td { font-weight: normal; color: inherit; }
-.turn-table tbody tr.is-turn td { font-weight: bold; color: var(--text); background: var(--tint-2); }
-.turn-table tbody tr.is-turn td:first-child { border-inline-start: 3px solid var(--accent-1); }
-.turn-table tbody tr.is-out td { color: var(--muted); }
+/* Score tables in the games are not rankings: the first row is not "1st
+   place". The gold row is the player whose turn it is (Fastest: who clicked first). */
+.leaderboard-table.turn-table tbody tr:first-child td { font-weight: normal; color: inherit; }
+.leaderboard-table.turn-table tbody tr.is-turn td { font-weight: bold; color: var(--accent-ink); background: var(--tint-2); }
+.turn-table tbody tr.is-turn td:first-child { border-inline-start: 2px solid var(--accent-1); }
+.leaderboard-table.turn-table tbody tr.is-out td { color: var(--muted); }
 /* Turn / category / points: a transparent three-column table. English title
    left, value centre, Arabic title right. */
 .info-table { width: 100%; margin: 0 0 var(--s-2); border-collapse: collapse; table-layout: fixed; background: transparent; }
@@ -1794,6 +1832,7 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
 .level-bar { height: 24px; border-radius: var(--r-2); background: var(--raised); outline: 1px solid var(--line); outline-offset: -1px; }
 .level-bar.is-lit { background: var(--level-color); outline-color: transparent; }
 .level-gauge.no-points .level-bar { height: 12px; }
+.info-table .level-gauge { margin: 0; }   /* the phone's Difficulty row */
 .level-points {
     display: flex; align-items: center; justify-content: center;
     font-size: var(--fs-2); font-weight: bold; line-height: 1; color: var(--level-ink);
@@ -1808,7 +1847,7 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
     --level-color: var(--level-1);
     display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
     width: 100%; min-height: 56px; margin: 0; padding: var(--s-1);
-    border: 0; border-bottom: 6px solid var(--level-color); border-radius: var(--r-4); cursor: pointer;
+    border: 0; border-bottom: 2px solid var(--level-color); border-radius: var(--r-4); cursor: pointer;
     color: var(--text); background: var(--edge-hi), var(--raised); outline: 1px solid var(--line); outline-offset: -1px;
 }
 .photo-tile[data-level="2"] { --level-color: var(--level-2); }
@@ -1903,13 +1942,19 @@ html.fit-stage .quiz-page #stage-question:has(.photo-frame) .level-points { font
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) .photo-credit { margin: 0; }
 html.fit-stage .quiz-page .quiz-stage .form-actions { margin-top: var(--s-1); }
 html.fit-stage .quiz-page .photo-wall-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; }
-html.fit-stage .quiz-page .photo-tile { flex-direction: row; gap: var(--s-1); min-height: 30px; padding: 2px; border-bottom-width: 4px; }
+html.fit-stage .quiz-page .photo-tile { flex-direction: row; gap: var(--s-1); min-height: 30px; padding: 2px; border-bottom-width: 2px; }
 html.fit-stage .quiz-page .photo-tile-number { font-size: var(--fs-4); }
 html.fit-stage .quiz-page .photo-tile-note { display: none; }   /* the colour already shows the difficulty */
 /* Answer options: one row of equal-width buttons. The widths stay put; a long
    answer wraps and the row grows taller instead. */
 .quiz-page .form-options { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: var(--s-2); align-items: stretch; margin-bottom: var(--s-2); }
 .quiz-page .option-button { width: 100%; max-width: none; margin: 0; white-space: normal; overflow-wrap: anywhere; }
+/* Phones: answer boxes two to a row in every game (Columns and The Hive have their own rules). */
+@media (max-width: 640px) {
+    .quiz-page .form-options { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .form-options:has(> .button-no-hover) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-2); }
+    .form-options > .button-no-hover { width: auto; max-width: none; min-width: 0; margin: 0; overflow-wrap: anywhere; }
+}
 /* The room title stays on top; host, room id and question count are the line under it. */
 .quiz-page .fastest-head { flex-direction: column; align-items: center; }
 .quiz-body { display: flex; flex-direction: column; gap: var(--s-2); }
@@ -1948,14 +1993,32 @@ html.fit-stage .quiz-page .photo-tile-note { display: none; }   /* the colour al
 .quiz-photowall #stage-actions .button { padding: 4px 12px; font-size: var(--fs-2); white-space: nowrap; }
 html.fit-stage .quiz-photowall .option-button { font-size: var(--fs-2); line-height: 1.25; }
 html.fit-stage .quiz-photowall .question-text { font-size: var(--fs-3); }
-@media (min-width: 900px) {
-    html:not(.fit-stage) .quiz-photowall #stage-question:has(.photo-frame) { display: grid; grid-template-columns: minmax(0, 46%) minmax(0, 1fr); column-gap: var(--s-3); align-items: start; }
-    html:not(.fit-stage) .quiz-photowall #stage-question:has(.photo-frame) > * { grid-column: 2; }
-    html:not(.fit-stage) .quiz-photowall #stage-question > .photo-frame { grid-column: 1; grid-row: 1 / span 7; width: 100%; height: auto; max-height: 360px; margin: 0; }
-    html:not(.fit-stage) .quiz-photowall #stage-question:has(.photo-frame) > #stage-photo-note { grid-column: 1; grid-row: 8; margin-top: var(--s-1); }
-    html:not(.fit-stage) .quiz-photowall #stage-question:has(.photo-frame) .form-options { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    html:not(.fit-stage) .quiz-photowall #stage-question:has(.photo-frame) .level-row { grid-template-columns: max-content minmax(0, 1fr) max-content; padding-inline: 0; font-size: var(--fs-2); }
+/* Photo Wall host, with a photo open (quizstage.js sets .has-photo). */
+@media (min-width: 700px) {
+    /* While a photo is open the question card takes the whole width; the game
+       card and the scores slide out to the left (and back when it closes). */
+    html:not(.fit-stage) .quiz-photowall .quiz-body.has-photo { grid-template-columns: minmax(0, 1fr); }
+    html:not(.fit-stage) .quiz-photowall .quiz-body.has-photo > .quiz-side { display: none; }
+    /* The photo takes the left half of the card from top to bottom; everything
+       else (turn, category, difficulty, question, answers, hint, buttons) is on the right. */
+    html:not(.fit-stage) .quiz-photowall .has-photo > .quiz-stage:has(.photo-frame) { display: grid; grid-template-columns: minmax(0, 50%) minmax(0, 1fr); column-gap: var(--s-3); align-content: start; }
+    html:not(.fit-stage) .quiz-photowall .has-photo > .quiz-stage:has(.photo-frame) > *, html:not(.fit-stage) .quiz-photowall .has-photo #stage-question:has(.photo-frame) > * { grid-column: 2; }
+    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question:has(.photo-frame) { display: contents; }
+    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question > .photo-frame { grid-column: 1; grid-row: 1 / span 12; align-self: stretch; width: 100%; height: auto; min-height: min(62vh, 560px); max-height: none; aspect-ratio: auto !important; margin: 0; }
+    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question > .photo-frame img { position: absolute; inset: 0; }   /* fills the card height, never sets it */
+    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question:has(.photo-frame) .form-options { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question:has(.photo-frame) .level-row { grid-template-columns: max-content minmax(0, 1fr) max-content; padding-inline: 0; font-size: var(--fs-2); }
 }
+/* The card grows and shrinks fast (a view transition, quizstage.js). */
+.quiz-photowall .quiz-stage { view-transition-name: pw-stage; }
+.quiz-photowall .quiz-side { view-transition-name: pw-side; }
+html.vt-photo::view-transition-old(pw-side):only-child { animation: pw-side-out 200ms var(--ease) both; }
+html.vt-photo::view-transition-new(pw-side):only-child { animation: pw-side-in 200ms var(--ease) both; }
+@keyframes pw-side-out { to { transform: translateX(-110%); opacity: 0; } }
+@keyframes pw-side-in { from { transform: translateX(-110%); opacity: 0; } }
+::view-transition-group(pw-stage), ::view-transition-group(pw-side) { animation-duration: 200ms; animation-timing-function: var(--ease); }
+html.vt-photo::view-transition-old(root), html.vt-photo::view-transition-new(root),
+html.vt-photo::view-transition-new(brand-mark) { animation: none; }   /* only the card moves: no page fade, no logo spin */
 .quiz-body > .section { margin: 0; }
 .quiz-stage > h2 { margin-top: 0; }
 /* Phone landscape (html.fit-stage, set by ui.js): the stage and the player
@@ -2017,6 +2080,14 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
 .fastest-timer-row .form-actions { flex-basis: auto; margin: 0; padding: 0; background: none; outline: none; }
 .fastest-players { margin: 0; padding: var(--s-2); }
 .fastest-players h4, .fastest-players .h4-like { margin: 0 0 var(--s-2); font-size: 1em; }
+/* Fastest: the award buttons sit in the question card, under the answer. */
+.fastest-award { margin-top: var(--s-2); }
+.fastest-award .h4-like { margin: 0 0 var(--s-2); font-size: 1em; }
+.fastest-award .form-group-inline-grid { gap: var(--s-2); grid-template-columns: repeat(auto-fit, minmax(110px, 200px)); justify-content: center; }
+.fastest-award .no-one-button { min-width: 140px; padding: var(--s-1) var(--s-4); border-radius: var(--r-5); font-size: 16px; font-weight: bold; line-height: inherit; min-height: 40px; }
+/* Fastest: the question card, then "clicked first" in a card of its own. */
+.quiz-main { display: flex; flex-direction: column; gap: var(--s-2); min-width: 0; }
+.quiz-main > .section { margin: 0; }
 .fastest-players .form-group-inline-grid { gap: var(--s-2); grid-template-columns: repeat(auto-fit, minmax(110px, 200px)); justify-content: center; }
 /* "No one" matches the name buttons: same pill shape and height. */
 .fastest-players .no-one-button { min-width: 140px; padding: var(--s-1) var(--s-4); border-radius: var(--r-5); font-size: 16px; font-weight: bold; line-height: inherit; min-height: 40px; }
@@ -2038,6 +2109,8 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
 /* A timer shows only while it runs: hidden before it starts and once time is up. */
 .timer-off > .timer-container, .timer-off > .timer-bar, .timer-container.timer-off { display: none; }
 .fastest-timer-row[hidden] { display: none; }    /* the Hive hides the whole row */
+.stage-timer-bar { margin: 0 auto var(--s-2); }
+.stage-timer-bar.timer-off { display: none; }
 /* Knowledge Columns: the time-up line that takes the timer's place (like the Hive's). */
 .timeup-note { margin: var(--s-2) 0; text-align: center; font-weight: bold; color: var(--accent-ink); animation: title-in 320ms var(--ease) backwards; }
 #timer.error-text, .timer #time-left.error-text { color: var(--danger); }   /* the last 5 seconds */
@@ -2110,7 +2183,7 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
     content: ""; position: absolute; left: 5px; right: 5px; top: 50%; height: 2px;
     border-radius: 2px; background: currentColor; transform: rotate(-35deg);
 }
-.tool-icon.is-used + .tool-caption { opacity: .5; text-decoration: line-through; }
+.tool-icon.is-used + .tool-caption { opacity: .5; }     /* used: faded, the words stay whole */
 @media (prefers-reduced-motion: reduce) { .tool-icon, .tool-icon:hover:not(:disabled) { transition: none; transform: none; } }
 
 /* Report flag */
@@ -2192,7 +2265,7 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
     border-radius: var(--r-6);
     text-align: center;
     color: var(--text);
-    background: var(--hairline) top / 100% 1px no-repeat, var(--surface);
+    background: var(--hairline) top / 100% 1px no-repeat, var(--popup-bg);
     outline: 1px solid var(--line);
     outline-offset: -1px;
     animation: modal-in var(--t-3) var(--ease);
@@ -2226,7 +2299,7 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
     padding: var(--s-4) var(--s-4) var(--s-3);
     border-radius: var(--r-6);
     color: var(--text);
-    background: var(--hairline) top / 100% 1px no-repeat, var(--surface);
+    background: var(--hairline) top / 100% 1px no-repeat, var(--popup-bg);
     outline: 1px solid var(--line);
     outline-offset: -1px;
     animation: modal-in var(--t-3) var(--ease);
@@ -2278,29 +2351,38 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
     margin: 0 auto;
     padding: 0;
 }
-#hex_root .game-board-section { flex: 0 0 300px; width: 300px; height: 270px; transform: translateY(-20px); }
+/* The hive is drawn at 300 x 270 and shown 10% larger (--hive-scale); its gaps
+   are drawn at 2px / 1.1, so they are 2px on the screen. The margins hand the
+   extra size back to the layout (small phones shrink it instead, below). */
+#hex_root .game-board-section {
+    --hive-scale: 1.1;
+    flex: 0 0 300px; width: 300px; height: 270px;
+    transform: translateY(-8px) scale(var(--hive-scale));
+    transform-origin: 50% 0;
+    margin: 10px calc(-150px * (1 - var(--hive-scale))) calc(-270px * (1 - var(--hive-scale)));
+}
 #hex_root .team-color-bar { display: flex; gap: 8px; width: 300px; margin: 10px auto 0; transform: translateY(-10px); }
 #hex_root .team-section { flex: 1; margin: 0; padding: 8px 12px; font-size: 14px; font-weight: bold; text-align: center; color: #fff; }
 #hex_root .active-glow { animation: turn-pulse 1.6s var(--ease) infinite; }
 #hex_root .board {
     display: grid;
-    grid-template-columns: repeat(5, 52px);
+    grid-template-columns: repeat(5, 53.18px);
     justify-content: center;
-    gap: 3px;
+    gap: 1.818px;                 /* 2px on screen at 1.1x, also along the slanted sides (margin-top below) */
     max-width: 360px;
     margin: 20px auto;
     transform: translateY(-30px);
 }
 #hex_root .cell {
     position: relative;
-    width: 52px;
-    height: 60px;
+    width: 53.18px;               /* one 55px step less the gap, so the hive still meets its edges */
+    height: 61.9px;
     transform: translateX(-13px);
     clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
-    line-height: 60px;
+    line-height: 61.9px;
     font-weight: bold;
     text-align: center;
-    color: #fff;
+    color: #000;                  /* points in black; white once a team colours the cell */
     background: var(--tile);
     cursor: pointer;
     transition: background-color var(--t-2) var(--ease);
@@ -2318,6 +2400,8 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
 #hex_root.hive-winning .cell.active-glow:not(.win-path) { animation-duration: .8s; }
 @keyframes hive-path { to { filter: brightness(1.5) saturate(1.15); } }
 #hex_root .team-section.team-won { outline: 2px solid var(--accent-1); outline-offset: 2px; }
+#hex_root .team-phone { margin-inline-start: 4px; font-size: .9em; }
+#hex_root .team-phone[hidden] { display: none; }   /* Font Awesome would show it */
 /* .winner-popup is the same pop-up for the other games (static/js/quizstage.js). */
 .hive-win, .winner-popup {
     position: fixed; inset: 0; z-index: 2500;
@@ -2326,6 +2410,8 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
     animation: page-in var(--t-2) var(--ease) backwards;
 }
 .hive-win .winner-banner, .winner-popup .winner-banner { width: min(92vw, 560px); margin: 0; }
+/* In a pop-up the card is 90% solid like every pop-up; its brass edge stays solid. */
+.hive-win .winner-banner, .winner-popup .winner-banner { border-color: var(--accent-1); background: var(--popup-bg); }
 .hive-win .winner-score { display: flex; align-items: center; justify-content: center; gap: var(--s-2); flex-wrap: wrap; }
 .hive-win-swatch { width: 14px; height: 14px; border-radius: 50%; outline: 1px solid var(--line); }
 .hive-team-swatch { display: inline-block; width: 12px; height: 12px; margin-inline-end: 6px; border-radius: 50%; vertical-align: -1px; outline: 1px solid var(--line); }
@@ -2348,9 +2434,9 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
 }
 #hex_root .cell:hover, #hex_root .cell:active { background-image: linear-gradient(rgb(255 255 255 / .22), rgb(255 255 255 / .22)) !important; }
 #hex_root .cell:nth-child(n+6):nth-child(-n+10),
-#hex_root .cell:nth-child(n+16):nth-child(-n+20) { transform: translateX(14px); margin-top: -15px; }
+#hex_root .cell:nth-child(n+16):nth-child(-n+20) { transform: translateX(14.5px); margin-top: -15.718px; }
 #hex_root .cell:nth-child(n+11):nth-child(-n+15),
-#hex_root .cell:nth-child(n+21):nth-child(-n+25) { transform: translateX(-13px); margin-top: -15px; }
+#hex_root .cell:nth-child(n+21):nth-child(-n+25) { transform: translateX(-13px); margin-top: -15.718px; }
 #hex_root .question-section {
     flex: 1 1 280px;
     min-width: 280px;
@@ -2388,10 +2474,10 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
 #hex_root #question_text:not(.question-text) { margin: 12px 0; }   /* the "select a cell" note: centred in the card */
 #hex_root #next_container { align-self: center; text-align: center; }
 #hex_root .hive-end { margin-top: 20px; text-align: center; }
-/* Unclaimed cells wear the primary button brass, with its dark text. */
-#hex_root .cell[aria-disabled="false"] { color: var(--on-accent); }
+/* Unclaimed cells wear the primary button brass, with black points. */
+#hex_root .cell[aria-disabled="false"] { color: #000; }
 #hex_root .cell[aria-disabled="false"]:hover, #hex_root .cell[aria-disabled="false"]:active { background-image: linear-gradient(rgb(255 255 255 / .22), rgb(255 255 255 / .22)), var(--accent) !important; }
-#hex_root .cell:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+#hex_root .cell:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 /* The cell whose question is open: a yellow ring inside the hexagon (an
    outline would be cut off by the hexagon's clip-path). */
 #hex_root .cell.is-selected, #hex_root .cell.is-selected:hover, #hex_root .cell.is-selected:active { background: var(--select) !important; }
@@ -2402,10 +2488,14 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
         linear-gradient(180deg, transparent 40%, rgb(0 0 0 / .26)),
         var(--tile);
 }
+/* The answer is in: inside the ring the cell takes its team's colour (set as
+   --tile by thehive/play.html), or grey after a wrong answer. */
+#hex_root .cell[aria-disabled="true"], #hex_root .cell.is-answered { color: #fff; }
+#hex_root .cell.is-answered.is-wrong { --tile: #5f6873; color: #000; }   /* the darker gray, in both themes */
 /* Team name boxes: rounded each, and the team whose turn it is wears a
    bright border in its own colour. */
 #hex_root .team-section { border-radius: 6px; }
-#hex_root .team-section.is-turn { outline: 3px solid var(--team, var(--accent-1)); outline-offset: 2px; }
+#hex_root .team-section.is-turn { outline: 2px solid var(--team, var(--accent-1)); outline-offset: 2px; }
 #hex_root .cell[aria-disabled="true"] { cursor: default; }
 @media (max-width: 700px) and (orientation: portrait) {
     #hex_root .game-container { flex-direction: column; align-items: center; }
@@ -2422,35 +2512,35 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
    shape and position; the negative margins hand back the space it no longer
    needs, so the board stays centred. */
 @media (max-width: 360px) {
-    #hex_root .game-board-section {
-        --hive-scale: .86;
-        transform: translateY(-20px) scale(var(--hive-scale));
-        transform-origin: 50% 0;
-        margin: 10px calc(-150px * (1 - var(--hive-scale))) calc(-270px * (1 - var(--hive-scale)));
-    }
+    #hex_root .game-board-section { --hive-scale: .86; }
 }
 @media (max-width: 330px) { #hex_root .game-board-section { --hive-scale: .8; } }
+/* The blue team's edges: one piece per cell step (53px cell + 2px gap), side by
+   side with no gap, each filling the notch between two cells' points. */
 #hex_root .board-edge {
     display: grid;
-    grid-template-columns: repeat(5, 52px);
+    grid-template-columns: repeat(5, 55px);
     justify-content: center;
-    gap: 3px;
+    gap: 0;
     max-width: 360px;
     margin: 20px auto -20px;
     transform: translateX(14.5px) translateY(-18px);
 }
 #hex_root .top-edge, #hex_root .top-edge-end, #hex_root .bottom-edge, #hex_root .bottom-edge-end {
-    width: 52px;
+    width: 55px;
     height: 20px;
     background: steelblue;
     pointer-events: none;
 }
-#hex_root .top-edge, #hex_root .top-edge-end { transform: translateY(0px); }
-#hex_root .bottom-edge, #hex_root .bottom-edge-end { transform: translateY(-44px); }
-#hex_root .top-edge { clip-path: polygon(100% 0%, 100% 25%, 50% 100%, 50% 100%, 0% 25%, 0% 0%); }
+/* 2px clear of the cells' slanted sides, like the gaps between cells. */
+#hex_root .top-edge, #hex_root .top-edge-end { transform: translateY(0.93px); }
+#hex_root .bottom-edge, #hex_root .bottom-edge-end { transform: translateY(-44.93px); }
+/* Each middle piece reaches 1px into the next one, so no seam shows where they meet. */
+#hex_root .top-edge, #hex_root .bottom-edge { width: 56px; }
+#hex_root .top-edge { clip-path: polygon(0 0, 56px 0, 56px 5px, 55px 5px, 27.5px 20px, 0 5px); }
 #hex_root .top-edge-end { clip-path: polygon(50% 0%, 63.5% 25%, 80% 55%, 50% 100%, 0% 25%, 0% 0%); }
-#hex_root .bottom-edge { clip-path: polygon(50% 0%, 100% 75%, 100% 100%, 0% 100%, 0% 100%, 0% 75%); }
-#hex_root .bottom-edge-end { clip-path: polygon(50% 0%, 78% 43%, 44% 100%, 44% 100%, 0% 100%, 0% 75%); }
+#hex_root .bottom-edge { clip-path: polygon(27.5px 0, 55px 15px, 56px 15px, 56px 20px, 0 20px, 0 15px); }
+#hex_root .bottom-edge-end { height: 24px; transform: translateY(-48.93px); clip-path: polygon(0 19px, 29.45px 2.93px, 43px 11.15px, 24.2px 24px, 0 24px); }
 #hex_root .board-side-edge {
     position: absolute;
     top: auto;
@@ -2459,14 +2549,16 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
     display: grid;
     grid-template-columns: repeat(2, 52px);
     justify-content: center;
-    gap: 30px 168px;
+    gap: 29.92px 168px;           /* rows two cell rows apart (96px) with the 66.08px cut-outs */
     max-width: 400px;
     transform: translateX(-2px) translateY(-13px);
     pointer-events: none;
 }
 #hex_root .side-edge-barL, #hex_root .side-edge-barR { position: relative; width: 31px; height: 268px; cursor: none; }
 #hex_root .side-edge-barL { transform: translateX(43px) translateY(13px); background: darkred; clip-path: polygon(54% 4.8%, 100% 8.5%, 100% 91.5%, 50% 95%, 0% 91.5%, 0% 8.5%); }
-#hex_root .side-edge-barR { transform: translateX(-18px) translateY(13px); background: red; clip-path: polygon(100% 0.5%, 100% 0%, 100% 100%, 100% 99.5%, 0% 93%, 0% 7%); }
+/* The left bar reaches in to the indented rows (2 and 4) between the first and
+   last rows' centres; the hexagon cut-outs then leave it 2px from every cell. */
+#hex_root .side-edge-barR { width: 60px; transform: translateX(-18px) translateY(13px); background: red; clip-path: polygon(31px 0, 31px 39px, 60px 39px, 60px 231px, 31px 231px, 31px 100%, 0 93%, 0 7%); }
 /* The team edges and the team bar get the same light, so the board reads as
    one raised piece. */
 #hex_root .top-edge, #hex_root .top-edge-end, #hex_root .bottom-edge, #hex_root .bottom-edge-end,
@@ -2475,16 +2567,18 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
 }
 #hex_root .side-edge-barL { background-image: linear-gradient(90deg, rgb(0 0 0 / .22), transparent 50%, rgb(255 255 255 / .2)); }
 #hex_root .side-edge-barR { background-image: linear-gradient(90deg, rgb(255 255 255 / .2), transparent 50%, rgb(0 0 0 / .22)); }
+/* Hexagon cut-outs in the red bars around the side cells: the cell grown by
+   the gap on every side (56.82 x 66.08 for a 53.18 x 61.9 cell), centred on it. */
 #hex_root .side-edge-1, #hex_root .side-edge-2 {
     position: relative;
-    width: 58px;
-    height: 66px;
+    width: 56.82px;
+    height: 66.08px;
     cursor: none;
     background: var(--bg);
     clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
 }
-#hex_root .side-edge-1 { transform: translateX(0px); }
-#hex_root .side-edge-2 { transform: translateX(27px) translateY(48px); }
+#hex_root .side-edge-1 { transform: translate(0.59px, 0.95px); }
+#hex_root .side-edge-2 { transform: translate(28.09px, 48.95px); }
 
 /* 7.6 Phone landscape: fit the whole game stage to the screen.
    ui.js adds html.fit-stage on game pages when the viewport is a short
@@ -2517,6 +2611,14 @@ html.fit-stage body.game > .container {
 .bi-sep { margin-inline: .3em; opacity: .55; }
 .bi-stack { display: inline-flex; flex-direction: column; align-items: center; line-height: 1.3; }
 .bi-stack .bi-ar { font-size: .88em; }
+/* A long sentence: English, then Arabic on the next line. */
+.bi-lines { display: inline-block; line-height: 1.35; }
+/* A short title with a name or number in it: English left, value in the middle, Arabic right. */
+.bi-value { display: inline-flex; align-items: baseline; justify-content: space-between; gap: .6em; width: 100%; }
+.bi-value .bi-en { text-align: left; }
+.bi-value .bi-val { font-weight: bold; text-align: center; }
+.bi-value .bi-ar { text-align: right; }
+.bi-value.bi-ar-first { flex-direction: row-reverse; }   /* what a player did: Arabic at the left, English at the right */
 
 /* Skip link: first focus stop on site pages. */
 .skip-link {
@@ -2530,12 +2632,11 @@ html.fit-stage body.game > .container {
 /* Destructive actions sit inside a POST form without becoming a card. */
 form.inline-form { display: contents; }
 
-/* Used tools: struck through and quiet, same geometry as when available. */
-.is-used, .is-used:disabled { opacity: .45; text-decoration: line-through; text-decoration-thickness: 2px; cursor: not-allowed; }
-.is-used .bi-ar { text-decoration: line-through; }
+/* Used tools: quiet, same geometry as when available. The text is never struck through. */
+.is-used, .is-used:disabled { opacity: .45; cursor: not-allowed; }
 
 /* Confirm dialog (ui.js) reuses .modal / .modal-content. */
-.confirm-dialog .modal-content { margin: 12vh auto; }
+
 .confirm-dialog .confirm-title { margin: 0 0 var(--s-2); font-size: var(--fs-5); border: 0; }
 .confirm-dialog p[lang="ar"] { color: var(--muted); }
 
@@ -2699,7 +2800,7 @@ a.feature:hover .button { background: var(--veil-2), var(--accent); }
 .tag-pill.is-language { color: var(--accent-ink); outline-color: var(--accent-1); }
 .tag-pill.is-missing { color: var(--danger); outline-color: var(--danger); background: var(--danger-tint); }
 .tag-pill.is-missing a { color: inherit; }
-.tag-warning { padding: var(--s-2) var(--s-3); border-radius: var(--r-4); border-inline-start: 4px solid var(--accent-1); background: var(--tint-2); }
+.tag-warning { padding: var(--s-2) var(--s-3); border-radius: var(--r-4); border-inline-start: 2px solid var(--accent-1); background: var(--tint-2); }
 /* Tag list: one line per tag when there is room, two lines on narrow screens. */
 .tag-list { display: flex; flex-direction: column; gap: var(--s-2); margin-top: var(--s-3); }
 .tag-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 120px 110px 72px 48px; align-items: center; gap: var(--s-2); }
@@ -2727,7 +2828,7 @@ a.feature:hover .button { background: var(--veil-2), var(--accent); }
 .field.has-error input { border-color: var(--danger); }
 .form-alert {
     margin-bottom: var(--s-3); padding: var(--s-2) var(--s-3); border-radius: var(--r-4);
-    border-inline-start: 4px solid var(--danger); background: var(--danger-tint); color: var(--text);
+    border-inline-start: 2px solid var(--danger); background: var(--danger-tint); color: var(--text);
 }
 .team-dot { display: inline-block; width: .7em; height: .7em; margin-inline-end: var(--s-1); border-radius: 50%; }
 .team-dot-a { background: #1f77b4; }   /* same blue as the Hive board (hex_game_room.py) */
@@ -2749,9 +2850,9 @@ a.feature:hover .button { background: var(--veil-2), var(--accent); }
 .columns-question-body .question-display { margin: 0; }
 .room-info .card-points { font-weight: bold; color: var(--accent-ink); font-variant-numeric: tabular-nums; }
 .room-info .q-chip-double { padding: 0 var(--s-2); font-size: var(--fs-1); }
-/* The tools cards, stacked under the game card and as wide as it. */
-.columns-question-body .quiz-side .tools-tray { flex-direction: column; align-items: stretch; gap: var(--s-2); margin-top: 0; }
-.columns-question-body .quiz-side .tool-group { box-sizing: border-box; width: 100%; }
+/* The tools cards, under the game card: side by side when they fit, stacked when not. */
+.columns-question-body .quiz-side .tools-tray { align-items: stretch; gap: var(--s-2); margin-top: 0; }
+.columns-question-body .quiz-side .tool-group { box-sizing: border-box; flex: 1 1 150px; }
 /* Answers sit as close side by side on one row as they do in two rows on phones. */
 .columns-question-body .form-group-grid3 { gap: var(--s-2); }
 .columns-question-body .option-button { margin: 0; }
@@ -2873,8 +2974,6 @@ a.feature:hover .button { background: var(--veil-2), var(--accent); }
 @keyframes fade-in { from { opacity: .4; } }
 @keyframes fade-out { to { opacity: 0; } }
 @keyframes modal-in { from { opacity: .4; translate: 0 8px; } }
-@keyframes flash-in { from { opacity: .4; translate: 0 -40%; } }
-@keyframes flash-out { to { opacity: 0; translate: 0 -100%; } }
 /* Entrance motion always starts from a visible state (never opacity 0), so
    content stays readable even where animations are paused (hidden tabs).
    Entrance cascade: settles on the
@@ -2962,6 +3061,7 @@ a.feature:hover .button { background: var(--veil-2), var(--accent); }
 /* Game screens: titles settle in (transform only, so frozen geometry holds). */
 @keyframes title-in { from { opacity: .4; transform: translateY(-6px); } }
 body.game h1, body.game .fastest-head, body.game .leaderboard-header { animation: title-in 420ms var(--ease) backwards; }
+html.same-page body.game h1, html.same-page body.game .fastest-head, html.same-page body.game .leaderboard-header { animation: none; }   /* the same screen again */
 
 /* 8.3 Answer feedback. Correct: the card lifts, a check draws itself and a
    ring breathes out once. Wrong: a short, small shake and the cross draws. */
@@ -3021,3 +3121,194 @@ body.game h1, body.game .fastest-head, body.game .leaderboard-header { animation
 .muted { color: var(--muted); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .ta-center { text-align: center; }
+
+/* 10. PLAYERS ON THEIR PHONES ---------------------------------------------
+   The join page (templates/Player/join.html), the page a joined player plays
+   from (templates/Player/play.html, drawn by static/js/player.js) and the
+   host's join requests (static/js/joinrequests.js). Made for a phone held
+   upright; on its side the stage and the game status sit side by side. */
+.seat-picker { max-width: 520px; margin-inline: auto; }
+.seat-room-id { font-weight: bold; color: var(--text); }
+.seat-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: var(--s-2); margin: var(--s-3) 0; }
+.seat-button { min-height: 56px; font-size: var(--fs-4); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.seat-waiting { text-align: center; }
+.seat-waiting p { margin: 0 0 var(--s-2); }
+
+.join-requests { position: fixed; top: 50%; left: 50%; z-index: 2400; display: flex; flex-direction: column; gap: var(--s-2); width: min(94vw, 460px); transform: translate(-50%, -50%); }
+.join-request {
+    display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); padding: var(--s-2) var(--s-3); border-radius: var(--r-6);
+    background: var(--hairline) top / 100% 1px no-repeat, var(--popup-bg); outline: 1px solid var(--accent-1); outline-offset: -1px;
+    animation: modal-in var(--t-3) var(--ease);
+}
+.join-requests { pointer-events: none; }
+.join-requests > div { display: flex; flex-direction: column; gap: var(--s-2); pointer-events: auto; }
+/* What a joined player did: no action button, so at the bottom of the screen (like flash messages). */
+.action-notices { position: fixed; bottom: var(--s-4); left: 50%; z-index: 2400; display: flex; flex-direction: column; gap: var(--s-2); width: min(94vw, 460px); transform: translateX(-50%); pointer-events: none; }
+.join-requests [hidden] { display: none; }
+/* What a joined player just did: on the host's screen and the other phones, for 3 seconds. */
+.action-notice {
+    margin: 0; padding: var(--s-2) var(--s-3); border-radius: var(--r-6); text-align: center; font-weight: bold; overflow-wrap: anywhere;
+    color: var(--text); background: var(--hairline) top / 100% 1px no-repeat, var(--popup-raised); outline: none;
+    animation: notice-in var(--t-3) var(--ease);
+}
+/* It leaves the way it came: the same animation, played backwards. */
+.action-notice.is-leaving { animation: notice-out var(--t-3) var(--ease-back) forwards; }
+@keyframes notice-in { from { opacity: 0; translate: 0 8px; } }
+@keyframes notice-out { to { opacity: 0; translate: 0 8px; } }     /* notice-in, backwards */
+.join-request p { flex: 1 0 100%; min-width: 0; margin: 0; overflow-wrap: anywhere; }   /* the text on its own line, the buttons under it */
+.join-request button { flex: 1; min-height: 40px; margin: 0; padding: var(--s-1) var(--s-3); }
+
+.player-page { display: flex; flex-direction: column; gap: var(--s-2); max-width: 560px; margin-inline: auto; }
+.player-page.is-busy { cursor: progress; }
+.player-head { display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); }
+.player-seat { min-width: 0; margin: 0; overflow: hidden; font-size: var(--fs-4); text-overflow: ellipsis; white-space: nowrap; }
+.player-scores-btn { flex-shrink: 0; min-height: 40px; margin: 0; padding: var(--s-1) var(--s-3); }
+.player-status {
+    margin: 0; padding: var(--s-2) var(--s-3); border-radius: var(--r-5); text-align: center; font-weight: bold;
+    background: var(--raised); outline: 1px solid var(--line); outline-offset: -1px;
+}
+.player-page.is-my-turn .player-status { color: var(--on-accent); background: var(--accent); outline-color: transparent; }
+.player-out { margin: 0; padding: var(--s-2) var(--s-3); border-radius: var(--r-5); text-align: center; color: var(--danger); background: var(--danger-tint); outline: 1px solid var(--danger); outline-offset: -1px; }
+.player-note { margin: var(--s-2) 0 0; text-align: center; color: var(--muted); }
+
+.player-page [hidden] { display: none; }    /* parts the game is not using right now */
+/* The host's timer: the count between its two labels, the draining bar under it. */
+.player-timer { display: flex; flex-direction: column; align-items: center; }
+.player-timer .timer-container { height: 3em; }
+.player-timer-count { display: inline-block; min-width: 1.5em; font-size: 2em; font-weight: bold; font-variant-numeric: tabular-nums; text-align: center; color: var(--accent-ink); transition: color var(--t-2) var(--ease); }
+.player-timer-count.error-text { color: var(--danger); }
+/* A paused clock (a player is answering) stays in full view; only its count stands still. */
+
+.player-stage { display: flex; flex-direction: column; gap: var(--s-2); min-width: 0; }
+.player-stage .info-table { margin: 0; }
+.player-question { margin: 0; }
+.player-question:not([hidden]), .player-board:not([hidden]) { animation: enter var(--t-3) var(--ease); }
+.player-stage .question-text { margin: 0; font-size: var(--fs-5); }
+.player-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: stretch; gap: var(--s-2); margin-top: var(--s-3); }   /* two answers a row */
+.player-choices .option-button { width: 100%; max-width: none; min-height: 52px; margin: 0; }
+.player-typed { display: flex; gap: var(--s-2); margin-top: var(--s-2); }
+.player-typed input { flex: 1; min-width: 0; margin: 0; }
+.player-typed button { margin: 0; }
+.player-hint { margin: var(--s-2) 0 0; padding: var(--s-2) var(--s-3); border-radius: var(--r-4); font-style: italic; background: var(--tint); }
+.player-answer { margin-top: var(--s-2); padding: var(--s-3); border-radius: var(--r-5); text-align: center; background: var(--surface); outline: 1px solid var(--line); outline-offset: -1px; }
+.player-answer p { margin: 0; }
+.player-answer.is-good { outline-color: var(--success); background: var(--success-tint); }
+.player-answer.is-bad { outline-color: var(--danger); background: var(--danger-tint); }
+.player-answer-result { font-size: var(--fs-5); font-weight: bold; }
+.player-answer.is-good .player-answer-result { color: var(--success); }
+.player-answer.is-bad .player-answer-result { color: var(--danger); }
+.player-answer-label { font-size: var(--fs-2); color: var(--muted); }
+.player-answer-text { font-size: var(--fs-5); font-weight: bold; }
+.player-answer-why { margin-top: var(--s-1); font-size: var(--fs-2); font-style: italic; color: var(--muted); }
+
+.player-flash { padding: var(--s-2) var(--s-3); border-radius: var(--r-5); text-align: center; background: var(--surface); outline: 1px solid var(--line); outline-offset: -1px; animation: modal-in var(--t-3) var(--ease); }
+.player-flash p { margin: 0; }
+.player-flash.is-good { outline-color: var(--success); background: var(--success-tint); }
+.player-flash.is-bad { outline-color: var(--danger); background: var(--danger-tint); }
+.player-flash-title { font-weight: bold; }
+.player-flash-question { font-size: var(--fs-2); color: var(--muted); }
+.player-flash-answer { font-size: var(--fs-4); font-weight: bold; }
+.player-flash-why { font-size: var(--fs-2); font-style: italic; color: var(--muted); }
+
+.player-actions { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.player-actions > * { flex: 1 1 140px; min-height: 48px; margin: 0; }
+/* The player's tools: the host board's round icons, big enough for a thumb. */
+.player-actions .player-tools { flex-basis: 100%; min-height: 0; }
+.player-tools .tool-row { gap: var(--s-4); }
+.player-tools .tool { min-width: 72px; }
+.player-tools .tool-icon { width: 48px; height: 48px; font-size: 1.15rem; }
+.player-tools .tool-caption { font-size: var(--fs-1); }
+.player-tools .tool-icon:disabled { opacity: .45; cursor: default; }
+
+/* Who is the fastest: the button. */
+/* The round "I know!" button: an icon only, with a soft ball bulge (a light
+   from the upper left, a gentle darkening at the rim; gradients, no shadow). */
+.player-buzz-btn {
+    display: flex; align-items: center; justify-content: center;
+    width: min(50vw, 182px); aspect-ratio: 1; margin: var(--s-3) auto; padding: 0; border-radius: 50%;
+    color: var(--on-accent);
+    background:
+        radial-gradient(circle at 34% 28%, color-mix(in srgb, white 38%, transparent), transparent 46%),
+        radial-gradient(circle at 50% 50%, transparent 62%, color-mix(in srgb, black 22%, transparent) 100%),
+        var(--accent);
+    outline: 2px solid var(--accent-1); outline-offset: 4px; touch-action: manipulation;
+}
+.player-buzz-btn i { font-size: var(--fs-7); }
+.player-buzz-btn:disabled { opacity: .6; }
+.player-buzz-note { margin: var(--s-3) 0; padding: var(--s-4) var(--s-3); border-radius: var(--r-6); text-align: center; font-size: var(--fs-5); font-weight: bold; background: var(--raised); outline: 1px solid var(--line); outline-offset: -1px; }
+.player-buzz-note.is-mine { color: var(--success); background: var(--success-tint); outline-color: var(--success); }
+.player-buzz-note.is-locked { color: var(--danger); background: var(--danger-tint); outline-color: var(--danger); }
+
+/* A board of tiles, built from the host's own parts: Knowledge Columns cards of
+   point buttons (.game-board), Photo Wall tiles (.photo-wall, never the photo itself). */
+.player-board .game-board, .player-board .photo-wall { gap: 3px; margin: 0; }
+.player-board .category { min-width: 0; }
+.player-board .category-header-grid { height: 3.6em; max-height: none; padding: 2px; font-size: var(--fs-1); overflow: hidden; overflow-wrap: anywhere; }
+.player-board .question-button { min-height: 44px; margin: 0; font-weight: bold; }
+/* Not this player's turn: the questions still to play are grey, the played ones faint. */
+.player-board:not(.can-pick) .question-button:not(:disabled) { color: var(--text); background: var(--raised); outline-color: transparent; filter: none; }
+.player-board:not(.can-pick) .question-button:disabled { opacity: .45; }
+.player-board .photo-wall-tiles { padding: 3px; }
+.player-board .photo-tile { min-height: 48px; padding: 2px; }
+.player-board .photo-tile-number { font-size: var(--fs-3); }   /* the tile code (A1...) on phones */
+.player-board [aria-disabled="true"] { cursor: default; }
+
+/* The Hive: team A links top to bottom, team B left to right (the frame's colours). */
+.player-hex-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s-1) var(--s-3); margin-bottom: var(--s-2); font-size: var(--fs-2); }
+.player-hex-team { margin: 0; }
+.player-hex { --cell: min(14.5vw, 78px); position: relative; isolation: isolate; display: flex; flex-direction: column; align-items: flex-start; width: fit-content; margin-inline: auto; padding: calc(var(--s-2) + 5px); border-radius: 24px; overflow: hidden; direction: ltr; }
+/* The teams' sides as a background of four triangles meeting in the middle
+   (no border): team A (blue) top and bottom, team B (red) left and right, each
+   full colour at its edge, fading to black 30% of the way in; the inner 70%
+   of each triangle is black. The corners-to-
+   centre diagonals come from clip-path, so they fit any board shape. */
+.player-hex::before, .player-hex::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.player-hex::before {
+    clip-path: polygon(0 0, 100% 0, 50% 50%, 100% 100%, 0 100%, 50% 50%);
+    background: linear-gradient(to bottom, var(--team-a), #000 15% 85%, var(--team-a));
+}
+.player-hex::after {
+    clip-path: polygon(0 0, 50% 50%, 100% 0, 100% 100%, 50% 50%, 0 100%);
+    background: linear-gradient(to right, var(--team-b), #000 15% 85%, var(--team-b));
+}
+/* Cells sit 2px apart, along the rows and between them. */
+.player-hex-row { display: flex; gap: 2px; }
+.player-hex-row + .player-hex-row { margin-top: calc(var(--cell) * -0.28 + 2px); }
+.player-hex-row.is-shifted { margin-left: calc((var(--cell) + 2px) / 2); }
+.player-hex-cell {
+    width: var(--cell); height: calc(var(--cell) * 1.12); min-height: 0; margin: 0; padding: 0; border-radius: 0;
+    font-size: var(--fs-2); font-weight: bold; color: #000; background: var(--tile); outline: none;   /* white once claimed */
+    transition: background-color var(--t-2) var(--ease);
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+.player-hex-cell:disabled { cursor: default; opacity: 1; }
+.player-hex-cell.is-claimed { color: #fff; }
+.player-hex-cell.is-open { background: var(--select); color: #1b2733; }
+/* The scores pop-up shows the same board, smaller, above the table. */
+.score-board { margin-bottom: var(--s-3); }
+.score-board .player-hex { --cell: min(12vw, 56px); }
+
+.player-events .muted { margin: var(--s-2) 0 var(--s-1); font-size: var(--fs-2); }
+.player-events .status-message { margin: 0 0 var(--s-1); font-size: var(--fs-2); }
+
+.player-scores-title { margin: 0 0 var(--s-2); text-align: center; }
+.player-scores tr.is-me td { color: var(--accent-ink); font-weight: bold; }
+.player-scores tr.is-out td { opacity: .5; }
+/* The end: the winner, with the scores under the name. A long table scrolls inside. */
+.player-winner .winner-banner { display: flex; flex-direction: column; max-height: calc(100dvh - 2 * var(--s-4)); }
+.player-winner-scores { min-height: 0; margin-top: var(--s-3); overflow-y: auto; }
+
+/* A phone on its side: the stage on the left, the game status on the right. */
+@media (orientation: landscape) and (max-height: 520px) {
+    .player-page { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: var(--s-3); align-items: start; max-width: none; }
+    .player-stage { grid-column: 1; grid-row: 1 / span 6; }
+    .player-page > :not(.player-stage) { grid-column: 2; }
+    .player-buzz-btn { width: min(28vh, 140px); }
+    .player-hex { --cell: min(15vh, 64px); }
+    .score-board .player-hex { --cell: min(11vh, 48px); }
+}
+
+/* Who is the fastest, the host's screen: who pressed first on their phone. */
+/* Who pressed first, with Right / Wrong for the host: a normal card under the question. */
+.buzz-panel { text-align: center; }
+.buzz-who { margin: 0 0 var(--s-2); font-size: var(--fs-5); }

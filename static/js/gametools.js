@@ -163,6 +163,7 @@ function setupExtendTimeButton() {
             .then(data => {
                 if (!data.success) throw new Error(data.message || 'Could not extend time.');
                 if (window.extendQuestionTimer) window.extendQuestionTimer(data.seconds || 15);
+                if (window.avirtaExtended) window.avirtaExtended(data.seconds || 15);   // already on this screen's clock
             })
             .catch(error => {
                 console.error('Error using Extend Time tool:', error);

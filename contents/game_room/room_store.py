@@ -201,6 +201,13 @@ class PersistentRooms(dict):
     def get(self, room_id, default=None):
         return self[room_id] if room_id in self else default
 
+    def peek(self, room_id):
+        """The room, or None, without counting it as changed by this request: for
+        read-only polling, which then costs no serialising and no store write."""
+        if not dict.__contains__(self, room_id) and not self._load(room_id):
+            return None
+        return dict.__getitem__(self, room_id)
+
     def __setitem__(self, room_id, room) -> None:
         dict.__setitem__(self, room_id, room)
         self._touch(room_id)

@@ -1,5 +1,5 @@
 {% extends "gamebase.html" %}
-{% from "_bi.html" import bi, end_game_form %}
+{% from "_bi.html" import bi, bi_value, end_game_form %}
 {% from "_qr_tab.html" import qr_tab %}
 
 {% block extra_head %}
@@ -16,78 +16,141 @@
 {% endblock %}
 
 {% block content %}
-<div class="page-section fastest-page" data-room-id="{{ room.room_id }}" data-player-name="{{ player_name }}" data-is-host="{{ is_host|default('false')|lower }}">
+<div class="page-section fastest-page quiz-page quiz-fastest quiz-compact" data-room-id="{{ room.room_id }}" data-player-name="{{ player_name }}" data-is-host="{{ is_host|default('false')|lower }}">
     <div class="fastest-head">
         <h1 class="text-nomargin">{{ room.name }}</h1>
     </div>
 
-    {# The game card on the left, the question on the right (card on top in portrait). #}
-    <div class="fastest-body">
-    {# The game card, the same as Survival, The Ladder and Photo Wall: the game
-       first, then (under the brass line) the question on stage. The Room ID is
-       on the QR panel. #}
-    <aside class="quiz-side">
-        <div class="section room-card">
-            <table class="info-table room-info">
-                <tbody>
-                    <tr><th scope="row" class="info-en">Host</th><td dir="auto">{{ room.host }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">المضيف</th></tr>
-                    <tr><th scope="row" class="info-en">Categories</th><td>{{ room.categories|length }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">الفئات</th></tr>
-                    <tr><th scope="row" class="info-en">Point values</th><td>{{ room.point_values|join(', ') }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">قيم النقاط</th></tr>
-                    <tr class="card-divider" aria-hidden="true"><td colspan="3"></td></tr>
-                    <tr><th scope="row" class="info-en">Category</th><td dir="auto">{{ current_question.category_id|replace('_', ' ')|title if current_question else '—' }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">الفئة</th></tr>
-                    <tr><th scope="row" class="info-en">Question</th><td>{{ stats.current_question_number }} / {{ stats.total_questions }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">السؤال</th></tr>
-                    <tr><th scope="row" class="info-en">Points</th><td>{{ current_question.points if current_question else '—' }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">النقاط</th></tr>
-                </tbody>
-            </table>
+    {# The same layout as Survival: the game card and the scores on the left,
+       the question card on the right (stacked in portrait). Host actions redraw
+       this .quiz-body in place (see the live scripts below). #}
+    <div class="quiz-body">
+        <div class="quiz-side">
+            <div class="section room-card">
+                <table class="info-table room-info">
+                    <tbody>
+                        <tr><th scope="row" class="info-en">Host</th><td dir="auto">{{ room.host }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">المضيف</th></tr>
+                        <tr><th scope="row" class="info-en">Question</th><td>{{ stats.current_question_number }} / {{ stats.total_questions }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">السؤال</th></tr>
+                        <tr><th scope="row" class="info-en">Categories</th><td>{{ room.categories|length }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">الفئات</th></tr>
+                        <tr><th scope="row" class="info-en">Point values</th><td>{{ room.point_values|join(', ') }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">قيم النقاط</th></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            {# Scores in the players' own order, no rank. #}
+            <div class="section fastest-players">
+                <table class="leaderboard-table turn-table">
+                    <thead><tr><th>{{ bi('Player', 'اللاعب') }}</th><th>{{ bi('Score', 'النتيجة') }}</th></tr></thead>
+                    <tbody id="stage-scores">
+                        {% for player in room.players %}
+                        <tr data-player="{{ player }}"{% if room.buzz_winner == player and not stats.answer_revealed %} class="is-turn" aria-current="true"{% endif %}><td dir="auto">{{ player }}</td><td>{{ room.player_scores.get(player, 0) }}</td></tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
         </div>
-    </aside>
-    <div class="fastest-main">
-    <!-- Question -->
-    <div class="question-display" id="question-container">
-        {% if current_question and stats.question_revealed %}
-            <div class="question-text" dir="{% if current_question.question|is_arabic %}rtl{% else %}ltr{% endif %}">{{ current_question.question }}</div>
-            {% if current_question.options %}
-                <div class="form-options">
-                    {% for option in current_question.options %}
-                        <div class="button-no-hover">{{ option }}</div>
+
+        <div class="quiz-main">
+        <div class="section quiz-stage">
+            {% if current_question %}
+            <table class="info-table" id="stage-info"><tbody>
+                <tr><th scope="row" class="info-en">Category</th><td dir="auto">{{ current_question.category_id|replace('_', ' ')|title }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">الفئة</th></tr>
+                <tr><th scope="row" class="info-en">Points</th><td>{{ current_question.points }}</td><th scope="row" class="info-ar" lang="ar" dir="rtl">النقاط</th></tr>
+            </tbody></table>
+            {% endif %}
+
+            <!-- Question -->
+            <div id="question-container">
+                {% if current_question and stats.question_revealed %}
+                    <div class="question-text" dir="{% if current_question.question|is_arabic %}rtl{% else %}ltr{% endif %}">{{ current_question.question }}</div>
+                    {% if current_question.options %}
+                        <div class="form-options">
+                            {% for option in current_question.options %}
+                                <div class="button-no-hover">{{ option }}</div>
+                            {% endfor %}
+                        </div>
+                    {% elif current_question.type == 'true_false' %}
+                        <div class="form-options">
+                            <div class="button-no-hover">{{ bi('True or False?', 'صح أم خطأ؟') }}</div>
+                        </div>
+                    {% endif %}
+                {% else %}
+                    {% if is_host %}
+                        <form data-live action="{{ url_for('fastest_reveal_question') }}" method="post" class="form-actions">
+                            <input type="hidden" name="room_id" value="{{ room.room_id }}">
+                            <button type="submit" class="button">{{ bi('Reveal Question', 'أظهر السؤال') }}</button>
+                        </form>
+                    {% endif %}
+                {% endif %}
+                <!-- Answer -->
+                <div id="answer-container">
+                    {% if current_question and stats.answer_revealed %}
+                        <div class="fastest-answer" dir="{% if current_question.correct_answer|is_arabic %}rtl{% else %}ltr{% endif %}">
+                            <h2 class="text-center">{{ current_question.correct_answer }}</h2>
+                            <button type="button" id="report-btn" class="report-button" aria-label="Report this question" title="Report question | الإبلاغ عن السؤال"><i class="fas fa-flag" aria-hidden="true"></i></button>
+                        </div>
+                    {% else %}
+                        {% if is_host and stats.question_revealed and not stats.answer_revealed %}
+                            {# Shown from the first paint with the time left, also while a player answers (the clock stands still). #}
+                            <div class="fastest-timer-row">
+                                <div class="timer-container"><p>Time remaining:</p><h4><span id="timer" data-max="{{ time_limit }}">{{ '%02d' % seconds_left }}</span></h4><p lang="ar" dir="rtl">الوقت المتبقي :</p></div>
+                                {# Drains with the countdown; announced only at 10 and 5 seconds. #}
+                                <div class="timer-bar" aria-hidden="true"><span class="timer-bar-fill"></span></div>
+                                <p class="visually-hidden" role="status" data-timer-announcer></p>
+                                <form data-live action="{{ url_for('fastest_reveal_answer') }}" method="post" class="form-actions">
+                                    <input type="hidden" name="room_id" value="{{ room.room_id }}">
+                                    <button type="submit" class="button" data-sfx="reveal">{{ bi('Reveal Answer', 'أظهر الجواب') }}</button>
+                                </form>
+                            </div>
+                        {% endif %}
+                    {% endif %}
+                </div>
+            </div>
+
+            <!-- Who answered first -->
+            {% if current_question and stats.answer_revealed %}
+            {# Once the points are given, the players lock and the host moves on. #}
+            {% set awarded = room.points_awarded|default(false) %}
+            <div class="fastest-award">
+                <h2 class="text-center h4-like" role="status">{{ bi('Who answered correctly first?', 'من أول من جاوب صح؟') }}</h2>
+                <div class="form-group-inline-grid">
+                    {% for player in room.players %}
+                        <form data-live action="{{ url_for('fastest_award_points') }}" method="post" class="form-group">
+                            <input type="hidden" name="room_id" value="{{ room.room_id }}">
+                            <input type="hidden" name="player_name" value="{{ player }}">
+                            <button type="submit" class="player-button" data-sfx="points" {% if player == auto_award %}data-auto-award{% endif %} {% if not is_host or not stats.answer_revealed or awarded %}disabled{% endif %}>
+                                {{ player }}
+                            </button>
+                        </form>
                     {% endfor %}
                 </div>
-            {% elif current_question.type == 'true_false' %}
-                <div class="form-options">
-                    <div class="button-no-hover">{{ bi('True or False?', 'صح أم خطأ؟') }}</div>
-                </div>
-            {% endif %}
-        {% else %}
-            {% if is_host %}
-                <form action="{{ url_for('fastest_reveal_question') }}" method="post" class="form-actions">
+                <form data-live action="{{ url_for('fastest_next_question') }}" method="post" class="form-actions clear">
                     <input type="hidden" name="room_id" value="{{ room.room_id }}">
-                    <button type="submit" class="button">{{ bi('Reveal Question', 'أظهر السؤال') }}</button>
+                    {% if awarded %}
+                    <button type="submit" class="button" {% if not is_host %}disabled{% endif %}>{{ bi('Next Question', 'السؤال التالي') }}</button>
+                    {% else %}
+                    <button type="submit" class="delete-button no-one-button" data-sfx="noAnswer" {% if not is_host or not stats.answer_revealed %}disabled{% endif %}>{{ bi('No one', 'لا أحد') }}</button>
+                    {% endif %}
                 </form>
-            {% endif %}
-        {% endif %}
-        <!-- Answer -->
-        <div id="answer-container">
-            {% if current_question and stats.answer_revealed %}
-                <div class="fastest-answer" dir="{% if current_question.correct_answer|is_arabic %}rtl{% else %}ltr{% endif %}">
-                    <h2 class="text-center">{{ current_question.correct_answer }}</h2>
-                    <button type="button" id="report-btn" class="report-button" aria-label="Report this question" title="Report question | الإبلاغ عن السؤال"><i class="fas fa-flag" aria-hidden="true"></i></button>
-                </div>
-            {% else %}
-                {% if is_host and stats.question_revealed and not stats.answer_revealed %}
-                    <div class="fastest-timer-row timer-off">
-                        <div class="timer-container"><p>Time remaining:</p><h4><span id="timer">{{ '%02d' % time_limit }}</span></h4><p lang="ar" dir="rtl">الوقت المتبقي :</p></div>
-                        {# Drains with the countdown; announced only at 10 and 5 seconds. #}
-                        <div class="timer-bar" aria-hidden="true"><span class="timer-bar-fill"></span></div>
-                        <p class="visually-hidden" role="status" data-timer-announcer></p>
-                        <form action="{{ url_for('fastest_reveal_answer') }}" method="post" class="form-actions">
-                            <input type="hidden" name="room_id" value="{{ room.room_id }}">
-                            <button type="submit" class="button" data-sfx="reveal">{{ bi('Reveal Answer', 'أظهر الجواب') }}</button>
-                        </form>
-                    </div>
-                {% endif %}
+            </div>
             {% endif %}
         </div>
-    </div>
+
+            {# A player pressed the button first on their phone: the host judges the spoken answer.
+               Right gives them the points; wrong opens the button again for the others.
+               A card of its own under the question card. #}
+            <div class="section buzz-panel" id="buzz-panel" role="status" hidden>
+                <p class="buzz-who">{{ bi_value('clicked first', '', 'ضغط أولاً', value_id='buzz-name') }}</p>
+                {% if is_host %}
+                <form data-live action="{{ url_for('fastest_buzz_result') }}" method="post" class="form-actions">
+                    <input type="hidden" name="room_id" value="{{ room.room_id }}">
+                    <button type="submit" name="result" value="correct" class="button success-button" data-sfx="points">{{ bi('Correct', 'صحيح') }}</button>
+                    <button type="submit" name="result" value="wrong" class="button red-button" data-sfx="wrong">{{ bi('Wrong', 'خطأ') }}</button>
+                </form>
+                {% endif %}
+            </div>
+
+        </div>
 
 {% if current_question %}
 <!-- Report Modal for Fastest -->
@@ -106,36 +169,6 @@
     </div>
 </div>
 {% endif %}
-
-    <!-- Who answered first -->
-    {% if current_question and stats.answer_revealed %}
-    {# Once the points are given, the players lock and the host moves on. #}
-    {% set awarded = room.points_awarded|default(false) %}
-    <div class="section fastest-players">
-        <h2 class="text-center h4-like" role="status">{{ bi('Who answered correctly first?', 'من أول من جاوب صح؟') }}</h2>
-        <div class="form-group-inline-grid">
-            {% for player in room.players %}
-                <form action="{{ url_for('fastest_award_points') }}" method="post" class="form-group">
-                    <input type="hidden" name="room_id" value="{{ room.room_id }}">
-                    <input type="hidden" name="player_name" value="{{ player }}">
-                    <button type="submit" class="player-button" data-sfx="points" {% if not is_host or not stats.answer_revealed or awarded %}disabled{% endif %}>
-                        {{ player }}
-                    </button>
-                </form>
-            {% endfor %}
-        </div>
-        <form action="{{ url_for('fastest_next_question') }}" method="post" class="form-actions clear">
-            <input type="hidden" name="room_id" value="{{ room.room_id }}">
-            {% if awarded %}
-            <button type="submit" class="button" {% if not is_host %}disabled{% endif %}>{{ bi('Next Question', 'السؤال التالي') }}</button>
-            {% else %}
-            <button type="submit" class="delete-button no-one-button" data-sfx="noAnswer" {% if not is_host or not stats.answer_revealed %}disabled{% endif %}>{{ bi('No one', 'لا أحد') }}</button>
-            {% endif %}
-        </form>
-    </div>
-    {% endif %}
-    </div>
-
     </div>
 {{ qr_tab(url_for('join_room', room=room.room_id, _external=True), room_id=room.room_id) }}
 </div>
@@ -144,41 +177,27 @@
 {% block scripts %}
 <script>
     document.addEventListener('DOMContentLoaded', function() {
-        const reportBtn = document.getElementById('report-btn');
-        const modal = document.getElementById('report-modal');
-        const closeBtn = document.querySelector('.close-modal');
-        const cancelBtn = document.querySelector('.cancel-report');
-        const reportForm = modal ? modal.querySelector('form') : null;
-
+        // Bound on the document: the game area is redrawn in place (see liveSubmit).
+        const reportModal = () => document.getElementById('report-modal');
         function closeModal() {
+            const modal = reportModal();
             if (modal) modal.style.display = 'none';
         }
         function openModal() {
+            const modal = reportModal();
             if (modal) modal.style.display = 'block';
         }
-
-        if (reportBtn) {
-            reportBtn.addEventListener('click', function(e) {
-                e.preventDefault();
-                openModal();
-            });
-        }
-        if (closeBtn) {
-            closeBtn.addEventListener('click', closeModal);
-        }
-        if (cancelBtn) {
-            cancelBtn.addEventListener('click', closeModal);
-        }
-        window.addEventListener('click', function(event) {
-            if (event.target === modal) {
-                closeModal();
-            }
+        document.addEventListener('click', function (e) {
+            if (e.target.closest('#report-btn')) { e.preventDefault(); openModal(); return; }
+            if (e.target.closest('#report-modal .close-modal, #report-modal .cancel-report')) { closeModal(); return; }
+            if (e.target === reportModal()) closeModal();
         });
 
         function attachAjaxSubmit(form) {
             if (!form) return;
             form.addEventListener('submit', async function submitHandler(e) {
                 e.preventDefault();
+                const modal = reportModal();
                 const formData = new FormData(form);
                 try {
                     const resp = await fetch(form.action, {
@@ -204,12 +223,7 @@
                             // Restore original content for future reports
                             content.innerHTML = oldHTML;
                             // Re-bind handlers for restored elements
-                            const newClose = content.querySelector('.close-modal');
-                            const newCancel = content.querySelector('.cancel-report');
-                            const newForm = content.querySelector('form');
-                            if (newClose) newClose.addEventListener('click', closeModal);
-                            if (newCancel) newCancel.addEventListener('click', closeModal);
-                            attachAjaxSubmit(newForm);
+                            attachAjaxSubmit(content.querySelector('form'));
                         }, 3000);
                     } else {
                         // Show error without navigating
@@ -222,7 +236,7 @@
                         content.appendChild(errBox);
                     }
                 } catch (err) {
-                    const content = modal.querySelector('.modal-content');
+                    const content = reportModal().querySelector('.modal-content');
                     const errBox = document.createElement('div');
                     errBox.className = 'error-text';
                     errBox.style.marginTop = '10px';
@@ -234,7 +248,13 @@
         }
 
         // Intercept report form submit to use AJAX and stay on same page
-        attachAjaxSubmit(reportForm);
+        // (the game area is redrawn in place, so each new report form is bound then).
+        window.fastestBindReport = function () {
+            const modal = reportModal();
+            const form = modal && modal.querySelector('form');
+            if (form && !form.dataset.bound) { form.dataset.bound = '1'; attachAjaxSubmit(form); }
+        };
+        window.fastestBindReport();
     });
 </script>
 <script>
@@ -291,16 +311,22 @@
     const TIME_LIMIT = {{ time_limit }};   // the admin's time setting
     let seconds = TIME_LIMIT;
     let isPulsating = false;
+    let timerPaused = false;      // the clock stands still while a player who pressed first answers
 
-    function startTimer() {
+    let timerLead = null;          // the clock starts a second after the question shows (starts_in)
+
+    function startTimer(from, wait) {
         if (timerInterval) {
             clearInterval(timerInterval);
         }
+        clearTimeout(timerLead);
 
-        // Reset the timer to the full time and show it
-        seconds = TIME_LIMIT;
+        // Show what is left of the question's time (the full time on a fresh question)
+        seconds = (typeof from === 'number') ? Math.min(TIME_LIMIT, from) : TIME_LIMIT;
         updateTimerDisplay();
-        document.querySelector('.fastest-timer-row').classList.remove('timer-off');
+        const timerRow = document.querySelector('.fastest-timer-row');
+        if (!timerRow) return;             // only the host's page has the clock
+        timerRow.classList.remove('timer-off');
 
         // Remove pulsating class if it exists
         const timerElement = document.getElementById('timer');
@@ -308,13 +334,15 @@
         timerElement.style.color = ''; // Reset color
         isPulsating = false;
 
-        // Start countdown
-        timerInterval = setInterval(function() {
+        // Start counting once the question's clock starts (the full time shows until then)
+        timerLead = setTimeout(function () { timerInterval = setInterval(function() {
+            if (timerPaused) return;
             seconds--;
 
             // When timer reaches 5 seconds, add pulsating effect and change color to red
             if (seconds <= 5 && seconds > 0 && !isPulsating) {
                 const timerElement = document.getElementById('timer');
+                if (!timerElement) return;
                 timerElement.classList.add('timer-pulsating');
                 timerElement.style.color = 'var(--error-color)'; // Red color
                 isPulsating = true;
@@ -324,18 +352,18 @@
             if (seconds <= 0) {
                 if (isPulsating) {
                     const timerElement = document.getElementById('timer');
-                    timerElement.classList.remove('timer-pulsating');
+                    if (timerElement) timerElement.classList.remove('timer-pulsating');
                     isPulsating = false;
                 }
                 clearInterval(timerInterval);
                 timerInterval = null;
                 // Time is up: the count and bar go (the Reveal Answer button stays).
-                setTimeout(function () { document.querySelector('.fastest-timer-row').classList.add('timer-off'); }, 0);
+                setTimeout(function () { const row = document.querySelector('.fastest-timer-row'); if (row) row.classList.add('timer-off'); }, 0);
                 autoRevealAnswer();
             }
 
             updateTimerDisplay();
-        }, 1000);
+        }, 1000); }, Math.max(0, (wait || 0) * 1000));
     }
 
     // Time is up: one second later the host's page reveals the answer by
@@ -351,6 +379,7 @@
     }
 
     function stopTimer() {
+        clearTimeout(timerLead);
         if (timerInterval) {
             clearInterval(timerInterval);
             timerInterval = null;
@@ -363,8 +392,10 @@
         // Remove pulsating effect when timer stops
         if (isPulsating) {
             const timerElement = document.getElementById('timer');
-            timerElement.classList.remove('timer-pulsating');
-            timerElement.style.color = ''; // Reset color
+            if (timerElement) {
+                timerElement.classList.remove('timer-pulsating');
+                timerElement.style.color = ''; // Reset color
+            }
             isPulsating = false;
         }
     }
@@ -393,15 +424,51 @@
                 .then(response => response.json())
                 .then(data => {
                     if (data.refresh) {
-                        window.location.reload();  // Refresh page when signal is received
+                        redraw(fetch(location.pathname, { headers: { 'Accept': 'text/html' } }));
                         return;
+                    }
+
+                    // A player joined or left (or the scores moved): redraw the game in place.
+                    if (data.scores && !sending) {
+                        const shown = Array.from(document.querySelectorAll('#stage-scores tr'))
+                            .map(tr => Array.from(tr.cells).map(td => td.textContent.trim()).join('')).join('');
+                        const now = data.scores.map(row => row[0] + '' + row[1]).join('');
+                        if (shown !== now) {
+                            // As in Survival: a new player gets the join sound.
+                            if (data.scores.length > document.querySelectorAll('#stage-scores tr').length && window.AvirtaSFX) AvirtaSFX.play('join');
+                            sending = true;
+                            redraw(fetch(location.pathname, { headers: { 'Accept': 'text/html' } }))
+                                .finally(function () { sending = false; });
+                            return;
+                        }
                     }
 
                     // Check if question was just revealed (transition from not revealed to revealed)
                     if (!wasQuestionRevealed && data.question_revealed && !data.answer_revealed) {
                         // Start the timer when question is revealed
-                        startTimer();
+                        startTimer(data.seconds_left, data.starts_in);
                         wasQuestionRevealed = true;
+                    }
+
+                    // A player pressed first: show who, and hold the clock while they answer.
+                    const buzzing = !!data.buzz_winner && !data.answer_revealed;
+                    const buzzPanel = document.getElementById('buzz-panel');
+                    if (buzzPanel) {
+                        if (buzzing && buzzPanel.hidden && window.AvirtaSFX) AvirtaSFX.play('popup');
+                        document.getElementById('buzz-name').textContent = data.buzz_winner || '';
+                        buzzPanel.hidden = !buzzing;
+                    }
+                    timerPaused = buzzing;
+                    // As Survival marks whose turn it is: the row of the player answering.
+                    document.querySelectorAll('#stage-scores tr').forEach(function (tr) {
+                        const on = buzzing && tr.dataset.player === data.buzz_winner;
+                        tr.classList.toggle('is-turn', on);
+                        if (on) tr.setAttribute('aria-current', 'true'); else tr.removeAttribute('aria-current');
+                    });
+
+                    // Every player answered wrong: nobody is left, so the answer shows by itself.
+                    if (data.everyone_locked && !buzzing && data.question_revealed && !data.answer_revealed) {
+                        autoRevealAnswer();
                     }
 
                     // Check if answer was just revealed (transition from not revealed to revealed)
@@ -571,6 +638,67 @@
         }
 
         setInterval(checkForUpdate, 1000);  // Check every 1 second
+
+        // The host marked the player who pressed first as right: press that
+        // player's name for them, so it lights up and the points go the usual way.
+        function pressAutoAward() {
+            const autoAward = document.querySelector('.player-button[data-auto-award]:not(:disabled)');
+            if (autoAward) setTimeout(function () { if (autoAward.isConnected) autoAward.click(); }, 700);
+        }
+        pressAutoAward();
+
+        /* Like Survival: the host's buttons send their action in the background
+         * and the game redraws in place; the page never reloads. The server
+         * answers with this page as it now stands, and only the game area
+         * (.quiz-body) is swapped in. */
+        let sending = false;
+        document.addEventListener('submit', function (e) {
+            const form = e.target;
+            if (!form.matches || !form.matches('form[data-live]') || e.defaultPrevented) return;
+            e.preventDefault();
+            if (sending) return;
+            sending = true;
+            const body = new FormData(form);
+            if (e.submitter && e.submitter.name) body.set(e.submitter.name, e.submitter.value);
+            form.querySelectorAll('button').forEach(function (b) { b.disabled = true; });
+            redraw(fetch(form.action, { method: 'POST', body: body, headers: { 'Accept': 'text/html' } }))
+                .finally(function () { sending = false; });
+        });
+
+        function redraw(request) {
+            return request.then(function (resp) {
+                const url = new URL(resp.url, location.href);
+                if (!resp.ok || url.pathname !== location.pathname) {   // left the game (room gone, game over)
+                    location.href = resp.url;
+                    return;
+                }
+                return resp.text().then(function (html) { swapIn(html, url); });
+            }).catch(function () { location.reload(); });
+        }
+
+        function swapIn(html, url) {
+            const doc = new DOMParser().parseFromString(html, 'text/html');
+            const fresh = doc.querySelector('.quiz-body');
+            const body = document.querySelector('.quiz-body');
+            if (!fresh || !body) { location.reload(); return; }
+            body.replaceWith(document.importNode(fresh, true));
+            // Messages the server had for us (errors, game over) go to the bottom stack.
+            doc.querySelectorAll('.flash-message').forEach(function (msg) {
+                if (window.AvirtaToast) window.AvirtaToast(msg.textContent.trim(), 0);
+            });
+            // A redraw closes any scores pop-up; giving points opens it again.
+            document.querySelectorAll('.score-popup').forEach(function (p) { p.remove(); });
+            const scores = url.searchParams.get('scores') === '1';
+            history.replaceState(history.state, '', location.pathname + (scores ? '?scores=1' : ''));
+            if (scores && window.AvirtaUI && AvirtaUI.openScores) AvirtaUI.openScores();
+            if (window.AvirtaUI && AvirtaUI.watchTimers) AvirtaUI.watchTimers();
+            window.fastestBindReport();
+            // The clock follows the new state: start it on a new question, stop it on the answer.
+            wasQuestionRevealed = false;
+            wasAnswerRevealed = false;
+            checkForUpdate();
+            pressAutoAward();
+        }
     });
 </script>
 {% endblock %}
