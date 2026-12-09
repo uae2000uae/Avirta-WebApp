@@ -102,16 +102,18 @@
       });
     }
 
-    /* Turn, category and points in a plain three-column table: the English
-     * title on the left, the value in the centre, the Arabic title on the right. */
+    /* Turn, category and difficulty in a plain three-column table: the English
+     * title on the left, the value in the centre, the Arabic title on the right.
+     * Difficulty is a row like the others, so the three are spaced alike. */
     function drawTurn() {
       var q = state.question || (state.phase === 'ready' && !state.wall ? state.upcoming : null);
       var rows = [['Turn', state.current_player, 'الدور']];
       if (q) {
         rows.push(['Category', q.category, 'الفئة']);
+        rows.push(['Difficulty', q, 'الصعوبة']);
       }
       var over = state.phase === 'over';
-      if (!changed('turn', [over, rows])) return;
+      if (!changed('turn', [over, rows, state.scoring, state.climbed])) return;
 
       var title = byId('stage-over');
       title.hidden = !over;
@@ -124,15 +126,18 @@
       rows.forEach(function (row) {
         var tr = make('tr');
         tr.appendChild(make('th', 'info-en', row[0], { scope: 'row' }));
-        tr.appendChild(make('td', '', row[1], { dir: 'auto' }));
+        var isLevel = row[0] === 'Difficulty';
+        var cell = make('td', isLevel ? 'level-cell' : '', isLevel ? null : row[1], { dir: 'auto' });
+        if (isLevel) cell.appendChild(levelGauge(row[1]));
+        tr.appendChild(cell);
         tr.appendChild(make('th', 'info-ar', row[2], { lang: 'ar', dir: 'rtl' }));
         body.appendChild(tr);
       });
     }
 
-    /* Difficulty gauge above the question: five bars, lit up to the question's
-     * level and all in that level's colour (green = easy ... red = hard). In
-     * games with points the value sits in the last lit bar. */
+    /* Difficulty gauge (the Difficulty row of the table above): five bars, lit
+     * up to the question's level and all in that level's colour (green = easy
+     * ... red = hard). In games with points the value sits in the last lit bar. */
     function levelGauge(q) {
       var label = 'Difficulty ' + q.level + ' of 5' + (state.scoring ? ', ' + q.points + ' points' : '');
       var gauge = make('div', 'level-gauge' + (state.scoring ? '' : ' no-points'),
@@ -147,12 +152,7 @@
         }
         gauge.appendChild(bar);
       }
-      // A titled row, like Turn and Category above it: English | bars | Arabic.
-      var row = make('div', 'level-row');
-      row.appendChild(make('span', 'level-title info-en', 'Difficulty', { 'aria-hidden': 'true' }));
-      row.appendChild(gauge);
-      row.appendChild(make('span', 'level-title info-ar', 'الصعوبة', { lang: 'ar', dir: 'rtl', 'aria-hidden': 'true' }));
-      return row;
+      return gauge;
     }
 
     /* Photo Wall: the wall of face-down photo tiles, a column per category.
@@ -203,7 +203,8 @@
       var note = byId('stage-photo-note');
       note.replaceChildren();
       if (state.hint) {
-        var hint = make('p', 'status-message status-warning text-center', null, { dir: 'auto' });
+        // Full width, like the photo and the question (no .text-center: its margin would inset it).
+        var hint = make('p', 'status-message status-warning', null, { dir: 'auto' });
         hint.appendChild(bi({ en: 'Hint', value: state.hint, ar: 'تلميح' }));
         note.appendChild(hint);
       }
@@ -267,8 +268,7 @@
       delete drawn.photo;
       if (!q) {
         if (state.phase === 'ready' && !state.wall) {
-          // The coming question's difficulty shows already (its category is in the Turn table).
-          if (state.upcoming) box.appendChild(levelGauge(state.upcoming));
+          // The coming question's category and difficulty show already, in the Turn table.
           box.appendChild(makeBi('p', 'info-text', 'Get ready for your question | استعد للسؤال'));
         } else if (state.phase === 'ready') {
           box.appendChild(makeBi('p', 'info-text', state.can_pick
@@ -298,10 +298,12 @@
         picture.src = '/photowall/photo/' + encodeURIComponent(state.photo.card)
           + (state.photo.version ? '?v=' + encodeURIComponent(state.photo.version) : '');
         frame.appendChild(picture);
-        box.appendChild(frame);
-        box.appendChild(make('div', '', null, { id: 'stage-photo-note' }));
+        // The photo and its note (hint, then credit) stay together: the hint is always right under the photo.
+        var column = make('div', 'photo-column');
+        column.appendChild(frame);
+        column.appendChild(make('div', '', null, { id: 'stage-photo-note' }));
+        box.appendChild(column);
       }
-      box.appendChild(levelGauge(q));
       box.appendChild(make('div', 'question-text', q.text, { dir: 'auto' }));
 
       if (q.choices.length) {

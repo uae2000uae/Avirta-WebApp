@@ -424,6 +424,7 @@ This document defines the core specifications, design guidelines, and system cod
 * **The game**:
   * A wall of face-down numbered tiles, a column per category, hardest first (PRJ-005). On their turn a player picks a tile; its photo appears zoomed in with the main question.
   * **Zoom and hint**: the photo starts at zoom step 3. Each "Zoom Out" (two steps) and the text "Hint" lowers what the question is worth by 25% of the card's points, never below 25%.
+  * **Help tools per category**: each category can switch Zoom Out and Hint off on its own. With Zoom Out off, the category also says whether its photos are shown zoomed in or zoomed out (the whole photo) for the whole question. Revealing the answer always shows the whole photo.
   * **Bonus**: a card's bonus question (100 points) is asked after the main one, with the whole photo and no zoom or hint. The host can switch bonus questions off when creating the room.
   * **Who answers** (chosen when creating the room): `host` – the host records the current player's answer and only that player scores, and the bonus follows a correct answer; `phones` – every player answers on their own device, everyone who is right scores, the question closes when all have answered or the host reveals, and the turn only decides who picks the next tile.
   * **Cards on the wall** (chosen when creating the room): least played first, shuffled, or the same cards as the last game ("Play again" carries them).
@@ -438,7 +439,7 @@ This document defines the core specifications, design guidelines, and system cod
   8. **AI generation** (`questionmanagement/ai_engine/photo_generator.py`, admin page `/photo_cards`): subjects (typed or proposed by the AI) -> encyclopedia text and a free photo -> questions written from the text only -> every answer confirmed by an independent blind solver -> photos downloaded. The built-in AI reads text and never sees a photo, so it must not ask about visible details. Generated cards are saved only after the admin has reviewed them beside their photos.
   9. Photo cards and photos are app data: they are listed in the GitHub sync and pull paths (PRJ-016) so they survive redeploys. The sync reads a data file only when it changed since it last matched GitHub (blob shas cached by size and modification time), so a large photo folder costs nothing at a game end.
   10. **Two languages**: a card's top-level texts are in its `language`; a block named after the other language (`ar` or `en`) holds the same main question, hint and bonus question translated. Type, points and the order of the options are shared, so the right option sits at the same place and True/False answers are identical (`clean_translation` refuses a block that differs). The host picks the language on the create form; the wall, the availability counts and "same photos again" use only cards that have that language. Rooms restored from before this setting play in English.
-  11. Category names in both languages live in `contents/photo_cards/categories.json` (`{category_id: {"en", "ar"}}`); a category missing there is named from its id.
+  11. Category settings live in `contents/photo_cards/categories.json`: `{category_id: {"en", "ar", "ai_prompt", "tags", "zoom_out", "hint", "start"}}` (`start` is `"in"` or `"out"` and only matters with `zoom_out` false). A category missing there is named from its id and keeps both help tools. They are read and written only through `PhotoCardStore` (`category_settings`, `save_category_settings`); `category_id_for` matches only the `en`/`ar` names. Photo category tags use the tag definitions of `contents/category_tags.json` but are stored here, never in that file, so a question category with the same id is not affected.
   12. Photos are stored at most 1024 px on the long side (JPEG), to keep the repository and each deploy small.
   13. AI-generated pictures are used only where the question is about that ("AI or Real Photo?"), and only ones that are themselves freely licensed on Commons (usually public domain), with their Commons page as the source.
   14. The AI photo-card generator writes every card in English with its Arabic in `ar` in one request; the admin picks the category (from tags of the existing ones, or a new name) and a point value (100-500, or mixed). A card whose Arabic does not match is not offered.
@@ -447,6 +448,9 @@ This document defines the core specifications, design guidelines, and system cod
   17. **Edited photos** (a name, emblem or label removed, a crop, a puzzle made from a photo) keep the original's author, licence and source, and `photo.edited` says what was changed; the credit shows it. A picture made of several photos lists every one in `photo.parts` (label, author, licence, source), and the credit shows them all. Replacing the photo on the edit page clears both.
   18. **Pictures drawn by the app's own code** (puzzles) are credited "Avirta", licence "Own work", with no source address.
   19. Words are never drawn into a picture: the same picture serves both languages. Choices inside a picture are marked A, B, C, D, and "Rank the 4" answers are orders of those letters ("B, D, A, C"), the same in both languages.
+  20. **Photo Cards admin page** (`/photo_cards`): an "At a glance" overview (the same charts as the Question Bank, `_bank_overview.html`), then three tabs: **Categories** (each category's names, tags, help tools and card counts; the AI prompt is shown and edited only on `/photo_cards/category/<id>`, up to `MAX_AI_PROMPT` = 4000 characters), **Questions** (the saved cards with filters, in the Question Bank's style: one compact row per card that a click or Enter opens into a details row with the photo, English and Arabic texts, hint and bonus) and **AI Generator**. A category's AI prompt is added to the generator's instructions for that category and never overrides its rules.
+  21. A room reads its categories' help tools when its wall is built (`PhotoWallRoom.help_rules`) and keeps them for the whole game; rooms saved before this have both tools on.
+  22. On the card edit page the zoom frame (the first zoomed view, centred on `photo.focus`) is dragged, clicked into place or moved with the arrow keys; its centre stays between 0.17 and 0.83 so the view stays inside the photo. When the card's category starts zoomed out (`starts_zoomed_out`: Zoom Out off and "Zoomed out by default"), the frame covers the whole photo and cannot move, and the saved focus is kept unchanged. The page follows the Category field as it is typed.
 * **Rationale**:
   * A separate store keeps photo questions out of the other games, where they would appear without their photo.
   * Serving photos by card id and holding back the credit keeps the answer off the page.
@@ -650,8 +654,8 @@ This document defines the core specifications, design guidelines, and system cod
 
   | Type | Route | Function | When |
   |------|-------|----------|------|
-  | Auto | `/end_game/<room_id>` | `end_game` | a host ends a game — pushes the **usage-count ledger only** (`push_usage_ledger_async`) |
-  | Auto | `/reset_game` | `reset_game` | starting a new game — pushes the **usage-count ledger only** (`push_usage_ledger_async`) |
+  | Auto | `/end_game/<room_id>` | `end_game` | a host ends a game — saves the game's logs to Google Cloud; GitHub is **not contacted** unless a data file changed here and is still unsent |
+  | Auto | `/reset_game` | `reset_game` | starting a new game — same as `end_game` |
   | Auto | `/edit_category/<id>` | `edit_category` | category ID changed |
   | Auto | `/edit_category/<id>` | `edit_category` | category updated |
   | Auto | `/question_bank/delete/<id>` | `delete_question` | a question deleted |
@@ -676,12 +680,13 @@ This document defines the core specifications, design guidelines, and system cod
   5. This Trigger Map must be updated whenever a call site is added or removed.
   6. Every commit this module makes carries a `[skip ci]` token so question-data syncs never trigger a Cloud Run redeploy — defense-in-depth alongside the Cloud Build `ignoredFiles` filter for `contents/questions/**`. The native full-source push (`git_push_helper.py`) intentionally omits it so code pushes still deploy.
   7. Play counts are not in the repository at all. They belong to accounts (PRJ-020) and live in the account store; the question and photo card files hold no `use_count`. The old ledgers under `datastore/usage/` are history only: nothing writes them.
-  8. Pushing is only half of the sync: because data commits carry `[skip ci]`, a running server never gets them by redeploy. Reading them back is required by [PRJ-017](#prj-017-github-data-is-live-in-every-session).
+  8. A sync request contacts GitHub only when a file in `SYNC_GLOBS` changed on this server since it last matched GitHub (`sync_once` in `github_sync.py`). With nothing changed (a game that ended, a repeated report) it makes no GitHub request and only saves the private data to Google Cloud. A file whose push failed stays "changed", so the next request sends it. Only the admin "Sync to GitHub" button and "Retry" always check GitHub (`FULL_CHECK_REASONS`), so a missing token or wrong branch is still reported there.
+  9. Pushing is only half of the sync: because data commits carry `[skip ci]`, a running server never gets them by redeploy. Reading them back is required by [PRJ-017](#prj-017-github-data-is-live-in-every-session).
 * **Rationale**:
   * The token-based REST API works on Cloud Run, where the `git` binary and credentials are unavailable.
   * A single, independent module keeps the integration testable and callable from anywhere in the app.
   * Best-effort auto-sync keeps the repository current without risking the user-facing request path.
-  * Note: game end/reset (first two rows) fire on the normal game flow, so question files sync frequently on a live instance — restrict to admin/editing routes if that volume is undesirable.
+  * Note: game end/reset (first two rows) fire on the normal game flow. They exist to save the game's logs to Google Cloud; they cost no GitHub request unless a data file is waiting to be sent (requirement 8).
 
 ### PRJ-017: GitHub Data Is Live in Every Session
 

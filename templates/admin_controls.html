@@ -234,11 +234,11 @@
                         <a href="{{ url_for('question_bank_page') }}" class="button">Question Bank</a>
                         <br><br><!-- GitHub sync buttons (two distinct actions) -->
                         <div class="github-actions">
-                            <!-- One sync for all app data (also runs automatically when a game ends) -->
+                            <!-- One sync for all app data (also requested when a game ends: then GitHub is skipped unless a data file changed) -->
                             <form id="git-push-questions-form" action="{{ url_for('admin_git_push') }}" method="POST" class="form-group clear" data-status-url="/admin/git_push_status" data-title="GitHub sync">
                                 <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
                                 <button type="submit" class="success-button" title="Send the changed questions, category tags and photo cards to GitHub in one commit, and save private data (reports, game logs, AI batches, AI presets) to Google Cloud."><i class="fas fa-rotate"></i> Sync to GitHub</button>
-                                <div class="field-hint">GitHub keeps only what the site needs to load: questions, category tags and photo cards. Reports, game logs, AI batches and admin settings are private and are saved to Google Cloud at the same moment. Also runs automatically whenever a game ends or questions change.</div>
+                                <div class="field-hint">GitHub keeps only what the site needs to load: questions, category tags and photo cards. Reports, game logs, AI batches and admin settings are private and are saved to Google Cloud at the same moment. Also runs automatically whenever questions change. When a game ends only its logs are saved to Google Cloud; GitHub is contacted only if a changed file is still waiting to be sent.</div>
                             </form>
                         </div>
 

@@ -4,7 +4,10 @@ Photo Wall Game Room Module for Avirta
 A wall of face-down photo tiles, grouped by category. On their turn a player
 picks a tile; it turns over to show a photo, zoomed in, with a question about
 it. Zooming out or taking the text hint makes the photo easier but lowers
-what the question is worth. A card can carry a bonus question, asked after the
+what the question is worth. Each category can switch either help off; with
+Zoom Out off its photos stay zoomed in or show whole from the start (the
+category settings on the Photo Cards page). Revealing the answer always
+shows the whole photo. A card can carry a bonus question, asked after the
 main one. When every tile is turned, the most points wins.
 
 The host runs the stage and records the current player's answer (as in
@@ -62,6 +65,7 @@ class PhotoWallRoom(QuizStageRoom):
         picked_by (dict): card id -> the player who turned that tile
         language (str): 'en' or 'ar': the language of every question in the game
         category_names (dict): category id -> its name in the game's language
+        help_rules (dict): category id -> {"zoom_out", "hint", "start"}, read when the wall is built
     """
     PEEK_NEXT = False   # the player picks a tile; nothing is chosen ahead
 
@@ -74,11 +78,13 @@ class PhotoWallRoom(QuizStageRoom):
     # Defaults for rooms saved before these settings existed (restored after a deploy).
     language = 'en'
     category_names = {}
+    help_rules = {}              # rooms from before: both helps on, photos start zoomed in
 
     def __init__(self, room_id, name, host, categories=None, max_players=10, question_types=None,
                  time_limit=30, tiles=5, bonus='on', language='en'):
         self.language = language_code(language)
         self.category_names = {}
+        self.help_rules = {}
         self.tiles = max(1, int(tiles or 5))
         self.bonus = 'off' if bonus == 'off' else 'on'
         self.stage = 'main'
@@ -100,6 +106,11 @@ class PhotoWallRoom(QuizStageRoom):
         result = super().create_board(_CardsFor(store, self.language), self.tiles)
         if hasattr(store, 'category_name'):
             self.category_names = {category: store.category_name(category, self.language) for category in self.board}
+        if hasattr(store, 'category_settings'):
+            self.help_rules = {}
+            for category in self.board:
+                settings = store.category_settings(category)
+                self.help_rules[category] = {key: settings[key] for key in ('zoom_out', 'hint', 'start')}
         # Number the tiles: category by category, hardest first (PRJ-005).
         self.tile_numbers = {}
         for category in self.board:
@@ -114,6 +125,14 @@ class PhotoWallRoom(QuizStageRoom):
 
     def _category_label(self, category_id):
         return (self.category_names or {}).get(category_id) or display_category(category_id)
+
+    def _helps(self, card=None):
+        """The help rules of a card's category: {"zoom_out", "hint", "start"}."""
+        card = card if card is not None else self.card
+        rules = (self.help_rules or {}).get((card or {}).get('category_id')) or {}
+        return {'zoom_out': rules.get('zoom_out', True) is not False,
+                'hint': rules.get('hint', True) is not False,
+                'start': 'out' if rules.get('start') == 'out' else 'in'}
 
     def _find_card(self, card_id):
         for card in self.unanswered_questions():
@@ -166,7 +185,9 @@ class PhotoWallRoom(QuizStageRoom):
         self.answered_questions.add(card['id'])
         self.picked_by[card['id']] = self.current_player
         self.card = card
-        self.zoom = ZOOM_START
+        helps = self._helps(card)
+        # With Zoom Out off the category picks the view: zoomed in throughout, or the whole photo.
+        self.zoom = 1 if (not helps['zoom_out'] and helps['start'] == 'out') else ZOOM_START
         self.hint_shown = False
         self.helps = 0
         texts = self._texts(card)
@@ -258,7 +279,7 @@ class PhotoWallRoom(QuizStageRoom):
 
     def _run_action(self, action_id, value):
         if action_id == 'zoom_out':
-            if self.zoom <= 1:
+            if self.zoom <= 1 or self.stage != 'main' or not self._helps()['zoom_out']:
                 return False
             # The easy photos go from the closest crop straight to the whole photo.
             easy = int((self.card or {}).get('points', 0)) <= ONE_ZOOM_UP_TO
@@ -266,6 +287,9 @@ class PhotoWallRoom(QuizStageRoom):
             self.helps += 1
             return True
         if action_id == 'hint':
+            if not self.card or self.hint_shown or self.stage != 'main' or not self._helps()['hint'] \
+                    or not self._texts(self.card)['hint']:
+                return False
             self.hint_shown = True
             self.helps += 1
             return True
@@ -278,9 +302,10 @@ class PhotoWallRoom(QuizStageRoom):
             return []                 # the wall is the control: pick a tile
         if self.phase == PHASE_QUESTION:
             buttons = []
-            if self.stage == 'main' and self.zoom > 1:
+            helps = self._helps()
+            if self.stage == 'main' and helps['zoom_out'] and self.zoom > 1:
                 buttons.append(action('zoom_out', 'Zoom Out | تبعيد', 'secondary'))
-            if self.stage == 'main' and self._texts(self.card)['hint'] and not self.hint_shown:
+            if self.stage == 'main' and helps['hint'] and self._texts(self.card)['hint'] and not self.hint_shown:
                 buttons.append(action('hint', 'Hint | تلميح', 'secondary'))
             return buttons + [action('reveal_answer', 'Reveal Answer | أظهر الجواب')]
         if self.phase == PHASE_ANSWER and self.result is None:

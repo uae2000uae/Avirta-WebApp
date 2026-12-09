@@ -1,7 +1,8 @@
 {# Edit one photo card (admin): category, points, both languages, hint, bonus,
    the photo's credit and zoom point, and a new photo.
    Behaviour: static/js/photo_card_edit.js. Expects: card, card_id, error, tr_key, tr,
-   own_label, tr_label, categories, point_values, category_name, photo_url. #}
+   own_label, tr_label, categories, point_values, category_name, photo_url,
+   full_view (the card's category starts zoomed out) and full_view_names. #}
 {% extends "base.html" %}
 
 {% block title %}Avirta - Edit {{ card_id }}{% endblock %}
@@ -88,18 +89,20 @@
 
         <fieldset class="form-step">
             <legend><span class="step-num">2</span> Photo</legend>
-            <p class="muted">Click the photo to choose where the zoomed-in view looks (the box is the first zoom).</p>
-            <div class="photo-focus-picker" id="photo-focus-picker">
-                <img src="{{ photo_url }}" alt="Photo of {{ card.subject }}" id="photo-edit-image">
-                <span class="photo-focus-box" id="photo-focus-box" style="left: {{ focus[0] * 100 }}%; top: {{ focus[1] * 100 }}%;"></span>
+            <p class="muted" id="photo-focus-help"{% if full_view %} hidden{% endif %}>Drag the frame, or click the photo, to choose where the zoomed-in view looks (the frame is the first zoom). Arrow keys move the selected frame.</p>
+            <p class="status-message status-info" id="photo-full-view-note"{% if not full_view %} hidden{% endif %}>This category starts zoomed out: players see the whole photo, so there is no zoom frame to move.</p>
+            <div class="photo-focus-picker{% if full_view %} is-full-view{% endif %}" id="photo-focus-picker" data-full-view-names="{{ full_view_names|tojson|forceescape }}">
+                <img src="{{ photo_url }}" alt="Photo of {{ card.subject }}" id="photo-edit-image" draggable="false">
+                <span class="photo-focus-box" id="photo-focus-box" tabindex="{{ -1 if full_view else 0 }}" aria-describedby="photo-focus-help"
+                      aria-label="Zoom frame" style="left: {{ 50 if full_view else focus[0] * 100 }}%; top: {{ 50 if full_view else focus[1] * 100 }}%;"></span>
             </div>
             <div class="form-group-equal-sm">
                 <label for="focus_x">Zoom point across (0-1)</label>
-                <input type="number" id="focus_x" name="focus_x" min="0" max="1" step="0.01" value="{{ focus[0] }}">
+                <input type="number" id="focus_x" name="focus_x" min="0" max="1" step="0.01" value="{{ focus[0] }}"{% if full_view %} readonly{% endif %}>
             </div>
             <div class="form-group-equal-sm">
                 <label for="focus_y">Zoom point down (0-1)</label>
-                <input type="number" id="focus_y" name="focus_y" min="0" max="1" step="0.01" value="{{ focus[1] }}">
+                <input type="number" id="focus_y" name="focus_y" min="0" max="1" step="0.01" value="{{ focus[1] }}"{% if full_view %} readonly{% endif %}>
             </div>
             <div class="form-group-inline">
                 <label for="new_photo">Replace the photo <span class="muted">(JPEG, PNG or WebP; resized to 1024 px. Use only photos you may use, and update the credit below.)</span></label>

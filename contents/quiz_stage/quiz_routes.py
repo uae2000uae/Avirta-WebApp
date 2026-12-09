@@ -218,7 +218,10 @@ def register_quiz_game_routes(app, room_cls, game_rooms, game_status_manager, qu
         prefill_players = [p.strip() for p in (request.args.get('players') or '').split(',') if p.strip()]
         # Filter tags for the category picker (contents/category_tags.json).
         from questionmanagement.category_tags import category_tag_filters
-        tag_groups, category_tags = category_tag_filters(list(categories))
+        # A content store with its own category tags (photo cards) passes them; the rest use the file's.
+        own_tags = getattr(question_uploader, 'category_tag_map', None)
+        tag_groups, category_tags = category_tag_filters(list(categories),
+                                                         mapping=own_tags() if callable(own_tags) else None)
         return render_template('QuizStage/create_room.html', game_title=room_cls.GAME_TITLE,
                                create_endpoint=create_endpoint, options=options, categories=categories,
                                max_players=max_players, max_categories=max_categories,

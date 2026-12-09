@@ -5,8 +5,12 @@ saving questions, reports, AI reviews...) calls ``request_sync(reason)``. A
 single background worker then:
 
   1. lists every data file the app can change at runtime (SYNC_GLOBS);
-  2. compares each file's git blob hash with the branch on GitHub and keeps
-     only the files that differ (so unchanged files cost nothing);
+  2. keeps only the files this server changed since they last matched GitHub.
+     When there is none (a game that ended, a repeated report...), GitHub is
+     not contacted at all: only the private data is saved to Google Cloud.
+     The admin button and "Retry" always check GitHub (FULL_CHECK_REASONS);
+     otherwise it compares each file's git blob hash with the branch on
+     GitHub and keeps only the files that differ;
   3. commits them in ONE commit (``[skip ci]`` so it never redeploys);
   4. retries transient failures, and if it still fails records a failure that
      the in-game / admin pop-up shows immediately (see /api/sync/alerts).
@@ -49,6 +53,11 @@ SYNC_GLOBS = [
     "contents/photo_cards/images/*",
 ]
 NEVER_SYNC = {".local_ai_keys.json"}
+
+# Requests an admin makes by hand: they always ask GitHub, so a missing token
+# or a wrong branch is reported even when no data file changed.
+FULL_CHECK_REASONS = {"manual sync", "retry after failure"}
+NOTHING_CHANGED = "No data file changed: nothing to send to GitHub."
 
 MAX_ATTEMPTS = 3
 RETRY_DELAYS = (5, 20)          # seconds before attempt 2 and 3
@@ -200,19 +209,30 @@ def _changed_here(rel: str, data: bytes, root: str) -> bool:
 
 
 def sync_once(reasons: List[str], gh: Optional[GitHubIntegration] = None,
-              root: Optional[str] = None, snapshot: Optional[Dict[str, bytes]] = None) -> Tuple[bool, str, int]:
-    """Run one sync. Returns (ok, message, files_committed)."""
+              root: Optional[str] = None, snapshot: Optional[Dict[str, bytes]] = None,
+              full_check: bool = False) -> Tuple[bool, str, int]:
+    """Run one sync. Returns (ok, message, files_committed).
+
+    GitHub is contacted only when a data file changed here since it last
+    matched GitHub, or when ``full_check`` is set (an admin asked by hand).
+    """
     gh = gh or GitHubIntegration()
     root = root or gh.repo_root
-    if not gh.token:
-        return False, "GITHUB_TOKEN is missing (add it in Google Cloud Secret Manager).", 0
-    _set(current_branch=gh.branch, message=f"Checking {gh.repo}@{gh.branch}…")
+    _set(current_branch=gh.branch)
 
     local = dict(snapshot or {})
     local.update(_read_all(root))  # files on disk now win over older snapshots
     # Never push a file this process has not touched: GitHub may hold a newer
     # version written by another revision since this one was built.
     local = {rel: data for rel, data in local.items() if _changed_here(rel, data, root)}
+    if not local and not full_check:
+        # Nothing to push (e.g. a game ended: play counts are in the account
+        # store and the game logs go to Google Cloud). A file whose push failed
+        # earlier is still "changed here", so it is sent with the next request.
+        return True, NOTHING_CHANGED, 0
+    if not gh.token:
+        return False, "GITHUB_TOKEN is missing (add it in Google Cloud Secret Manager).", 0
+    _set(message=f"Checking {gh.repo}@{gh.branch}…")
 
     try:
         r = gh._get(f"git/ref/heads/{gh.branch}")
@@ -304,8 +324,9 @@ def _run_worker() -> None:
         except Exception as exc:
             private_ok, private_msg = False, f"Private data could not be saved to Google Cloud ({type(exc).__name__})."
         ok, msg, files = False, "", 0
+        full_check = bool(FULL_CHECK_REASONS.intersection(reasons))
         for attempt in range(1, MAX_ATTEMPTS + 1):
-            ok, msg, files = sync_once(reasons, snapshot=snap)
+            ok, msg, files = sync_once(reasons, snapshot=snap, full_check=full_check)
             if ok or "token" in msg.lower() or "not found" in msg.lower():
                 break  # success, or a configuration problem retrying cannot fix
             if attempt < MAX_ATTEMPTS:

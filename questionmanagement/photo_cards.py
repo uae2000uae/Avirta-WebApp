@@ -43,9 +43,15 @@ translated. Type, points and the order of the options are shared, so the
 correct option sits at the same place in both. A game is played in one
 language (chosen when the room is created) and uses only cards that have it.
 
-Category names in both languages are in ``categories.json``
-({category_id: {"en": "...", "ar": "..."}}); a category missing there is named
-from its id.
+Category settings are in ``categories.json``, edited on the Photo Cards page:
+    {category_id: {"en": "...", "ar": "...",      # the name in both languages
+                   "ai_prompt": "...",            # extra guidance for the AI generator
+                   "tags": ["places", ...],       # filter tags (defined in contents/category_tags.json)
+                   "zoom_out": true,              # the Zoom Out help is offered
+                   "hint": true,                  # the Hint help is offered
+                   "start": "in"}}                # with Zoom Out off: "in" zoomed in, "out" the whole photo
+A category missing there is named from its id and keeps both helps
+(``category_settings`` fills the defaults).
 
 The store offers the same reading methods as the question uploader
 (``questions``, ``load_questions``, ``get_questions_by_category``), so the
@@ -209,6 +215,33 @@ def clean_focus(value: Any) -> List[float]:
         return [0.5, 0.5]
 
 
+NAME_KEYS = ('en', 'ar')
+START_VIEWS = ('in', 'out')
+MAX_AI_PROMPT = 4000   # long enough for a full category brief (scope, rules, question style)
+
+
+def starts_zoomed_out(settings: Dict[str, Any]) -> bool:
+    """True when a category shows the whole photo from the start (Zoom Out off, "Zoomed out by
+    default"): its cards' zoom point is then never used."""
+    return not settings.get('zoom_out', True) and settings.get('start') == 'out'
+
+
+def clean_category_settings(data: Any) -> Dict[str, Any]:
+    """A category's settings with every field present (missing ones take today's defaults:
+    both helps on, starting zoomed in)."""
+    data = data if isinstance(data, dict) else {}
+    start = str(data.get('start') or 'in')
+    return {
+        'en': str(data.get('en') or '').strip(),
+        'ar': str(data.get('ar') or '').strip(),
+        'ai_prompt': str(data.get('ai_prompt') or '').strip()[:MAX_AI_PROMPT],
+        'tags': [str(t) for t in (data.get('tags') or []) if isinstance(t, str) and t],
+        'zoom_out': data.get('zoom_out', True) is not False,
+        'hint': data.get('hint', True) is not False,
+        'start': start if start in START_VIEWS else 'in',
+    }
+
+
 def clean_points(value: Any, default: int = 300) -> int:
     try:
         points = int(value)
@@ -273,29 +306,71 @@ class PhotoCardStore:
             entry['count'] += 1
         return dict(sorted(found.items(), key=lambda item: item[1]['name']))
 
-    def category_name(self, category_id: str, lang: str = 'en') -> str:
-        """A category's name in a language (categories.json), else one made from its id."""
+    def _category_file(self) -> Dict[str, Any]:
+        """The whole categories.json ({category_id: settings}), {} when missing or broken."""
         try:
             with open(os.path.join(self.root, 'categories.json'), encoding='utf-8') as fh:
-                names = json.load(fh).get(category_id) or {}
+                data = json.load(fh)
         except Exception:
-            names = {}
+            return {}
+        return data if isinstance(data, dict) else {}
+
+    def category_name(self, category_id: str, lang: str = 'en') -> str:
+        """A category's name in a language (categories.json), else one made from its id."""
+        names = self._category_file().get(category_id)
+        names = names if isinstance(names, dict) else {}
         return str(names.get(language_code(lang)) or names.get('en') or display_name(category_id))
+
+    def category_settings(self, category_id: str) -> Dict[str, Any]:
+        """A category's settings (see the module notes), defaults filled in."""
+        settings = clean_category_settings(self._category_file().get(category_id))
+        settings['en'] = settings['en'] or display_name(category_id)
+        return settings
+
+    def all_category_settings(self) -> Dict[str, Dict[str, Any]]:
+        """{category_id: settings} for every category that has a card or an entry in categories.json."""
+        ids = set(self._category_file()) | {c.get('category_id') for c in self.questions.values()}
+        return {cid: self.category_settings(cid) for cid in sorted(i for i in ids if i)}
+
+    def save_category_settings(self, category_id: str, changes: Dict[str, Any]) -> Optional[str]:
+        """Change a category's name, AI prompt, tags and help tools. Returns None when saved,
+        else the reason it was refused. Only the keys given change."""
+        if not category_id:
+            return 'Category not found.'
+        with self._lock:
+            data = self._category_file()
+            settings = clean_category_settings(dict(self.category_settings(category_id), **(changes or {})))
+            if not settings['en']:
+                return 'Enter the English name.'
+            for other_id, other in data.items():
+                if other_id != category_id and isinstance(other, dict) and \
+                        str(other.get('en') or '').strip().casefold() == settings['en'].casefold():
+                    return f'Another category is already called "{settings["en"]}".'
+            data[category_id] = settings
+            os.makedirs(self.root, exist_ok=True)
+            tmp = os.path.join(self.root, 'categories.json.tmp')
+            with open(tmp, 'w', encoding='utf-8') as fh:
+                json.dump(dict(sorted(data.items())), fh, ensure_ascii=False, indent=1)
+                fh.write('\n')
+            os.replace(tmp, os.path.join(self.root, 'categories.json'))
+            return None
+
+    def category_tag_map(self) -> Dict[str, List[str]]:
+        """{category_id: [tag ids]} of the photo categories (the create form's tag filter)."""
+        return {cid: list(entry.get('tags') or []) for cid, entry in self._category_file().items()
+                if isinstance(entry, dict) and entry.get('tags')}
 
     def category_id_for(self, name: str) -> str:
         """The id of the category a typed name means: an existing category whose id or
         name (English or Arabic) matches, else a new id made from the name.
         "Movies & TV" -> "movies_and_tv" (its name in categories.json), not "movies_&_tv"."""
         wanted = str(name or '').strip().casefold()
-        try:
-            with open(os.path.join(self.root, 'categories.json'), encoding='utf-8') as fh:
-                names = json.load(fh)
-        except Exception:
-            names = {}
+        names = self._category_file()
         known = set(names) | {c.get('category_id') for c in self.questions.values()}
         for category_id in sorted(k for k in known if k):
-            labels = {category_id, display_name(category_id)} | set((names.get(category_id) or {}).values())
-            if wanted in {str(label).strip().casefold() for label in labels}:
+            entry = names.get(category_id) if isinstance(names.get(category_id), dict) else {}
+            labels = {category_id, display_name(category_id)} | {entry.get(k) or '' for k in NAME_KEYS}
+            if wanted in {str(label).strip().casefold() for label in labels if label}:
                 return category_id
         return category_id_of(name)
 

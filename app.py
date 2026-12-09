@@ -221,7 +221,10 @@ _github_sync.capture_baseline()
 
 
 def _request_github_sync(reason):
-    """Queue a GitHub sync of all changed app data and watch it from this browser."""
+    """Queue a save of the changed app data and watch it from this browser.
+
+    Private data goes to Google Cloud; GitHub is contacted only when a
+    question, tag or photo card file changed (see github_sync.sync_once)."""
     try:
         session['sync_watch'] = time.time()
     except RuntimeError:
@@ -704,9 +707,11 @@ def end_game(room_id):
         'message': f'The game has been ended by the host ({player_name})'
     })
 
-    # Sync all changed app data (usage counts, game logs, questions...) to GitHub.
-    # Must run before cleanup_room_data(): the request captures this game's log
-    # files, which are deleted just below.
+    # Save this game's logs to Google Cloud. GitHub is contacted only if a
+    # question, tag or photo card file changed and is still unsent (normally
+    # none: play counts live in the account store). Must run before
+    # cleanup_room_data(): the request captures this game's log files, which
+    # are deleted just below.
     _request_github_sync(f"game ended ({room_id})")
 
     # Clean up room data (remove room and event files)
@@ -1626,7 +1631,7 @@ def reset_game():
             'message': f'The game has been ended by the host ({player_name}) to start a new game'
         })
 
-        # Sync all changed app data to GitHub (see end_game).
+        # Save the game's logs to Google Cloud; GitHub only if a data file changed (see end_game).
         _request_github_sync(f"game reset ({room_id})")
 
     # Redirect to the create-room page

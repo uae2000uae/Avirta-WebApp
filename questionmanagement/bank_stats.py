@@ -42,7 +42,7 @@ def _month_range(first, last):
 
 
 def bank_dashboard(questions, categories, category_tags=None, tag_defs=None, per_game=5, today=None,
-                   use_counts=None):
+                   use_counts=None, unit="questions"):
     """Everything the Question Bank dashboard shows.
 
     questions      -- iterable of question dicts (question_bank.questions.values())
@@ -51,6 +51,7 @@ def bank_dashboard(questions, categories, category_tags=None, tag_defs=None, per
     tag_defs       -- {tag_id: {"en", "ar", "group"}} in display order
     per_game       -- questions a game takes from one category (admin setting)
     today          -- date used for "added in the last 30 days" (tests pass one)
+    unit           -- what the items are called in the titles ("questions", "photo cards")
     """
     questions = [q for q in questions if isinstance(q, dict)]
     use_counts = use_counts or {}       # {question_id: plays} of the account viewing the page
@@ -150,22 +151,22 @@ def bank_dashboard(questions, categories, category_tags=None, tag_defs=None, per
         "categories": {
             "rows": cat_rows, "max": cat_max, "low": low,
             "title": (f"{len(low)} categor{'y has' if len(low) == 1 else 'ies have'} fewer than "
-                      f"{per_game} unplayed questions") if low else
-                     f"Every category has at least {per_game} unplayed questions",
+                      f"{per_game} unplayed {unit}") if low else
+                     f"Every category has at least {per_game} unplayed {unit}",
         },
         "points": {"rows": point_rows, "max": max([r["value"] for r in point_rows] or [0]),
-                   "title": (f"Most questions are worth {top_points['label']} points"
-                             if top_points else "Questions by point value")},
+                   "title": (f"Most {unit} are worth {top_points['label']} points"
+                             if top_points else f"{unit.capitalize()} by point value")},
         "types": {"rows": type_rows, "max": max([r["value"] for r in type_rows] or [0]),
                   "title": (f"{top_type['label']} is the most common type ({top_type['pct']:g}%)"
-                            if top_type else "Questions by type")},
+                            if top_type else f"{unit.capitalize()} by type")},
         "plays": {"rows": play_rows, "max": max([r["value"] for r in play_rows] or [0]),
-                  "title": f"{_pct(never, total):g}% of questions have never been played"},
+                  "title": f"{_pct(never, total):g}% of {unit} have never been played"},
         "tags": {"rows": tag_rows, "max": max([r["value"] for r in tag_rows] or [0]),
                  "untagged": untagged},
         "months": {"rows": month_rows, "max": max([r["value"] for r in month_rows] or [0]),
                    "busiest": busiest,
-                   "title": (f"Most questions were added in {busiest['label']}" if busiest
-                             else "Questions added per month")},
+                   "title": (f"Most {unit} were added in {busiest['label']}" if busiest
+                             else f"{unit.capitalize()} added per month")},
         "as_of": date.today().isoformat(),
     }

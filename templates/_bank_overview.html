@@ -1,0 +1,45 @@
+{# The charts under a bank's "At a glance" tiles (Question Bank, Photo Cards).
+   Use: {% from "_bank_overview.html" import overview_charts %}
+        {{ overview_charts(dash, 'questions', 'qb') }}
+   dash comes from questionmanagement.bank_stats.bank_dashboard(); unit names
+   the items ("questions", "photo cards"); prefix keeps chart ids unique. #}
+{% from "_charts.html" import hbars, columns, table_view %}
+{% macro overview_charts(dash, unit='questions', prefix='qb') -%}
+{# Fresh vs played per category: the one two-series chart (legend + direct labels). #}
+{% set c = dash.categories %}
+<figure class="chart-card chart-wide" aria-labelledby="{{ prefix }}-fresh-title">
+    <figcaption>
+        <h3 class="chart-title" id="{{ prefix }}-fresh-title">{{ c.title }}</h3>
+        <p class="chart-sub">A game takes {{ dash.per_game }} {{ unit }} from each category it uses. Sorted by fewest unplayed first.</p>
+        <ul class="chart-legend" aria-label="Legend">
+            <li><span class="key key-1" aria-hidden="true"></span>Never played</li>
+            <li><span class="key key-2" aria-hidden="true"></span>Played</li>
+        </ul>
+    </figcaption>
+    <div class="sbars" role="list">
+        {% for r in c.rows %}
+        {% set wf = (100 * r.fresh / c.max) if c.max else 0 %}
+        {% set wp = (100 * r.played / c.max) if c.max else 0 %}
+        <div class="sbar-row{% if r.low %} is-low{% endif %}" role="listitem" tabindex="0"
+             data-tip="{{ r.name }}: {{ r.fresh }} never played, {{ r.played }} played ({{ r.total }} total){% if r.low %} · low{% endif %}">
+            <span class="hbar-label" dir="auto">{{ r.name }}</span>
+            <span class="hbar-track">
+                <span class="sbar-seg seg-1" style="--w: {{ '%.2f'|format(wf) }}%"></span><span class="sbar-seg seg-2" style="--w: {{ '%.2f'|format(wp) }}%"></span>
+                <span class="hbar-value">{{ r.fresh }} <span class="muted">/ {{ r.total }}</span>{% if r.low %} <span class="low-flag"><i class="fas fa-triangle-exclamation" aria-hidden="true"></i> Low</span>{% endif %}</span>
+            </span>
+        </div>
+        {% endfor %}
+    </div>
+    {{ table_view(c.title, c.rows, [('Category', 'name'), ('Never played', 'fresh'), ('Played', 'played'), ('Total', 'total'), ('Times played', 'plays'), ('Share of plays (%)', 'usage_pct')]) }}
+</figure>
+
+<div class="chart-grid">
+    {{ columns(prefix ~ '-plays', dash.plays.title, 'How many times each of the ' ~ unit ~ ' has been played in a game.', dash.plays.rows, dash.plays.max, unit, 'Times played') }}
+    {{ columns(prefix ~ '-points', dash.points.title, unit|capitalize ~ ' at each point value.', dash.points.rows, dash.points.max, unit, 'Points') }}
+    {{ hbars(prefix ~ '-types', dash.types.title, unit|capitalize ~ ' by answer format.', dash.types.rows, dash.types.max, unit, [('Share (%)', 'pct')]) }}
+    {{ hbars(prefix ~ '-tags', unit|capitalize ~ ' by tag', 'Each one counts once for every tag its category has. Language tags first, then topics by size.', dash.tags.rows, dash.tags.max, unit, [('Categories', 'categories')]) }}
+    <div class="chart-wide-slot">
+    {{ columns(prefix ~ '-months', dash.months.title, unit|capitalize ~ ' added each month, by creation date.', dash.months.rows, dash.months.max, unit, 'Month added', False) }}
+    </div>
+</div>
+{%- endmacro %}

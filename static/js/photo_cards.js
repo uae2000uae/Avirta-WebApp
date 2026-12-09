@@ -5,7 +5,11 @@
  * 2. Shows the generated cards next to their photos for review.
  * 3. Saves the ticked cards, and deletes saved cards from the library.
  * 4. Category tags fill the Category field; the saved cards filter by category
- *    and points (the counter follows), and a thumbnail opens the photo full size.
+ *    and points (the counter follows). Each card is one row; a click or Enter on
+ *    it opens its details row (photo, both languages, bonus), and the photo
+ *    there opens full size.
+ * 5. A category's "Cards" button opens the Questions tab filtered to it.
+ * The tabs themselves are run by charts.js (.qb-tabs).
  */
 (function () {
   'use strict';
@@ -155,25 +159,63 @@
     var byPoints = document.getElementById('photo-filter-points');
     var emptyNote = document.getElementById('photo-filter-empty');
 
+    function detailsOf(row) {
+      return document.getElementById(row.getAttribute('aria-controls'));
+    }
+
+    // A card's details row shows only while its row is shown and opened.
+    function syncDetails(row) {
+      var details = detailsOf(row);
+      if (details) details.hidden = row.hidden || row.getAttribute('aria-expanded') !== 'true';
+    }
+
     function applyFilters() {
       if (!table) return;
-      var rows = Array.from(table.tBodies[0].rows);
+      var rows = Array.from(table.querySelectorAll('tr[data-card]'));
       var shown = 0;
       rows.forEach(function (row) {
         var match = (!byCategory.value || row.dataset.category === byCategory.value)
           && (!byPoints.value || row.dataset.points === byPoints.value);
         row.hidden = !match;
+        syncDetails(row);
         if (match) shown += 1;
       });
       var filtered = byCategory.value || byPoints.value;
       counter.textContent = filtered ? shown + ' of ' + rows.length : String(rows.length);
       emptyNote.hidden = shown > 0;
     }
+    function toggleRow(row) {
+      row.setAttribute('aria-expanded', row.getAttribute('aria-expanded') === 'true' ? 'false' : 'true');
+      syncDetails(row);
+    }
+
     if (table) {
       byCategory.addEventListener('change', applyFilters);
       byPoints.addEventListener('change', applyFilters);
       applyFilters();
+      // The row opens and closes its details, except when an action (edit, delete) is clicked.
+      table.addEventListener('click', function (event) {
+        var row = event.target.closest('tr[data-card]');
+        if (!row || event.target.closest('a, button')) return;
+        toggleRow(row);
+      });
+      table.addEventListener('keydown', function (event) {
+        if ((event.key !== 'Enter' && event.key !== ' ') || !event.target.matches('tr[data-card]')) return;
+        event.preventDefault();
+        toggleRow(event.target);
+      });
     }
+
+    page.addEventListener('click', function (event) {
+      var show = event.target.closest('[data-show-category]');
+      if (!show || !table) return;
+      byCategory.value = show.getAttribute('data-show-category');
+      byPoints.value = '';
+      applyFilters();
+      var tab = document.getElementById('photo-tab-questions');
+      tab.click();
+      tab.focus();
+    });
 
     var dialog = document.getElementById('photo-dialog');
     if (dialog) {
@@ -211,11 +253,17 @@
       var button = event.target.closest('[data-delete-card]');
       if (!button) return;
       var cardId = button.getAttribute('data-delete-card');
-      // Two clicks delete: the first arms the button, so nothing is deleted by accident.
+      // Two clicks delete: the first arms the icon ("Delete?"), so nothing is deleted by accident.
       if (button.dataset.armed !== '1') {
+        var icon = button.innerHTML;
         button.dataset.armed = '1';
-        button.textContent = 'Delete for good?';
-        setTimeout(function () { button.dataset.armed = ''; button.textContent = 'Delete'; }, 4000);
+        button.classList.add('is-armed');
+        button.textContent = 'Delete?';
+        setTimeout(function () {
+          button.dataset.armed = '';
+          button.classList.remove('is-armed');
+          button.innerHTML = icon;
+        }, 4000);
         return;
       }
       button.disabled = true;
@@ -223,7 +271,7 @@
         .then(function (answer) {
           if (!answer.ok) { button.disabled = false; notify(answer.error || 'Could not delete the card.'); return; }
           var row = page.querySelector('tr[data-card="' + cardId + '"]');
-          if (row) row.remove();
+          if (row) { var details = detailsOf(row); if (details) details.remove(); row.remove(); }
           applyFilters();
         })
         .catch(function () { button.disabled = false; notify('Network error. Please try again.'); });

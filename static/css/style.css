@@ -933,20 +933,33 @@ input[type="file"] { border-style: dashed; cursor: pointer; }
 .log-filter-btn { min-height: 0 !important; padding: 2px 12px !important; border-radius: var(--r-pill) !important; font-size: var(--fs-2); color: var(--muted); background: transparent; }
 .log-filter-btn.active { color: var(--text); outline-color: var(--accent-1); background: var(--veil-2), var(--surface); }
 
-/* Question bank / category cards */
-.category-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--s-4); margin-top: var(--s-4); }
-.category-card { display: flex; flex-direction: column; padding: var(--s-3); transition: outline-color var(--t-1) var(--ease); }
+/* Question bank / category cards (Question Bank and Photo Cards): compact. The
+   name and the icons (edit, export, delete) share the top row; the counts share a line. */
+.category-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--s-3); margin-top: var(--s-3); }
+.category-card { display: flex; flex-direction: column; gap: var(--s-1); padding: var(--s-2) var(--s-3) var(--s-3); transition: outline-color var(--t-1) var(--ease); }
 .category-card:hover { outline-color: var(--accent-1); }
-.category-header { padding: var(--s-1); text-align: center; font-weight: bold; color: var(--text); border-bottom: 1px solid var(--line); }
-.question-count { margin: var(--s-2) 0; font-weight: bold; color: var(--accent-ink); }
-.category-actions { display: flex; flex-direction: column; gap: var(--s-2); margin-top: auto; padding-top: var(--s-2); }
-.category-actions .button { text-align: center; }
-.category-actions-icons { display: flex; justify-content: center; gap: var(--s-3); margin-top: var(--s-1); }
-.edit-icon, .delete-icon { font-size: 1.1em; padding: 0; background: none; outline: none; min-height: 0 !important; }
+.category-header { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--s-2); padding-bottom: var(--s-1); color: var(--text); border-bottom: 1px solid var(--line); }
+.category-header h3 { margin: 0; border: 0; font-size: var(--fs-4); line-height: 1.25; overflow-wrap: anywhere; }
+.category-title { min-width: 0; }
+.category-title .muted { display: block; font-size: var(--fs-2); font-weight: normal; }
+.category-id { margin: 0; font-size: var(--fs-1); color: var(--muted); overflow-wrap: anywhere; }
+.category-card .tag-pills { margin: 0; }
+.category-counts { display: flex; flex-wrap: wrap; gap: 0 var(--s-3); margin: 0; font-size: var(--fs-2); color: var(--muted); }
+.category-counts strong { color: var(--accent-ink); }
+.category-actions { display: flex; gap: var(--s-2); margin-top: auto; padding-top: var(--s-1); }
+.category-actions .button { flex: 1; min-height: 0; padding: 4px var(--s-2); text-align: center; }
+.category-actions-icons { display: flex; flex: none; align-items: center; gap: var(--s-2); padding-top: 3px; }
+.category-actions-icons .dropdown-menu { inset-inline-end: 0; top: 100%; }   /* opens under the icon, inside the card */
+.edit-icon, .delete-icon, .export-icon { font-size: 1.1em; padding: 0; background: none; outline: none; min-height: 0 !important; cursor: pointer; }
+.export-icon { color: var(--text); }
 .edit-icon { color: var(--accent-ink); }
 .delete-icon { color: var(--danger); }
 .question-actions { white-space: nowrap; text-align: center; }
 .question-row { cursor: pointer; }
+.question-row:focus-visible { outline: 2px solid var(--accent-1); outline-offset: -2px; }
+.question-actions { white-space: nowrap; }
+.question-actions .edit-icon, .question-actions .delete-icon { margin-inline-end: var(--s-2); }
+.delete-icon.is-armed { font-size: var(--fs-1); font-weight: bold; }
 .question-details-row td { padding: var(--s-3); background: var(--raised); }
 .question-details { padding: var(--s-2); border-radius: var(--r-4); background: var(--surface); }
 .no-reports, .no-scores {
@@ -1794,29 +1807,31 @@ button.question-button.is-picked.is-picked, button.question-button.is-picked.is-
 /* Difficulty gauge above the question: five bars, lit up to the level, all in
    the level's colour. The points value (games with points) sits in the last
    lit bar. */
-/* The gauge with its titles at the two ends, lined up with the Turn and
-   Category rows of the info table above it. */
-.level-row { display: grid; grid-template-columns: minmax(4.5em, max-content) minmax(0, 1fr) minmax(4.5em, max-content); align-items: center; column-gap: var(--s-2); margin: 0 0 var(--s-2); padding-inline: var(--s-2); }
-.level-row .level-gauge { margin: 0; }
-.level-title { color: var(--muted); white-space: nowrap; }
-.level-title.info-en { text-align: left; }
-.level-title.info-ar { text-align: right; }
 .level-gauge {
     --level-color: var(--level-1); --level-ink: var(--level-ink-light);
-    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px;
+    /* Equal bars, except that a bar holding a number grows to fit it (the empty ones give way). */
+    display: grid; grid-template-columns: repeat(5, minmax(min-content, 1fr)); gap: 4px;
     margin: 0 0 var(--s-2);
 }
 .level-gauge[data-level="2"] { --level-color: var(--level-2); --level-ink: var(--level-ink-dark); }
 .level-gauge[data-level="3"] { --level-color: var(--level-3); --level-ink: var(--level-ink-dark); }
 .level-gauge[data-level="4"] { --level-color: var(--level-4); --level-ink: var(--level-ink-dark); }
 .level-gauge[data-level="5"] { --level-color: var(--level-5); --level-ink: var(--level-ink-light); }
-.level-bar { height: 24px; border-radius: var(--r-2); background: var(--raised); outline: 1px solid var(--line); outline-offset: -1px; }
+.level-bar { height: 18px; border-radius: var(--r-2); background: var(--raised); outline: 1px solid var(--line); outline-offset: -1px; }   /* a text line's height, number included */
 .level-bar.is-lit { background: var(--level-color); outline-color: transparent; }
 .level-gauge.no-points .level-bar { height: 12px; }
-.info-table .level-gauge { margin: 0; }   /* the phone's Difficulty row */
+.info-table .level-gauge { margin: 0; }   /* the Difficulty row of an info table (host card and phone) */
+/* A Difficulty row (host card and phone): the gauge sits on the cell's text line,
+   so the row is exactly as tall as the rows around it, on every screen. */
+.info-table .level-cell .level-gauge { display: inline-grid; width: 100%; vertical-align: middle; container-type: inline-size; }
+/* The Ladder: up to five bars carry a number (the rungs climbed). With three or more,
+   the numbers and gaps shrink with the gauge's width (cqi), so they still fit a phone. */
+.level-cell .level-gauge:has(.level-points ~ .level-points ~ .level-points) { gap: 2px; }
+.level-cell .level-gauge:has(.level-points ~ .level-points ~ .level-points) .level-points { padding-inline: 1px; font-size: clamp(8px, 8.75cqi, var(--fs-2)); }
 .level-points {
     display: flex; align-items: center; justify-content: center;
     font-size: var(--fs-2); font-weight: bold; line-height: 1; color: var(--level-ink);
+    padding-inline: 3px; white-space: nowrap;     /* "400" stays on one line */
 }
 /* Photo Wall: the wall of face-down photo tiles, a column per category. Each
    tile carries its number and its difficulty colour along the bottom edge. */
@@ -1883,8 +1898,17 @@ button.question-button.is-picked.is-picked, button.question-button.is-picked.is-
 .photo-filters { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); margin-bottom: var(--s-2); }
 .photo-filters label { margin: 0; font-weight: bold; }
 .photo-filters select { width: auto; min-width: 160px; margin: 0; }
-.photo-row-actions { white-space: nowrap; }
-.photo-row-actions .button { margin: 0 var(--s-1) var(--s-1) 0; }
+/* A photo card's details row (Photo Cards, Questions tab): photo | English | Arabic. */
+.photo-card-details { display: grid; grid-template-columns: 192px minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-3); align-items: start; }
+.photo-card-details .photo-thumb { width: 192px; height: 128px; }
+.photo-card-texts p { margin: 0 0 var(--s-1); }
+.photo-card-texts ul { margin: 0 0 var(--s-1); }
+.photo-card-texts .is-answer { font-weight: bold; color: var(--success); }
+.photo-card-texts .photo-credit { text-align: start; }
+.photo-question-block + .photo-question-block, .photo-card-texts > p + .photo-question-block { margin-top: var(--s-2); }
+@media (max-width: 760px) {
+    .photo-card-details { grid-template-columns: minmax(0, 1fr); }
+}
 /* The full-size photo popup. */
 .photo-dialog { max-width: min(96vw, 1100px); max-height: 94vh; padding: var(--s-3); border: 0; border-radius: var(--r-4); color: var(--text); background: var(--surface); }
 .photo-dialog::backdrop { background: rgb(0 0 0 / 0.75); }
@@ -1898,9 +1922,15 @@ button.question-button.is-picked.is-picked, button.question-button.is-picked.is-
 .photo-edit-option { display: flex; align-items: center; gap: var(--s-2); }
 .photo-edit-option input[type="text"] { flex: 1; min-width: 0; margin: 0; }
 .photo-edit-option input[type="radio"] { width: auto; margin: 0; }
-.photo-focus-picker { position: relative; display: inline-block; max-width: 100%; overflow: hidden; border-radius: var(--r-3); cursor: crosshair; }
-.photo-focus-picker img { display: block; max-width: 100%; max-height: 420px; border-radius: var(--r-3); }
-.photo-focus-box { position: absolute; width: 33.3%; height: 33.3%; border: 2px solid var(--accent); border-radius: var(--r-2); outline: 9999px solid rgb(0 0 0 / 0.35); transform: translate(-50%, -50%); pointer-events: none; }
+/* The card edit page's zoom frame: dragged, clicked into place or moved with the arrow keys. */
+.photo-focus-picker { position: relative; display: inline-block; max-width: 100%; overflow: hidden; border-radius: var(--r-3); cursor: crosshair; touch-action: none; user-select: none; }
+.photo-focus-picker img { display: block; max-width: 100%; max-height: 420px; border-radius: var(--r-3); -webkit-user-drag: none; }
+.photo-focus-box { position: absolute; width: 33.3%; height: 33.3%; border: 2px solid var(--accent); border-radius: var(--r-2); outline: 9999px solid rgb(0 0 0 / 0.35); transform: translate(-50%, -50%); cursor: grab; }
+.photo-focus-box:focus-visible { border: 3px dashed var(--text); }
+.photo-focus-picker.is-dragging, .photo-focus-picker.is-dragging .photo-focus-box { cursor: grabbing; }
+/* A category that starts zoomed out: the frame is the whole photo and does not move. */
+.photo-focus-picker.is-full-view { cursor: default; }
+.photo-focus-picker.is-full-view .photo-focus-box { width: 100%; height: 100%; border-radius: var(--r-3); outline-color: transparent; cursor: default; }
 .photo-edit-fieldset[hidden] { display: none; }
 @media (max-width: 900px) { .photo-edit-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) { .photo-review-card { grid-template-columns: minmax(0, 1fr); } }
@@ -1910,17 +1940,16 @@ button.question-button.is-picked.is-picked, button.question-button.is-picked.is-
    its answers the right, so a photo question still fits one screen. */
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) { display: grid; grid-template-columns: 44% minmax(0, 1fr); column-gap: var(--s-2); align-items: start; }
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) > * { grid-column: 2; }
-html.fit-stage .quiz-page #stage-question > .photo-frame { grid-column: 1; grid-row: 1 / span 7; align-self: center; justify-self: center; width: min(100%, calc(200px * var(--photo-ratio, 1.3333))); height: auto; max-height: none; margin: 0; }
-/* The hint and the credit sit under the photo, where the left column has room. */
-html.fit-stage .quiz-page #stage-question:has(.photo-frame) > #stage-photo-note { grid-column: 1; grid-row: 8; margin-top: var(--s-1); }
+/* The photo column holds the photo with its hint and credit right under it. */
+html.fit-stage .quiz-page #stage-question > .photo-column { grid-column: 1; grid-row: 1 / span 8; align-self: center; }
+html.fit-stage .quiz-page #stage-question .photo-column > .photo-frame { width: min(100%, calc(200px * var(--photo-ratio, 1.3333))); height: auto; max-height: none; margin: 0 auto; }
+html.fit-stage .quiz-page #stage-question .photo-column > #stage-photo-note { margin-top: var(--s-1); }
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) .question-text { padding: var(--s-1) var(--s-2); font-size: var(--fs-4); }
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) .form-options { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-1); }
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) .option-button { padding: var(--s-1); }
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) .timer-container p { display: none; }   /* the number alone: no room for the labels */
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) #timer { font-size: 1.5em; }
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) .status-message { margin: 0 0 var(--s-1); padding: 2px var(--s-2); font-size: var(--fs-2); }
-html.fit-stage .quiz-page #stage-question:has(.photo-frame) .level-bar { height: 14px; }
-html.fit-stage .quiz-page #stage-question:has(.photo-frame) .level-points { font-size: var(--fs-1); }
 html.fit-stage .quiz-page #stage-question:has(.photo-frame) .photo-credit { margin: 0; }
 html.fit-stage .quiz-page .quiz-stage .form-actions { margin-top: var(--s-1); }
 html.fit-stage .quiz-page .photo-wall-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; }
@@ -1982,20 +2011,20 @@ html.fit-stage .quiz-photowall .question-text { font-size: var(--fs-3); }
     html:not(.fit-stage) .quiz-photowall .quiz-body.has-photo { grid-template-columns: minmax(0, 1fr); }
     html:not(.fit-stage) .quiz-photowall .quiz-body.has-photo > .quiz-side { display: none; }
     /* The photo takes the left half of the card from top to bottom; everything
-       else (turn, category, difficulty, question, answers, hint, buttons) is on the right. */
+       else (turn, category, difficulty, question, answers, buttons) is on the right. */
     html:not(.fit-stage) .quiz-photowall .has-photo > .quiz-stage:has(.photo-frame) { display: grid; grid-template-columns: minmax(0, 50%) minmax(0, 1fr); column-gap: var(--s-3); align-content: start; }
     html:not(.fit-stage) .quiz-photowall .has-photo > .quiz-stage:has(.photo-frame) > *, html:not(.fit-stage) .quiz-photowall .has-photo #stage-question:has(.photo-frame) > * { grid-column: 2; }
     html:not(.fit-stage) .quiz-photowall .has-photo #stage-question:has(.photo-frame) { display: contents; }
     /* The photo keeps its own shape: as wide as the left half allows, as tall as
        the screen allows (the width follows from the photo's ratio), centred top to bottom. */
-    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question > .photo-frame { grid-column: 1; grid-row: 1 / span 12; align-self: center; justify-self: center; width: min(100%, calc(min(72vh, 640px) * var(--photo-ratio, 1.3333))); height: auto; min-height: 0; max-height: none; margin: 0; }
+    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question > .photo-column { grid-column: 1; grid-row: 1 / span 12; align-self: center; }
+    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question .photo-column > .photo-frame { width: min(100%, calc(min(72vh, 640px) * var(--photo-ratio, 1.3333))); height: auto; min-height: 0; max-height: none; margin: 0 auto; }
+    /* The hint (and the credit) sit right under the photo, in the photo's half. */
+    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question .photo-column > #stage-photo-note { margin-top: var(--s-2); }
     html:not(.fit-stage) .quiz-photowall .has-photo #stage-question:has(.photo-frame) .form-options { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); }
     /* The game card's middle column gets most of the width: the labels on each
-       side take 15% (plus their 10px sides). Difficulty lines up with the Turn
-       and Category rows above it: the same columns, the same text size. */
+       side take 15% (plus their 10px sides), Difficulty's bars included. */
     html:not(.fit-stage) .quiz-photowall .has-photo .quiz-stage .info-table th { width: 15%; }
-    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question:has(.photo-frame) .level-row { grid-template-columns: calc(15% + 2 * var(--s-2)) minmax(0, 1fr) calc(15% + 2 * var(--s-2)); column-gap: 0; padding-inline: 0; font-size: var(--fs-3); }
-    html:not(.fit-stage) .quiz-photowall .has-photo #stage-question:has(.photo-frame) .level-row > * { padding-inline: var(--s-2); }
 }
 /* The card grows and shrinks fast (a view transition, quizstage.js). */
 .quiz-photowall .quiz-stage { view-transition-name: pw-stage; }
@@ -2020,9 +2049,6 @@ html.fit-stage .quiz-page .fastest-head h1 { font-size: var(--fs-5); }
 html.fit-stage .quiz-page .quiz-stage { padding: var(--s-2); }
 html.fit-stage .quiz-page .quiz-stage > h2 { margin: 0 0 var(--s-1); font-size: var(--fs-4); }
 html.fit-stage .quiz-page .info-table { margin-bottom: var(--s-1); }
-html.fit-stage .quiz-page .level-row { margin-bottom: var(--s-1); font-size: var(--fs-2); }
-html.fit-stage .quiz-page #stage-question:has(.photo-frame) .level-row { grid-template-columns: max-content minmax(0, 1fr) max-content; padding-inline: 0; font-size: var(--fs-1); }
-html.fit-stage .quiz-page .level-bar { height: 18px; }
 html.fit-stage .quiz-page .level-gauge.no-points .level-bar { height: 8px; }
 html.fit-stage .quiz-page .info-table th, html.fit-stage .quiz-page .info-table td { padding-block: 0; }
 html.fit-stage .quiz-page .info-table td { font-size: var(--fs-3); }
@@ -2697,6 +2723,8 @@ a.feature:hover .button { background: var(--veil-2), var(--accent); }
 .chip-input:checked + .chip { color: var(--on-accent); background: var(--accent); outline-color: transparent; }
 .chip-input:checked + .chip::before { opacity: 1; }
 .chip-input:focus-visible + .chip { outline: 2px solid var(--accent-1); outline-offset: 2px; }
+.chip-input:disabled + .chip { opacity: .5; cursor: not-allowed; }   /* a choice that does not apply right now */
+.chip-input:disabled + .chip:hover { outline-color: var(--line-strong); }
 .category-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-2); }
 /* Tag filter chips above the category grid (toggle buttons, aria-pressed). */
 .tag-filter { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-1) var(--s-2); flex: 1 1 auto; }
@@ -2788,6 +2816,7 @@ a.feature:hover .button { background: var(--veil-2), var(--accent); }
 .tag-pill.is-language { color: var(--accent-ink); outline-color: var(--accent-1); }
 .tag-pill.is-missing { color: var(--danger); outline-color: var(--danger); background: var(--danger-tint); }
 .tag-pill.is-missing a { color: inherit; }
+.tag-pill.is-off { text-decoration: line-through; opacity: .75; }   /* a setting switched off (e.g. a help tool) */
 .tag-warning { padding: var(--s-2) var(--s-3); border-radius: var(--r-4); border-inline-start: 2px solid var(--accent-1); background: var(--tint-2); }
 /* Tag list: one line per tag when there is room, two lines on narrow screens. */
 .tag-list { display: flex; flex-direction: column; gap: var(--s-2); margin-top: var(--s-3); }

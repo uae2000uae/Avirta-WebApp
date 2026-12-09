@@ -174,7 +174,7 @@
   /* Difficulty: the host's five bars, lit up to the level, with the points
    * in the last lit bar in games with points. */
   function levelCell(item) {
-    var cell = make('td');
+    var cell = make('td', 'level-cell');     // same row style as the host card (style.css)
     var gauge = make('div', 'level-gauge' + (item.points ? '' : ' no-points'), null, {
       'data-level': item.level, role: 'img',
       'aria-label': 'Difficulty ' + item.level + ' of 5' + (item.points ? ', ' + item.points + ' points' : '')
@@ -284,8 +284,8 @@
     if (!changed('question', question) || !question) return;
     clear(box);
     if (question.photo) box.appendChild(photoFrame(question.photo));
+    if (question.hint) box.appendChild(make('p', 'player-hint', question.hint, { dir: 'auto' }));   // right under the photo
     box.appendChild(make('div', 'question-text', question.text, { dir: 'auto' }));
-    if (question.hint) box.appendChild(make('p', 'player-hint', question.hint, { dir: 'auto' }));
 
     var revealed = question.answer !== null && question.answer !== undefined;
     var action = question.answer_action;

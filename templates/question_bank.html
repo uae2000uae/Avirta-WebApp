@@ -10,7 +10,8 @@
 <h1>Question Bank</h1>
 
 
-{% from "_charts.html" import hbars, columns, table_view, fmt %}
+{% from "_charts.html" import fmt %}
+{% from "_bank_overview.html" import overview_charts %}
 {% set k = dash.kpis %}
 <section class="qb-dashboard" aria-labelledby="qb-dash-title">
     <h2 class="qb-section-title" id="qb-dash-title">At a glance</h2>
@@ -54,43 +55,7 @@
         </div>
     </div>
 
-    {# Fresh vs played per category: the one two-series chart (legend + direct labels). #}
-    {% set c = dash.categories %}
-    <figure class="chart-card chart-wide" aria-labelledby="qb-fresh-title">
-        <figcaption>
-            <h3 class="chart-title" id="qb-fresh-title">{{ c.title }}</h3>
-            <p class="chart-sub">A game takes {{ dash.per_game }} questions from each category it uses. Sorted by fewest unplayed first.</p>
-            <ul class="chart-legend" aria-label="Legend">
-                <li><span class="key key-1" aria-hidden="true"></span>Never played</li>
-                <li><span class="key key-2" aria-hidden="true"></span>Played</li>
-            </ul>
-        </figcaption>
-        <div class="sbars" role="list">
-            {% for r in c.rows %}
-            {% set wf = (100 * r.fresh / c.max) if c.max else 0 %}
-            {% set wp = (100 * r.played / c.max) if c.max else 0 %}
-            <div class="sbar-row{% if r.low %} is-low{% endif %}" role="listitem" tabindex="0"
-                 data-tip="{{ r.name }}: {{ r.fresh }} never played, {{ r.played }} played ({{ r.total }} total){% if r.low %} · low{% endif %}">
-                <span class="hbar-label" dir="auto">{{ r.name }}</span>
-                <span class="hbar-track">
-                    <span class="sbar-seg seg-1" style="--w: {{ '%.2f'|format(wf) }}%"></span><span class="sbar-seg seg-2" style="--w: {{ '%.2f'|format(wp) }}%"></span>
-                    <span class="hbar-value">{{ r.fresh }} <span class="muted">/ {{ r.total }}</span>{% if r.low %} <span class="low-flag"><i class="fas fa-triangle-exclamation" aria-hidden="true"></i> Low</span>{% endif %}</span>
-                </span>
-            </div>
-            {% endfor %}
-        </div>
-        {{ table_view(c.title, c.rows, [('Category', 'name'), ('Never played', 'fresh'), ('Played', 'played'), ('Total', 'total'), ('Times played', 'plays'), ('Share of plays (%)', 'usage_pct')]) }}
-    </figure>
-
-    <div class="chart-grid">
-        {{ columns('qb-plays', dash.plays.title, 'How many times each question has been asked in a game.', dash.plays.rows, dash.plays.max, 'questions', 'Times played') }}
-        {{ columns('qb-points', dash.points.title, 'Questions at each point value.', dash.points.rows, dash.points.max, 'questions', 'Points') }}
-        {{ hbars('qb-types', dash.types.title, 'Questions by answer format.', dash.types.rows, dash.types.max, 'questions', [('Share (%)', 'pct')]) }}
-        {{ hbars('qb-tags', 'Questions by tag', 'A question counts once for every tag its category has. Language tags first, then topics by size.', dash.tags.rows, dash.tags.max, 'questions', [('Categories', 'categories')]) }}
-        <div class="chart-wide-slot">
-        {{ columns('qb-months', dash.months.title, 'Questions added each month, by creation date.', dash.months.rows, dash.months.max, 'questions', 'Month added', False) }}
-        </div>
-    </div>
+    {{ overview_charts(dash, 'questions', 'qb') }}
 </section>
 
 {# Two tabs below the dashboard. #category-tags opens the second one. #}
@@ -109,19 +74,29 @@
             {% for category_id, category in categories.items() %}
                 <div class="category-card">
                     <div class="category-header">
-                      <h3>{{ category.name }}</h3>
+                        <h3 dir="auto">{{ category.name }}</h3>
                         {% if session.get('admin_authenticated') %}
                         <div class="category-actions-icons">
-                            <a href="{{ url_for('edit_category', category_id=category_id) }}" class="edit-icon" title="Edit Category">
-                                <i class="fas fa-edit"></i>
+                            <a href="{{ url_for('edit_category', category_id=category_id) }}" class="edit-icon" title="Edit Category" aria-label="Edit the category {{ category.name }}">
+                                <i class="fas fa-edit" aria-hidden="true"></i>
                             </a>
-                            <a href="#" class="delete-icon" title="Delete Category" data-id="{{ category_id }}" onclick="confirmDelete(this); return false;">
-                                <i class="fas fa-trash-alt"></i>
+                            <div class="dropdown">
+                                <button type="button" class="export-icon" title="Export" aria-label="Export the questions of {{ category.name }}" aria-haspopup="true">
+                                    <i class="fas fa-file-export" aria-hidden="true"></i>
+                                </button>
+                                <div class="dropdown-menu">
+                                    <a href="{{ url_for('export_questions', category_id=category_id, format='csv') }}">CSV</a>
+                                    <a href="{{ url_for('export_questions', category_id=category_id, format='xlsx') }}">Excel</a>
+                                    <a href="{{ url_for('export_questions', category_id=category_id, format='json') }}">JSON</a>
+                                </div>
+                            </div>
+                            <a href="#" class="delete-icon" title="Delete Category" aria-label="Delete the category {{ category.name }}" data-id="{{ category_id }}" onclick="confirmDelete(this); return false;">
+                                <i class="fas fa-trash-alt" aria-hidden="true"></i>
                             </a>
-							</div>
+                        </div>
                         {% endif %}
                     </div>
-                    <p>ID: {{ category_id }}</p>
+                    <p class="category-id">ID: {{ category_id }}</p>
                     {% if session.get('admin_authenticated') %}
                     <ul class="tag-pills" aria-label="Tags">
                         {% for tid in category_tags.get(category_id, []) %}
@@ -131,21 +106,12 @@
                         {% endfor %}
                     </ul>
                     {% endif %}
-                    <p class="question-count">Questions: {{ category.question_count }}</p>
-                    <p class="question-count">Usage: {{ category.usage_percentage }}%</p>
+                    <p class="category-counts"><span><strong>{{ category.question_count }}</strong> questions</span><span><strong>{{ category.usage_percentage }}%</strong> used</span></p>
+                    {% if session.get('admin_authenticated') %}
                     <div class="category-actions">
-                        {% if session.get('admin_authenticated') %}
                         <a href="{{ url_for('view_questions', category_id=category_id) }}" class="button">Questions</a>
-                        <div class="dropdown">
-                            <button class="button dropdown-toggle">Export</button>
-                            <div class="dropdown-menu">
-                                <a href="{{ url_for('export_questions', category_id=category_id, format='csv') }}">CSV</a>
-                                <a href="{{ url_for('export_questions', category_id=category_id, format='xlsx') }}">Excel</a>
-                                <a href="{{ url_for('export_questions', category_id=category_id, format='json') }}">JSON</a>
-                            </div>
-                        </div>
-                        {% else %}{% endif %}
                     </div>
+                    {% endif %}
                 </div>
             {% endfor %}
         </div>

@@ -141,7 +141,7 @@ def test_worker_records_failure_and_queues_requests(project, monkeypatch):
     calls = []
     events = []
 
-    def fake_sync(reasons, gh=None, root=None, snapshot=None):
+    def fake_sync(reasons, gh=None, root=None, snapshot=None, full_check=False):
         calls.append(list(reasons))
         time.sleep(0.05)
         return False, "GitHub rejected the token (HTTP 401).", 0
@@ -212,3 +212,100 @@ def test_files_untouched_since_start_are_never_pushed(project):
     pushed = {b["content"] for b in gh.blobs}
     assert mine.decode() in pushed and "[1, 2]" in pushed
     assert '{"Q1": 10}' not in pushed                 # the stale ledger stays on GitHub as 12
+
+
+class NoGitHub:
+    """A GitHub that must not be contacted: any call fails the test."""
+
+    def __init__(self, root=None):
+        self.token = None                 # even a missing token must not matter
+        self.repo = "owner/repo"
+        self.branch = "main"
+        self.repo_root = root
+        self.calls = 0
+
+    def _get(self, path):
+        self.calls += 1
+        raise AssertionError("GitHub was contacted: " + path)
+
+    _post = _patch = lambda self, path, payload=None: self._get(path)
+
+
+def test_nothing_changed_never_contacts_github(project):
+    """A game that ends changes no question, tag or photo card file: the sync
+    must not ask GitHub anything (and must not fail for a missing token)."""
+    write(project, "contents/questions/geo.json", "[1]")
+    github_sync.capture_baseline(project)            # the files as deployed
+    gh = NoGitHub(project)
+    ok, msg, files = github_sync.sync_once(["game ended (r1)"], gh=gh, root=project)
+    assert ok and files == 0 and gh.calls == 0, msg
+    assert msg == github_sync.NOTHING_CHANGED
+
+
+def test_changed_file_is_still_pushed_at_game_end(project):
+    """The game-end request stays a safety net: a data file changed here and
+    not yet on GitHub is sent with it."""
+    write(project, "contents/questions/geo.json", "[1]")
+    github_sync.capture_baseline(project)
+    write(project, "contents/questions/geo.json", "[1, 2]")
+    gh = FakeGitHub(project)
+    ok, msg, files = github_sync.sync_once(["game ended (r1)"], gh=gh, root=project)
+    assert ok and files == 1 and len(gh.commits) == 1, msg
+    # Now it matches GitHub: the next game end is silent again.
+    ok, msg, files = github_sync.sync_once(["game ended (r2)"], gh=NoGitHub(project), root=project)
+    assert ok and files == 0 and msg == github_sync.NOTHING_CHANGED
+
+
+def test_manual_sync_always_checks_github(project):
+    """The admin button reports a missing token even when nothing changed."""
+    write(project, "contents/questions/geo.json", "[1]")
+    github_sync.capture_baseline(project)
+    ok, msg, _ = github_sync.sync_once(["manual sync"], gh=NoGitHub(project), root=project, full_check=True)
+    assert not ok and "GITHUB_TOKEN" in msg
+    data = (project, "contents/questions/geo.json")
+    gh = FakeGitHub(project, {data[1]: blob_sha(b"[1]")})
+    ok, msg, files = github_sync.sync_once(["manual sync"], gh=gh, root=project, full_check=True)
+    assert ok and files == 0 and "up to date" in msg
+
+
+def _run_worker_for(reason):
+    github_sync.request_sync(reason)
+    for _ in range(200):
+        st = github_sync.get_status()
+        if st["status"] in ("success", "failed") and not st["pending"] and github_sync._worker is None:
+            return st
+        time.sleep(0.02)
+    raise AssertionError("the sync worker did not finish")
+
+
+def test_game_end_saves_private_data_without_github(project, monkeypatch):
+    """Ending a game still saves its logs to Google Cloud, with no GitHub call."""
+    write(project, "contents/questions/geo.json", "[1]")
+    github_sync.capture_baseline(project)
+    flushed = []
+    monkeypatch.setattr(github_sync.private_store, "capture", lambda *a, **k: None)
+    monkeypatch.setattr(github_sync.private_store, "flush",
+                        lambda *a, **k: (flushed.append(1) or (True, "Saved 2 private file(s) to Google Cloud.", 2)))
+    made = []
+    monkeypatch.setattr(github_sync, "GitHubIntegration", lambda: made.append(NoGitHub(project)) or made[-1])
+    st = _run_worker_for("game ended (r1)")
+    assert st["status"] == "success", st["message"]
+    assert flushed == [1] and made and all(g.calls == 0 for g in made)
+    assert github_sync.current_failure() is None
+
+
+def test_manual_sync_from_worker_does_the_full_check(project, monkeypatch):
+    write(project, "contents/questions/geo.json", "[1]")
+    github_sync.capture_baseline(project)
+    seen = []
+    monkeypatch.setattr(github_sync.private_store, "capture", lambda *a, **k: None)
+    monkeypatch.setattr(github_sync.private_store, "flush", lambda *a, **k: (True, "", 0))
+
+    def fake_sync(reasons, gh=None, root=None, snapshot=None, full_check=False):
+        seen.append((list(reasons), full_check))
+        return True, "Already up to date (0 data files checked).", 0
+
+    monkeypatch.setattr(github_sync, "sync_once", fake_sync)
+    _run_worker_for("game ended (r1)")
+    _run_worker_for("manual sync")
+    assert seen == [(["game ended (r1)"], False), (["manual sync"], True)]

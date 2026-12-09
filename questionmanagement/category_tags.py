@@ -96,8 +96,12 @@ def category_tag_map(path=None):
             for cid, tags in store["categories"].items()}
 
 
-def category_tag_filters(category_ids, path=None):
+def category_tag_filters(category_ids, path=None, mapping=None):
     """Tag data for a create-room picker showing `category_ids`.
+
+    `mapping` ({category_id: [tag ids]}) replaces the file's category tags, for
+    content kept elsewhere (photo cards keep theirs in their own categories.json);
+    the tag definitions always come from the file.
 
     Returns (groups, tags_by_category):
       groups           -- [{"id", "tags": [{"id", "en", "ar"}]}] in display
@@ -105,7 +109,8 @@ def category_tag_filters(category_ids, path=None):
       tags_by_category -- {category_id: [tag ids]} for every id given
     """
     store = load_store(path)
-    defs, mapping = store["tags"], store["categories"]
+    defs = store["tags"]
+    mapping = store["categories"] if mapping is None else mapping
     tags_by_category = {}
     used = set()
     for cid in category_ids:

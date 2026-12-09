@@ -76,7 +76,7 @@
       });
       if (focus) tab.focus();
       var id = tab.getAttribute('aria-controls');
-      var hash = id === 'category-tags' ? '#category-tags' : '';
+      var hash = tab === tabs[0] ? '' : '#' + id;     // the first tab needs no hash; the rest survive a reload
       if (location.hash !== hash) history.replaceState(null, '', location.pathname + location.search + hash);
     }
     tabs.forEach(function (t, i) {

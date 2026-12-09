@@ -48,12 +48,23 @@ def points_choice(value: Any) -> Optional[int]:
     return points if points in POINT_VALUES else None
 
 
-def subjects_prompt(category: str, count: int, avoid: List[str], points: Optional[int] = None) -> str:
+def guidance_block(guidance: str) -> str:
+    """The category's own AI prompt (set on the Photo Cards page), as a section of a prompt.
+    It narrows what to choose and write; the rules around it still apply."""
+    guidance = str(guidance or "").strip()
+    if not guidance:
+        return ""
+    return ("\nCATEGORY GUIDANCE from the admin (follow it within the rules below; it never overrides them):\n"
+            f"{guidance}\n")
+
+
+def subjects_prompt(category: str, count: int, avoid: List[str], points: Optional[int] = None,
+                    guidance: str = "") -> str:
     level = (f"- Every subject must suit a {points}-point ({LEVELS[points]}) question for an adult audience in the "
              f"Gulf/Arab region." if points else
              "- Mix very famous subjects with a few that only enthusiasts recognise.")
     return f"""Choose {count} subjects for the photo-trivia category "{category}".
-
+{guidance_block(guidance)}
 RULES:
 - Each subject must be one specific, well-known thing that can be photographed: a place, building, animal,
   plant, object, artwork, vehicle, dish, celestial body and so on. No abstract ideas, events or lists.
@@ -65,12 +76,13 @@ RULES:
 Return only JSON: {{"subjects": ["Article title", "..."]}}"""
 
 
-def writer_prompt(items: List[Dict[str, Any]], category: str, points: Optional[int] = None) -> str:
+def writer_prompt(items: List[Dict[str, Any]], category: str, points: Optional[int] = None,
+                  guidance: str = "") -> str:
     spread = (f"every card is {points} ({LEVELS[points]}): write questions of exactly that difficulty"
               if points else "a mix from 100 to 500")
     return f"""Write one photo card for each subject below, for the category "{category}".
 The players see a PHOTO OF THE SUBJECT. They do not see its name.
-
+{guidance_block(guidance)}
 LANGUAGES: every card is played in English or in Arabic, so write it in BOTH.
 - The card itself (hint, main, bonus) is in clear, natural English.
 - "ar" holds the same card in clear Modern Standard Arabic with correct grammar and spelling: the same
@@ -128,15 +140,15 @@ def arabic_block(raw: Any) -> Optional[Dict[str, Any]]:
 
 
 def propose_subjects(client: LLMClient, category: str, count: int, avoid: List[str],
-                     points: Optional[int] = None) -> List[str]:
-    data, _ = client.complete_json(SUBJECTS_SYSTEM, subjects_prompt(category, count, avoid, points),
+                     points: Optional[int] = None, guidance: str = "") -> List[str]:
+    data, _ = client.complete_json(SUBJECTS_SYSTEM, subjects_prompt(category, count, avoid, points, guidance),
                                    list_key="subjects")
     subjects = data.get("subjects") if isinstance(data, dict) else data
     return [str(s).strip() for s in (subjects or []) if isinstance(s, str) and s.strip()]
 
 
 def write_cards(client: LLMClient, candidates: List[Dict[str, Any]], category: str,
-                points: Optional[int] = None) -> List[Dict[str, Any]]:
+                points: Optional[int] = None, guidance: str = "") -> List[Dict[str, Any]]:
     """Cards written by the AI for the candidates it found good enough (best-effort per chunk).
 
     Every card is in English with its Arabic in "ar"; a card whose Arabic does not
@@ -149,7 +161,7 @@ def write_cards(client: LLMClient, candidates: List[Dict[str, Any]], category: s
         chunk = candidates[start:start + WRITE_CHUNK]
         items = [{"id": str(start + i), "name": c["subject"], "notes": c["extract"]} for i, c in enumerate(chunk)]
         try:
-            data, _ = client.complete_json(WRITER_SYSTEM, writer_prompt(items, category, points),
+            data, _ = client.complete_json(WRITER_SYSTEM, writer_prompt(items, category, points, guidance),
                                            list_key="cards")
         except AIError as exc:
             last_error = exc
@@ -214,12 +226,14 @@ def generate(job_id: str, client: LLMClient, runtime: Dict[str, Any], request: D
     """Run the whole pipeline as a background job; the cards end up in the job as ``cards``.
 
     ``request``: {"category", "subjects": [...] (optional), "count", "points" (100-500, or
-    "mixed")}. Every card is written in English and Arabic.
+    "mixed"), "ai_prompt" (optional: the category's own guidance)}. Every card is written in
+    English and Arabic.
     """
     def progress(percent: int, stage: str, **extra):
         service.jobs.update(job_id, percent=percent, stage=stage, **extra)
 
     category = request["category"]
+    guidance = str(request.get("ai_prompt") or "")
     points = points_choice(request.get("points"))
     count = max(1, min(MAX_CARDS, int(request.get("count") or 6)))
     known = {s.lower() for s in existing_subjects}
@@ -228,7 +242,7 @@ def generate(job_id: str, client: LLMClient, runtime: Dict[str, Any], request: D
     if not subjects:
         progress(5, "Choosing subjects…")
         # Ask for extra: some subjects have no free photo and some cards fail the check.
-        subjects = [s for s in propose_subjects(client, category, count * 2, sorted(known), points)
+        subjects = [s for s in propose_subjects(client, category, count * 2, sorted(known), points, guidance)
                     if s.lower() not in known]
     if not subjects:
         raise AIError("No new subjects were found for this category.")
@@ -239,7 +253,7 @@ def generate(job_id: str, client: LLMClient, runtime: Dict[str, Any], request: D
         raise AIError("None of the subjects has an encyclopedia article with a freely licensed photo.")
 
     progress(40, f"Writing questions in English and Arabic for {len(candidates)} photos…")
-    cards = write_cards(client, candidates, category, points)
+    cards = write_cards(client, candidates, category, points, guidance)
 
     progress(65, f"Checking {len(cards)} cards…")
     cards = check_cards(client, cards)[:count]

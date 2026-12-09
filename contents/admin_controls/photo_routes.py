@@ -2,7 +2,8 @@
 
 Registered from app.py via ``register_photo_card_routes(app, ...)``. Admin only.
 
-    /photo_cards                               the page (generator, review, library)
+    /photo_cards                               the page: overview, then tabs Categories, Questions, AI Generator
+    /photo_cards/category/<category_id> GET/POST  edit a category: names, AI prompt, tags, help tools
     /api/photo_cards/generate        POST      start a generation job
     /api/photo_cards/jobs/<job_id>             job progress and the cards to review
     /api/photo_cards/preview/<job_id>/<n>      the photo of card n of a finished job
@@ -19,8 +20,10 @@ from flask import abort, flash, jsonify, redirect, render_template, request, sen
 
 from questionmanagement.ai_engine import photo_generator, service
 from questionmanagement.ai_engine.client import AIError
-from questionmanagement.photo_cards import (IMAGE_TYPES, POINT_VALUES, category_id_of, clean_focus, get_store,
-                                            language_code)
+from questionmanagement.photo_cards import (IMAGE_TYPES, MAX_AI_PROMPT, POINT_VALUES, category_id_of, clean_focus,
+                                            get_store, language_code, starts_zoomed_out)
+
+CATEGORIES_TAB = "photo-panel-categories"      # the Categories tab's id: /photo_cards#photo-panel-categories
 
 JOB_KIND = "photo_cards"
 MAX_UPLOAD = 15 * 1024 * 1024
@@ -89,6 +92,33 @@ def edit_changes(form, card: dict) -> dict:
     return changes
 
 
+def category_changes(form) -> dict:
+    """The changes the category edit page sends, in the shape ``save_category_settings`` takes."""
+    zoom_out = bool(form.get("zoom_out"))
+    return {"en": form.get("en", "").strip(), "ar": form.get("ar", "").strip(),
+            "ai_prompt": form.get("ai_prompt", "").strip(), "tags": form.getlist("tags"),
+            "zoom_out": zoom_out, "hint": bool(form.get("hint")),
+            # The starting view only matters with Zoom Out off; with it on, photos start zoomed in.
+            "start": "out" if (not zoom_out and form.get("start") == "out") else "in"}
+
+
+def category_rows(store, use_counts: dict, per_game: int) -> list:
+    """One row per category that has cards, for the Categories tab: its settings and counts."""
+    rows = {}
+    for card in store.questions.values():
+        cid = card.get("category_id", "")
+        row = rows.setdefault(cid, {"id": cid, "cards": 0, "playable": 0, "fresh": 0, "plays": 0})
+        row["cards"] += 1
+        uses = int(use_counts.get(card["id"], 0) or 0)
+        row["plays"] += uses
+        row["fresh"] += 1 if uses == 0 else 0
+        row["playable"] += 1 if card.get("active", True) and store.image_path(card["id"]) else 0
+    for row in rows.values():
+        row.update(store.category_settings(row["id"]))
+        row["low"] = row["fresh"] < per_game
+    return sorted(rows.values(), key=lambda r: r["en"].casefold())
+
+
 def preview_card(card: dict, changes: dict) -> dict:
     """The card as typed on a refused save, so the form shows the admin's text again."""
     shown = dict(card)
@@ -150,11 +180,51 @@ def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=Non
             ai_summary, ai_error = "", str(exc)
         names = {cid: store.category_name(cid) for cid in {c.get("category_id", "") for c in cards}}
         from contents.accounts import session as account_session, usage as account_usage
+        from contents.photowall.photowall import OPTIONS as GAME_OPTIONS
+        from questionmanagement import category_tags as ctags
+        from questionmanagement.bank_stats import bank_dashboard
+        from questionmanagement.photo_cards import has_language
+        use_counts = account_usage.counts(account_session.current_account_id())
+        per_game = next(o["default"] for o in GAME_OPTIONS if o["name"] == "tiles")
+        tag_defs = {t["id"]: t for t in ctags.all_tags()}
+        tag_map = store.category_tag_map()
+        dash = bank_dashboard(cards, {cid: {"name": name} for cid, name in names.items()}, tag_map, tag_defs,
+                              per_game=per_game, use_counts=use_counts, unit="photo cards")
+        dash["kpis"]["bilingual"] = sum(1 for c in cards if has_language(c, "en") and has_language(c, "ar"))
+        dash["kpis"]["unplayable"] = sum(1 for c in cards if not (c.get("active", True) and store.image_path(c["id"])))
         return render_template("photo_cards.html", categories=store.categories(), cards=cards,
-                               use_counts=account_usage.counts(account_session.current_account_id()),
+                               use_counts=use_counts, dash=dash,
+                               category_rows=category_rows(store, use_counts, per_game),
+                               tag_defs=tag_defs,
                                category_names=dict(sorted(names.items(), key=lambda item: item[1])),
                                point_values=POINT_VALUES, ai_summary=ai_summary, ai_error=ai_error,
                                max_cards=photo_generator.MAX_CARDS)
+
+    @app.route("/photo_cards/category/<category_id>", methods=["GET", "POST"], endpoint="photo_cards_category_edit")
+    def photo_cards_category_edit(category_id):
+        if not is_admin():
+            flash("You must be logged in as an admin to access this page.", "error")
+            return redirect(url_for("admin_controls"))
+        store.load_questions()
+        count = sum(1 for c in store.questions.values() if c.get("category_id") == category_id)
+        if not count:
+            flash(f"The photo category {category_id} has no cards.", "error")
+            return redirect(url_for("photo_cards_admin") + "#" + CATEGORIES_TAB)
+        settings = store.category_settings(category_id)
+        error = None
+        if request.method == "POST":
+            changes = category_changes(request.form)
+            error = store.save_category_settings(category_id, changes)
+            if not error:
+                admin_setup.log_event(f"Edited photo category {category_id}", category="CONTENT")
+                sync(f"photo category edited ({category_id})")
+                flash(f"Saved {changes['en']}.", "success")
+                return redirect(url_for("photo_cards_admin") + "#" + CATEGORIES_TAB)
+            settings.update(changes)            # keep what was typed
+        from questionmanagement import category_tags as ctags
+        return render_template("photo_category_edit.html", category_id=category_id, settings=settings,
+                               card_count=count, error=error, tag_groups=ctags.tags_by_group(), max_ai_prompt=MAX_AI_PROMPT,
+                               back_url=url_for("photo_cards_admin") + "#" + CATEGORIES_TAB)
 
     @app.route("/api/photo_cards/generate", methods=["POST"], endpoint="photo_cards_generate")
     @admin_api
@@ -171,14 +241,16 @@ def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=Non
         except AIError as exc:
             return jsonify({"ok": False, "error": str(exc)}), 400
         subjects = [s.strip()[:120] for s in str(data.get("subjects") or "").replace(",", "\n").splitlines() if s.strip()]
+        store.load_questions()
+        category_id = store.category_id_for(category)
         req = {
             "category": category,
             "subjects": subjects[:photo_generator.MAX_CARDS * 2],
             "count": data.get("count") or 6,
             "points": photo_generator.points_choice(data.get("points")) or "mixed",
+            # An existing category's own guidance for the AI (set on its Categories tab card).
+            "ai_prompt": store.category_settings(category_id)["ai_prompt"],
         }
-        store.load_questions()
-        category_id = store.category_id_for(category)
         existing = [c.get("subject", "") for c in store.questions.values() if c.get("category_id") == category_id]
         job_id = service.jobs.create(JOB_KIND, model=runtime["model"], option=runtime["label"])
         service.run_in_background(job_id, photo_generator.generate, client, runtime, req, existing)
@@ -255,7 +327,13 @@ def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=Non
                 return redirect(url_for("photo_cards_edit", card_id=card_id))
             form_card = preview_card(card, changes)     # keep what was typed
         tr_key = other_language(card)
+        # Categories that start zoomed out show the whole photo: the zoom frame is off for them.
+        # Their names (both languages) let the page follow the Category field as it is typed.
+        full_view_names = sorted({name.casefold() for s in store.all_category_settings().values()
+                                  if starts_zoomed_out(s) for name in (s['en'], s['ar']) if name})
         return render_template("photo_card_edit.html", card=form_card, card_id=card_id, error=error,
+                               full_view_names=full_view_names,
+                               full_view=starts_zoomed_out(store.category_settings(card["category_id"])),
                                tr_key=tr_key, tr=form_card.get(tr_key) or {},
                                own_label="Arabic" if tr_key == "en" else "English",
                                tr_label="English" if tr_key == "en" else "Arabic",

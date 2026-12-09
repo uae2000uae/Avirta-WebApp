@@ -1,0 +1,75 @@
+{# Edit one photo card category (admin): its names, the AI generator's guidance,
+   filter tags and which help tools Photo Wall offers for it.
+   Behaviour: static/js/photo_category_edit.js. Expects: category_id, settings,
+   card_count, error, tag_groups, back_url. #}
+{% extends "base.html" %}
+{% from "_tag_picker.html" import tag_picker %}
+
+{% block title %}Avirta - Edit {{ settings.en }}{% endblock %}
+
+{% block content %}
+<div class="page-section">
+    <div class="back-navigation">
+        <a href="{{ back_url }}" class="button"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Photo Cards</a>
+    </div>
+    <h1 class="page-title" dir="auto">Edit category: {{ settings.en }}</h1>
+    <p class="muted">ID: {{ category_id }} · {{ card_count }} card{{ '' if card_count == 1 else 's' }}</p>
+
+    {% if error %}<p class="warning-message" role="alert">{{ error }}</p>{% endif %}
+
+    <form class="setup-form" method="post" id="photo-category-form">
+        <fieldset class="form-step">
+            <legend><span class="step-num">1</span> Name</legend>
+            <div class="form-group-equal-md">
+                <label for="cat-en">English</label>
+                <input type="text" id="cat-en" name="en" value="{{ settings.en }}" maxlength="60" required>
+            </div>
+            <div class="form-group-equal-md">
+                <label for="cat-ar">Arabic</label>
+                <input type="text" id="cat-ar" name="ar" value="{{ settings.ar }}" maxlength="60" lang="ar" dir="rtl">
+            </div>
+        </fieldset>
+
+        <fieldset class="form-step">
+            <legend><span class="step-num">2</span> AI prompt</legend>
+            <div class="form-group-inline">
+                <label for="cat-ai-prompt">Guidance for the AI Generator <span class="muted">(optional: what to choose and how to ask, used whenever cards are generated for this category)</span></label>
+                <textarea id="cat-ai-prompt" name="ai_prompt" rows="10" maxlength="{{ max_ai_prompt }}"
+                          placeholder="Only landmarks in Arab countries. Prefer 'Where is this?' questions.">{{ settings.ai_prompt }}</textarea>
+            </div>
+        </fieldset>
+
+        <fieldset class="form-step tag-fieldset">
+            <legend><span class="step-num">3</span> Filter tags</legend>
+            <p class="muted">Hosts use these to find this category on the Photo Wall create page. Pick a language and one or more topics.</p>
+            {{ tag_picker(tag_groups, selected=settings.tags, name='tags', id_prefix='photo-cat-tag') }}
+        </fieldset>
+
+        <fieldset class="form-step">
+            <legend><span class="step-num">4</span> Help tools in Photo Wall</legend>
+            <p class="muted">Each help taken lowers what the question is worth. Revealing the answer always shows the whole photo.</p>
+            <div class="form-group-inline">
+                <label class="checkbox-row"><input type="checkbox" name="zoom_out" value="1" id="cat-zoom-out"{% if settings.zoom_out %} checked{% endif %}>
+                    Zoom Out <span class="muted">(the player can zoom out to see more of the photo)</span></label>
+                {# The starting view can only be chosen without Zoom Out; with it, photos start zoomed in. #}
+                {% set locked = settings.zoom_out %}
+                <div class="chip-group" role="radiogroup" aria-label="How the photo is shown without Zoom Out" id="cat-start-view">
+                    <input type="radio" class="chip-input" id="cat-start-in" name="start" value="in"{% if locked or settings.start != 'out' %} checked{% endif %}{% if locked %} disabled{% endif %}>
+                    <label class="chip" for="cat-start-in">Zoomed in by default</label>
+                    <input type="radio" class="chip-input" id="cat-start-out" name="start" value="out"{% if not locked and settings.start == 'out' %} checked{% endif %}{% if locked %} disabled{% endif %}>
+                    <label class="chip" for="cat-start-out">Zoomed out by default</label>
+                </div>
+                <label class="checkbox-row"><input type="checkbox" name="hint" value="1" id="cat-hint"{% if settings.hint %} checked{% endif %}>
+                    Hint <span class="muted">(the player can ask for the card's text hint)</span></label>
+            </div>
+        </fieldset>
+
+        <div class="form-actions">
+            <button type="submit">Save category</button>
+            <a class="button secondary" href="{{ back_url }}">Cancel</a>
+        </div>
+    </form>
+</div>
+
+<script src="{{ url_for('static', filename='js/photo_category_edit.js') }}" defer></script>
+{% endblock %}
