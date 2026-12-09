@@ -444,5 +444,1395 @@
     "explanation": "يقع سديم السرطان في كوكبة الثور."
    }
   }
+ },
+ {
+  "id": "P0001020",
+  "points": 400,
+  "subject": "Comet Hale–Bopp",
+  "type": "multiple_choice",
+  "question": "Which comet is shown in this photo?",
+  "options": [
+   "Comet Hale–Bopp",
+   "Halley's Comet",
+   "Comet Hyakutake",
+   "Comet NEOWISE"
+  ],
+  "correct_answer": "Comet Hale–Bopp",
+  "acceptable_answers": [],
+  "explanation": "This is Comet Hale–Bopp, discovered in 1995 and nicknamed the Great Comet of 1997.",
+  "hint": "Two astronomers discovered it independently on the same day in July 1995.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Comet Hale–Bopp was visible to the naked eye for a record 18 months.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Its massive nucleus kept it visible to the naked eye for 18 months, twice as long as the Great Comet of 1811.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "E. Kolmhofer, H. Raab; Johannes-Kepler-Observatory, Linz, Austria ( https://sternwarte.at )",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_1995O1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001020_74d2063a.jpg"
+  },
+  "source": {
+   "title": "Comet Hale–Bopp",
+   "url": "https://en.wikipedia.org/wiki/Comet_Hale%E2%80%93Bopp"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "ما المذنب الظاهر في هذه الصورة؟",
+   "options": [
+    "مذنب هيل-بوب",
+    "مذنب هالي",
+    "مذنب هياكوتاكي",
+    "مذنب نيووايز"
+   ],
+   "correct_answer": "مذنب هيل-بوب",
+   "acceptable_answers": [],
+   "explanation": "هذا مذنب هيل-بوب الذي اكتُشف عام 1995 ولُقّب بالمذنب العظيم لعام 1997.",
+   "hint": "اكتشفه فلكيان كلٌّ على حدة في اليوم نفسه من شهر يوليو 1995.",
+   "bonus": {
+    "question": "ظل مذنب هيل-بوب مرئيًا بالعين المجردة مدة قياسية بلغت 18 شهرًا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "بفضل نواته الضخمة ظل مرئيًا بالعين المجردة 18 شهرًا، أي ضعف مدة المذنب العظيم لعام 1811."
+   }
+  }
+ },
+ {
+  "id": "P0001021",
+  "points": 200,
+  "subject": "Moon",
+  "type": "multiple_choice",
+  "question": "The surface gravity of this body is about what fraction of Earth's?",
+  "options": [
+   "One-sixth",
+   "One-third",
+   "One-half",
+   "One-tenth"
+  ],
+  "correct_answer": "One-sixth",
+  "acceptable_answers": [],
+  "explanation": "The Moon's surface gravity is about one-sixth of Earth's.",
+  "hint": "Astronauts seem to bounce when they walk on it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Moon is the third-largest moon in the Solar System.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Moon is the fifth-largest moon in the Solar System.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 912,
+   "author": "Gregory H. Revera",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001021_55b8ccd5.jpg"
+  },
+  "source": {
+   "title": "Moon",
+   "url": "https://en.wikipedia.org/wiki/Moon"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "كم تبلغ جاذبية سطح هذا الجرم تقريبًا مقارنةً بجاذبية الأرض؟",
+   "options": [
+    "السدس",
+    "الثلث",
+    "النصف",
+    "العشر"
+   ],
+   "correct_answer": "السدس",
+   "acceptable_answers": [],
+   "explanation": "تبلغ جاذبية سطح القمر نحو سدس جاذبية الأرض.",
+   "hint": "يبدو روّاد الفضاء وكأنهم يقفزون عندما يمشون عليه.",
+   "bonus": {
+    "question": "القمر هو ثالث أكبر قمر في المجموعة الشمسية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "القمر هو خامس أكبر قمر في المجموعة الشمسية."
+   }
+  }
+ },
+ {
+  "id": "P0001022",
+  "points": 300,
+  "subject": "Mercury (planet)",
+  "type": "multiple_choice",
+  "question": "Which planet is shown in this photo?",
+  "options": [
+   "Mercury",
+   "Mars",
+   "Venus",
+   "Neptune"
+  ],
+  "correct_answer": "Mercury",
+  "acceptable_answers": [],
+  "explanation": "This is Mercury, the smallest planet and the closest to the Sun.",
+  "hint": "Its year lasts only 88 Earth days.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the name of Mercury's largest crater?",
+   "options": [
+    "Caloris Planitia",
+    "Hellas Planitia",
+    "Utopia Planitia",
+    "Argyre Planitia"
+   ],
+   "correct_answer": "Caloris Planitia",
+   "acceptable_answers": [],
+   "explanation": "Caloris Planitia is about 1,550 km across, roughly one-third of Mercury's diameter.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State University/Carnegie Institution of Washington",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001022_8a9ebb61.jpg"
+  },
+  "source": {
+   "title": "Mercury (planet)",
+   "url": "https://en.wikipedia.org/wiki/Mercury_(planet)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "ما الكوكب الظاهر في هذه الصورة؟",
+   "options": [
+    "عطارد",
+    "المريخ",
+    "الزهرة",
+    "نبتون"
+   ],
+   "correct_answer": "عطارد",
+   "acceptable_answers": [],
+   "explanation": "هذا كوكب عطارد، أصغر الكواكب وأقربها إلى الشمس.",
+   "hint": "تستغرق سنته 88 يومًا أرضيًا فقط.",
+   "bonus": {
+    "question": "ما اسم أكبر فوهة على سطح عطارد؟",
+    "options": [
+     "سهل كالوريس",
+     "سهل هيلاس",
+     "سهل يوتوبيا",
+     "سهل أرجير"
+    ],
+    "correct_answer": "سهل كالوريس",
+    "acceptable_answers": [],
+    "explanation": "يبلغ قطر سهل كالوريس نحو 1550 كم، أي قرابة ثلث قطر عطارد."
+   }
+  }
+ },
+ {
+  "id": "P0001023",
+  "points": 300,
+  "subject": "Olympus Mons",
+  "type": "multiple_choice",
+  "question": "On which planet is this volcano located?",
+  "options": [
+   "Mars",
+   "Venus",
+   "Mercury",
+   "Earth"
+  ],
+  "correct_answer": "Mars",
+  "acceptable_answers": [],
+  "explanation": "This is Olympus Mons, a huge shield volcano on Mars.",
+  "hint": "Its Latin name refers to the mountain home of the Greek gods.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Olympus Mons is about 2.5 times as high as Mount Everest's elevation above sea level.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "At 21.287 km high, Olympus Mons is about 2.5 times the elevation of Mount Everest.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 608,
+   "author": "ESA/DLR/FUBerlin/AndreaLuck",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001023_89f57428.png"
+  },
+  "source": {
+   "title": "Olympus Mons",
+   "url": "https://en.wikipedia.org/wiki/Olympus_Mons"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "على أي كوكب يقع هذا البركان؟",
+   "options": [
+    "المريخ",
+    "الزهرة",
+    "عطارد",
+    "الأرض"
+   ],
+   "correct_answer": "المريخ",
+   "acceptable_answers": [],
+   "explanation": "هذا جبل أوليمبوس، وهو بركان درعي ضخم على كوكب المريخ.",
+   "hint": "يشير اسمه اللاتيني إلى الجبل الذي كان موطن الآلهة الإغريقية.",
+   "bonus": {
+    "question": "يبلغ ارتفاع جبل أوليمبوس نحو 2.5 ضعف ارتفاع قمة إيفرست عن سطح البحر.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يبلغ ارتفاع جبل أوليمبوس 21.287 كم، أي نحو 2.5 ضعف ارتفاع إيفرست."
+   }
+  }
+ },
+ {
+  "id": "P0001024",
+  "points": 200,
+  "subject": "Sun",
+  "type": "multiple_choice",
+  "question": "On average, about how long does light from this object take to reach Earth?",
+  "options": [
+   "8 minutes",
+   "8 seconds",
+   "8 hours",
+   "80 minutes"
+  ],
+  "correct_answer": "8 minutes",
+  "acceptable_answers": [],
+  "explanation": "The Sun is about 8 light-minutes from Earth on average.",
+  "hint": "Its mean distance from Earth is about 150 million kilometres.",
+  "bonus": {
+   "type": "true_false",
+   "question": "By mass, the Sun's photosphere consists mostly of helium.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The photosphere is mostly hydrogen (about 73%), with helium making up about 25%.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "Matúš Motlo",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001024_10458a15.jpg"
+  },
+  "source": {
+   "title": "Sun",
+   "url": "https://en.wikipedia.org/wiki/Sun"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "كم يستغرق الضوء القادم من هذا الجرم تقريبًا ليصل إلى الأرض في المتوسط؟",
+   "options": [
+    "8 دقائق",
+    "8 ثوانٍ",
+    "8 ساعات",
+    "80 دقيقة"
+   ],
+   "correct_answer": "8 دقائق",
+   "acceptable_answers": [],
+   "explanation": "تبعد الشمس عن الأرض في المتوسط نحو 8 دقائق ضوئية.",
+   "hint": "يبلغ متوسط بُعده عن الأرض نحو 150 مليون كيلومتر.",
+   "bonus": {
+    "question": "يتكون الغلاف الضوئي للشمس في معظم كتلته من الهيليوم.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يتكون الغلاف الضوئي في معظمه من الهيدروجين (نحو 73%)، ويشكّل الهيليوم نحو 25%."
+   }
+  }
+ },
+ {
+  "id": "P0001025",
+  "points": 300,
+  "subject": "Venus",
+  "type": "multiple_choice",
+  "question": "Which planet is shown in this photo?",
+  "options": [
+   "Venus",
+   "Mercury",
+   "Mars",
+   "Uranus"
+  ],
+  "correct_answer": "Venus",
+  "acceptable_answers": [],
+  "explanation": "This is Venus, the second planet from the Sun, covered by thick clouds.",
+  "hint": "It is the hottest planet in the Solar System.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Venus has two small moons.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Venus has no moons.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "NASA/JPL-Caltech",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001025_b0b3dee5.jpg"
+  },
+  "source": {
+   "title": "Venus",
+   "url": "https://en.wikipedia.org/wiki/Venus"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "ما الكوكب الظاهر في هذه الصورة؟",
+   "options": [
+    "الزهرة",
+    "عطارد",
+    "المريخ",
+    "أورانوس"
+   ],
+   "correct_answer": "الزهرة",
+   "acceptable_answers": [],
+   "explanation": "هذا كوكب الزهرة، ثاني الكواكب بُعدًا عن الشمس، وتغطيه سحب كثيفة.",
+   "hint": "هو أشد الكواكب حرارةً في المجموعة الشمسية.",
+   "bonus": {
+    "question": "لكوكب الزهرة قمران صغيران.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "ليس لكوكب الزهرة أي أقمار."
+   }
+  }
+ },
+ {
+  "id": "P0001026",
+  "points": 100,
+  "subject": "Jupiter",
+  "type": "multiple_choice",
+  "question": "Which planet is shown in this photo?",
+  "options": [
+   "Jupiter",
+   "Saturn",
+   "Neptune",
+   "Uranus"
+  ],
+  "correct_answer": "Jupiter",
+  "acceptable_answers": [],
+  "explanation": "This is Jupiter, the fifth planet from the Sun and a gas giant.",
+  "hint": "It is the largest planet in the Solar System.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How long does Jupiter take to complete one orbit of the Sun?",
+   "options": [
+    "11.86 years",
+    "5.20 years",
+    "29.5 years",
+    "84 years"
+   ],
+   "correct_answer": "11.86 years",
+   "acceptable_answers": [],
+   "explanation": "Jupiter orbits the Sun at 5.20 AU with an orbital period of 11.86 years.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 869,
+   "author": "NASA/STSCI (S.T.A.R.S)",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001026_a0f273cb.png"
+  },
+  "source": {
+   "title": "Jupiter",
+   "url": "https://en.wikipedia.org/wiki/Jupiter"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "ما الكوكب الظاهر في هذه الصورة؟",
+   "options": [
+    "المشتري",
+    "زحل",
+    "نبتون",
+    "أورانوس"
+   ],
+   "correct_answer": "المشتري",
+   "acceptable_answers": [],
+   "explanation": "هذا هو المشتري، الكوكب الخامس من الشمس، وهو عملاق غازي.",
+   "hint": "إنه أكبر كوكب في المجموعة الشمسية.",
+   "bonus": {
+    "question": "كم يستغرق المشتري لإكمال دورة واحدة حول الشمس؟",
+    "options": [
+     "11.86 سنة",
+     "5.20 سنة",
+     "29.5 سنة",
+     "84 سنة"
+    ],
+    "correct_answer": "11.86 سنة",
+    "acceptable_answers": [],
+    "explanation": "يدور المشتري حول الشمس على بُعد 5.20 وحدة فلكية، وتبلغ مدة دورته 11.86 سنة."
+   }
+  }
+ },
+ {
+  "id": "P0001027",
+  "points": 300,
+  "subject": "Europa (moon)",
+  "type": "multiple_choice",
+  "question": "Which planet does this moon orbit?",
+  "options": [
+   "Jupiter",
+   "Saturn",
+   "Uranus",
+   "Neptune"
+  ],
+  "correct_answer": "Jupiter",
+  "acceptable_answers": [],
+  "explanation": "This is Europa, the smallest of Jupiter's four Galilean moons.",
+  "hint": "Its host planet is the fifth planet from the Sun.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Europa's very thin atmosphere is composed primarily of nitrogen.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Europa's very thin atmosphere is composed primarily of oxygen, not nitrogen.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Europa_-_Perijove_45_(cropped).png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001027_985efb4d.png"
+  },
+  "source": {
+   "title": "Europa (moon)",
+   "url": "https://en.wikipedia.org/wiki/Europa_(moon)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "حول أي كوكب يدور هذا القمر؟",
+   "options": [
+    "المشتري",
+    "زحل",
+    "أورانوس",
+    "نبتون"
+   ],
+   "correct_answer": "المشتري",
+   "acceptable_answers": [],
+   "explanation": "هذا هو أوروبا، أصغر أقمار المشتري الغاليلية الأربعة.",
+   "hint": "الكوكب الذي يدور حوله هو الكوكب الخامس من الشمس.",
+   "bonus": {
+    "question": "يتكوّن الغلاف الجوي الرقيق جدًا لأوروبا أساسًا من النيتروجين.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يتكوّن الغلاف الجوي الرقيق جدًا لأوروبا أساسًا من الأكسجين، وليس من النيتروجين."
+   }
+  }
+ },
+ {
+  "id": "P0001028",
+  "points": 200,
+  "subject": "Pluto",
+  "type": "multiple_choice",
+  "question": "Which dwarf planet is shown in this photo?",
+  "options": [
+   "Pluto",
+   "Eris",
+   "Ceres",
+   "Makemake"
+  ],
+  "correct_answer": "Pluto",
+  "acceptable_answers": [],
+  "explanation": "This is Pluto, a dwarf planet in the Kuiper belt beyond the orbit of Neptune.",
+  "hint": "It was hailed as the ninth planet before its status was changed.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who discovered Pluto in 1930?",
+   "options": [
+    "Clyde W. Tombaugh",
+    "Percival Lowell",
+    "Edwin Hubble",
+    "Edmond Halley"
+   ],
+   "correct_answer": "Clyde W. Tombaugh",
+   "acceptable_answers": [],
+   "explanation": "Pluto was discovered in 1930 by Clyde W. Tombaugh.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001028_a6de1b02.png"
+  },
+  "source": {
+   "title": "Pluto",
+   "url": "https://en.wikipedia.org/wiki/Pluto"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "ما الكوكب القزم الظاهر في هذه الصورة؟",
+   "options": [
+    "بلوتو",
+    "إيريس",
+    "سيريس",
+    "ماكيماكي"
+   ],
+   "correct_answer": "بلوتو",
+   "acceptable_answers": [],
+   "explanation": "هذا هو بلوتو، كوكب قزم في حزام كايبر وراء مدار نبتون.",
+   "hint": "اعتُبر الكوكب التاسع قبل أن يُغيَّر تصنيفه.",
+   "bonus": {
+    "question": "من اكتشف بلوتو عام 1930؟",
+    "options": [
+     "كلايد تومبو",
+     "برسيفال لويل",
+     "إدوين هابل",
+     "إدموند هالي"
+    ],
+    "correct_answer": "كلايد تومبو",
+    "acceptable_answers": [],
+    "explanation": "اكتشف كلايد تومبو بلوتو عام 1930."
+   }
+  }
+ },
+ {
+  "id": "P0001029",
+  "points": 200,
+  "subject": "Uranus",
+  "type": "multiple_choice",
+  "question": "Which planet is shown in this photo?",
+  "options": [
+   "Uranus",
+   "Neptune",
+   "Saturn",
+   "Venus"
+  ],
+  "correct_answer": "Uranus",
+  "acceptable_answers": [],
+  "explanation": "This is Uranus, a cyan-coloured ice giant.",
+  "hint": "It is the seventh planet from the Sun.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Uranus takes 84 Earth years to complete one orbit around the Sun.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Uranus has an orbital period of 84 Earth years.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "Ardenau4",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001029_e320e68e.png"
+  },
+  "source": {
+   "title": "Uranus",
+   "url": "https://en.wikipedia.org/wiki/Uranus"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "ما الكوكب الظاهر في هذه الصورة؟",
+   "options": [
+    "أورانوس",
+    "نبتون",
+    "زحل",
+    "الزهرة"
+   ],
+   "correct_answer": "أورانوس",
+   "acceptable_answers": [],
+   "explanation": "هذا هو أورانوس، عملاق جليدي ذو لون سماوي مخضر.",
+   "hint": "إنه الكوكب السابع من الشمس.",
+   "bonus": {
+    "question": "يستغرق أورانوس 84 سنة أرضية لإكمال دورة واحدة حول الشمس.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تبلغ مدة دوران أورانوس حول الشمس 84 سنة أرضية."
+   }
+  }
+ },
+ {
+  "id": "P0001030",
+  "points": 400,
+  "subject": "Halley's Comet",
+  "type": "multiple_choice",
+  "question": "In which year did this comet last appear in the inner Solar System?",
+  "options": [
+   "1986",
+   "1997",
+   "1973",
+   "2001"
+  ],
+  "correct_answer": "1986",
+  "acceptable_answers": [],
+  "explanation": "Halley's Comet last appeared in the inner Solar System in 1986.",
+  "hint": "Its next return to the inner Solar System is expected in mid-2061.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which space agency's Giotto mission observed Halley's Comet in detail?",
+   "options": [
+    "European Space Agency",
+    "NASA",
+    "Indian Space Research Organisation",
+    "China National Space Administration"
+   ],
+   "correct_answer": "European Space Agency",
+   "acceptable_answers": [],
+   "explanation": "The European Space Agency's Giotto mission made Halley the first comet observed in detail by a spacecraft.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 667,
+   "author": "NASA/W. Liller",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001030_933647ec.jpg"
+  },
+  "source": {
+   "title": "Halley's Comet",
+   "url": "https://en.wikipedia.org/wiki/Halley%27s_Comet"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "في أي سنة ظهر هذا المذنب آخر مرة في المجموعة الشمسية الداخلية؟",
+   "options": [
+    "1986",
+    "1997",
+    "1973",
+    "2001"
+   ],
+   "correct_answer": "1986",
+   "acceptable_answers": [],
+   "explanation": "ظهر مذنب هالي آخر مرة في المجموعة الشمسية الداخلية عام 1986.",
+   "hint": "من المتوقع أن يعود إلى المجموعة الشمسية الداخلية في منتصف عام 2061.",
+   "bonus": {
+    "question": "أي وكالة فضاء رصدت مهمتها «جيوتو» مذنب هالي بالتفصيل؟",
+    "options": [
+     "وكالة الفضاء الأوروبية",
+     "ناسا",
+     "منظمة أبحاث الفضاء الهندية",
+     "إدارة الفضاء الوطنية الصينية"
+    ],
+    "correct_answer": "وكالة الفضاء الأوروبية",
+    "acceptable_answers": [],
+    "explanation": "جعلت مهمة «جيوتو» التابعة لوكالة الفضاء الأوروبية مذنبَ هالي أول مذنب ترصده مركبة فضائية بالتفصيل."
+   }
+  }
+ },
+ {
+  "id": "P0001031",
+  "points": 300,
+  "subject": "Titan (moon)",
+  "type": "multiple_choice",
+  "question": "Which planet does this moon orbit?",
+  "options": [
+   "Saturn",
+   "Jupiter",
+   "Uranus",
+   "Neptune"
+  ],
+  "correct_answer": "Saturn",
+  "acceptable_answers": [],
+  "explanation": "This is Titan, the largest moon of Saturn.",
+  "hint": "Its host planet is famous for its prominent rings.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Titan was discovered by the astronomer Galileo Galilei.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Titan was discovered in 1655 by the Dutch astronomer Christiaan Huygens.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "NASA/JPL-Caltech/SSI/Kevin M. Gill",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Titan_in_true_color_by_Kevin_M._Gill.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001031_eb621d4d.jpg"
+  },
+  "source": {
+   "title": "Titan (moon)",
+   "url": "https://en.wikipedia.org/wiki/Titan_(moon)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "حول أي كوكب يدور هذا القمر؟",
+   "options": [
+    "زحل",
+    "المشتري",
+    "أورانوس",
+    "نبتون"
+   ],
+   "correct_answer": "زحل",
+   "acceptable_answers": [],
+   "explanation": "هذا هو تيتان، أكبر أقمار زحل.",
+   "hint": "الكوكب الذي يدور حوله مشهور بحلقاته البارزة.",
+   "bonus": {
+    "question": "اكتشف الفلكي غاليليو غاليلي القمر تيتان.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "اكتشف الفلكي الهولندي كريستيان هويغنز القمر تيتان عام 1655."
+   }
+  }
+ },
+ {
+  "id": "P0001032",
+  "points": 100,
+  "subject": "Great Red Spot",
+  "type": "multiple_choice",
+  "question": "On which planet is this giant storm found?",
+  "options": [
+   "Jupiter",
+   "Saturn",
+   "Neptune",
+   "Mars"
+  ],
+  "correct_answer": "Jupiter",
+  "acceptable_answers": [],
+  "explanation": "The Great Red Spot is a persistent high-pressure storm in the atmosphere of Jupiter.",
+  "hint": "It is the largest anticyclonic storm in the Solar System.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Great Red Spot is located 22 degrees north of Jupiter's equator.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Great Red Spot lies 22 degrees south of Jupiter's equator, not north.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 632,
+   "author": "Kevin Gill from Los Angeles, CA, United States",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jupiter_-_Great_Red_Spot_-_PJ7-60_61_62_-_Balanced_(49803032983).png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001032_f9d1b7f0.png"
+  },
+  "source": {
+   "title": "Great Red Spot",
+   "url": "https://en.wikipedia.org/wiki/Great_Red_Spot"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "على أي كوكب توجد هذه العاصفة العملاقة؟",
+   "options": [
+    "المشتري",
+    "زحل",
+    "نبتون",
+    "المريخ"
+   ],
+   "correct_answer": "المشتري",
+   "acceptable_answers": [],
+   "explanation": "البقعة الحمراء العظيمة منطقة ضغط مرتفع دائمة في الغلاف الجوي لكوكب المشتري.",
+   "hint": "إنها أكبر عاصفة مضادة للأعاصير في المجموعة الشمسية.",
+   "bonus": {
+    "question": "تقع البقعة الحمراء العظيمة على بُعد 22 درجة شمال خط استواء المشتري.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تقع البقعة الحمراء العظيمة على بُعد 22 درجة جنوب خط استواء المشتري، لا شماله."
+   }
+  }
+ },
+ {
+  "id": "P0001033",
+  "points": 400,
+  "subject": "Tycho (lunar crater)",
+  "type": "multiple_choice",
+  "question": "This lunar crater is named after an astronomer from which country?",
+  "options": [
+   "Denmark",
+   "Italy",
+   "Poland",
+   "Germany"
+  ],
+  "correct_answer": "Denmark",
+  "acceptable_answers": [],
+  "explanation": "The crater Tycho is named after the Danish astronomer Tycho Brahe.",
+  "hint": "It honours a famous Scandinavian astronomer.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Tycho crater is located in the northern highlands of the Moon.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Tycho is located in the southern highlands of the Moon.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tycho_LRO.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001033_03a33bac.png"
+  },
+  "source": {
+   "title": "Tycho (lunar crater)",
+   "url": "https://en.wikipedia.org/wiki/Tycho_(lunar_crater)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "سُمّيت هذه الفوهة القمرية باسم فلكي من أي دولة؟",
+   "options": [
+    "الدنمارك",
+    "إيطاليا",
+    "بولندا",
+    "ألمانيا"
+   ],
+   "correct_answer": "الدنمارك",
+   "acceptable_answers": [],
+   "explanation": "سُمّيت فوهة تيخو باسم الفلكي الدنماركي تيخو براهي.",
+   "hint": "تحمل اسم فلكي إسكندنافي شهير.",
+   "bonus": {
+    "question": "تقع فوهة تيخو في المرتفعات الشمالية للقمر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تقع فوهة تيخو في المرتفعات الجنوبية للقمر."
+   }
+  }
+ },
+ {
+  "id": "P0001034",
+  "points": 200,
+  "subject": "Valles Marineris",
+  "type": "multiple_choice",
+  "question": "On which planet is this enormous canyon system?",
+  "options": [
+   "Mars",
+   "Venus",
+   "Mercury",
+   "Earth"
+  ],
+  "correct_answer": "Mars",
+  "acceptable_answers": [],
+  "explanation": "Valles Marineris runs along the equator of Mars and is the largest canyon in the Solar System.",
+  "hint": "It lies just east of the giant volcanic Tharsis region.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Valles Marineris was named after the Mariner 9 orbiter, which discovered it.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Its Latin name means 'Mariner Valleys', honouring the Mariner 9 orbiter of 1971–72 that discovered it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "NASA/USGS",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:PlanetMars-VallesMarineris-VikingOrbiter-1980.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001034_158fa8b8.jpg"
+  },
+  "source": {
+   "title": "Valles Marineris",
+   "url": "https://en.wikipedia.org/wiki/Valles_Marineris"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "على أي كوكب يوجد نظام الأخاديد الهائل هذا؟",
+   "options": [
+    "المريخ",
+    "الزهرة",
+    "عطارد",
+    "الأرض"
+   ],
+   "correct_answer": "المريخ",
+   "acceptable_answers": [],
+   "explanation": "تمتد فاليس مارينيريس على طول خط استواء المريخ، وهي أكبر أخدود في المجموعة الشمسية.",
+   "hint": "تقع شرق منطقة ثارسيس البركانية العملاقة مباشرة.",
+   "bonus": {
+    "question": "سُمّيت فاليس مارينيريس باسم المسبار المداري مارينر 9 الذي اكتشفها.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يعني اسمها اللاتيني \"وديان مارينر\" تكريمًا للمسبار مارينر 9 (1971–1972) الذي اكتشفها."
+   }
+  }
+ },
+ {
+  "id": "P0001035",
+  "points": 300,
+  "subject": "Orion Nebula",
+  "type": "multiple_choice",
+  "question": "Which nebula is this?",
+  "options": [
+   "Orion Nebula",
+   "Crab Nebula",
+   "Eagle Nebula",
+   "Horsehead Nebula"
+  ],
+  "correct_answer": "Orion Nebula",
+  "acceptable_answers": [],
+  "explanation": "This is the Orion Nebula, the closest region of massive star formation to Earth.",
+  "hint": "It forms the middle 'star' of a hunter's sword in the night sky.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the Orion Nebula's number in the Messier catalogue?",
+   "options": [
+    "M42",
+    "M31",
+    "M1",
+    "M45"
+   ],
+   "correct_answer": "M42",
+   "acceptable_answers": [],
+   "explanation": "The Orion Nebula is also known as Messier 42, or M42.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Tea",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001035_9c0f866c.jpg"
+  },
+  "source": {
+   "title": "Orion Nebula",
+   "url": "https://en.wikipedia.org/wiki/Orion_Nebula"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "ما اسم هذا السديم؟",
+   "options": [
+    "سديم الجبار",
+    "سديم السرطان",
+    "سديم النسر",
+    "سديم رأس الحصان"
+   ],
+   "correct_answer": "سديم الجبار",
+   "acceptable_answers": [],
+   "explanation": "هذا سديم الجبار، أقرب منطقة لتكوّن النجوم الضخمة إلى الأرض.",
+   "hint": "يشكّل \"النجم\" الأوسط في سيف الصياد في سماء الليل.",
+   "bonus": {
+    "question": "ما رقم سديم الجبار في فهرس مسييه؟",
+    "options": [
+     "M42",
+     "M31",
+     "M1",
+     "M45"
+    ],
+    "correct_answer": "M42",
+    "acceptable_answers": [],
+    "explanation": "يُعرف سديم الجبار أيضًا باسم مسييه 42 أو M42."
+   }
+  }
+ },
+ {
+  "id": "P0001036",
+  "points": 400,
+  "subject": "67P/Churyumov–Gerasimenko",
+  "type": "multiple_choice",
+  "question": "Which space agency's mission landed a probe on this comet in 2014?",
+  "options": [
+   "European Space Agency",
+   "NASA",
+   "JAXA",
+   "Roscosmos"
+  ],
+  "correct_answer": "European Space Agency",
+  "acceptable_answers": [],
+  "explanation": "The European Space Agency's Rosetta mission placed its lander Philae on this comet on 12 November 2014.",
+  "hint": "The lander was named Philae.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year was comet 67P/Churyumov–Gerasimenko first observed?",
+   "options": [
+    "1969",
+    "1959",
+    "1979",
+    "1986"
+   ],
+   "correct_answer": "1969",
+   "acceptable_answers": [],
+   "explanation": "Soviet astronomers Klim Churyumov and Svetlana Gerasimenko first observed it on photographic plates in 1969.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Comet_67P_True_color.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001036_4adb1665.jpg"
+  },
+  "source": {
+   "title": "67P/Churyumov–Gerasimenko",
+   "url": "https://en.wikipedia.org/wiki/67P/Churyumov%E2%80%93Gerasimenko"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "بعثة أي وكالة فضاء أنزلت مسبارًا على هذا المذنب عام 2014؟",
+   "options": [
+    "وكالة الفضاء الأوروبية",
+    "وكالة ناسا الأمريكية",
+    "وكالة جاكسا اليابانية",
+    "وكالة روسكوسموس الروسية"
+   ],
+   "correct_answer": "وكالة الفضاء الأوروبية",
+   "acceptable_answers": [],
+   "explanation": "أنزلت بعثة روزيتا التابعة لوكالة الفضاء الأوروبية مسبارها فيلة على هذا المذنب في 12 نوفمبر 2014.",
+   "hint": "كان اسم مسبار الهبوط \"فيلة\".",
+   "bonus": {
+    "question": "في أي عام رُصد المذنب 67P/تشوريوموف–غيراسيمينكو لأول مرة؟",
+    "options": [
+     "1969",
+     "1959",
+     "1979",
+     "1986"
+    ],
+    "correct_answer": "1969",
+    "acceptable_answers": [],
+    "explanation": "رصده الفلكيان السوفيتيان كليم تشوريوموف وسفيتلانا غيراسيمينكو لأول مرة على ألواح فوتوغرافية عام 1969."
+   }
+  }
+ },
+ {
+  "id": "P0001037",
+  "points": 300,
+  "subject": "Io (moon)",
+  "type": "multiple_choice",
+  "question": "Which moon of Jupiter is this?",
+  "options": [
+   "Io",
+   "Europa",
+   "Ganymede",
+   "Callisto"
+  ],
+  "correct_answer": "Io",
+  "acceptable_answers": [],
+  "explanation": "This is Io, the innermost of Jupiter's four Galilean moons, with over 400 active volcanoes.",
+  "hint": "It is the most geologically active object in the Solar System.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Io is composed mainly of water ice.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Unlike most outer Solar System moons, Io is composed mainly of silicate rock around a molten iron or iron sulfide core.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Io_highest_resolution_natural_color.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001037_dbe2fc6a.png"
+  },
+  "source": {
+   "title": "Io (moon)",
+   "url": "https://en.wikipedia.org/wiki/Io_(moon)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "أي أقمار المشتري هذا؟",
+   "options": [
+    "آيو",
+    "يوروبا",
+    "غانيميد",
+    "كاليستو"
+   ],
+   "correct_answer": "آيو",
+   "acceptable_answers": [],
+   "explanation": "هذا آيو، الأقرب إلى المشتري بين أقماره الغاليلية الأربعة، وفيه أكثر من 400 بركان نشط.",
+   "hint": "إنه الجرم الأنشط جيولوجيًا في المجموعة الشمسية.",
+   "bonus": {
+    "question": "يتكون آيو أساسًا من جليد الماء.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "على عكس معظم أقمار المجموعة الشمسية الخارجية، يتكون آيو أساسًا من صخور سيليكاتية تحيط بلبّ منصهر من الحديد أو كبريتيد الحديد."
+   }
+  }
+ },
+ {
+  "id": "P0001038",
+  "points": 300,
+  "subject": "Pillars of Creation",
+  "type": "multiple_choice",
+  "question": "What is this famous astronomical photograph called?",
+  "options": [
+   "Pillars of Creation",
+   "Horsehead Nebula",
+   "Hubble Deep Field",
+   "Pale Blue Dot"
+  ],
+  "correct_answer": "Pillars of Creation",
+  "acceptable_answers": [],
+  "explanation": "The Pillars of Creation photo shows elephant trunks of interstellar gas and dust in the Eagle Nebula, where new stars are forming.",
+  "hint": "Hubble took this photo in 1995 inside the Eagle Nebula.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The region shown in the Pillars of Creation was photographed by the James Webb Space Telescope in 2022.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The James Webb Space Telescope rephotographed the region in 2022, after Herschel in 2011 and Hubble in 2014.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 947,
+   "author": "Credit: NASA, Jeff Hester, and Paul Scowen (Arizona State University)",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Eagle_nebula_pillars.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001038_84d71870.jpg"
+  },
+  "source": {
+   "title": "Pillars of Creation",
+   "url": "https://en.wikipedia.org/wiki/Pillars_of_Creation"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "ما اسم هذه الصورة الفلكية الشهيرة؟",
+   "options": [
+    "أعمدة الخلق",
+    "سديم رأس الحصان",
+    "حقل هابل العميق",
+    "النقطة الزرقاء الباهتة"
+   ],
+   "correct_answer": "أعمدة الخلق",
+   "acceptable_answers": [],
+   "explanation": "تُظهر صورة أعمدة الخلق أعمدةً من الغاز والغبار بين النجمي في سديم النسر، حيث تتشكل نجوم جديدة.",
+   "hint": "التقط تلسكوب هابل هذه الصورة عام 1995 داخل سديم النسر.",
+   "bonus": {
+    "question": "صوّر تلسكوب جيمس ويب الفضائي منطقة أعمدة الخلق عام 2022.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أعاد تلسكوب جيمس ويب الفضائي تصوير المنطقة عام 2022، بعد مرصد هيرشل عام 2011 وتلسكوب هابل عام 2014."
+   }
+  }
+ },
+ {
+  "id": "P0001039",
+  "points": 200,
+  "subject": "Neptune",
+  "type": "multiple_choice",
+  "question": "Which planet is this?",
+  "options": [
+   "Neptune",
+   "Uranus",
+   "Saturn",
+   "Jupiter"
+  ],
+  "correct_answer": "Neptune",
+  "acceptable_answers": [],
+  "explanation": "Neptune is the eighth and farthest known planet orbiting the Sun.",
+  "hint": "It is named after the Roman god of the sea.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who first observed Neptune through a telescope, on 23 September 1846?",
+   "options": [
+    "Johann Gottfried Galle",
+    "John Couch Adams",
+    "Urbain Le Verrier",
+    "Alexis Bouvard"
+   ],
+   "correct_answer": "Johann Gottfried Galle",
+   "acceptable_answers": [],
+   "explanation": "Galle observed Neptune within a degree of the position that Le Verrier had predicted mathematically.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 960,
+   "author": "NASA / Voyager 2 / PDS / OPUS / Ardenau4",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001039_807d4cee.png"
+  },
+  "source": {
+   "title": "Neptune",
+   "url": "https://en.wikipedia.org/wiki/Neptune"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:33:04",
+  "ar": {
+   "question": "ما هذا الكوكب؟",
+   "options": [
+    "نبتون",
+    "أورانوس",
+    "زحل",
+    "المشتري"
+   ],
+   "correct_answer": "نبتون",
+   "acceptable_answers": [],
+   "explanation": "نبتون هو الكوكب الثامن والأبعد المعروف من بين الكواكب التي تدور حول الشمس.",
+   "hint": "سُمّي باسم إله البحر عند الرومان.",
+   "bonus": {
+    "question": "من أول من رصد نبتون بالتلسكوب في 23 سبتمبر 1846؟",
+    "options": [
+     "يوهان غوتفريد غاله",
+     "جون كوتش آدامز",
+     "أوربان لوفيرييه",
+     "ألكسيس بوفار"
+    ],
+    "correct_answer": "يوهان غوتفريد غاله",
+    "acceptable_answers": [],
+    "explanation": "رصد غاله نبتون على بُعد أقل من درجة واحدة من الموقع الذي تنبأ به لوفيرييه رياضيًا."
+   }
+  }
  }
 ]

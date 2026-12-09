@@ -424,5 +424,1445 @@
     "explanation": "أسس عقبة بن نافع جامع القيروان الكبير عام 670، ويُسمّى أيضًا جامع عقبة."
    }
   }
+ },
+ {
+  "id": "P0001040",
+  "points": 200,
+  "subject": "Great Pyramid of Giza",
+  "type": "multiple_choice",
+  "question": "This pyramid was built as the tomb of which pharaoh?",
+  "options": [
+   "Khufu",
+   "Khafre",
+   "Menkaure",
+   "Djoser"
+  ],
+  "correct_answer": "Khufu",
+  "acceptable_answers": [],
+  "explanation": "The Great Pyramid of Giza was the tomb of Pharaoh Khufu, also called Cheops, and was built around 2600 BC.",
+  "hint": "This ruler belonged to the Fourth Dynasty of Egypt's Old Kingdom.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The granite blocks for the Great Pyramid's King's Chamber were brought from Aswan.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Granite blocks weighing up to 80 tonnes were brought by boat on the Nile from Aswan for the King's Chamber.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 540,
+   "author": "Douwe C. van der Zee",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001040_8f3da946.jpg"
+  },
+  "source": {
+   "title": "Great Pyramid of Giza",
+   "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "بُني هذا الهرم مقبرةً لأيّ فرعون؟",
+   "options": [
+    "خوفو",
+    "خفرع",
+    "منقرع",
+    "زوسر"
+   ],
+   "correct_answer": "خوفو",
+   "acceptable_answers": [],
+   "explanation": "كان الهرم الأكبر في الجيزة مقبرةً للفرعون خوفو، المعروف أيضًا باسم خيوبس، وقد بُني نحو عام 2600 قبل الميلاد.",
+   "hint": "ينتمي هذا الحاكم إلى الأسرة الرابعة في الدولة القديمة بمصر.",
+   "bonus": {
+    "question": "جُلبت كتل الغرانيت المستخدمة في حجرة الملك بالهرم الأكبر من أسوان.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "نُقلت كتل من الغرانيت يصل وزن الواحدة منها إلى 80 طنًا بالقوارب عبر النيل من أسوان لبناء حجرة الملك."
+   }
+  }
+ },
+ {
+  "id": "P0001041",
+  "points": 300,
+  "subject": "Mount Sinai",
+  "type": "multiple_choice",
+  "question": "By which Arabic name is this mountain known?",
+  "options": [
+   "Jabal Musa",
+   "Jabal Harun",
+   "Jabal al-Nour",
+   "Jabal Arafat"
+  ],
+  "correct_answer": "Jabal Musa",
+  "acceptable_answers": [],
+  "explanation": "This is Mount Sinai, known in Arabic as Jabal Musa, meaning 'Mountain of Moses'.",
+  "hint": "It rises near the town of Saint Catherine in Egypt.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Mount Sinai is the highest peak in Egypt.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The highest peak in Egypt is the neighbouring Mount Catherine at 2,629 m, while Mount Sinai is 2,285 m high.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 640,
+   "author": "Gerd Eichmann",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Sinai_from_the_southwest.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001041_e9dba0aa.jpg"
+  },
+  "source": {
+   "title": "Mount Sinai",
+   "url": "https://en.wikipedia.org/wiki/Mount_Sinai"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "بأيّ اسم عربي يُعرف هذا الجبل؟",
+   "options": [
+    "جبل موسى",
+    "جبل هارون",
+    "جبل النور",
+    "جبل عرفات"
+   ],
+   "correct_answer": "جبل موسى",
+   "acceptable_answers": [],
+   "explanation": "هذا هو جبل سيناء، ويُعرف بالعربية باسم جبل موسى.",
+   "hint": "يرتفع قرب مدينة سانت كاترين في مصر.",
+   "bonus": {
+    "question": "جبل سيناء هو أعلى قمة في مصر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أعلى قمة في مصر هي جبل كاترين المجاور بارتفاع 2629 مترًا، بينما يبلغ ارتفاع جبل سيناء 2285 مترًا."
+   }
+  }
+ },
+ {
+  "id": "P0001042",
+  "points": 200,
+  "subject": "Karnak",
+  "type": "multiple_choice",
+  "question": "What is this ancient Egyptian temple complex called?",
+  "options": [
+   "Karnak",
+   "Edfu",
+   "Philae",
+   "Kom Ombo"
+  ],
+  "correct_answer": "Karnak",
+  "acceptable_answers": [],
+  "explanation": "This is the Karnak Temple Complex, which is named after the nearby village of El-Karnak.",
+  "hint": "This complex lies about 2.5 km north of Luxor.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which god headed the Theban Triad that was worshipped at Karnak?",
+   "options": [
+    "Amun",
+    "Osiris",
+    "Horus",
+    "Anubis"
+   ],
+   "correct_answer": "Amun",
+   "acceptable_answers": [],
+   "explanation": "Karnak was the main place of worship of the Theban Triad, which had the god Amun at its head.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 720,
+   "author": "René Hourdry",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Temple_de_Louxor_68.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001042_7befdc1e.jpg"
+  },
+  "source": {
+   "title": "Karnak",
+   "url": "https://en.wikipedia.org/wiki/Karnak"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "ما اسم مجمع المعابد المصري القديم هذا؟",
+   "options": [
+    "الكرنك",
+    "إدفو",
+    "فيلة",
+    "كوم أمبو"
+   ],
+   "correct_answer": "الكرنك",
+   "acceptable_answers": [],
+   "explanation": "هذا مجمع معابد الكرنك، وقد سُمّي باسم قرية الكرنك المجاورة.",
+   "hint": "يقع هذا المجمع على بُعد نحو 2.5 كيلومتر شمال الأقصر.",
+   "bonus": {
+    "question": "أيّ إله كان على رأس الثالوث الطيبي الذي عُبد في الكرنك؟",
+    "options": [
+     "آمون",
+     "أوزيريس",
+     "حورس",
+     "أنوبيس"
+    ],
+    "correct_answer": "آمون",
+    "acceptable_answers": [],
+    "explanation": "كان الكرنك المركز الرئيسي لعبادة الثالوث الطيبي، وكان الإله آمون على رأسه."
+   }
+  }
+ },
+ {
+  "id": "P0001043",
+  "points": 300,
+  "subject": "Jerash",
+  "type": "multiple_choice",
+  "question": "What is this ancient city called?",
+  "options": [
+   "Jerash",
+   "Palmyra",
+   "Baalbek",
+   "Bosra"
+  ],
+  "correct_answer": "Jerash",
+  "acceptable_answers": [],
+  "explanation": "This is Jerash, which was known as Gerasa in the Hellenistic, Roman and Byzantine periods.",
+  "hint": "These ruins are in northern Jordan.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year did the Galilee earthquake destroy large parts of Jerash?",
+   "options": [
+    "749",
+    "551",
+    "1033",
+    "1202"
+   ],
+   "correct_answer": "749",
+   "acceptable_answers": [],
+   "explanation": "The Galilee earthquake of 749 destroyed large parts of Jerash.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 649,
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Oval_Plaza_(Forum_Romanum,_Gerasa_-_Jerash,_Jordan)_-_%D8%B3%D8%A7%D8%AD%D8%A9_%D8%A7%D9%84%D9%86%D8%AF%D9%88%D8%A9,_%D8%AC%D8%B1%D8%B4.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001043_5ab00e9b.jpg"
+  },
+  "source": {
+   "title": "Jerash",
+   "url": "https://en.wikipedia.org/wiki/Jerash"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "ما اسم هذه المدينة الأثرية؟",
+   "options": [
+    "جرش",
+    "تدمر",
+    "بعلبك",
+    "بصرى"
+   ],
+   "correct_answer": "جرش",
+   "acceptable_answers": [],
+   "explanation": "هذه مدينة جرش، وكانت تُعرف باسم جراسا في العصور الهلنستية والرومانية والبيزنطية.",
+   "hint": "تقع هذه الآثار في شمال الأردن.",
+   "bonus": {
+    "question": "في أيّ عام دمّر زلزال الجليل أجزاءً كبيرة من جرش؟",
+    "options": [
+     "749",
+     "551",
+     "1033",
+     "1202"
+    ],
+    "correct_answer": "749",
+    "acceptable_answers": [],
+    "explanation": "دمّر زلزال الجليل عام 749 أجزاءً كبيرة من جرش."
+   }
+  }
+ },
+ {
+  "id": "P0001044",
+  "points": 200,
+  "subject": "Abu Simbel",
+  "type": "multiple_choice",
+  "question": "Which pharaoh is shown by the giant rock-cut figures at this temple?",
+  "options": [
+   "Ramesses II",
+   "Tutankhamun",
+   "Khufu",
+   "Thutmose III"
+  ],
+  "correct_answer": "Ramesses II",
+  "acceptable_answers": [],
+  "explanation": "The temples of Abu Simbel were carved in the 13th century BC under Ramesses II, and his huge figures decorate the facade.",
+  "hint": "His wife Nefertari appears in smaller figures at his feet.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year was the Abu Simbel complex relocated to higher ground to save it from Lake Nasser?",
+   "options": [
+    "1968",
+    "1956",
+    "1975",
+    "1982"
+   ],
+   "correct_answer": "1968",
+   "acceptable_answers": [],
+   "explanation": "The whole complex was moved in 1968 so that the Aswan Dam reservoir would not submerge it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 720,
+   "author": "youssef_alam",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001044_c6ca88bf.jpg"
+  },
+  "source": {
+   "title": "Abu Simbel",
+   "url": "https://en.wikipedia.org/wiki/Abu_Simbel"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "أيّ فرعون تمثّله التماثيل الصخرية الضخمة في هذا المعبد؟",
+   "options": [
+    "رمسيس الثاني",
+    "توت عنخ آمون",
+    "خوفو",
+    "تحتمس الثالث"
+   ],
+   "correct_answer": "رمسيس الثاني",
+   "acceptable_answers": [],
+   "explanation": "نُحتت معابد أبو سمبل في القرن 13 قبل الميلاد في عهد رمسيس الثاني، وتزيّن تماثيله الضخمة واجهتها.",
+   "hint": "تظهر زوجته نفرتاري في تماثيل أصغر عند قدميه.",
+   "bonus": {
+    "question": "في أيّ عام نُقل مجمع أبو سمبل إلى أرض أعلى لإنقاذه من مياه بحيرة ناصر؟",
+    "options": [
+     "1968",
+     "1956",
+     "1975",
+     "1982"
+    ],
+    "correct_answer": "1968",
+    "acceptable_answers": [],
+    "explanation": "نُقل المجمع بأكمله عام 1968 حتى لا يغمره خزان السد العالي في أسوان."
+   }
+  }
+ },
+ {
+  "id": "P0001045",
+  "points": 200,
+  "subject": "Krak des Chevaliers",
+  "type": "multiple_choice",
+  "question": "In which country is this medieval castle?",
+  "options": [
+   "Syria",
+   "Lebanon",
+   "Jordan",
+   "Turkey"
+  ],
+  "correct_answer": "Syria",
+  "acceptable_answers": [],
+  "explanation": "Krak des Chevaliers is a medieval castle in Syria and one of the best-preserved medieval castles in the world.",
+  "hint": "The Crusader order of the Knights Hospitaller held this castle.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which state captured Krak des Chevaliers from the Knights Hospitaller in 1271?",
+   "options": [
+    "Mamluk Sultanate",
+    "Ayyubid Sultanate",
+    "Ottoman Empire",
+    "Seljuk Empire"
+   ],
+   "correct_answer": "Mamluk Sultanate",
+   "acceptable_answers": [],
+   "explanation": "The Mamluk Sultanate took the castle in 1271 after a siege that lasted 36 days.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 643,
+   "author": "Gianfranco Gazzetti",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:KRAK_DES_CHEVALIERS_-_GAR_-_6-00.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001045_3d1929cb.jpg"
+  },
+  "source": {
+   "title": "Krak des Chevaliers",
+   "url": "https://en.wikipedia.org/wiki/Krak_des_Chevaliers"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "في أيّ بلد تقع هذه القلعة التي تعود إلى العصور الوسطى؟",
+   "options": [
+    "سوريا",
+    "لبنان",
+    "الأردن",
+    "تركيا"
+   ],
+   "correct_answer": "سوريا",
+   "acceptable_answers": [],
+   "explanation": "قلعة الحصن قلعة من العصور الوسطى في سوريا، وهي من أهم القلاع المحفوظة من تلك الحقبة في العالم.",
+   "hint": "كانت هذه القلعة بيد فرسان الإسبتارية الصليبيين.",
+   "bonus": {
+    "question": "أيّ دولة انتزعت قلعة الحصن من فرسان الإسبتارية عام 1271؟",
+    "options": [
+     "السلطنة المملوكية",
+     "السلطنة الأيوبية",
+     "الدولة العثمانية",
+     "الدولة السلجوقية"
+    ],
+    "correct_answer": "السلطنة المملوكية",
+    "acceptable_answers": [],
+    "explanation": "استولت السلطنة المملوكية على القلعة عام 1271 بعد حصار دام 36 يومًا."
+   }
+  }
+ },
+ {
+  "id": "P0001046",
+  "points": 200,
+  "subject": "Wadi Rum",
+  "type": "multiple_choice",
+  "question": "What is this desert valley in southern Jordan called?",
+  "options": [
+   "Wadi Rum",
+   "Wadi Mujib",
+   "Wadi Hadramawt",
+   "Wadi Bani Khalid"
+  ],
+  "correct_answer": "Wadi Rum",
+  "acceptable_answers": [],
+  "explanation": "This is Wadi Rum, a valley cut into sandstone and granite rock about 60 km east of Aqaba.",
+  "hint": "It is also nicknamed the 'Valley of the Moon'.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Wadi Rum Protected Area became a UNESCO World Heritage Site in 2011.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Wadi Rum Protected Area has been a UNESCO World Heritage Site since 2011.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 638,
+   "author": "Daniel Case",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mountain_in_Wadi_Rum,_Jordan.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001046_6a06a7c1.jpg"
+  },
+  "source": {
+   "title": "Wadi Rum",
+   "url": "https://en.wikipedia.org/wiki/Wadi_Rum"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "ما اسم هذا الوادي الصحراوي الواقع في جنوب الأردن؟",
+   "options": [
+    "وادي رم",
+    "وادي الموجب",
+    "وادي حضرموت",
+    "وادي بني خالد"
+   ],
+   "correct_answer": "وادي رم",
+   "acceptable_answers": [],
+   "explanation": "هذا وادي رم، وهو وادٍ منحوت في صخور الحجر الرملي والغرانيت على بعد نحو 60 كم شرق مدينة العقبة.",
+   "hint": "يُلقَّب أيضًا بـ«وادي القمر».",
+   "bonus": {
+    "question": "أصبحت محمية وادي رم موقعًا للتراث العالمي لدى اليونسكو عام 2011.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "محمية وادي رم مدرجة في قائمة التراث العالمي لليونسكو منذ عام 2011."
+   }
+  }
+ },
+ {
+  "id": "P0001047",
+  "points": 500,
+  "subject": "Philae temple complex",
+  "type": "multiple_choice",
+  "question": "Onto which island were these Egyptian temples moved to save them from flooding?",
+  "options": [
+   "Agilkia Island",
+   "Elephantine Island",
+   "Kitchener's Island",
+   "Roda Island"
+  ],
+  "correct_answer": "Agilkia Island",
+  "acceptable_answers": [],
+  "explanation": "The monuments of the Philae temple complex were rebuilt on the levelled islet of Agilkia, 12.40 meters above their original site.",
+  "hint": "The temples were dismantled and rebuilt near Aswan to escape the rising waters.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In 1974, UNESCO awarded the contract to move the Philae temples to two companies from which country?",
+   "options": [
+    "Italy",
+    "France",
+    "Germany",
+    "Japan"
+   ],
+   "correct_answer": "Italy",
+   "acceptable_answers": [],
+   "explanation": "The work went to two Italian companies, Condotte Acque of Rome and Mazzi Estero of Verona.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 438,
+   "author": "Holger Uwe Schmitt",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1977_bis_1980_wurde_die_Tempel_auf_der_Insel_Philae_auf_die_h%C3%B6her_gelegene_Insel_Agilka_versetzt._01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001047_85e3b67b.jpg"
+  },
+  "source": {
+   "title": "Philae temple complex",
+   "url": "https://en.wikipedia.org/wiki/Philae_temple_complex"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "إلى أي جزيرة نُقلت هذه المعابد المصرية لإنقاذها من الغرق؟",
+   "options": [
+    "جزيرة أجيلكيا",
+    "جزيرة إلفنتين",
+    "جزيرة كتشنر",
+    "جزيرة الروضة"
+   ],
+   "correct_answer": "جزيرة أجيلكيا",
+   "acceptable_answers": [],
+   "explanation": "أُعيد بناء آثار مجمع معابد فيلة على جزيرة أجيلكيا بعد تسويتها، على ارتفاع 12.40 مترًا فوق موقعها الأصلي.",
+   "hint": "فُكِّكت هذه المعابد وأُعيد بناؤها قرب أسوان لإنقاذها من ارتفاع المياه.",
+   "bonus": {
+    "question": "في عام 1974، منحت اليونسكو عقد نقل معابد فيلة لشركتين من أي دولة؟",
+    "options": [
+     "إيطاليا",
+     "فرنسا",
+     "ألمانيا",
+     "اليابان"
+    ],
+    "correct_answer": "إيطاليا",
+    "acceptable_answers": [],
+    "explanation": "نفّذت الأعمال شركتان إيطاليتان، هما كوندوتي أكوي من روما وماتسي إستيرو من فيرونا."
+   }
+  }
+ },
+ {
+  "id": "P0001048",
+  "points": 300,
+  "subject": "Qusayr 'Amra",
+  "type": "multiple_choice",
+  "question": "In which present-day country is this early Islamic building with its famous painted interior?",
+  "options": [
+   "Jordan",
+   "Syria",
+   "Iraq",
+   "Saudi Arabia"
+  ],
+  "correct_answer": "Jordan",
+  "acceptable_answers": [],
+  "explanation": "Qusayr 'Amra is the best-known of the desert castles of eastern Jordan.",
+  "hint": "It is one of the so-called 'desert castles' from the Umayyad era.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Qusayr 'Amra was built as a military fortress.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was part of a royal retreat that had no military function.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 591,
+   "author": "Daniel Case",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Qusayr_Amra.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001048_7863a3f1.jpg"
+  },
+  "source": {
+   "title": "Qusayr 'Amra",
+   "url": "https://en.wikipedia.org/wiki/Qusayr_%27Amra"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "في أي دولة حالية يقع هذا المبنى الإسلامي المبكر ذو الرسوم الداخلية الشهيرة؟",
+   "options": [
+    "الأردن",
+    "سوريا",
+    "العراق",
+    "السعودية"
+   ],
+   "correct_answer": "الأردن",
+   "acceptable_answers": [],
+   "explanation": "قصير عمرة هو أشهر القصور الصحراوية في شرق الأردن.",
+   "hint": "إنه أحد ما يُعرف بـ«القصور الصحراوية» من العهد الأموي.",
+   "bonus": {
+    "question": "بُني قصير عمرة ليكون حصنًا عسكريًا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان جزءًا من مقر ملكي للاستراحة لم تكن له أي وظيفة عسكرية."
+   }
+  }
+ },
+ {
+  "id": "P0001049",
+  "points": 200,
+  "subject": "Umayyad Mosque",
+  "type": "multiple_choice",
+  "question": "What is this mosque called?",
+  "options": [
+   "Umayyad Mosque",
+   "Al-Azhar Mosque",
+   "Great Mosque of Kairouan",
+   "Mosque of Ibn Tulun"
+  ],
+  "correct_answer": "Umayyad Mosque",
+  "acceptable_answers": [],
+  "explanation": "This is the Umayyad Mosque, also known as the Great Mosque of Damascus.",
+  "hint": "It stands in the old city of the Syrian capital.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Under Roman rule, the site of the Umayyad Mosque became a temple of which Roman god?",
+   "options": [
+    "Jupiter",
+    "Mars",
+    "Apollo",
+    "Mercury"
+   ],
+   "correct_answer": "Jupiter",
+   "acceptable_answers": [],
+   "explanation": "The site became the centre of the imperial cult of Jupiter, and the mosque's walls were the inner walls of that temple.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 645,
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Umayyad_Mosque,_Damascus.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001049_bff9d868.jpg"
+  },
+  "source": {
+   "title": "Umayyad Mosque",
+   "url": "https://en.wikipedia.org/wiki/Umayyad_Mosque"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "ما اسم هذا المسجد؟",
+   "options": [
+    "الجامع الأموي",
+    "الجامع الأزهر",
+    "جامع القيروان الكبير",
+    "جامع ابن طولون"
+   ],
+   "correct_answer": "الجامع الأموي",
+   "acceptable_answers": [],
+   "explanation": "هذا الجامع الأموي، المعروف أيضًا بجامع بني أمية الكبير في دمشق.",
+   "hint": "يقع في المدينة القديمة لعاصمة سوريا.",
+   "bonus": {
+    "question": "في العهد الروماني، صار موقع الجامع الأموي معبدًا لأي إله روماني؟",
+    "options": [
+     "جوبيتر",
+     "مارس",
+     "أبولو",
+     "ميركوري"
+    ],
+    "correct_answer": "جوبيتر",
+    "acceptable_answers": [],
+    "explanation": "صار الموقع مركزًا لعبادة جوبيتر، وجدران الجامع الحالية هي الجدران الداخلية لذلك المعبد."
+   }
+  }
+ },
+ {
+  "id": "P0001050",
+  "points": 100,
+  "subject": "Valley of the Kings",
+  "type": "multiple_choice",
+  "question": "What is this ancient Egyptian royal burial ground called?",
+  "options": [
+   "Valley of the Kings",
+   "Valley of the Queens",
+   "Saqqara Necropolis",
+   "Giza Plateau"
+  ],
+  "correct_answer": "Valley of the Kings",
+  "acceptable_answers": [],
+  "explanation": "This is the Valley of the Kings, where rock-cut tombs were dug for New Kingdom pharaohs and nobles.",
+  "hint": "Tutankhamun's tomb was discovered here in 1922.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The Valley of the Kings lies on the west bank of the Nile, opposite which modern city?",
+   "options": [
+    "Luxor",
+    "Aswan",
+    "Cairo",
+    "Minya"
+   ],
+   "correct_answer": "Luxor",
+   "acceptable_answers": [],
+   "explanation": "The valley sits opposite ancient Thebes, which is modern-day Luxor.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 675,
+   "author": "Fotograf/Photographer: Peter J. Bubenik (1995)",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Luxor,_Tal_der_K%C3%B6nige_(1995,_860x605).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001050_5564d4dd.jpg"
+  },
+  "source": {
+   "title": "Valley of the Kings",
+   "url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "ما اسم هذه المقبرة الملكية المصرية القديمة؟",
+   "options": [
+    "وادي الملوك",
+    "وادي الملكات",
+    "جبانة سقارة",
+    "هضبة الجيزة"
+   ],
+   "correct_answer": "وادي الملوك",
+   "acceptable_answers": [],
+   "explanation": "هذا وادي الملوك، حيث نُحتت في الصخر مقابر فراعنة الدولة الحديثة ونبلائها.",
+   "hint": "اكتُشفت فيه مقبرة توت عنخ آمون عام 1922.",
+   "bonus": {
+    "question": "يقع وادي الملوك على الضفة الغربية للنيل مقابل أي مدينة حديثة؟",
+    "options": [
+     "الأقصر",
+     "أسوان",
+     "القاهرة",
+     "المنيا"
+    ],
+    "correct_answer": "الأقصر",
+    "acceptable_answers": [],
+    "explanation": "يقع الوادي مقابل طيبة القديمة، وهي مدينة الأقصر حاليًا."
+   }
+  }
+ },
+ {
+  "id": "P0001051",
+  "points": 200,
+  "subject": "Muhammad Ali Mosque",
+  "type": "multiple_choice",
+  "question": "What is this mosque called?",
+  "options": [
+   "Muhammad Ali Mosque",
+   "Sultan Hassan Mosque",
+   "Al-Rifa'i Mosque",
+   "Al-Azhar Mosque"
+  ],
+  "correct_answer": "Muhammad Ali Mosque",
+  "acceptable_answers": [],
+  "explanation": "This is the Muhammad Ali Mosque, commissioned by Muhammad Ali Pasha and built between 1832 and 1857.",
+  "hint": "It stands inside the Citadel of Cairo.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The Muhammad Ali Mosque was built in which architectural style, unlike earlier Cairene mosques?",
+   "options": [
+    "Ottoman",
+    "Mamluk",
+    "Fatimid",
+    "Andalusian"
+   ],
+   "correct_answer": "Ottoman",
+   "acceptable_answers": [],
+   "explanation": "It was built in an entirely Ottoman and European-influenced style, unlike the traditional Cairene architecture before it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 720,
+   "author": "Ahmed Ragheb 97",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A7%D9%85%D8%B9_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A.JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001051_7891a65e.jpg"
+  },
+  "source": {
+   "title": "Muhammad Ali Mosque",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_Ali_Mosque"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "ما اسم هذا المسجد؟",
+   "options": [
+    "مسجد محمد علي",
+    "مسجد السلطان حسن",
+    "مسجد الرفاعي",
+    "الجامع الأزهر"
+   ],
+   "correct_answer": "مسجد محمد علي",
+   "acceptable_answers": [],
+   "explanation": "هذا مسجد محمد علي، الذي أمر ببنائه محمد علي باشا وشُيّد بين عامي 1832 و1857.",
+   "hint": "يقع داخل قلعة القاهرة.",
+   "bonus": {
+    "question": "بأي طراز معماري بُني مسجد محمد علي، خلافًا للمساجد القاهرية التي سبقته؟",
+    "options": [
+     "العثماني",
+     "المملوكي",
+     "الفاطمي",
+     "الأندلسي"
+    ],
+    "correct_answer": "العثماني",
+    "acceptable_answers": [],
+    "explanation": "بُني المسجد بطراز عثماني خالص متأثر بالطابع الأوروبي، خلافًا للعمارة القاهرية التقليدية التي سبقته."
+   }
+  }
+ },
+ {
+  "id": "P0001052",
+  "points": 200,
+  "subject": "Citadel of Aleppo",
+  "type": "multiple_choice",
+  "question": "In which Syrian city is this citadel located?",
+  "options": [
+   "Aleppo",
+   "Damascus",
+   "Homs",
+   "Hama"
+  ],
+  "correct_answer": "Aleppo",
+  "acceptable_answers": [],
+  "explanation": "This large medieval fortified palace dominates the centre of the old city of Aleppo in northern Syria.",
+  "hint": "It stands on a hill in the centre of an old city in northern Syria.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "From which period is most of the Citadel of Aleppo, as it stands today, thought to date?",
+   "options": [
+    "Ayyubid",
+    "Umayyad",
+    "Ottoman",
+    "Byzantine"
+   ],
+   "correct_answer": "Ayyubid",
+   "acceptable_answers": [],
+   "explanation": "Although many civilizations occupied the citadel, most of its present construction is thought to date from the Ayyubid period.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 470,
+   "author": "Memorino",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Citadel_of_Aleppo.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001052_1fe10a89.jpg"
+  },
+  "source": {
+   "title": "Citadel of Aleppo",
+   "url": "https://en.wikipedia.org/wiki/Citadel_of_Aleppo"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "في أي مدينة سورية تقع هذه القلعة؟",
+   "options": [
+    "حلب",
+    "دمشق",
+    "حمص",
+    "حماة"
+   ],
+   "correct_answer": "حلب",
+   "acceptable_answers": [],
+   "explanation": "هذا القصر المحصن الكبير من العصور الوسطى يشرف على وسط مدينة حلب القديمة في شمال سوريا.",
+   "hint": "تقع على تلة في وسط مدينة قديمة شمالي سوريا.",
+   "bonus": {
+    "question": "إلى أي عصر يُعتقد أن معظم بناء قلعة حلب الحالي يعود؟",
+    "options": [
+     "الأيوبي",
+     "الأموي",
+     "العثماني",
+     "البيزنطي"
+    ],
+    "correct_answer": "الأيوبي",
+    "acceptable_answers": [],
+    "explanation": "مع أن حضارات كثيرة سكنت القلعة، يُعتقد أن معظم بنائها الحالي يعود إلى العصر الأيوبي."
+   }
+  }
+ },
+ {
+  "id": "P0001053",
+  "points": 100,
+  "subject": "Kaaba",
+  "type": "multiple_choice",
+  "question": "What is this building called?",
+  "options": [
+   "The Kaaba",
+   "The Dome of the Rock",
+   "The Prophet's Mosque",
+   "Al-Aqsa Mosque"
+  ],
+  "correct_answer": "The Kaaba",
+  "acceptable_answers": [],
+  "explanation": "This is the Kaaba, the stone building at the centre of the Masjid al-Haram in Mecca.",
+  "hint": "Muslims around the world face it when they pray.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Tawaf, a required rite of hajj and umrah, consists of circling the Kaaba seven times anti-clockwise.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Tawaf is circling the Kaaba seven times anti-clockwise, and it is required to complete hajj and umrah.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 720,
+   "author": "Richard Mortel",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Ka%27ba,_Great_Mosque_of_Mecca,_Saudi_Arabia_(4).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001053_6eb9e3c9.jpg"
+  },
+  "source": {
+   "title": "Kaaba",
+   "url": "https://en.wikipedia.org/wiki/Kaaba"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "ما اسم هذا البناء؟",
+   "options": [
+    "الكعبة",
+    "قبة الصخرة",
+    "المسجد النبوي",
+    "المسجد الأقصى"
+   ],
+   "correct_answer": "الكعبة",
+   "acceptable_answers": [],
+   "explanation": "هذه هي الكعبة، البناء الحجري الذي يقع في وسط المسجد الحرام بمكة المكرمة.",
+   "hint": "يتجه إليه المسلمون في أنحاء العالم في صلاتهم.",
+   "bonus": {
+    "question": "الطواف، وهو ركن من أركان الحج والعمرة، هو الدوران حول الكعبة 7 مرات عكس اتجاه عقارب الساعة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الطواف هو الدوران حول الكعبة 7 مرات عكس اتجاه عقارب الساعة، وهو فرض لإتمام الحج والعمرة."
+   }
+  }
+ },
+ {
+  "id": "P0001054",
+  "points": 200,
+  "subject": "Palmyra",
+  "type": "multiple_choice",
+  "question": "Which ancient city is shown here?",
+  "options": [
+   "Palmyra",
+   "Petra",
+   "Jerash",
+   "Baalbek"
+  ],
+  "correct_answer": "Palmyra",
+  "acceptable_answers": [],
+  "explanation": "These are the ruins of Palmyra, an ancient city in central Syria that grew rich from trade caravans.",
+  "hint": "A wealthy caravan city in central Syria, famous for its Great Colonnade.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which Roman emperor levelled Palmyra in 273?",
+   "options": [
+    "Aurelian",
+    "Trajan",
+    "Hadrian",
+    "Diocletian"
+   ],
+   "correct_answer": "Aurelian",
+   "acceptable_answers": [],
+   "explanation": "Aurelian levelled Palmyra in 273, and Diocletian later restored it at a reduced size.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 648,
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Palmyra_03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001054_71dd0ce1.jpg"
+  },
+  "source": {
+   "title": "Palmyra",
+   "url": "https://en.wikipedia.org/wiki/Palmyra"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "ما المدينة القديمة الظاهرة هنا؟",
+   "options": [
+    "تدمر",
+    "البتراء",
+    "جرش",
+    "بعلبك"
+   ],
+   "correct_answer": "تدمر",
+   "acceptable_answers": [],
+   "explanation": "هذه آثار تدمر، المدينة القديمة في وسط سوريا التي اغتنت من تجارة القوافل.",
+   "hint": "مدينة قوافل غنية في وسط سوريا، تشتهر بشارعها ذي الأعمدة الكبير.",
+   "bonus": {
+    "question": "أي إمبراطور روماني دمّر تدمر عام 273؟",
+    "options": [
+     "أورليان",
+     "تراجان",
+     "هادريان",
+     "دقلديانوس"
+    ],
+    "correct_answer": "أورليان",
+    "acceptable_answers": [],
+    "explanation": "دمّر أورليان تدمر عام 273، ثم أعاد دقلديانوس بناءها لاحقًا بحجم أصغر."
+   }
+  }
+ },
+ {
+  "id": "P0001055",
+  "points": 100,
+  "subject": "Dead Sea",
+  "type": "multiple_choice",
+  "question": "Which body of water is this?",
+  "options": [
+   "The Dead Sea",
+   "The Red Sea",
+   "The Sea of Galilee",
+   "The Caspian Sea"
+  ],
+  "correct_answer": "The Dead Sea",
+  "acceptable_answers": [],
+  "explanation": "This is the Dead Sea, a landlocked salt lake bordered by Jordan, the West Bank and Israel.",
+  "hint": "Its shores are the lowest land on Earth.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the main river that flows into the Dead Sea?",
+   "options": [
+    "Jordan River",
+    "Orontes River",
+    "Litani River",
+    "Euphrates River"
+   ],
+   "correct_answer": "Jordan River",
+   "acceptable_answers": [],
+   "explanation": "The Jordan River is the Dead Sea's main tributary.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 720,
+   "author": "لا روسا",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dead_Sea_beach_00.JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001055_6d4a6ded.jpg"
+  },
+  "source": {
+   "title": "Dead Sea",
+   "url": "https://en.wikipedia.org/wiki/Dead_Sea"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "ما هذا المسطح المائي؟",
+   "options": [
+    "البحر الميت",
+    "البحر الأحمر",
+    "بحيرة طبريا",
+    "بحر قزوين"
+   ],
+   "correct_answer": "البحر الميت",
+   "acceptable_answers": [],
+   "explanation": "هذا هو البحر الميت، وهو بحيرة مالحة مغلقة يحدها الأردن والضفة الغربية وإسرائيل.",
+   "hint": "شواطئه أخفض يابسة على وجه الأرض.",
+   "bonus": {
+    "question": "ما النهر الرئيسي الذي يصب في البحر الميت؟",
+    "options": [
+     "نهر الأردن",
+     "نهر العاصي",
+     "نهر الليطاني",
+     "نهر الفرات"
+    ],
+    "correct_answer": "نهر الأردن",
+    "acceptable_answers": [],
+    "explanation": "نهر الأردن هو الرافد الرئيسي للبحر الميت."
+   }
+  }
+ },
+ {
+  "id": "P0001056",
+  "points": 300,
+  "subject": "Leptis Magna",
+  "type": "multiple_choice",
+  "question": "In which country are these Roman ruins?",
+  "options": [
+   "Libya",
+   "Tunisia",
+   "Algeria",
+   "Morocco"
+  ],
+  "correct_answer": "Libya",
+  "acceptable_answers": [],
+  "explanation": "These are the ruins of Leptis Magna, in present-day Al-Khums, Libya.",
+  "hint": "These ruins lie on the Mediterranean coast, about 130 km east of the country's capital.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which Roman emperor was born in Leptis Magna?",
+   "options": [
+    "Septimius Severus",
+    "Trajan",
+    "Hadrian",
+    "Marcus Aurelius"
+   ],
+   "correct_answer": "Septimius Severus",
+   "acceptable_answers": [],
+   "explanation": "Septimius Severus was born in Leptis Magna, and the city expanded greatly under his rule.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 640,
+   "author": "joepyrek from Richmond, Va, USA",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leptis_Magna_(29)_(8288918733).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001056_af7a06e7.jpg"
+  },
+  "source": {
+   "title": "Leptis Magna",
+   "url": "https://en.wikipedia.org/wiki/Leptis_Magna"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "في أي دولة تقع هذه الآثار الرومانية؟",
+   "options": [
+    "ليبيا",
+    "تونس",
+    "الجزائر",
+    "المغرب"
+   ],
+   "correct_answer": "ليبيا",
+   "acceptable_answers": [],
+   "explanation": "هذه آثار لبدة الكبرى، الواقعة في مدينة الخمس الحالية في ليبيا.",
+   "hint": "تقع هذه الآثار على ساحل البحر المتوسط، على بعد نحو 130 كم شرق عاصمة البلاد.",
+   "bonus": {
+    "question": "أي إمبراطور روماني وُلد في لبدة الكبرى؟",
+    "options": [
+     "سبتيموس سيفيروس",
+     "تراجان",
+     "هادريان",
+     "ماركوس أوريليوس"
+    ],
+    "correct_answer": "سبتيموس سيفيروس",
+    "acceptable_answers": [],
+    "explanation": "وُلد سبتيموس سيفيروس في لبدة الكبرى، وقد توسعت المدينة كثيرًا في عهده."
+   }
+  }
+ },
+ {
+  "id": "P0001057",
+  "points": 400,
+  "subject": "Timgad",
+  "type": "multiple_choice",
+  "question": "Which Roman emperor founded this city around 100 CE?",
+  "options": [
+   "Trajan",
+   "Hadrian",
+   "Augustus",
+   "Nero"
+  ],
+  "correct_answer": "Trajan",
+  "acceptable_answers": [],
+  "explanation": "Timgad was founded by Emperor Trajan around 100 CE.",
+  "hint": "This Roman city in Algeria's Aurès Mountains is nicknamed the \"Pompeii of North Africa\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "UNESCO inscribed Timgad as a World Heritage Site in 1992.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "UNESCO inscribed Timgad as a World Heritage Site in 1982, not 1992.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 638,
+   "author": "Dan Sloan",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Timgad_(15685889550).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001057_24c0f46f.jpg"
+  },
+  "source": {
+   "title": "Timgad",
+   "url": "https://en.wikipedia.org/wiki/Timgad"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "أي إمبراطور روماني أسس هذه المدينة نحو عام 100 م؟",
+   "options": [
+    "تراجان",
+    "هادريان",
+    "أغسطس",
+    "نيرون"
+   ],
+   "correct_answer": "تراجان",
+   "acceptable_answers": [],
+   "explanation": "أسس الإمبراطور تراجان مدينة تيمقاد نحو عام 100 م.",
+   "hint": "تُلقَّب هذه المدينة الرومانية في جبال الأوراس بالجزائر بـ\"بومبي شمال أفريقيا\".",
+   "bonus": {
+    "question": "أدرجت اليونسكو تيمقاد في قائمة التراث العالمي عام 1992.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أدرجت اليونسكو تيمقاد في قائمة التراث العالمي عام 1982، لا عام 1992."
+   }
+  }
+ },
+ {
+  "id": "P0001058",
+  "points": 100,
+  "subject": "Arabian oryx",
+  "type": "multiple_choice",
+  "question": "Which animal is this?",
+  "options": [
+   "Arabian oryx",
+   "Arabian gazelle",
+   "Nubian ibex",
+   "Arabian tahr"
+  ],
+  "correct_answer": "Arabian oryx",
+  "acceptable_answers": [],
+  "explanation": "The Arabian oryx is a medium-sized antelope with a distinct shoulder bump, long straight horns and a tufted tail.",
+  "hint": "This antelope is native to the desert and steppe areas of the Arabian Peninsula.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In 2011, the Arabian oryx became the first animal to revert to vulnerable status on the IUCN Red List after previously being listed as extinct in the wild.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Arabian oryx was extinct in the wild by the early 1970s, was reintroduced from 1980, and in 2011 became the first animal to return to vulnerable status after being listed as extinct in the wild.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 827,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arabian_oryx_(oryx_leucoryx).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001058_070ed2bf.jpg"
+  },
+  "source": {
+   "title": "Arabian oryx",
+   "url": "https://en.wikipedia.org/wiki/Arabian_oryx"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "ما هذا الحيوان؟",
+   "options": [
+    "المها العربي",
+    "الغزال العربي",
+    "الوعل النوبي",
+    "الطهر العربي"
+   ],
+   "correct_answer": "المها العربي",
+   "acceptable_answers": [],
+   "explanation": "المها العربي ظبي متوسط الحجم، له حدبة واضحة عند الكتف وقرنان طويلان مستقيمان وذيل ينتهي بخصلة من الشعر.",
+   "hint": "هذا الظبي موطنه المناطق الصحراوية والسهوب في شبه الجزيرة العربية.",
+   "bonus": {
+    "question": "في عام 2011، أصبح المها العربي أول حيوان يعود إلى تصنيف «معرّض للانقراض» في القائمة الحمراء للاتحاد الدولي لحفظ الطبيعة بعد أن كان مصنفًا «منقرضًا في البرية».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "انقرض المها العربي في البرية بحلول أوائل السبعينيات، ثم أُعيد إطلاقه في البرية ابتداءً من عام 1980. وفي عام 2011 أصبح أول حيوان يعود إلى تصنيف «معرّض للانقراض» بعد أن كان مصنفًا «منقرضًا في البرية»."
+   }
+  }
+ },
+ {
+  "id": "P0001059",
+  "points": 200,
+  "subject": "Jemaa el-Fnaa",
+  "type": "multiple_choice",
+  "question": "In which city is this square?",
+  "options": [
+   "Marrakesh",
+   "Fez",
+   "Casablanca",
+   "Rabat"
+  ],
+  "correct_answer": "Marrakesh",
+  "acceptable_answers": [],
+  "explanation": "Jemaa el-Fnaa is the main square of Marrakesh and is used by locals and tourists.",
+  "hint": "It is a square and market place in Morocco.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Jemaa el-Fnaa lies in the medina, the old city quarter of Marrakesh.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Jemaa el-Fnaa is a square and market place in the medina quarter (old city) of Marrakesh.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 640,
+   "author": "Boris Macek",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001059_50a6c530.jpg"
+  },
+  "source": {
+   "title": "Jemaa el-Fnaa",
+   "url": "https://en.wikipedia.org/wiki/Jemaa_el-Fnaa"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-07T22:42:06",
+  "ar": {
+   "question": "في أي مدينة تقع هذه الساحة؟",
+   "options": [
+    "مراكش",
+    "فاس",
+    "الدار البيضاء",
+    "الرباط"
+   ],
+   "correct_answer": "مراكش",
+   "acceptable_answers": [],
+   "explanation": "ساحة جامع الفناء هي الساحة الرئيسية في مراكش، ويرتادها السكان المحليون والسياح.",
+   "hint": "هي ساحة وسوق في المغرب.",
+   "bonus": {
+    "question": "تقع ساحة جامع الفناء في المدينة القديمة لمراكش.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "ساحة جامع الفناء ساحة وسوق في حي المدينة القديمة بمراكش."
+   }
+  }
  }
 ]
