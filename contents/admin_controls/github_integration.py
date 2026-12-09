@@ -41,7 +41,7 @@ Configuration (all optional, resolved via env vars / Google Secret Manager):
 
     GITHUB_TOKEN   - personal access token with `repo` (or contents:write) scope. Required.
     GITHUB_REPO    - "owner/repo". Defaults to parsing .git/config, else "uae2000uae/Avirta-WebApp".
-    GITHUB_BRANCH  - target branch. Defaults to reading .git/HEAD, else "Avirta-1".
+    GITHUB_BRANCH  - target branch. Defaults to reading .git/HEAD, else "main".
     GITHUB_API_URL - API base (for GitHub Enterprise). Defaults to "https://api.github.com".
 """
 
@@ -67,7 +67,7 @@ except Exception:  # pragma: no cover - fallback if module layout differs
 
 # --- Defaults ----------------------------------------------------------------
 _DEFAULT_REPO = "uae2000uae/Avirta-WebApp"  # renamed from Avirta-1
-_DEFAULT_BRANCH = "Avirta-1"
+_DEFAULT_BRANCH = "main"
 _DEFAULT_API = "https://api.github.com"
 _COMMIT_AUTHOR_NAME = "Copilot"
 _COMMIT_AUTHOR_EMAIL = "223556219+Copilot@users.noreply.github.com"

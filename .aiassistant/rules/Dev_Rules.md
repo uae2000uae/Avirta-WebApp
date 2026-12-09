@@ -648,7 +648,7 @@ This document defines the core specifications, design guidelines, and system cod
 * **Configuration** (resolved by `secret_loader.get_secret` from env var or Google Secret Manager):
   * `GITHUB_TOKEN` (required) — PAT with `repo` / contents:write scope.
   * `GITHUB_REPO` — `owner/repo` (set in `cloudbuild.yaml` to `uae2000uae/Avirta-WebApp`; otherwise `.git/config` origin, else `uae2000uae/Avirta-WebApp`).
-  * `GITHUB_BRANCH` — target branch (defaults to `.git/HEAD`, else `Avirta-1`).
+  * `GITHUB_BRANCH` — target branch (defaults to `.git/HEAD`, else `main`).
   * `GITHUB_API_URL` — API base for GitHub Enterprise (defaults to `https://api.github.com`).
 * **Trigger Map** (every place the integration fires — keep this in sync when routes change):
 

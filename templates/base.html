@@ -181,7 +181,7 @@
             // online without needing a redeploy. Result is cached briefly in
             // sessionStorage to stay within GitHub's unauthenticated rate limit
             // (base.html loads on every page).
-            const GITHUB_COMMITS_URL = 'https://api.github.com/repos/uae2000uae/Avirta-WebApp/commits?sha=Avirta-1&per_page=1';
+            const GITHUB_COMMITS_URL = 'https://api.github.com/repos/uae2000uae/Avirta-WebApp/commits?sha=main&per_page=1';
             const COMMIT_CACHE_KEY = 'avirta_last_commit';
             const COMMIT_CACHE_TTL_MS = 10 * 60 * 1000; // 10 minutes
 

@@ -47,10 +47,10 @@ steps:
         "--session-affinity",
         # Save live game rooms to Firestore (database "avirta-state") so a
         # redeploy or restart does not end games in progress.
-        # GITHUB_REPO is where the app syncs its data (questions, usage, game logs).
+        # GITHUB_REPO and GITHUB_BRANCH are where the app syncs its data (questions, tags, photo cards).
         # ACCOUNT_STORE=firestore keeps each account's data (profile, play counts)
         # in the same database, private and safe across deploys.
-        "--update-env-vars=ROOM_STORE=firestore,ACCOUNT_STORE=firestore,PRIVATE_STORE=firestore,FIRESTORE_DATABASE=avirta-state,GITHUB_REPO=uae2000uae/Avirta-WebApp",
+        "--update-env-vars=ROOM_STORE=firestore,ACCOUNT_STORE=firestore,PRIVATE_STORE=firestore,FIRESTORE_DATABASE=avirta-state,GITHUB_REPO=uae2000uae/Avirta-WebApp,GITHUB_BRANCH=main",
         # SECRET_KEY signs session cookies. GOOGLE_CLIENT_ID and
         # GOOGLE_CLIENT_SECRET are the Google sign-in client; ADMIN_GOOGLE_EMAIL
         # is the Google account that gets admin access (there is no password).

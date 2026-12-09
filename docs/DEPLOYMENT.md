@@ -1,7 +1,7 @@
 # Deploying Avirta
 
 Avirta runs on **Google Cloud Run** (service `avirta`, region `us-central1`) and
-is deployed only through **Cloud Build**: a push to the `Avirta-1` branch on
+is deployed only through **Cloud Build**: a push to the `main` branch on
 GitHub starts the Cloud Build trigger, which runs [`cloudbuild.yaml`](../cloudbuild.yaml).
 There are no manual deploy scripts; edit `cloudbuild.yaml` to change how the
 service is deployed.
@@ -131,7 +131,7 @@ in `nam5`; the app does not touch it.
 
 ## Syncing app data to GitHub
 
-The running app commits its own data to `Avirta-1` through one sync
+The running app commits its own data to `main` through one sync
 (`contents/admin_controls/github_sync.py`):
 
 - **What:** only what the site needs to load for everyone: questions,
@@ -171,7 +171,7 @@ contents/game_events/**
 contents/admin_controls/*.json
 ```
 
-Because the app commits to `Avirta-1` too, run `git pull` before working locally.
+Because the app commits to `main` too, run `git pull` before working locally.
 
 ## Public access
 

@@ -21,7 +21,7 @@ This directory contains a Flask web application that provides a web interface fo
 
 4. Run the tests with `pytest`.
 
-Deployment is automatic: pushing to the `Avirta-1` branch deploys to Google
+Deployment is automatic: pushing to the `main` branch deploys to Google
 Cloud Run through Cloud Build. See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
 ## Features
