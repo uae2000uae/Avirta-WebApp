@@ -3592,5 +3592,1833 @@
     "explanation": "كانت أول مولتيبلا نسخة من فيات 600."
    }
   }
+ },
+ {
+  "id": "P0001652",
+  "points": 300,
+  "subject": "Suzuki Jimny",
+  "type": "text",
+  "question": "Which little boxy off-roader is this?",
+  "options": [],
+  "correct_answer": "Suzuki Jimny",
+  "acceptable_answers": [
+   "Jimny",
+   "Suzuki Jimni",
+   "Jimni"
+  ],
+  "explanation": "This is the Suzuki Jimny, a small four-wheel-drive SUV from Japan with a simple, boxy body.",
+  "hint": "Its maker is also famous for motorbikes.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The first car with this name appeared in 1970.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Suzuki has made small off-roaders with this name since 1970.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 575,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2019_Suzuki_Jimny_SZ5_4X4_Automatic_1.5.jpg",
+   "focus": [
+    0.26,
+    0.47
+   ],
+   "edited": "badges removed",
+   "file": "P0001652_b4215a13.jpg"
+  },
+  "source": {
+   "title": "Suzuki Jimny",
+   "url": "https://en.wikipedia.org/wiki/Suzuki_Jimny"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "ما اسم سيارة الدفع الرباعي الصغيرة هذه ذات الشكل المربّع؟",
+   "options": [],
+   "correct_answer": "سوزوكي جيمني",
+   "acceptable_answers": [
+    "جيمني",
+    "سوزوكي جمني",
+    "جمني",
+    "Suzuki Jimny",
+    "Jimny",
+    "Suzuki Jimni",
+    "Jimni"
+   ],
+   "explanation": "إنها سوزوكي جيمني، سيارة دفع رباعي يابانية صغيرة بهيكل بسيط مربّع الشكل.",
+   "hint": "الشركة المصنّعة لها مشهورة أيضًا بالدراجات النارية.",
+   "bonus": {
+    "question": "ظهرت أول سيارة بهذا الاسم عام 1970.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تصنع سوزوكي سيارات صغيرة للطرق الوعرة بهذا الاسم منذ عام 1970."
+   }
+  }
+ },
+ {
+  "id": "P0001653",
+  "points": 300,
+  "subject": "Toyota Hilux",
+  "type": "multiple_choice",
+  "question": "Which hard-working pickup is this?",
+  "options": [
+   "Nissan Navara",
+   "Mitsubishi L200",
+   "Toyota Hilux",
+   "Ford Ranger"
+  ],
+  "correct_answer": "Toyota Hilux",
+  "acceptable_answers": [],
+  "explanation": "This is the Toyota Hilux, sold as a pickup in most of the world.",
+  "hint": "Its maker also builds the Land Cruiser.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Its name was made from the words 'High' and 'Luxury'.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "According to Toyota, the name joins 'High' and 'Luxury', although the truck was luxurious only next to the simpler model before it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 508,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2016_Toyota_HiLux_Invincible_D-4D_4WD_2.4_Front.jpg",
+   "focus": [
+    0.75,
+    0.48
+   ],
+   "edited": "badges removed",
+   "file": "P0001653_eb07ce2b.jpg"
+  },
+  "source": {
+   "title": "Toyota Hilux",
+   "url": "https://en.wikipedia.org/wiki/Toyota_Hilux"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "ما اسم هذه الشاحنة الصغيرة (البيك أب) المعروفة بقوة تحمّلها؟",
+   "options": [
+    "نيسان نافارا",
+    "ميتسوبيشي L200",
+    "تويوتا هايلكس",
+    "فورد رينجر"
+   ],
+   "correct_answer": "تويوتا هايلكس",
+   "acceptable_answers": [],
+   "explanation": "إنها تويوتا هايلكس التي تُباع كشاحنة بيك أب في معظم أنحاء العالم.",
+   "hint": "الشركة نفسها تصنع لاند كروزر.",
+   "bonus": {
+    "question": "اسمها مركّب من الكلمتين الإنجليزيتين High وLuxury، أي «رفاهية عالية».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تقول تويوتا إن الاسم يجمع كلمتي High وLuxury، مع أنها لم تكن فاخرة إلا مقارنةً بالطراز الأبسط الذي سبقها."
+   }
+  }
+ },
+ {
+  "id": "P0001654",
+  "points": 300,
+  "subject": "Lamborghini Countach",
+  "type": "text",
+  "question": "Name this wedge-shaped Italian supercar, built from 1974 to 1990.",
+  "options": [],
+  "correct_answer": "Lamborghini Countach",
+  "acceptable_answers": [
+   "Countach",
+   "Lambo Countach",
+   "Countach LP500"
+  ],
+  "explanation": "This is the Lamborghini Countach. It was first shown as a prototype at the 1971 Geneva Motor Show.",
+  "hint": "Its maker began with tractors and has a bull as its emblem.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which Italian design house drew its sharp shape?",
+   "options": [
+    "Pininfarina",
+    "Bertone",
+    "Zagato",
+    "Italdesign"
+   ],
+   "correct_answer": "Bertone",
+   "acceptable_answers": [],
+   "explanation": "Bertone developed it and made the sharply angled 'Italian wedge' shape popular.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 582,
+   "author": "Greg Gjerdingen from Willmar, USA",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1984_Lamborghini_Countach_(36350022943).jpg",
+   "focus": [
+    0.22,
+    0.42
+   ],
+   "edited": "badges removed, cropped",
+   "file": "P0001654_a0e66bab.jpg"
+  },
+  "source": {
+   "title": "Lamborghini Countach",
+   "url": "https://en.wikipedia.org/wiki/Lamborghini_Countach"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "ما اسم هذه السيارة الإيطالية الخارقة ذات الشكل الإسفيني، التي صُنعت بين 1974 و1990؟",
+   "options": [],
+   "correct_answer": "لامبورغيني كونتاش",
+   "acceptable_answers": [
+    "كونتاش",
+    "لامبورجيني كونتاش",
+    "لمبرجيني كونتاش",
+    "كاونتاش",
+    "Lamborghini Countach",
+    "Countach",
+    "Lambo Countach",
+    "Countach LP500"
+   ],
+   "explanation": "إنها لامبورغيني كونتاش، وقد عُرض نموذجها الأول في معرض جنيف للسيارات عام 1971.",
+   "hint": "بدأت الشركة بصناعة الجرارات، وشعارها ثور.",
+   "bonus": {
+    "question": "أيّ دار تصميم إيطالية رسمت شكلها الحاد؟",
+    "options": [
+     "بينينفارينا",
+     "بيرتوني",
+     "زاغاتو",
+     "إيتال ديزاين"
+    ],
+    "correct_answer": "بيرتوني",
+    "acceptable_answers": [],
+    "explanation": "طوّرتها دار بيرتوني التي جعلت شكل «الإسفين الإيطالي» شائعًا."
+   }
+  }
+ },
+ {
+  "id": "P0001655",
+  "points": 300,
+  "subject": "Ferrari Testarossa",
+  "type": "multiple_choice",
+  "question": "Long slats run along its doors. Which Ferrari of the 1980s is this?",
+  "options": [
+   "Testarossa",
+   "F40",
+   "308 GTB",
+   "Mondial"
+  ],
+  "correct_answer": "Testarossa",
+  "acceptable_answers": [],
+  "explanation": "This is the Testarossa, a 12-cylinder Ferrari shown for the first time in Paris in 1984. Pininfarina designed it.",
+  "hint": "Its name is one long Italian word.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which TV series of the 1980s helped to make this car famous?",
+   "options": [
+    "Knight Rider",
+    "The A-Team",
+    "MacGyver",
+    "Miami Vice"
+   ],
+   "correct_answer": "Miami Vice",
+   "acceptable_answers": [],
+   "explanation": "It appeared in the series Miami Vice and became a symbol of the 1980s.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 357,
+   "author": "Matti Blume",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:EMS_2024,_Essen_(P1032201).jpg",
+   "focus": [
+    0.45,
+    0.8
+   ],
+   "edited": "badges and display stand removed, cropped",
+   "file": "P0001655_7165c2c6.jpg"
+  },
+  "source": {
+   "title": "Ferrari Testarossa",
+   "url": "https://en.wikipedia.org/wiki/Ferrari_Testarossa"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "تمتد شرائح طويلة على بابيها. أيّ سيارة فيراري من الثمانينيات هذه؟",
+   "options": [
+    "تيستاروسا",
+    "F40",
+    "308 GTB",
+    "مونديال"
+   ],
+   "correct_answer": "تيستاروسا",
+   "acceptable_answers": [],
+   "explanation": "إنها تيستاروسا، فيراري بمحرك من 12 أسطوانة عُرضت أول مرة في باريس عام 1984، وصمّمتها بينينفارينا.",
+   "hint": "اسمها كلمة إيطالية واحدة طويلة.",
+   "bonus": {
+    "question": "أيّ مسلسل تلفزيوني من الثمانينيات ساهم في شهرة هذه السيارة؟",
+    "options": [
+     "نايت رايدر",
+     "الفريق A",
+     "ماكغايفر",
+     "ميامي فايس"
+    ],
+    "correct_answer": "ميامي فايس",
+    "acceptable_answers": [],
+    "explanation": "ظهرت في مسلسل «ميامي فايس» وأصبحت من رموز الثمانينيات."
+   }
+  }
+ },
+ {
+  "id": "P0001656",
+  "points": 300,
+  "subject": "Renault Twizy",
+  "type": "multiple_choice",
+  "question": "Which company made this tiny electric two-seater?",
+  "options": [
+   "Citroën",
+   "Peugeot",
+   "Fiat",
+   "Renault"
+  ],
+  "correct_answer": "Renault",
+  "acceptable_answers": [],
+  "explanation": "This is the Renault Twizy, a two-seat electric microcar first shown as a concept in Frankfurt in 2009.",
+  "hint": "It is a French company, and its emblem is a diamond.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Its faster version can drive at more than 100 km/h.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The stronger model, the Twizy 80, reaches about 80 km/h, and the weaker one about 45 km/h.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 874,
+   "author": "Jwh",
+   "license": "CC BY-SA 3.0 lu",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/lu/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Eng_Renault_Twizy_ZE.jpg",
+   "focus": [
+    0.42,
+    0.42
+   ],
+   "edited": "badges removed",
+   "file": "P0001656_738e0ba2.jpg"
+  },
+  "source": {
+   "title": "Renault Twizy",
+   "url": "https://en.wikipedia.org/wiki/Renault_Twizy"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "أيّ شركة صنعت هذه السيارة الكهربائية الصغيرة ذات المقعدين؟",
+   "options": [
+    "سيتروين",
+    "بيجو",
+    "فيات",
+    "رينو"
+   ],
+   "correct_answer": "رينو",
+   "acceptable_answers": [],
+   "explanation": "إنها رينو تويزي، سيارة كهربائية صغيرة جدًا بمقعدين عُرضت كنموذج أولي في فرانكفورت عام 2009.",
+   "hint": "شركة فرنسية شعارها معيّن (ماسة).",
+   "bonus": {
+    "question": "يمكن لنسختها الأسرع أن تتجاوز 100 كم/س.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تصل النسخة الأقوى «تويزي 80» إلى نحو 80 كم/س، والأضعف إلى نحو 45 كم/س."
+   }
+  }
+ },
+ {
+  "id": "P0001657",
+  "points": 400,
+  "subject": "AC Cobra",
+  "type": "text",
+  "question": "A British sports car with a big Ford V8 engine: which 1960s legend has this shape?",
+  "options": [],
+  "correct_answer": "AC Cobra",
+  "acceptable_answers": [
+   "Cobra",
+   "Shelby Cobra",
+   "Shelby AC Cobra",
+   "AC Shelby Cobra",
+   "Ford Cobra"
+  ],
+  "explanation": "This is the AC Cobra. AC Cars of Britain made it from 1962 with a Ford V8 engine.",
+  "hint": "It shares its name with a venomous snake.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which American racing driver and car builder is often part of its name?",
+   "options": [
+    "Carroll Shelby",
+    "Mario Andretti",
+    "Dan Gurney",
+    "Phil Hill"
+   ],
+   "correct_answer": "Carroll Shelby",
+   "acceptable_answers": [],
+   "explanation": "In the United States it was sold as the Shelby Cobra. Carroll Shelby also worked on the Ford GT40.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 546,
+   "author": "Stahlkocher",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shelby_AC_427_Cobra_vl_blue.jpg",
+   "focus": [
+    0.72,
+    0.62
+   ],
+   "edited": "stickers and badges removed",
+   "file": "P0001657_9073ceae.jpg"
+  },
+  "source": {
+   "title": "AC Cobra",
+   "url": "https://en.wikipedia.org/wiki/AC_Cobra"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "سيارة رياضية بريطانية بمحرك فورد V8 كبير: أيّ أسطورة من الستينيات لها هذا الشكل؟",
+   "options": [],
+   "correct_answer": "إيه سي كوبرا",
+   "acceptable_answers": [
+    "كوبرا",
+    "شيلبي كوبرا",
+    "اي سي كوبرا",
+    "AC كوبرا",
+    "AC Cobra",
+    "Cobra",
+    "Shelby Cobra",
+    "Shelby AC Cobra",
+    "AC Shelby Cobra",
+    "Ford Cobra"
+   ],
+   "explanation": "إنها «إيه سي كوبرا». صنعتها شركة AC Cars البريطانية منذ 1962 بمحرك فورد V8.",
+   "hint": "تحمل اسم أفعى سامّة.",
+   "bonus": {
+    "question": "أيّ سائق سباقات وصانع سيارات أمريكي يقترن اسمه بها غالبًا؟",
+    "options": [
+     "كارول شيلبي",
+     "ماريو أندريتي",
+     "دان غورني",
+     "فيل هيل"
+    ],
+    "correct_answer": "كارول شيلبي",
+    "acceptable_answers": [],
+    "explanation": "بيعت في الولايات المتحدة باسم «شيلبي كوبرا»، وعمل كارول شيلبي أيضًا على فورد GT40."
+   }
+  }
+ },
+ {
+  "id": "P0001658",
+  "points": 400,
+  "subject": "Datsun 240Z",
+  "type": "multiple_choice",
+  "question": "Under which name was this Japanese sports car sold abroad in the early 1970s?",
+  "options": [
+   "Toyota 2000GT",
+   "Datsun 240Z",
+   "Mazda Cosmo",
+   "Honda S800"
+  ],
+  "correct_answer": "Datsun 240Z",
+  "acceptable_answers": [],
+  "explanation": "This is the first Z car, sold abroad as the Datsun 240Z. It gave buyers a fast six-cylinder sports car at a fairly low price.",
+  "hint": "Cars of this company were exported under a brand name that no longer sounds familiar to the young.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was the same car called at home in Japan?",
+   "options": [
+    "Nissan Silvia",
+    "Nissan Skyline",
+    "Nissan Fairlady Z",
+    "Nissan Bluebird"
+   ],
+   "correct_answer": "Nissan Fairlady Z",
+   "acceptable_answers": [],
+   "explanation": "In Japan it was the Nissan Fairlady Z.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 433,
+   "author": "TTTNIS",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1970-1973_Nissan_Fairlady_Z.jpg",
+   "focus": [
+    0.25,
+    0.48
+   ],
+   "edited": "badges removed",
+   "file": "P0001658_ed849794.jpg"
+  },
+  "source": {
+   "title": "Nissan S30",
+   "url": "https://en.wikipedia.org/wiki/Nissan_S30"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "بأيّ اسم بيعت هذه السيارة الرياضية اليابانية خارج اليابان في أوائل السبعينيات؟",
+   "options": [
+    "تويوتا 2000GT",
+    "داتسون 240Z",
+    "مازدا كوزمو",
+    "هوندا S800"
+   ],
+   "correct_answer": "داتسون 240Z",
+   "acceptable_answers": [],
+   "explanation": "إنها أول سيارات سلسلة Z، وبيعت في الخارج باسم داتسون 240Z. قدّمت محركًا بست أسطوانات بسعر منخفض نسبيًا.",
+   "hint": "كانت سيارات هذه الشركة تُصدَّر باسم تجاري لم يعد مألوفًا لدى الشباب.",
+   "bonus": {
+    "question": "ماذا كان اسم السيارة نفسها في اليابان؟",
+    "options": [
+     "نيسان سيلفيا",
+     "نيسان سكايلاين",
+     "نيسان فيرليدي زد",
+     "نيسان بلوبيرد"
+    ],
+    "correct_answer": "نيسان فيرليدي زد",
+    "acceptable_answers": [],
+    "explanation": "في اليابان كان اسمها نيسان فيرليدي زد (Fairlady Z)."
+   }
+  }
+ },
+ {
+  "id": "P0001659",
+  "points": 400,
+  "subject": "Ford GT40",
+  "type": "text",
+  "question": "Which racing car is this, the winner at Le Mans every year from 1966 to 1969?",
+  "options": [],
+  "correct_answer": "Ford GT40",
+  "acceptable_answers": [
+   "GT40",
+   "Ford GT 40",
+   "GT 40",
+   "Ford GT"
+  ],
+  "explanation": "This is the Ford GT40, built for long-distance races in the 1960s. It won the 24 Hours of Le Mans in 1966, 1967, 1968 and 1969.",
+  "hint": "Its maker also built the Mustang and the Model T.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Its first win at Le Mans ended a long winning run by Porsche.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It ended a run by Ferrari, which had won every year from 1960 to 1965.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 688,
+   "author": "edvvc from London, UK",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:GT40_at_Goodwood.jpg",
+   "focus": [
+    0.25,
+    0.6
+   ],
+   "edited": "badge and sign removed, cropped",
+   "file": "P0001659_c590a7f4.jpg"
+  },
+  "source": {
+   "title": "Ford GT40",
+   "url": "https://en.wikipedia.org/wiki/Ford_GT40"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "ما اسم سيارة السباق هذه التي فازت في لومان كل عام من 1966 إلى 1969؟",
+   "options": [],
+   "correct_answer": "فورد GT40",
+   "acceptable_answers": [
+    "جي تي 40",
+    "فورد جي تي 40",
+    "فورد جي تي",
+    "Ford GT40",
+    "GT40",
+    "Ford GT 40",
+    "GT 40",
+    "Ford GT"
+   ],
+   "explanation": "إنها فورد GT40 التي صُمّمت لسباقات التحمّل في الستينيات، وفازت بسباق لومان 24 ساعة أعوام 1966 و1967 و1968 و1969.",
+   "hint": "الشركة نفسها صنعت موستانغ وموديل T.",
+   "bonus": {
+    "question": "أنهى فوزها الأول في لومان سلسلة انتصارات طويلة لشركة بورشه.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أنهت سلسلة انتصارات فيراري التي فازت كل عام من 1960 إلى 1965."
+   }
+  }
+ },
+ {
+  "id": "P0001660",
+  "points": 400,
+  "subject": "Lamborghini Miura",
+  "type": "multiple_choice",
+  "question": "Which Italian supercar is this, the fastest production car in the world when it came out in 1966?",
+  "options": [
+   "Ferrari 250 GTO",
+   "Maserati Ghibli",
+   "Lamborghini Miura",
+   "De Tomaso Pantera"
+  ],
+  "correct_answer": "Lamborghini Miura",
+  "acceptable_answers": [],
+  "explanation": "This is the Lamborghini Miura, made from 1966 to 1973. Its engine sits behind the seats, which later became the standard for supercars.",
+  "hint": "The Countach took its place in the 1970s.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The company's founder ordered his engineers to design this car.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The engineers designed it in their spare time, against the wishes of Ferruccio Lamborghini. He preferred calmer touring cars.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 618,
+   "author": "Calreyn88",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Miura_SV_2.jpg",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "edited": "badges removed",
+   "file": "P0001660_e303c092.jpg"
+  },
+  "source": {
+   "title": "Lamborghini Miura",
+   "url": "https://en.wikipedia.org/wiki/Lamborghini_Miura"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "أيّ سيارة إيطالية خارقة هذه، وكانت أسرع سيارة إنتاج في العالم عند ظهورها عام 1966؟",
+   "options": [
+    "فيراري 250 GTO",
+    "مازيراتي غيبلي",
+    "لامبورغيني ميورا",
+    "دي توماسو بانتيرا"
+   ],
+   "correct_answer": "لامبورغيني ميورا",
+   "acceptable_answers": [],
+   "explanation": "إنها لامبورغيني ميورا التي صُنعت بين 1966 و1973. يقع محركها خلف المقاعد، وهو ما أصبح لاحقًا القاعدة في السيارات الخارقة.",
+   "hint": "حلّت كونتاش محلها في السبعينيات.",
+   "bonus": {
+    "question": "مؤسس الشركة هو من أمر مهندسيه بتصميم هذه السيارة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "صمّمها المهندسون في أوقات فراغهم خلافًا لرغبة فيروتشيو لامبورغيني الذي كان يفضّل سيارات أهدأ للرحلات الطويلة."
+   }
+  }
+ },
+ {
+  "id": "P0001661",
+  "points": 400,
+  "subject": "Honda NSX",
+  "type": "multiple_choice",
+  "question": "It was built from 1990 to 2005 to challenge Ferrari. Which company made this sports car?",
+  "options": [
+   "Honda",
+   "Toyota",
+   "Lotus",
+   "Mazda"
+  ],
+  "correct_answer": "Honda",
+  "acceptable_answers": [],
+  "explanation": "This is the Honda NSX, a two-seater with a V6 engine behind the seats. Honda wanted to match Ferrari, but with better reliability and a lower price.",
+  "hint": "The company also makes motorbikes and the Civic.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Under which brand was this car sold in North America?",
+   "options": [
+    "Lexus",
+    "Acura",
+    "Infiniti",
+    "Scion"
+   ],
+   "correct_answer": "Acura",
+   "acceptable_answers": [],
+   "explanation": "In North America and Hong Kong it was sold as the Acura NSX.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 503,
+   "author": "ed g2s • talk",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Honda_NSX_red.jpg",
+   "focus": [
+    0.75,
+    0.62
+   ],
+   "edited": "badges removed",
+   "file": "P0001661_52a7f63d.jpg"
+  },
+  "source": {
+   "title": "Honda NSX",
+   "url": "https://en.wikipedia.org/wiki/Honda_NSX"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "صُنعت بين 1990 و2005 لمنافسة فيراري. أيّ شركة أنتجت هذه السيارة الرياضية؟",
+   "options": [
+    "هوندا",
+    "تويوتا",
+    "لوتس",
+    "مازدا"
+   ],
+   "correct_answer": "هوندا",
+   "acceptable_answers": [],
+   "explanation": "إنها هوندا NSX، سيارة بمقعدين ومحرك V6 خلف المقاعد. أرادت هوندا مجاراة فيراري مع اعتمادية أفضل وسعر أقل.",
+   "hint": "تصنع الشركة أيضًا الدراجات النارية وسيارة سيفيك.",
+   "bonus": {
+    "question": "تحت أيّ علامة تجارية بيعت هذه السيارة في أمريكا الشمالية؟",
+    "options": [
+     "لكزس",
+     "أكورا",
+     "إنفينيتي",
+     "سايون"
+    ],
+    "correct_answer": "أكورا",
+    "acceptable_answers": [],
+    "explanation": "بيعت في أمريكا الشمالية وهونغ كونغ باسم أكورا NSX."
+   }
+  }
+ },
+ {
+  "id": "P0001662",
+  "points": 400,
+  "subject": "Lotus Esprit",
+  "type": "text",
+  "question": "An early version of this car turned into a submarine in a 1977 James Bond film. Name the car.",
+  "options": [],
+  "correct_answer": "Lotus Esprit",
+  "acceptable_answers": [
+   "Esprit",
+   "Lotus Esprit V8",
+   "Lotus"
+  ],
+  "explanation": "This is the Lotus Esprit, built in Hethel, England, from 1976 to 2004. For the film, a submarine was made in its shape.",
+  "hint": "Its maker has the name of a flower.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which James Bond film did the car dive under the sea?",
+   "options": [
+    "Live and Let Die",
+    "Goldfinger",
+    "Octopussy",
+    "The Spy Who Loved Me"
+   ],
+   "correct_answer": "The Spy Who Loved Me",
+   "acceptable_answers": [],
+   "explanation": "It was The Spy Who Loved Me (1977). Behind the scenes, the submarine car was called 'Wet Nellie'.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 619,
+   "author": "Mr.choppers",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1999_Lotus_Esprit_V8_type_918.jpg",
+   "focus": [
+    0.75,
+    0.6
+   ],
+   "edited": "number plate blanked, badges removed",
+   "file": "P0001662_5fdbd412.jpg"
+  },
+  "source": {
+   "title": "Lotus Esprit",
+   "url": "https://en.wikipedia.org/wiki/Lotus_Esprit"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "تحوّلت نسخة مبكرة من هذه السيارة إلى غواصة في فيلم لجيمس بوند عام 1977. ما اسم السيارة؟",
+   "options": [],
+   "correct_answer": "لوتس إسبريت",
+   "acceptable_answers": [
+    "إسبريت",
+    "لوتس اسبريت",
+    "اسبريت",
+    "لوتس",
+    "Lotus Esprit",
+    "Esprit",
+    "Lotus Esprit V8",
+    "Lotus"
+   ],
+   "explanation": "إنها لوتس إسبريت، صُنعت في هيثل بإنجلترا بين 1976 و2004. وللفيلم صُنعت غواصة على شكلها.",
+   "hint": "تحمل الشركة المصنّعة اسم زهرة.",
+   "bonus": {
+    "question": "في أيّ فيلم لجيمس بوند غاصت السيارة تحت البحر؟",
+    "options": [
+     "عش ودع غيرك يموت",
+     "الإصبع الذهبي",
+     "أوكتوبوسي",
+     "الجاسوس الذي أحبني"
+    ],
+    "correct_answer": "الجاسوس الذي أحبني",
+    "acceptable_answers": [],
+    "explanation": "في فيلم «الجاسوس الذي أحبني» (1977)، وأُطلق على السيارة الغواصة خلف الكواليس لقب «ويت نيلي»."
+   }
+  }
+ },
+ {
+  "id": "P0001663",
+  "points": 400,
+  "subject": "Peugeot 504",
+  "type": "multiple_choice",
+  "question": "This tough French saloon was once called 'Africa's workhorse'. Which car is it?",
+  "options": [
+   "Renault 12",
+   "Citroën GS",
+   "Simca 1100",
+   "Peugeot 504"
+  ],
+  "correct_answer": "Peugeot 504",
+  "acceptable_answers": [],
+  "explanation": "This is the Peugeot 504, launched in 1968. Its strong body and long suspension travel made it popular on rough roads in Africa and Latin America.",
+  "hint": "It was also assembled in Kenya and Nigeria. The emblem of its maker is a lion.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was chosen as European Car of the Year.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The 504 won the title in 1969, soon after its first appearance at the 1968 Paris motor show.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 550,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1978_Peugeot_504_Ti_Automatic_2.0_Front.jpg",
+   "focus": [
+    0.75,
+    0.6
+   ],
+   "edited": "number plate blanked, badges removed",
+   "file": "P0001663_1f12bd87.jpg"
+  },
+  "source": {
+   "title": "Peugeot 504",
+   "url": "https://en.wikipedia.org/wiki/Peugeot_504"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "لُقّبت هذه السيارة الفرنسية المتينة بـ«حصان عمل أفريقيا». ما هي؟",
+   "options": [
+    "رينو 12",
+    "سيتروين GS",
+    "سيمكا 1100",
+    "بيجو 504"
+   ],
+   "correct_answer": "بيجو 504",
+   "acceptable_answers": [],
+   "explanation": "إنها بيجو 504 التي ظهرت عام 1968. جعلها هيكلها القوي ونظام تعليقها المرن شائعة على الطرق الوعرة في أفريقيا وأمريكا اللاتينية.",
+   "hint": "جُمّعت أيضًا في كينيا ونيجيريا، وشعار شركتها أسد.",
+   "bonus": {
+    "question": "اختيرت هذه السيارة «سيارة العام في أوروبا».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "نالت 504 اللقب عام 1969، بعد وقت قصير من ظهورها الأول في معرض باريس عام 1968."
+   }
+  }
+ },
+ {
+  "id": "P0001664",
+  "points": 400,
+  "subject": "Volkswagen Karmann Ghia",
+  "type": "multiple_choice",
+  "question": "Under this elegant body hides the technology of the VW Beetle. Which car is it?",
+  "options": [
+   "Borgward Isabella",
+   "Karmann Ghia",
+   "Renault Caravelle",
+   "Sunbeam Alpine"
+  ],
+  "correct_answer": "Karmann Ghia",
+  "acceptable_answers": [],
+  "explanation": "This is the Volkswagen Karmann Ghia. Ghia of Italy styled it, and the German coachbuilder Karmann built the bodies by hand.",
+  "hint": "Its name joins a German coachbuilder and an Italian design house.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was cheaper and slower than the Beetle.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was faster and more expensive than the Beetle.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 710,
+   "author": "Sicnag",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1958_Volkswagen_Type_14_Karmann.jpg",
+   "focus": [
+    0.65,
+    0.6
+   ],
+   "edited": "number plate blanked, badges removed",
+   "file": "P0001664_1939c09e.jpg"
+  },
+  "source": {
+   "title": "Volkswagen Karmann Ghia",
+   "url": "https://en.wikipedia.org/wiki/Volkswagen_Karmann_Ghia"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "يخفي هذا الهيكل الأنيق تقنيات فولكس فاجن بيتل. ما هذه السيارة؟",
+   "options": [
+    "بورغفارد إيزابيلا",
+    "كارمان غيا",
+    "رينو كارافيل",
+    "صن بيم ألباين"
+   ],
+   "correct_answer": "كارمان غيا",
+   "acceptable_answers": [],
+   "explanation": "إنها فولكس فاجن كارمان غيا. صمّمتها دار غيا الإيطالية، وصنعت شركة كارمان الألمانية هياكلها يدويًا.",
+   "hint": "يجمع اسمها بين صانع هياكل ألماني ودار تصميم إيطالية.",
+   "bonus": {
+    "question": "كانت أرخص وأبطأ من البيتل.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كانت أسرع من البيتل وأغلى منها."
+   }
+  }
+ },
+ {
+  "id": "P0001665",
+  "points": 400,
+  "subject": "Renault 4",
+  "type": "multiple_choice",
+  "question": "This French car of 1961 is seen as the first mass-produced hatchback. Which one is it?",
+  "options": [
+   "Simca 1000",
+   "Peugeot 204",
+   "Renault 4",
+   "Citroën Ami"
+  ],
+  "correct_answer": "Renault 4",
+  "acceptable_answers": [],
+  "explanation": "This is the Renault 4, a simple and cheap family car made from 1961 to 1994. Its whole rear door opens upwards.",
+  "hint": "Its name is just the maker and one single number.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In the end, fewer than one million were built.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The first million was reached in less than five years. In the end more than eight million were built.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 711,
+   "author": "Mr.choppers",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1984_Renault_4_GTL,_front_left_(Germany).jpg",
+   "focus": [
+    0.2,
+    0.6
+   ],
+   "edited": "number plate blanked, badges removed",
+   "file": "P0001665_9e5833f6.jpg"
+  },
+  "source": {
+   "title": "Renault 4",
+   "url": "https://en.wikipedia.org/wiki/Renault_4"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "تُعدّ هذه السيارة الفرنسية التي ظهرت عام 1961 أول هاتشباك تُنتج بأعداد كبيرة. ما هي؟",
+   "options": [
+    "سيمكا 1000",
+    "بيجو 204",
+    "رينو 4",
+    "سيتروين آمي"
+   ],
+   "correct_answer": "رينو 4",
+   "acceptable_answers": [],
+   "explanation": "إنها رينو 4، سيارة عائلية بسيطة ورخيصة صُنعت بين 1961 و1994، ويُفتح بابها الخلفي كله إلى الأعلى.",
+   "hint": "اسمها هو اسم الشركة ورقم واحد فقط.",
+   "bonus": {
+    "question": "في النهاية صُنع منها أقل من مليون سيارة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "بلغ الإنتاج المليون الأول في أقل من خمس سنوات، وتجاوز في النهاية ثمانية ملايين."
+   }
+  }
+ },
+ {
+  "id": "P0001666",
+  "points": 400,
+  "subject": "Mercedes-Benz W123",
+  "type": "multiple_choice",
+  "question": "By which factory code do fans know this Mercedes, built from 1975 to 1986?",
+  "options": [
+   "W123",
+   "W126",
+   "W201",
+   "W140"
+  ],
+  "correct_answer": "W123",
+  "acceptable_answers": [],
+  "explanation": "This is the W123, at that time the most successful Mercedes, with 2.7 million built. Many taxi companies chose it because it was so reliable.",
+  "hint": "It replaced the W114.",
+  "bonus": {
+   "type": "true_false",
+   "question": "At first, slightly used cars cost more than new ones.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Buyers had to wait nine to twelve months for a new one, so some people paid extra for a nearly new car.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 630,
+   "author": "Verdict09",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1984_Mercedes-Benz_280E_Sedan_(cropped).jpg",
+   "focus": [
+    0.2,
+    0.55
+   ],
+   "edited": "number plate blanked, badges removed",
+   "file": "P0001666_7672406c.jpg"
+  },
+  "source": {
+   "title": "Mercedes-Benz W123",
+   "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W123"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "بأيّ رمز يعرف الهواة سيارة مرسيدس هذه التي صُنعت بين 1975 و1986؟",
+   "options": [
+    "W123",
+    "W126",
+    "W201",
+    "W140"
+   ],
+   "correct_answer": "W123",
+   "acceptable_answers": [],
+   "explanation": "إنها W123 التي كانت في وقتها أنجح سيارات مرسيدس بإنتاج بلغ 2.7 مليون سيارة. واختارتها كثير من شركات سيارات الأجرة لاعتماديتها.",
+   "hint": "حلّت محل طراز W114.",
+   "bonus": {
+    "question": "في البداية كان سعر السيارة المستعملة قليلًا أعلى من سعر الجديدة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان على المشترين الانتظار من تسعة أشهر إلى سنة، فدفع بعضهم مبلغًا إضافيًا لسيارة شبه جديدة."
+   }
+  }
+ },
+ {
+  "id": "P0001667",
+  "points": 500,
+  "subject": "Lancia Stratos",
+  "type": "text",
+  "question": "This Italian car was made for rallying and won three world titles from 1974 to 1976. Name it.",
+  "options": [],
+  "correct_answer": "Lancia Stratos",
+  "acceptable_answers": [
+   "Stratos",
+   "Lancia Stratos HF",
+   "Stratos HF"
+  ],
+  "explanation": "This is the Lancia Stratos. It won the World Rally Championship in 1974, 1975 and 1976.",
+  "hint": "Its name sounds like a high layer of the atmosphere.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Its engine sits behind the seats.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Stratos has its engine in the middle of the car, just behind the seats.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 628,
+   "author": "Mr.choppers",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1974_Lancia_Stratos_Stradale_at_Greenwich_2021,_front_left.jpg",
+   "focus": [
+    0.55,
+    0.36
+   ],
+   "edited": "badges removed",
+   "file": "P0001667_3bba1c68.jpg"
+  },
+  "source": {
+   "title": "Lancia Stratos",
+   "url": "https://en.wikipedia.org/wiki/Lancia_Stratos"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "صُنعت هذه السيارة الإيطالية للراليات وفازت بثلاثة ألقاب عالمية من 1974 إلى 1976. ما اسمها؟",
+   "options": [],
+   "correct_answer": "لانشيا ستراتوس",
+   "acceptable_answers": [
+    "ستراتوس",
+    "لانسيا ستراتوس",
+    "لانشيا ستراتوس HF",
+    "Lancia Stratos",
+    "Stratos",
+    "Lancia Stratos HF",
+    "Stratos HF"
+   ],
+   "explanation": "إنها لانشيا ستراتوس، الفائزة ببطولة العالم للراليات أعوام 1974 و1975 و1976.",
+   "hint": "يشبه اسمها اسم طبقة عالية من الغلاف الجوي.",
+   "bonus": {
+    "question": "يقع محركها خلف المقاعد.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "محرك ستراتوس في وسط السيارة، خلف المقاعد مباشرة."
+   }
+  }
+ },
+ {
+  "id": "P0001668",
+  "points": 500,
+  "subject": "Volvo P1800",
+  "type": "multiple_choice",
+  "question": "Roger Moore drove this coupé in the 1960s TV series 'The Saint'. Which company made it?",
+  "options": [
+   "Alfa Romeo",
+   "Aston Martin",
+   "Lancia",
+   "Volvo"
+  ],
+  "correct_answer": "Volvo",
+  "acceptable_answers": [],
+  "explanation": "This is the Volvo P1800, sold from 1961 to 1973. Pelle Petterson drew it while working with an Italian studio.",
+  "hint": "The company is much better known for safe family cars.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "One owner became famous for the distance he drove in his. How far was it?",
+   "options": [
+    "More than 5 million km",
+    "About 500,000 km",
+    "About 1 million km",
+    "About 2 million km"
+   ],
+   "correct_answer": "More than 5 million km",
+   "acceptable_answers": [],
+   "explanation": "Irv Gordon drove his 1800S more than 3.2 million miles, over 5 million kilometres, the highest mileage certified for a private car with its first owner.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 534,
+   "author": "Calreyn88",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1969_P1800_S.jpg",
+   "focus": [
+    0.76,
+    0.58
+   ],
+   "edited": "number plate blanked, badges removed",
+   "file": "P0001668_253b3712.jpg"
+  },
+  "source": {
+   "title": "Volvo P1800",
+   "url": "https://en.wikipedia.org/wiki/Volvo_P1800"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "قاد روجر مور هذه السيارة في مسلسل «القديس» في الستينيات. أيّ شركة صنعتها؟",
+   "options": [
+    "ألفا روميو",
+    "أستون مارتن",
+    "لانشيا",
+    "فولفو"
+   ],
+   "correct_answer": "فولفو",
+   "acceptable_answers": [],
+   "explanation": "إنها فولفو P1800 التي بيعت بين 1961 و1973، ورسمها بيله بيترسون أثناء عمله مع استوديو إيطالي.",
+   "hint": "تشتهر الشركة أكثر بالسيارات العائلية الآمنة.",
+   "bonus": {
+    "question": "اشتهر أحد المالكين بالمسافة التي قطعها بسيارته. كم بلغت؟",
+    "options": [
+     "أكثر من 5 ملايين كم",
+     "نحو 500 ألف كم",
+     "نحو مليون كم",
+     "نحو مليوني كم"
+    ],
+    "correct_answer": "أكثر من 5 ملايين كم",
+    "acceptable_answers": [],
+    "explanation": "قطع إيرف غوردون بسيارته 1800S أكثر من 3.2 مليون ميل، أي ما يزيد على 5 ملايين كيلومتر، وهي أطول مسافة موثّقة لسيارة خاصة مع مالكها الأول."
+   }
+  }
+ },
+ {
+  "id": "P0001669",
+  "points": 500,
+  "subject": "BMW M1",
+  "type": "text",
+  "question": "Name this rare German supercar, built from 1978 to 1981.",
+  "options": [],
+  "correct_answer": "BMW M1",
+  "acceptable_answers": [
+   "M1",
+   "BMW-M1"
+  ],
+  "explanation": "This is the BMW M1, the first BMW with its engine in the middle to be made in series.",
+  "hint": "Look at the two small kidney shapes in the nose.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which company was first asked to build this car, before the plan failed?",
+   "options": [
+    "Porsche",
+    "Maserati",
+    "Lamborghini",
+    "Lotus"
+   ],
+   "correct_answer": "Lamborghini",
+   "acceptable_answers": [],
+   "explanation": "BMW had an agreement with Lamborghini, but there were conflicts and BMW produced the car itself.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 621,
+   "author": "Mr.choppers",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BMW_M1,_front_right_(Brooklyn).jpg",
+   "focus": [
+    0.8,
+    0.6
+   ],
+   "edited": "badges removed",
+   "file": "P0001669_ff69c6c1.jpg"
+  },
+  "source": {
+   "title": "BMW M1",
+   "url": "https://en.wikipedia.org/wiki/BMW_M1"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "ما اسم هذه السيارة الألمانية الخارقة النادرة التي صُنعت بين 1978 و1981؟",
+   "options": [],
+   "correct_answer": "بي إم دبليو M1",
+   "acceptable_answers": [
+    "إم 1",
+    "بي ام دبليو ام 1",
+    "بي إم دبليو إم 1",
+    "بي ام دبليو M1",
+    "BMW M1",
+    "M1",
+    "BMW-M1"
+   ],
+   "explanation": "إنها بي إم دبليو M1، أول سيارة من الشركة بمحرك وسطي تُنتج على نحو متسلسل.",
+   "hint": "انظر إلى الفتحتين الصغيرتين في المقدمة، فهما تشبهان الكليتين.",
+   "bonus": {
+    "question": "أيّ شركة كُلّفت أولًا ببناء هذه السيارة قبل أن تفشل الخطة؟",
+    "options": [
+     "بورشه",
+     "مازيراتي",
+     "لامبورغيني",
+     "لوتس"
+    ],
+    "correct_answer": "لامبورغيني",
+    "acceptable_answers": [],
+    "explanation": "اتفقت بي إم دبليو مع لامبورغيني، ثم وقعت خلافات فأنتجت بي إم دبليو السيارة بنفسها."
+   }
+  }
+ },
+ {
+  "id": "P0001670",
+  "points": 500,
+  "subject": "Amphicar",
+  "type": "multiple_choice",
+  "question": "What could this German convertible of the 1960s do that other cars could not?",
+  "options": [
+   "Run on coal gas",
+   "Drive on water like a boat",
+   "Park itself sideways",
+   "Fold up into a trailer"
+  ],
+  "correct_answer": "Drive on water like a boat",
+  "acceptable_answers": [],
+  "explanation": "This is the Amphicar. Its name joins 'amphibious' and 'car', and 3,878 of them were made.",
+  "hint": "It had to be greased in 13 places after every trip of this kind.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What did the US Coast Guard require this car to have?",
+   "options": [
+    "A life raft",
+    "Navigation lights and a flag",
+    "An anchor",
+    "A radio and a siren"
+   ],
+   "correct_answer": "Navigation lights and a flag",
+   "acceptable_answers": [],
+   "explanation": "Like a boat, it had to carry navigation lights and a flag.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Alf van Beem",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amphicar_p1.jpg",
+   "focus": [
+    0.2,
+    0.42
+   ],
+   "edited": "number plate blanked, badges removed",
+   "file": "P0001670_92d9f282.jpg"
+  },
+  "source": {
+   "title": "Amphicar",
+   "url": "https://en.wikipedia.org/wiki/Amphicar"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "ماذا كانت تستطيع هذه السيارة الألمانية المكشوفة من الستينيات أن تفعل بخلاف غيرها؟",
+   "options": [
+    "العمل بغاز الفحم",
+    "السير على الماء كالقارب",
+    "الوقوف جانبيًا وحدها",
+    "الانطواء لتصبح مقطورة"
+   ],
+   "correct_answer": "السير على الماء كالقارب",
+   "acceptable_answers": [],
+   "explanation": "إنها «أمفيكار»، واسمها يجمع بين كلمتي «برمائي» و«سيارة». صُنع منها 3878 سيارة.",
+   "hint": "كان يجب تشحيمها في 13 موضعًا بعد كل رحلة من هذا النوع.",
+   "bonus": {
+    "question": "ماذا اشترط خفر السواحل الأمريكي أن يكون في هذه السيارة؟",
+    "options": [
+     "طوف نجاة",
+     "أضواء ملاحة وعلم",
+     "مرساة",
+     "جهاز لاسلكي وصفارة"
+    ],
+    "correct_answer": "أضواء ملاحة وعلم",
+    "acceptable_answers": [],
+    "explanation": "كان عليها أن تحمل أضواء ملاحة وعلمًا مثل القوارب."
+   }
+  }
+ },
+ {
+  "id": "P0001671",
+  "points": 500,
+  "subject": "Messerschmitt KR200",
+  "type": "multiple_choice",
+  "question": "Which aircraft maker built this bubble car in the 1950s and 1960s?",
+  "options": [
+   "Heinkel",
+   "Dornier",
+   "Messerschmitt",
+   "Junkers"
+  ],
+  "correct_answer": "Messerschmitt",
+  "acceptable_answers": [],
+  "explanation": "This is the Messerschmitt KR200, made from 1955 to 1964. The aircraft engineer Fritz Fend designed it.",
+  "hint": "The name of the maker begins with M.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This car stands on four wheels.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is a three-wheeler: two wheels in front and one at the back.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Stefan Kühn",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Messerschmitt_Kabinenroller.jpg",
+   "focus": [
+    0.55,
+    0.36
+   ],
+   "edited": "number plate blanked, badges removed",
+   "file": "P0001671_a1bd0917.jpg"
+  },
+  "source": {
+   "title": "Messerschmitt KR200",
+   "url": "https://en.wikipedia.org/wiki/Messerschmitt_KR200"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "أيّ شركة طائرات صنعت هذه السيارة الفقاعية في الخمسينيات والستينيات؟",
+   "options": [
+    "هاينكل",
+    "دورنير",
+    "ميسرشميت",
+    "يونكرز"
+   ],
+   "correct_answer": "ميسرشميت",
+   "acceptable_answers": [],
+   "explanation": "إنها ميسرشميت KR200 التي صُنعت بين 1955 و1964، وصمّمها مهندس الطيران فريتز فيند.",
+   "hint": "يبدأ اسم الشركة بحرف الميم.",
+   "bonus": {
+    "question": "تقف هذه السيارة على أربع عجلات.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "إنها بثلاث عجلات: اثنتان في الأمام وواحدة في الخلف."
+   }
+  }
+ },
+ {
+  "id": "P0001672",
+  "points": 500,
+  "subject": "Nissan Figaro",
+  "type": "multiple_choice",
+  "question": "It looks like the 1950s, but it is from 1991. Which company made this retro car for Japan?",
+  "options": [
+   "Nissan",
+   "Suzuki",
+   "Daihatsu",
+   "Subaru"
+  ],
+  "correct_answer": "Nissan",
+  "acceptable_answers": [],
+  "explanation": "This is the Nissan Figaro, built for a single year on the base of the small Nissan March, also known as the Micra.",
+  "hint": "The company also makes the Patrol.",
+  "bonus": {
+   "type": "true_false",
+   "question": "All of them left the factory with the steering wheel on the right.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was made for Japan, where people drive on the left. A few were changed to left-hand drive later.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 506,
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1991_Nissan_Figaro_1.0_Front.jpg",
+   "focus": [
+    0.72,
+    0.56
+   ],
+   "edited": "number plate blanked, badges removed",
+   "file": "P0001672_0cc1d962.jpg"
+  },
+  "source": {
+   "title": "Nissan Figaro",
+   "url": "https://en.wikipedia.org/wiki/Nissan_Figaro"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "تبدو من الخمسينيات لكنها من عام 1991. أيّ شركة صنعت هذه السيارة لليابان؟",
+   "options": [
+    "نيسان",
+    "سوزوكي",
+    "دايهاتسو",
+    "سوبارو"
+   ],
+   "correct_answer": "نيسان",
+   "acceptable_answers": [],
+   "explanation": "إنها نيسان فيغارو التي صُنعت لعام واحد فقط على قاعدة نيسان مارش الصغيرة المعروفة أيضًا باسم ميكرا.",
+   "hint": "الشركة نفسها تصنع باترول.",
+   "bonus": {
+    "question": "خرجت جميعها من المصنع بمقود على اليمين.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صُنعت لليابان حيث تسير السيارات على اليسار، ثم حُوّل عدد قليل منها لاحقًا إلى مقود على اليسار."
+   }
+  }
+ },
+ {
+  "id": "P0001673",
+  "points": 500,
+  "subject": "Tucker 48",
+  "type": "multiple_choice",
+  "question": "Which American dreamer built only 51 of these three-eyed cars before his company fell?",
+  "options": [
+   "John DeLorean",
+   "Walter Chrysler",
+   "Henry Kaiser",
+   "Preston Tucker"
+  ],
+  "correct_answer": "Preston Tucker",
+  "acceptable_answers": [],
+  "explanation": "Preston Tucker made 51 of these Tucker 48 cars in Chicago. The company had to stop in 1949 during a fraud case, although he was cleared.",
+  "hint": "A 1988 film about him has the words \"The Man and His Dream\" in its title.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which famous director made a film about this car and also owned one?",
+   "options": [
+    "Steven Spielberg",
+    "George Lucas",
+    "Martin Scorsese",
+    "Francis Ford Coppola"
+   ],
+   "correct_answer": "Francis Ford Coppola",
+   "acceptable_answers": [],
+   "explanation": "Francis Ford Coppola directed 'Tucker: The Man and His Dream' (1988). He showed his own Tucker at his winery.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 535,
+   "author": "Mr.choppers",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1948_Tucker_Torpedo_(no._51)_in_Maroon,_front_left.jpg",
+   "focus": [
+    0.17,
+    0.5
+   ],
+   "edited": "badges removed",
+   "file": "P0001673_71312bdf.jpg"
+  },
+  "source": {
+   "title": "Tucker 48",
+   "url": "https://en.wikipedia.org/wiki/Tucker_48"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "أيّ أمريكي حالم صنع 51 فقط من هذه السيارة ذات المصابيح الثلاثة قبل سقوط شركته؟",
+   "options": [
+    "جون ديلوريان",
+    "والتر كرايسلر",
+    "هنري كايزر",
+    "بريستون تاكر"
+   ],
+   "correct_answer": "بريستون تاكر",
+   "acceptable_answers": [],
+   "explanation": "صنع بريستون تاكر 51 سيارة «تاكر 48» في شيكاغو. وتوقفت شركته عام 1949 بسبب قضية احتيال، مع أنه بُرّئ منها.",
+   "hint": "في عنوان فيلم عنه من عام 1988 عبارة «الرجل وحلمه».",
+   "bonus": {
+    "question": "أيّ مخرج شهير صنع فيلمًا عن هذه السيارة وامتلك واحدة منها؟",
+    "options": [
+     "ستيفن سبيلبرغ",
+     "جورج لوكاس",
+     "مارتن سكورسيزي",
+     "فرانسيس فورد كوبولا"
+    ],
+    "correct_answer": "فرانسيس فورد كوبولا",
+    "acceptable_answers": [],
+    "explanation": "أخرج فرانسيس فورد كوبولا فيلم «تاكر: الرجل وحلمه» (1988)، وعرض سيارته الخاصة في مزرعته."
+   }
+  }
+ },
+ {
+  "id": "P0001674",
+  "points": 500,
+  "subject": "Lamborghini LM002",
+  "type": "multiple_choice",
+  "question": "Which maker of low sports cars surprised everyone with this giant off-roader in 1986?",
+  "options": [
+   "Ferrari",
+   "Lamborghini",
+   "Maserati",
+   "Lotus"
+  ],
+  "correct_answer": "Lamborghini",
+  "acceptable_answers": [],
+  "explanation": "This is the Lamborghini LM002, made from 1986 to 1993. It followed two prototypes that were meant for military use.",
+  "hint": "Many years later the company made a second SUV, the Urus.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It has the V12 engine of a supercar under its bonnet.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Its front engine is the V12 of the Lamborghini Countach.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 667,
+   "author": "Detectandpreserve",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lamborghini_LM002_Gen1_Type129_1986-1993_1988_frontleft_2013-03-17_U_(cropped).JPG",
+   "focus": [
+    0.25,
+    0.42
+   ],
+   "edited": "number plate blanked, badges removed",
+   "file": "P0001674_3b8a6b9e.jpg"
+  },
+  "source": {
+   "title": "Lamborghini LM002",
+   "url": "https://en.wikipedia.org/wiki/Lamborghini_LM002"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:05",
+  "ar": {
+   "question": "أيّ شركة سيارات رياضية منخفضة فاجأت الجميع بهذه السيارة الضخمة للطرق الوعرة عام 1986؟",
+   "options": [
+    "فيراري",
+    "لامبورغيني",
+    "مازيراتي",
+    "لوتس"
+   ],
+   "correct_answer": "لامبورغيني",
+   "acceptable_answers": [],
+   "explanation": "إنها لامبورغيني LM002 التي صُنعت بين 1986 و1993، بعد نموذجين أوليين كانا مخصّصين للاستخدام العسكري.",
+   "hint": "بعد سنوات طويلة صنعت الشركة سيارتها الثانية من هذا النوع: أوروس.",
+   "bonus": {
+    "question": "تحت غطائها محرك V12 من سيارة خارقة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "محركها الأمامي هو محرك V12 الخاص بلامبورغيني كونتاش."
+   }
+  }
+ },
+ {
+  "id": "P0001675",
+  "points": 500,
+  "subject": "Lykan HyperSport",
+  "type": "text",
+  "question": "Name this very rare supercar, the first sports car designed in the Middle East.",
+  "options": [],
+  "correct_answer": "Lykan HyperSport",
+  "acceptable_answers": [
+   "Lykan",
+   "Lykan Hyper Sport",
+   "W Motors Lykan",
+   "W Motors Lykan HyperSport",
+   "Lycan"
+  ],
+  "explanation": "This is the Lykan HyperSport by W Motors, a company based in Dubai. It was first shown at the Qatar Motor Show in 2013, and production was limited to seven.",
+  "hint": "Its name starts with L and sounds like a word for werewolf.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country was its maker, W Motors, founded?",
+   "options": [
+    "Lebanon",
+    "Jordan",
+    "Egypt",
+    "Kuwait"
+   ],
+   "correct_answer": "Lebanon",
+   "acceptable_answers": [],
+   "explanation": "W Motors was founded in Lebanon in 2012. Its home is now Dubai.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 648,
+   "author": "Norbert Aepli, Switzerland ( User:Noebu )",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2016-03-01_Geneva_Motor_Show_0992.JPG",
+   "focus": [
+    0.72,
+    0.6
+   ],
+   "edited": "badges and signs removed, cropped",
+   "file": "P0001675_3241b451.jpg"
+  },
+  "source": {
+   "title": "Lykan HyperSport",
+   "url": "https://en.wikipedia.org/wiki/Lykan_HyperSport"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "ما اسم هذه السيارة الخارقة النادرة جدًا، وهي أول سيارة رياضية صُمّمت في الشرق الأوسط؟",
+   "options": [],
+   "correct_answer": "لايكان هايبرسبورت",
+   "acceptable_answers": [
+    "لايكان",
+    "ليكان",
+    "ليكان هايبرسبورت",
+    "لايكان هايبر سبورت",
+    "Lykan HyperSport",
+    "Lykan",
+    "Lykan Hyper Sport",
+    "W Motors Lykan",
+    "W Motors Lykan HyperSport",
+    "Lycan"
+   ],
+   "explanation": "إنها لايكان هايبرسبورت من شركة «دبليو موتورز» ومقرها دبي. عُرضت أول مرة في معرض قطر للسيارات عام 2013، واقتصر إنتاجها على سبع سيارات.",
+   "hint": "يبدأ اسمها بحرف اللام، ويشبه كلمة إنجليزية تعني المستذئب.",
+   "bonus": {
+    "question": "في أيّ بلد تأسست شركتها «دبليو موتورز»؟",
+    "options": [
+     "لبنان",
+     "الأردن",
+     "مصر",
+     "الكويت"
+    ],
+    "correct_answer": "لبنان",
+    "acceptable_answers": [],
+    "explanation": "تأسست «دبليو موتورز» في لبنان عام 2012، ومقرها الآن دبي."
+   }
+  }
+ },
+ {
+  "id": "P0001676",
+  "points": 500,
+  "subject": "Peel P50",
+  "type": "text",
+  "question": "In 2010 Guinness World Records listed this as the smallest production car ever made. What is it?",
+  "options": [],
+  "correct_answer": "Peel P50",
+  "acceptable_answers": [
+   "P50",
+   "Peel",
+   "Peel P-50",
+   "Peel 50"
+  ],
+  "explanation": "This is the Peel P50, first made from 1962 to 1965 on the Isle of Man. It was advertised as big enough for 'one adult and a shopping bag'.",
+  "hint": "Its name is the maker's name, then a letter and the number 50.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How did people move the original car backwards?",
+   "options": [
+    "They turned the seat around",
+    "They used pedals",
+    "They pulled it by a handle",
+    "They ran the engine in reverse"
+   ],
+   "correct_answer": "They pulled it by a handle",
+   "acceptable_answers": [],
+   "explanation": "It had no reverse gear. The car is so light that people pulled it by a handle at the back.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 873,
+   "author": "MrWalkr",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1964_Peel_P50_Blue.jpg",
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "edited": "number plate blanked, badges and stickers removed",
+   "file": "P0001676_5af46279.jpg"
+  },
+  "source": {
+   "title": "Peel P50",
+   "url": "https://en.wikipedia.org/wiki/Peel_P50"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "عام 2010 أدرجتها موسوعة غينيس كأصغر سيارة إنتاج على الإطلاق. ما اسم هذه السيارة؟",
+   "options": [],
+   "correct_answer": "بيل P50",
+   "acceptable_answers": [
+    "بيل بي 50",
+    "بي 50",
+    "بيل",
+    "Peel P50",
+    "P50",
+    "Peel",
+    "Peel P-50",
+    "Peel 50"
+   ],
+   "explanation": "إنها بيل P50 التي صُنعت أولًا بين 1962 و1965 في جزيرة مان، ورُوّج لها بأنها تتسع «لشخص بالغ وكيس تسوّق».",
+   "hint": "اسمها هو اسم الشركة المصنّعة ثم حرف ثم الرقم 50.",
+   "bonus": {
+    "question": "كيف كان الناس يحرّكون السيارة الأصلية إلى الخلف؟",
+    "options": [
+     "يديرون المقعد",
+     "يستخدمون الدوّاسات",
+     "يسحبونها بمقبض",
+     "يعكسون دوران المحرك"
+    ],
+    "correct_answer": "يسحبونها بمقبض",
+    "acceptable_answers": [],
+    "explanation": "لم يكن فيها ترس للرجوع إلى الخلف، وهي خفيفة جدًا، فكان الناس يسحبونها بمقبض في مؤخرتها."
+   }
+  }
  }
 ]

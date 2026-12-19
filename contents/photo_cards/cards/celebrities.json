@@ -3498,5 +3498,1849 @@
     "explanation": "رغم ترشيحه خمس مرات، لم يفز هيتشكوك قط بأوسكار أفضل مخرج."
    }
   }
+ },
+ {
+  "id": "P0001184",
+  "points": 300,
+  "subject": "Neil Armstrong",
+  "type": "multiple_choice",
+  "question": "On which space mission did this astronaut make his most famous journey?",
+  "options": [
+   "Apollo 8",
+   "Apollo 11",
+   "Apollo 13",
+   "Apollo 17"
+  ],
+  "correct_answer": "Apollo 11",
+  "acceptable_answers": [],
+  "explanation": "Neil Armstrong commanded Apollo 11 and in July 1969 became the first person to walk on the Moon.",
+  "hint": "It took place in the summer of 1969.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which astronaut landed on the Moon together with him?",
+   "options": [
+    "Michael Collins",
+    "John Glenn",
+    "Buzz Aldrin",
+    "Jim Lovell"
+   ],
+   "correct_answer": "Buzz Aldrin",
+   "acceptable_answers": [],
+   "explanation": "Buzz Aldrin walked on the Moon too, while Michael Collins stayed in lunar orbit.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 606,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Neil_Armstrong_pose.jpg",
+   "focus": [
+    0.665,
+    0.59
+   ],
+   "edited": "cropped",
+   "file": "P0001184_29142d80.jpg"
+  },
+  "source": {
+   "title": "Neil Armstrong",
+   "url": "https://en.wikipedia.org/wiki/Neil_Armstrong"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "في أي رحلة فضائية خاض رائد الفضاء هذا أشهر مغامراته؟",
+   "options": [
+    "أبولو 8",
+    "أبولو 11",
+    "أبولو 13",
+    "أبولو 17"
+   ],
+   "correct_answer": "أبولو 11",
+   "acceptable_answers": [],
+   "explanation": "قاد نيل أرمسترونغ رحلة أبولو 11، وأصبح في يوليو 1969 أول إنسان يمشي على سطح القمر.",
+   "hint": "جرت في صيف عام 1969.",
+   "bonus": {
+    "question": "من رائد الفضاء الذي هبط معه على سطح القمر؟",
+    "options": [
+     "مايكل كولينز",
+     "جون غلين",
+     "باز ألدرن",
+     "جيم لوفيل"
+    ],
+    "correct_answer": "باز ألدرن",
+    "acceptable_answers": [],
+    "explanation": "مشى باز ألدرن على القمر أيضًا، بينما بقي مايكل كولينز في المدار حوله."
+   }
+  }
+ },
+ {
+  "id": "P0001185",
+  "points": 300,
+  "subject": "Amr Diab",
+  "type": "text",
+  "question": "Who is this Egyptian singer?",
+  "options": [],
+  "correct_answer": "Amr Diab",
+  "acceptable_answers": [
+   "Amr Diyab",
+   "Amro Diab",
+   "Diab",
+   "Amr Abdel Basset Diab"
+  ],
+  "explanation": "This is Amr Diab, singer and composer, photographed while filming a music video in 2009.",
+  "hint": "He was born in 1961, and his initials are A. D.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He has won more than one World Music Award.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He has won World Music Awards several times.",
+   "points": 100
+  },
+  "photo": {
+   "width": 853,
+   "height": 480,
+   "author": "Kareem Nour",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amr_Abdul_Baset_Diab.jpg",
+   "focus": [
+    0.425,
+    0.35
+   ],
+   "edited": "cropped",
+   "file": "P0001185_9c572183.jpg"
+  },
+  "source": {
+   "title": "Amr Diab",
+   "url": "https://en.wikipedia.org/wiki/Amr_Diab"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "من هذا المطرب المصري؟",
+   "options": [],
+   "correct_answer": "عمرو دياب",
+   "acceptable_answers": [
+    "دياب",
+    "عمرو ذياب",
+    "Amr Diab",
+    "Amr Diyab",
+    "Amro Diab",
+    "Diab",
+    "Amr Abdel Basset Diab"
+   ],
+   "explanation": "إنه عمرو دياب، المطرب والملحن، في صورة التُقطت أثناء تصوير أغنية مصوّرة عام 2009.",
+   "hint": "وُلد عام 1961، ويبدأ اسمه بحرف العين واسم عائلته بحرف الدال.",
+   "bonus": {
+    "question": "فاز بأكثر من جائزة من جوائز الموسيقى العالمية (World Music Awards).",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "حصل على جوائز الموسيقى العالمية عدة مرات."
+   }
+  }
+ },
+ {
+  "id": "P0001186",
+  "points": 300,
+  "subject": "Louis Armstrong",
+  "type": "multiple_choice",
+  "question": "Which famous song was first recorded by this jazz star?",
+  "options": [
+   "My Way",
+   "Stand by Me",
+   "Imagine",
+   "What a Wonderful World"
+  ],
+  "correct_answer": "What a Wonderful World",
+  "acceptable_answers": [],
+  "explanation": "Louis Armstrong first recorded “What a Wonderful World” in August 1967.",
+  "hint": "It is a gentle song about how beautiful life is.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which American city was he born and raised?",
+   "options": [
+    "New Orleans",
+    "Chicago",
+    "New York",
+    "Memphis"
+   ],
+   "correct_answer": "New Orleans",
+   "acceptable_answers": [],
+   "explanation": "He was born and raised in New Orleans and moved to Chicago around 1922.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 757,
+   "author": "Harry Warnecke / Gus Schoenbaechler",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Louis_Armstrong_in_Color_(restored).jpg",
+   "focus": [
+    0.8,
+    0.26
+   ],
+   "file": "P0001186_9d63af3f.jpg"
+  },
+  "source": {
+   "title": "Louis Armstrong",
+   "url": "https://en.wikipedia.org/wiki/Louis_Armstrong"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "أي أغنية شهيرة سجّلها نجم الجاز هذا لأول مرة؟",
+   "options": [
+    "My Way",
+    "Stand by Me",
+    "Imagine",
+    "What a Wonderful World"
+   ],
+   "correct_answer": "What a Wonderful World",
+   "acceptable_answers": [],
+   "explanation": "سجّل لويس أرمسترونغ أغنية «What a Wonderful World» (يا له من عالم رائع) لأول مرة في أغسطس 1967.",
+   "hint": "أغنية هادئة عن جمال الحياة من حولنا.",
+   "bonus": {
+    "question": "في أي مدينة أمريكية وُلد ونشأ؟",
+    "options": [
+     "نيو أورلينز",
+     "شيكاغو",
+     "نيويورك",
+     "ممفيس"
+    ],
+    "correct_answer": "نيو أورلينز",
+    "acceptable_answers": [],
+    "explanation": "وُلد ونشأ في نيو أورلينز، ثم انتقل إلى شيكاغو نحو عام 1922."
+   }
+  }
+ },
+ {
+  "id": "P0001187",
+  "points": 300,
+  "subject": "Amitabh Bachchan",
+  "type": "multiple_choice",
+  "question": "By which short nickname do film fans know this star of Indian cinema?",
+  "options": [
+   "King Khan",
+   "Mr Perfectionist",
+   "Big B",
+   "Bhaijaan"
+  ],
+  "correct_answer": "Big B",
+  "acceptable_answers": [],
+  "explanation": "Amitabh Bachchan is simply called Big B. He has starred in more than 200 films.",
+  "hint": "Think of the first letter of his family name.",
+  "bonus": {
+   "type": "true_false",
+   "question": "His film career began in 1969 as a voice narrator.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "His first film work was as the narrator of Mrinal Sen's “Bhuvan Shome” (1969).",
+   "points": 100
+  },
+  "photo": {
+   "width": 923,
+   "height": 880,
+   "author": "File:Amitabh Bacchan and Shrinivas Kulkarni.jpg : Shrinivaskulkarni1388 derivative work: Junior Jumper",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Indian_actor_Amitabh_Bachchan.jpg",
+   "focus": [
+    0.41,
+    0.41
+   ],
+   "edited": "cropped",
+   "file": "P0001187_aba6459f.jpg"
+  },
+  "source": {
+   "title": "Amitabh Bachchan",
+   "url": "https://en.wikipedia.org/wiki/Amitabh_Bachchan"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "بأي لقب قصير يعرف عشاق السينما الهندية هذا النجم؟",
+   "options": [
+    "الملك خان (King Khan)",
+    "السيد المثالي (Mr Perfectionist)",
+    "بيغ بي (Big B)",
+    "بهايجان (Bhaijaan)"
+   ],
+   "correct_answer": "بيغ بي (Big B)",
+   "acceptable_answers": [],
+   "explanation": "يُعرف أميتاب باتشان ببساطة باسم «بيغ بي»، وقد شارك في أكثر من 200 فيلم.",
+   "hint": "فكّر في الحرف الأول من اسم عائلته بالإنجليزية.",
+   "bonus": {
+    "question": "بدأ مشواره السينمائي عام 1969 راويًا بصوته فقط.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان أول أعماله السينمائية صوت الراوي في فيلم «بهوفان شوم» عام 1969."
+   }
+  }
+ },
+ {
+  "id": "P0001188",
+  "points": 300,
+  "subject": "Alexander Graham Bell",
+  "type": "text",
+  "question": "Which invention made this man famous?",
+  "options": [],
+  "correct_answer": "The telephone",
+  "acceptable_answers": [
+   "telephone",
+   "phone",
+   "the phone"
+  ],
+  "explanation": "Alexander Graham Bell received the first US patent for the telephone on 7 March 1876.",
+  "hint": "You probably have a modern version of it in your pocket.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He proudly kept his invention in his study.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He refused to have a telephone in his study: he saw it as an intrusion on his scientific work.",
+   "points": 100
+  },
+  "photo": {
+   "width": 864,
+   "height": 920,
+   "author": "Unknown author Unknown author",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell_1895_NPG_77_363.jpg",
+   "focus": [
+    0.62,
+    0.38
+   ],
+   "edited": "cropped",
+   "file": "P0001188_6bb4ee0b.jpg"
+  },
+  "source": {
+   "title": "Alexander Graham Bell",
+   "url": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "ما الاختراع الذي اشتهر به هذا الرجل؟",
+   "options": [],
+   "correct_answer": "الهاتف",
+   "acceptable_answers": [
+    "التلفون",
+    "التليفون",
+    "هاتف",
+    "تلفون",
+    "تليفون",
+    "The telephone",
+    "telephone",
+    "phone",
+    "the phone"
+   ],
+   "explanation": "حصل ألكسندر غراهام بيل على أول براءة اختراع أمريكية للهاتف في 7 مارس 1876.",
+   "hint": "ربما تحمل نسخة حديثة منه في جيبك الآن.",
+   "bonus": {
+    "question": "كان يحتفظ باختراعه في مكتبه بكل فخر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "رفض وجود هاتف في مكتبه لأنه كان يعدّه تطفلًا على عمله العلمي."
+   }
+  }
+ },
+ {
+  "id": "P0001189",
+  "points": 400,
+  "subject": "Zaha Hadid",
+  "type": "multiple_choice",
+  "question": "Which stadium of the 2022 World Cup in Qatar did this architect design?",
+  "options": [
+   "Lusail Stadium",
+   "Al Thumama Stadium",
+   "Al Janoub Stadium",
+   "Education City Stadium"
+  ],
+  "correct_answer": "Al Janoub Stadium",
+  "acceptable_answers": [],
+  "explanation": "Zaha Hadid designed Al Janoub Stadium in Al Wakrah. It opened in 2019, three years after her death.",
+  "hint": "Its roof was inspired by the sails of dhows.",
+  "bonus": {
+   "type": "true_false",
+   "question": "She was the first woman to win the Pritzker Architecture Prize.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "She received the Pritzker Prize in 2004.",
+   "points": 100
+  },
+  "photo": {
+   "width": 894,
+   "height": 1024,
+   "author": "Columbia GSAPP",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zaha_Hadid_-_Presentation_%27What_is_new%3F%27_(cropped)_(cropped).jpg",
+   "focus": [
+    0.545,
+    0.35
+   ],
+   "edited": "cropped",
+   "file": "P0001189_90fd8086.jpg"
+  },
+  "source": {
+   "title": "Zaha Hadid",
+   "url": "https://en.wikipedia.org/wiki/Zaha_Hadid"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "أي ملعب من ملاعب كأس العالم 2022 في قطر صمّمته هذه المعمارية؟",
+   "options": [
+    "استاد لوسيل",
+    "استاد الثمامة",
+    "استاد الجنوب",
+    "استاد المدينة التعليمية"
+   ],
+   "correct_answer": "استاد الجنوب",
+   "acceptable_answers": [],
+   "explanation": "صمّمت زها حديد استاد الجنوب في الوكرة، وقد افتُتح عام 2019 بعد وفاتها بثلاث سنوات.",
+   "hint": "استُلهم سقفه من أشرعة المراكب التقليدية.",
+   "bonus": {
+    "question": "كانت أول امرأة تفوز بجائزة بريتزكر للعمارة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "نالت جائزة بريتزكر عام 2004."
+   }
+  }
+ },
+ {
+  "id": "P0001190",
+  "points": 400,
+  "subject": "Magdi Yacoub",
+  "type": "multiple_choice",
+  "question": "In which Egyptian city did this famous surgeon's foundation set up its heart project?",
+  "options": [
+   "Alexandria",
+   "Mansoura",
+   "Luxor",
+   "Aswan"
+  ],
+  "correct_answer": "Aswan",
+  "acceptable_answers": [],
+  "explanation": "Sir Magdi Yacoub co-founded his heart foundation in 2008; it started the Aswan Heart Project.",
+  "hint": "It lies in the far south, next to the High Dam.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which operation did he perform in 1983, for the first time in the UK?",
+   "options": [
+    "Kidney transplant",
+    "Combined heart and lung transplant",
+    "Hand transplant",
+    "Cornea transplant"
+   ],
+   "correct_answer": "Combined heart and lung transplant",
+   "acceptable_answers": [],
+   "explanation": "In 1983 he carried out the UK's first combined heart and lung transplant.",
+   "points": 100
+  },
+  "photo": {
+   "width": 771,
+   "height": 900,
+   "author": "Raafat",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:M_Yacoub.JPG",
+   "focus": [
+    0.605,
+    0.32
+   ],
+   "edited": "cropped",
+   "file": "P0001190_b45baf6f.jpg"
+  },
+  "source": {
+   "title": "Magdi Yacoub",
+   "url": "https://en.wikipedia.org/wiki/Magdi_Yacoub"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "في أي مدينة مصرية أقامت مؤسسة هذا الجرّاح الشهير مشروعها لعلاج القلب؟",
+   "options": [
+    "الإسكندرية",
+    "المنصورة",
+    "الأقصر",
+    "أسوان"
+   ],
+   "correct_answer": "أسوان",
+   "acceptable_answers": [],
+   "explanation": "شارك السير مجدي يعقوب في تأسيس مؤسسته للقلب عام 2008، وهي التي أطلقت مشروع أسوان للقلب.",
+   "hint": "تقع في أقصى الجنوب بجوار السد العالي.",
+   "bonus": {
+    "question": "أي عملية أجراها عام 1983 لأول مرة في بريطانيا؟",
+    "options": [
+     "زراعة الكلى",
+     "زراعة القلب والرئة معًا",
+     "زراعة اليد",
+     "زراعة القرنية"
+    ],
+    "correct_answer": "زراعة القلب والرئة معًا",
+    "acceptable_answers": [],
+    "explanation": "أجرى عام 1983 أول عملية في بريطانيا لزراعة القلب والرئة معًا."
+   }
+  }
+ },
+ {
+  "id": "P0001191",
+  "points": 400,
+  "subject": "Leila Mourad",
+  "type": "text",
+  "question": "Which singing star of classic Egyptian cinema is this?",
+  "options": [],
+  "correct_answer": "Leila Mourad",
+  "acceptable_answers": [
+   "Layla Mourad",
+   "Laila Mourad",
+   "Leila Murad",
+   "Layla Murad",
+   "Laila Murad",
+   "Layla Morad",
+   "Leila Morad",
+   "Laila Morad"
+  ],
+  "explanation": "This is Leila Mourad (1918–1995), singer, actress and one of the great stars of her era.",
+  "hint": "She shares her first name with the beloved of the poet Qays.",
+  "bonus": {
+   "type": "true_false",
+   "question": "She was born in Alexandria.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "She was born in the El Daher district of Cairo.",
+   "points": 100
+  },
+  "photo": {
+   "width": 880,
+   "height": 880,
+   "author": "Unknown",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Laila_Mourad.jpg",
+   "focus": [
+    0.41,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001191_97cc758f.jpg"
+  },
+  "source": {
+   "title": "Leila Mourad",
+   "url": "https://en.wikipedia.org/wiki/Leila_Mourad"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "من هذه المطربة، نجمة السينما المصرية الكلاسيكية؟",
+   "options": [],
+   "correct_answer": "ليلى مراد",
+   "acceptable_answers": [
+    "ليلي مراد",
+    "Leila Mourad",
+    "Layla Mourad",
+    "Laila Mourad",
+    "Leila Murad",
+    "Layla Murad",
+    "Laila Murad",
+    "Layla Morad",
+    "Leila Morad",
+    "Laila Morad"
+   ],
+   "explanation": "إنها ليلى مراد (1918–1995)، مطربة وممثلة ومن كبار نجمات عصرها.",
+   "hint": "اسمها الأول هو اسم محبوبة الشاعر قيس.",
+   "bonus": {
+    "question": "وُلدت في الإسكندرية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "وُلدت في حي الظاهر بالقاهرة."
+   }
+  }
+ },
+ {
+  "id": "P0001192",
+  "points": 400,
+  "subject": "Salvador Dalí",
+  "type": "multiple_choice",
+  "question": "Which world-famous painting is by this Spanish artist?",
+  "options": [
+   "Guernica",
+   "The Persistence of Memory",
+   "The Son of Man",
+   "The Kiss"
+  ],
+  "correct_answer": "The Persistence of Memory",
+  "acceptable_answers": [],
+  "explanation": "Salvador Dalí painted “The Persistence of Memory” in 1931. “Guernica” is by Pablo Picasso.",
+  "hint": "Soft, melting clocks made it famous.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which art movement was he a leading member of?",
+   "options": [
+    "Impressionism",
+    "Pop art",
+    "Romanticism",
+    "Surrealism"
+   ],
+   "correct_answer": "Surrealism",
+   "acceptable_answers": [],
+   "explanation": "He joined the Surrealists in 1929 and soon became one of their leading figures.",
+   "points": 100
+  },
+  "photo": {
+   "width": 997,
+   "height": 1000,
+   "author": "Van Vechten, Carl, 1880-1964.",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Salvador_Dal%C3%AD_1939.jpg",
+   "focus": [
+    0.62,
+    0.32
+   ],
+   "edited": "cropped",
+   "file": "P0001192_0fc0821c.jpg"
+  },
+  "source": {
+   "title": "Salvador Dalí",
+   "url": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "أي لوحة عالمية الشهرة رسمها هذا الفنان الإسباني؟",
+   "options": [
+    "غرنيكا",
+    "إصرار الذاكرة",
+    "ابن الإنسان",
+    "القبلة"
+   ],
+   "correct_answer": "إصرار الذاكرة",
+   "acceptable_answers": [],
+   "explanation": "رسم سلفادور دالي لوحة «إصرار الذاكرة» عام 1931، أما «غرنيكا» فهي لبابلو بيكاسو.",
+   "hint": "اشتهرت بساعاتها الليّنة الذائبة.",
+   "bonus": {
+    "question": "ما الحركة الفنية التي كان من أبرز روادها؟",
+    "options": [
+     "الانطباعية",
+     "فن البوب",
+     "الرومانسية",
+     "السريالية"
+    ],
+    "correct_answer": "السريالية",
+    "acceptable_answers": [],
+    "explanation": "انضم إلى السرياليين عام 1929 وسرعان ما صار من أبرز رموزهم."
+   }
+  }
+ },
+ {
+  "id": "P0001193",
+  "points": 400,
+  "subject": "Frida Kahlo",
+  "type": "text",
+  "question": "Which Mexican painter, known for her many self-portraits, is this?",
+  "options": [],
+  "correct_answer": "Frida Kahlo",
+  "acceptable_answers": [
+   "Frida",
+   "Kahlo",
+   "Frida Khalo",
+   "Frieda Kahlo"
+  ],
+  "explanation": "This is Frida Kahlo (1907–1954), whose paintings drew on the nature and folk art of Mexico.",
+  "hint": "Her family home, the “Blue House”, is now a museum that bears her name.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which career was she heading for before a bus accident changed her life?",
+   "options": [
+    "Lawyer",
+    "Architect",
+    "Doctor",
+    "Teacher"
+   ],
+   "correct_answer": "Doctor",
+   "acceptable_answers": [],
+   "explanation": "She was a promising student on her way to medical school. She returned to art while recovering.",
+   "points": 100
+  },
+  "photo": {
+   "width": 832,
+   "height": 1024,
+   "author": "Guillermo Kahlo",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Frida_Kahlo,_by_Guillermo_Kahlo.jpg",
+   "focus": [
+    0.5,
+    0.38
+   ],
+   "edited": "cropped",
+   "file": "P0001193_cad225cd.jpg"
+  },
+  "source": {
+   "title": "Frida Kahlo",
+   "url": "https://en.wikipedia.org/wiki/Frida_Kahlo"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "من هذه الرسامة المكسيكية المعروفة بكثرة رسمها لنفسها؟",
+   "options": [],
+   "correct_answer": "فريدا كاهلو",
+   "acceptable_answers": [
+    "فريدا",
+    "كاهلو",
+    "فريدا كالو",
+    "Frida Kahlo",
+    "Frida",
+    "Kahlo",
+    "Frida Khalo",
+    "Frieda Kahlo"
+   ],
+   "explanation": "إنها فريدا كاهلو (1907–1954)، التي استلهمت لوحاتها من طبيعة المكسيك وفنها الشعبي.",
+   "hint": "تحوّل منزل عائلتها «البيت الأزرق» إلى متحف يحمل اسمها.",
+   "bonus": {
+    "question": "إلى أي مهنة كانت تتجه قبل أن يغيّر حادث حافلة حياتها؟",
+    "options": [
+     "محامية",
+     "مهندسة معمارية",
+     "طبيبة",
+     "معلّمة"
+    ],
+    "correct_answer": "طبيبة",
+    "acceptable_answers": [],
+    "explanation": "كانت طالبة واعدة في طريقها إلى كلية الطب، وعادت إلى الرسم في فترة تعافيها."
+   }
+  }
+ },
+ {
+  "id": "P0001194",
+  "points": 400,
+  "subject": "Amelia Earhart",
+  "type": "multiple_choice",
+  "question": "This pilot was the first woman to fly solo and nonstop across what?",
+  "options": [
+   "The Sahara",
+   "The English Channel",
+   "The Atlantic Ocean",
+   "Australia"
+  ],
+  "correct_answer": "The Atlantic Ocean",
+  "acceptable_answers": [],
+  "explanation": "Amelia Earhart crossed the Atlantic alone in 1932 and was awarded the Distinguished Flying Cross.",
+  "hint": "It lies between America and Europe.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In 1937 she became the first woman to complete a flight around the world.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "She tried, but her plane disappeared over the Pacific Ocean in July 1937.",
+   "points": 100
+  },
+  "photo": {
+   "width": 689,
+   "height": 926,
+   "author": "Underwood & Underwood (active 1880 – c. 1950) [1]",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra,_small_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.38
+   ],
+   "file": "P0001194_d67d6f8b.jpg"
+  },
+  "source": {
+   "title": "Amelia Earhart",
+   "url": "https://en.wikipedia.org/wiki/Amelia_Earhart"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "كانت هذه الطيّارة أول امرأة تعبر وحدها ودون توقف... ماذا؟",
+   "options": [
+    "الصحراء الكبرى",
+    "بحر المانش",
+    "المحيط الأطلسي",
+    "أستراليا"
+   ],
+   "correct_answer": "المحيط الأطلسي",
+   "acceptable_answers": [],
+   "explanation": "عبرت أميليا إيرهارت الأطلسي بمفردها عام 1932 ونالت وسام صليب الطيران المتميز.",
+   "hint": "يقع بين أمريكا وأوروبا.",
+   "bonus": {
+    "question": "في عام 1937 أصبحت أول امرأة تُكمل رحلة طيران حول العالم.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "حاولت ذلك، لكن طائرتها اختفت فوق المحيط الهادئ في يوليو 1937."
+   }
+  }
+ },
+ {
+  "id": "P0001195",
+  "points": 400,
+  "subject": "Alexander Fleming",
+  "type": "multiple_choice",
+  "question": "What is this scientist's most famous discovery?",
+  "options": [
+   "Insulin",
+   "X-rays",
+   "The polio vaccine",
+   "Penicillin"
+  ],
+  "correct_answer": "Penicillin",
+  "acceptable_answers": [],
+  "explanation": "Alexander Fleming, a Scot, discovered penicillin in 1928. It was the first antibiotic substance.",
+  "hint": "It comes from a mould and fights infections.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He won the Nobel Prize for this discovery alone, without sharing it.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He shared the 1945 Nobel Prize in Medicine with Howard Florey and Ernst Chain.",
+   "points": 100
+  },
+  "photo": {
+   "width": 816,
+   "height": 1024,
+   "author": "Official photographer",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Synthetic_Production_of_Penicillin_TR1468.jpg",
+   "focus": [
+    0.275,
+    0.155
+   ],
+   "edited": "cropped",
+   "file": "P0001195_546134a1.jpg"
+  },
+  "source": {
+   "title": "Alexander Fleming",
+   "url": "https://en.wikipedia.org/wiki/Alexander_Fleming"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "ما أشهر اكتشافات هذا العالِم؟",
+   "options": [
+    "الإنسولين",
+    "الأشعة السينية",
+    "لقاح شلل الأطفال",
+    "البنسلين"
+   ],
+   "correct_answer": "البنسلين",
+   "acceptable_answers": [],
+   "explanation": "اكتشف الاسكتلندي ألكسندر فليمنغ البنسلين عام 1928، وهو أول مادة من المضادات الحيوية.",
+   "hint": "مصدره نوع من العفن، وهو يكافح العدوى.",
+   "bonus": {
+    "question": "نال جائزة نوبل عن هذا الاكتشاف وحده دون أن يتقاسمها مع أحد.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تقاسم جائزة نوبل في الطب عام 1945 مع هوارد فلوري وإرنست تشين."
+   }
+  }
+ },
+ {
+  "id": "P0001196",
+  "points": 400,
+  "subject": "Jules Verne",
+  "type": "multiple_choice",
+  "question": "Which of these novels did this French writer write?",
+  "options": [
+   "Around the World in Eighty Days",
+   "The Three Musketeers",
+   "Les Misérables",
+   "The Little Prince"
+  ],
+  "correct_answer": "Around the World in Eighty Days",
+  "acceptable_answers": [],
+  "explanation": "Jules Verne wrote “Around the World in Eighty Days” in 1872.",
+  "hint": "He loved adventures and the new technology of his time.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which other book of his takes readers deep under the sea?",
+   "options": [
+    "Moby-Dick",
+    "Treasure Island",
+    "The Old Man and the Sea",
+    "Twenty Thousand Leagues Under the Seas"
+   ],
+   "correct_answer": "Twenty Thousand Leagues Under the Seas",
+   "acceptable_answers": [],
+   "explanation": "“Twenty Thousand Leagues Under the Seas” came out in 1870.",
+   "points": 100
+  },
+  "photo": {
+   "width": 902,
+   "height": 1000,
+   "author": "Étienne Carjat / Adam Cuerden",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jules_Verne_by_%C3%89tienne_Carjat.jpg",
+   "focus": [
+    0.5,
+    0.32
+   ],
+   "edited": "cropped",
+   "file": "P0001196_b3b887b6.jpg"
+  },
+  "source": {
+   "title": "Jules Verne",
+   "url": "https://en.wikipedia.org/wiki/Jules_Verne"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "أي رواية من هذه الروايات كتبها هذا الأديب الفرنسي؟",
+   "options": [
+    "حول العالم في ثمانين يومًا",
+    "الفرسان الثلاثة",
+    "البؤساء",
+    "الأمير الصغير"
+   ],
+   "correct_answer": "حول العالم في ثمانين يومًا",
+   "acceptable_answers": [],
+   "explanation": "كتب جول فيرن رواية «حول العالم في ثمانين يومًا» عام 1872.",
+   "hint": "كان يعشق المغامرات والتقنيات الجديدة في عصره.",
+   "bonus": {
+    "question": "أي كتاب آخر له يأخذ القرّاء إلى أعماق البحار؟",
+    "options": [
+     "موبي ديك",
+     "جزيرة الكنز",
+     "العجوز والبحر",
+     "عشرون ألف فرسخ تحت الماء"
+    ],
+    "correct_answer": "عشرون ألف فرسخ تحت الماء",
+    "acceptable_answers": [],
+    "explanation": "صدرت رواية «عشرون ألف فرسخ تحت الماء» عام 1870."
+   }
+  }
+ },
+ {
+  "id": "P0001197",
+  "points": 400,
+  "subject": "Roald Amundsen",
+  "type": "multiple_choice",
+  "question": "This Norwegian led the first team ever to reach which place, in December 1911?",
+  "options": [
+   "The North Pole",
+   "The South Pole",
+   "The top of Mount Everest",
+   "The source of the Nile"
+  ],
+  "correct_answer": "The South Pole",
+  "acceptable_answers": [],
+  "explanation": "Roald Amundsen and four companions reached the South Pole on 14 December 1911.",
+  "hint": "Penguins live on that continent, polar bears do not.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In what did he travel to the North Pole in 1926?",
+   "options": [
+    "An airship",
+    "A submarine",
+    "A helicopter",
+    "An icebreaker"
+   ],
+   "correct_answer": "An airship",
+   "acceptable_answers": [],
+   "explanation": "He reached the North Pole with 15 other men in the airship Norge.",
+   "points": 100
+  },
+  "photo": {
+   "width": 951,
+   "height": 950,
+   "author": "Anonymous Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amundsen_in_fur_skins.jpg",
+   "focus": [
+    0.59,
+    0.38
+   ],
+   "edited": "cropped",
+   "file": "P0001197_a1f52954.jpg"
+  },
+  "source": {
+   "title": "Roald Amundsen",
+   "url": "https://en.wikipedia.org/wiki/Roald_Amundsen"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "إلى أي مكان قاد هذا النرويجي أول فريق يصل إليه، في ديسمبر 1911؟",
+   "options": [
+    "القطب الشمالي",
+    "القطب الجنوبي",
+    "قمة إيفرست",
+    "منبع النيل"
+   ],
+   "correct_answer": "القطب الجنوبي",
+   "acceptable_answers": [],
+   "explanation": "وصل روالد أموندسن مع أربعة من رفاقه إلى القطب الجنوبي في 14 ديسمبر 1911.",
+   "hint": "في تلك القارة تعيش البطاريق لا الدببة القطبية.",
+   "bonus": {
+    "question": "بأي وسيلة وصل إلى القطب الشمالي عام 1926؟",
+    "options": [
+     "منطاد موجَّه",
+     "غواصة",
+     "مروحية",
+     "كاسحة جليد"
+    ],
+    "correct_answer": "منطاد موجَّه",
+    "acceptable_answers": [],
+    "explanation": "بلغ القطب الشمالي مع 15 رجلًا آخر على متن المنطاد الموجَّه «نورغه»."
+   }
+  }
+ },
+ {
+  "id": "P0001198",
+  "points": 400,
+  "subject": "Jesse Owens",
+  "type": "multiple_choice",
+  "question": "At the Olympic Games of which city did this athlete win his four gold medals?",
+  "options": [
+   "Berlin",
+   "London",
+   "Los Angeles",
+   "Paris"
+  ],
+  "correct_answer": "Berlin",
+  "acceptable_answers": [],
+  "explanation": "Jesse Owens won the 100 m, 200 m, long jump and 4 × 100 m relay in Berlin in 1936.",
+  "hint": "It is the capital of Germany.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He once set five world records in less than an hour.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He did it in Ann Arbor, Michigan, in 1935: “the greatest 45 minutes ever in sport”.",
+   "points": 100
+  },
+  "photo": {
+   "width": 659,
+   "height": 905,
+   "author": "Acme News Photos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jesse_Owens_1936.jpg",
+   "focus": [
+    0.44,
+    0.26
+   ],
+   "file": "P0001198_916d8328.jpg"
+  },
+  "source": {
+   "title": "Jesse Owens",
+   "url": "https://en.wikipedia.org/wiki/Jesse_Owens"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "في أولمبياد أي مدينة أحرز هذا العدّاء ذهبياته الأربع؟",
+   "options": [
+    "برلين",
+    "لندن",
+    "لوس أنجلوس",
+    "باريس"
+   ],
+   "correct_answer": "برلين",
+   "acceptable_answers": [],
+   "explanation": "فاز جيسي أوينز في برلين عام 1936 بسباقي 100 و200 متر والوثب الطويل والتتابع 4 × 100 متر.",
+   "hint": "إنها عاصمة ألمانيا.",
+   "bonus": {
+    "question": "حطّم ذات مرة خمسة أرقام قياسية عالمية في أقل من ساعة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "فعلها في آن أربر بولاية ميشيغان عام 1935، ووُصفت بأنها أعظم 45 دقيقة في تاريخ الرياضة."
+   }
+  }
+ },
+ {
+  "id": "P0001199",
+  "points": 500,
+  "subject": "Asmahan",
+  "type": "multiple_choice",
+  "question": "Which star of Arab music was the brother of this singer?",
+  "options": [
+   "Farid al-Atrash",
+   "Mohammed Abdel Wahab",
+   "Wadih El Safi",
+   "Karem Mahmoud"
+  ],
+  "correct_answer": "Farid al-Atrash",
+  "acceptable_answers": [],
+  "explanation": "This is Asmahan, sister of Farid al-Atrash. She also sang songs that he composed.",
+  "hint": "The family came from Syria to Egypt.",
+  "bonus": {
+   "type": "true_false",
+   "question": "She performed under her real first name.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Her real name was Amal al-Atrash; Asmahan was her stage name.",
+   "points": 100
+  },
+  "photo": {
+   "width": 720,
+   "height": 894,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Asmahan_photo.jpg",
+   "focus": [
+    0.47,
+    0.47
+   ],
+   "file": "P0001199_bb0654e3.jpg"
+  },
+  "source": {
+   "title": "Asmahan",
+   "url": "https://en.wikipedia.org/wiki/Asmahan"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "أي نجم من نجوم الغناء العربي كان شقيق هذه المطربة؟",
+   "options": [
+    "فريد الأطرش",
+    "محمد عبد الوهاب",
+    "وديع الصافي",
+    "كارم محمود"
+   ],
+   "correct_answer": "فريد الأطرش",
+   "acceptable_answers": [],
+   "explanation": "إنها أسمهان، شقيقة فريد الأطرش، وقد غنّت من ألحانه أيضًا.",
+   "hint": "جاءت العائلة من سوريا إلى مصر.",
+   "bonus": {
+    "question": "كانت تغني باسمها الحقيقي.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "اسمها الحقيقي آمال الأطرش، وأسمهان هو اسمها الفني."
+   }
+  }
+ },
+ {
+  "id": "P0001200",
+  "points": 500,
+  "subject": "Naguib el-Rihani",
+  "type": "text",
+  "question": "Which great actor of Egypt's early theatre and cinema is this?",
+  "options": [],
+  "correct_answer": "Naguib el-Rihani",
+  "acceptable_answers": [
+   "Naguib Al Rihani",
+   "Naguib Rihani",
+   "Nagib el-Rihani",
+   "Najib al-Rihani",
+   "Naguib El Rihany",
+   "el-Rihani",
+   "Rihani"
+  ],
+  "explanation": "This is Naguib el-Rihani (1889–1949), Egyptian star of stage and film.",
+  "hint": "He starred in “Ghazal Al Banat” together with Leila Mourad.",
+  "bonus": {
+   "type": "true_false",
+   "question": "His last film was shown in cinemas only after his death.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "“Ghazal Al Banat” was his last film. It reached the cinemas in 1949, after he had died.",
+   "points": 100
+  },
+  "photo": {
+   "width": 700,
+   "height": 914,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Naguib_el-Rihani_2.jpg",
+   "focus": [
+    0.26,
+    0.5
+   ],
+   "file": "P0001200_debc1010.jpg"
+  },
+  "source": {
+   "title": "Naguib el-Rihani",
+   "url": "https://en.wikipedia.org/wiki/Naguib_el-Rihani"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "من هذا الممثل الكبير، من رواد المسرح والسينما في مصر؟",
+   "options": [],
+   "correct_answer": "نجيب الريحاني",
+   "acceptable_answers": [
+    "الريحاني",
+    "نجيب الريحانى",
+    "الريحانى",
+    "Naguib el-Rihani",
+    "Naguib Al Rihani",
+    "Naguib Rihani",
+    "Nagib el-Rihani",
+    "Najib al-Rihani",
+    "Naguib El Rihany",
+    "el-Rihani",
+    "Rihani"
+   ],
+   "explanation": "إنه نجيب الريحاني (1889–1949)، نجم المسرح والسينما المصري.",
+   "hint": "شارك ليلى مراد بطولة فيلم «غزل البنات».",
+   "bonus": {
+    "question": "عُرض آخر أفلامه في دور السينما بعد وفاته.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان «غزل البنات» آخر أفلامه، وقد عُرض عام 1949 بعد رحيله."
+   }
+  }
+ },
+ {
+  "id": "P0001201",
+  "points": 500,
+  "subject": "Wilfred Thesiger",
+  "type": "text",
+  "question": "Which desert did this British explorer cross twice between 1946 and 1948?",
+  "options": [],
+  "correct_answer": "The Empty Quarter",
+  "acceptable_answers": [
+   "Empty Quarter",
+   "Rub' al Khali",
+   "Rub al Khali",
+   "Rub al-Khali",
+   "Rub Al Khali desert"
+  ],
+  "explanation": "Wilfred Thesiger described his two crossings of the Empty Quarter in his book “Arabian Sands”.",
+  "hint": "One of his crossings ended in Abu Dhabi.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "By which Arabic name is he also known?",
+   "options": [
+    "Salim bin Landan",
+    "Mubarak bin Landan",
+    "Abdullah Philby",
+    "Saqr al-Sahra"
+   ],
+   "correct_answer": "Mubarak bin Landan",
+   "acceptable_answers": [],
+   "explanation": "He is known as Mubarak bin Landan, the blessed one of London.",
+   "points": 100
+  },
+  "photo": {
+   "width": 865,
+   "height": 1024,
+   "author": "Secretum Mundi",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SIR_WILFRED_THESIGER,_MARALAL,_KENYA.jpg",
+   "focus": [
+    0.5,
+    0.38
+   ],
+   "edited": "cropped",
+   "file": "P0001201_f3dd9d99.jpg"
+  },
+  "source": {
+   "title": "Wilfred Thesiger",
+   "url": "https://en.wikipedia.org/wiki/Wilfred_Thesiger"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:40",
+  "ar": {
+   "question": "أي صحراء عبرها هذا الرحالة البريطاني مرتين بين عامي 1946 و1948؟",
+   "options": [],
+   "correct_answer": "الربع الخالي",
+   "acceptable_answers": [
+    "صحراء الربع الخالي",
+    "الربع الخالى",
+    "The Empty Quarter",
+    "Empty Quarter",
+    "Rub' al Khali",
+    "Rub al Khali",
+    "Rub al-Khali",
+    "Rub Al Khali desert"
+   ],
+   "explanation": "وصف ويلفرد ثيسيجر رحلتيه عبر الربع الخالي في كتابه «الرمال العربية».",
+   "hint": "انتهت إحدى رحلتيه في أبوظبي.",
+   "bonus": {
+    "question": "بأي اسم عربي يُعرف أيضًا؟",
+    "options": [
+     "سالم بن لندن",
+     "مبارك بن لندن",
+     "عبد الله فيلبي",
+     "صقر الصحراء"
+    ],
+    "correct_answer": "مبارك بن لندن",
+    "acceptable_answers": [],
+    "explanation": "عُرف باسم مبارك بن لندن."
+   }
+  }
+ },
+ {
+  "id": "P0001202",
+  "points": 500,
+  "subject": "Omar M. Yaghi",
+  "type": "multiple_choice",
+  "question": "In which field did this scientist share a Nobel Prize in 2025?",
+  "options": [
+   "Physics",
+   "Chemistry",
+   "Medicine",
+   "Economics"
+  ],
+  "correct_answer": "Chemistry",
+  "acceptable_answers": [],
+  "explanation": "Omar Yaghi shared the 2025 Nobel Prize in Chemistry with Richard Robson and Susumu Kitagawa.",
+  "hint": "He builds new materials by joining metals with organic molecules.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What makes the materials he developed so useful?",
+   "options": [
+    "They glow in the dark",
+    "They never melt",
+    "They are full of tiny pores",
+    "They float in the air"
+   ],
+   "correct_answer": "They are full of tiny pores",
+   "acceptable_answers": [],
+   "explanation": "Metal–organic frameworks are porous, so they can store gases such as hydrogen or carbon dioxide.",
+   "points": 100
+  },
+  "photo": {
+   "width": 853,
+   "height": 680,
+   "author": "Christopher Michel",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Omar_Yaghi_413953_by_Christopher_Michel_1-7-2025.jpg",
+   "focus": [
+    0.605,
+    0.38
+   ],
+   "edited": "cropped",
+   "file": "P0001202_0e7bb2dc.jpg"
+  },
+  "source": {
+   "title": "Omar M. Yaghi",
+   "url": "https://en.wikipedia.org/wiki/Omar_M._Yaghi"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "في أي مجال تقاسم هذا العالم جائزة نوبل عام 2025؟",
+   "options": [
+    "الفيزياء",
+    "الكيمياء",
+    "الطب",
+    "الاقتصاد"
+   ],
+   "correct_answer": "الكيمياء",
+   "acceptable_answers": [],
+   "explanation": "تقاسم عمر ياغي جائزة نوبل في الكيمياء لعام 2025 مع ريتشارد روبسون وسوسومو كيتاغاوا.",
+   "hint": "يبني مواد جديدة بربط المعادن بجزيئات عضوية.",
+   "bonus": {
+    "question": "ما الذي يجعل المواد التي طوّرها مفيدة جدًا؟",
+    "options": [
+     "تتوهج في الظلام",
+     "لا تنصهر أبدًا",
+     "مليئة بمسام دقيقة جدًا",
+     "تطفو في الهواء"
+    ],
+    "correct_answer": "مليئة بمسام دقيقة جدًا",
+    "acceptable_answers": [],
+    "explanation": "الأطر الفلزية العضوية مسامية، ولذلك يمكنها تخزين غازات مثل الهيدروجين وثاني أكسيد الكربون."
+   }
+  }
+ },
+ {
+  "id": "P0001203",
+  "points": 500,
+  "subject": "Hedy Lamarr",
+  "type": "multiple_choice",
+  "question": "What did this Hollywood star help to invent during the Second World War?",
+  "options": [
+   "Night-vision goggles",
+   "The instant camera",
+   "A radio guidance system",
+   "The ballpoint pen"
+  ],
+  "correct_answer": "A radio guidance system",
+  "acceptable_answers": [],
+  "explanation": "Hedy Lamarr co-invented a guidance system for torpedoes that hopped between radio frequencies.",
+  "hint": "The idea was to stop the enemy from jamming a signal.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was the profession of the man she invented it with?",
+   "options": [
+    "Composer",
+    "Naval officer",
+    "Film director",
+    "Watchmaker"
+   ],
+   "correct_answer": "Composer",
+   "acceptable_answers": [],
+   "explanation": "Her partner was the composer George Antheil.",
+   "points": 100
+  },
+  "photo": {
+   "width": 671,
+   "height": 841,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg",
+   "focus": [
+    0.425,
+    0.35
+   ],
+   "file": "P0001203_ce32151c.jpg"
+  },
+  "source": {
+   "title": "Hedy Lamarr",
+   "url": "https://en.wikipedia.org/wiki/Hedy_Lamarr"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "ماذا شاركت نجمة هوليوود هذه في اختراعه خلال الحرب العالمية الثانية؟",
+   "options": [
+    "منظار الرؤية الليلية",
+    "الكاميرا الفورية",
+    "نظام توجيه لاسلكي",
+    "قلم الحبر الجاف"
+   ],
+   "correct_answer": "نظام توجيه لاسلكي",
+   "acceptable_answers": [],
+   "explanation": "شاركت هيدي لامار في ابتكار نظام لتوجيه الطوربيدات يقفز بين الترددات اللاسلكية.",
+   "hint": "كانت الفكرة منع العدو من التشويش على الإشارة.",
+   "bonus": {
+    "question": "ما مهنة الرجل الذي شاركها الاختراع؟",
+    "options": [
+     "مؤلف موسيقي",
+     "ضابط بحرية",
+     "مخرج سينمائي",
+     "صانع ساعات"
+    ],
+    "correct_answer": "مؤلف موسيقي",
+    "acceptable_answers": [],
+    "explanation": "كان شريكها المؤلف الموسيقي جورج أنثيل."
+   }
+  }
+ },
+ {
+  "id": "P0001204",
+  "points": 500,
+  "subject": "Buster Keaton",
+  "type": "text",
+  "question": "Which silent-film comedian, nicknamed “The Great Stone Face”, is this?",
+  "options": [],
+  "correct_answer": "Buster Keaton",
+  "acceptable_answers": [
+   "Keaton",
+   "Joseph Frank Keaton",
+   "Buster Keeton"
+  ],
+  "explanation": "Buster Keaton's deadpan expression became his trademark, even during daring stunts.",
+  "hint": "His family name is also that of a famous Batman actor.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which of these silent films is his?",
+   "options": [
+    "The Kid",
+    "The General",
+    "Metropolis",
+    "Nosferatu"
+   ],
+   "correct_answer": "The General",
+   "acceptable_answers": [],
+   "explanation": "“The General” (1926) is his; Orson Welles called it the greatest comedy ever made.",
+   "points": 100
+  },
+  "photo": {
+   "width": 810,
+   "height": 1024,
+   "author": "Bain News Service",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Busterkeaton_edit.jpg",
+   "focus": [
+    0.455,
+    0.275
+   ],
+   "edited": "cropped",
+   "file": "P0001204_3e967f63.jpg"
+  },
+  "source": {
+   "title": "Buster Keaton",
+   "url": "https://en.wikipedia.org/wiki/Buster_Keaton"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "من هذا الكوميدي، نجم السينما الصامتة الملقّب بـ«الوجه الحجري العظيم»؟",
+   "options": [],
+   "correct_answer": "باستر كيتون",
+   "acceptable_answers": [
+    "كيتون",
+    "بستر كيتون",
+    "Buster Keaton",
+    "Keaton",
+    "Joseph Frank Keaton",
+    "Buster Keeton"
+   ],
+   "explanation": "أصبحت ملامح باستر كيتون الجامدة علامته المميزة حتى في أخطر المشاهد.",
+   "hint": "اسم عائلته هو نفسه اسم ممثل شهير أدّى دور باتمان.",
+   "bonus": {
+    "question": "أي فيلم من هذه الأفلام الصامتة له؟",
+    "options": [
+     "الصبي",
+     "الجنرال",
+     "متروبوليس",
+     "نوسفيراتو"
+    ],
+    "correct_answer": "الجنرال",
+    "acceptable_answers": [],
+    "explanation": "فيلم «الجنرال» (1926) له، وقد وصفه أورسون ويلز بأنه أعظم فيلم كوميدي على الإطلاق."
+   }
+  }
+ },
+ {
+  "id": "P0001205",
+  "points": 500,
+  "subject": "Youssef Chahine",
+  "type": "multiple_choice",
+  "question": "Which actor's career is this Egyptian film director credited with launching?",
+  "options": [
+   "Omar Sharif",
+   "Adel Emam",
+   "Farid Shawqi",
+   "Ismail Yassine"
+  ],
+  "correct_answer": "Omar Sharif",
+  "acceptable_answers": [],
+  "explanation": "Youssef Chahine is credited with launching the career of Omar Sharif.",
+  "hint": "That actor later became a star in Hollywood.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He made his first films in the 1970s.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He was active from 1950. Cannes honoured his life's work with its 50th Anniversary Award.",
+   "points": 100
+  },
+  "photo": {
+   "width": 650,
+   "height": 859,
+   "author": "Mblegacy",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Youssef_Chahine_1978.jpg",
+   "focus": [
+    0.65,
+    0.32
+   ],
+   "file": "P0001205_3b1d98d5.jpg"
+  },
+  "source": {
+   "title": "Youssef Chahine",
+   "url": "https://en.wikipedia.org/wiki/Youssef_Chahine"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "أي ممثل يُنسب إلى هذا المخرج المصري فضل إطلاق مسيرته؟",
+   "options": [
+    "عمر الشريف",
+    "عادل إمام",
+    "فريد شوقي",
+    "إسماعيل ياسين"
+   ],
+   "correct_answer": "عمر الشريف",
+   "acceptable_answers": [],
+   "explanation": "يُنسب إلى يوسف شاهين فضل إطلاق مسيرة عمر الشريف.",
+   "hint": "أصبح ذلك الممثل لاحقًا نجمًا في هوليوود.",
+   "bonus": {
+    "question": "أخرج أولى أفلامه في سبعينيات القرن العشرين.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "بدأ العمل في السينما عام 1950، وكرّمه مهرجان كان عن مجمل أعماله بجائزة عيده الخمسين."
+   }
+  }
+ },
+ {
+  "id": "P0001206",
+  "points": 500,
+  "subject": "Rabindranath Tagore",
+  "type": "multiple_choice",
+  "question": "Which two countries have national anthems written by this poet?",
+  "options": [
+   "Pakistan and Iran",
+   "Nepal and Bhutan",
+   "Malaysia and Indonesia",
+   "India and Bangladesh"
+  ],
+  "correct_answer": "India and Bangladesh",
+  "acceptable_answers": [],
+  "explanation": "Rabindranath Tagore wrote and composed the anthems of both India and Bangladesh.",
+  "hint": "He is called the Bard of Bengal.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He was the first non-European to win a Nobel Prize.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He won the Nobel Prize in Literature in 1913.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 900,
+   "author": "Georges Chevalier",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1926_Rabindrath_Tagore.jpg",
+   "focus": [
+    0.47,
+    0.2
+   ],
+   "edited": "cropped",
+   "file": "P0001206_ed9eb8b2.jpg"
+  },
+  "source": {
+   "title": "Rabindranath Tagore",
+   "url": "https://en.wikipedia.org/wiki/Rabindranath_Tagore"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "أي بلدين كتب هذا الشاعر نشيديهما الوطنيين؟",
+   "options": [
+    "باكستان وإيران",
+    "نيبال وبوتان",
+    "ماليزيا وإندونيسيا",
+    "الهند وبنغلاديش"
+   ],
+   "correct_answer": "الهند وبنغلاديش",
+   "acceptable_answers": [],
+   "explanation": "كتب رابندرانات طاغور ولحّن نشيدي الهند وبنغلاديش.",
+   "hint": "يُلقّب بشاعر البنغال.",
+   "bonus": {
+    "question": "كان أول شخص من خارج أوروبا يفوز بجائزة نوبل.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "فاز بجائزة نوبل في الأدب عام 1913."
+   }
+  }
+ },
+ {
+  "id": "P0001207",
+  "points": 500,
+  "subject": "Edmund Hillary",
+  "type": "text",
+  "question": "With which partner did this New Zealander first reach the top of Mount Everest in 1953?",
+  "options": [],
+  "correct_answer": "Tenzing Norgay",
+  "acceptable_answers": [
+   "Tenzing",
+   "Norgay",
+   "Sherpa Tenzing",
+   "Tensing Norgay",
+   "Tenzin Norgay"
+  ],
+  "explanation": "Edmund Hillary and Tenzing Norgay stood on the summit on 29 May 1953.",
+  "hint": "He was a Sherpa mountaineer; his first name starts with T.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He also reached both the South Pole and the North Pole.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He was the first person to reach both poles and the summit of Everest.",
+   "points": 100
+  },
+  "photo": {
+   "width": 898,
+   "height": 1024,
+   "author": "Photographer unidentified. Retouched by TimofKingsland .",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Edmund_Hillary,_c._1953,_autograph_removed.jpg",
+   "focus": [
+    0.575,
+    0.38
+   ],
+   "edited": "cropped",
+   "file": "P0001207_a146747f.jpg"
+  },
+  "source": {
+   "title": "Edmund Hillary",
+   "url": "https://en.wikipedia.org/wiki/Edmund_Hillary"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "مع أي رفيق بلغ هذا النيوزيلندي قمة إيفرست لأول مرة عام 1953؟",
+   "options": [],
+   "correct_answer": "تنسينغ نورغاي",
+   "acceptable_answers": [
+    "تينسينغ نورغاي",
+    "تنزينغ نورغاي",
+    "تينزينغ نورغاي",
+    "تنسينغ",
+    "نورغاي",
+    "تنزينج نورجاي",
+    "تينسينج نورجاي",
+    "تنسينج نورجاي",
+    "Tenzing Norgay",
+    "Tenzing",
+    "Norgay",
+    "Sherpa Tenzing",
+    "Tensing Norgay",
+    "Tenzin Norgay"
+   ],
+   "explanation": "وقف إدموند هيلاري وتنسينغ نورغاي على القمة في 29 مايو 1953.",
+   "hint": "كان متسلقًا من شعب الشيربا، ويبدأ اسمه بحرف التاء.",
+   "bonus": {
+    "question": "وصل أيضًا إلى القطبين الجنوبي والشمالي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان أول من بلغ القطبين وقمة إيفرست معًا."
+   }
+  }
+ },
+ {
+  "id": "P0001208",
+  "points": 500,
+  "subject": "Johan Cruyff",
+  "type": "text",
+  "question": "Which Dutch football legend, three times Ballon d'Or winner in the 1970s, is this?",
+  "options": [],
+  "correct_answer": "Johan Cruyff",
+  "acceptable_answers": [
+   "Cruyff",
+   "Johan Cruijff",
+   "Cruijff",
+   "Cruyf",
+   "Johan Cruyf",
+   "Kruyff"
+  ],
+  "explanation": "Johan Cruyff won the Ballon d'Or in 1971, 1973 and 1974.",
+  "hint": "He played for Ajax and Barcelona, and later coached both.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the Dutch playing style he stood for called?",
+   "options": [
+    "Catenaccio",
+    "Tiki-taka",
+    "Gegenpressing",
+    "Total Football"
+   ],
+   "correct_answer": "Total Football",
+   "acceptable_answers": [],
+   "explanation": "In Total Football every outfield player can take over the role of any other.",
+   "points": 100
+  },
+  "photo": {
+   "width": 878,
+   "height": 1024,
+   "author": "Rob Mieremet / Anefo",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg",
+   "focus": [
+    0.545,
+    0.35
+   ],
+   "edited": "cropped",
+   "file": "P0001208_501b196f.jpg"
+  },
+  "source": {
+   "title": "Johan Cruyff",
+   "url": "https://en.wikipedia.org/wiki/Johan_Cruyff"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "من أسطورة كرة القدم الهولندية هذا، الفائز بالكرة الذهبية ثلاث مرات في السبعينيات؟",
+   "options": [],
+   "correct_answer": "يوهان كرويف",
+   "acceptable_answers": [
+    "كرويف",
+    "يوهان كرويوف",
+    "كرويوف",
+    "Johan Cruyff",
+    "Cruyff",
+    "Johan Cruijff",
+    "Cruijff",
+    "Cruyf",
+    "Johan Cruyf",
+    "Kruyff"
+   ],
+   "explanation": "فاز يوهان كرويف بالكرة الذهبية أعوام 1971 و1973 و1974.",
+   "hint": "لعب لأياكس وبرشلونة، ثم درّب الفريقين لاحقًا.",
+   "bonus": {
+    "question": "ما اسم أسلوب اللعب الهولندي الذي اشتهر به؟",
+    "options": [
+     "الكاتيناتشيو",
+     "التيكي تاكا",
+     "الضغط العكسي",
+     "الكرة الشاملة"
+    ],
+    "correct_answer": "الكرة الشاملة",
+    "acceptable_answers": [],
+    "explanation": "في الكرة الشاملة يستطيع كل لاعب في الميدان، عدا الحارس، أن يؤدي دور أي لاعب آخر."
+   }
+  }
  }
 ]

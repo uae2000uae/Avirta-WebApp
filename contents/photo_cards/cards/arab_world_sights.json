@@ -1864,5 +1864,3452 @@
     "explanation": "ساحة جامع الفناء ساحة وسوق في حي المدينة القديمة بمراكش."
    }
   }
+ },
+ {
+  "id": "P0001110",
+  "points": 100,
+  "subject": "Burj Al Arab",
+  "type": "multiple_choice",
+  "question": "This Dubai hotel was designed to look like one part of a ship. Which part?",
+  "options": [
+   "Anchor",
+   "Sail",
+   "Steering wheel",
+   "Mast"
+  ],
+  "correct_answer": "Sail",
+  "acceptable_answers": [],
+  "explanation": "Burj Al Arab is shaped like the sail of a dhow, the traditional Gulf boat.",
+  "hint": "The wind fills it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Burj Al Arab stands on an island made by people.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The island is about 280 metres from the beach, and a private curving bridge leads to it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 830,
+   "height": 553,
+   "author": "Bengin Ahmad from Dubai, United Arab Emirates",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:New_Year_in_Dubai_-_Burj_Al_Arab_(32013871325).jpg",
+   "focus": [
+    0.36,
+    0.6
+   ],
+   "edited": "cropped",
+   "file": "P0001110_c340c449.jpg"
+  },
+  "source": {
+   "title": "Burj Al Arab",
+   "url": "https://en.wikipedia.org/wiki/Burj_Al_Arab"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "صُمّم هذا الفندق في دبي على شكل جزء من السفينة، فما هو؟",
+   "options": [
+    "المرساة",
+    "الشراع",
+    "عجلة القيادة",
+    "الصاري"
+   ],
+   "correct_answer": "الشراع",
+   "acceptable_answers": [],
+   "explanation": "صُمّم برج العرب على شكل شراع السفينة التقليدية في الخليج.",
+   "hint": "تملؤه الريح.",
+   "bonus": {
+    "question": "يقع برج العرب على جزيرة صناعية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تبعد الجزيرة نحو 280 مترًا عن الشاطئ ويصل إليها جسر خاص منحنٍ."
+   }
+  }
+ },
+ {
+  "id": "P0001111",
+  "points": 100,
+  "subject": "Sheikh Zayed Grand Mosque",
+  "type": "multiple_choice",
+  "question": "This is the prayer hall of the Sheikh Zayed Grand Mosque. In which city is it?",
+  "options": [
+   "Abu Dhabi",
+   "Sharjah",
+   "Dubai",
+   "Al Ain"
+  ],
+  "correct_answer": "Abu Dhabi",
+  "acceptable_answers": [],
+  "explanation": "The Sheikh Zayed Grand Mosque is in Abu Dhabi. It was built between 1994 and 2007.",
+  "hint": "It is a capital city.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A smaller copy of this mosque stands in Turkey.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The smaller copy is in Surakarta, a city in Indonesia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Francesco Bini",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Abu_dhabi,_Moschea_dello_Sceicco_Zayed,_aula_di_preghiera,_01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001111_0ba73d44.jpg"
+  },
+  "source": {
+   "title": "Sheikh Zayed Grand Mosque",
+   "url": "https://en.wikipedia.org/wiki/Sheikh_Zayed_Grand_Mosque"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "هذه قاعة الصلاة في جامع الشيخ زايد الكبير، ففي أي مدينة يقع؟",
+   "options": [
+    "أبوظبي",
+    "الشارقة",
+    "دبي",
+    "العين"
+   ],
+   "correct_answer": "أبوظبي",
+   "acceptable_answers": [],
+   "explanation": "يقع جامع الشيخ زايد الكبير في أبوظبي، وقد بُني بين عامي 1994 و2007.",
+   "hint": "هي عاصمة دولة.",
+   "bonus": {
+    "question": "توجد نسخة أصغر من هذا المسجد في تركيا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "النسخة الأصغر موجودة في مدينة سوراكارتا في إندونيسيا."
+   }
+  }
+ },
+ {
+  "id": "P0001112",
+  "points": 100,
+  "subject": "Prophet's Mosque",
+  "type": "text",
+  "question": "In which holy city is this mosque?",
+  "options": [],
+  "correct_answer": "Medina",
+  "acceptable_answers": [
+   "Madinah",
+   "Al Madinah",
+   "Al-Madinah al-Munawwarah",
+   "Madina"
+  ],
+  "explanation": "This is Al-Masjid an-Nabawi, the Prophet's Mosque, in Medina. The Prophet Muhammad, peace be upon him, took part in building it himself.",
+  "hint": "The Prophet, peace be upon him, emigrated to this city.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In 1909 this mosque was the first place in the Arabian Peninsula to get what?",
+   "options": [
+    "A telephone",
+    "A printing press",
+    "Electric lights",
+    "A lift"
+   ],
+   "correct_answer": "Electric lights",
+   "acceptable_answers": [],
+   "explanation": "Electric lights were installed in 1909, in the time of the Ottoman Sultan Abdul Hamid II.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Konevi",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Al-Masjid_An-Nabawi_(Bird%27s_Eye_View).jpg",
+   "focus": [
+    0.72,
+    0.62
+   ],
+   "file": "P0001112_8f8adfec.jpg"
+  },
+  "source": {
+   "title": "Prophet's Mosque",
+   "url": "https://en.wikipedia.org/wiki/Prophet's_Mosque"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "في أي مدينة مقدسة يقع هذا المسجد؟",
+   "options": [],
+   "correct_answer": "المدينة المنورة",
+   "acceptable_answers": [
+    "المدينة",
+    "يثرب",
+    "Medina",
+    "Madinah"
+   ],
+   "explanation": "هذا المسجد النبوي الشريف في المدينة المنورة، وقد شارك النبي محمد ﷺ بنفسه في بنائه.",
+   "hint": "هاجر إليها النبي ﷺ.",
+   "bonus": {
+    "question": "في عام 1909 كان هذا المسجد أول مكان في الجزيرة العربية يحصل على ماذا؟",
+    "options": [
+     "الهاتف",
+     "المطبعة",
+     "الإضاءة الكهربائية",
+     "المصعد"
+    ],
+    "correct_answer": "الإضاءة الكهربائية",
+    "acceptable_answers": [],
+    "explanation": "أُدخلت الإضاءة الكهربائية عام 1909 في عهد السلطان العثماني عبد الحميد الثاني."
+   }
+  }
+ },
+ {
+  "id": "P0001113",
+  "points": 100,
+  "subject": "Kuwait Towers",
+  "type": "text",
+  "question": "Which country has these towers as its symbol?",
+  "options": [],
+  "correct_answer": "Kuwait",
+  "acceptable_answers": [
+   "State of Kuwait"
+  ],
+  "explanation": "The Kuwait Towers were opened in March 1979 and are a symbol of modern Kuwait.",
+  "hint": "Its capital city has the same name.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The Kuwait Towers belong to a group of 34 towers. What do nearly all of them store?",
+   "options": [
+    "Oil",
+    "Water",
+    "Grain",
+    "Gas"
+   ],
+   "correct_answer": "Water",
+   "acceptable_answers": [],
+   "explanation": "They are part of the Kuwait Water Towers system: 33 of the 34 towers store water.",
+   "points": 100
+  },
+  "photo": {
+   "width": 840,
+   "height": 630,
+   "author": "Mikael Lindmark",
+   "license": "CC BY-SA 2.5 se",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/se/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kuwait_towers.jpg",
+   "focus": [
+    0.48,
+    0.55
+   ],
+   "edited": "cropped",
+   "file": "P0001113_03deb84b.jpg"
+  },
+  "source": {
+   "title": "Kuwait Towers",
+   "url": "https://en.wikipedia.org/wiki/Kuwait_Towers"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "هذه الأبراج رمز لأي دولة؟",
+   "options": [],
+   "correct_answer": "الكويت",
+   "acceptable_answers": [
+    "دولة الكويت",
+    "كويت",
+    "Kuwait"
+   ],
+   "explanation": "افتُتحت أبراج الكويت في مارس 1979، وهي رمز للكويت الحديثة.",
+   "hint": "عاصمتها تحمل الاسم نفسه.",
+   "bonus": {
+    "question": "أبراج الكويت جزء من مجموعة تضم 34 برجًا، فماذا تخزن كلها تقريبًا؟",
+    "options": [
+     "النفط",
+     "الماء",
+     "الحبوب",
+     "الغاز"
+    ],
+    "correct_answer": "الماء",
+    "acceptable_answers": [],
+    "explanation": "هي جزء من شبكة أبراج المياه في الكويت، ويخزن 33 برجًا منها الماء."
+   }
+  }
+ },
+ {
+  "id": "P0001114",
+  "points": 100,
+  "subject": "Kingdom Centre",
+  "type": "multiple_choice",
+  "question": "Which city has this tower with a big opening at the top?",
+  "options": [
+   "Jeddah",
+   "Dammam",
+   "Riyadh",
+   "Manama"
+  ],
+  "correct_answer": "Riyadh",
+  "acceptable_answers": [],
+  "explanation": "Kingdom Centre stands in the Al-Olaya district of Riyadh. It was finished in 2002 and is about 302 metres tall.",
+  "hint": "It is the Saudi capital.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The strip across the top of the opening is a swimming pool.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is a sky bridge.",
+   "points": 100
+  },
+  "photo": {
+   "width": 940,
+   "height": 705,
+   "author": "우한길(HK Woo)",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%EC%82%AC%EC%9A%B0%EB%94%94_%EB%A6%AC%EC%95%BC%EB%93%9C%EC%9D%98_%ED%82%B9%EB%8D%A4%EC%84%BC%ED%84%B0_(Riyard_Kondom_Tower)_-_panoramio.jpg",
+   "focus": [
+    0.44,
+    0.4
+   ],
+   "edited": "cropped",
+   "file": "P0001114_927cd6aa.jpg"
+  },
+  "source": {
+   "title": "Kingdom Centre",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_Centre"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "في أي مدينة يقع هذا البرج ذو الفتحة الكبيرة في أعلاه؟",
+   "options": [
+    "جدة",
+    "الدمام",
+    "الرياض",
+    "المنامة"
+   ],
+   "correct_answer": "الرياض",
+   "acceptable_answers": [],
+   "explanation": "يقع برج المملكة في حي العليا بالرياض، واكتمل عام 2002 ويبلغ ارتفاعه نحو 302 متر.",
+   "hint": "هي عاصمة السعودية.",
+   "bonus": {
+    "question": "الجزء الممتد أعلى الفتحة هو مسبح.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "إنه جسر علوي."
+   }
+  }
+ },
+ {
+  "id": "P0001115",
+  "points": 100,
+  "subject": "Makkah Clock Towers",
+  "type": "text",
+  "question": "Millions of pilgrims have seen this clock tower. In which city is it?",
+  "options": [],
+  "correct_answer": "Makkah",
+  "acceptable_answers": [
+   "Mecca",
+   "Makkah al-Mukarramah",
+   "Makka",
+   "Meccah"
+  ],
+  "explanation": "The Clock Towers, once called Abraj Al Bait, stand about 300 metres from the Great Mosque of Makkah.",
+  "hint": "Muslims turn towards this city when they pray.",
+  "bonus": {
+   "type": "true_false",
+   "question": "There is a museum in the top floors of this clock tower.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Clock Tower Museum fills the top four floors.",
+   "points": 100
+  },
+  "photo": {
+   "width": 920,
+   "height": 620,
+   "author": "King Eliot",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Clock_Tower_Makkah_from_Marwa.jpg",
+   "focus": [
+    0.33,
+    0.4
+   ],
+   "edited": "cropped",
+   "file": "P0001115_93afbbd8.jpg"
+  },
+  "source": {
+   "title": "The Clock Towers",
+   "url": "https://en.wikipedia.org/wiki/The_Clock_Towers"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "رأى ملايين الحجاج برج الساعة هذا، ففي أي مدينة يقع؟",
+   "options": [],
+   "correct_answer": "مكة المكرمة",
+   "acceptable_answers": [
+    "مكة",
+    "مكه",
+    "Makkah",
+    "Mecca"
+   ],
+   "explanation": "تقع أبراج الساعة، التي عُرفت بأبراج البيت، على بعد نحو 300 متر من المسجد الحرام في مكة المكرمة.",
+   "hint": "يتجه المسلمون نحوها في صلاتهم.",
+   "bonus": {
+    "question": "يوجد متحف في الطوابق العليا من برج الساعة هذا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يشغل متحف برج الساعة الطوابق الأربعة العليا."
+   }
+  }
+ },
+ {
+  "id": "P0001116",
+  "points": 100,
+  "subject": "Palm Jumeirah",
+  "type": "multiple_choice",
+  "question": "What is this man-made island in Dubai called?",
+  "options": [
+   "Bluewaters Island",
+   "Yas Island",
+   "Al Marjan Island",
+   "Palm Jumeirah"
+  ],
+  "correct_answer": "Palm Jumeirah",
+  "acceptable_answers": [],
+  "explanation": "Palm Jumeirah has a trunk, fronds and an outer crescent. It was made by reclaiming land from the sea.",
+  "hint": "From the air it looks like a tree full of dates.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "From which country was the dredging company that built Palm Jumeirah?",
+   "options": [
+    "Japan",
+    "The United States",
+    "Singapore",
+    "The Netherlands"
+   ],
+   "correct_answer": "The Netherlands",
+   "acceptable_answers": [],
+   "explanation": "The Dutch company Van Oord built it. It also made The World Islands.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 651,
+   "author": "Imre Solt",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Palm_Jumeirah_on_8_May_2008_Pict_1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001116_d513bf3e.jpg"
+  },
+  "source": {
+   "title": "Palm Jumeirah",
+   "url": "https://en.wikipedia.org/wiki/Palm_Jumeirah"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "ما اسم هذه الجزيرة الصناعية في دبي؟",
+   "options": [
+    "جزيرة بلوواترز",
+    "جزيرة ياس",
+    "جزيرة المرجان",
+    "نخلة جميرا"
+   ],
+   "correct_answer": "نخلة جميرا",
+   "acceptable_answers": [],
+   "explanation": "تتكون نخلة جميرا من جذع وسعف وهلال خارجي، وأُنشئت بردم البحر.",
+   "hint": "تبدو من الجو كشجرة مثمرة بالتمر.",
+   "bonus": {
+    "question": "من أي بلد كانت شركة أعمال الردم التي أنشأت نخلة جميرا؟",
+    "options": [
+     "اليابان",
+     "الولايات المتحدة",
+     "سنغافورة",
+     "هولندا"
+    ],
+    "correct_answer": "هولندا",
+    "acceptable_answers": [],
+    "explanation": "أنشأتها شركة «فان أورد» الهولندية التي أنشأت أيضًا جزر العالم."
+   }
+  }
+ },
+ {
+  "id": "P0001117",
+  "points": 100,
+  "subject": "Suez Canal",
+  "type": "multiple_choice",
+  "question": "This waterway in Egypt joins the Mediterranean Sea to the Red Sea. What is it called?",
+  "options": [
+   "Suez Canal",
+   "Panama Canal",
+   "Nile Delta",
+   "Bab el-Mandeb"
+  ],
+  "correct_answer": "Suez Canal",
+  "acceptable_answers": [],
+  "explanation": "The Suez Canal opened in 1869. Ships use it to go from Europe to Asia without sailing around Africa.",
+  "hint": "It has the name of an Egyptian city on the Red Sea.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Ships must pass through many locks (water gates) in this canal.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It has no locks at all. Sea water flows freely from one end to the other.",
+   "points": 100
+  },
+  "photo": {
+   "width": 844,
+   "height": 700,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Iss016e019375.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001117_c4193e22.jpg"
+  },
+  "source": {
+   "title": "Suez Canal",
+   "url": "https://en.wikipedia.org/wiki/Suez_Canal"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "يصل هذا الممر المائي في مصر البحر المتوسط بالبحر الأحمر، فما اسمه؟",
+   "options": [
+    "قناة السويس",
+    "قناة بنما",
+    "دلتا النيل",
+    "باب المندب"
+   ],
+   "correct_answer": "قناة السويس",
+   "acceptable_answers": [],
+   "explanation": "افتُتحت قناة السويس عام 1869، وتعبرها السفن بين أوروبا وآسيا دون الدوران حول أفريقيا.",
+   "hint": "يحمل اسم مدينة مصرية على البحر الأحمر.",
+   "bonus": {
+    "question": "على السفن أن تمر عبر أهوسة (بوابات مائية) كثيرة في هذه القناة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "ليس فيها أي أهوسة، فماء البحر يجري فيها بحرية من طرف إلى آخر."
+   }
+  }
+ },
+ {
+  "id": "P0001118",
+  "points": 100,
+  "subject": "King Fahd Causeway",
+  "type": "multiple_choice",
+  "question": "This long road over the sea joins Saudi Arabia to which country?",
+  "options": [
+   "Qatar",
+   "Kuwait",
+   "Bahrain",
+   "United Arab Emirates"
+  ],
+  "correct_answer": "Bahrain",
+  "acceptable_answers": [],
+  "explanation": "The King Fahd Causeway is about 25 km long and runs from Khobar to Jasra in Bahrain.",
+  "hint": "It is an island country.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The causeway is one single bridge from end to end.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is made of five bridges and seven embankments.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Mohamed Ghuloom",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Saudi_Bahrain_Bridge.jpg",
+   "focus": [
+    0.55,
+    0.17
+   ],
+   "file": "P0001118_8958cd16.jpg"
+  },
+  "source": {
+   "title": "King Fahd Causeway",
+   "url": "https://en.wikipedia.org/wiki/King_Fahd_Causeway"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "يربط هذا الطريق الطويل فوق البحر السعودية بأي دولة؟",
+   "options": [
+    "قطر",
+    "الكويت",
+    "البحرين",
+    "الإمارات"
+   ],
+   "correct_answer": "البحرين",
+   "acceptable_answers": [],
+   "explanation": "يبلغ طول جسر الملك فهد نحو 25 كيلومترًا، ويمتد من الخبر إلى الجسرة في البحرين.",
+   "hint": "هي دولة في جزيرة.",
+   "bonus": {
+    "question": "هذا الجسر جسر واحد متصل من أوله إلى آخره.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يتكون من خمسة جسور وسبعة سدود ردمية."
+   }
+  }
+ },
+ {
+  "id": "P0001119",
+  "points": 100,
+  "subject": "King Fahd's Fountain",
+  "type": "true_false",
+  "question": "This giant fountain shoots up from the sea at Riyadh.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "It is King Fahd's Fountain in Jeddah. It is also called the Jeddah Fountain.",
+  "hint": "Is Riyadh by the sea?",
+  "bonus": {
+   "type": "true_false",
+   "question": "It is the tallest fountain in the world.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "King Fahd's Fountain holds the title of the world's tallest fountain.",
+   "points": 100
+  },
+  "photo": {
+   "width": 816,
+   "height": 1024,
+   "author": "Ferdinand Reus from Arnhem, Holland",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:King_Fahd%E2%80%99s_Fountain.jpg",
+   "focus": [
+    0.6,
+    0.82
+   ],
+   "edited": "cropped",
+   "file": "P0001119_e6ee7efa.jpg"
+  },
+  "source": {
+   "title": "King Fahd's Fountain",
+   "url": "https://en.wikipedia.org/wiki/King_Fahd's_Fountain"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "تنطلق هذه النافورة العملاقة من البحر في الرياض.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه نافورة الملك فهد في جدة، وتُعرف أيضًا بنافورة جدة.",
+   "hint": "هل تقع الرياض على البحر؟",
+   "bonus": {
+    "question": "هي أعلى نافورة في العالم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تحمل نافورة الملك فهد لقب أعلى نافورة في العالم."
+   }
+  }
+ },
+ {
+  "id": "P0001120",
+  "points": 200,
+  "subject": "Hegra",
+  "type": "multiple_choice",
+  "question": "These rock-cut tombs look like the ones in Petra, but they are in another country. Which one?",
+  "options": [
+   "Saudi Arabia",
+   "Oman",
+   "Syria",
+   "Egypt"
+  ],
+  "correct_answer": "Saudi Arabia",
+  "acceptable_answers": [],
+  "explanation": "This is Hegra, also called Mada'in Salih, in the AlUla area. It was the Nabataeans' second largest city after Petra.",
+  "hint": "The oasis of AlUla is close by.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This was the first place in its country on the UNESCO World Heritage List.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "UNESCO listed it in 2008, the first World Heritage Site in Saudi Arabia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 717,
+   "author": "Richard.hargas",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Qasr_al_Farid.JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001120_f6dd3c93.jpg"
+  },
+  "source": {
+   "title": "Hegra (Mada%27in Salih)",
+   "url": "https://en.wikipedia.org/wiki/Hegra_(Mada%27in_Salih)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "تشبه هذه القبور المنحوتة في الصخر قبور البتراء، لكنها في بلد آخر، فما هو؟",
+   "options": [
+    "السعودية",
+    "عُمان",
+    "سوريا",
+    "مصر"
+   ],
+   "correct_answer": "السعودية",
+   "acceptable_answers": [],
+   "explanation": "هذه الحِجر، المعروفة بمدائن صالح، في منطقة العُلا، وكانت ثاني أكبر مدن الأنباط بعد البتراء.",
+   "hint": "واحة العُلا قريبة منها.",
+   "bonus": {
+    "question": "كان هذا أول موقع في بلده يُدرج في قائمة اليونسكو للتراث العالمي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أدرجته اليونسكو عام 2008، فكان أول موقع تراث عالمي في السعودية."
+   }
+  }
+ },
+ {
+  "id": "P0001121",
+  "points": 200,
+  "subject": "Raouché Rocks",
+  "type": "text",
+  "question": "Which Arab capital has these rocks just off its seafront?",
+  "options": [],
+  "correct_answer": "Beirut",
+  "acceptable_answers": [
+   "Beyrouth",
+   "Bayrut"
+  ],
+  "explanation": "These limestone rocks stand off the Raouché district of Beirut. They are about 60 and 40 metres tall.",
+  "hint": "It is the capital of the land of the cedars.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "After which bird are these rocks named in English?",
+   "options": [
+    "Falcon",
+    "Seagull",
+    "Pigeon",
+    "Eagle"
+   ],
+   "correct_answer": "Pigeon",
+   "acceptable_answers": [],
+   "explanation": "In English they are called the Pigeon Rocks.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 577,
+   "author": "Oussama Tahmaz",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Beirut-Rouche_rock_view1.jpg",
+   "focus": [
+    0.57,
+    0.45
+   ],
+   "file": "P0001121_c269673d.jpg"
+  },
+  "source": {
+   "title": "Raouché",
+   "url": "https://en.wikipedia.org/wiki/Raouché"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "أمام كورنيش أي عاصمة عربية تقع هذه الصخور؟",
+   "options": [],
+   "correct_answer": "بيروت",
+   "acceptable_answers": [
+    "بيروت لبنان",
+    "Beirut"
+   ],
+   "explanation": "تقع هذه الصخور الجيرية أمام حي الروشة في بيروت، ويبلغ ارتفاعها نحو 60 و40 مترًا.",
+   "hint": "هي عاصمة بلاد الأرز.",
+   "bonus": {
+    "question": "على اسم أي طائر سُمّيت هذه الصخور بالإنجليزية؟",
+    "options": [
+     "الصقر",
+     "النورس",
+     "الحمام",
+     "النسر"
+    ],
+    "correct_answer": "الحمام",
+    "acceptable_answers": [],
+    "explanation": "تُسمى بالإنجليزية «صخور الحمام»."
+   }
+  }
+ },
+ {
+  "id": "P0001122",
+  "points": 200,
+  "subject": "Nizwa Fort",
+  "type": "multiple_choice",
+  "question": "This old town is famous for its fort with a huge round tower. In which country is it?",
+  "options": [
+   "Yemen",
+   "Qatar",
+   "Bahrain",
+   "Oman"
+  ],
+  "correct_answer": "Oman",
+  "acceptable_answers": [],
+  "explanation": "This is Nizwa in Oman. Its fort is known for its large circular tower.",
+  "hint": "Its capital is Muscat.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "When was the famous fort of this town built?",
+   "options": [
+    "3rd century",
+    "9th century",
+    "17th century",
+    "20th century"
+   ],
+   "correct_answer": "17th century",
+   "acceptable_answers": [],
+   "explanation": "It was built in the 1650s by Imam Sultan bin Saif.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Andries Oudshoorn",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nizwa_(5).jpg",
+   "focus": [
+    0.72,
+    0.5
+   ],
+   "file": "P0001122_7ec0259f.jpg"
+  },
+  "source": {
+   "title": "Nizwa Fort",
+   "url": "https://en.wikipedia.org/wiki/Nizwa_Fort"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "تشتهر هذه المدينة القديمة بقلعتها ذات البرج الدائري الضخم، ففي أي بلد تقع؟",
+   "options": [
+    "اليمن",
+    "قطر",
+    "البحرين",
+    "عُمان"
+   ],
+   "correct_answer": "عُمان",
+   "acceptable_answers": [],
+   "explanation": "هذه مدينة نزوى في عُمان، وتشتهر قلعتها ببرجها الدائري الكبير.",
+   "hint": "عاصمته مسقط.",
+   "bonus": {
+    "question": "متى بُنيت قلعة هذه المدينة الشهيرة؟",
+    "options": [
+     "القرن الثالث",
+     "القرن التاسع",
+     "القرن السابع عشر",
+     "القرن العشرون"
+    ],
+    "correct_answer": "القرن السابع عشر",
+    "acceptable_answers": [],
+    "explanation": "بناها الإمام سلطان بن سيف في خمسينيات القرن السابع عشر."
+   }
+  }
+ },
+ {
+  "id": "P0001123",
+  "points": 200,
+  "subject": "Cairo Tower",
+  "type": "multiple_choice",
+  "question": "This 187-metre tower stands on an island in the Nile. In which city?",
+  "options": [
+   "Khartoum",
+   "Cairo",
+   "Luxor",
+   "Aswan"
+  ],
+  "correct_answer": "Cairo",
+  "acceptable_answers": [],
+  "explanation": "It is the Cairo Tower, on Gezira Island in the middle of Cairo.",
+  "hint": "The Pyramids of Giza are close to this city.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Like the Eiffel Tower, the Cairo Tower is made of metal beams.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Cairo Tower is made of concrete.",
+   "points": 100
+  },
+  "photo": {
+   "width": 837,
+   "height": 1024,
+   "author": "Jorge Láscar from Melbourne, Australia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cairo_Tower_(14795997855).jpg",
+   "focus": [
+    0.35,
+    0.2
+   ],
+   "edited": "cropped",
+   "file": "P0001123_15d2bd30.jpg"
+  },
+  "source": {
+   "title": "Cairo Tower",
+   "url": "https://en.wikipedia.org/wiki/Cairo_Tower"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "يقع هذا البرج الذي يبلغ ارتفاعه 187 مترًا على جزيرة في النيل، ففي أي مدينة؟",
+   "options": [
+    "الخرطوم",
+    "القاهرة",
+    "الأقصر",
+    "أسوان"
+   ],
+   "correct_answer": "القاهرة",
+   "acceptable_answers": [],
+   "explanation": "هذا برج القاهرة، ويقع في جزيرة الزمالك وسط القاهرة.",
+   "hint": "أهرامات الجيزة قريبة من هذه المدينة.",
+   "bonus": {
+    "question": "برج القاهرة مصنوع من عوارض معدنية مثل برج إيفل.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "برج القاهرة مبني من الخرسانة."
+   }
+  }
+ },
+ {
+  "id": "P0001124",
+  "points": 300,
+  "subject": "Hassan II Mosque",
+  "type": "text",
+  "question": "This mosque looks out over the Atlantic Ocean. In which Moroccan city is it?",
+  "options": [],
+  "correct_answer": "Casablanca",
+  "acceptable_answers": [
+   "Dar el Beida",
+   "Ad-Dar al-Bayda",
+   "Casa"
+  ],
+  "explanation": "It is the Hassan II Mosque in Casablanca, finished in 1993. Its minaret is 210 metres high.",
+  "hint": "A famous old Hollywood film has the name of this city.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The roof of this mosque can open.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The roof is retractable, so people can pray under the open sky.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 681,
+   "author": "Milamber's portfolio",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sunshine_on_mosque_Hassan_II_in_Casablanca,_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg",
+   "focus": [
+    0.33,
+    0.5
+   ],
+   "file": "P0001124_e970d242.jpg"
+  },
+  "source": {
+   "title": "Hassan II Mosque",
+   "url": "https://en.wikipedia.org/wiki/Hassan_II_Mosque"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "يطل هذا المسجد على المحيط الأطلسي، ففي أي مدينة مغربية يقع؟",
+   "options": [],
+   "correct_answer": "الدار البيضاء",
+   "acceptable_answers": [
+    "كازابلانكا",
+    "كازا",
+    "Casablanca"
+   ],
+   "explanation": "هذا مسجد الحسن الثاني في الدار البيضاء، اكتمل عام 1993 ويبلغ ارتفاع مئذنته 210 أمتار.",
+   "hint": "يحمل فيلم هوليوودي قديم شهير اسم هذه المدينة.",
+   "bonus": {
+    "question": "يمكن فتح سقف هذا المسجد.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "السقف متحرك، فيمكن للمصلين الصلاة تحت السماء."
+   }
+  }
+ },
+ {
+  "id": "P0001125",
+  "points": 300,
+  "subject": "Shibam",
+  "type": "multiple_choice",
+  "question": "What are these old tower houses in Yemen's Hadhramaut built of?",
+  "options": [
+   "Black volcanic stone",
+   "Coral stone",
+   "Mud brick",
+   "White limestone"
+  ],
+  "correct_answer": "Mud brick",
+  "acceptable_answers": [],
+  "explanation": "This is Shibam. Its mud-brick towers have up to eleven storeys.",
+  "hint": "It is made from earth.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "People call this town \"the ... of the Desert\". Which famous place fills the gap?",
+   "options": [
+    "Manhattan",
+    "Paris",
+    "Venice",
+    "London"
+   ],
+   "correct_answer": "Manhattan",
+   "acceptable_answers": [],
+   "explanation": "Its rows of towers gave Shibam the nickname \"Manhattan of the Desert\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Bkar6190",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%B4%D8%A8%D8%A7%D9%85_%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA.jpg",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "file": "P0001125_dcc6f45a.jpg"
+  },
+  "source": {
+   "title": "Shibam",
+   "url": "https://en.wikipedia.org/wiki/Shibam"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "ممَّ بُنيت هذه البيوت البرجية القديمة في حضرموت باليمن؟",
+   "options": [
+    "الحجر البركاني الأسود",
+    "الحجر المرجاني",
+    "الطوب الطيني",
+    "الحجر الجيري الأبيض"
+   ],
+   "correct_answer": "الطوب الطيني",
+   "acceptable_answers": [],
+   "explanation": "هذه مدينة شبام، وتصل أبراجها الطينية إلى أحد عشر طابقًا.",
+   "hint": "يُصنع من تراب الأرض.",
+   "bonus": {
+    "question": "تُلقّب هذه المدينة بـ«... الصحراء»، فأي مكان شهير يكمل اللقب؟",
+    "options": [
+     "مانهاتن",
+     "باريس",
+     "البندقية",
+     "لندن"
+    ],
+    "correct_answer": "مانهاتن",
+    "acceptable_answers": [],
+    "explanation": "لُقّبت شبام بـ«مانهاتن الصحراء» بسبب أبراجها المتراصة."
+   }
+  }
+ },
+ {
+  "id": "P0001126",
+  "points": 300,
+  "subject": "Pyramid of Djoser",
+  "type": "multiple_choice",
+  "question": "This is the first pyramid ever built in Egypt. Which pharaoh was buried in it?",
+  "options": [
+   "Ramesses II",
+   "Djoser",
+   "Tutankhamun",
+   "Khufu"
+  ],
+  "correct_answer": "Djoser",
+  "acceptable_answers": [],
+  "explanation": "This is the Step Pyramid of Djoser at Saqqara. It was built in the 27th century BC.",
+  "hint": "He belonged to the 3rd Dynasty.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This pyramid was once covered with red granite.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was covered with polished white limestone.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 767,
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sakkara_01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001126_f10115eb.jpg"
+  },
+  "source": {
+   "title": "Pyramid of Djoser",
+   "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "هذا أول هرم بُني في مصر، فمن الفرعون الذي دُفن فيه؟",
+   "options": [
+    "رمسيس الثاني",
+    "زوسر",
+    "توت عنخ آمون",
+    "خوفو"
+   ],
+   "correct_answer": "زوسر",
+   "acceptable_answers": [],
+   "explanation": "هذا هرم زوسر المدرّج في سقارة، وقد بُني في القرن السابع والعشرين قبل الميلاد.",
+   "hint": "كان من الأسرة الثالثة.",
+   "bonus": {
+    "question": "كان هذا الهرم مكسوًّا بالغرانيت الأحمر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان مكسوًّا بالحجر الجيري الأبيض المصقول."
+   }
+  }
+ },
+ {
+  "id": "P0001127",
+  "points": 300,
+  "subject": "Bibliotheca Alexandrina",
+  "type": "text",
+  "question": "This modern library honours a famous library of the ancient world. In which city is it?",
+  "options": [],
+  "correct_answer": "Alexandria",
+  "acceptable_answers": [
+   "Alexandria, Egypt",
+   "Al-Iskandariya",
+   "Iskandariya"
+  ],
+  "explanation": "The Bibliotheca Alexandrina opened in 2002, in memory of the ancient Library of Alexandria.",
+  "hint": "It is a port on the Mediterranean coast of Egypt.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This library also has a planetarium, where you can watch the stars.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The complex has a planetarium, museums and art galleries too.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 583,
+   "author": "Azniv Stepanian",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Alexandrina_Library_in_Alexandria,_Egypt._03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001127_1eaa745d.jpg"
+  },
+  "source": {
+   "title": "Bibliotheca Alexandrina",
+   "url": "https://en.wikipedia.org/wiki/Bibliotheca_Alexandrina"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "تخلّد هذه المكتبة الحديثة ذكرى مكتبة شهيرة من العالم القديم، ففي أي مدينة تقع؟",
+   "options": [],
+   "correct_answer": "الإسكندرية",
+   "acceptable_answers": [
+    "اسكندرية",
+    "الاسكندرية",
+    "Alexandria"
+   ],
+   "explanation": "افتُتحت مكتبة الإسكندرية عام 2002 تخليدًا لذكرى مكتبة الإسكندرية القديمة.",
+   "hint": "هي ميناء مصري على البحر المتوسط.",
+   "bonus": {
+    "question": "تضم هذه المكتبة أيضًا قبة سماوية لمشاهدة النجوم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يضم المجمع قبة سماوية ومتاحف ومعارض فنية أيضًا."
+   }
+  }
+ },
+ {
+  "id": "P0001128",
+  "points": 300,
+  "subject": "Pyramids of Meroë",
+  "type": "text",
+  "question": "These steep pyramids are not in Egypt. In which country are they?",
+  "options": [],
+  "correct_answer": "Sudan",
+  "acceptable_answers": [
+   "The Sudan",
+   "Republic of the Sudan",
+   "North Sudan"
+  ],
+  "explanation": "These are the pyramids of Meroë, about 200 km from Khartoum. The kings and queens of Kush were buried here.",
+  "hint": "It is a southern neighbour of Egypt.",
+  "bonus": {
+   "type": "true_false",
+   "question": "These pyramids are taller than the great pyramids of Giza.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "They are all less than 30 metres high, much smaller than the famous pyramids of Egypt.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Chubbyrump",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Pyramids_of_Meroe.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0001128_9afeec06.jpg"
+  },
+  "source": {
+   "title": "Pyramids of Meroë",
+   "url": "https://en.wikipedia.org/wiki/Pyramids_of_Meroë"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "هذه الأهرامات الشديدة الانحدار ليست في مصر، ففي أي بلد هي؟",
+   "options": [],
+   "correct_answer": "السودان",
+   "acceptable_answers": [
+    "سودان",
+    "جمهورية السودان",
+    "Sudan"
+   ],
+   "explanation": "هذه أهرامات مروي على بعد نحو 200 كيلومتر من الخرطوم، وفيها دُفن ملوك وملكات كوش.",
+   "hint": "هو جار مصر من الجنوب.",
+   "bonus": {
+    "question": "هذه الأهرامات أعلى من أهرامات الجيزة الكبرى.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يقل ارتفاعها جميعًا عن 30 مترًا، وهي أصغر بكثير من أهرامات مصر الشهيرة."
+   }
+  }
+ },
+ {
+  "id": "P0001129",
+  "points": 300,
+  "subject": "Amphitheatre of El Jem",
+  "type": "multiple_choice",
+  "question": "This Roman arena is in North Africa. In which country?",
+  "options": [
+   "Tunisia",
+   "Morocco",
+   "Algeria",
+   "Egypt"
+  ],
+  "correct_answer": "Tunisia",
+  "acceptable_answers": [],
+  "explanation": "It stands in El Jem in Tunisia, a town the Romans called Thysdrus.",
+  "hint": "Carthage and Kairouan are in the same country.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "About how many people could watch a show here?",
+   "options": [
+    "3,500",
+    "10,000",
+    "150,000",
+    "35,000"
+   ],
+   "correct_answer": "35,000",
+   "acceptable_answers": [],
+   "explanation": "It is thought to have held about 35,000 people.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Carole Raddato",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Amphitheatre_of_El_Jem,_built_around_AD_238_in_Thysdrus_in_Africa_Proconsularis,_the_estimated_capacity_is_35,000,_Tunisia_-_52717762494.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0001129_e16a5b2e.jpg"
+  },
+  "source": {
+   "title": "Amphitheatre of El Jem",
+   "url": "https://en.wikipedia.org/wiki/Amphitheatre_of_El_Jem"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "تقع هذه الحلبة الرومانية في شمال أفريقيا، ففي أي بلد؟",
+   "options": [
+    "تونس",
+    "المغرب",
+    "الجزائر",
+    "مصر"
+   ],
+   "correct_answer": "تونس",
+   "acceptable_answers": [],
+   "explanation": "تقع في مدينة الجم التونسية التي سمّاها الرومان ثيسدروس.",
+   "hint": "تقع قرطاج والقيروان في البلد نفسه.",
+   "bonus": {
+    "question": "كم شخصًا تقريبًا كان يمكنهم مشاهدة العروض هنا؟",
+    "options": [
+     "3500",
+     "10 آلاف",
+     "150 ألفًا",
+     "35 ألفًا"
+    ],
+    "correct_answer": "35 ألفًا",
+    "acceptable_answers": [],
+    "explanation": "يُقدّر أنها كانت تتسع لنحو 35 ألف شخص."
+   }
+  }
+ },
+ {
+  "id": "P0001130",
+  "points": 300,
+  "subject": "Great Mosque of Samarra",
+  "type": "multiple_choice",
+  "question": "This spiral minaret belongs to a mosque in which Iraqi city?",
+  "options": [
+   "Basra",
+   "Mosul",
+   "Kufa",
+   "Samarra"
+  ],
+  "correct_answer": "Samarra",
+  "acceptable_answers": [],
+  "explanation": "It is the Malwiya, the minaret of the Great Mosque of Samarra. The Abbasid caliph al-Mutawakkil had the mosque built.",
+  "hint": "This city was once the Abbasid capital.",
+  "bonus": {
+   "type": "true_false",
+   "question": "When it was built, this mosque was the largest in the world.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was finished in 851 and was the largest mosque in the world at that time.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Fakhri Mahmood",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Samrraa_05.jpg",
+   "focus": [
+    0.8,
+    0.72
+   ],
+   "file": "P0001130_9fdb779a.jpg"
+  },
+  "source": {
+   "title": "Great Mosque of Samarra",
+   "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Samarra"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "تتبع هذه المئذنة الحلزونية مسجدًا في أي مدينة عراقية؟",
+   "options": [
+    "البصرة",
+    "الموصل",
+    "الكوفة",
+    "سامراء"
+   ],
+   "correct_answer": "سامراء",
+   "acceptable_answers": [],
+   "explanation": "هذه الملوية، مئذنة جامع سامراء الكبير الذي بناه الخليفة العباسي المتوكل.",
+   "hint": "كانت هذه المدينة عاصمة للعباسيين.",
+   "bonus": {
+    "question": "كان هذا المسجد عند بنائه أكبر مسجد في العالم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "اكتمل عام 851 وكان أكبر مسجد في العالم في ذلك الوقت."
+   }
+  }
+ },
+ {
+  "id": "P0001131",
+  "points": 300,
+  "subject": "Al Masmak Palace",
+  "type": "text",
+  "question": "What is the name of this clay fort in the old heart of Riyadh?",
+  "options": [],
+  "correct_answer": "Al Masmak",
+  "acceptable_answers": [
+   "Masmak",
+   "Masmak Fort",
+   "Al Masmak Fort",
+   "Al-Masmak Palace",
+   "Masmak Palace",
+   "Qasr al-Masmak",
+   "Masmak Fortress"
+  ],
+  "explanation": "Al Masmak was built of clay and mud brick. The Battle of Riyadh was fought here in 1902, on the way to the unification of Saudi Arabia.",
+  "hint": "Its name starts with M, and a famous battle took place here in 1902.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What has this fort been since 1995?",
+   "options": [
+    "A hotel",
+    "A library",
+    "A court",
+    "A museum"
+   ],
+   "correct_answer": "A museum",
+   "acceptable_answers": [],
+   "explanation": "It was turned into a museum and opened to the public in 1995.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 681,
+   "author": "Francisco Anzola",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Masmak_Fort_(12753717253).jpg",
+   "focus": [
+    0.32,
+    0.35
+   ],
+   "edited": "sign removed",
+   "file": "P0001131_d7aee04b.jpg"
+  },
+  "source": {
+   "title": "Al Masmak Palace",
+   "url": "https://en.wikipedia.org/wiki/Al_Masmak_Palace"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "ما اسم هذا الحصن الطيني في قلب الرياض القديمة؟",
+   "options": [],
+   "correct_answer": "المصمك",
+   "acceptable_answers": [
+    "قصر المصمك",
+    "حصن المصمك",
+    "قلعة المصمك",
+    "مصمك",
+    "Al Masmak",
+    "Masmak"
+   ],
+   "explanation": "بُني قصر المصمك من الطين والطوب اللبن، ودارت فيه معركة الرياض عام 1902 في الطريق إلى توحيد السعودية.",
+   "hint": "يبدأ اسمه بحرف الميم بعد أل التعريف، وشهد معركة شهيرة عام 1902.",
+   "bonus": {
+    "question": "ما استخدام هذا الحصن منذ عام 1995؟",
+    "options": [
+     "فندق",
+     "مكتبة",
+     "محكمة",
+     "متحف"
+    ],
+    "correct_answer": "متحف",
+    "acceptable_answers": [],
+    "explanation": "حُوّل إلى متحف وافتُتح للجمهور عام 1995."
+   }
+  }
+ },
+ {
+  "id": "P0001132",
+  "points": 300,
+  "subject": "Dragon's blood trees of Socotra",
+  "type": "multiple_choice",
+  "question": "These umbrella-shaped trees grow wild on one Arab island. Which one?",
+  "options": [
+   "Masirah",
+   "Djerba",
+   "Socotra",
+   "Failaka"
+  ],
+  "correct_answer": "Socotra",
+  "acceptable_answers": [],
+  "explanation": "They are dragon blood trees, and their home is the Socotra islands of Yemen.",
+  "hint": "The island belongs to Yemen.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What colour is the sap of these trees?",
+   "options": [
+    "Red",
+    "White",
+    "Yellow",
+    "Green"
+   ],
+   "correct_answer": "Red",
+   "acceptable_answers": [],
+   "explanation": "The red sap looks like blood and gave the dragon blood tree its name.",
+   "points": 100
+  },
+  "photo": {
+   "width": 769,
+   "height": 1024,
+   "author": "Alex38",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_2.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0001132_44c8e2a0.jpg"
+  },
+  "source": {
+   "title": "Dracaena cinnabari",
+   "url": "https://en.wikipedia.org/wiki/Dracaena_cinnabari"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "تنمو هذه الأشجار التي تشبه المظلات بريًا في جزيرة عربية واحدة، فما هي؟",
+   "options": [
+    "مصيرة",
+    "جربة",
+    "سقطرى",
+    "فيلكا"
+   ],
+   "correct_answer": "سقطرى",
+   "acceptable_answers": [],
+   "explanation": "هذه أشجار دم الأخوين، وموطنها أرخبيل سقطرى في اليمن.",
+   "hint": "الجزيرة تابعة لليمن.",
+   "bonus": {
+    "question": "ما لون عصارة هذه الأشجار؟",
+    "options": [
+     "أحمر",
+     "أبيض",
+     "أصفر",
+     "أخضر"
+    ],
+    "correct_answer": "أحمر",
+    "acceptable_answers": [],
+    "explanation": "العصارة الحمراء تشبه الدم، ومنها جاء اسم شجرة دم الأخوين."
+   }
+  }
+ },
+ {
+  "id": "P0001133",
+  "points": 400,
+  "subject": "Museum of Islamic Art, Doha",
+  "type": "multiple_choice",
+  "question": "The architect of the Louvre's glass pyramid also designed this museum in Doha. Who was it?",
+  "options": [
+   "I. M. Pei",
+   "Zaha Hadid",
+   "Norman Foster",
+   "Frank Gehry"
+  ],
+  "correct_answer": "I. M. Pei",
+  "acceptable_answers": [],
+  "explanation": "I. M. Pei designed the Museum of Islamic Art, which stands at one end of Doha's Corniche.",
+  "hint": "He was born in China and worked in the United States.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The museum stands on a natural island.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The island was made for the museum, just as the architect asked.",
+   "points": 100
+  },
+  "photo": {
+   "width": 920,
+   "height": 613,
+   "author": "LBM1948",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Doha,_Museo_de_Arte_Isl%C3%A1mico_02.jpg",
+   "focus": [
+    0.48,
+    0.45
+   ],
+   "edited": "cropped",
+   "file": "P0001133_ae227a9d.jpg"
+  },
+  "source": {
+   "title": "Museum of Islamic Art, Doha",
+   "url": "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art,_Doha"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "صمّم مهندس هرم اللوفر الزجاجي هذا المتحف في الدوحة أيضًا، فمن هو؟",
+   "options": [
+    "آي إم باي",
+    "زها حديد",
+    "نورمان فوستر",
+    "فرانك غيري"
+   ],
+   "correct_answer": "آي إم باي",
+   "acceptable_answers": [],
+   "explanation": "صمّم آي إم باي متحف الفن الإسلامي الذي يقع عند أحد طرفي كورنيش الدوحة.",
+   "hint": "وُلد في الصين وعمل في الولايات المتحدة.",
+   "bonus": {
+    "question": "يقع المتحف على جزيرة طبيعية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أُنشئت الجزيرة خصيصًا للمتحف بناءً على طلب المهندس."
+   }
+  }
+ },
+ {
+  "id": "P0001134",
+  "points": 400,
+  "subject": "Citadel of Qaitbay",
+  "type": "text",
+  "question": "This fort in Egypt stands where one of the Seven Wonders of the ancient world once stood. Which wonder?",
+  "options": [],
+  "correct_answer": "Lighthouse of Alexandria",
+  "acceptable_answers": [
+   "Pharos",
+   "The Lighthouse",
+   "Lighthouse",
+   "Pharos of Alexandria",
+   "Lighthouse of Pharos"
+  ],
+  "explanation": "The Citadel of Qaitbay was built from 1477 to 1479 on Pharos Island, on the site of the fallen Lighthouse of Alexandria.",
+  "hint": "It showed ships the way at night.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What brought the old wonder down?",
+   "options": [
+    "A great fire",
+    "Earthquakes",
+    "A sea battle",
+    "A flood"
+   ],
+   "correct_answer": "Earthquakes",
+   "acceptable_answers": [],
+   "explanation": "Three earthquakes between the 10th and 14th centuries badly damaged it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 819,
+   "height": 1024,
+   "author": "Hmkree",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D8%B9%D8%A9_%D9%82%D8%A7%D9%8A%D8%AA%D8%A8%D8%A7%D9%8A_%D9%85%D9%86_%D8%A7%D9%84%D8%AC%D9%88.jpg",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "file": "P0001134_be32aeee.jpg"
+  },
+  "source": {
+   "title": "Citadel of Qaitbay",
+   "url": "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "تقع هذه القلعة في مصر مكان إحدى عجائب الدنيا السبع القديمة، فما هي؟",
+   "options": [],
+   "correct_answer": "منارة الإسكندرية",
+   "acceptable_answers": [
+    "المنارة",
+    "فنار الإسكندرية",
+    "منارة فاروس",
+    "منار الإسكندرية",
+    "منارة الاسكندرية",
+    "Lighthouse of Alexandria",
+    "Pharos"
+   ],
+   "explanation": "بُنيت قلعة قايتباي بين عامي 1477 و1479 على جزيرة فاروس، مكان منارة الإسكندرية المنهارة.",
+   "hint": "كانت ترشد السفن ليلًا.",
+   "bonus": {
+    "question": "ما الذي هدم تلك الأعجوبة القديمة؟",
+    "options": [
+     "حريق كبير",
+     "الزلازل",
+     "معركة بحرية",
+     "فيضان"
+    ],
+    "correct_answer": "الزلازل",
+    "acceptable_answers": [],
+    "explanation": "ألحقت بها ثلاثة زلازل بين القرنين العاشر والرابع عشر أضرارًا كبيرة."
+   }
+  }
+ },
+ {
+  "id": "P0001135",
+  "points": 400,
+  "subject": "Al-Azhar Mosque",
+  "type": "multiple_choice",
+  "question": "Which dynasty founded this mosque in Cairo in the 10th century?",
+  "options": [
+   "Ayyubids",
+   "Fatimids",
+   "Mamluks",
+   "Ottomans"
+  ],
+  "correct_answer": "Fatimids",
+  "acceptable_answers": [],
+  "explanation": "This is Al-Azhar. The Fatimids built it in their new capital, Cairo, and opened it in 972.",
+  "hint": "Their name points to a lady of the Prophet's family.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was the first mosque built in the new city of Cairo.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was the first mosque in a city that later became known as \"the City of a Thousand Minarets\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Wildoo78",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_Al-Azhar.jpg",
+   "focus": [
+    0.35,
+    0.4
+   ],
+   "file": "P0001135_d22fa81f.jpg"
+  },
+  "source": {
+   "title": "Al-Azhar Mosque",
+   "url": "https://en.wikipedia.org/wiki/Al-Azhar_Mosque"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "أي دولة أسّست هذا الجامع في القاهرة في القرن العاشر؟",
+   "options": [
+    "الأيوبيون",
+    "الفاطميون",
+    "المماليك",
+    "العثمانيون"
+   ],
+   "correct_answer": "الفاطميون",
+   "acceptable_answers": [],
+   "explanation": "هذا الجامع الأزهر، بناه الفاطميون في عاصمتهم الجديدة القاهرة وافتُتح عام 972.",
+   "hint": "يُنسب اسمهم إلى سيدة من آل بيت النبي ﷺ.",
+   "bonus": {
+    "question": "كان أول مسجد يُبنى في مدينة القاهرة الجديدة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان أول مسجد في المدينة التي عُرفت لاحقًا بـ«مدينة الألف مئذنة»."
+   }
+  }
+ },
+ {
+  "id": "P0001136",
+  "points": 400,
+  "subject": "Hassan Tower",
+  "type": "text",
+  "question": "This minaret belongs to a huge 12th-century mosque that was never finished. In which capital city?",
+  "options": [],
+  "correct_answer": "Rabat",
+  "acceptable_answers": [
+   "Rabat, Morocco",
+   "Ar-Ribat"
+  ],
+  "explanation": "Hassan Tower in Rabat was meant to be the largest minaret in the world, but it stopped at 44 metres.",
+  "hint": "It is the capital of Morocco.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Why did the building work stop?",
+   "options": [
+    "An earthquake hit the city",
+    "The river flooded",
+    "The caliph died",
+    "The stone ran out"
+   ],
+   "correct_answer": "The caliph died",
+   "acceptable_answers": [],
+   "explanation": "The Almohad caliph Yaqub al-Mansur died in 1199, and the mosque was left unfinished.",
+   "points": 100
+  },
+  "photo": {
+   "width": 749,
+   "height": 1024,
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hassan_Tower,_Rabat,_Marocco_(%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86_).jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0001136_100bf290.jpg"
+  },
+  "source": {
+   "title": "Hassan Tower",
+   "url": "https://en.wikipedia.org/wiki/Hassan_Tower"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "تنتمي هذه المئذنة إلى مسجد ضخم من القرن الثاني عشر لم يكتمل، ففي أي عاصمة تقع؟",
+   "options": [],
+   "correct_answer": "الرباط",
+   "acceptable_answers": [
+    "رباط",
+    "Rabat"
+   ],
+   "explanation": "أُريد لصومعة حسان في الرباط أن تكون أكبر مئذنة في العالم، لكن بناءها توقف عند 44 مترًا.",
+   "hint": "هي عاصمة المغرب.",
+   "bonus": {
+    "question": "لماذا توقف البناء؟",
+    "options": [
+     "ضرب زلزال المدينة",
+     "فاض النهر",
+     "توفي الخليفة",
+     "نفد الحجر"
+    ],
+    "correct_answer": "توفي الخليفة",
+    "acceptable_answers": [],
+    "explanation": "توفي الخليفة الموحدي يعقوب المنصور عام 1199 وبقي المسجد دون إكمال."
+   }
+  }
+ },
+ {
+  "id": "P0001137",
+  "points": 400,
+  "subject": "Ziggurat of Ur",
+  "type": "multiple_choice",
+  "question": "This stepped temple tower in Iraq is about 4,000 years old. Which people built it?",
+  "options": [
+   "Phoenicians",
+   "Nabataeans",
+   "Sumerians",
+   "Assyrians"
+  ],
+  "correct_answer": "Sumerians",
+  "acceptable_answers": [],
+  "explanation": "It is the Ziggurat of Ur, built in the 21st century BC by the Sumerian king Ur-Nammu.",
+  "hint": "They lived in the south of Iraq.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Everything we see here today is the original ancient brickwork.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Part of the front and the great staircase were rebuilt in the 1980s.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 600,
+   "author": "Kaufingdude",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zig_front_right_side.JPG",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001137_44c98346.jpg"
+  },
+  "source": {
+   "title": "Ziggurat of Ur",
+   "url": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "يبلغ عمر هذا البرج المعبدي المدرّج في العراق نحو 4000 عام، فمن بناه؟",
+   "options": [
+    "الفينيقيون",
+    "الأنباط",
+    "السومريون",
+    "الآشوريون"
+   ],
+   "correct_answer": "السومريون",
+   "acceptable_answers": [],
+   "explanation": "هذه زقورة أور، بناها الملك السومري أور نمو في القرن الحادي والعشرين قبل الميلاد.",
+   "hint": "عاشوا في جنوب العراق.",
+   "bonus": {
+    "question": "كل ما نراه هنا اليوم هو البناء الأصلي القديم.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أُعيد بناء جزء من الواجهة والدرج الكبير في ثمانينيات القرن العشرين."
+   }
+  }
+ },
+ {
+  "id": "P0001138",
+  "points": 400,
+  "subject": "Lake Assal",
+  "type": "text",
+  "question": "The shore of this salt lake is the lowest point on land in Africa. In which Arab country is it?",
+  "options": [],
+  "correct_answer": "Djibouti",
+  "acceptable_answers": [
+   "Republic of Djibouti",
+   "Jibuti",
+   "Djibuti"
+  ],
+  "explanation": "Lake Assal lies about 155 metres below the level of the sea, in the centre-west of Djibouti.",
+  "hint": "It is a small country at the southern gate of the Red Sea.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The water here is about ten times as salty as the sea.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "No river carries its water away, and the strong sun leaves the salt behind.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Fishercd",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lake_Assal_1-Djibouti.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0001138_53567d7c.jpg"
+  },
+  "source": {
+   "title": "Lake Assal (Djibouti)",
+   "url": "https://en.wikipedia.org/wiki/Lake_Assal_(Djibouti)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "شاطئ هذه البحيرة المالحة هو أخفض نقطة على اليابسة في أفريقيا، ففي أي بلد عربي تقع؟",
+   "options": [],
+   "correct_answer": "جيبوتي",
+   "acceptable_answers": [
+    "جيبوتى",
+    "جمهورية جيبوتي",
+    "Djibouti"
+   ],
+   "explanation": "تقع بحيرة عسل على عمق نحو 155 مترًا تحت مستوى سطح البحر في وسط غرب جيبوتي.",
+   "hint": "هو بلد صغير عند المدخل الجنوبي للبحر الأحمر.",
+   "bonus": {
+    "question": "ماء هذه البحيرة أملح من ماء البحر بنحو عشر مرات.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "لا يخرج منها أي نهر، وتبخّر الشمس القوية الماء فيبقى الملح."
+   }
+  }
+ },
+ {
+  "id": "P0001139",
+  "points": 400,
+  "subject": "Richat Structure",
+  "type": "multiple_choice",
+  "question": "From space this 40 km ring looks like an eye in the Sahara. What is it?",
+  "options": [
+   "A meteorite crater",
+   "A dried-up lake",
+   "The crater of a volcano",
+   "A worn-down dome of rock"
+  ],
+  "correct_answer": "A worn-down dome of rock",
+  "acceptable_answers": [],
+  "explanation": "The Richat Structure is a dome of rock layers. Over time it was worn flat, so the layers now show as rings.",
+  "hint": "It did not come from space, and it never erupted.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country is this \"eye\"?",
+   "options": [
+    "Mauritania",
+    "Libya",
+    "Sudan",
+    "Algeria"
+   ],
+   "correct_answer": "Mauritania",
+   "acceptable_answers": [],
+   "explanation": "It lies near Ouadane in the Adrar region of Mauritania.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Richat_Structure_ISS030-E-12516.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001139_eacb2414.jpg"
+  },
+  "source": {
+   "title": "Richat Structure",
+   "url": "https://en.wikipedia.org/wiki/Richat_Structure"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "تبدو هذه الحلقة التي يبلغ قطرها 40 كيلومترًا كعين في الصحراء الكبرى، فما هي؟",
+   "options": [
+    "فوهة نيزك",
+    "بحيرة جافة",
+    "فوهة بركان",
+    "قبة صخرية تآكلت"
+   ],
+   "correct_answer": "قبة صخرية تآكلت",
+   "acceptable_answers": [],
+   "explanation": "تركيب الريشات قبة من طبقات الصخر سوّتها عوامل التعرية، فظهرت الطبقات على شكل حلقات.",
+   "hint": "لم تأتِ من الفضاء ولم تثر يومًا كبركان.",
+   "bonus": {
+    "question": "في أي بلد توجد هذه «العين»؟",
+    "options": [
+     "موريتانيا",
+     "ليبيا",
+     "السودان",
+     "الجزائر"
+    ],
+    "correct_answer": "موريتانيا",
+    "acceptable_answers": [],
+    "explanation": "تقع قرب ودان في منطقة آدرار في موريتانيا."
+   }
+  }
+ },
+ {
+  "id": "P0001140",
+  "points": 400,
+  "subject": "Qal'at al-Bahrain",
+  "type": "text",
+  "question": "Long before the Portuguese came, this fort's hill was the capital of which ancient civilisation?",
+  "options": [],
+  "correct_answer": "Dilmun",
+  "acceptable_answers": [
+   "Dilmun civilization",
+   "Dilmun civilisation",
+   "Telmun",
+   "Delmon",
+   "Dilmoun"
+  ],
+  "explanation": "Bahrain Fort stands on what was once the capital of Dilmun. People lived on the site from about 2300 BC.",
+  "hint": "Its name starts with the letter D.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The hill under the fort is natural.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is a mound about 12 metres high, made of seven layers left by the people who lived here.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 574,
+   "author": "Martin Falbisoner",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_March_2015.JPG",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "file": "P0001140_2e3cb49e.jpg"
+  },
+  "source": {
+   "title": "Qal'at al-Bahrain",
+   "url": "https://en.wikipedia.org/wiki/Qal'at_al-Bahrain"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "قبل مجيء البرتغاليين بزمن طويل، كان تل هذه القلعة عاصمة لأي حضارة قديمة؟",
+   "options": [],
+   "correct_answer": "دلمون",
+   "acceptable_answers": [
+    "حضارة دلمون",
+    "ديلمون",
+    "Dilmun"
+   ],
+   "explanation": "تقوم قلعة البحرين على موقع كان عاصمة دلمون، وقد سكنه الناس منذ نحو 2300 قبل الميلاد.",
+   "hint": "يبدأ اسمها بحرف الدال.",
+   "bonus": {
+    "question": "التل الذي تقوم عليه القلعة طبيعي.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "هو تل من صنع الإنسان ارتفاعه نحو 12 مترًا، يتكون من سبع طبقات تركها من سكنوا المكان."
+   }
+  }
+ },
+ {
+  "id": "P0001141",
+  "points": 400,
+  "subject": "Rijal Almaa",
+  "type": "multiple_choice",
+  "question": "In which region of Saudi Arabia is this old village of tall stone houses?",
+  "options": [
+   "Asir",
+   "Hail",
+   "Al-Jawf",
+   "Tabuk"
+  ],
+  "correct_answer": "Asir",
+  "acceptable_answers": [],
+  "explanation": "This is Rijal Almaa in Asir, about 50 km west of Abha. It has around 60 tall buildings.",
+  "hint": "The city of Abha is in the same region.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The village grew rich from pearl diving.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was a trade centre on the road that linked Yemen with Makkah and Medina.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Richard Mortel",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rijal_Almaa_village_2021.jpg",
+   "focus": [
+    0.15,
+    0.6
+   ],
+   "file": "P0001141_d79ffa3c.jpg"
+  },
+  "source": {
+   "title": "Rijal Almaa",
+   "url": "https://en.wikipedia.org/wiki/Rijal_Almaa"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "في أي منطقة سعودية تقع هذه القرية القديمة ذات البيوت الحجرية العالية؟",
+   "options": [
+    "عسير",
+    "حائل",
+    "الجوف",
+    "تبوك"
+   ],
+   "correct_answer": "عسير",
+   "acceptable_answers": [],
+   "explanation": "هذه رجال ألمع في عسير، على بعد نحو 50 كيلومترًا غرب أبها، وفيها نحو 60 مبنى عاليًا.",
+   "hint": "تقع مدينة أبها في المنطقة نفسها.",
+   "bonus": {
+    "question": "ازدهرت القرية بفضل الغوص على اللؤلؤ.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كانت مركزًا تجاريًا على الطريق الذي يربط اليمن بمكة والمدينة."
+   }
+  }
+ },
+ {
+  "id": "P0001142",
+  "points": 400,
+  "subject": "Norias of Hama",
+  "type": "text",
+  "question": "Which Syrian city is famous for these giant wooden water wheels?",
+  "options": [],
+  "correct_answer": "Hama",
+  "acceptable_answers": [
+   "Hamah",
+   "Hama, Syria"
+  ],
+  "explanation": "These are the norias of Hama. The river turns them, and they lift its water for the fields.",
+  "hint": "It lies between Homs and Aleppo.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which river turns these wheels?",
+   "options": [
+    "Euphrates",
+    "Tigris",
+    "Jordan",
+    "Orontes"
+   ],
+   "correct_answer": "Orontes",
+   "acceptable_answers": [],
+   "explanation": "The Orontes, called Al-Asi in Arabic, has high banks here, so the wheels were needed to lift the water.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Norias_of_Hama,_Orontes_River,_Hama,_Syria.jpg",
+   "focus": [
+    0.53,
+    0.4
+   ],
+   "file": "P0001142_6baf5fca.jpg"
+  },
+  "source": {
+   "title": "Norias of Hama",
+   "url": "https://en.wikipedia.org/wiki/Norias_of_Hama"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "أي مدينة سورية تشتهر بهذه النواعير الخشبية العملاقة؟",
+   "options": [],
+   "correct_answer": "حماة",
+   "acceptable_answers": [
+    "حماه",
+    "مدينة حماة",
+    "Hama"
+   ],
+   "explanation": "هذه نواعير حماة، يديرها النهر فترفع ماءه لسقي الحقول.",
+   "hint": "تقع بين حمص وحلب.",
+   "bonus": {
+    "question": "أي نهر يدير هذه النواعير؟",
+    "options": [
+     "الفرات",
+     "دجلة",
+     "الأردن",
+     "العاصي"
+    ],
+    "correct_answer": "العاصي",
+    "acceptable_answers": [],
+    "explanation": "ضفاف نهر العاصي عالية هنا، لذلك احتاج الناس إلى النواعير لرفع الماء."
+   }
+  }
+ },
+ {
+  "id": "P0001143",
+  "points": 400,
+  "subject": "Church of the Nativity",
+  "type": "text",
+  "question": "This is the oldest major church in the Holy Land. In which Palestinian city does it stand?",
+  "options": [],
+  "correct_answer": "Bethlehem",
+  "acceptable_answers": [
+   "Beit Lahm",
+   "Bayt Lahm",
+   "Betlehem"
+  ],
+  "explanation": "It is the Church of the Nativity in Bethlehem. The first church here was dedicated in the year 339.",
+  "hint": "It lies just south of Jerusalem.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What marks the most important spot in the grotto below the church?",
+   "options": [
+    "A golden lamp",
+    "A silver star",
+    "A marble well",
+    "A blue stone"
+   ],
+   "correct_answer": "A silver star",
+   "acceptable_answers": [],
+   "explanation": "A silver star with Latin writing marks the place where, by tradition, Jesus was born.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "Neil Ward",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_(7703592746).jpg",
+   "focus": [
+    0.72,
+    0.3
+   ],
+   "file": "P0001143_a62241bf.jpg"
+  },
+  "source": {
+   "title": "Church of the Nativity",
+   "url": "https://en.wikipedia.org/wiki/Church_of_the_Nativity"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "هذه أقدم كنيسة كبرى في الأرض المقدسة، ففي أي مدينة فلسطينية تقع؟",
+   "options": [],
+   "correct_answer": "بيت لحم",
+   "acceptable_answers": [
+    "بيت لحم فلسطين",
+    "Bethlehem"
+   ],
+   "explanation": "هذه كنيسة المهد في بيت لحم، وقد دُشّنت أول كنيسة في المكان عام 339.",
+   "hint": "تقع جنوب القدس مباشرة.",
+   "bonus": {
+    "question": "ما الذي يحدد أهم بقعة في المغارة تحت الكنيسة؟",
+    "options": [
+     "مصباح ذهبي",
+     "نجمة فضية",
+     "بئر رخامية",
+     "حجر أزرق"
+    ],
+    "correct_answer": "نجمة فضية",
+    "acceptable_answers": [],
+    "explanation": "تحدد نجمة فضية عليها كتابة لاتينية المكان الذي وُلد فيه المسيح عليه السلام وفق التقليد المسيحي."
+   }
+  }
+ },
+ {
+  "id": "P0001144",
+  "points": 400,
+  "subject": "At-Turaif",
+  "type": "multiple_choice",
+  "question": "This mud-brick district near Riyadh was the capital of what, from 1727 to 1818?",
+  "options": [
+   "The Emirate of Hail",
+   "The first Saudi state",
+   "The Kingdom of Hejaz",
+   "The Emirate of Al-Ahsa"
+  ],
+  "correct_answer": "The first Saudi state",
+  "acceptable_answers": [],
+  "explanation": "At-Turaif in Diriyah was the capital of the first Saudi state and the original home of the House of Saud.",
+  "hint": "A royal family of today comes from here.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This district is a UNESCO World Heritage Site.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "At-Turaif was added to the World Heritage List in 2010.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Heritage Commission",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%B3%D9%84%D9%88%D9%89.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "file": "P0001144_853fa639.jpg"
+  },
+  "source": {
+   "title": "At-Turaif District",
+   "url": "https://en.wikipedia.org/wiki/At-Turaif_District"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "كان هذا الحي الطيني قرب الرياض عاصمة لماذا بين عامي 1727 و1818؟",
+   "options": [
+    "إمارة حائل",
+    "الدولة السعودية الأولى",
+    "مملكة الحجاز",
+    "إمارة الأحساء"
+   ],
+   "correct_answer": "الدولة السعودية الأولى",
+   "acceptable_answers": [],
+   "explanation": "كان حي الطريف في الدرعية عاصمة الدولة السعودية الأولى والموطن الأصلي لآل سعود.",
+   "hint": "خرجت منه أسرة مالكة معروفة اليوم.",
+   "bonus": {
+    "question": "هذا الحي مدرج في قائمة اليونسكو للتراث العالمي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أُدرج حي الطريف في قائمة التراث العالمي عام 2010."
+   }
+  }
+ },
+ {
+  "id": "P0001145",
+  "points": 400,
+  "subject": "Temple of Awwam",
+  "type": "text",
+  "question": "Local people in Yemen named this ancient temple after a famous queen. Who was she?",
+  "options": [],
+  "correct_answer": "Bilqis",
+  "acceptable_answers": [
+   "Queen of Sheba",
+   "Balqis",
+   "Belqis",
+   "Bilkis",
+   "The Queen of Sheba",
+   "Queen Bilqis",
+   "Sheba"
+  ],
+  "explanation": "People near Marib call the Temple of Awwam \"Mahram Bilqis\", after the Queen of Sheba. It is about 3,000 years old.",
+  "hint": "In the story, she visited the Prophet Solomon.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Nearly a thousand ancient inscriptions have been found at this temple.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "They tell us much of what we know about the history of old Yemen.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 640,
+   "author": "Marib Governorate",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Awwam_Temple.jpg",
+   "focus": [
+    0.75,
+    0.45
+   ],
+   "file": "P0001145_80a16ebc.jpg"
+  },
+  "source": {
+   "title": "Temple of Awwam",
+   "url": "https://en.wikipedia.org/wiki/Temple_of_Awwam"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "أطلق أهل اليمن على هذا المعبد القديم اسم ملكة شهيرة، فمن هي؟",
+   "options": [],
+   "correct_answer": "بلقيس",
+   "acceptable_answers": [
+    "ملكة سبأ",
+    "الملكة بلقيس",
+    "بلقيس ملكة سبأ",
+    "Bilqis",
+    "Queen of Sheba"
+   ],
+   "explanation": "يسمّي الناس قرب مأرب معبد أوام «محرم بلقيس» نسبة إلى ملكة سبأ، ويعود إلى نحو 3000 عام.",
+   "hint": "في القصة، زارت النبي سليمان عليه السلام.",
+   "bonus": {
+    "question": "عُثر في هذا المعبد على نحو ألف نقش قديم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تخبرنا هذه النقوش بالكثير مما نعرفه عن تاريخ اليمن القديم."
+   }
+  }
+ },
+ {
+  "id": "P0001146",
+  "points": 500,
+  "subject": "Taq Kasra",
+  "type": "text",
+  "question": "This giant brick arch in Iraq is all that still stands of which ancient capital city?",
+  "options": [],
+  "correct_answer": "Ctesiphon",
+  "acceptable_answers": [
+   "Al-Mada'in",
+   "Al Madain",
+   "Madain",
+   "Ktesiphon",
+   "Tysfun",
+   "Mada'in"
+  ],
+  "explanation": "Taq Kasra was the front of the main palace in Ctesiphon, the Sasanian capital that Arabs call Al-Mada'in.",
+  "hint": "The Sasanian kings of Persia ruled from here.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The arch was built of brick with no reinforcement inside.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It is one of the largest single vaults of unreinforced brick in the world.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Safa.daneshvar",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:001125-TaqKasra-Iraq-IMG_7914-2.jpg",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "file": "P0001146_6fbbf5a6.jpg"
+  },
+  "source": {
+   "title": "Taq Kasra",
+   "url": "https://en.wikipedia.org/wiki/Taq_Kasra"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "هذا القوس الضخم من الطوب في العراق هو كل ما بقي قائمًا من أي عاصمة قديمة؟",
+   "options": [],
+   "correct_answer": "المدائن",
+   "acceptable_answers": [
+    "طيسفون",
+    "قطيسفون",
+    "مدائن",
+    "المدائن طيسفون",
+    "Ctesiphon"
+   ],
+   "explanation": "كان طاق كسرى واجهة القصر الرئيسي في المدائن (طيسفون)، عاصمة الفرس الساسانيين.",
+   "hint": "حكم منها ملوك الفرس الساسانيون.",
+   "bonus": {
+    "question": "بُني القوس من الطوب دون أي تسليح في داخله.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "هو من أكبر الأقبية المفردة المبنية من الطوب غير المسلح في العالم."
+   }
+  }
+ },
+ {
+  "id": "P0001147",
+  "points": 500,
+  "subject": "National Assembly Building, Kuwait",
+  "type": "multiple_choice",
+  "question": "The architect of the white building with the curved roof, in Kuwait, also designed a famous sight. Which one?",
+  "options": [
+   "Louvre Pyramid",
+   "Guggenheim Museum Bilbao",
+   "Sydney Opera House",
+   "Lotus Temple"
+  ],
+  "correct_answer": "Sydney Opera House",
+  "acceptable_answers": [],
+  "explanation": "Jørn Utzon designed both Kuwait's National Assembly Building and the Sydney Opera House.",
+  "hint": "It has one of the best-known roofs in the world.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "From which country did the architect come?",
+   "options": [
+    "Australia",
+    "Finland",
+    "Denmark",
+    "Italy"
+   ],
+   "correct_answer": "Denmark",
+   "acceptable_answers": [],
+   "explanation": "Jørn Utzon was Danish. He lived from 1918 to 2008.",
+   "points": 100
+  },
+  "photo": {
+   "width": 820,
+   "height": 550,
+   "author": "Majlesalommah",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D8%B5%D9%88%D8%B1%D8%A9_%D8%AC%D9%88%D9%8A%D8%A9_%D9%84%D9%85%D8%A8%D9%86%D9%89_%D9%85%D8%AC%D9%84%D8%B3_%D8%A7%D9%84%D8%A7%D9%85%D8%A9.jpg",
+   "focus": [
+    0.2,
+    0.3
+   ],
+   "edited": "cropped",
+   "file": "P0001147_fddd27c7.jpg"
+  },
+  "source": {
+   "title": "Jørn Utzon",
+   "url": "https://en.wikipedia.org/wiki/Jørn_Utzon"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "صمّم مهندس المبنى الأبيض ذي السقف المقوّس في الكويت معلمًا آخر مشهورًا عالميًا، فما هو؟",
+   "options": [
+    "هرم اللوفر",
+    "متحف غوغنهايم بلباو",
+    "دار أوبرا سيدني",
+    "معبد اللوتس"
+   ],
+   "correct_answer": "دار أوبرا سيدني",
+   "acceptable_answers": [],
+   "explanation": "صمّم يورن أوتزون مبنى مجلس الأمة الكويتي ودار أوبرا سيدني.",
+   "hint": "سقفه من أشهر الأسقف في العالم.",
+   "bonus": {
+    "question": "من أي بلد كان هذا المهندس؟",
+    "options": [
+     "أستراليا",
+     "فنلندا",
+     "الدنمارك",
+     "إيطاليا"
+    ],
+    "correct_answer": "الدنمارك",
+    "acceptable_answers": [],
+    "explanation": "كان يورن أوتزون دنماركيًا، وعاش من عام 1918 إلى عام 2008."
+   }
+  }
+ },
+ {
+  "id": "P0001148",
+  "points": 500,
+  "subject": "Moroni harbour",
+  "type": "text",
+  "question": "This is the harbour of Moroni. Of which Arab island country is Moroni the capital?",
+  "options": [],
+  "correct_answer": "Comoros",
+  "acceptable_answers": [
+   "The Comoros",
+   "Comoro Islands",
+   "Union of the Comoros",
+   "Comores"
+  ],
+  "explanation": "Moroni is the capital of the Comoros, a group of islands in the Indian Ocean.",
+  "hint": "The islands lie in the Indian Ocean, and their Arabic name sounds like the word for \"moon\".",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the name Moroni mean?",
+   "options": [
+    "At the river",
+    "White mountain",
+    "Island of perfume",
+    "Safe harbour"
+   ],
+   "correct_answer": "At the river",
+   "acceptable_answers": [],
+   "explanation": "It comes from \"mroni\", which means \"at the river\" in the local language.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 592,
+   "author": "Woodlouse",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Moroni-Harbour.jpg",
+   "focus": [
+    0.27,
+    0.4
+   ],
+   "edited": "cropped",
+   "file": "P0001148_62c681c6.jpg"
+  },
+  "source": {
+   "title": "Moroni, Comoros",
+   "url": "https://en.wikipedia.org/wiki/Moroni,_Comoros"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "هذا ميناء مدينة موروني، فأي دولة عربية جزرية عاصمتها موروني؟",
+   "options": [],
+   "correct_answer": "جزر القمر",
+   "acceptable_answers": [
+    "جزر القمر المتحدة",
+    "الاتحاد القمري",
+    "القمر",
+    "جزر القُمر",
+    "Comoros"
+   ],
+   "explanation": "موروني عاصمة جزر القمر، وهي مجموعة جزر في المحيط الهندي.",
+   "hint": "تقع في المحيط الهندي، ونرى ما في اسمها في السماء ليلًا.",
+   "bonus": {
+    "question": "ماذا يعني اسم موروني؟",
+    "options": [
+     "عند النهر",
+     "الجبل الأبيض",
+     "جزيرة العطور",
+     "الميناء الآمن"
+    ],
+    "correct_answer": "عند النهر",
+    "acceptable_answers": [],
+    "explanation": "أصله كلمة «مروني» التي تعني «عند النهر» في اللغة المحلية."
+   }
+  }
+ },
+ {
+  "id": "P0001149",
+  "points": 500,
+  "subject": "Laas Geel",
+  "type": "multiple_choice",
+  "question": "These rock paintings near Hargeisa are about 5,000 years old. Which animals do they mostly show?",
+  "options": [
+   "Camels",
+   "Horses",
+   "Elephants",
+   "Cattle"
+  ],
+  "correct_answer": "Cattle",
+  "acceptable_answers": [],
+  "explanation": "Laas Geel has some of the earliest known paintings of tame cattle in the Horn of Africa.",
+  "hint": "Herders still keep them for milk.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Where were these pictures painted?",
+   "options": [
+    "On palace walls",
+    "In a royal tomb",
+    "In rock shelters and caves",
+    "On a city gate"
+   ],
+   "correct_answer": "In rock shelters and caves",
+   "acceptable_answers": [],
+   "explanation": "Laas Geel is a group of cave formations in the countryside outside the city.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Theodor Hoffsten",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Laas_Geel_rock_paintings.JPG",
+   "focus": [
+    0.48,
+    0.5
+   ],
+   "file": "P0001149_86bb7d14.jpg"
+  },
+  "source": {
+   "title": "Laas Geel",
+   "url": "https://en.wikipedia.org/wiki/Laas_Geel"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:37",
+  "ar": {
+   "question": "يبلغ عمر هذه الرسوم الصخرية قرب هرجيسا نحو 5000 عام، فأي حيوانات تُظهر غالبًا؟",
+   "options": [
+    "الإبل",
+    "الخيول",
+    "الفيلة",
+    "الأبقار"
+   ],
+   "correct_answer": "الأبقار",
+   "acceptable_answers": [],
+   "explanation": "تضم لاس جيل بعضًا من أقدم الرسوم المعروفة للأبقار المستأنسة في القرن الأفريقي.",
+   "hint": "ما زال الرعاة يربّونها من أجل الحليب.",
+   "bonus": {
+    "question": "أين رُسمت هذه الصور؟",
+    "options": [
+     "على جدران قصر",
+     "في مقبرة ملكية",
+     "في كهوف وملاجئ صخرية",
+     "على بوابة مدينة"
+    ],
+    "correct_answer": "في كهوف وملاجئ صخرية",
+    "acceptable_answers": [],
+    "explanation": "لاس جيل مجموعة من التكوينات الكهفية في الريف خارج المدينة."
+   }
+  }
+ },
+ {
+  "id": "P0001150",
+  "points": 500,
+  "subject": "Ksar Ouled Soltane",
+  "type": "multiple_choice",
+  "question": "What did Berber villages in southern Tunisia use these small stacked rooms for?",
+  "options": [
+   "Housing travellers",
+   "Storing grain",
+   "Holding prisoners",
+   "Keeping horses"
+  ],
+  "correct_answer": "Storing grain",
+  "acceptable_answers": [],
+  "explanation": "Ksar Ouled Soltane is a fortified granary. Each vaulted room is called a ghorfa.",
+  "hint": "It had to stay dry and safe from raiders.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which film series does this place appear?",
+   "options": [
+    "Indiana Jones",
+    "Star Wars",
+    "Mad Max",
+    "The Mummy"
+   ],
+   "correct_answer": "Star Wars",
+   "acceptable_answers": [],
+   "explanation": "It appears in Star Wars: Episode I, as the place where young Anakin Skywalker lived.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Ian Sewell",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ksar_Ouled_Soltane_01.jpg",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "file": "P0001150_bb5a4c0c.jpg"
+  },
+  "source": {
+   "title": "Ksar Ouled Soltane",
+   "url": "https://en.wikipedia.org/wiki/Ksar_Ouled_Soltane"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "فيمَ استخدمت القرى الأمازيغية في جنوب تونس هذه الغرف الصغيرة المتراكبة؟",
+   "options": [
+    "إيواء المسافرين",
+    "تخزين الحبوب",
+    "حبس السجناء",
+    "تربية الخيول"
+   ],
+   "correct_answer": "تخزين الحبوب",
+   "acceptable_answers": [],
+   "explanation": "قصر أولاد سلطان مخزن حبوب محصّن، وتسمى كل حجرة مقببة فيه «غرفة».",
+   "hint": "كان يجب أن يبقى جافًا وآمنًا من الغزاة.",
+   "bonus": {
+    "question": "في أي سلسلة أفلام ظهر هذا المكان؟",
+    "options": [
+     "إنديانا جونز",
+     "حرب النجوم",
+     "ماد ماكس",
+     "المومياء"
+    ],
+    "correct_answer": "حرب النجوم",
+    "acceptable_answers": [],
+    "explanation": "ظهر في «حرب النجوم: الجزء الأول» بوصفه المكان الذي عاش فيه أناكين سكاي ووكر صغيرًا."
+   }
+  }
+ },
+ {
+  "id": "P0001151",
+  "points": 500,
+  "subject": "Cyrene",
+  "type": "multiple_choice",
+  "question": "These ruins are in eastern Libya. Which people founded the city in the 7th century BC?",
+  "options": [
+   "Greeks",
+   "Phoenicians",
+   "Persians",
+   "Romans"
+  ],
+  "correct_answer": "Greeks",
+  "acceptable_answers": [],
+  "explanation": "This is Cyrene. Greek settlers, probably from the island we now call Santorini, founded it. The Romans came much later.",
+  "hint": "They came from an island in the Aegean Sea.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The city grew rich by selling a plant called silphium. What was it used for?",
+   "options": [
+    "Paper",
+    "Ropes",
+    "Blue dye",
+    "Medicine"
+   ],
+   "correct_answer": "Medicine",
+   "acceptable_answers": [],
+   "explanation": "Silphium was a medicinal plant. The city also sold horses.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 768,
+   "author": "Maher27777",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cyrene8.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0001151_012badf7.jpg"
+  },
+  "source": {
+   "title": "Cyrene, Libya",
+   "url": "https://en.wikipedia.org/wiki/Cyrene,_Libya"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "تقع هذه الآثار في شرق ليبيا، فمن أسّس المدينة في القرن السابع قبل الميلاد؟",
+   "options": [
+    "الإغريق",
+    "الفينيقيون",
+    "الفرس",
+    "الرومان"
+   ],
+   "correct_answer": "الإغريق",
+   "acceptable_answers": [],
+   "explanation": "هذه قورينا (شحات)، أسّسها مستوطنون إغريق يُرجّح أنهم جاؤوا من جزيرة سانتوريني الحالية، ثم جاء الرومان بعدهم بزمن طويل.",
+   "hint": "جاؤوا من جزيرة في بحر إيجة.",
+   "bonus": {
+    "question": "اغتنت المدينة من بيع نبات اسمه السلفيوم، ففيمَ كان يُستخدم؟",
+    "options": [
+     "الورق",
+     "الحبال",
+     "الصبغة الزرقاء",
+     "الدواء"
+    ],
+    "correct_answer": "الدواء",
+    "acceptable_answers": [],
+    "explanation": "كان السلفيوم نباتًا طبيًا، وكانت المدينة تبيع الخيول أيضًا."
+   }
+  }
+ },
+ {
+  "id": "P0001152",
+  "points": 500,
+  "subject": "Sidi M'Cid Bridge",
+  "type": "text",
+  "question": "This bridge hangs high over the Rhumel River in Algeria's \"City of Bridges\". Which city is it?",
+  "options": [],
+  "correct_answer": "Constantine",
+  "acceptable_answers": [
+   "Qusantina",
+   "Qacentina",
+   "Kasantina",
+   "Constantine, Algeria"
+  ],
+  "explanation": "It is the Sidi M'Cid Bridge in Constantine. It opened in 1912 and is 164 metres long.",
+  "hint": "It has the name of a Roman emperor.",
+  "bonus": {
+   "type": "true_false",
+   "question": "When it was new, this was the highest bridge in the world.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "At 175 metres, it kept that record until 1929.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 756,
+   "author": "Yelles",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1_Pont_de_Sidi_M%27Cid.JPG",
+   "focus": [
+    0.2,
+    0.35
+   ],
+   "file": "P0001152_f9b2d188.jpg"
+  },
+  "source": {
+   "title": "Sidi M'Cid Bridge",
+   "url": "https://en.wikipedia.org/wiki/Sidi_M'Cid_Bridge"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "يعلو هذا الجسر وادي الرمال في «مدينة الجسور» الجزائرية، فما هي؟",
+   "options": [],
+   "correct_answer": "قسنطينة",
+   "acceptable_answers": [
+    "قسنطينه",
+    "مدينة قسنطينة",
+    "Constantine"
+   ],
+   "explanation": "هذا جسر سيدي مسيد في قسنطينة، افتُتح عام 1912 ويبلغ طوله 164 مترًا.",
+   "hint": "تحمل اسم إمبراطور روماني.",
+   "bonus": {
+    "question": "عندما كان جديدًا، كان هذا أعلى جسر في العالم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يبلغ ارتفاعه 175 مترًا، واحتفظ بالرقم القياسي حتى عام 1929."
+   }
+  }
+ },
+ {
+  "id": "P0001153",
+  "points": 500,
+  "subject": "Mshatta Facade",
+  "type": "multiple_choice",
+  "question": "This carved wall is from a desert palace in Jordan. In which city is it now a museum piece?",
+  "options": [
+   "London",
+   "Paris",
+   "Berlin",
+   "Istanbul"
+  ],
+  "correct_answer": "Berlin",
+  "acceptable_answers": [],
+  "explanation": "The Mshatta Facade comes from an 8th-century desert palace. It was set up in the Pergamon Museum in Berlin.",
+  "hint": "The city was once divided by a wall.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which dynasty built the palace?",
+   "options": [
+    "Fatimids",
+    "Ottomans",
+    "Umayyads",
+    "Mamluks"
+   ],
+   "correct_answer": "Umayyads",
+   "acceptable_answers": [],
+   "explanation": "It is one of the desert castles of the Umayyads in Jordan.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 752,
+   "author": "Raimond Spekking",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mschatta-Fassade_(Pergamonmuseum).jpg",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "file": "P0001153_e5ff380e.jpg"
+  },
+  "source": {
+   "title": "Mshatta Facade",
+   "url": "https://en.wikipedia.org/wiki/Mshatta_Facade"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "هذا الجدار المزخرف من قصر صحراوي في الأردن، ففي متاحف أي مدينة هو الآن؟",
+   "options": [
+    "لندن",
+    "باريس",
+    "برلين",
+    "إسطنبول"
+   ],
+   "correct_answer": "برلين",
+   "acceptable_answers": [],
+   "explanation": "واجهة قصر المشتى من قصر صحراوي من القرن الثامن، وقد أُقيمت في متحف بيرغامون في برلين.",
+   "hint": "كان جدار يقسم هذه المدينة يومًا ما.",
+   "bonus": {
+    "question": "أي دولة بنت هذا القصر؟",
+    "options": [
+     "الفاطميون",
+     "العثمانيون",
+     "الأمويون",
+     "المماليك"
+    ],
+    "correct_answer": "الأمويون",
+    "acceptable_answers": [],
+    "explanation": "هو أحد القصور الصحراوية للأمويين في الأردن."
+   }
+  }
+ },
+ {
+  "id": "P0001154",
+  "points": 500,
+  "subject": "Al Jahili Fort",
+  "type": "multiple_choice",
+  "question": "This fort in Al Ain was built in 1891. Which people was it meant to protect?",
+  "options": [
+   "Pearl divers",
+   "Pilgrims",
+   "Gold traders",
+   "Date palm farmers"
+  ],
+  "correct_answer": "Date palm farmers",
+  "acceptable_answers": [],
+  "explanation": "Sheikh Zayed bin Khalifa Al Nahyan built Al Jahili Fort to protect the farmers of the oasis.",
+  "hint": "Al Ain is far from the sea, but it has green oases.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In the 1950s this fort was a base for the Trucial Oman Scouts.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The fort served as one of their bases in 1955.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Ansari M Joshi",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_Up_Close.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "file": "P0001154_bdf95e03.jpg"
+  },
+  "source": {
+   "title": "Al Jahili Fort",
+   "url": "https://en.wikipedia.org/wiki/Al_Jahili_Fort"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "بُنيت هذه القلعة في العين عام 1891، فمن الذين بُنيت لحمايتهم؟",
+   "options": [
+    "الغواصون على اللؤلؤ",
+    "الحجاج",
+    "تجار الذهب",
+    "مزارعو النخيل"
+   ],
+   "correct_answer": "مزارعو النخيل",
+   "acceptable_answers": [],
+   "explanation": "بنى الشيخ زايد بن خليفة آل نهيان قلعة الجاهلي لحماية مزارعي الواحة.",
+   "hint": "العين بعيدة عن البحر لكن فيها واحات خضراء.",
+   "bonus": {
+    "question": "في خمسينيات القرن العشرين كانت هذه القلعة قاعدة لكشافة ساحل عُمان.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كانت القلعة إحدى قواعدهم عام 1955."
+   }
+  }
+ },
+ {
+  "id": "P0001155",
+  "points": 500,
+  "subject": "Hisham's Palace",
+  "type": "multiple_choice",
+  "question": "This Umayyad palace is famous for its huge mosaic floor. Near which Palestinian city are its ruins?",
+  "options": [
+   "Jericho",
+   "Nablus",
+   "Gaza",
+   "Hebron"
+  ],
+  "correct_answer": "Jericho",
+  "acceptable_answers": [],
+  "explanation": "Hisham's Palace lies 3 km north of Jericho. Its mosaic floor covers nearly 850 square metres.",
+  "hint": "It lies in the Jordan Valley, near the Dead Sea.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What may have destroyed the palace in 1033?",
+   "options": [
+    "A flood",
+    "An earthquake",
+    "A fire",
+    "A sandstorm"
+   ],
+   "correct_answer": "An earthquake",
+   "acceptable_answers": [],
+   "explanation": "People used the palace until the 11th century, when an earthquake may have brought it down.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Randa Fawzi",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hisham_Palace_in_Jericho2.jpg",
+   "focus": [
+    0.62,
+    0.6
+   ],
+   "file": "P0001155_99edd71f.jpg"
+  },
+  "source": {
+   "title": "Hisham's Palace",
+   "url": "https://en.wikipedia.org/wiki/Hisham's_Palace"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "يشتهر هذا القصر الأموي بأرضيته الفسيفسائية الضخمة، فقرب أي مدينة فلسطينية تقع آثاره؟",
+   "options": [
+    "أريحا",
+    "نابلس",
+    "غزة",
+    "الخليل"
+   ],
+   "correct_answer": "أريحا",
+   "acceptable_answers": [],
+   "explanation": "يقع قصر هشام على بعد 3 كيلومترات شمال أريحا، وتغطي فسيفساؤه نحو 850 مترًا مربعًا.",
+   "hint": "تقع في غور الأردن قرب البحر الميت.",
+   "bonus": {
+    "question": "ما الذي ربما دمّر القصر عام 1033؟",
+    "options": [
+     "فيضان",
+     "زلزال",
+     "حريق",
+     "عاصفة رملية"
+    ],
+    "correct_answer": "زلزال",
+    "acceptable_answers": [],
+    "explanation": "ظل القصر مستخدمًا حتى القرن الحادي عشر، ثم ربما هدمه زلزال."
+   }
+  }
+ },
+ {
+  "id": "P0001156",
+  "points": 500,
+  "subject": "Khor Rori",
+  "type": "multiple_choice",
+  "question": "Ships once left this harbour in Dhofar, Oman, with a precious cargo. What was it?",
+  "options": [
+   "Pearls",
+   "Frankincense",
+   "Silk",
+   "Copper"
+  ],
+  "correct_answer": "Frankincense",
+  "acceptable_answers": [],
+  "explanation": "Khor Rori was a harbour of the frankincense trade, and belongs to the World Heritage Site \"Land of Frankincense\".",
+  "hint": "People burn it for its smell.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was the ancient city at this harbour called?",
+   "options": [
+    "Sumhuram",
+    "Dilmun",
+    "Palmyra",
+    "Gerrha"
+   ],
+   "correct_answer": "Sumhuram",
+   "acceptable_answers": [],
+   "explanation": "The ruins of Sumhuram have been dug up since the 1950s.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 769,
+   "author": "Juozas Šalna",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Khor_Rori_1.jpg",
+   "focus": [
+    0.68,
+    0.42
+   ],
+   "file": "P0001156_f5a01626.jpg"
+  },
+  "source": {
+   "title": "Khor Rori",
+   "url": "https://en.wikipedia.org/wiki/Khor_Rori"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "كانت السفن تغادر هذا المرفأ في ظفار بعُمان محمّلة ببضاعة ثمينة، فما هي؟",
+   "options": [
+    "اللؤلؤ",
+    "اللبان",
+    "الحرير",
+    "النحاس"
+   ],
+   "correct_answer": "اللبان",
+   "acceptable_answers": [],
+   "explanation": "كان خور روري مرفأ لتجارة اللبان، وهو جزء من موقع التراث العالمي «أرض اللبان».",
+   "hint": "يحرقه الناس لرائحته الطيبة.",
+   "bonus": {
+    "question": "ما اسم المدينة القديمة التي قامت عند هذا المرفأ؟",
+    "options": [
+     "سمهرم",
+     "دلمون",
+     "تدمر",
+     "الجرهاء"
+    ],
+    "correct_answer": "سمهرم",
+    "acceptable_answers": [],
+    "explanation": "بدأ التنقيب عن آثار سمهرم في خمسينيات القرن العشرين."
+   }
+  }
+ },
+ {
+  "id": "P0001157",
+  "points": 500,
+  "subject": "Volubilis",
+  "type": "multiple_choice",
+  "question": "What made this Roman city in Morocco rich enough for grand houses with mosaic floors?",
+  "options": [
+   "Gold mines",
+   "Purple dye",
+   "Growing olives",
+   "Selling salt"
+  ],
+  "correct_answer": "Growing olives",
+  "acceptable_answers": [],
+  "explanation": "Volubilis owed its wealth mainly to olives. It stood on the far south-western border of the Roman Empire.",
+  "hint": "You can press oil from them.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The founder of the Idrisid dynasty of Morocco once lived here.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "In the late 8th century it became the seat of Idris ibn Abdallah.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Subhros",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Volubilis_Longshot_II.jpg",
+   "focus": [
+    0.75,
+    0.55
+   ],
+   "file": "P0001157_146cd1b1.jpg"
+  },
+  "source": {
+   "title": "Volubilis",
+   "url": "https://en.wikipedia.org/wiki/Volubilis"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "ما الذي جعل هذه المدينة الرومانية في المغرب غنية ببيوت فخمة ذات أرضيات فسيفسائية؟",
+   "options": [
+    "مناجم الذهب",
+    "الصبغة الأرجوانية",
+    "زراعة الزيتون",
+    "تجارة الملح"
+   ],
+   "correct_answer": "زراعة الزيتون",
+   "acceptable_answers": [],
+   "explanation": "جاء ثراء وليلي من الزيتون في المقام الأول، وكانت على الحدود الجنوبية الغربية للإمبراطورية الرومانية.",
+   "hint": "يُعصر منه الزيت.",
+   "bonus": {
+    "question": "عاش هنا يومًا مؤسس دولة الأدارسة في المغرب.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أصبحت في أواخر القرن الثامن مقرًا لإدريس بن عبد الله."
+   }
+  }
+ },
+ {
+  "id": "P0001158",
+  "points": 500,
+  "subject": "Chinguetti",
+  "type": "multiple_choice",
+  "question": "This old desert town in Mauritania is known for its stone houses. What else do visitors come to see?",
+  "options": [
+   "Hot springs",
+   "Roman baths",
+   "Gold mines",
+   "Ancient libraries"
+  ],
+  "correct_answer": "Ancient libraries",
+  "acceptable_answers": [],
+  "explanation": "Chinguetti was founded in the 13th century, and its ancient libraries still draw visitors.",
+  "hint": "Scholars would feel at home here.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The town grew rich from trade by sea.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was a centre of the caravan routes across the Sahara.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 686,
+   "author": "François COLIN",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chinguetti-Vue_Goblale_Vieille_ville.jpg",
+   "focus": [
+    0.48,
+    0.55
+   ],
+   "file": "P0001158_c873da10.jpg"
+  },
+  "source": {
+   "title": "Chinguetti",
+   "url": "https://en.wikipedia.org/wiki/Chinguetti"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "تُعرف هذه المدينة الصحراوية القديمة في موريتانيا ببيوتها الحجرية، فماذا يأتي الزوار لرؤيته أيضًا؟",
+   "options": [
+    "الينابيع الساخنة",
+    "الحمامات الرومانية",
+    "مناجم الذهب",
+    "المكتبات القديمة"
+   ],
+   "correct_answer": "المكتبات القديمة",
+   "acceptable_answers": [],
+   "explanation": "تأسست شنقيط في القرن الثالث عشر، وما زالت مكتباتها القديمة تجذب الزوار.",
+   "hint": "يحب العلماء هذا المكان.",
+   "bonus": {
+    "question": "ازدهرت المدينة بفضل التجارة البحرية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كانت مركزًا لطرق القوافل عبر الصحراء الكبرى."
+   }
+  }
  }
 ]

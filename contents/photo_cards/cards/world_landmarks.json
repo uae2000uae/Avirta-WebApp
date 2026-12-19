@@ -3620,5 +3620,1794 @@
     "explanation": "تقع سيجيريا في منطقة ماتالي بالمقاطعة الوسطى في سريلانكا."
    }
   }
+ },
+ {
+  "id": "P0001702",
+  "points": 300,
+  "subject": "Trevi Fountain",
+  "type": "multiple_choice",
+  "question": "What is this famous fountain in Rome called?",
+  "options": [
+   "Triton Fountain",
+   "Trevi Fountain",
+   "Fountain of the Four Rivers",
+   "Turtle Fountain"
+  ],
+  "correct_answer": "Trevi Fountain",
+  "acceptable_answers": [],
+  "explanation": "The Trevi Fountain was finished in 1762. It is the largest Baroque fountain in the world.",
+  "hint": "Visitors throw coins into it over their shoulder.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "About how old is this fountain?",
+   "options": [
+    "About 60 years",
+    "About 260 years",
+    "About 900 years",
+    "About 2,000 years"
+   ],
+   "correct_answer": "About 260 years",
+   "acceptable_answers": [],
+   "explanation": "It was built in the 18th century and finished in 1762.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 555,
+   "author": "NikonZ7II",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "file": "P0001702_fb8322d2.jpg"
+  },
+  "source": {
+   "title": "Trevi Fountain",
+   "url": "https://en.wikipedia.org/wiki/Trevi_Fountain"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "ما اسم هذه النافورة الشهيرة في روما؟",
+   "options": [
+    "نافورة تريتون",
+    "نافورة تريفي",
+    "نافورة الأنهار الأربعة",
+    "نافورة السلاحف"
+   ],
+   "correct_answer": "نافورة تريفي",
+   "acceptable_answers": [],
+   "explanation": "اكتملت نافورة تريفي عام 1762، وهي أكبر نافورة باروكية في العالم.",
+   "hint": "يرمي الزوار فيها العملات من فوق أكتافهم.",
+   "bonus": {
+    "question": "كم يبلغ عمر هذه النافورة تقريبًا؟",
+    "options": [
+     "نحو 60 عامًا",
+     "نحو 260 عامًا",
+     "نحو 900 عام",
+     "نحو 2000 عام"
+    ],
+    "correct_answer": "نحو 260 عامًا",
+    "acceptable_answers": [],
+    "explanation": "بُنيت في القرن الثامن عشر واكتملت عام 1762."
+   }
+  }
+ },
+ {
+  "id": "P0001703",
+  "points": 300,
+  "subject": "Mount Fuji",
+  "type": "text",
+  "question": "What is the name of this volcano, the highest mountain in its country?",
+  "options": [],
+  "correct_answer": "Mount Fuji",
+  "acceptable_answers": [
+   "Fuji",
+   "Fujisan",
+   "Fuji-san",
+   "Mt Fuji",
+   "Mt. Fuji",
+   "Fujiyama"
+  ],
+  "explanation": "Mount Fuji is the highest mountain in Japan. On clear days you can see it from Tokyo, 100 km away.",
+  "hint": "Japanese artists have painted it again and again.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This volcano has erupted within the last 100 years.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Its last eruption was in 1707 and 1708.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 686,
+   "author": "Midori",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lake_Kawaguchiko_Sakura_Mount_Fuji_3.JPG",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0001703_1080a050.jpg"
+  },
+  "source": {
+   "title": "Mount Fuji",
+   "url": "https://en.wikipedia.org/wiki/Mount_Fuji"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "ما اسم هذا البركان، وهو أعلى جبل في بلده؟",
+   "options": [],
+   "correct_answer": "جبل فوجي",
+   "acceptable_answers": [
+    "فوجي",
+    "فوجي ياما",
+    "جبل فوجى",
+    "Mount Fuji",
+    "Fuji"
+   ],
+   "explanation": "جبل فوجي أعلى جبل في اليابان، ويمكن رؤيته في الأيام الصافية من طوكيو على بعد 100 كيلومتر.",
+   "hint": "رسمه الفنانون اليابانيون مرة بعد مرة.",
+   "bonus": {
+    "question": "ثار هذا البركان خلال المئة عام الأخيرة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان آخر ثوران له بين عامي 1707 و1708."
+   }
+  }
+ },
+ {
+  "id": "P0001704",
+  "points": 300,
+  "subject": "Ha Long Bay",
+  "type": "multiple_choice",
+  "question": "Thousands of rocky islands rise from this famous bay. In which country is it?",
+  "options": [
+   "Thailand",
+   "Philippines",
+   "Vietnam",
+   "Indonesia"
+  ],
+  "correct_answer": "Vietnam",
+  "acceptable_answers": [],
+  "explanation": "This is Ha Long Bay in the north of Vietnam. Its islands are made of limestone.",
+  "hint": "Its capital is Hanoi.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the name Ha Long mean?",
+   "options": [
+    "Green water",
+    "Thousand islands",
+    "Sleeping giant",
+    "Descending dragon"
+   ],
+   "correct_answer": "Descending dragon",
+   "acceptable_answers": [],
+   "explanation": "In Vietnamese, the name means a dragon that is coming down.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 718,
+   "author": "Taewangkorea",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_in_2019.jpg",
+   "focus": [
+    0.3,
+    0.62
+   ],
+   "file": "P0001704_111c936a.jpg"
+  },
+  "source": {
+   "title": "Ha Long Bay",
+   "url": "https://en.wikipedia.org/wiki/Ha_Long_Bay"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "ترتفع آلاف الجزر الصخرية من هذا الخليج الشهير، ففي أي بلد يقع؟",
+   "options": [
+    "تايلاند",
+    "الفلبين",
+    "فيتنام",
+    "إندونيسيا"
+   ],
+   "correct_answer": "فيتنام",
+   "acceptable_answers": [],
+   "explanation": "هذا خليج ها لونغ في شمال فيتنام، وجزره من الحجر الجيري.",
+   "hint": "عاصمته هانوي.",
+   "bonus": {
+    "question": "ماذا يعني اسم ها لونغ؟",
+    "options": [
+     "الماء الأخضر",
+     "الألف جزيرة",
+     "العملاق النائم",
+     "التنين الهابط"
+    ],
+    "correct_answer": "التنين الهابط",
+    "acceptable_answers": [],
+    "explanation": "يعني الاسم بالفيتنامية تنينًا ينزل إلى الأسفل."
+   }
+  }
+ },
+ {
+  "id": "P0001705",
+  "points": 300,
+  "subject": "Space Needle",
+  "type": "multiple_choice",
+  "question": "Which American city has this tower, built for the 1962 World's Fair?",
+  "options": [
+   "Seattle",
+   "Chicago",
+   "Las Vegas",
+   "San Francisco"
+  ],
+  "correct_answer": "Seattle",
+  "acceptable_answers": [],
+  "explanation": "It is the Space Needle in Seattle. The tower is 184 metres high.",
+  "hint": "The city is in the state of Washington, in the far north-west.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The tower was built to stand up to strong earthquakes.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It can withstand an earthquake of up to magnitude 9.0.",
+   "points": 100
+  },
+  "photo": {
+   "width": 823,
+   "height": 1024,
+   "author": "Liza Phoenix",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Seattlecenterspaceneedle.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "file": "P0001705_6cff2a4c.jpg"
+  },
+  "source": {
+   "title": "Space Needle",
+   "url": "https://en.wikipedia.org/wiki/Space_Needle"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "أي مدينة أمريكية فيها هذا البرج الذي بُني لمعرض عام 1962 العالمي؟",
+   "options": [
+    "سياتل",
+    "شيكاغو",
+    "لاس فيغاس",
+    "سان فرانسيسكو"
+   ],
+   "correct_answer": "سياتل",
+   "acceptable_answers": [],
+   "explanation": "هذا برج سبيس نيدل (إبرة الفضاء) في سياتل، ويبلغ ارتفاعه 184 مترًا.",
+   "hint": "تقع في ولاية واشنطن في أقصى الشمال الغربي.",
+   "bonus": {
+    "question": "بُني هذا البرج ليتحمل الزلازل القوية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يمكنه تحمّل زلزال تصل قوته إلى 9 درجات."
+   }
+  }
+ },
+ {
+  "id": "P0001706",
+  "points": 300,
+  "subject": "Mount Kilimanjaro",
+  "type": "text",
+  "question": "This is the highest mountain in Africa. In which country does it stand?",
+  "options": [],
+  "correct_answer": "Tanzania",
+  "acceptable_answers": [
+   "United Republic of Tanzania",
+   "Tanzanya"
+  ],
+  "explanation": "Mount Kilimanjaro stands in Tanzania and is 5,895 metres high.",
+  "hint": "The island of Zanzibar belongs to this country too.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What kind of mountain is it?",
+   "options": [
+    "A sleeping volcano",
+    "A giant sand dune",
+    "A coral reef pushed up",
+    "A block of salt"
+   ],
+   "correct_answer": "A sleeping volcano",
+   "acceptable_answers": [],
+   "explanation": "It was formed by volcanoes more than two million years ago and is now dormant.",
+   "points": 100
+  },
+  "photo": {
+   "width": 800,
+   "height": 533,
+   "author": "Amoghavarsha JS amoghavarsha.com",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Elephants_at_Amboseli_national_park_against_Mount_Kilimanjaro.jpg",
+   "focus": [
+    0.45,
+    0.2
+   ],
+   "file": "P0001706_390b66a1.jpg"
+  },
+  "source": {
+   "title": "Mount Kilimanjaro",
+   "url": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "هذا أعلى جبل في أفريقيا، ففي أي بلد يقع؟",
+   "options": [],
+   "correct_answer": "تنزانيا",
+   "acceptable_answers": [
+    "تنزانيا المتحدة",
+    "تانزانيا",
+    "Tanzania"
+   ],
+   "explanation": "يقع جبل كليمنجارو في تنزانيا ويبلغ ارتفاعه 5895 مترًا.",
+   "hint": "جزيرة زنجبار تابعة لهذا البلد أيضًا.",
+   "bonus": {
+    "question": "ما نوع هذا الجبل؟",
+    "options": [
+     "بركان خامد",
+     "كثيب رملي عملاق",
+     "شعاب مرجانية مرفوعة",
+     "كتلة من الملح"
+    ],
+    "correct_answer": "بركان خامد",
+    "acceptable_answers": [],
+    "explanation": "تكوّن بفعل البراكين قبل أكثر من مليوني عام، وهو الآن خامد."
+   }
+  }
+ },
+ {
+  "id": "P0001707",
+  "points": 400,
+  "subject": "Terracotta Army",
+  "type": "multiple_choice",
+  "question": "These clay soldiers were made to guard a dead ruler. Who was he?",
+  "options": [
+   "Kublai Khan",
+   "Genghis Khan",
+   "Confucius",
+   "Qin Shi Huang"
+  ],
+  "correct_answer": "Qin Shi Huang",
+  "acceptable_answers": [],
+  "explanation": "The Terracotta Army was buried with Qin Shi Huang, the first emperor of China, about 210 BC.",
+  "hint": "He was the first emperor of China.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who found the clay army in 1974?",
+   "options": [
+    "Soldiers",
+    "Schoolchildren",
+    "Farmers",
+    "Train drivers"
+   ],
+   "correct_answer": "Farmers",
+   "acceptable_answers": [],
+   "explanation": "Local farmers near Xi'an came across the first figures.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 678,
+   "author": "xiquinhosilva",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg",
+   "focus": [
+    0.5,
+    0.75
+   ],
+   "file": "P0001707_20d902c4.jpg"
+  },
+  "source": {
+   "title": "Terracotta Army",
+   "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "صُنع هؤلاء الجنود من الطين لحراسة حاكم بعد موته، فمن هو؟",
+   "options": [
+    "قوبلاي خان",
+    "جنكيز خان",
+    "كونفوشيوس",
+    "تشين شي هوانغ"
+   ],
+   "correct_answer": "تشين شي هوانغ",
+   "acceptable_answers": [],
+   "explanation": "دُفن جيش التراكوتا مع تشين شي هوانغ، أول إمبراطور للصين، نحو عام 210 قبل الميلاد.",
+   "hint": "كان أول إمبراطور للصين.",
+   "bonus": {
+    "question": "من عثر على هذا الجيش الطيني عام 1974؟",
+    "options": [
+     "جنود",
+     "تلاميذ مدرسة",
+     "مزارعون",
+     "سائقو قطارات"
+    ],
+    "correct_answer": "مزارعون",
+    "acceptable_answers": [],
+    "explanation": "عثر مزارعون محليون قرب شيآن على أول التماثيل."
+   }
+  }
+ },
+ {
+  "id": "P0001708",
+  "points": 400,
+  "subject": "Giant's Causeway",
+  "type": "multiple_choice",
+  "question": "What made these thousands of six-sided stone columns on a northern coast?",
+  "options": [
+   "Workers with chisels",
+   "Volcanic lava that cooled",
+   "Waves and wind",
+   "Ice Age glaciers"
+  ],
+  "correct_answer": "Volcanic lava that cooled",
+  "acceptable_answers": [],
+  "explanation": "The Giant's Causeway is made of about 40,000 basalt columns, left by an ancient volcanic eruption.",
+  "hint": "Heat came first, then cold.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Where is this coast?",
+   "options": [
+    "Northern Ireland",
+    "Norway",
+    "Denmark",
+    "Canada"
+   ],
+   "correct_answer": "Northern Ireland",
+   "acceptable_answers": [],
+   "explanation": "It is in County Antrim, on the north coast of Northern Ireland.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "code poet on flickr.",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Causeway-code_poet-4.jpg",
+   "focus": [
+    0.45,
+    0.7
+   ],
+   "file": "P0001708_0f255781.jpg"
+  },
+  "source": {
+   "title": "Giant's Causeway",
+   "url": "https://en.wikipedia.org/wiki/Giant's_Causeway"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "ما الذي صنع آلاف الأعمدة الحجرية السداسية هذه على ساحل شمالي؟",
+   "options": [
+    "عمال بالأزاميل",
+    "حمم بركانية بردت",
+    "الأمواج والرياح",
+    "أنهار العصر الجليدي"
+   ],
+   "correct_answer": "حمم بركانية بردت",
+   "acceptable_answers": [],
+   "explanation": "يتكون ممر العمالقة من نحو 40 ألف عمود من البازلت خلّفها ثوران بركاني قديم.",
+   "hint": "جاءت الحرارة أولًا ثم البرودة.",
+   "bonus": {
+    "question": "أين يقع هذا الساحل؟",
+    "options": [
+     "أيرلندا الشمالية",
+     "النرويج",
+     "الدنمارك",
+     "كندا"
+    ],
+    "correct_answer": "أيرلندا الشمالية",
+    "acceptable_answers": [],
+    "explanation": "يقع في مقاطعة أنتريم على الساحل الشمالي لأيرلندا الشمالية."
+   }
+  }
+ },
+ {
+  "id": "P0001709",
+  "points": 400,
+  "subject": "Guggenheim Museum Bilbao",
+  "type": "multiple_choice",
+  "question": "Which architect designed this shiny, curving museum in northern Spain?",
+  "options": [
+   "Frank Gehry",
+   "Antoni Gaudí",
+   "Le Corbusier",
+   "I. M. Pei"
+  ],
+  "correct_answer": "Frank Gehry",
+  "acceptable_answers": [],
+  "explanation": "Frank Gehry designed the Guggenheim Museum in Bilbao. It opened in 1997 and changed that part of the city.",
+  "hint": "He was born in Canada and worked in the United States.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The museum stands beside a river.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was built next to the Nervión, the river that runs through Bilbao.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Naotake Murayama",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg",
+   "focus": [
+    0.48,
+    0.45
+   ],
+   "file": "P0001709_431df8a9.jpg"
+  },
+  "source": {
+   "title": "Guggenheim Museum Bilbao",
+   "url": "https://en.wikipedia.org/wiki/Guggenheim_Museum_Bilbao"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "أي مهندس معماري صمّم هذا المتحف اللامع المتموج في شمال إسبانيا؟",
+   "options": [
+    "فرانك غيري",
+    "أنطوني غاودي",
+    "لو كوربوزييه",
+    "آي إم باي"
+   ],
+   "correct_answer": "فرانك غيري",
+   "acceptable_answers": [],
+   "explanation": "صمّم فرانك غيري متحف غوغنهايم في بلباو، وافتُتح عام 1997 وغيّر ذلك الجزء من المدينة.",
+   "hint": "وُلد في كندا وعمل في الولايات المتحدة.",
+   "bonus": {
+    "question": "يقع المتحف بجانب نهر.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "بُني بجوار نهر نيرفيون الذي يمر في بلباو."
+   }
+  }
+ },
+ {
+  "id": "P0001710",
+  "points": 400,
+  "subject": "Gateway Arch",
+  "type": "text",
+  "question": "This 192-metre arch is the symbol of an American city on the Mississippi. Which city?",
+  "options": [],
+  "correct_answer": "St. Louis",
+  "acceptable_answers": [
+   "Saint Louis",
+   "St Louis",
+   "St. Louis, Missouri"
+  ],
+  "explanation": "The Gateway Arch in St. Louis honours the Americans who moved west. It was finished in 1965.",
+  "hint": "The city is in the state of Missouri and has the name of a French king.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What covers the outside of the arch?",
+   "options": [
+    "White marble",
+    "Glass",
+    "Aluminium",
+    "Stainless steel"
+   ],
+   "correct_answer": "Stainless steel",
+   "acceptable_answers": [],
+   "explanation": "The shiny skin of the arch is stainless steel.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 996,
+   "author": "St_Louis_night_expblend.jpg : Daniel Schwen derivative work: ← fetch comms",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:St_Louis_night_expblend_cropped.jpg",
+   "focus": [
+    0.28,
+    0.4
+   ],
+   "file": "P0001710_8aa798d6.jpg"
+  },
+  "source": {
+   "title": "Gateway Arch",
+   "url": "https://en.wikipedia.org/wiki/Gateway_Arch"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "هذا القوس الذي يبلغ ارتفاعه 192 مترًا رمز لمدينة أمريكية على نهر المسيسيبي، فما هي؟",
+   "options": [],
+   "correct_answer": "سانت لويس",
+   "acceptable_answers": [
+    "سانت لويس ميزوري",
+    "سينت لويس",
+    "سان لويس",
+    "St. Louis",
+    "Saint Louis"
+   ],
+   "explanation": "يخلّد قوس البوابة في سانت لويس ذكرى الأمريكيين الذين اتجهوا غربًا، واكتمل عام 1965.",
+   "hint": "تقع في ولاية ميزوري وتحمل اسم ملك فرنسي.",
+   "bonus": {
+    "question": "ما الذي يغطي القوس من الخارج؟",
+    "options": [
+     "الرخام الأبيض",
+     "الزجاج",
+     "الألومنيوم",
+     "الفولاذ المقاوم للصدأ"
+    ],
+    "correct_answer": "الفولاذ المقاوم للصدأ",
+    "acceptable_answers": [],
+    "explanation": "الغلاف اللامع للقوس من الفولاذ المقاوم للصدأ."
+   }
+  }
+ },
+ {
+  "id": "P0001711",
+  "points": 400,
+  "subject": "Faisal Mosque",
+  "type": "multiple_choice",
+  "question": "This great mosque in Islamabad has no dome. Which shape inspired its roof?",
+  "options": [
+   "A sailing ship",
+   "A mountain top",
+   "A Bedouin tent",
+   "An open book"
+  ],
+  "correct_answer": "A Bedouin tent",
+  "acceptable_answers": [],
+  "explanation": "A Turkish architect, Vedat Dalokay, gave the Faisal Mosque eight sloping sides like a Bedouin tent.",
+  "hint": "People in the Arabian desert know it well.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The mosque is named after a king of which country?",
+   "options": [
+    "Iraq",
+    "Saudi Arabia",
+    "Jordan",
+    "Morocco"
+   ],
+   "correct_answer": "Saudi Arabia",
+   "acceptable_answers": [],
+   "explanation": "King Faisal of Saudi Arabia paid for the building with a grant.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 644,
+   "author": "Ali Mujtaba",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ali_Mujtaba_WLM2017_FAISAL_MOSQUE_019.jpg",
+   "focus": [
+    0.55,
+    0.7
+   ],
+   "file": "P0001711_9c089008.jpg"
+  },
+  "source": {
+   "title": "Faisal Mosque",
+   "url": "https://en.wikipedia.org/wiki/Faisal_Mosque"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "ليس لهذا المسجد الكبير في إسلام آباد قبة، فأي شكل ألهم تصميم سقفه؟",
+   "options": [
+    "سفينة شراعية",
+    "قمة جبل",
+    "خيمة بدوية",
+    "كتاب مفتوح"
+   ],
+   "correct_answer": "خيمة بدوية",
+   "acceptable_answers": [],
+   "explanation": "أعطى المهندس التركي ودات دالوكاي مسجد فيصل ثمانية جوانب مائلة تشبه الخيمة البدوية.",
+   "hint": "يعرفه أهل صحراء الجزيرة العربية جيدًا.",
+   "bonus": {
+    "question": "يحمل المسجد اسم ملك أي بلد؟",
+    "options": [
+     "العراق",
+     "السعودية",
+     "الأردن",
+     "المغرب"
+    ],
+    "correct_answer": "السعودية",
+    "acceptable_answers": [],
+    "explanation": "موّل الملك فيصل ملك السعودية بناءه بمنحة."
+   }
+  }
+ },
+ {
+  "id": "P0001712",
+  "points": 400,
+  "subject": "Avenue of the Baobabs",
+  "type": "text",
+  "question": "This road between giant baobab trees is on a big island off Africa. Which island country is it?",
+  "options": [],
+  "correct_answer": "Madagascar",
+  "acceptable_answers": [
+   "Republic of Madagascar",
+   "Madagaskar"
+  ],
+  "explanation": "The Avenue of the Baobabs is near Morondava, in the west of Madagascar.",
+  "hint": "Lemurs live there.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The road between the trees is a modern paved highway.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is an unpaved road, Road No. 8.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 484,
+   "author": "Pat Hooper from Chicago, IL, USA",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Adansonia_grandidieri_Pat_Hooper.jpg",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "file": "P0001712_8ba6d238.jpg"
+  },
+  "source": {
+   "title": "Avenue of the Baobabs",
+   "url": "https://en.wikipedia.org/wiki/Avenue_of_the_Baobabs"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "يقع هذا الطريق بين أشجار الباوباب العملاقة في جزيرة كبيرة قرب أفريقيا، فما هذه الدولة الجزرية؟",
+   "options": [],
+   "correct_answer": "مدغشقر",
+   "acceptable_answers": [
+    "مدغشقر الجزيرة",
+    "مداغشقر",
+    "Madagascar"
+   ],
+   "explanation": "يقع ممر الباوباب قرب موروندافا في غرب مدغشقر.",
+   "hint": "يعيش فيها حيوان الليمور.",
+   "bonus": {
+    "question": "الطريق بين الأشجار طريق سريع حديث مرصوف.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "هو طريق ترابي غير مرصوف يحمل الرقم 8."
+   }
+  }
+ },
+ {
+  "id": "P0001713",
+  "points": 400,
+  "subject": "Meteora",
+  "type": "multiple_choice",
+  "question": "What are the buildings on top of these tall rocks in Greece?",
+  "options": [
+   "Royal palaces",
+   "Prisons",
+   "Watchtowers",
+   "Monasteries"
+  ],
+  "correct_answer": "Monasteries",
+  "acceptable_answers": [],
+  "explanation": "This is Meteora. Monks built 24 monasteries on the rocks, mostly from the 14th century on.",
+  "hint": "People came here to live in quiet, far from the world.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the name Meteora mean?",
+   "options": [
+    "Lofty",
+    "Silent",
+    "Holy",
+    "Broken"
+   ],
+   "correct_answer": "Lofty",
+   "acceptable_answers": [],
+   "explanation": "It means \"lofty\" or \"elevated\", and is related to the word \"meteor\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Stathis floros",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meteora%27s_monastery_2.jpg",
+   "focus": [
+    0.68,
+    0.68
+   ],
+   "file": "P0001713_a2697383.jpg"
+  },
+  "source": {
+   "title": "Meteora",
+   "url": "https://en.wikipedia.org/wiki/Meteora"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:08",
+  "ar": {
+   "question": "ما هذه المباني القائمة فوق الصخور العالية في اليونان؟",
+   "options": [
+    "قصور ملكية",
+    "سجون",
+    "أبراج مراقبة",
+    "أديرة"
+   ],
+   "correct_answer": "أديرة",
+   "acceptable_answers": [],
+   "explanation": "هذه ميتيورا، وقد بنى الرهبان 24 ديرًا فوق الصخور، معظمها منذ القرن الرابع عشر.",
+   "hint": "جاء الناس إليها ليعيشوا في هدوء بعيدًا عن العالم.",
+   "bonus": {
+    "question": "ماذا يعني اسم ميتيورا؟",
+    "options": [
+     "المرتفعة",
+     "الصامتة",
+     "المقدسة",
+     "المكسورة"
+    ],
+    "correct_answer": "المرتفعة",
+    "acceptable_answers": [],
+    "explanation": "يعني «المرتفعة» أو «السامية»، وهو قريب من كلمة «ميتيور» أي الشهاب."
+   }
+  }
+ },
+ {
+  "id": "P0001714",
+  "points": 400,
+  "subject": "Salar de Uyuni",
+  "type": "multiple_choice",
+  "question": "High in the Andes, this flat white land turns into a giant mirror after rain. What is it made of?",
+  "options": [
+   "Ice",
+   "Salt",
+   "White sand",
+   "Marble"
+  ],
+  "correct_answer": "Salt",
+  "acceptable_answers": [],
+  "explanation": "Salar de Uyuni in Bolivia is the largest salt flat in the world. Old lakes dried up and left it behind.",
+  "hint": "You use it in the kitchen.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which metal, used in batteries, lies under this place in large amounts?",
+   "options": [
+    "Copper",
+    "Nickel",
+    "Lithium",
+    "Zinc"
+   ],
+   "correct_answer": "Lithium",
+   "acceptable_answers": [],
+   "explanation": "The salty water under the crust is very rich in lithium.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Christopher Crouzet",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Reflection_on_the_Salar_de_Uyuni,_bolivia.jpg",
+   "focus": [
+    0.6,
+    0.62
+   ],
+   "file": "P0001714_027a0534.jpg"
+  },
+  "source": {
+   "title": "Salar de Uyuni",
+   "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:08",
+  "ar": {
+   "question": "في أعالي الأنديز تتحول هذه الأرض البيضاء المستوية إلى مرآة عملاقة بعد المطر، فممَّ تتكون؟",
+   "options": [
+    "الجليد",
+    "الملح",
+    "الرمل الأبيض",
+    "الرخام"
+   ],
+   "correct_answer": "الملح",
+   "acceptable_answers": [],
+   "explanation": "سالار دي أويوني في بوليفيا أكبر مسطح ملحي في العالم، خلّفته بحيرات قديمة جفّت.",
+   "hint": "تستخدمه في المطبخ.",
+   "bonus": {
+    "question": "أي معدن يُستخدم في البطاريات يوجد بكميات كبيرة تحت هذا المكان؟",
+    "options": [
+     "النحاس",
+     "النيكل",
+     "الليثيوم",
+     "الزنك"
+    ],
+    "correct_answer": "الليثيوم",
+    "acceptable_answers": [],
+    "explanation": "المياه المالحة تحت القشرة غنية جدًا بالليثيوم."
+   }
+  }
+ },
+ {
+  "id": "P0001715",
+  "points": 400,
+  "subject": "Paro Taktsang (Tiger's Nest)",
+  "type": "text",
+  "question": "The Tiger's Nest hangs on a cliff in a small kingdom in the Himalayas. Which country is it?",
+  "options": [],
+  "correct_answer": "Bhutan",
+  "acceptable_answers": [
+   "Kingdom of Bhutan",
+   "Butan"
+  ],
+  "explanation": "Paro Taktsang, the Tiger's Nest, is in the Paro valley of Bhutan. It was built in 1692 around a cave.",
+  "hint": "Its neighbours are India and China.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was built as a castle to keep enemies out.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is a Buddhist monastery.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 670,
+   "author": "Original: Nina R from Africa Derivative work: UnpetitproleX",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+   "focus": [
+    0.48,
+    0.5
+   ],
+   "file": "P0001715_72399edb.jpg"
+  },
+  "source": {
+   "title": "Paro Taktsang",
+   "url": "https://en.wikipedia.org/wiki/Paro_Taktsang"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:08",
+  "ar": {
+   "question": "يتشبث «عش النمر» بجرف في مملكة صغيرة في جبال الهيمالايا، فأي بلد هو؟",
+   "options": [],
+   "correct_answer": "بوتان",
+   "acceptable_answers": [
+    "مملكة بوتان",
+    "بهوتان",
+    "Bhutan"
+   ],
+   "explanation": "يقع بارو تاكتسانغ، أي عش النمر، في وادي بارو في بوتان، وقد بُني عام 1692 حول كهف.",
+   "hint": "جارتاه هما الهند والصين.",
+   "bonus": {
+    "question": "بُني ليكون قلعة تصدّ الأعداء.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "هو دير بوذي."
+   }
+  }
+ },
+ {
+  "id": "P0001716",
+  "points": 400,
+  "subject": "Lotus Temple",
+  "type": "text",
+  "question": "This temple looks like a flower with marble petals. In which capital city does it stand?",
+  "options": [],
+  "correct_answer": "New Delhi",
+  "acceptable_answers": [
+   "Delhi",
+   "New Delhi, India"
+  ],
+  "explanation": "It is the Lotus Temple in New Delhi. Fariborz Sahba designed it in the form of a half-open lotus, and it was dedicated in 1986.",
+  "hint": "The Taj Mahal is in the same country.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many marble-covered petals does the building have?",
+   "options": [
+    "5",
+    "27",
+    "127",
+    "270"
+   ],
+   "correct_answer": "27",
+   "acceptable_answers": [],
+   "explanation": "There are 27 petals, set in three rings of nine.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 593,
+   "author": "Vandelizer",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:LotusDelhi.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001716_92bb051e.jpg"
+  },
+  "source": {
+   "title": "Lotus Temple",
+   "url": "https://en.wikipedia.org/wiki/Lotus_Temple"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:08",
+  "ar": {
+   "question": "يشبه هذا المعبد زهرة بتلاتها من الرخام، ففي أي عاصمة يقع؟",
+   "options": [],
+   "correct_answer": "نيودلهي",
+   "acceptable_answers": [
+    "نيو دلهي",
+    "دلهي",
+    "نيودلهي الهند",
+    "New Delhi",
+    "Delhi"
+   ],
+   "explanation": "هذا معبد اللوتس في نيودلهي، صمّمه فريبرز صهبا على شكل زهرة لوتس نصف متفتحة، ودُشّن عام 1986.",
+   "hint": "يقع تاج محل في البلد نفسه.",
+   "bonus": {
+    "question": "كم بتلة مكسوة بالرخام في هذا المبنى؟",
+    "options": [
+     "5",
+     "27",
+     "127",
+     "270"
+    ],
+    "correct_answer": "27",
+    "acceptable_answers": [],
+    "explanation": "فيه 27 بتلة موزعة على ثلاث حلقات في كل منها تسع."
+   }
+  }
+ },
+ {
+  "id": "P0001717",
+  "points": 500,
+  "subject": "Registan",
+  "type": "text",
+  "question": "This square with three old Islamic schools was the heart of a Silk Road city. Which city?",
+  "options": [],
+  "correct_answer": "Samarkand",
+  "acceptable_answers": [
+   "Samarqand",
+   "Samarkand, Uzbekistan",
+   "Samarcand"
+  ],
+  "explanation": "The Registan is the great square of Samarkand in Uzbekistan. It was the heart of the Timurid Empire.",
+  "hint": "It was the capital of Timur, also called Tamerlane.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In the past, people gathered here to hear the ruler's announcements.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Huge copper pipes were blown to call the people together.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Registan_-_Gusjer.jpg : Gustavo Jeronimo from Aranjuez, Spain derivative work: MrPanyGoff",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:RegistanSquare_Samarkand.jpg",
+   "focus": [
+    0.8,
+    0.6
+   ],
+   "file": "P0001717_586895a8.jpg"
+  },
+  "source": {
+   "title": "Registan",
+   "url": "https://en.wikipedia.org/wiki/Registan"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:08",
+  "ar": {
+   "question": "كانت هذه الساحة بمدارسها الإسلامية الثلاث قلب مدينة على طريق الحرير، فما هي؟",
+   "options": [],
+   "correct_answer": "سمرقند",
+   "acceptable_answers": [
+    "سمرقند أوزبكستان",
+    "مدينة سمرقند",
+    "Samarkand"
+   ],
+   "explanation": "ريجستان هي الساحة الكبرى في سمرقند بأوزبكستان، وكانت قلب الدولة التيمورية.",
+   "hint": "كانت عاصمة تيمورلنك.",
+   "bonus": {
+    "question": "كان الناس في الماضي يجتمعون هنا لسماع بيانات الحاكم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كانت تُنفخ أبواق نحاسية ضخمة لجمع الناس."
+   }
+  }
+ },
+ {
+  "id": "P0001718",
+  "points": 500,
+  "subject": "Millau Viaduct",
+  "type": "multiple_choice",
+  "question": "Which British architect helped design this very high road bridge in the south of France?",
+  "options": [
+   "Norman Foster",
+   "Richard Rogers",
+   "Christopher Wren",
+   "David Chipperfield"
+  ],
+  "correct_answer": "Norman Foster",
+  "acceptable_answers": [],
+  "explanation": "The Millau Viaduct was designed by the engineer Michel Virlogeux and the architect Norman Foster. It opened in 2004.",
+  "hint": "His first name is also the word for a people who once conquered England.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How high is the bridge, from the valley floor to the top of its tallest mast?",
+   "options": [
+    "123 metres",
+    "343 metres",
+    "643 metres",
+    "943 metres"
+   ],
+   "correct_answer": "343 metres",
+   "acceptable_answers": [],
+   "explanation": "At 343 metres it was the tallest bridge in the world when it opened.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 530,
+   "author": "Stefan Krause, Germany",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Creissels_et_Viaduct_de_Millau.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "edited": "cropped",
+   "file": "P0001718_1d65a51d.jpg"
+  },
+  "source": {
+   "title": "Millau Viaduct",
+   "url": "https://en.wikipedia.org/wiki/Millau_Viaduct"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:08",
+  "ar": {
+   "question": "أي مهندس معماري بريطاني شارك في تصميم هذا الجسر الشاهق في جنوب فرنسا؟",
+   "options": [
+    "نورمان فوستر",
+    "ريتشارد روجرز",
+    "كريستوفر رن",
+    "ديفيد تشيبرفيلد"
+   ],
+   "correct_answer": "نورمان فوستر",
+   "acceptable_answers": [],
+   "explanation": "صمّم جسر ميلو المهندس ميشيل فيرلوجو والمعماري نورمان فوستر، وافتُتح عام 2004.",
+   "hint": "اسمه الأول يذكّر بشعب غزا إنجلترا قديمًا.",
+   "bonus": {
+    "question": "كم يبلغ ارتفاع الجسر من قاع الوادي إلى أعلى أبراجه؟",
+    "options": [
+     "123 مترًا",
+     "343 مترًا",
+     "643 مترًا",
+     "943 مترًا"
+    ],
+    "correct_answer": "343 مترًا",
+    "acceptable_answers": [],
+    "explanation": "يبلغ 343 مترًا، وكان أعلى جسر في العالم عند افتتاحه."
+   }
+  }
+ },
+ {
+  "id": "P0001719",
+  "points": 500,
+  "subject": "Cathedral of Brasília",
+  "type": "text",
+  "question": "This crown-shaped cathedral stands in a capital city planned from nothing. Which city?",
+  "options": [],
+  "correct_answer": "Brasília",
+  "acceptable_answers": [
+   "Brasilia",
+   "Brasilia, Brazil"
+  ],
+  "explanation": "It is the Cathedral of Brasília, designed by Oscar Niemeyer and dedicated in 1970.",
+  "hint": "It is in South America, and its name is like its country's.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Its architect came from Portugal.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Oscar Niemeyer was Brazilian.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 956,
+   "author": "Tissiana de A. de Souza",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitana_de_Brasilia.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001719_658a1863.jpg"
+  },
+  "source": {
+   "title": "Cathedral of Brasília",
+   "url": "https://en.wikipedia.org/wiki/Cathedral_of_Brasília"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:08",
+  "ar": {
+   "question": "تقع هذه الكاتدرائية الشبيهة بالتاج في عاصمة خُطّطت من الصفر، فما هي؟",
+   "options": [],
+   "correct_answer": "برازيليا",
+   "acceptable_answers": [
+    "برازيليا البرازيل",
+    "برازيلية",
+    "Brasilia",
+    "Brasília"
+   ],
+   "explanation": "هذه كاتدرائية برازيليا، صمّمها أوسكار نيماير ودُشّنت عام 1970.",
+   "hint": "تقع في أمريكا الجنوبية واسمها قريب من اسم بلدها.",
+   "bonus": {
+    "question": "جاء مهندسها المعماري من البرتغال.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان أوسكار نيماير برازيليًا."
+   }
+  }
+ },
+ {
+  "id": "P0001720",
+  "points": 500,
+  "subject": "Persepolis",
+  "type": "multiple_choice",
+  "question": "Whose army captured this Persian royal city in 330 BC, shortly before it burned?",
+  "options": [
+   "Julius Caesar",
+   "Genghis Khan",
+   "Hannibal",
+   "Alexander the Great"
+  ],
+  "correct_answer": "Alexander the Great",
+  "acceptable_answers": [],
+  "explanation": "Persepolis was the ceremonial capital of the first Persian Empire. It burned soon after the army of Alexander the Great took it.",
+  "hint": "He came from Macedonia.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The stone reliefs on the stairs show people doing what?",
+   "options": [
+    "Hunting lions",
+    "Rowing ships",
+    "Building pyramids",
+    "Bringing gifts to the king"
+   ],
+   "correct_answer": "Bringing gifts to the king",
+   "acceptable_answers": [],
+   "explanation": "They show people from all over the empire coming with presents.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 678,
+   "author": "Laurens R. Krol",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001720_cc5e1aa7.jpg"
+  },
+  "source": {
+   "title": "Persepolis",
+   "url": "https://en.wikipedia.org/wiki/Persepolis"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:08",
+  "ar": {
+   "question": "جيش من استولى على هذه المدينة الملكية الفارسية عام 330 قبل الميلاد قبيل احتراقها؟",
+   "options": [
+    "يوليوس قيصر",
+    "جنكيز خان",
+    "حنبعل",
+    "الإسكندر الأكبر"
+   ],
+   "correct_answer": "الإسكندر الأكبر",
+   "acceptable_answers": [],
+   "explanation": "كانت برسبوليس العاصمة الاحتفالية للإمبراطورية الفارسية الأولى، واحترقت بعد أن استولى عليها جيش الإسكندر الأكبر.",
+   "hint": "جاء من مقدونيا.",
+   "bonus": {
+    "question": "ماذا يفعل الناس في النقوش الحجرية على الدرج؟",
+    "options": [
+     "يصطادون الأسود",
+     "يجدّفون في السفن",
+     "يبنون الأهرامات",
+     "يقدّمون الهدايا للملك"
+    ],
+    "correct_answer": "يقدّمون الهدايا للملك",
+    "acceptable_answers": [],
+    "explanation": "تُظهر أناسًا من أنحاء الإمبراطورية قادمين بالهدايا."
+   }
+  }
+ },
+ {
+  "id": "P0001721",
+  "points": 500,
+  "subject": "Himeji Castle",
+  "type": "multiple_choice",
+  "question": "Japan's Himeji Castle has the nickname of a white bird. Which bird?",
+  "options": [
+   "Dove",
+   "Heron",
+   "Swan",
+   "Owl"
+  ],
+  "correct_answer": "Heron",
+  "acceptable_answers": [],
+  "explanation": "It is called the White Heron (or White Egret) Castle, because it looks like a bird taking flight.",
+  "hint": "This bird has long legs and catches fish.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The castle was destroyed in the Second World War and rebuilt.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It survived the bombing of the city, and also the great earthquake of 1995.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Seattleite7",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Himeji_Castle_with_cherry_blossoms_from_front.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001721_ae5d4cf8.jpg"
+  },
+  "source": {
+   "title": "Himeji Castle",
+   "url": "https://en.wikipedia.org/wiki/Himeji_Castle"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:08",
+  "ar": {
+   "question": "لقلعة هيميجي اليابانية لقب مأخوذ من طائر أبيض، فما هو؟",
+   "options": [
+    "الحمامة",
+    "مالك الحزين",
+    "البجعة",
+    "البومة"
+   ],
+   "correct_answer": "مالك الحزين",
+   "acceptable_answers": [],
+   "explanation": "تُسمى قلعة مالك الحزين الأبيض لأنها تشبه طائرًا يهمّ بالطيران.",
+   "hint": "طائر طويل الساقين يصطاد السمك.",
+   "bonus": {
+    "question": "دُمّرت القلعة في الحرب العالمية الثانية ثم أُعيد بناؤها.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "نجت من قصف المدينة، ومن الزلزال الكبير عام 1995 أيضًا."
+   }
+  }
+ },
+ {
+  "id": "P0001722",
+  "points": 500,
+  "subject": "Nazca lines",
+  "type": "multiple_choice",
+  "question": "How did ancient people draw this huge picture in the desert of Peru?",
+  "options": [
+   "They painted the rocks",
+   "They burned the grass",
+   "They took away the dark stones",
+   "They laid down white sand"
+  ],
+  "correct_answer": "They took away the dark stones",
+  "acceptable_answers": [],
+  "explanation": "The Nazca lines were made by removing the reddish pebbles on top, so that the lighter ground shows.",
+  "hint": "They added nothing to the ground.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The lines have lasted so long because the place is dry and has almost no wind.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The dry, calm and steady climate has kept them safe for about 2,000 years.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_49.JPG",
+   "focus": [
+    0.24,
+    0.25
+   ],
+   "file": "P0001722_53fdc947.jpg"
+  },
+  "source": {
+   "title": "Nazca lines",
+   "url": "https://en.wikipedia.org/wiki/Nazca_lines"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:08",
+  "ar": {
+   "question": "كيف رسم القدماء هذه الصورة الضخمة في صحراء بيرو؟",
+   "options": [
+    "دهنوا الصخور",
+    "أحرقوا العشب",
+    "أزالوا الحجارة الداكنة",
+    "فرشوا رملًا أبيض"
+   ],
+   "correct_answer": "أزالوا الحجارة الداكنة",
+   "acceptable_answers": [],
+   "explanation": "رُسمت خطوط نازكا بإزالة الحصى المائل إلى الحمرة من السطح، فظهرت الأرض الأفتح لونًا تحته.",
+   "hint": "لم يضيفوا شيئًا إلى الأرض.",
+   "bonus": {
+    "question": "بقيت الخطوط كل هذا الزمن لأن المكان جاف ويكاد يخلو من الرياح.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "حفظها المناخ الجاف الهادئ المستقر نحو 2000 عام."
+   }
+  }
+ },
+ {
+  "id": "P0001723",
+  "points": 500,
+  "subject": "Fallingwater",
+  "type": "multiple_choice",
+  "question": "Which American architect built this house over a waterfall?",
+  "options": [
+   "Frank Gehry",
+   "Louis Kahn",
+   "Philip Johnson",
+   "Frank Lloyd Wright"
+  ],
+  "correct_answer": "Frank Lloyd Wright",
+  "acceptable_answers": [],
+  "explanation": "Frank Lloyd Wright designed Fallingwater in Pennsylvania in the 1930s as a weekend home for a rich family.",
+  "hint": "He has three names, and the first one is Frank.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How did the family who owned the house make their money?",
+   "options": [
+    "A department store",
+    "Oil wells",
+    "A car factory",
+    "Film studios"
+   ],
+   "correct_answer": "A department store",
+   "acceptable_answers": [],
+   "explanation": "Edgar Kaufmann owned a big department store in Pittsburgh.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 673,
+   "author": "lachrimae72",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fallingwater3.jpg",
+   "focus": [
+    0.72,
+    0.4
+   ],
+   "file": "P0001723_48bede4d.jpg"
+  },
+  "source": {
+   "title": "Fallingwater",
+   "url": "https://en.wikipedia.org/wiki/Fallingwater"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:08",
+  "ar": {
+   "question": "أي مهندس معماري أمريكي بنى هذا البيت فوق شلال؟",
+   "options": [
+    "فرانك غيري",
+    "لويس كان",
+    "فيليب جونسون",
+    "فرانك لويد رايت"
+   ],
+   "correct_answer": "فرانك لويد رايت",
+   "acceptable_answers": [],
+   "explanation": "صمّم فرانك لويد رايت بيت الشلال في بنسلفانيا في ثلاثينيات القرن العشرين ليكون بيت عطلات لأسرة ثرية.",
+   "hint": "اسمه من ثلاث كلمات، أولاها فرانك.",
+   "bonus": {
+    "question": "كيف جمعت الأسرة المالكة للبيت ثروتها؟",
+    "options": [
+     "متجر كبير",
+     "آبار نفط",
+     "مصنع سيارات",
+     "استوديوهات أفلام"
+    ],
+    "correct_answer": "متجر كبير",
+    "acceptable_answers": [],
+    "explanation": "كان إدغار كاوفمان يملك متجرًا كبيرًا متعدد الأقسام في بيتسبرغ."
+   }
+  }
+ },
+ {
+  "id": "P0001724",
+  "points": 500,
+  "subject": "Kailasa Temple, Ellora",
+  "type": "multiple_choice",
+  "question": "What is so special about the way this old temple at Ellora in India was made?",
+  "options": [
+   "It was cut out of a single rock",
+   "It was built without any tools",
+   "It was moved from another city",
+   "It was made of baked clay"
+  ],
+  "correct_answer": "It was cut out of a single rock",
+  "acceptable_answers": [],
+  "explanation": "The Kailasa Temple was carved down into a cliff, mostly in the 8th century. It was not built from blocks.",
+  "hint": "The workers took stone away instead of adding it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many cave temples and monasteries are there at Ellora?",
+   "options": [
+    "4",
+    "34",
+    "134",
+    "340"
+   ],
+   "correct_answer": "34",
+   "acceptable_answers": [],
+   "explanation": "The 34 caves belong to three religions: Hinduism, Buddhism and Jainism.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Rohit14400",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kailasa_Temple_at_Ellora_Caves.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0001724_ea12603f.jpg"
+  },
+  "source": {
+   "title": "Kailasa Temple, Ellora",
+   "url": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:08",
+  "ar": {
+   "question": "ما المميز في طريقة صنع هذا المعبد القديم في إلورا بالهند؟",
+   "options": [
+    "نُحت من صخرة واحدة",
+    "بُني دون أي أدوات",
+    "نُقل من مدينة أخرى",
+    "صُنع من الطين المشوي"
+   ],
+   "correct_answer": "نُحت من صخرة واحدة",
+   "acceptable_answers": [],
+   "explanation": "نُحت معبد كايلاسا في جرف صخري، معظمه في القرن الثامن، ولم يُبنَ من حجارة منفصلة.",
+   "hint": "كان العمال يزيلون الحجر بدل أن يضيفوه.",
+   "bonus": {
+    "question": "كم عدد المعابد والأديرة الكهفية في إلورا؟",
+    "options": [
+     "4",
+     "34",
+     "134",
+     "340"
+    ],
+    "correct_answer": "34",
+    "acceptable_answers": [],
+    "explanation": "تنتمي الكهوف الـ34 إلى ثلاث ديانات: الهندوسية والبوذية والجاينية."
+   }
+  }
+ },
+ {
+  "id": "P0001725",
+  "points": 500,
+  "subject": "Dancing House",
+  "type": "multiple_choice",
+  "question": "The architect first named this building in Prague after two film stars. Which pair?",
+  "options": [
+   "Laurel and Hardy",
+   "Bonnie and Clyde",
+   "Ginger and Fred",
+   "Tom and Jerry"
+  ],
+  "correct_answer": "Ginger and Fred",
+  "acceptable_answers": [],
+  "explanation": "The Dancing House looks like a couple dancing, so it was named after Ginger Rogers and Fred Astaire.",
+  "hint": "They were famous for dancing together.",
+  "bonus": {
+   "type": "true_false",
+   "question": "One of the two architects also designed the Guggenheim Museum in Bilbao.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Frank Gehry designed the Dancing House together with the Prague architect Vlado Milunić.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Danny Alexander Lettkemann, Architekt",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tanzendes_Haus_2023.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0001725_43485e78.jpg"
+  },
+  "source": {
+   "title": "Dancing House",
+   "url": "https://en.wikipedia.org/wiki/Dancing_House"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:08",
+  "ar": {
+   "question": "أطلق المهندس في البداية على هذا المبنى في براغ اسم نجمين سينمائيين، فمن هما؟",
+   "options": [
+    "لوريل وهاردي",
+    "بوني وكلايد",
+    "جينجر وفريد",
+    "توم وجيري"
+   ],
+   "correct_answer": "جينجر وفريد",
+   "acceptable_answers": [],
+   "explanation": "يبدو البيت الراقص كزوجين يرقصان، فسُمي على اسم جينجر روجرز وفريد أستير.",
+   "hint": "اشتهرا بالرقص معًا.",
+   "bonus": {
+    "question": "أحد المهندسين اللذين صمّما المبنى صمّم أيضًا متحف غوغنهايم في بلباو.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صمّم فرانك غيري البيت الراقص مع المهندس المقيم في براغ فلادو ميلونيتش."
+   }
+  }
+ },
+ {
+  "id": "P0001726",
+  "points": 500,
+  "subject": "Moeraki Boulders",
+  "type": "text",
+  "question": "These big round stones lie on a beach in the southern half of the world. In which country?",
+  "options": [],
+  "correct_answer": "New Zealand",
+  "acceptable_answers": [
+   "NZ",
+   "Aotearoa",
+   "Aotearoa New Zealand"
+  ],
+  "explanation": "The Moeraki Boulders lie on Koekohe Beach, on the Otago coast of New Zealand. Each is a natural ball of hardened mud.",
+  "hint": "The Lord of the Rings was filmed there.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Where did these stone balls come from?",
+   "options": [
+    "Out of soft rock on the coast",
+    "From a shipwreck",
+    "From a volcano far away",
+    "From outer space"
+   ],
+   "correct_answer": "Out of soft rock on the coast",
+   "acceptable_answers": [],
+   "explanation": "The sea wore away the mudstone around them and left them on the beach.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Beast from the Bush",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Moeraki_Boulders.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "file": "P0001726_e0a1ff74.jpg"
+  },
+  "source": {
+   "title": "Moeraki Boulders",
+   "url": "https://en.wikipedia.org/wiki/Moeraki_Boulders"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:08",
+  "ar": {
+   "question": "ترقد هذه الحجارة الكروية الكبيرة على شاطئ في النصف الجنوبي من العالم، ففي أي بلد؟",
+   "options": [],
+   "correct_answer": "نيوزيلندا",
+   "acceptable_answers": [
+    "نيوزلندا",
+    "نيوزيلاندا",
+    "نيوزلاندا",
+    "New Zealand"
+   ],
+   "explanation": "تقع صخور مويراكي على شاطئ كويكوهي على ساحل أوتاغو في نيوزيلندا، وكل منها كرة طبيعية من الطين المتصلّب.",
+   "hint": "صُوّر فيه فيلم «سيد الخواتم».",
+   "bonus": {
+    "question": "من أين جاءت هذه الكرات الحجرية؟",
+    "options": [
+     "من صخر لين على الساحل",
+     "من سفينة غارقة",
+     "من بركان بعيد",
+     "من الفضاء الخارجي"
+    ],
+    "correct_answer": "من صخر لين على الساحل",
+    "acceptable_answers": [],
+    "explanation": "جرف البحر الصخر الطيني من حولها وتركها على الشاطئ."
+   }
+  }
  }
 ]

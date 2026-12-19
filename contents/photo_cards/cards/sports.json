@@ -3538,5 +3538,1842 @@
     "explanation": "انضمت إلى اللجنة الأولمبية الدولية عام 1998، ثم شغلت منصب نائبة الرئيس بين 2012 و2016."
    }
   }
+ },
+ {
+  "id": "P0001577",
+  "points": 300,
+  "subject": "Bird's Nest (Beijing National Stadium)",
+  "type": "multiple_choice",
+  "question": "For which Summer Olympics was this stadium built?",
+  "options": [
+   "Tokyo 2020",
+   "Seoul 1988",
+   "Beijing 2008",
+   "Sydney 2000"
+  ],
+  "correct_answer": "Beijing 2008",
+  "acceptable_answers": [],
+  "explanation": "This is the National Stadium in Beijing, better known as the Bird's Nest. It was finished in June 2008, just before the Games.",
+  "hint": "These Games were held in China.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was used again for the Winter Olympics of 2022.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Beijing also hosted the 2022 Winter Olympics and Paralympics, and the stadium was used again.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 388,
+   "author": "CEphoto, Uwe Aranas",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_China_Beijing-National-Stadium-01.jpg",
+   "focus": [
+    0.7,
+    0.4
+   ],
+   "edited": "cropped",
+   "file": "P0001577_ad48c317.jpg"
+  },
+  "source": {
+   "title": "Beijing National Stadium",
+   "url": "https://en.wikipedia.org/wiki/Beijing_National_Stadium"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "لأيّ دورة ألعاب أولمبية صيفية بُني هذا الملعب؟",
+   "options": [
+    "طوكيو 2020",
+    "سيول 1988",
+    "بكين 2008",
+    "سيدني 2000"
+   ],
+   "correct_answer": "بكين 2008",
+   "acceptable_answers": [],
+   "explanation": "إنه الملعب الوطني في بكين المعروف بلقب «عش الطائر». اكتمل بناؤه في يونيو 2008 قبيل الألعاب.",
+   "hint": "أقيمت تلك الألعاب في الصين.",
+   "bonus": {
+    "question": "استُخدم مرة أخرى في الألعاب الأولمبية الشتوية عام 2022.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "استضافت بكين أيضًا الألعاب الأولمبية والبارالمبية الشتوية عام 2022، واستُخدم الملعب من جديد."
+   }
+  }
+ },
+ {
+  "id": "P0001578",
+  "points": 300,
+  "subject": "Allianz Arena",
+  "type": "multiple_choice",
+  "question": "The outside of this German football stadium can change colour. In which city is it?",
+  "options": [
+   "Munich",
+   "Berlin",
+   "Dortmund",
+   "Hamburg"
+  ],
+  "correct_answer": "Munich",
+  "acceptable_answers": [],
+  "explanation": "This is the Allianz Arena in Munich. Bayern Munich has played its home games here since 2005.",
+  "hint": "The city is the capital of Bavaria.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is its shining outer shell made of?",
+   "options": [
+    "Painted glass bricks",
+    "Air-filled plastic cushions",
+    "Polished steel plates",
+    "Sheets of white marble"
+   ],
+   "correct_answer": "Air-filled plastic cushions",
+   "acceptable_answers": [],
+   "explanation": "The shell is made of inflated ETFE plastic panels that can be lit in different colours.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "2015 Michael 2015",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Allianz_Arena_2008-02-09.jpg",
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "edited": "name sign removed",
+   "file": "P0001578_6c451676.jpg"
+  },
+  "source": {
+   "title": "Allianz Arena",
+   "url": "https://en.wikipedia.org/wiki/Allianz_Arena"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "يمكن للواجهة الخارجية لهذا الملعب الألماني أن تغيّر لونها. في أيّ مدينة يقع؟",
+   "options": [
+    "ميونخ",
+    "برلين",
+    "دورتموند",
+    "هامبورغ"
+   ],
+   "correct_answer": "ميونخ",
+   "acceptable_answers": [],
+   "explanation": "إنه ملعب أليانز أرينا في ميونخ، ويلعب عليه بايرن ميونخ مبارياته منذ عام 2005.",
+   "hint": "المدينة هي عاصمة بافاريا.",
+   "bonus": {
+    "question": "مِمَّ صُنع غلافه الخارجي المضيء؟",
+    "options": [
+     "طوب زجاجي ملوّن",
+     "وسائد بلاستيكية منفوخة بالهواء",
+     "ألواح فولاذ مصقول",
+     "ألواح رخام أبيض"
+    ],
+    "correct_answer": "وسائد بلاستيكية منفوخة بالهواء",
+    "acceptable_answers": [],
+    "explanation": "يتكوّن الغلاف من ألواح بلاستيكية منفوخة من مادة ETFE يمكن إضاءتها بألوان مختلفة."
+   }
+  }
+ },
+ {
+  "id": "P0001579",
+  "points": 300,
+  "subject": "Polo",
+  "type": "multiple_choice",
+  "question": "What are the seven-minute periods of this game called?",
+  "options": [
+   "Innings",
+   "Frames",
+   "Sets",
+   "Chukkas"
+  ],
+  "correct_answer": "Chukkas",
+  "acceptable_answers": [],
+  "explanation": "This is polo. A match has four to eight chukkas of seven minutes, and the riders change horses between them.",
+  "hint": "The word begins with \"ch\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "Polo has never been an Olympic sport.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was played at the Olympic Games between 1900 and 1936.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Andreas Polo",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Varsity_Polo_2013.jpg",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "file": "P0001579_7fb1f6c0.jpg"
+  },
+  "source": {
+   "title": "Polo",
+   "url": "https://en.wikipedia.org/wiki/Polo"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "ماذا تُسمّى أشواط هذه اللعبة التي تستمر سبع دقائق؟",
+   "options": [
+    "إنينغ",
+    "فريم",
+    "سِت",
+    "تشوكا"
+   ],
+   "correct_answer": "تشوكا",
+   "acceptable_answers": [],
+   "explanation": "إنها رياضة البولو. تتكوّن المباراة من أربعة إلى ثمانية أشواط «تشوكا» مدة كل منها سبع دقائق، ويبدّل الفرسان خيولهم بينها.",
+   "hint": "كلمة تبدأ بحرف التاء.",
+   "bonus": {
+    "question": "لم تكن البولو يومًا رياضة أولمبية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "بل لُعبت في الألعاب الأولمبية بين عامي 1900 و1936."
+   }
+  }
+ },
+ {
+  "id": "P0001580",
+  "points": 300,
+  "subject": "Curling",
+  "type": "text",
+  "question": "In which winter sport do players slide this stone across the ice?",
+  "options": [],
+  "correct_answer": "Curling",
+  "acceptable_answers": [
+   "Curl",
+   "Ice curling",
+   "Kurling"
+  ],
+  "explanation": "This is curling. Team-mates sweep the ice with brooms to guide the stone towards the target, called the house.",
+  "hint": "The same English word can describe hair that is not straight.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What are the heavy stones made of?",
+   "options": [
+    "Marble",
+    "Iron",
+    "Hard rubber",
+    "Granite"
+   ],
+   "correct_answer": "Granite",
+   "acceptable_answers": [],
+   "explanation": "They are made of polished granite. Each team has eight of them.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 587,
+   "author": "Chase N.",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rock_on_the_button..jpg",
+   "focus": [
+    0.74,
+    0.45
+   ],
+   "file": "P0001580_0b8bedd9.jpg"
+  },
+  "source": {
+   "title": "Curling",
+   "url": "https://en.wikipedia.org/wiki/Curling"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "في أيّ رياضة شتوية يدفع اللاعبون هذا الحجر لينزلق على الجليد؟",
+   "options": [],
+   "correct_answer": "الكيرلنغ",
+   "acceptable_answers": [
+    "كيرلنغ",
+    "كيرلينج",
+    "الكيرلينغ",
+    "كيرلنج",
+    "الكيرلنج",
+    "Curling",
+    "Curl",
+    "Ice curling",
+    "Kurling"
+   ],
+   "explanation": "إنها رياضة الكيرلنغ. يكنس أفراد الفريق الجليد بالمكانس لتوجيه الحجر نحو الدائرة المستهدفة.",
+   "hint": "تشبه الكلمة الإنجليزية التي تصف تجعيد الشعر.",
+   "bonus": {
+    "question": "مِمَّ تُصنع الأحجار الثقيلة؟",
+    "options": [
+     "الرخام",
+     "الحديد",
+     "المطاط الصلب",
+     "الغرانيت"
+    ],
+    "correct_answer": "الغرانيت",
+    "acceptable_answers": [],
+    "explanation": "تُصنع من الغرانيت المصقول، ولكل فريق ثمانية أحجار."
+   }
+  }
+ },
+ {
+  "id": "P0001581",
+  "points": 300,
+  "subject": "Biathlon",
+  "type": "text",
+  "question": "Cross-country skiing and rifle shooting together: what is this winter sport called?",
+  "options": [],
+  "correct_answer": "Biathlon",
+  "acceptable_answers": [
+   "Biathalon",
+   "Biatlon",
+   "The biathlon"
+  ],
+  "explanation": "This is biathlon. It grew out of the ski patrols of soldiers in Scandinavia in the 19th century.",
+  "hint": "Its name starts with \"bi\", which means two.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Each round of shooting has a strict time limit.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "There is no time limit for shooting, but depending on the race a missed shot adds extra distance or extra time.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 655,
+   "author": "DVIDSHUB",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Starting_Glitch_Costs_Teela_in_2010_Winter_Olympics_Biathlon.jpg",
+   "focus": [
+    0.65,
+    0.68
+   ],
+   "file": "P0001581_515f9be8.jpg"
+  },
+  "source": {
+   "title": "Biathlon",
+   "url": "https://en.wikipedia.org/wiki/Biathlon"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "تزلج المسافات الطويلة مع الرماية بالبندقية: ما اسم هذه الرياضة الشتوية؟",
+   "options": [],
+   "correct_answer": "البياثلون",
+   "acceptable_answers": [
+    "بياثلون",
+    "البايثلون",
+    "بايثلون",
+    "البياتلون",
+    "Biathlon",
+    "Biathalon",
+    "Biatlon",
+    "The biathlon"
+   ],
+   "explanation": "إنها رياضة البياثلون، وقد نشأت من دوريات الجنود على الزلاجات في الدول الإسكندنافية في القرن التاسع عشر.",
+   "hint": "يبدأ اسمها بمقطع يعني «اثنان».",
+   "bonus": {
+    "question": "لكل جولة رماية حدّ زمني صارم.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لا يوجد حدّ زمني للرماية، لكن الطلقة الخاطئة تضيف مسافة أو وقتًا بحسب نوع السباق."
+   }
+  }
+ },
+ {
+  "id": "P0001582",
+  "points": 400,
+  "subject": "Panathenaic Stadium",
+  "type": "multiple_choice",
+  "question": "This stadium in Athens is the only one in the world built entirely of one material. Which?",
+  "options": [
+   "Granite",
+   "Marble",
+   "Limestone",
+   "Concrete"
+  ],
+  "correct_answer": "Marble",
+  "acceptable_answers": [],
+  "explanation": "This is the Panathenaic Stadium in Athens. It was rebuilt in marble by 144 AD on the site of an even older stadium.",
+  "hint": "Famous Greek statues were carved from it too.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The first modern Olympic Games were opened here.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The opening and closing ceremonies of the 1896 Olympics were held in this stadium.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 575,
+   "author": "Mister No",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Panathenaic_Stadium_-_panoramio_(1).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001582_502f3096.jpg"
+  },
+  "source": {
+   "title": "Panathenaic Stadium",
+   "url": "https://en.wikipedia.org/wiki/Panathenaic_Stadium"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "هذا الملعب في أثينا هو الوحيد في العالم المبني بالكامل من مادة واحدة. ما هي؟",
+   "options": [
+    "الغرانيت",
+    "الرخام",
+    "الحجر الجيري",
+    "الخرسانة"
+   ],
+   "correct_answer": "الرخام",
+   "acceptable_answers": [],
+   "explanation": "إنه ملعب باناثينايكو في أثينا. أُعيد بناؤه من الرخام بحلول عام 144م في موقع ملعب أقدم منه.",
+   "hint": "نُحتت منه أيضًا تماثيل يونانية شهيرة.",
+   "bonus": {
+    "question": "افتُتحت هنا أول ألعاب أولمبية حديثة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أقيم حفلا افتتاح واختتام أولمبياد 1896 في هذا الملعب."
+   }
+  }
+ },
+ {
+  "id": "P0001583",
+  "points": 400,
+  "subject": "Al Janoub Stadium",
+  "type": "multiple_choice",
+  "question": "Which famous architect designed this 2022 World Cup stadium in Al Wakrah, Qatar?",
+  "options": [
+   "Norman Foster",
+   "Jean Nouvel",
+   "Zaha Hadid",
+   "Santiago Calatrava"
+  ],
+  "correct_answer": "Zaha Hadid",
+  "acceptable_answers": [],
+  "explanation": "This is Al Janoub Stadium, opened in 2019. The Iraqi-British architect Zaha Hadid designed it together with other firms.",
+  "hint": "The architect was born in Iraq.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What inspired the shape of its curved roof?",
+   "options": [
+    "The sails of dhows",
+    "The wings of a falcon",
+    "The dunes of the desert",
+    "An open oyster shell"
+   ],
+   "correct_answer": "The sails of dhows",
+   "acceptable_answers": [],
+   "explanation": "The roof was inspired by the sails of the dhows that pearl divers of the region used.",
+   "points": 100
+  },
+  "photo": {
+   "width": 934,
+   "height": 522,
+   "author": "Palácio do Planalto from Brasilia, Brasil",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:28_10_2019_Visita_ao_est%C3%A1dio_de_futebol_Al_Janoub_(48977932316).jpg",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001583_96ce2274.jpg"
+  },
+  "source": {
+   "title": "Al Janoub Stadium",
+   "url": "https://en.wikipedia.org/wiki/Al_Janoub_Stadium"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "أيّ معماري شهير صمّم هذا الملعب من ملاعب مونديال 2022 في الوكرة بقطر؟",
+   "options": [
+    "نورمان فوستر",
+    "جان نوفيل",
+    "زها حديد",
+    "سانتياغو كالاترافا"
+   ],
+   "correct_answer": "زها حديد",
+   "acceptable_answers": [],
+   "explanation": "إنه استاد الجنوب الذي افتُتح عام 2019. صمّمته المعمارية العراقية البريطانية زها حديد بالتعاون مع شركات أخرى.",
+   "hint": "وُلد صاحب التصميم في العراق.",
+   "bonus": {
+    "question": "ما الذي ألهم شكل السقف المنحني؟",
+    "options": [
+     "أشرعة سفن الداو",
+     "جناحا الصقر",
+     "كثبان الصحراء",
+     "محارة مفتوحة"
+    ],
+    "correct_answer": "أشرعة سفن الداو",
+    "acceptable_answers": [],
+    "explanation": "استُلهم السقف من أشرعة سفن الداو التي استخدمها غواصو اللؤلؤ في المنطقة."
+   }
+  }
+ },
+ {
+  "id": "P0001584",
+  "points": 400,
+  "subject": "San Siro",
+  "type": "multiple_choice",
+  "question": "Two great rivals from the same city both made this stadium their home. Which two clubs?",
+  "options": [
+   "AC Milan and Inter",
+   "Juventus and Torino",
+   "Roma and Lazio",
+   "Genoa and Sampdoria"
+  ],
+  "correct_answer": "AC Milan and Inter",
+  "acceptable_answers": [],
+  "explanation": "This is the San Siro in Milan, shared by AC Milan and Inter. Its nickname is 'La Scala of football', after the city's opera house.",
+  "hint": "The city is also known for fashion and opera.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Its official name honours a footballer who won two World Cups.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It is officially the Stadio Giuseppe Meazza. He won the World Cup with Italy in 1934 and 1938.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Prelvini",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Stadio_Meazza_2021_3.jpg",
+   "focus": [
+    0.5,
+    0.28
+   ],
+   "file": "P0001584_9fb2c845.jpg"
+  },
+  "source": {
+   "title": "San Siro",
+   "url": "https://en.wikipedia.org/wiki/San_Siro"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "اتخذ غريمان كبيران من المدينة نفسها هذا الملعب بيتًا لهما. أيّ ناديين؟",
+   "options": [
+    "ميلان وإنتر",
+    "يوفنتوس وتورينو",
+    "روما ولاتسيو",
+    "جنوى وسامبدوريا"
+   ],
+   "correct_answer": "ميلان وإنتر",
+   "acceptable_answers": [],
+   "explanation": "إنه ملعب سان سيرو في ميلانو الذي تقاسمه ميلان وإنتر، ولقبه «لا سكالا كرة القدم» نسبةً إلى دار الأوبرا في المدينة.",
+   "hint": "تشتهر المدينة أيضًا بالأزياء والأوبرا.",
+   "bonus": {
+    "question": "يحمل اسمه الرسمي اسم لاعب فاز بكأس العالم مرتين.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "اسمه الرسمي «ستاديو جوزيبي مياتزا»، وقد فاز مياتزا بكأس العالم مع إيطاليا عامي 1934 و1938."
+   }
+  }
+ },
+ {
+  "id": "P0001585",
+  "points": 400,
+  "subject": "La Bombonera",
+  "type": "multiple_choice",
+  "question": "This stadium in Buenos Aires is nicknamed 'La Bombonera' for its shape. What does it mean?",
+  "options": [
+   "The beehive",
+   "The volcano",
+   "The soup bowl",
+   "The chocolate box"
+  ],
+  "correct_answer": "The chocolate box",
+  "acceptable_answers": [],
+  "explanation": "'La Bombonera' means the chocolate box. Its unusual shape gives it excellent acoustics, and the atmosphere is famous.",
+  "hint": "You might give one as a sweet present.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which club plays at home here?",
+   "options": [
+    "River Plate",
+    "Racing Club",
+    "Boca Juniors",
+    "San Lorenzo"
+   ],
+   "correct_answer": "Boca Juniors",
+   "acceptable_answers": [],
+   "explanation": "It is the home of Boca Juniors, in the La Boca district.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 648,
+   "author": "ProtoplasmaKid",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_del_Estadio_Alberto_J._Armando_%22La_Bombonera%22_01.jpg",
+   "focus": [
+    0.58,
+    0.5
+   ],
+   "edited": "club crest and adverts removed, cropped",
+   "file": "P0001585_3c719125.jpg"
+  },
+  "source": {
+   "title": "La Bombonera",
+   "url": "https://en.wikipedia.org/wiki/La_Bombonera"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "يُلقّب هذا الملعب في بوينس آيرس بـ«لا بومبونيرا» بسبب شكله. ما معنى اللقب؟",
+   "options": [
+    "خلية النحل",
+    "البركان",
+    "وعاء الحساء",
+    "علبة الشوكولاتة"
+   ],
+   "correct_answer": "علبة الشوكولاتة",
+   "acceptable_answers": [],
+   "explanation": "تعني «لا بومبونيرا» علبة الشوكولاتة. ويمنحه شكله غير المألوف صوتيات ممتازة، وأجواؤه شهيرة.",
+   "hint": "قد تقدّمها هدية حلوة.",
+   "bonus": {
+    "question": "أيّ نادٍ يلعب مبارياته هنا؟",
+    "options": [
+     "ريفر بليت",
+     "راسينغ",
+     "بوكا جونيورز",
+     "سان لورينزو"
+    ],
+    "correct_answer": "بوكا جونيورز",
+    "acceptable_answers": [],
+    "explanation": "إنه ملعب بوكا جونيورز في حي لا بوكا."
+   }
+  }
+ },
+ {
+  "id": "P0001586",
+  "points": 400,
+  "subject": "Skeleton",
+  "type": "text",
+  "question": "In which winter sport do athletes race down an ice track head first on a small sled?",
+  "options": [],
+  "correct_answer": "Skeleton",
+  "acceptable_answers": [
+   "Skeleton racing",
+   "Skeleton sled",
+   "Skeleton bobsled",
+   "Skelton"
+  ],
+  "explanation": "This is skeleton. The rider lies face down, head first, and can go faster than 130 km/h.",
+  "hint": "It is also the word for the bones of your body.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Two riders can share one sled in this sport.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The race always has a single rider, who starts with a run beside the sled.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 767,
+   "author": "jonwick04",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%A9part_de_skeleton_Amy_Williams.jpg",
+   "focus": [
+    0.38,
+    0.28
+   ],
+   "file": "P0001586_e45b9fe4.jpg"
+  },
+  "source": {
+   "title": "Skeleton (sport)",
+   "url": "https://en.wikipedia.org/wiki/Skeleton_(sport)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "في أيّ رياضة شتوية ينزلق المتسابق ورأسه إلى الأمام على زلاجة صغيرة؟",
+   "options": [],
+   "correct_answer": "السكيليتون",
+   "acceptable_answers": [
+    "سكيليتون",
+    "سكلتون",
+    "السكلتون",
+    "الزلاجات الصدرية",
+    "سكيلتون",
+    "Skeleton",
+    "Skeleton racing",
+    "Skeleton sled",
+    "Skeleton bobsled",
+    "Skelton"
+   ],
+   "explanation": "إنها رياضة السكيليتون. يستلقي المتسابق على بطنه ورأسه إلى الأمام، وقد تتجاوز سرعته 130 كم/س.",
+   "hint": "معنى الكلمة بالإنجليزية «الهيكل العظمي».",
+   "bonus": {
+    "question": "يمكن لمتسابقين اثنين أن يتشاركا زلاجة واحدة في هذه الرياضة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "السباق فردي دائمًا، ويبدأ المتسابق بالركض إلى جانب الزلاجة."
+   }
+  }
+ },
+ {
+  "id": "P0001587",
+  "points": 400,
+  "subject": "Steeplechase",
+  "type": "text",
+  "question": "Barriers and a pool of water: what is this running race, usually over 3000 metres, called?",
+  "options": [],
+  "correct_answer": "Steeplechase",
+  "acceptable_answers": [
+   "Steeple chase",
+   "3000m steeplechase",
+   "3000 metres steeplechase",
+   "The steeplechase"
+  ],
+  "explanation": "This is the steeplechase, an obstacle race on the running track. The usual distance is 3000 metres.",
+  "hint": "The first half of its English name is the pointed top of a church.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It took its name from a kind of horse race.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The name comes from the steeplechase in horse racing.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Augustas Didžgalvis",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Steeplechase_by_Augustas_Didzgalvis.jpg",
+   "focus": [
+    0.35,
+    0.3
+   ],
+   "file": "P0001587_3bc0e920.jpg"
+  },
+  "source": {
+   "title": "Steeplechase (athletics)",
+   "url": "https://en.wikipedia.org/wiki/Steeplechase_(athletics)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "حواجز وحفرة ماء: ما اسم سباق الجري هذا الذي تبلغ مسافته عادةً 3000 متر؟",
+   "options": [],
+   "correct_answer": "سباق الموانع",
+   "acceptable_answers": [
+    "الموانع",
+    "موانع",
+    "3000 متر موانع",
+    "سباق 3000 متر موانع",
+    "Steeplechase",
+    "Steeple chase",
+    "3000m steeplechase",
+    "3000 metres steeplechase",
+    "The steeplechase"
+   ],
+   "explanation": "إنه سباق الموانع على مضمار ألعاب القوى، ومسافته المعتادة 3000 متر.",
+   "hint": "الكلمة الثانية في اسمه مرادفة لكلمة «حواجز» وتبدأ بالألف واللام.",
+   "bonus": {
+    "question": "أخذ اسمه الإنجليزي من نوع من سباقات الخيل.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "جاء الاسم الإنجليزي steeplechase من سباق موانع الخيول."
+   }
+  }
+ },
+ {
+  "id": "P0001588",
+  "points": 400,
+  "subject": "Kendo",
+  "type": "text",
+  "question": "Fighters in this Japanese sport wear armour and use bamboo swords. What is it called?",
+  "options": [],
+  "correct_answer": "Kendo",
+  "acceptable_answers": [
+   "Kendou",
+   "Ken-do",
+   "Kendō"
+  ],
+  "explanation": "This is kendo. It comes from the sword training of the samurai, and the bamboo sword is called a shinai.",
+  "hint": "It rhymes with a famous video game company.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the name of this sport mean?",
+   "options": [
+    "Empty hand",
+    "Way of the sword",
+    "Gentle way",
+    "Dance of the warriors"
+   ],
+   "correct_answer": "Way of the sword",
+   "acceptable_answers": [],
+   "explanation": "In Japanese, 'ken' is the sword and 'do' is the way.",
+   "points": 100
+  },
+  "photo": {
+   "width": 830,
+   "height": 1024,
+   "author": "江戸村のとくぞう",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2022_All_Japan_Kendo_Championship_Tetsuhiko_Murakami4.jpg",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "edited": "cropped",
+   "file": "P0001588_f0c07334.jpg"
+  },
+  "source": {
+   "title": "Kendo",
+   "url": "https://en.wikipedia.org/wiki/Kendo"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "يرتدي المقاتلون في هذه الرياضة اليابانية دروعًا ويستخدمون سيوفًا من الخيزران. ما اسمها؟",
+   "options": [],
+   "correct_answer": "الكندو",
+   "acceptable_answers": [
+    "كندو",
+    "كيندو",
+    "الكيندو",
+    "Kendo",
+    "Kendou",
+    "Ken-do",
+    "Kendō"
+   ],
+   "explanation": "إنها رياضة الكندو المأخوذة من تدريبات الساموراي على السيف، ويُسمّى سيف الخيزران «شيناي».",
+   "hint": "اسمها على وزن «جودو».",
+   "bonus": {
+    "question": "ما معنى اسم هذه الرياضة؟",
+    "options": [
+     "اليد الخالية",
+     "طريق السيف",
+     "الطريق اللين",
+     "رقصة المحاربين"
+    ],
+    "correct_answer": "طريق السيف",
+    "acceptable_answers": [],
+    "explanation": "باليابانية «كِن» هو السيف و«دو» هو الطريق."
+   }
+  }
+ },
+ {
+  "id": "P0001589",
+  "points": 400,
+  "subject": "Lacrosse",
+  "type": "multiple_choice",
+  "question": "Players catch and throw the ball with a net on a stick. Who first played this sport?",
+  "options": [
+   "Farmers in Ireland",
+   "Native peoples of North America",
+   "Monks in France",
+   "Sailors in Australia"
+  ],
+  "correct_answer": "Native peoples of North America",
+  "acceptable_answers": [],
+  "explanation": "This is lacrosse, the oldest organised sport in North America. Its roots among the native peoples go back to the 12th century.",
+  "hint": "It was born on the continent of the maple leaf and the bald eagle.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The women's game allows the same hard body contact as the men's.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "In the women's game only stick-to-stick contact is allowed. The men may make body contact, so they wear helmets and pads.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1000,
+   "height": 667,
+   "author": "Szkandera Ondrej",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_Lacrosse_Player.jpg",
+   "focus": [
+    0.22,
+    0.35
+   ],
+   "edited": "cropped",
+   "file": "P0001589_d8864796.jpg"
+  },
+  "source": {
+   "title": "Lacrosse",
+   "url": "https://en.wikipedia.org/wiki/Lacrosse"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "يلتقط اللاعبون الكرة ويرمونها بشبكة على عصا. من لعب هذه الرياضة أولًا؟",
+   "options": [
+    "مزارعون في أيرلندا",
+    "السكان الأصليون لأمريكا الشمالية",
+    "رهبان في فرنسا",
+    "بحّارة في أستراليا"
+   ],
+   "correct_answer": "السكان الأصليون لأمريكا الشمالية",
+   "acceptable_answers": [],
+   "explanation": "إنها اللاكروس، أقدم رياضة منظمة في أمريكا الشمالية، وتعود جذورها لدى السكان الأصليين إلى القرن الثاني عشر.",
+   "hint": "وُلدت في قارة ورقة القيقب والنسر الأصلع.",
+   "bonus": {
+    "question": "تسمح لعبة السيدات بالاحتكاك الجسدي القوي نفسه المسموح به للرجال.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يُسمح في لعبة السيدات باحتكاك العصا بالعصا فقط، أما الرجال فيُسمح لهم بالاحتكاك الجسدي ولذلك يرتدون خوذات وواقيات."
+   }
+  }
+ },
+ {
+  "id": "P0001590",
+  "points": 400,
+  "subject": "FNB Stadium (Soccer City)",
+  "type": "multiple_choice",
+  "question": "The final of the 2010 World Cup was played here. What everyday African object does it look like?",
+  "options": [
+   "A drum",
+   "A woven basket",
+   "A calabash pot",
+   "A straw hut"
+  ],
+  "correct_answer": "A calabash pot",
+  "acceptable_answers": [],
+  "explanation": "This is Soccer City in Johannesburg. People call it 'The Calabash' because it looks like the African pot made from a gourd.",
+  "hint": "You could drink or eat from it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which two teams played the final here?",
+   "options": [
+    "Spain and Germany",
+    "Brazil and the Netherlands",
+    "Italy and France",
+    "Spain and the Netherlands"
+   ],
+   "correct_answer": "Spain and the Netherlands",
+   "acceptable_answers": [],
+   "explanation": "The Netherlands and Spain met in the 2010 final.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 504,
+   "author": "lumoplank",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Johannesburg-_Part_II_-_Johannesburg4245.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "name sign removed, cropped",
+   "file": "P0001590_e9da5fd1.jpg"
+  },
+  "source": {
+   "title": "FNB Stadium",
+   "url": "https://en.wikipedia.org/wiki/FNB_Stadium"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "أقيم هنا نهائي كأس العالم 2010. أيّ شيء أفريقي مألوف يشبهه هذا الملعب؟",
+   "options": [
+    "طبل",
+    "سلة منسوجة",
+    "وعاء القرع (الكالاباش)",
+    "كوخ من القش"
+   ],
+   "correct_answer": "وعاء القرع (الكالاباش)",
+   "acceptable_answers": [],
+   "explanation": "إنه ملعب سوكر سيتي في جوهانسبرغ، ويُلقّب بـ«الكالاباش» لأنه يشبه الوعاء الأفريقي المصنوع من القرع.",
+   "hint": "يمكنك أن تأكل أو تشرب منه.",
+   "bonus": {
+    "question": "أيّ منتخبين لعبا النهائي هنا؟",
+    "options": [
+     "إسبانيا وألمانيا",
+     "البرازيل وهولندا",
+     "إيطاليا وفرنسا",
+     "إسبانيا وهولندا"
+    ],
+    "correct_answer": "إسبانيا وهولندا",
+    "acceptable_answers": [],
+    "explanation": "التقت هولندا وإسبانيا في نهائي 2010."
+   }
+  }
+ },
+ {
+  "id": "P0001591",
+  "points": 400,
+  "subject": "Luge",
+  "type": "text",
+  "question": "Riders lie on their backs and race feet first down an ice track. What is this winter sport called?",
+  "options": [],
+  "correct_answer": "Luge",
+  "acceptable_answers": [
+   "Luge sled",
+   "Luging",
+   "Doubles luge",
+   "The luge"
+  ],
+  "explanation": "This is luge. One or two riders lie on a small sled, and they steer mostly with their calf muscles.",
+  "hint": "Its short name has four letters and starts with L.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How exactly are the races on artificial tracks timed?",
+   "options": [
+    "To a thousandth of a second",
+    "To a tenth of a second",
+    "To a hundredth of a second",
+    "To a full second"
+   ],
+   "correct_answer": "To a thousandth of a second",
+   "acceptable_answers": [],
+   "explanation": "On artificial tracks it is timed to the millisecond, which makes it one of the most precisely timed sports in the world.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 638,
+   "author": "The U.S. Army",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mortensen_and_Griffall.jpg",
+   "focus": [
+    0.52,
+    0.74
+   ],
+   "file": "P0001591_b95b3c56.jpg"
+  },
+  "source": {
+   "title": "Luge",
+   "url": "https://en.wikipedia.org/wiki/Luge"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "يستلقي المتسابقون على ظهورهم وينزلقون وأقدامهم إلى الأمام على مسار جليدي. ما اسم هذه الرياضة؟",
+   "options": [],
+   "correct_answer": "اللوج",
+   "acceptable_answers": [
+    "لوج",
+    "اللوغ",
+    "لوغ",
+    "الزحافات الثلجية",
+    "الزحافة",
+    "لوج مزدوج",
+    "Luge",
+    "Luge sled",
+    "Luging",
+    "Doubles luge",
+    "The luge"
+   ],
+   "explanation": "إنها رياضة اللوج. يستلقي متسابق أو اثنان على زلاجة صغيرة، ويوجّهانها غالبًا بعضلات الساقين.",
+   "hint": "اسمها قصير ويبدأ بحرف اللام.",
+   "bonus": {
+    "question": "ما دقة قياس الزمن في السباقات على المسارات الاصطناعية؟",
+    "options": [
+     "جزء من الألف من الثانية",
+     "جزء من العشرة من الثانية",
+     "جزء من المئة من الثانية",
+     "ثانية كاملة"
+    ],
+    "correct_answer": "جزء من الألف من الثانية",
+    "acceptable_answers": [],
+    "explanation": "على المسارات الاصطناعية يُقاس الزمن بالميلي ثانية، وهي من أدق الرياضات توقيتًا في العالم."
+   }
+  }
+ },
+ {
+  "id": "P0001592",
+  "points": 500,
+  "subject": "Juan Manuel Fangio",
+  "type": "text",
+  "question": "In the 1950s this Argentine won five Formula One world titles. Who is he?",
+  "options": [],
+  "correct_answer": "Juan Manuel Fangio",
+  "acceptable_answers": [
+   "Fangio",
+   "Juan Fangio",
+   "J. M. Fangio",
+   "Manuel Fangio"
+  ],
+  "explanation": "This is Juan Manuel Fangio, nicknamed 'El Maestro'. His five titles stayed the record for 46 years.",
+  "hint": "His last name begins with F, like the sport.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "With how many different teams did he win his titles?",
+   "options": [
+    "One",
+    "Two",
+    "Four",
+    "Three"
+   ],
+   "correct_answer": "Four",
+   "acceptable_answers": [],
+   "explanation": "He won with four different teams: Alfa Romeo, Maserati, Mercedes-Benz and Ferrari.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Bjørn Fjørtoft",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fangio_in_1955_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.22
+   ],
+   "file": "P0001592_02661bc6.jpg"
+  },
+  "source": {
+   "title": "Juan Manuel Fangio",
+   "url": "https://en.wikipedia.org/wiki/Juan_Manuel_Fangio"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "فاز هذا الأرجنتيني في الخمسينيات بخمسة ألقاب عالمية في الفورمولا 1. من هو؟",
+   "options": [],
+   "correct_answer": "خوان مانويل فانجيو",
+   "acceptable_answers": [
+    "فانجيو",
+    "فانخيو",
+    "خوان فانجيو",
+    "خوان مانويل فانخيو",
+    "Juan Manuel Fangio",
+    "Fangio",
+    "Juan Fangio",
+    "J. M. Fangio",
+    "Manuel Fangio"
+   ],
+   "explanation": "إنه خوان مانويل فانجيو الملقّب بـ«المايسترو». وبقيت ألقابه الخمسة رقمًا قياسيًا مدة 46 عامًا.",
+   "hint": "يبدأ اسم عائلته بحرف الفاء، مثل اسم هذه الرياضة.",
+   "bonus": {
+    "question": "مع كم فريق مختلف فاز بألقابه؟",
+    "options": [
+     "واحد",
+     "اثنان",
+     "أربعة",
+     "ثلاثة"
+    ],
+    "correct_answer": "أربعة",
+    "acceptable_answers": [],
+    "explanation": "فاز مع أربعة فرق مختلفة: ألفا روميو ومازيراتي ومرسيدس وفيراري."
+   }
+  }
+ },
+ {
+  "id": "P0001593",
+  "points": 500,
+  "subject": "Abebe Bikila",
+  "type": "text",
+  "question": "He won the Olympic marathon in Rome in 1960, running barefoot. Who is this Ethiopian?",
+  "options": [],
+  "correct_answer": "Abebe Bikila",
+  "acceptable_answers": [
+   "Bikila",
+   "Abebe",
+   "Abebe Bekila",
+   "Abebe Bikela"
+  ],
+  "explanation": "This is Abebe Bikila, the first Ethiopian to win an Olympic gold medal. He was a soldier of the Imperial Guard.",
+  "hint": "His initials are A. B.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which city did he win the Olympic marathon again in 1964?",
+   "options": [
+    "Mexico City",
+    "Tokyo",
+    "Munich",
+    "Melbourne"
+   ],
+   "correct_answer": "Tokyo",
+   "acceptable_answers": [],
+   "explanation": "He won again in Tokyo and became the first person to win the Olympic marathon twice in a row.",
+   "points": 100
+  },
+  "photo": {
+   "width": 722,
+   "height": 810,
+   "author": "Anefo Derivative work MagentaGreen",
+   "license": "CC BY-SA 3.0 nl",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Abebe_Bikila_1968_(b_retouched).jpg",
+   "focus": [
+    0.46,
+    0.12
+   ],
+   "edited": "cropped",
+   "file": "P0001593_7555c77f.jpg"
+  },
+  "source": {
+   "title": "Abebe Bikila",
+   "url": "https://en.wikipedia.org/wiki/Abebe_Bikila"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "فاز بماراثون أولمبياد روما 1960 وهو يركض حافي القدمين. من هذا الإثيوبي؟",
+   "options": [],
+   "correct_answer": "أبيبي بيكيلا",
+   "acceptable_answers": [
+    "بيكيلا",
+    "ابيبي بيكيلا",
+    "أبيبي",
+    "أبيبي بكيلا",
+    "Abebe Bikila",
+    "Bikila",
+    "Abebe",
+    "Abebe Bekila",
+    "Abebe Bikela"
+   ],
+   "explanation": "إنه أبيبي بيكيلا، أول إثيوبي يفوز بذهبية أولمبية، وكان جنديًا في الحرس الإمبراطوري.",
+   "hint": "يبدأ اسمه الأول بحرف الألف واسمه الثاني بحرف الباء.",
+   "bonus": {
+    "question": "في أيّ مدينة فاز مجددًا بالماراثون الأولمبي عام 1964؟",
+    "options": [
+     "مكسيكو سيتي",
+     "طوكيو",
+     "ميونخ",
+     "ملبورن"
+    ],
+    "correct_answer": "طوكيو",
+    "acceptable_answers": [],
+    "explanation": "فاز مجددًا في طوكيو وأصبح أول من يفوز بالماراثون الأولمبي مرتين متتاليتين."
+   }
+  }
+ },
+ {
+  "id": "P0001594",
+  "points": 500,
+  "subject": "Lev Yashin",
+  "type": "multiple_choice",
+  "question": "Fans called this goalkeeper of the 1950s and 1960s the 'Black Spider'. Who is he?",
+  "options": [
+   "Lev Yashin",
+   "Gordon Banks",
+   "Dino Zoff",
+   "Sepp Maier"
+  ],
+  "correct_answer": "Lev Yashin",
+  "acceptable_answers": [],
+  "explanation": "This is Lev Yashin of the Soviet Union. He even won the Ballon d'Or, very rare for a goalkeeper, and saved more than 150 penalties.",
+  "hint": "His first name means \"lion\" in Russian.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The famous kit that gave him his nickname was really black.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It only looked black. In truth it was a very dark blue.",
+   "points": 100
+  },
+  "photo": {
+   "width": 747,
+   "height": 996,
+   "author": "Kroon, Ron for Anefo",
+   "license": "CC BY-SA 3.0 nl",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:LevYashin.JPG",
+   "focus": [
+    0.42,
+    0.38
+   ],
+   "file": "P0001594_bc287290.jpg"
+  },
+  "source": {
+   "title": "Lev Yashin",
+   "url": "https://en.wikipedia.org/wiki/Lev_Yashin"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "أطلق المشجعون على حارس المرمى هذا في الخمسينيات والستينيات لقب «العنكبوت الأسود». من هو؟",
+   "options": [
+    "ليف ياشين",
+    "غوردون بانكس",
+    "دينو زوف",
+    "سيب ماير"
+   ],
+   "correct_answer": "ليف ياشين",
+   "acceptable_answers": [],
+   "explanation": "إنه السوفييتي ليف ياشين. فاز بالكرة الذهبية رغم أنه حارس مرمى، وتصدّى لأكثر من 150 ركلة جزاء.",
+   "hint": "يعني اسمه الأول «أسد» باللغة الروسية.",
+   "bonus": {
+    "question": "كان طقمه الشهير الذي منحه هذا اللقب أسود اللون حقًا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان يبدو أسود فقط، لكنه في الحقيقة أزرق داكن جدًا."
+   }
+  }
+ },
+ {
+  "id": "P0001595",
+  "points": 500,
+  "subject": "Bandy",
+  "type": "multiple_choice",
+  "question": "Skates and sticks, but a ball and no puck. What is this winter sport called?",
+  "options": [
+   "Ringette",
+   "Floorball",
+   "Shinty",
+   "Bandy"
+  ],
+  "correct_answer": "Bandy",
+  "acceptable_answers": [],
+  "explanation": "This is bandy. It is loved in Sweden and Russia, and its first rules were printed in England in 1882.",
+  "hint": "It has five letters and rhymes with \"candy\".",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How big is the ice field in this sport?",
+   "options": [
+    "About a tennis court",
+    "About a basketball court",
+    "About an ice hockey rink",
+    "About a football pitch"
+   ],
+   "correct_answer": "About a football pitch",
+   "acceptable_answers": [],
+   "explanation": "The field is 90 to 110 metres long, about the size of a football pitch and much larger than an ice hockey rink.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 762,
+   "author": "Arild Vågen",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kareby_IS-AIK,_13_mars_2015_32.jpg",
+   "focus": [
+    0.62,
+    0.62
+   ],
+   "file": "P0001595_0f9b3a20.jpg"
+  },
+  "source": {
+   "title": "Bandy",
+   "url": "https://en.wikipedia.org/wiki/Bandy"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "مزالج وعصي، لكن بكرة لا بقرص. ما اسم هذه الرياضة الشتوية؟",
+   "options": [
+    "الرينغيت",
+    "الفلوربول",
+    "الشينتي",
+    "الباندي"
+   ],
+   "correct_answer": "الباندي",
+   "acceptable_answers": [],
+   "explanation": "إنها رياضة الباندي المحبوبة في السويد وروسيا، ونُشرت أولى قواعدها في إنجلترا عام 1882.",
+   "hint": "يبدأ اسمها بحرف الباء.",
+   "bonus": {
+    "question": "ما مساحة ملعب الجليد في هذه الرياضة؟",
+    "options": [
+     "مثل ملعب التنس تقريبًا",
+     "مثل ملعب كرة السلة تقريبًا",
+     "مثل حلبة هوكي الجليد تقريبًا",
+     "مثل ملعب كرة القدم تقريبًا"
+    ],
+    "correct_answer": "مثل ملعب كرة القدم تقريبًا",
+    "acceptable_answers": [],
+    "explanation": "يبلغ طول الملعب من 90 إلى 110 أمتار، أي نحو ملعب كرة قدم وأكبر بكثير من حلبة هوكي الجليد."
+   }
+  }
+ },
+ {
+  "id": "P0001596",
+  "points": 500,
+  "subject": "Australian rules football",
+  "type": "multiple_choice",
+  "question": "Sleeveless shirts, an oval ball and 18 players in each team. Which sport is this?",
+  "options": [
+   "Gaelic football",
+   "Australian rules football",
+   "Rugby league",
+   "Rugby sevens"
+  ],
+  "correct_answer": "Australian rules football",
+  "acceptable_answers": [],
+  "explanation": "This is Australian rules football, or 'footy', played on an oval field that is often a cricket ground. Catching the ball cleanly from a kick is called a mark.",
+  "hint": "It comes from the land of the kangaroo.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many points is a kick between the two middle posts worth?",
+   "options": [
+    "6",
+    "1",
+    "3",
+    "10"
+   ],
+   "correct_answer": "6",
+   "acceptable_answers": [],
+   "explanation": "A kick between the two tall central posts is worth six points. Beside them it is only one.",
+   "points": 100
+  },
+  "photo": {
+   "width": 953,
+   "height": 1000,
+   "author": "Flickerd",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Archie_Smith.jpg",
+   "focus": [
+    0.13,
+    0.1
+   ],
+   "edited": "cropped",
+   "file": "P0001596_5761440b.jpg"
+  },
+  "source": {
+   "title": "Australian rules football",
+   "url": "https://en.wikipedia.org/wiki/Australian_rules_football"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "قمصان بلا أكمام وكرة بيضاوية و18 لاعبًا في كل فريق. أيّ رياضة هذه؟",
+   "options": [
+    "كرة القدم الغيلية",
+    "كرة القدم الأسترالية",
+    "دوري الرغبي",
+    "الرغبي السباعي"
+   ],
+   "correct_answer": "كرة القدم الأسترالية",
+   "acceptable_answers": [],
+   "explanation": "إنها كرة القدم الأسترالية، وتُلعب على ميدان بيضاوي هو غالبًا ملعب كريكت. ويُسمّى التقاط الكرة بعد ركلة «مارك».",
+   "hint": "جاءت من بلد الكنغر.",
+   "bonus": {
+    "question": "كم نقطة تساوي الركلة بين القائمين الأوسطين؟",
+    "options": [
+     "6",
+     "1",
+     "3",
+     "10"
+    ],
+    "correct_answer": "6",
+    "acceptable_answers": [],
+    "explanation": "الركلة بين القائمين الأوسطين الطويلين بست نقاط، وإلى جانبهما بنقطة واحدة فقط."
+   }
+  }
+ },
+ {
+  "id": "P0001597",
+  "points": 500,
+  "subject": "The Ashes urn",
+  "type": "multiple_choice",
+  "question": "This little urn stands for a famous cricket contest. Between which two countries?",
+  "options": [
+   "India and Pakistan",
+   "England and South Africa",
+   "England and Australia",
+   "Australia and New Zealand"
+  ],
+  "correct_answer": "England and Australia",
+  "acceptable_answers": [],
+  "explanation": "This is the Ashes urn. It was a gift to the English captain Ivo Bligh in Australia in 1882-83, and the series is called 'The Ashes'.",
+  "hint": "The two countries lie on opposite sides of the world.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was long believed to be inside it?",
+   "options": [
+    "Sand from a beach",
+    "Leaves of English tea",
+    "Ashes of a cricket bail",
+    "Soil from a cricket field"
+   ],
+   "correct_answer": "Ashes of a cricket bail",
+   "acceptable_answers": [],
+   "explanation": "It was long believed to hold the ashes of a bail, one of the small sticks on top of the wicket. The urn is only 10.5 cm tall.",
+   "points": 100
+  },
+  "photo": {
+   "width": 804,
+   "height": 1024,
+   "author": "danielgreef/ Dan",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ashes_Urn.jpg",
+   "focus": [
+    0.5,
+    0.36
+   ],
+   "edited": "cropped",
+   "file": "P0001597_7d78b3b0.jpg"
+  },
+  "source": {
+   "title": "The Ashes urn",
+   "url": "https://en.wikipedia.org/wiki/The_Ashes_urn"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "يرمز هذا الوعاء الصغير إلى منافسة كريكت شهيرة. بين أيّ بلدين؟",
+   "options": [
+    "الهند وباكستان",
+    "إنجلترا وجنوب أفريقيا",
+    "إنجلترا وأستراليا",
+    "أستراليا ونيوزيلندا"
+   ],
+   "correct_answer": "إنجلترا وأستراليا",
+   "acceptable_answers": [],
+   "explanation": "إنه وعاء «الرماد» (The Ashes). أُهدي إلى قائد منتخب إنجلترا إيفو بلاي في أستراليا في موسم 1882-1883، وتحمل السلسلة اسم «الرماد».",
+   "hint": "يقع البلدان على طرفين متقابلين من العالم.",
+   "bonus": {
+    "question": "ماذا ساد الاعتقاد طويلًا أنه يوجد بداخله؟",
+    "options": [
+     "رمل من أحد الشواطئ",
+     "أوراق شاي إنجليزي",
+     "رماد قطعة خشبية من لعبة الكريكت",
+     "تراب من ملعب كريكت"
+    ],
+    "correct_answer": "رماد قطعة خشبية من لعبة الكريكت",
+    "acceptable_answers": [],
+    "explanation": "ساد الاعتقاد طويلًا أنه يحوي رماد إحدى القطع الخشبية الصغيرة التي توضع فوق الويكيت. ولا يزيد ارتفاع الوعاء على 10.5 سنتيمترات."
+   }
+  }
+ },
+ {
+  "id": "P0001598",
+  "points": 500,
+  "subject": "Munich Olympic Stadium",
+  "type": "multiple_choice",
+  "question": "This stadium has a roof like a giant tent. For which Summer Olympics was it built?",
+  "options": [
+   "Munich 1972",
+   "Montreal 1976",
+   "Mexico City 1968",
+   "Rome 1960"
+  ],
+  "correct_answer": "Munich 1972",
+  "acceptable_answers": [],
+  "explanation": "This is the Olympic Stadium in Munich, the main venue of the 1972 Games. Bayern Munich later played here until 2005.",
+  "hint": "It stands in Germany.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A football World Cup final was also played here.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The final of the 1974 World Cup took place in this stadium.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 488,
+   "author": "Sandro Halank, Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2022-08-21_Olympiapark_M%C3%BCnchen_by_Sandro_Halank%E2%80%93025.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "edited": "cropped",
+   "file": "P0001598_88e3d607.jpg"
+  },
+  "source": {
+   "title": "Olympiastadion (Munich)",
+   "url": "https://en.wikipedia.org/wiki/Olympiastadion_(Munich)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "لهذا الملعب سقف يشبه خيمة عملاقة. لأيّ ألعاب أولمبية صيفية بُني؟",
+   "options": [
+    "ميونخ 1972",
+    "مونتريال 1976",
+    "مكسيكو سيتي 1968",
+    "روما 1960"
+   ],
+   "correct_answer": "ميونخ 1972",
+   "acceptable_answers": [],
+   "explanation": "إنه الملعب الأولمبي في ميونخ، الملعب الرئيسي لألعاب 1972. ولعب عليه بايرن ميونخ لاحقًا حتى عام 2005.",
+   "hint": "يقع في ألمانيا.",
+   "bonus": {
+    "question": "أقيم هنا أيضًا نهائي كأس العالم لكرة القدم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أقيم نهائي مونديال 1974 على هذا الملعب."
+   }
+  }
+ },
+ {
+  "id": "P0001599",
+  "points": 500,
+  "subject": "Pétanque",
+  "type": "text",
+  "question": "Metal balls are thrown close to a small target ball. What is this game from southern France called?",
+  "options": [],
+  "correct_answer": "Pétanque",
+  "acceptable_answers": [
+   "Petanque",
+   "Boules",
+   "Petanca",
+   "Boule"
+  ],
+  "explanation": "This is pétanque. Its rules were written down in La Ciotat in Provence at the start of the 20th century.",
+  "hint": "Its name begins with P and has eight letters.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the name of the game mean in the local dialect?",
+   "options": [
+    "Iron rain",
+    "Feet fixed to the ground",
+    "Little pig",
+    "Game of the old men"
+   ],
+   "correct_answer": "Feet fixed to the ground",
+   "acceptable_answers": [],
+   "explanation": "It comes from 'pè tancat', feet fixed: players throw with both feet on the ground inside a circle.",
+   "points": 100
+  },
+  "photo": {
+   "width": 860,
+   "height": 750,
+   "author": "No machine-readable author provided. Chauki assumed (based on copyright claims).",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Petzirkel.jpg",
+   "focus": [
+    0.62,
+    0.62
+   ],
+   "edited": "cropped",
+   "file": "P0001599_89abe282.jpg"
+  },
+  "source": {
+   "title": "Pétanque",
+   "url": "https://en.wikipedia.org/wiki/P%C3%A9tanque"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "تُرمى كرات معدنية قرب كرة هدف صغيرة. ما اسم هذه اللعبة من جنوب فرنسا؟",
+   "options": [],
+   "correct_answer": "البيتانك",
+   "acceptable_answers": [
+    "بيتانك",
+    "بيتونك",
+    "البيتونك",
+    "الكرة الحديدية",
+    "بول",
+    "Pétanque",
+    "Petanque",
+    "Boules",
+    "Petanca",
+    "Boule"
+   ],
+   "explanation": "إنها لعبة البيتانك التي وُضعت قواعدها في لا سيوتا بإقليم بروفانس في مطلع القرن العشرين.",
+   "hint": "يبدأ اسمها بحرف الباء.",
+   "bonus": {
+    "question": "ما معنى اسم اللعبة باللهجة المحلية؟",
+    "options": [
+     "مطر الحديد",
+     "القدمان ثابتتان على الأرض",
+     "الخنزير الصغير",
+     "لعبة كبار السن"
+    ],
+    "correct_answer": "القدمان ثابتتان على الأرض",
+    "acceptable_answers": [],
+    "explanation": "أصله «بي تانكات» أي القدمان ثابتتان، إذ يرمي اللاعب وقدماه على الأرض داخل دائرة."
+   }
+  }
+ },
+ {
+  "id": "P0001600",
+  "points": 500,
+  "subject": "Eau Rouge at Spa-Francorchamps",
+  "type": "multiple_choice",
+  "question": "On which racing circuit do drivers climb this famous steep bend?",
+  "options": [
+   "Monza",
+   "Silverstone",
+   "Suzuka",
+   "Spa-Francorchamps"
+  ],
+  "correct_answer": "Spa-Francorchamps",
+  "acceptable_answers": [],
+  "explanation": "This is the climb at Eau Rouge and Raidillon on the circuit of Spa-Francorchamps in Belgium. The first Grand Prix here was in 1925.",
+  "hint": "The circuit is in the country famous for waffles and chocolate.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The old circuit was about twice as long as the one after 1979.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The old track of about 14 km used public roads. In 1979 it was cut to about 7 km for safety.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 512,
+   "author": "Cutkiller2018",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kurve_Eau_Rouge-Raidillon.jpg",
+   "focus": [
+    0.5,
+    0.36
+   ],
+   "edited": "cropped, circuit name and adverts removed",
+   "file": "P0001600_0ff1086f.jpg"
+  },
+  "source": {
+   "title": "Circuit de Spa-Francorchamps",
+   "url": "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "في أيّ حلبة سباق يصعد السائقون هذا المنعطف الحاد الشهير؟",
+   "options": [
+    "مونزا",
+    "سيلفرستون",
+    "سوزوكا",
+    "سبا فرانكورشان"
+   ],
+   "correct_answer": "سبا فرانكورشان",
+   "acceptable_answers": [],
+   "explanation": "إنه صعود «أو روج» و«راديون» في حلبة سبا فرانكورشان في بلجيكا. أقيم أول سباق جائزة كبرى هنا عام 1925.",
+   "hint": "تقع الحلبة في بلد مشهور بالوافل والشوكولاتة.",
+   "bonus": {
+    "question": "كان طول الحلبة القديمة نحو ضعف طولها بعد عام 1979.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان طول المسار القديم نحو 14 كم على طرق عامة، ثم قُصّر عام 1979 إلى نحو 7 كم من أجل السلامة."
+   }
+  }
+ },
+ {
+  "id": "P0001601",
+  "points": 500,
+  "subject": "Caber toss",
+  "type": "multiple_choice",
+  "question": "Strong men throw this long tree trunk at the Highland Games in Scotland. What is the trunk called?",
+  "options": [
+   "Claymore",
+   "Caber",
+   "Sporran",
+   "Bothy"
+  ],
+  "correct_answer": "Caber",
+  "acceptable_answers": [],
+  "explanation": "It is called a caber, from a Gaelic word for a wooden beam. In Scotland it is usually made from a larch tree.",
+  "hint": "It rhymes with \"labour\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "The trunk can weigh as much as a grown man.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It is five to six metres long and weighs 40 to 70 kilograms.",
+   "points": 100
+  },
+  "photo": {
+   "width": 683,
+   "height": 1024,
+   "author": "L E X commons",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Highland_games_caber_toss_1.JPG",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "edited": "cropped",
+   "file": "P0001601_2874d6f8.jpg"
+  },
+  "source": {
+   "title": "Caber toss",
+   "url": "https://en.wikipedia.org/wiki/Caber_toss"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "يرمي الأقوياء جذع الشجرة الطويل هذا في ألعاب المرتفعات في اسكتلندا. ما اسم الجذع؟",
+   "options": [
+    "كلايمور",
+    "كيبر",
+    "سبوران",
+    "بوثي"
+   ],
+   "correct_answer": "كيبر",
+   "acceptable_answers": [],
+   "explanation": "يُسمّى «كيبر»، من كلمة غيلية تعني العارضة الخشبية، ويُصنع في اسكتلندا عادةً من شجر اللاركس.",
+   "hint": "أربعة أحرف أولها الكاف.",
+   "bonus": {
+    "question": "قد يزن الجذع مثل وزن رجل بالغ.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يبلغ طوله من خمسة إلى ستة أمتار، ووزنه من 40 إلى 70 كيلوغرامًا."
+   }
+  }
  }
 ]

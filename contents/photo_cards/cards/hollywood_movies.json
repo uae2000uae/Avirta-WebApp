@@ -3524,5 +3524,1770 @@
     "explanation": "كتب كوينتن تارانتينو الفيلم وأخرجه."
    }
   }
+ },
+ {
+  "id": "P0001328",
+  "points": 300,
+  "subject": "Free Willy",
+  "type": "text",
+  "question": "This is Keiko, an orca who became a film star in 1993. In which film?",
+  "options": [],
+  "correct_answer": "Free Willy",
+  "acceptable_answers": [
+   "Freewilly"
+  ],
+  "explanation": "Keiko played Willy in Free Willy (1993), the story of a boy who helps an orca to escape.",
+  "hint": "The title asks people to let the whale go.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What happened to Keiko after his film career?",
+   "options": [
+    "He was released into the ocean",
+    "He moved to a Tokyo zoo",
+    "He starred in ten more films",
+    "He lived in a Paris aquarium"
+   ],
+   "correct_answer": "He was released into the ocean",
+   "acceptable_answers": [],
+   "explanation": "He was flown to Iceland in 1998 and in 2002 became the first captive orca fully released into the ocean.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 686,
+   "author": "Author unknown",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:KeikoOrcaFreeWillyDec98.jpg",
+   "focus": [
+    0.72,
+    0.4
+   ],
+   "file": "P0001328_00ceeb1f.jpg"
+  },
+  "source": {
+   "title": "Keiko (orca)",
+   "url": "https://en.wikipedia.org/wiki/Keiko_(orca)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "هذا كيكو، حوت الأوركا الذي صار نجمًا سينمائيًا عام 1993. في أي فيلم؟",
+   "options": [],
+   "correct_answer": "فري ويلي",
+   "acceptable_answers": [
+    "تحرير ويلي",
+    "الحوت ويلي",
+    "حرروا ويلي",
+    "أنقذوا ويلي",
+    "Free Willy"
+   ],
+   "explanation": "أدى كيكو دور ويلي في فيلم «فري ويلي» (1993)، وهو قصة فتى يساعد حوت أوركا على الهرب.",
+   "hint": "يطلب العنوان إطلاق سراح الحوت.",
+   "bonus": {
+    "question": "ماذا حدث لكيكو بعد عمله في السينما؟",
+    "options": [
+     "أُطلق سراحه في المحيط",
+     "نُقل إلى حديقة في طوكيو",
+     "مثّل في عشرة أفلام أخرى",
+     "عاش في حوض أسماك بباريس"
+    ],
+    "correct_answer": "أُطلق سراحه في المحيط",
+    "acceptable_answers": [],
+    "explanation": "نُقل إلى آيسلندا عام 1998، وفي 2002 صار أول أوركا أسير يُطلق سراحه بالكامل في المحيط."
+   }
+  }
+ },
+ {
+  "id": "P0001329",
+  "points": 300,
+  "subject": "The Beach",
+  "type": "multiple_choice",
+  "question": "Which actor looked for paradise on this Thai beach in a film from 2000?",
+  "options": [
+   "Brad Pitt",
+   "Matt Damon",
+   "Leonardo DiCaprio",
+   "Johnny Depp"
+  ],
+  "correct_answer": "Leonardo DiCaprio",
+  "acceptable_answers": [],
+  "explanation": "Leonardo DiCaprio starred in The Beach (2000), filmed at Maya Bay on the island of Ko Phi Phi Le.",
+  "hint": "He had become world-famous three years earlier, on a sinking ship.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The film is based on a novel.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Beach is based on the 1996 novel by Alex Garland.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "User:Mikecleggphoto from www.travelanddestinations.com",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Maya_Bay,_Thailand_by_Mike_Clegg_Photography.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001329_65c3f805.jpg"
+  },
+  "source": {
+   "title": "Ko Phi Phi Le",
+   "url": "https://en.wikipedia.org/wiki/Ko_Phi_Phi_Le"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "أي ممثل بحث عن الجنة على هذا الشاطئ التايلاندي في فيلم من عام 2000؟",
+   "options": [
+    "براد بيت",
+    "مات ديمون",
+    "ليوناردو دي كابريو",
+    "جوني ديب"
+   ],
+   "correct_answer": "ليوناردو دي كابريو",
+   "acceptable_answers": [],
+   "explanation": "لعب ليوناردو دي كابريو بطولة فيلم «الشاطئ» (2000) الذي صُوّر في خليج مايا بجزيرة كو في في لي.",
+   "hint": "اشتهر عالميًا قبل ذلك بثلاث سنوات على سفينة تغرق.",
+   "bonus": {
+    "question": "الفيلم مأخوذ عن رواية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الفيلم مأخوذ عن رواية أليكس غارلاند الصادرة عام 1996."
+   }
+  }
+ },
+ {
+  "id": "P0001330",
+  "points": 300,
+  "subject": "Hachi: A Dog's Tale",
+  "type": "multiple_choice",
+  "question": "This faithful dog waited years for an owner who had died. Who starred in the 2009 film of the story?",
+  "options": [
+   "Richard Gere",
+   "Tom Hanks",
+   "Harrison Ford",
+   "Robin Williams"
+  ],
+  "correct_answer": "Richard Gere",
+  "acceptable_answers": [],
+  "explanation": "Richard Gere starred in Hachi: A Dog's Tale (2009). The statue shows Hachiko, the Japanese dog whose true story it tells.",
+  "hint": "He was also the rich man in Pretty Woman.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which breed of dog was the real Hachiko?",
+   "options": [
+    "Siberian Husky",
+    "Akita",
+    "Labrador",
+    "German Shepherd"
+   ],
+   "correct_answer": "Akita",
+   "acceptable_answers": [],
+   "explanation": "Hachiko was an Akita, a Japanese breed, born in 1923.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 688,
+   "author": "Uncrme",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Hachik%C3%B5_in_Woonsocket,_RI.jpg",
+   "focus": [
+    0.6,
+    0.28
+   ],
+   "edited": "cropped, information board removed",
+   "file": "P0001330_5be77f6e.jpg"
+  },
+  "source": {
+   "title": "Hachi: A Dog's Tale",
+   "url": "https://en.wikipedia.org/wiki/Hachi:_A_Dog's_Tale"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "انتظر هذا الكلب الوفي سنوات صاحبًا كان قد مات. من بطل فيلم 2009 الذي يروي قصته؟",
+   "options": [
+    "ريتشارد غير",
+    "توم هانكس",
+    "هاريسون فورد",
+    "روبن ويليامز"
+   ],
+   "correct_answer": "ريتشارد غير",
+   "acceptable_answers": [],
+   "explanation": "لعب ريتشارد غير بطولة فيلم «هاتشي: حكاية كلب» (2009). ويصوّر التمثال الكلب الياباني هاتشيكو صاحب القصة الحقيقية.",
+   "hint": "كان أيضًا الرجل الثري في فيلم «امرأة جميلة».",
+   "bonus": {
+    "question": "من أي سلالة كان الكلب الحقيقي هاتشيكو؟",
+    "options": [
+     "هاسكي سيبيري",
+     "أكيتا",
+     "لابرادور",
+     "راعٍ ألماني"
+    ],
+    "correct_answer": "أكيتا",
+    "acceptable_answers": [],
+    "explanation": "كان هاتشيكو من سلالة أكيتا اليابانية، وقد وُلد عام 1923."
+   }
+  }
+ },
+ {
+  "id": "P0001331",
+  "points": 300,
+  "subject": "Apollo 13",
+  "type": "text",
+  "question": "This capsule is a prop from a 1995 film about a Moon flight that went badly wrong. Which film?",
+  "options": [],
+  "correct_answer": "Apollo 13",
+  "acceptable_answers": [
+   "Apollo Thirteen",
+   "Apollo XIII"
+  ],
+  "explanation": "The prop was made for Apollo 13 (1995), the true story of three astronauts who had to come home without landing on the Moon.",
+  "hint": "The title is the name of the mission, with an unlucky number.",
+  "bonus": {
+   "type": "true_false",
+   "question": "For the weightless scenes, the actors really floated in the air.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Director Ron Howard was allowed to film aboard a reduced-gravity aircraft.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 766,
+   "author": "Photograph by Mike Peel ( www.mikepeel.net ).",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Universal_Studios_Hollywood_2012_58.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "edited": "cropped",
+   "file": "P0001331_012324d8.jpg"
+  },
+  "source": {
+   "title": "Apollo 13 (film)",
+   "url": "https://en.wikipedia.org/wiki/Apollo_13_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "هذه الكبسولة أداة تصوير من فيلم عام 1995 عن رحلة إلى القمر كادت تنتهي بكارثة. ما الفيلم؟",
+   "options": [],
+   "correct_answer": "أبولو 13",
+   "acceptable_answers": [
+    "أبولو ١٣",
+    "ابولو 13",
+    "أبولو ثلاثة عشر",
+    "Apollo 13"
+   ],
+   "explanation": "صُنعت الكبسولة لفيلم «أبولو 13» (1995)، وهو القصة الحقيقية لثلاثة رواد فضاء عادوا دون أن يهبطوا على القمر.",
+   "hint": "العنوان هو اسم المهمة، وفيه رقم يتشاءم منه بعض الناس.",
+   "bonus": {
+    "question": "طفا الممثلون حقًا في الهواء في مشاهد انعدام الوزن.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "حصل المخرج رون هاوارد على إذن بالتصوير على متن طائرة تحاكي انعدام الوزن."
+   }
+  }
+ },
+ {
+  "id": "P0001332",
+  "points": 300,
+  "subject": "Sully",
+  "type": "multiple_choice",
+  "question": "A pilot landed this plane on a river in New York in 2009. Which film tells the story?",
+  "options": [
+   "Flight",
+   "Non-Stop",
+   "Air Force One",
+   "Sully"
+  ],
+  "correct_answer": "Sully",
+  "acceptable_answers": [],
+  "explanation": "Sully (2016), directed by Clint Eastwood, tells the story of pilot Chesley 'Sully' Sullenberger and US Airways Flight 1549.",
+  "hint": "The title is the pilot's nickname.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Everybody on board this plane survived.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "All 155 people on board were saved. The event is called the Miracle on the Hudson.",
+   "points": 100
+  },
+  "photo": {
+   "width": 816,
+   "height": 482,
+   "author": "Greg L",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:US_Airways_Flight_1549_(N106US)_after_crashing_into_the_Hudson_River_(crop_2).jpg",
+   "focus": [
+    0.42,
+    0.55
+   ],
+   "file": "P0001332_29963116.jpg"
+  },
+  "source": {
+   "title": "Sully (film)",
+   "url": "https://en.wikipedia.org/wiki/Sully_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "هبط طيار بهذه الطائرة على نهر في نيويورك عام 2009. أي فيلم يروي القصة؟",
+   "options": [
+    "فلايت",
+    "نون ستوب",
+    "إير فورس ون",
+    "سولي"
+   ],
+   "correct_answer": "سولي",
+   "acceptable_answers": [],
+   "explanation": "يروي فيلم «سولي» (2016) من إخراج كلينت إيستوود قصة الطيار تشيسلي «سولي» سولينبرغر ورحلة يو إس إيرويز 1549.",
+   "hint": "العنوان هو لقب الطيار.",
+   "bonus": {
+    "question": "نجا جميع من كانوا على متن هذه الطائرة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "نجا الركاب والطاقم وعددهم 155 شخصًا، وسُمّي الحدث «معجزة نهر هدسون»."
+   }
+  }
+ },
+ {
+  "id": "P0001333",
+  "points": 400,
+  "subject": "Cast Away",
+  "type": "text",
+  "question": "This small empty island in Fiji was the location of which film from 2000?",
+  "options": [],
+  "correct_answer": "Cast Away",
+  "acceptable_answers": [
+   "Castaway"
+  ],
+  "explanation": "Cast Away (2000), with Tom Hanks as a man stranded after a plane crash, was filmed on Monuriki in Fiji.",
+  "hint": "The hero is stranded here after his plane crashes.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "For which company does the hero of this film work?",
+   "options": [
+    "NASA",
+    "Coca-Cola",
+    "Pan Am",
+    "FedEx"
+   ],
+   "correct_answer": "FedEx",
+   "acceptable_answers": [],
+   "explanation": "Tom Hanks plays a FedEx troubleshooter whose plane crashes in the South Pacific.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "KhufuOsiris",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Monuriki_Island_20150108.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001333_b34d6e73.jpg"
+  },
+  "source": {
+   "title": "Monuriki",
+   "url": "https://en.wikipedia.org/wiki/Monuriki"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "أي فيلم من عام 2000 صُوّر على هذه الجزيرة الصغيرة الخالية في فيجي؟",
+   "options": [],
+   "correct_answer": "كاست أواي",
+   "acceptable_answers": [
+    "كاست اواي",
+    "المنبوذ",
+    "كاستاواي",
+    "Cast Away",
+    "Castaway"
+   ],
+   "explanation": "صُوّر فيلم «كاست أواي» (2000) على جزيرة مونوريكي في فيجي، ويؤدي فيه توم هانكس دور رجل تقطعت به السبل بعد تحطم طائرة.",
+   "hint": "تتقطع السبل بالبطل هنا بعد تحطم طائرته.",
+   "bonus": {
+    "question": "في أي شركة يعمل بطل هذا الفيلم؟",
+    "options": [
+     "ناسا",
+     "كوكاكولا",
+     "بان آم",
+     "فيديكس"
+    ],
+    "correct_answer": "فيديكس",
+    "acceptable_answers": [],
+    "explanation": "يؤدي توم هانكس دور موظف في شركة «فيديكس» تتحطم طائرته في جنوب المحيط الهادئ."
+   }
+  }
+ },
+ {
+  "id": "P0001334",
+  "points": 400,
+  "subject": "Mamma Mia!",
+  "type": "multiple_choice",
+  "question": "Most of which 2008 hit film was shot on this Greek island?",
+  "options": [
+   "Captain Corelli's Mandolin",
+   "Mamma Mia!",
+   "My Big Fat Greek Wedding",
+   "Troy"
+  ],
+  "correct_answer": "Mamma Mia!",
+  "acceptable_answers": [],
+  "explanation": "Mamma Mia! (2008), with Meryl Streep and Pierce Brosnan, was mainly filmed on Skopelos.",
+  "hint": "A bride invites three men who could be her father.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The songs in this film were all newly written for it.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "They are songs of the Swedish band ABBA. The film comes from a stage musical of 1999.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Chris Taklis",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Skopelos_city.jpg",
+   "focus": [
+    0.35,
+    0.55
+   ],
+   "file": "P0001334_feedf035.jpg"
+  },
+  "source": {
+   "title": "Mamma Mia! (film)",
+   "url": "https://en.wikipedia.org/wiki/Mamma_Mia!_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "أي فيلم ناجح من عام 2008 صُوّر معظمه في هذه الجزيرة اليونانية؟",
+   "options": [
+    "مندولين الكابتن كوريلي",
+    "ماما ميا!",
+    "زفافي اليوناني الكبير",
+    "طروادة"
+   ],
+   "correct_answer": "ماما ميا!",
+   "acceptable_answers": [],
+   "explanation": "صُوّر معظم فيلم «ماما ميا!» (2008) من بطولة ميريل ستريب وبيرس بروسنان في سكوبيلوس.",
+   "hint": "تدعو العروس ثلاثة رجال قد يكون أحدهم والدها.",
+   "bonus": {
+    "question": "كُتبت جميع أغاني هذا الفيلم خصيصًا له.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "إنها أغاني فرقة «آبا» السويدية، والفيلم مأخوذ من مسرحية غنائية من عام 1999."
+   }
+  }
+ },
+ {
+  "id": "P0001335",
+  "points": 400,
+  "subject": "Out of Africa",
+  "type": "multiple_choice",
+  "question": "A Danish writer lived in this house near Nairobi. Which Oscar-winning film tells her story?",
+  "options": [
+   "The English Patient",
+   "The Constant Gardener",
+   "Out of Africa",
+   "Gorillas in the Mist"
+  ],
+  "correct_answer": "Out of Africa",
+  "acceptable_answers": [],
+  "explanation": "Out of Africa (1985) is about the writer Karen Blixen in Kenya. It won seven Oscars, including Best Picture.",
+  "hint": "The continent is in the title.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who played the writer in this film?",
+   "options": [
+    "Sigourney Weaver",
+    "Glenn Close",
+    "Jodie Foster",
+    "Meryl Streep"
+   ],
+   "correct_answer": "Meryl Streep",
+   "acceptable_answers": [],
+   "explanation": "Meryl Streep played Karen Blixen, next to Robert Redford.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Daniel Case",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Karen_Blixen_House_and_Museum,_Nairobi,_KE.jpg",
+   "focus": [
+    0.4,
+    0.75
+   ],
+   "file": "P0001335_14d3b955.jpg"
+  },
+  "source": {
+   "title": "Out of Africa (film)",
+   "url": "https://en.wikipedia.org/wiki/Out_of_Africa_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "عاشت كاتبة دنماركية في هذا البيت قرب نيروبي. أي فيلم فائز بالأوسكار يروي قصتها؟",
+   "options": [
+    "المريض الإنجليزي",
+    "البستاني المخلص",
+    "خارج أفريقيا",
+    "غوريلات في الضباب"
+   ],
+   "correct_answer": "خارج أفريقيا",
+   "acceptable_answers": [],
+   "explanation": "يدور فيلم «خارج أفريقيا» (1985) حول الكاتبة كارن بليكسن في كينيا، وفاز بسبع جوائز أوسكار منها أفضل فيلم.",
+   "hint": "اسم القارة موجود في العنوان.",
+   "bonus": {
+    "question": "من أدت دور الكاتبة في هذا الفيلم؟",
+    "options": [
+     "سيغورني ويفر",
+     "غلين كلوز",
+     "جودي فوستر",
+     "ميريل ستريب"
+    ],
+    "correct_answer": "ميريل ستريب",
+    "acceptable_answers": [],
+    "explanation": "أدت ميريل ستريب دور كارن بليكسن إلى جانب روبرت ريدفورد."
+   }
+  }
+ },
+ {
+  "id": "P0001336",
+  "points": 400,
+  "subject": "Ford v Ferrari",
+  "type": "multiple_choice",
+  "question": "Which 2019 film shows how this car was built to beat a famous Italian rival?",
+  "options": [
+   "Ford v Ferrari",
+   "Need for Speed",
+   "Rush",
+   "Days of Thunder"
+  ],
+  "correct_answer": "Ford v Ferrari",
+  "acceptable_answers": [],
+  "explanation": "Ford v Ferrari (2019) tells how Ford's team developed the GT40 to beat Ferrari. Matt Damon and Christian Bale star.",
+  "hint": "The title names both car makers.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which race do they want to win in this film?",
+   "options": [
+    "Monaco Grand Prix",
+    "24 Hours of Le Mans",
+    "Indianapolis 500",
+    "Dakar Rally"
+   ],
+   "correct_answer": "24 Hours of Le Mans",
+   "acceptable_answers": [],
+   "explanation": "The race is the 24 Hours of Le Mans in France. In some countries the film is called Le Mans '66.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 602,
+   "author": "Mr.choppers",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1965_Ford_GT40_Mark_I_at_Greenwich,_front_right_1.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "file": "P0001336_a93961ff.jpg"
+  },
+  "source": {
+   "title": "Ford v Ferrari",
+   "url": "https://en.wikipedia.org/wiki/Ford_v_Ferrari"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "أي فيلم من عام 2019 يروي كيف صُنعت هذه السيارة لتهزم منافسًا إيطاليًا شهيرًا؟",
+   "options": [
+    "فورد ضد فيراري",
+    "نيد فور سبيد",
+    "راش",
+    "أيام الرعد"
+   ],
+   "correct_answer": "فورد ضد فيراري",
+   "acceptable_answers": [],
+   "explanation": "يروي «فورد ضد فيراري» (2019) كيف طوّر فريق فورد سيارة GT40 ليهزم فيراري، وهو من بطولة مات ديمون وكريستيان بيل.",
+   "hint": "يذكر العنوان اسمي الشركتين.",
+   "bonus": {
+    "question": "أي سباق يريدون الفوز به في هذا الفيلم؟",
+    "options": [
+     "جائزة موناكو الكبرى",
+     "لومان 24 ساعة",
+     "إنديانابوليس 500",
+     "رالي داكار"
+    ],
+    "correct_answer": "لومان 24 ساعة",
+    "acceptable_answers": [],
+    "explanation": "هو سباق لومان 24 ساعة في فرنسا، ويُعرف الفيلم في بعض البلدان باسم «لومان 66»."
+   }
+  }
+ },
+ {
+  "id": "P0001337",
+  "points": 400,
+  "subject": "La La Land",
+  "type": "text",
+  "question": "Two lovers ride this little Los Angeles railway in a musical film of 2016. Which film?",
+  "options": [],
+  "correct_answer": "La La Land",
+  "acceptable_answers": [
+   "LaLaLand",
+   "Lala Land"
+  ],
+  "explanation": "Angels Flight appears in La La Land (2016), with Ryan Gosling and Emma Stone.",
+  "hint": "The title plays with the letters L.A.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This film won the Oscar for Best Picture.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It won six Oscars from fourteen nominations, but Best Picture went to Moonlight.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "MikeJiroch",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Angels_Flights-13.jpg",
+   "focus": [
+    0.27,
+    0.68
+   ],
+   "file": "P0001337_b83be970.jpg"
+  },
+  "source": {
+   "title": "La La Land",
+   "url": "https://en.wikipedia.org/wiki/La_La_Land"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "يركب حبيبان هذا القطار الصغير في لوس أنجلوس في فيلم موسيقي من عام 2016. ما الفيلم؟",
+   "options": [],
+   "correct_answer": "لا لا لاند",
+   "acceptable_answers": [
+    "لالا لاند",
+    "لالالاند",
+    "La La Land"
+   ],
+   "explanation": "يظهر قطار «أنجلز فلايت» في فيلم «لا لا لاند» (2016) من بطولة رايان غوسلينغ وإيما ستون.",
+   "hint": "يلعب العنوان بالحرفين L.A. من اسم لوس أنجلوس.",
+   "bonus": {
+    "question": "فاز هذا الفيلم بجائزة الأوسكار لأفضل فيلم.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "فاز بست جوائز أوسكار من أصل أربعة عشر ترشيحًا، لكن جائزة أفضل فيلم ذهبت إلى «مونلايت»."
+   }
+  }
+ },
+ {
+  "id": "P0001338",
+  "points": 400,
+  "subject": "Captain Phillips",
+  "type": "text",
+  "question": "Pirates used this lifeboat in 2009. Which film from 2013 tells the story of their hostage?",
+  "options": [],
+  "correct_answer": "Captain Phillips",
+  "acceptable_answers": [
+   "Capt. Phillips",
+   "Phillips"
+  ],
+  "explanation": "Captain Phillips (2013) tells how the captain of the ship Maersk Alabama was taken hostage by Somali pirates.",
+  "hint": "The title is the hostage's rank and surname. Tom Hanks plays him.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Barkhad Abdi, who played the pirate leader, was nominated for an Oscar.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He was nominated for Best Supporting Actor. The film had six Oscar nominations.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 686,
+   "author": "Petty Officer 2nd Class Jon Rasmussen, U.S. Navy",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_090413-N-9150R-115.jpg",
+   "focus": [
+    0.33,
+    0.65
+   ],
+   "file": "P0001338_70d15f9d.jpg"
+  },
+  "source": {
+   "title": "Captain Phillips (film)",
+   "url": "https://en.wikipedia.org/wiki/Captain_Phillips_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "استخدم القراصنة قارب النجاة هذا عام 2009. أي فيلم من عام 2013 يروي قصة رهينتهم؟",
+   "options": [],
+   "correct_answer": "كابتن فيليبس",
+   "acceptable_answers": [
+    "الكابتن فيليبس",
+    "القبطان فيليبس",
+    "كابتن فيلبس",
+    "Captain Phillips"
+   ],
+   "explanation": "يروي «كابتن فيليبس» (2013) كيف احتجز قراصنة صوماليون قبطان السفينة «ميرسك ألاباما».",
+   "hint": "العنوان هو رتبة الرهينة واسم عائلته، ويؤديه توم هانكس.",
+   "bonus": {
+    "question": "رُشّح بركات عبدي، الذي أدى دور زعيم القراصنة، لجائزة الأوسكار.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "رُشّح لجائزة أفضل ممثل مساعد، ونال الفيلم ستة ترشيحات للأوسكار."
+   }
+  }
+ },
+ {
+  "id": "P0001339",
+  "points": 400,
+  "subject": "Twilight",
+  "type": "multiple_choice",
+  "question": "This small town in Washington State is the setting of which film series?",
+  "options": [
+   "Home Alone",
+   "Gremlins",
+   "The Karate Kid",
+   "Twilight"
+  ],
+  "correct_answer": "Twilight",
+  "acceptable_answers": [],
+  "explanation": "The Twilight books and films are set in the town of Forks in Washington State.",
+  "hint": "A girl called Bella falls in love with a vampire here.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who played the girl, Bella Swan, in these films?",
+   "options": [
+    "Emma Watson",
+    "Jennifer Lawrence",
+    "Anne Hathaway",
+    "Kristen Stewart"
+   ],
+   "correct_answer": "Kristen Stewart",
+   "acceptable_answers": [],
+   "explanation": "Kristen Stewart played Bella, and Robert Pattinson was the vampire Edward.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Sea Cow",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Forks_WA_NE.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001339_6804c9ce.jpg"
+  },
+  "source": {
+   "title": "Forks, Washington",
+   "url": "https://en.wikipedia.org/wiki/Forks,_Washington"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "تدور في هذه البلدة الصغيرة بولاية واشنطن أحداث أي سلسلة أفلام؟",
+   "options": [
+    "وحدي في المنزل",
+    "غريملنز",
+    "فتى الكاراتيه",
+    "الشفق (توايلايت)"
+   ],
+   "correct_answer": "الشفق (توايلايت)",
+   "acceptable_answers": [],
+   "explanation": "تدور أحداث كتب وأفلام «الشفق» في بلدة فوركس بولاية واشنطن.",
+   "hint": "تقع فيها فتاة اسمها بيلا في حب مصاص دماء.",
+   "bonus": {
+    "question": "من أدت دور الفتاة بيلا سوان في هذه الأفلام؟",
+    "options": [
+     "إيما واتسون",
+     "جينيفر لورنس",
+     "آن هاثاواي",
+     "كريستن ستيوارت"
+    ],
+    "correct_answer": "كريستن ستيوارت",
+    "acceptable_answers": [],
+    "explanation": "أدت كريستن ستيوارت دور بيلا، وروبرت باتينسون دور مصاص الدماء إدوارد."
+   }
+  }
+ },
+ {
+  "id": "P0001340",
+  "points": 400,
+  "subject": "Die Hard",
+  "type": "multiple_choice",
+  "question": "This Los Angeles tower was the main location of which 1988 action film?",
+  "options": [
+   "Lethal Weapon",
+   "Die Hard",
+   "Speed",
+   "Beverly Hills Cop"
+  ],
+  "correct_answer": "Die Hard",
+  "acceptable_answers": [],
+  "explanation": "Die Hard (1988) was filmed almost entirely in and around this tower, Fox Plaza.",
+  "hint": "Criminals attack a Christmas party, and a New York policeman fights back.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Arnold Schwarzenegger was offered the main role in this film and said no.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He and Sylvester Stallone both turned it down, and Bruce Willis got the part.",
+   "points": 100
+  },
+  "photo": {
+   "width": 682,
+   "height": 1024,
+   "author": "No machine-readable author provided. Tenji assumed (based on copyright claims).",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Foxplaza_la.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0001340_6142c377.jpg"
+  },
+  "source": {
+   "title": "Die Hard",
+   "url": "https://en.wikipedia.org/wiki/Die_Hard"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "كان هذا البرج في لوس أنجلوس موقع التصوير الرئيسي لأي فيلم حركة من عام 1988؟",
+   "options": [
+    "السلاح القاتل",
+    "داي هارد",
+    "سبيد",
+    "شرطي بيفرلي هيلز"
+   ],
+   "correct_answer": "داي هارد",
+   "acceptable_answers": [],
+   "explanation": "صُوّر «داي هارد» (1988) كله تقريبًا داخل هذا البرج، فوكس بلازا، وحوله.",
+   "hint": "يهاجم مجرمون حفلة عيد الميلاد، فيتصدى لهم شرطي من نيويورك.",
+   "bonus": {
+    "question": "عُرض الدور الرئيسي في هذا الفيلم على أرنولد شوارزنيغر فرفضه.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "رفضه هو وسيلفستر ستالون، فذهب الدور إلى بروس ويليس."
+   }
+  }
+ },
+ {
+  "id": "P0001341",
+  "points": 400,
+  "subject": "Oppenheimer",
+  "type": "text",
+  "question": "In 2022 old cars were parked at the university in Berkeley for a film about a physicist. Which film?",
+  "options": [],
+  "correct_answer": "Oppenheimer",
+  "acceptable_answers": [
+   "Openheimer",
+   "Oppenheimer (film)"
+  ],
+  "explanation": "The car was there for the filming of Christopher Nolan's Oppenheimer (2023), about the scientist who led the making of the first atomic bomb.",
+  "hint": "It came out on the same day as Barbie.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who won an Oscar for the main role in this film?",
+   "options": [
+    "Cillian Murphy",
+    "Matt Damon",
+    "Christian Bale",
+    "Gary Oldman"
+   ],
+   "correct_answer": "Cillian Murphy",
+   "acceptable_answers": [],
+   "explanation": "Cillian Murphy won Best Actor. The film won seven Oscars, including Best Picture.",
+   "points": 100
+  },
+  "photo": {
+   "width": 880,
+   "height": 590,
+   "author": "Heartk",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Period_car_at_UC_Berkeley_campus_for_the_filming_of_the_2022_movie_Oppenheimer.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "edited": "cropped",
+   "file": "P0001341_f3dcf795.jpg"
+  },
+  "source": {
+   "title": "Oppenheimer (film)",
+   "url": "https://en.wikipedia.org/wiki/Oppenheimer_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "في عام 2022 اصطفت سيارات قديمة في جامعة بيركلي لتصوير فيلم عن عالم فيزياء. ما الفيلم؟",
+   "options": [],
+   "correct_answer": "أوبنهايمر",
+   "acceptable_answers": [
+    "اوبنهايمر",
+    "أوبنهيمر",
+    "Oppenheimer"
+   ],
+   "explanation": "كانت السيارة هناك لتصوير فيلم كريستوفر نولان «أوبنهايمر» (2023) عن العالم الذي قاد صنع أول قنبلة ذرية.",
+   "hint": "صدر في اليوم نفسه مع فيلم «باربي».",
+   "bonus": {
+    "question": "من فاز بالأوسكار عن دور البطولة في هذا الفيلم؟",
+    "options": [
+     "كيليان مورفي",
+     "مات ديمون",
+     "كريستيان بيل",
+     "غاري أولدمان"
+    ],
+    "correct_answer": "كيليان مورفي",
+    "acceptable_answers": [],
+    "explanation": "فاز كيليان مورفي بجائزة أفضل ممثل، ونال الفيلم سبع جوائز أوسكار منها أفضل فيلم."
+   }
+  }
+ },
+ {
+  "id": "P0001342",
+  "points": 400,
+  "subject": "Braveheart",
+  "type": "text",
+  "question": "This statue was inspired by a film of 1995. Which Scottish hero does it show?",
+  "options": [],
+  "correct_answer": "William Wallace",
+  "acceptable_answers": [
+   "Wallace",
+   "Sir William Wallace"
+  ],
+  "explanation": "Braveheart (1995) tells the story of William Wallace, who fought in the First War of Scottish Independence.",
+  "hint": "Mel Gibson played him in the film.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The film about this hero won the Oscar for Best Picture.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Braveheart won five Oscars, including Best Picture and Best Director.",
+   "points": 100
+  },
+  "photo": {
+   "width": 800,
+   "height": 860,
+   "author": "Rook543",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Braveheart_Statue_Sep_2007.jpg",
+   "focus": [
+    0.45,
+    0.13
+   ],
+   "edited": "cropped, title lettering on the shield removed",
+   "file": "P0001342_2ff9c572.jpg"
+  },
+  "source": {
+   "title": "Braveheart",
+   "url": "https://en.wikipedia.org/wiki/Braveheart"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "هذا التمثال مستوحى من فيلم من عام 1995. أي بطل اسكتلندي يصوّره؟",
+   "options": [],
+   "correct_answer": "ويليام والاس",
+   "acceptable_answers": [
+    "والاس",
+    "وليام والاس",
+    "وليم والاس",
+    "William Wallace",
+    "Wallace"
+   ],
+   "explanation": "يروي «القلب الشجاع» (1995) قصة ويليام والاس الذي قاتل في حرب استقلال اسكتلندا الأولى.",
+   "hint": "أدى ميل غيبسون دوره في الفيلم.",
+   "bonus": {
+    "question": "فاز الفيلم الذي يروي قصة هذا البطل بالأوسكار لأفضل فيلم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "فاز «القلب الشجاع» بخمس جوائز أوسكار منها أفضل فيلم وأفضل مخرج."
+   }
+  }
+ },
+ {
+  "id": "P0001343",
+  "points": 500,
+  "subject": "GoldenEye",
+  "type": "multiple_choice",
+  "question": "A stuntman jumped off this Swiss dam at the start of a 1995 spy film. Which film?",
+  "options": [
+   "The World Is Not Enough",
+   "Mission: Impossible",
+   "GoldenEye",
+   "Tomorrow Never Dies"
+  ],
+  "correct_answer": "GoldenEye",
+  "acceptable_answers": [],
+  "explanation": "The bungee jump from the Contra Dam (Verzasca) opens GoldenEye (1995), the first James Bond film with Pierce Brosnan.",
+  "hint": "The film shares its name with a famous video game of the 1990s.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In this film, Judi Dench became the first woman to play which character?",
+   "options": [
+    "M",
+    "Q",
+    "Miss Moneypenny",
+    "The villain"
+   ],
+   "correct_answer": "M",
+   "acceptable_answers": [],
+   "explanation": "Judi Dench was the first woman to play M, the head of the secret service.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Audrix",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BarrageDeContra.JPG",
+   "focus": [
+    0.35,
+    0.25
+   ],
+   "file": "P0001343_e3bce139.jpg"
+  },
+  "source": {
+   "title": "Contra Dam",
+   "url": "https://en.wikipedia.org/wiki/Contra_Dam"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "قفز رجل مخاطر من فوق هذا السد السويسري في بداية فيلم جاسوسية من عام 1995. ما الفيلم؟",
+   "options": [
+    "العالم لا يكفي",
+    "المهمة المستحيلة",
+    "غولدن آي",
+    "الغد لا يموت أبدًا"
+   ],
+   "correct_answer": "غولدن آي",
+   "acceptable_answers": [],
+   "explanation": "تفتتح القفزة بالحبل المطاطي من سد كونترا (فيرزاسكا) فيلم «غولدن آي» (1995)، وهو أول أفلام جيمس بوند مع بيرس بروسنان.",
+   "hint": "يحمل الفيلم اسم لعبة فيديو شهيرة من التسعينيات.",
+   "bonus": {
+    "question": "في هذا الفيلم صارت جودي دينش أول امرأة تؤدي أي شخصية؟",
+    "options": [
+     "إم",
+     "كيو",
+     "الآنسة مونيبني",
+     "الشرير"
+    ],
+    "correct_answer": "إم",
+    "acceptable_answers": [],
+    "explanation": "كانت جودي دينش أول امرأة تؤدي دور «إم»، رئيسة جهاز المخابرات."
+   }
+  }
+ },
+ {
+  "id": "P0001344",
+  "points": 500,
+  "subject": "The Polar Express",
+  "type": "multiple_choice",
+  "question": "This real steam engine was the model for the train in which 2004 animated film?",
+  "options": [
+   "The Polar Express",
+   "Cars",
+   "Robots",
+   "The Incredibles"
+  ],
+  "correct_answer": "The Polar Express",
+  "acceptable_answers": [],
+  "explanation": "Locomotive 1225 of the Pere Marquette Railway was the basis for the magic train in The Polar Express (2004).",
+  "hint": "The film train carries children to the far north.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which actor plays several roles in this film, among them the train conductor?",
+   "options": [
+    "Jim Carrey",
+    "Robin Williams",
+    "Tom Hanks",
+    "Steve Martin"
+   ],
+   "correct_answer": "Tom Hanks",
+   "acceptable_answers": [],
+   "explanation": "Tom Hanks plays multiple roles in The Polar Express, filmed with motion capture.",
+   "points": 100
+  },
+  "photo": {
+   "width": 800,
+   "height": 600,
+   "author": "Grp24 at en.wikipedia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:PM1225.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "file": "P0001344_40bd354b.jpg"
+  },
+  "source": {
+   "title": "Pere Marquette 1225",
+   "url": "https://en.wikipedia.org/wiki/Pere_Marquette_1225"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "كانت هذه القاطرة البخارية الحقيقية نموذجًا للقطار في أي فيلم رسوم متحركة من عام 2004؟",
+   "options": [
+    "قطار القطب السريع",
+    "سيارات",
+    "روبوتس",
+    "الخارقون"
+   ],
+   "correct_answer": "قطار القطب السريع",
+   "acceptable_answers": [],
+   "explanation": "كانت القاطرة 1225 من سكة حديد بير ماركيت أساس القطار السحري في فيلم «قطار القطب السريع» (2004).",
+   "hint": "يحمل القطار في الفيلم الأطفال إلى أقصى الشمال.",
+   "bonus": {
+    "question": "أي ممثل يؤدي عدة أدوار في هذا الفيلم، منها قائد القطار؟",
+    "options": [
+     "جيم كاري",
+     "روبن ويليامز",
+     "توم هانكس",
+     "ستيف مارتن"
+    ],
+    "correct_answer": "توم هانكس",
+    "acceptable_answers": [],
+    "explanation": "يؤدي توم هانكس عدة أدوار في الفيلم بتقنية التقاط الحركة."
+   }
+  }
+ },
+ {
+  "id": "P0001345",
+  "points": 500,
+  "subject": "The Truman Show",
+  "type": "text",
+  "question": "This neat Florida town was the main location of which 1998 film?",
+  "options": [],
+  "correct_answer": "The Truman Show",
+  "acceptable_answers": [
+   "Truman Show"
+  ],
+  "explanation": "Most of The Truman Show (1998) was filmed in Seaside, Florida. Jim Carrey plays a man whose whole life is a TV programme.",
+  "hint": "The hero does not know that his whole life is a TV programme.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This town was built specially for the film.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Seaside is a real planned town, well known among architects for its New Urbanism design.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "paigeh",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Seaside,_Florida.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001345_356a466c.jpg"
+  },
+  "source": {
+   "title": "The Truman Show",
+   "url": "https://en.wikipedia.org/wiki/The_Truman_Show"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "كانت هذه البلدة الأنيقة في فلوريدا موقع التصوير الرئيسي لأي فيلم من عام 1998؟",
+   "options": [],
+   "correct_answer": "ذا ترومان شو",
+   "acceptable_answers": [
+    "ترومان شو",
+    "عرض ترومان",
+    "برنامج ترومان",
+    "The Truman Show",
+    "Truman Show"
+   ],
+   "explanation": "صُوّر معظم فيلم «ذا ترومان شو» (1998) في بلدة سيسايد بفلوريدا، ويؤدي جيم كاري دور رجل حياته كلها برنامج تلفزيوني.",
+   "hint": "لا يعرف البطل أن حياته كلها برنامج تلفزيوني.",
+   "bonus": {
+    "question": "بُنيت هذه البلدة خصيصًا للفيلم.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "سيسايد بلدة حقيقية مخططة، ومعروفة بين المعماريين بتصميمها الذي يشجع على المشي."
+   }
+  }
+ },
+ {
+  "id": "P0001346",
+  "points": 500,
+  "subject": "Into the Wild",
+  "type": "text",
+  "question": "A helicopter lifts this bus out of the Alaskan wilderness in 2020. Which 2007 film made it famous?",
+  "options": [],
+  "correct_answer": "Into the Wild",
+  "acceptable_answers": [
+   "Into Wild"
+  ],
+  "explanation": "Into the Wild (2007) tells the true story of Christopher McCandless, who lived and died in this bus. Too many hikers got into danger trying to reach it.",
+  "hint": "The title says where the hero goes: away from towns and people.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which actor directed this film?",
+   "options": [
+    "Clint Eastwood",
+    "Robert Redford",
+    "Ben Affleck",
+    "Sean Penn"
+   ],
+   "correct_answer": "Sean Penn",
+   "acceptable_answers": [],
+   "explanation": "Sean Penn wrote and directed Into the Wild. Emile Hirsch played the hero.",
+   "points": 100
+  },
+  "photo": {
+   "width": 819,
+   "height": 1024,
+   "author": "Alaska National Guard Public Affairs",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Stampede_Trail_airlift.jpg",
+   "focus": [
+    0.63,
+    0.83
+   ],
+   "file": "P0001346_8bc1a42c.jpg"
+  },
+  "source": {
+   "title": "Stampede Trail",
+   "url": "https://en.wikipedia.org/wiki/Stampede_Trail"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "ترفع مروحية هذه الحافلة من براري ألاسكا عام 2020. أي فيلم من عام 2007 جعلها مشهورة؟",
+   "options": [],
+   "correct_answer": "إلى البرية",
+   "acceptable_answers": [
+    "في البرية",
+    "داخل البرية",
+    "إنتو ذا وايلد",
+    "Into the Wild"
+   ],
+   "explanation": "يروي «إلى البرية» (2007) القصة الحقيقية لكريستوفر ماكاندلس الذي عاش ومات في هذه الحافلة. وقد تعرض متنزهون كثيرون للخطر وهم يحاولون الوصول إليها.",
+   "hint": "يقول العنوان أين يذهب البطل: بعيدًا عن المدن والناس.",
+   "bonus": {
+    "question": "أي ممثل أخرج هذا الفيلم؟",
+    "options": [
+     "كلينت إيستوود",
+     "روبرت ريدفورد",
+     "بن أفليك",
+     "شون بن"
+    ],
+    "correct_answer": "شون بن",
+    "acceptable_answers": [],
+    "explanation": "كتب شون بن الفيلم وأخرجه، وأدى إميل هيرش دور البطل."
+   }
+  }
+ },
+ {
+  "id": "P0001347",
+  "points": 500,
+  "subject": "Seabiscuit",
+  "type": "multiple_choice",
+  "question": "This undersized racehorse became a star in the 1930s and got his own film in 2003. What was his name?",
+  "options": [
+   "Secretariat",
+   "War Admiral",
+   "Black Beauty",
+   "Seabiscuit"
+  ],
+  "correct_answer": "Seabiscuit",
+  "acceptable_answers": [],
+  "explanation": "Here Seabiscuit wins the Santa Anita Handicap of 1940. The film Seabiscuit (2003) had seven Oscar nominations.",
+  "hint": "A best-selling book by Laura Hillenbrand told his story first.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The 2003 film about this horse won the Oscar for Best Picture.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was nominated for seven Oscars but won none. The Lord of the Rings took six of those prizes.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 720,
+   "author": "Seabiscuit Heritage Foundation",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Seabiscuit_winning_1940_SAH.jpg",
+   "focus": [
+    0.8,
+    0.33
+   ],
+   "file": "P0001347_6fab4d82.jpg"
+  },
+  "source": {
+   "title": "Seabiscuit (film)",
+   "url": "https://en.wikipedia.org/wiki/Seabiscuit_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "صار حصان السباق الصغير هذا نجمًا في الثلاثينيات، وأُنتج عنه فيلم عام 2003. ما اسمه؟",
+   "options": [
+    "سكرتاريت",
+    "وور أدميرال",
+    "بلاك بيوتي",
+    "سي بيسكيت"
+   ],
+   "correct_answer": "سي بيسكيت",
+   "acceptable_answers": [],
+   "explanation": "يفوز سي بيسكيت هنا بسباق سانتا أنيتا هانديكاب عام 1940. ونال فيلم «سي بيسكيت» (2003) سبعة ترشيحات للأوسكار.",
+   "hint": "روت قصته أولًا لورا هيلنبراند في كتاب واسع الانتشار.",
+   "bonus": {
+    "question": "فاز الفيلم الذي أُنتج عن هذا الحصان عام 2003 بالأوسكار لأفضل فيلم.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "رُشّح لسبع جوائز أوسكار ولم يفز بأي منها، وذهبت ست منها إلى «سيد الخواتم»."
+   }
+  }
+ },
+ {
+  "id": "P0001348",
+  "points": 500,
+  "subject": "RoboCop",
+  "type": "multiple_choice",
+  "question": "Dallas City Hall was used as the headquarters of a ruthless company in which 1987 film?",
+  "options": [
+   "Predator",
+   "RoboCop",
+   "Wall Street",
+   "The Running Man"
+  ],
+  "correct_answer": "RoboCop",
+  "acceptable_answers": [],
+  "explanation": "RoboCop (1987) was filmed mainly in Dallas. The city hall became the home of the company Omni Consumer Products.",
+  "hint": "The company builds a new kind of policeman.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The story of this film does not take place in Dallas, but in which city?",
+   "options": [
+    "Chicago",
+    "New York",
+    "Detroit",
+    "Los Angeles"
+   ],
+   "correct_answer": "Detroit",
+   "acceptable_answers": [],
+   "explanation": "RoboCop is set in a crime-ridden Detroit in the near future.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Kent Wang",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DallasCityHallB.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "file": "P0001348_9c9799ba.jpg"
+  },
+  "source": {
+   "title": "RoboCop",
+   "url": "https://en.wikipedia.org/wiki/RoboCop"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:47",
+  "ar": {
+   "question": "استُخدم مبنى بلدية دالاس مقرًا لشركة لا ترحم في أي فيلم من عام 1987؟",
+   "options": [
+    "بريداتور",
+    "روبوكوب",
+    "وول ستريت",
+    "ذا رانينغ مان"
+   ],
+   "correct_answer": "روبوكوب",
+   "acceptable_answers": [],
+   "explanation": "صُوّر «روبوكوب» (1987) أساسًا في دالاس، وصار مبنى البلدية مقر شركة «أومني كونسيومر برودكتس».",
+   "hint": "تصنع الشركة نوعًا جديدًا من رجال الشرطة.",
+   "bonus": {
+    "question": "لا تدور قصة هذا الفيلم في دالاس، بل في أي مدينة؟",
+    "options": [
+     "شيكاغو",
+     "نيويورك",
+     "ديترويت",
+     "لوس أنجلوس"
+    ],
+    "correct_answer": "ديترويت",
+    "acceptable_answers": [],
+    "explanation": "تدور أحداث «روبوكوب» في ديترويت الغارقة في الجريمة في المستقبل القريب."
+   }
+  }
+ },
+ {
+  "id": "P0001349",
+  "points": 500,
+  "subject": "Ferris Bueller's Day Off",
+  "type": "multiple_choice",
+  "question": "This modern house near Chicago is the home of the hero's best friend in which 1986 comedy?",
+  "options": [
+   "The Breakfast Club",
+   "Pretty in Pink",
+   "Ferris Bueller's Day Off",
+   "Risky Business"
+  ],
+  "correct_answer": "Ferris Bueller's Day Off",
+  "acceptable_answers": [],
+  "explanation": "In Ferris Bueller's Day Off (1986) this is the house of Cameron. It was designed by A. James Speyer and built in 1953.",
+  "hint": "The hero skips school for one perfect day.",
+  "bonus": {
+   "type": "true_false",
+   "question": "John Hughes needed more than two years to write this film.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He wrote the screenplay in less than a week.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 560,
+   "author": "Kristopher Anderson",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cameron%27s_House.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001349_9961d2e8.jpg"
+  },
+  "source": {
+   "title": "Ferris Bueller's Day Off",
+   "url": "https://en.wikipedia.org/wiki/Ferris_Bueller's_Day_Off"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "هذا البيت الحديث قرب شيكاغو هو بيت أعز أصدقاء البطل في أي فيلم كوميدي من عام 1986؟",
+   "options": [
+    "نادي الإفطار",
+    "جميلة بالوردي",
+    "يوم عطلة فيريس بيولر",
+    "عمل محفوف بالمخاطر"
+   ],
+   "correct_answer": "يوم عطلة فيريس بيولر",
+   "acceptable_answers": [],
+   "explanation": "في فيلم «يوم عطلة فيريس بيولر» (1986) هذا هو بيت كاميرون. صممه المعماري جيمس سباير وبُني عام 1953.",
+   "hint": "يتغيب البطل عن المدرسة من أجل يوم مثالي واحد.",
+   "bonus": {
+    "question": "احتاج جون هيوز إلى أكثر من سنتين لكتابة هذا الفيلم.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كتب السيناريو في أقل من أسبوع."
+   }
+  }
+ },
+ {
+  "id": "P0001350",
+  "points": 500,
+  "subject": "Kingdom of Heaven",
+  "type": "multiple_choice",
+  "question": "Ridley Scott used this Spanish castle for a 2005 film about the time of Saladin. Which film?",
+  "options": [
+   "Kingdom of Heaven",
+   "The Last Legion",
+   "Ironclad",
+   "Robin Hood"
+  ],
+  "correct_answer": "Kingdom of Heaven",
+  "acceptable_answers": [],
+  "explanation": "Kingdom of Heaven (2005) was filmed partly at Loarre Castle in Spain. It tells of the events that led to the Third Crusade.",
+  "hint": "Orlando Bloom plays the defender of Jerusalem in it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Parts of this film were also shot in which Arab country?",
+   "options": [
+    "Jordan",
+    "Morocco",
+    "Tunisia",
+    "Syria"
+   ],
+   "correct_answer": "Morocco",
+   "acceptable_answers": [],
+   "explanation": "Other scenes were shot in Ouarzazate, Morocco.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 554,
+   "author": "Josue Mendivil",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Castillo_de_Loarre_2.jpg",
+   "focus": [
+    0.73,
+    0.35
+   ],
+   "file": "P0001350_928c962c.jpg"
+  },
+  "source": {
+   "title": "Kingdom of Heaven (film)",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Heaven_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "استخدم ريدلي سكوت هذه القلعة الإسبانية في فيلم من عام 2005 عن زمن صلاح الدين. ما الفيلم؟",
+   "options": [
+    "مملكة السماء",
+    "الفيلق الأخير",
+    "آيرون كلاد",
+    "روبن هود"
+   ],
+   "correct_answer": "مملكة السماء",
+   "acceptable_answers": [],
+   "explanation": "صُوّر جزء من «مملكة السماء» (2005) في قلعة لواري بإسبانيا، وهو يروي الأحداث التي سبقت الحملة الصليبية الثالثة.",
+   "hint": "يؤدي فيه أورلاندو بلوم دور المدافع عن القدس.",
+   "bonus": {
+    "question": "في أي بلد عربي صُوّرت أجزاء أخرى من هذا الفيلم؟",
+    "options": [
+     "الأردن",
+     "المغرب",
+     "تونس",
+     "سوريا"
+    ],
+    "correct_answer": "المغرب",
+    "acceptable_answers": [],
+    "explanation": "صُوّرت مشاهد أخرى في ورزازات بالمغرب."
+   }
+  }
+ },
+ {
+  "id": "P0001351",
+  "points": 500,
+  "subject": "Field of Dreams",
+  "type": "multiple_choice",
+  "question": "This sports field in Iowa was made for which 1989 film?",
+  "options": [
+   "Bull Durham",
+   "A League of Their Own",
+   "The Natural",
+   "Field of Dreams"
+  ],
+  "correct_answer": "Field of Dreams",
+  "acceptable_answers": [],
+  "explanation": "In Field of Dreams (1989) Kevin Costner's farmer builds a baseball field that brings back the ghosts of old players. The site is in Dyersville, Iowa.",
+  "hint": "A voice in the corn tells a farmer to build it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "This was the last film role of which Hollywood legend?",
+   "options": [
+    "Cary Grant",
+    "Burt Lancaster",
+    "Gregory Peck",
+    "Kirk Douglas"
+   ],
+   "correct_answer": "Burt Lancaster",
+   "acceptable_answers": [],
+   "explanation": "It was the final film role of Burt Lancaster, who died in 1994.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "NOAA Photo Library",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amer0125_(9715923865).jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0001351_3db00d1b.jpg"
+  },
+  "source": {
+   "title": "Field of Dreams",
+   "url": "https://en.wikipedia.org/wiki/Field_of_Dreams"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "لأي فيلم من عام 1989 أُنشئ هذا الملعب في ولاية أيوا؟",
+   "options": [
+    "بول دورهام",
+    "دوري خاص بهن",
+    "ذا ناتشورال",
+    "حقل الأحلام"
+   ],
+   "correct_answer": "حقل الأحلام",
+   "acceptable_answers": [],
+   "explanation": "في «حقل الأحلام» (1989) يبني المزارع كيفن كوستنر ملعب بيسبول يعيد أشباح لاعبين قدامى. ويقع المكان في دايرزفيل بولاية أيوا.",
+   "hint": "يسمع مزارع صوتًا بين الذرة يطلب منه أن يبنيه.",
+   "bonus": {
+    "question": "كان هذا آخر دور سينمائي لأي أسطورة من هوليوود؟",
+    "options": [
+     "كاري غرانت",
+     "بيرت لانكستر",
+     "غريغوري بيك",
+     "كيرك دوغلاس"
+    ],
+    "correct_answer": "بيرت لانكستر",
+    "acceptable_answers": [],
+    "explanation": "كان آخر دور سينمائي لبيرت لانكستر الذي توفي عام 1994."
+   }
+  }
+ },
+ {
+  "id": "P0001352",
+  "points": 500,
+  "subject": "Memoirs of a Geisha",
+  "type": "multiple_choice",
+  "question": "These gates of a Kyoto shrine can be seen in which 2005 film?",
+  "options": [
+   "Lost in Translation",
+   "Memoirs of a Geisha",
+   "The Last Samurai",
+   "Kill Bill"
+  ],
+  "correct_answer": "Memoirs of a Geisha",
+  "acceptable_answers": [],
+  "explanation": "Memoirs of a Geisha (2005) was partly filmed in Kyoto, with the Fushimi Inari shrine among its locations.",
+  "hint": "It is based on a novel by Arthur Golden about a girl who is sold by her poor family.",
+  "bonus": {
+   "type": "true_false",
+   "question": "All the leading actresses in this film were Japanese.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The main role went to the Chinese star Zhang Ziyi, and the choice of non-Japanese actresses was criticised.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
+   "focus": [
+    0.35,
+    0.2
+   ],
+   "file": "P0001352_e5ee7c73.jpg"
+  },
+  "source": {
+   "title": "Memoirs of a Geisha (film)",
+   "url": "https://en.wikipedia.org/wiki/Memoirs_of_a_Geisha_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "تظهر هذه البوابات من مزار في مدينة كيوتو في أي فيلم من عام 2005؟",
+   "options": [
+    "ضائع في الترجمة",
+    "مذكرات غيشا",
+    "الساموراي الأخير",
+    "اقتل بيل"
+   ],
+   "correct_answer": "مذكرات غيشا",
+   "acceptable_answers": [],
+   "explanation": "صُوّر جزء من «مذكرات غيشا» (2005) في كيوتو، وكان مزار فوشيمي إيناري من مواقع التصوير.",
+   "hint": "يستند إلى رواية لآرثر غولدن عن فتاة باعتها أسرتها الفقيرة.",
+   "bonus": {
+    "question": "كانت جميع الممثلات الرئيسيات في هذا الفيلم يابانيات.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أدت النجمة الصينية تشانغ زيي الدور الرئيسي، وانتُقد اختيار ممثلات غير يابانيات."
+   }
+  }
  }
 ]

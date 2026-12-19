@@ -3617,5 +3617,1845 @@
     "explanation": "بدأ «Anything Goes» عام 2019 باسم آخر هو «Stupid Genius»."
    }
   }
+ },
+ {
+  "id": "P0001677",
+  "points": 300,
+  "subject": "Beyoncé",
+  "type": "multiple_choice",
+  "question": "With which girl group did this American singer first become famous?",
+  "options": [
+   "Spice Girls",
+   "The Pussycat Dolls",
+   "Destiny's Child",
+   "TLC"
+  ],
+  "correct_answer": "Destiny's Child",
+  "acceptable_answers": [],
+  "explanation": "Beyoncé rose to fame in the late 1990s as the lead singer of Destiny's Child.",
+  "hint": "The group's name is about fate.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which singer did she play in the film “Cadillac Records”?",
+   "options": [
+    "Aretha Franklin",
+    "Etta James",
+    "Tina Turner",
+    "Nina Simone"
+   ],
+   "correct_answer": "Etta James",
+   "acceptable_answers": [],
+   "explanation": "She played the blues and soul singer Etta James in the 2008 film.",
+   "points": 100
+  },
+  "photo": {
+   "width": 900,
+   "height": 820,
+   "author": "Raph_PH",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg",
+   "focus": [
+    0.545,
+    0.23
+   ],
+   "edited": "cropped",
+   "file": "P0001677_72c36185.jpg"
+  },
+  "source": {
+   "title": "Beyoncé",
+   "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "مع أي فرقة غنائية نسائية اشتهرت هذه المغنية الأمريكية أول مرة؟",
+   "options": [
+    "سبايس غيرلز",
+    "بوسي كات دولز",
+    "ديستنيز تشايلد",
+    "تي إل سي"
+   ],
+   "correct_answer": "ديستنيز تشايلد",
+   "acceptable_answers": [],
+   "explanation": "اشتهرت بيونسيه أواخر التسعينيات بصفتها المغنية الرئيسية في فرقة ديستنيز تشايلد.",
+   "hint": "يدور اسم الفرقة حول القدر والمصير.",
+   "bonus": {
+    "question": "أي مغنية جسّدت شخصيتها في فيلم «كاديلاك ريكوردز»؟",
+    "options": [
+     "أريثا فرانكلين",
+     "إيتا جيمس",
+     "تينا تيرنر",
+     "نينا سيمون"
+    ],
+    "correct_answer": "إيتا جيمس",
+    "acceptable_answers": [],
+    "explanation": "أدّت دور المغنية إيتا جيمس في الفيلم الذي صدر عام 2008."
+   }
+  }
+ },
+ {
+  "id": "P0001678",
+  "points": 300,
+  "subject": "Kristen Stewart",
+  "type": "text",
+  "question": "Which series of vampire films made this actress a world star?",
+  "options": [],
+  "correct_answer": "Twilight",
+  "acceptable_answers": [
+   "The Twilight Saga",
+   "Twilight Saga"
+  ],
+  "explanation": "Kristen Stewart played Bella Swan in the five Twilight films, from 2008 to 2012.",
+  "hint": "The title is the time just after sunset.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "For playing which real person was she nominated for an Oscar?",
+   "options": [
+    "Grace Kelly",
+    "Marilyn Monroe",
+    "Audrey Hepburn",
+    "Princess Diana"
+   ],
+   "correct_answer": "Princess Diana",
+   "acceptable_answers": [],
+   "explanation": "She played Diana, Princess of Wales, in “Spencer” (2021).",
+   "points": 100
+  },
+  "photo": {
+   "width": 912,
+   "height": 1024,
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kristen_Stewart_at_WWD_Style_Awards_2026.jpg",
+   "focus": [
+    0.5,
+    0.335
+   ],
+   "edited": "cropped",
+   "file": "P0001678_ed8fbc06.jpg"
+  },
+  "source": {
+   "title": "Kristen Stewart",
+   "url": "https://en.wikipedia.org/wiki/Kristen_Stewart"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "أي سلسلة أفلام عن مصاصي الدماء جعلت هذه الممثلة نجمة عالمية؟",
+   "options": [],
+   "correct_answer": "توايلايت",
+   "acceptable_answers": [
+    "الشفق",
+    "تويلايت",
+    "ملحمة الشفق",
+    "Twilight",
+    "The Twilight Saga",
+    "Twilight Saga"
+   ],
+   "explanation": "أدّت كريستين ستيوارت دور بيلا سوان في أفلام «توايلايت» الخمسة بين 2008 و2012.",
+   "hint": "العنوان هو الوقت الذي يلي غروب الشمس مباشرة.",
+   "bonus": {
+    "question": "عن تجسيد أي شخصية حقيقية رُشّحت لجائزة الأوسكار؟",
+    "options": [
+     "غريس كيلي",
+     "مارلين مونرو",
+     "أودري هيبورن",
+     "الأميرة ديانا"
+    ],
+    "correct_answer": "الأميرة ديانا",
+    "acceptable_answers": [],
+    "explanation": "جسّدت شخصية ديانا أميرة ويلز في فيلم «سبنسر» (2021)."
+   }
+  }
+ },
+ {
+  "id": "P0001679",
+  "points": 300,
+  "subject": "Zlatan Ibrahimović",
+  "type": "text",
+  "question": "Which former Swedish striker is this?",
+  "options": [],
+  "correct_answer": "Zlatan Ibrahimović",
+  "acceptable_answers": [
+   "Zlatan Ibrahimovic",
+   "Zlatan",
+   "Ibrahimovic",
+   "Ibrahimović",
+   "Ibra"
+  ],
+  "explanation": "Zlatan Ibrahimović scored more than 570 goals in his career and is known for his acrobatic volleys.",
+  "hint": "Fans know him by his first name, which starts with Z.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He never played for Barcelona.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He joined Barcelona in 2009 and stayed for a single season before he went to AC Milan.",
+   "points": 100
+  },
+  "photo": {
+   "width": 853,
+   "height": 1000,
+   "author": "Colleen Sturtevant",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zlatan_Ibrahimovi%C4%87_nyc.jpg",
+   "focus": [
+    0.515,
+    0.395
+   ],
+   "edited": "cropped",
+   "file": "P0001679_d5e3cd2f.jpg"
+  },
+  "source": {
+   "title": "Zlatan Ibrahimović",
+   "url": "https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "من هذا المهاجم السويدي السابق؟",
+   "options": [],
+   "correct_answer": "زلاتان إبراهيموفيتش",
+   "acceptable_answers": [
+    "زلاتان",
+    "إبراهيموفيتش",
+    "ابراهيموفيتش",
+    "زلاتان ابراهيموفيتش",
+    "إبرا",
+    "Zlatan Ibrahimović",
+    "Zlatan Ibrahimovic",
+    "Zlatan",
+    "Ibrahimovic",
+    "Ibrahimović",
+    "Ibra"
+   ],
+   "explanation": "سجّل زلاتان إبراهيموفيتش أكثر من 570 هدفًا في مسيرته، وعُرف بتسديداته البهلوانية.",
+   "hint": "يعرفه المشجعون باسمه الأول الذي يبدأ بحرف الزاي.",
+   "bonus": {
+    "question": "لم يلعب لبرشلونة قط.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "انضم إلى برشلونة عام 2009 وبقي موسمًا واحدًا قبل أن ينتقل إلى ميلان."
+   }
+  }
+ },
+ {
+  "id": "P0001680",
+  "points": 300,
+  "subject": "Chris Evans",
+  "type": "multiple_choice",
+  "question": "Which Marvel hero did this actor start playing in 2011?",
+  "options": [
+   "Captain America",
+   "Hawkeye",
+   "Ant-Man",
+   "Doctor Strange"
+  ],
+  "correct_answer": "Captain America",
+  "acceptable_answers": [],
+  "explanation": "Chris Evans first played Steve Rogers in “Captain America: The First Avenger” (2011).",
+  "hint": "He carries a round shield.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Before that role he had already played a hero of the Fantastic Four.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He was Johnny Storm, the Human Torch, in the films of 2005 and 2007.",
+   "points": 100
+  },
+  "photo": {
+   "width": 852,
+   "height": 1000,
+   "author": "Sara Komatsu",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chris_Evans_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg",
+   "focus": [
+    0.35,
+    0.455
+   ],
+   "edited": "cropped",
+   "file": "P0001680_c66563b4.jpg"
+  },
+  "source": {
+   "title": "Chris Evans (actor)",
+   "url": "https://en.wikipedia.org/wiki/Chris_Evans_(actor)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "أي بطل من أبطال مارفل بدأ هذا الممثل أداء دوره عام 2011؟",
+   "options": [
+    "كابتن أمريكا",
+    "هوك آي",
+    "الرجل النملة",
+    "دكتور سترينج"
+   ],
+   "correct_answer": "كابتن أمريكا",
+   "acceptable_answers": [],
+   "explanation": "أدّى كريس إيفانز دور ستيف روجرز لأول مرة في فيلم «كابتن أمريكا: المنتقم الأول» (2011).",
+   "hint": "يحمل درعًا مستديرًا.",
+   "bonus": {
+    "question": "قبل ذلك الدور كان قد أدّى دور أحد أبطال «الأربعة المذهلون».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان جوني ستورم، «الشعلة البشرية»، في فيلمي 2005 و2007."
+   }
+  }
+ },
+ {
+  "id": "P0001681",
+  "points": 300,
+  "subject": "Novak Djokovic",
+  "type": "multiple_choice",
+  "question": "Which big title did this tennis star win for the first time in Paris in 2024?",
+  "options": [
+   "The French Open",
+   "The Davis Cup",
+   "The ATP Finals",
+   "Olympic gold"
+  ],
+  "correct_answer": "Olympic gold",
+  "acceptable_answers": [],
+  "explanation": "Novak Djokovic beat Carlos Alcaraz in the Olympic final, the one big title he still lacked.",
+  "hint": "This event takes place only once every four years.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He comes from Croatia.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He is from Serbia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 950,
+   "author": "Andymiah",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.59
+   ],
+   "edited": "cropped",
+   "file": "P0001681_32dbe870.jpg"
+  },
+  "source": {
+   "title": "Novak Djokovic",
+   "url": "https://en.wikipedia.org/wiki/Novak_Djokovic"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "أي لقب كبير فاز به نجم التنس هذا لأول مرة في باريس عام 2024؟",
+   "options": [
+    "بطولة فرنسا المفتوحة",
+    "كأس ديفيز",
+    "البطولة الختامية",
+    "الذهبية الأولمبية"
+   ],
+   "correct_answer": "الذهبية الأولمبية",
+   "acceptable_answers": [],
+   "explanation": "تغلّب نوفاك دجوكوفيتش على كارلوس ألكاراز في النهائي الأولمبي، وكان اللقب الكبير الوحيد الذي ينقصه.",
+   "hint": "لا يُقام هذا الحدث إلا مرة كل أربع سنوات.",
+   "bonus": {
+    "question": "هو من كرواتيا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "هو من صربيا."
+   }
+  }
+ },
+ {
+  "id": "P0001682",
+  "points": 400,
+  "subject": "Eddie Redmayne",
+  "type": "multiple_choice",
+  "question": "For playing which scientist did this British actor win an Oscar?",
+  "options": [
+   "Alan Turing",
+   "Stephen Hawking",
+   "Albert Einstein",
+   "Isaac Newton"
+  ],
+  "correct_answer": "Stephen Hawking",
+  "acceptable_answers": [],
+  "explanation": "Eddie Redmayne won the Best Actor Oscar for “The Theory of Everything” (2014).",
+  "hint": "That scientist was famous for his work on black holes.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which hero of the “Fantastic Beasts” films did he play?",
+   "options": [
+    "Albus Dumbledore",
+    "Sirius Black",
+    "Newt Scamander",
+    "Remus Lupin"
+   ],
+   "correct_answer": "Newt Scamander",
+   "acceptable_answers": [],
+   "explanation": "He played Newt Scamander in the film series from 2016 to 2022.",
+   "points": 100
+  },
+  "photo": {
+   "width": 701,
+   "height": 900,
+   "author": "VeeTee776",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Eddie_Redmayne_Broadway_2024.jpg",
+   "focus": [
+    0.44,
+    0.605
+   ],
+   "edited": "cropped",
+   "file": "P0001682_0b6c78ca.jpg"
+  },
+  "source": {
+   "title": "Eddie Redmayne",
+   "url": "https://en.wikipedia.org/wiki/Eddie_Redmayne"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "عن تجسيد أي عالِم فاز هذا الممثل البريطاني بالأوسكار؟",
+   "options": [
+    "آلان تورينغ",
+    "ستيفن هوكينغ",
+    "ألبرت أينشتاين",
+    "إسحاق نيوتن"
+   ],
+   "correct_answer": "ستيفن هوكينغ",
+   "acceptable_answers": [],
+   "explanation": "فاز إيدي ريدماين بأوسكار أفضل ممثل عن فيلم «نظرية كل شيء» (2014).",
+   "hint": "اشتهر ذلك العالِم بأبحاثه عن الثقوب السوداء.",
+   "bonus": {
+    "question": "أي بطل من أبطال أفلام «الوحوش المذهلة» أدّى دوره؟",
+    "options": [
+     "ألباس دمبلدور",
+     "سيريوس بلاك",
+     "نيوت سكاماندر",
+     "ريموس لوبين"
+    ],
+    "correct_answer": "نيوت سكاماندر",
+    "acceptable_answers": [],
+    "explanation": "أدّى دور نيوت سكاماندر في السلسلة بين 2016 و2022."
+   }
+  }
+ },
+ {
+  "id": "P0001683",
+  "points": 400,
+  "subject": "Austin Butler",
+  "type": "multiple_choice",
+  "question": "Playing which music legend earned this actor an Oscar nomination?",
+  "options": [
+   "Johnny Cash",
+   "Elton John",
+   "Elvis Presley",
+   "Jim Morrison"
+  ],
+  "correct_answer": "Elvis Presley",
+  "acceptable_answers": [],
+  "explanation": "Austin Butler played Elvis Presley in Baz Luhrmann's film “Elvis” (2022).",
+  "hint": "People called him the King of Rock and Roll.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He also appeared in “Dune: Part Two”.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He starred in Denis Villeneuve's desert epic in 2024.",
+   "points": 100
+  },
+  "photo": {
+   "width": 851,
+   "height": 1024,
+   "author": "Gabriel Hutchinson",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Austin_Butler_at_the_2025_Cannes_Film_Festival_02.jpg",
+   "focus": [
+    0.56,
+    0.53
+   ],
+   "edited": "cropped",
+   "file": "P0001683_d19ac645.jpg"
+  },
+  "source": {
+   "title": "Austin Butler",
+   "url": "https://en.wikipedia.org/wiki/Austin_Butler"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "تجسيد أي أسطورة موسيقية منح هذا الممثل ترشيحًا للأوسكار؟",
+   "options": [
+    "جوني كاش",
+    "إلتون جون",
+    "إلفيس بريسلي",
+    "جيم موريسون"
+   ],
+   "correct_answer": "إلفيس بريسلي",
+   "acceptable_answers": [],
+   "explanation": "جسّد أوستن باتلر شخصية إلفيس بريسلي في فيلم «إلفيس» (2022) للمخرج باز لورمان.",
+   "hint": "كان يُلقّب بملك الروك أند رول.",
+   "bonus": {
+    "question": "شارك أيضًا في فيلم «كثيب: الجزء الثاني».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "شارك في ملحمة المخرج دوني فيلنوف الصحراوية عام 2024."
+   }
+  }
+ },
+ {
+  "id": "P0001684",
+  "points": 400,
+  "subject": "Anne Hathaway",
+  "type": "multiple_choice",
+  "question": "For which musical film did this actress win an Oscar?",
+  "options": [
+   "Chicago",
+   "Les Misérables",
+   "La La Land",
+   "Mamma Mia!"
+  ],
+  "correct_answer": "Les Misérables",
+  "acceptable_answers": [],
+  "explanation": "Anne Hathaway won the Oscar for her role as Fantine in “Les Misérables” (2012).",
+  "hint": "It is based on a novel by Victor Hugo.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Her breakthrough was the role of a villain in a Batman film.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Her breakthrough was the Disney comedy “The Princess Diaries” in 2001.",
+   "points": 100
+  },
+  "photo": {
+   "width": 852,
+   "height": 800,
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg",
+   "focus": [
+    0.29,
+    0.65
+   ],
+   "edited": "cropped",
+   "file": "P0001684_099b2f53.jpg"
+  },
+  "source": {
+   "title": "Anne Hathaway",
+   "url": "https://en.wikipedia.org/wiki/Anne_Hathaway"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "عن أي فيلم موسيقي فازت هذه الممثلة بالأوسكار؟",
+   "options": [
+    "شيكاغو",
+    "البؤساء",
+    "لا لا لاند",
+    "ماما ميا!"
+   ],
+   "correct_answer": "البؤساء",
+   "acceptable_answers": [],
+   "explanation": "فازت آن هاثاواي بالأوسكار عن دور فانتين في فيلم «البؤساء» (2012).",
+   "hint": "الفيلم مأخوذ عن رواية لفيكتور هوغو.",
+   "bonus": {
+    "question": "كانت انطلاقتها السينمائية بدور شريرة في أحد أفلام باتمان.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كانت انطلاقتها في فيلم ديزني الكوميدي «يوميات أميرة» عام 2001."
+   }
+  }
+ },
+ {
+  "id": "P0001685",
+  "points": 400,
+  "subject": "Keira Knightley",
+  "type": "multiple_choice",
+  "question": "Which Jane Austen heroine brought this actress her first Oscar nomination?",
+  "options": [
+   "Emma Woodhouse",
+   "Elinor Dashwood",
+   "Anne Elliot",
+   "Elizabeth Bennet"
+  ],
+  "correct_answer": "Elizabeth Bennet",
+  "acceptable_answers": [],
+  "explanation": "Keira Knightley played Elizabeth Bennet in “Pride & Prejudice” (2005).",
+  "hint": "She falls in love with the proud Mr Darcy.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Early in her career she had a small role in a Star Wars film.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "She played Sabé in “The Phantom Menace” (1999).",
+   "points": 100
+  },
+  "photo": {
+   "width": 809,
+   "height": 1024,
+   "author": "The Standard",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Knightley_Bafta_2015_07.png",
+   "focus": [
+    0.5,
+    0.215
+   ],
+   "file": "P0001685_bfd1e54e.jpg"
+  },
+  "source": {
+   "title": "Keira Knightley",
+   "url": "https://en.wikipedia.org/wiki/Keira_Knightley"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "أي بطلة من بطلات جين أوستن منحت هذه الممثلة أول ترشيح للأوسكار؟",
+   "options": [
+    "إيما وودهاوس",
+    "إلينور داشوود",
+    "آن إليوت",
+    "إليزابيث بينيت"
+   ],
+   "correct_answer": "إليزابيث بينيت",
+   "acceptable_answers": [],
+   "explanation": "أدّت كيرا نايتلي دور إليزابيث بينيت في فيلم «كبرياء وهوى» (2005).",
+   "hint": "تقع في حب السيد دارسي المتكبر.",
+   "bonus": {
+    "question": "في بداية مشوارها أدّت دورًا صغيرًا في أحد أفلام «حرب النجوم».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أدّت دور سابيه في فيلم «تهديد الشبح» عام 1999."
+   }
+  }
+ },
+ {
+  "id": "P0001686",
+  "points": 400,
+  "subject": "Ana de Armas",
+  "type": "multiple_choice",
+  "question": "Which Hollywood legend did this actress play in a 2022 film?",
+  "options": [
+   "Marilyn Monroe",
+   "Audrey Hepburn",
+   "Grace Kelly",
+   "Elizabeth Taylor"
+  ],
+  "correct_answer": "Marilyn Monroe",
+  "acceptable_answers": [],
+  "explanation": "Ana de Armas was nominated for an Oscar for playing Marilyn Monroe in “Blonde”.",
+  "hint": "The film was called “Blonde”.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country did her acting career begin?",
+   "options": [
+    "Mexico",
+    "Cuba",
+    "Argentina",
+    "Italy"
+   ],
+   "correct_answer": "Cuba",
+   "acceptable_answers": [],
+   "explanation": "She started in Cuban cinema in 2006 and moved to Madrid at the age of 18.",
+   "points": 100
+  },
+  "photo": {
+   "width": 904,
+   "height": 790,
+   "author": "Gage Skidmore from Surprise, AZ, United States of America",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ana_de_Armas_(54462619561)_(cropped_3).jpg",
+   "focus": [
+    0.47,
+    0.575
+   ],
+   "edited": "cropped",
+   "file": "P0001686_d378e389.jpg"
+  },
+  "source": {
+   "title": "Ana de Armas",
+   "url": "https://en.wikipedia.org/wiki/Ana_de_Armas"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "أي أسطورة من أساطير هوليوود جسّدتها هذه الممثلة في فيلم عام 2022؟",
+   "options": [
+    "مارلين مونرو",
+    "أودري هيبورن",
+    "غريس كيلي",
+    "إليزابيث تايلور"
+   ],
+   "correct_answer": "مارلين مونرو",
+   "acceptable_answers": [],
+   "explanation": "رُشّحت آنا دي أرماس للأوسكار عن دور مارلين مونرو في فيلم «بلوند».",
+   "hint": "كان عنوان الفيلم «بلوند» أي «الشقراء».",
+   "bonus": {
+    "question": "في أي بلد بدأت مسيرتها في التمثيل؟",
+    "options": [
+     "المكسيك",
+     "كوبا",
+     "الأرجنتين",
+     "إيطاليا"
+    ],
+    "correct_answer": "كوبا",
+    "acceptable_answers": [],
+    "explanation": "بدأت في السينما الكوبية عام 2006 ثم انتقلت إلى مدريد في سن الثامنة عشرة."
+   }
+  }
+ },
+ {
+  "id": "P0001687",
+  "points": 400,
+  "subject": "Amy Winehouse",
+  "type": "text",
+  "question": "Which British singer, known for the album “Back to Black”, is this?",
+  "options": [],
+  "correct_answer": "Amy Winehouse",
+  "acceptable_answers": [
+   "Winehouse",
+   "Amy Whinehouse",
+   "Amy Wine house"
+  ],
+  "explanation": "Amy Winehouse (1983–2011) mixed soul, jazz and rhythm and blues with a deep, unmistakable voice.",
+  "hint": "She came from London and her first name has three letters.",
+  "bonus": {
+   "type": "true_false",
+   "question": "She won five Grammy Awards in a single year.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "She won five at the 50th Grammy Awards in 2008, equalling the female record of the time.",
+   "points": 100
+  },
+  "photo": {
+   "width": 896,
+   "height": 640,
+   "author": "Rama",
+   "license": "CC BY-SA 2.0 fr",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amy_Winehouse_f4962007_crop.jpg",
+   "focus": [
+    0.59,
+    0.47
+   ],
+   "edited": "cropped",
+   "file": "P0001687_999107d2.jpg"
+  },
+  "source": {
+   "title": "Amy Winehouse",
+   "url": "https://en.wikipedia.org/wiki/Amy_Winehouse"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "من هذه المغنية البريطانية صاحبة ألبوم «Back to Black»؟",
+   "options": [],
+   "correct_answer": "إيمي واينهاوس",
+   "acceptable_answers": [
+    "واينهاوس",
+    "ايمي واينهاوس",
+    "آمي واينهاوس",
+    "إيمي وينهاوس",
+    "Amy Winehouse",
+    "Winehouse",
+    "Amy Whinehouse",
+    "Amy Wine house"
+   ],
+   "explanation": "مزجت إيمي واينهاوس (1983–2011) بين السول والجاز والبلوز بصوت عميق لا يُخطئه السامع.",
+   "hint": "هي من لندن، واسمها الأول بالإنجليزية من ثلاثة أحرف.",
+   "bonus": {
+    "question": "فازت بخمس جوائز غرامي في عام واحد.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "فازت بخمس جوائز في حفل غرامي الخمسين عام 2008، معادلةً الرقم النسائي القياسي آنذاك."
+   }
+  }
+ },
+ {
+  "id": "P0001688",
+  "points": 400,
+  "subject": "Avicii",
+  "type": "multiple_choice",
+  "question": "Which worldwide hit of 2013 is by this Swedish DJ?",
+  "options": [
+   "Faded",
+   "Titanium",
+   "Wake Me Up",
+   "Animals"
+  ],
+  "correct_answer": "Wake Me Up",
+  "acceptable_answers": [],
+  "explanation": "“Wake Me Up” was the lead single of Avicii's first album, “True”.",
+  "hint": "You could ask it of an alarm clock.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Avicii was his real family name.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "His real name was Tim Bergling (1989–2018).",
+   "points": 100
+  },
+  "photo": {
+   "width": 813,
+   "height": 1024,
+   "author": "The Perfect World Foundation",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Avicii_2014_003cr.jpg",
+   "focus": [
+    0.395,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001688_3d66dedd.jpg"
+  },
+  "source": {
+   "title": "Avicii",
+   "url": "https://en.wikipedia.org/wiki/Avicii"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "أي أغنية عالمية صدرت عام 2013 هي لهذا المنسّق الموسيقي السويدي؟",
+   "options": [
+    "Faded",
+    "Titanium",
+    "Wake Me Up",
+    "Animals"
+   ],
+   "correct_answer": "Wake Me Up",
+   "acceptable_answers": [],
+   "explanation": "كانت «Wake Me Up» أولى أغنيات ألبوم أفيتشي الأول «True».",
+   "hint": "عبارة قد تقولها لمنبّهك كل ليلة.",
+   "bonus": {
+    "question": "كان «أفيتشي» اسم عائلته الحقيقي.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "اسمه الحقيقي تيم بيرلينغ (1989–2018)."
+   }
+  }
+ },
+ {
+  "id": "P0001689",
+  "points": 400,
+  "subject": "Iker Casillas",
+  "type": "text",
+  "question": "Which legendary Real Madrid goalkeeper is this?",
+  "options": [],
+  "correct_answer": "Iker Casillas",
+  "acceptable_answers": [
+   "Casillas",
+   "Iker",
+   "Iker Casilas",
+   "Casilas"
+  ],
+  "explanation": "Iker Casillas won five league titles and three Champions Leagues with Real Madrid.",
+  "hint": "Spanish fans called him “the Saint”.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which club did he join after 25 years at Real Madrid?",
+   "options": [
+    "FC Porto",
+    "Benfica",
+    "Juventus",
+    "Arsenal"
+   ],
+   "correct_answer": "FC Porto",
+   "acceptable_answers": [],
+   "explanation": "He moved to FC Porto in Portugal.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 782,
+   "author": "Web Summit",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Iker-Casillas-SportsTrade-2021-cropped.jpg",
+   "focus": [
+    0.53,
+    0.29
+   ],
+   "edited": "cropped",
+   "file": "P0001689_67a9adb0.jpg"
+  },
+  "source": {
+   "title": "Iker Casillas",
+   "url": "https://en.wikipedia.org/wiki/Iker_Casillas"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "من حارس مرمى ريال مدريد الأسطوري هذا؟",
+   "options": [],
+   "correct_answer": "إيكر كاسياس",
+   "acceptable_answers": [
+    "كاسياس",
+    "ايكر كاسياس",
+    "إيكر",
+    "Iker Casillas",
+    "Casillas",
+    "Iker",
+    "Iker Casilas",
+    "Casilas"
+   ],
+   "explanation": "فاز إيكر كاسياس مع ريال مدريد بخمسة ألقاب في الدوري وثلاثة ألقاب في دوري أبطال أوروبا.",
+   "hint": "لقّبه المشجعون الإسبان بـ«القديس».",
+   "bonus": {
+    "question": "إلى أي نادٍ انتقل بعد 25 عامًا في ريال مدريد؟",
+    "options": [
+     "بورتو",
+     "بنفيكا",
+     "يوفنتوس",
+     "آرسنال"
+    ],
+    "correct_answer": "بورتو",
+    "acceptable_answers": [],
+    "explanation": "انتقل إلى نادي بورتو البرتغالي."
+   }
+  }
+ },
+ {
+  "id": "P0001690",
+  "points": 400,
+  "subject": "Sebastian Vettel",
+  "type": "multiple_choice",
+  "question": "With which team did this German win four Formula One titles in a row?",
+  "options": [
+   "Ferrari",
+   "Mercedes",
+   "McLaren",
+   "Red Bull"
+  ],
+  "correct_answer": "Red Bull",
+  "acceptable_answers": [],
+  "explanation": "Sebastian Vettel was world champion with Red Bull every year from 2010 to 2013.",
+  "hint": "The team is named after a drink.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He won his first world title at a race in Abu Dhabi.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He won the title-deciding Abu Dhabi Grand Prix in 2010.",
+   "points": 100
+  },
+  "photo": {
+   "width": 969,
+   "height": 650,
+   "author": "Andrea Diodato",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_at_the_2026_Italian_Grand_Prix_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "edited": "cropped",
+   "file": "P0001690_e756a8d6.jpg"
+  },
+  "source": {
+   "title": "Sebastian Vettel",
+   "url": "https://en.wikipedia.org/wiki/Sebastian_Vettel"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "مع أي فريق فاز هذا الألماني بأربعة ألقاب متتالية في الفورمولا 1؟",
+   "options": [
+    "فيراري",
+    "مرسيدس",
+    "ماكلارين",
+    "ريد بول"
+   ],
+   "correct_answer": "ريد بول",
+   "acceptable_answers": [],
+   "explanation": "كان سباستيان فيتل بطل العالم مع ريد بول كل عام من 2010 إلى 2013.",
+   "hint": "يحمل الفريق اسم مشروب.",
+   "bonus": {
+    "question": "حسم أول لقب عالمي له في سباق بأبوظبي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "فاز بجائزة أبوظبي الكبرى التي حسمت لقب عام 2010."
+   }
+  }
+ },
+ {
+  "id": "P0001691",
+  "points": 400,
+  "subject": "Magnus Carlsen",
+  "type": "text",
+  "question": "Which Norwegian, a world champion at chess, is this?",
+  "options": [],
+  "correct_answer": "Magnus Carlsen",
+  "acceptable_answers": [
+   "Carlsen",
+   "Magnus",
+   "Magnus Carlson",
+   "Carlson"
+  ],
+  "explanation": "Magnus Carlsen became world champion in 2013 by defeating Viswanathan Anand of India.",
+  "hint": "His first name is Latin for “great”.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "At what age did he become a grandmaster?",
+   "options": [
+    "9",
+    "17",
+    "13",
+    "20"
+   ],
+   "correct_answer": "13",
+   "acceptable_answers": [],
+   "explanation": "He earned the title at 13, then the second-youngest grandmaster in history.",
+   "points": 100
+  },
+  "photo": {
+   "width": 717,
+   "height": 800,
+   "author": "Frans Peeters Photography",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg",
+   "focus": [
+    0.62,
+    0.53
+   ],
+   "edited": "cropped",
+   "file": "P0001691_8d0db1a7.jpg"
+  },
+  "source": {
+   "title": "Magnus Carlsen",
+   "url": "https://en.wikipedia.org/wiki/Magnus_Carlsen"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "من هذا النرويجي، بطل العالم في الشطرنج؟",
+   "options": [],
+   "correct_answer": "ماغنوس كارلسن",
+   "acceptable_answers": [
+    "كارلسن",
+    "ماجنوس كارلسن",
+    "ماغنوس",
+    "ماجنوس",
+    "ماغنوس كارلسون",
+    "ماجنوس كارلسون",
+    "Magnus Carlsen",
+    "Carlsen",
+    "Magnus",
+    "Magnus Carlson",
+    "Carlson"
+   ],
+   "explanation": "أصبح ماغنوس كارلسن بطلًا للعالم عام 2013 بفوزه على الهندي فيسواناثان أناند.",
+   "hint": "اسمه الأول يعني «العظيم» باللاتينية.",
+   "bonus": {
+    "question": "في أي سن نال لقب أستاذ دولي كبير؟",
+    "options": [
+     "9",
+     "17",
+     "13",
+     "20"
+    ],
+    "correct_answer": "13",
+    "acceptable_answers": [],
+    "explanation": "نال اللقب في سن 13، وكان حينها ثاني أصغر من يحمله في التاريخ."
+   }
+  }
+ },
+ {
+  "id": "P0001692",
+  "points": 500,
+  "subject": "Loreen",
+  "type": "text",
+  "question": "Which big music contest was this singer the first woman to win twice?",
+  "options": [],
+  "correct_answer": "Eurovision Song Contest",
+  "acceptable_answers": [
+   "Eurovision",
+   "The Eurovision Song Contest",
+   "Eurovision Contest"
+  ],
+  "explanation": "Loreen won the Eurovision Song Contest for Sweden in both 2012 and 2023.",
+  "hint": "Dozens of countries send a song to it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "With which song did she win in 2012?",
+   "options": [
+    "Waterloo",
+    "Fairytale",
+    "Satellite",
+    "Euphoria"
+   ],
+   "correct_answer": "Euphoria",
+   "acceptable_answers": [],
+   "explanation": "She won with “Euphoria” in 2012 and with “Tattoo” in 2023.",
+   "points": 100
+  },
+  "photo": {
+   "width": 853,
+   "height": 820,
+   "author": "Jonatan Svensson Glad",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Loreen_-_Melodifestivalen_2023,_Malm%C3%B6_118_(cropped).jpg",
+   "focus": [
+    0.65,
+    0.275
+   ],
+   "edited": "cropped",
+   "file": "P0001692_842895a2.jpg"
+  },
+  "source": {
+   "title": "Loreen",
+   "url": "https://en.wikipedia.org/wiki/Loreen"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "أي مسابقة غنائية كبرى كانت هذه المغنية أول امرأة تفوز بها مرتين؟",
+   "options": [],
+   "correct_answer": "يوروفيجن",
+   "acceptable_answers": [
+    "مسابقة يوروفيجن",
+    "يوروفيجن للأغنية",
+    "مسابقة الأغنية الأوروبية",
+    "يوروفيجين",
+    "يوروفيزيون",
+    "Eurovision Song Contest",
+    "Eurovision",
+    "The Eurovision Song Contest",
+    "Eurovision Contest"
+   ],
+   "explanation": "فازت لورين بمسابقة يوروفيجن ممثلةً السويد عامي 2012 و2023.",
+   "hint": "تشارك فيها عشرات الدول، لكل منها أغنية.",
+   "bonus": {
+    "question": "بأي أغنية فازت عام 2012؟",
+    "options": [
+     "Waterloo",
+     "Fairytale",
+     "Satellite",
+     "Euphoria"
+    ],
+    "correct_answer": "Euphoria",
+    "acceptable_answers": [],
+    "explanation": "فازت بأغنية «Euphoria» عام 2012 وبأغنية «Tattoo» عام 2023."
+   }
+  }
+ },
+ {
+  "id": "P0001693",
+  "points": 500,
+  "subject": "Claire Foy",
+  "type": "multiple_choice",
+  "question": "Which member of the royal family did this actress play in “The Crown”?",
+  "options": [
+   "Princess Margaret",
+   "Queen Elizabeth II",
+   "Princess Diana",
+   "Princess Anne"
+  ],
+  "correct_answer": "Queen Elizabeth II",
+  "acceptable_answers": [],
+  "explanation": "Claire Foy played the young Queen Elizabeth II and won two Emmy Awards for it.",
+  "hint": "The series tells this person's life story.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In the film “First Man” she played the wife of a famous astronaut.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "She played Janet Shearon, the wife of Neil Armstrong, in 2018.",
+   "points": 100
+  },
+  "photo": {
+   "width": 827,
+   "height": 1024,
+   "author": "LucaFazPhoto",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Claire_Foy_at_83rd_Venice_International_Film_Festival-3_(cropped).jpg",
+   "focus": [
+    0.485,
+    0.365
+   ],
+   "edited": "cropped",
+   "file": "P0001693_5956afd9.jpg"
+  },
+  "source": {
+   "title": "Claire Foy",
+   "url": "https://en.wikipedia.org/wiki/Claire_Foy"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "أي شخصية من العائلة المالكة أدّتها هذه الممثلة في مسلسل «التاج»؟",
+   "options": [
+    "الأميرة مارغريت",
+    "الملكة إليزابيث الثانية",
+    "الأميرة ديانا",
+    "الأميرة آن"
+   ],
+   "correct_answer": "الملكة إليزابيث الثانية",
+   "acceptable_answers": [],
+   "explanation": "أدّت كلير فوي دور الملكة إليزابيث الثانية في شبابها وفازت عنه بجائزتي إيمي.",
+   "hint": "يروي المسلسل قصة حياة هذه الشخصية.",
+   "bonus": {
+    "question": "في فيلم «الرجل الأول» أدّت دور زوجة رائد فضاء شهير.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أدّت دور جانيت شيرون زوجة نيل أرمسترونغ عام 2018."
+   }
+  }
+ },
+ {
+  "id": "P0001694",
+  "points": 500,
+  "subject": "Alicia Vikander",
+  "type": "multiple_choice",
+  "question": "What did this Swedish actress play in the science-fiction film “Ex Machina”?",
+  "options": [
+   "An astronaut",
+   "A visitor from Mars",
+   "A time traveller",
+   "A humanoid robot"
+  ],
+  "correct_answer": "A humanoid robot",
+  "acceptable_answers": [],
+  "explanation": "Alicia Vikander played Ava, a robot who looks and talks like a human, in 2014.",
+  "hint": "The character was built in a laboratory.",
+  "bonus": {
+   "type": "true_false",
+   "question": "As a girl she trained to be an opera singer.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "She trained as a ballet dancer at the Royal Swedish Ballet in Stockholm.",
+   "points": 100
+  },
+  "photo": {
+   "width": 854,
+   "height": 710,
+   "author": "Ondine Goat",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Alicia_Vikander_at_the_83rd_Venice_International_Film_Festival_%E2%80%9CThe_Echo_Chamber%E2%80%9D_premiere.jpg",
+   "focus": [
+    0.515,
+    0.605
+   ],
+   "edited": "cropped",
+   "file": "P0001694_d4442d30.jpg"
+  },
+  "source": {
+   "title": "Alicia Vikander",
+   "url": "https://en.wikipedia.org/wiki/Alicia_Vikander"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:06",
+  "ar": {
+   "question": "ماذا كان دور هذه الممثلة السويدية في فيلم الخيال العلمي «إكس ماكينا»؟",
+   "options": [
+    "رائدة فضاء",
+    "زائرة من المريخ",
+    "مسافرة عبر الزمن",
+    "روبوت بهيئة بشرية"
+   ],
+   "correct_answer": "روبوت بهيئة بشرية",
+   "acceptable_answers": [],
+   "explanation": "أدّت أليسيا فيكاندر عام 2014 دور «آفا»، وهي روبوت في هيئة إنسان.",
+   "hint": "صُنعت الشخصية في مختبر.",
+   "bonus": {
+    "question": "تدرّبت في صغرها لتصبح مغنية أوبرا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تدرّبت راقصةَ باليه في الباليه الملكي السويدي في ستوكهولم."
+   }
+  }
+ },
+ {
+  "id": "P0001695",
+  "points": 500,
+  "subject": "Rosalía",
+  "type": "multiple_choice",
+  "question": "Which traditional music did this Spanish singer mix with pop and hip-hop?",
+  "options": [
+   "Fado",
+   "Flamenco",
+   "Tango",
+   "Bossa nova"
+  ],
+  "correct_answer": "Flamenco",
+  "acceptable_answers": [],
+  "explanation": "Rosalía gave flamenco a modern sound on her 2018 album “El mal querer”.",
+  "hint": "It comes from the south of Spain.",
+  "bonus": {
+   "type": "true_false",
+   "question": "She never studied music.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "She graduated in musicology from the Catalonia College of Music in 2017.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 680,
+   "author": "Jorge Jaramillo",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:27th_Latin_GRAMMY_Awards_-_Red_Carpet_0275_-_Rosal%C3%ADa_Vila_Tobella_(cropped_2).jpg",
+   "focus": [
+    0.455,
+    0.62
+   ],
+   "edited": "cropped",
+   "file": "P0001695_708ba4cd.jpg"
+  },
+  "source": {
+   "title": "Rosalía",
+   "url": "https://en.wikipedia.org/wiki/Rosal%C3%ADa"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "أي موسيقى تقليدية مزجتها هذه المغنية الإسبانية بالبوب والهيب هوب؟",
+   "options": [
+    "الفادو",
+    "الفلامنكو",
+    "التانغو",
+    "البوسا نوفا"
+   ],
+   "correct_answer": "الفلامنكو",
+   "acceptable_answers": [],
+   "explanation": "قدّمت روزاليا الفلامنكو بصوت عصري في ألبومها «El mal querer» عام 2018.",
+   "hint": "موطنها جنوب إسبانيا.",
+   "bonus": {
+    "question": "لم تدرس الموسيقى قط.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تخرّجت في علم الموسيقى من المعهد العالي للموسيقى في كتالونيا عام 2017."
+   }
+  }
+ },
+ {
+  "id": "P0001696",
+  "points": 500,
+  "subject": "Tadej Pogačar",
+  "type": "text",
+  "question": "Which famous race did this sportsman win for the first time in 2020?",
+  "options": [],
+  "correct_answer": "Tour de France",
+  "acceptable_answers": [
+   "The Tour de France",
+   "Le Tour de France",
+   "Tour of France"
+  ],
+  "explanation": "Tadej Pogačar won the Tour de France at his first attempt, and won it again in 2021.",
+  "hint": "The leader of this race wears a yellow jersey.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which country does he come from?",
+   "options": [
+    "Slovenia",
+    "Slovakia",
+    "Croatia",
+    "Poland"
+   ],
+   "correct_answer": "Slovenia",
+   "acceptable_answers": [],
+   "explanation": "He is from Slovenia; this photo was taken there during the Tour of Slovenia in 2022.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 640,
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2022_Tour_of_Slovenia_(Stage_3,_Tadej_Poga%C4%8Dar_celebrating_victory_on_Celje_Castle_v2).jpg",
+   "focus": [
+    0.522,
+    0.68
+   ],
+   "edited": "cropped",
+   "file": "P0001696_c937eba2.jpg"
+  },
+  "source": {
+   "title": "Tadej Pogačar",
+   "url": "https://en.wikipedia.org/wiki/Tadej_Poga%C4%8Dar"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "أي سباق شهير فاز به هذا الرياضي لأول مرة عام 2020؟",
+   "options": [],
+   "correct_answer": "طواف فرنسا",
+   "acceptable_answers": [
+    "سباق فرنسا للدراجات",
+    "تور دو فرانس",
+    "طواف فرنسا للدراجات",
+    "سباق طواف فرنسا",
+    "Tour de France",
+    "The Tour de France",
+    "Le Tour de France",
+    "Tour of France"
+   ],
+   "explanation": "فاز تادي بوغاتشار بطواف فرنسا في أول مشاركة له، ثم فاز به مجددًا عام 2021.",
+   "hint": "يرتدي متصدر هذا السباق قميصًا أصفر.",
+   "bonus": {
+    "question": "من أي بلد هو؟",
+    "options": [
+     "سلوفينيا",
+     "سلوفاكيا",
+     "كرواتيا",
+     "بولندا"
+    ],
+    "correct_answer": "سلوفينيا",
+    "acceptable_answers": [],
+    "explanation": "هو من سلوفينيا، وقد التُقطت هذه الصورة هناك خلال طواف سلوفينيا عام 2022."
+   }
+  }
+ },
+ {
+  "id": "P0001697",
+  "points": 500,
+  "subject": "Yaroslava Mahuchikh",
+  "type": "multiple_choice",
+  "question": "In which event did this Ukrainian athlete set a world record in Paris in 2024?",
+  "options": [
+   "High jump",
+   "Pole vault",
+   "Long jump",
+   "Triple jump"
+  ],
+  "correct_answer": "High jump",
+  "acceptable_answers": [],
+  "explanation": "Yaroslava Mahuchikh set the high jump record in Paris and won Olympic gold there the same summer.",
+  "hint": "The Qatari star Mutaz Barshim does the same event.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How high was her record jump?",
+   "options": [
+    "1.85 m",
+    "2.10 m",
+    "2.45 m",
+    "2.70 m"
+   ],
+   "correct_answer": "2.10 m",
+   "acceptable_answers": [],
+   "explanation": "She cleared 2.10 metres at the Paris Diamond League.",
+   "points": 100
+  },
+  "photo": {
+   "width": 853,
+   "height": 620,
+   "author": "Quejaytee",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yaroslava_Mahuchikh_at_the_2026_Wanda_Diamond_League%E2%80%99s_Weltklasse_Z%C3%BCrich_athletics_competition.jpg",
+   "focus": [
+    0.455,
+    0.905
+   ],
+   "edited": "cropped",
+   "file": "P0001697_508248d4.jpg"
+  },
+  "source": {
+   "title": "Yaroslava Mahuchikh",
+   "url": "https://en.wikipedia.org/wiki/Yaroslava_Mahuchikh"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "في أي مسابقة سجّلت هذه الرياضية الأوكرانية رقمًا قياسيًا عالميًا في باريس عام 2024؟",
+   "options": [
+    "الوثب العالي",
+    "القفز بالزانة",
+    "الوثب الطويل",
+    "الوثب الثلاثي"
+   ],
+   "correct_answer": "الوثب العالي",
+   "acceptable_answers": [],
+   "explanation": "سجّلت ياروسلافا ماهوتشيخ الرقم القياسي في الوثب العالي بباريس، وفازت هناك بالذهبية الأولمبية في الصيف نفسه.",
+   "hint": "إنها المسابقة نفسها التي يتألق فيها القطري معتز برشم.",
+   "bonus": {
+    "question": "كم بلغ ارتفاع قفزتها القياسية؟",
+    "options": [
+     "1.85 متر",
+     "2.10 متر",
+     "2.45 متر",
+     "2.70 متر"
+    ],
+    "correct_answer": "2.10 متر",
+    "acceptable_answers": [],
+    "explanation": "اجتازت 2.10 متر في لقاء باريس للدوري الماسي."
+   }
+  }
+ },
+ {
+  "id": "P0001698",
+  "points": 500,
+  "subject": "Paul Mescal",
+  "type": "multiple_choice",
+  "question": "Which famous writer did this Irish actor play in a 2025 film?",
+  "options": [
+   "Charles Dickens",
+   "Oscar Wilde",
+   "William Shakespeare",
+   "James Joyce"
+  ],
+  "correct_answer": "William Shakespeare",
+  "acceptable_answers": [],
+  "explanation": "Paul Mescal played William Shakespeare in “Hamnet” (2025).",
+  "hint": "He wrote plays, among them “Romeo and Juliet”.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which 2020 TV series was his breakthrough?",
+   "options": [
+    "Bridgerton",
+    "Peaky Blinders",
+    "Normal People",
+    "Derry Girls"
+   ],
+   "correct_answer": "Normal People",
+   "acceptable_answers": [],
+   "explanation": "“Normal People” won him the BAFTA for Best Actor.",
+   "points": 100
+  },
+  "photo": {
+   "width": 844,
+   "height": 1024,
+   "author": "Jay Dixit",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Mescal_at_the_Toronto_International_Film_Festival_in_2025_2_(cropped_2).jpg",
+   "focus": [
+    0.545,
+    0.395
+   ],
+   "edited": "cropped",
+   "file": "P0001698_07d1a674.jpg"
+  },
+  "source": {
+   "title": "Paul Mescal",
+   "url": "https://en.wikipedia.org/wiki/Paul_Mescal"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "أي كاتب شهير جسّده هذا الممثل الإيرلندي في فيلم عام 2025؟",
+   "options": [
+    "تشارلز ديكنز",
+    "أوسكار وايلد",
+    "ويليام شكسبير",
+    "جيمس جويس"
+   ],
+   "correct_answer": "ويليام شكسبير",
+   "acceptable_answers": [],
+   "explanation": "جسّد بول ميسكال شخصية ويليام شكسبير في فيلم «هامنت» (2025).",
+   "hint": "كتب مسرحيات منها «روميو وجولييت».",
+   "bonus": {
+    "question": "أي مسلسل عام 2020 كان انطلاقته الكبرى؟",
+    "options": [
+     "بريدجرتون",
+     "بيكي بلايندرز",
+     "أناس عاديون (Normal People)",
+     "ديري غيرلز"
+    ],
+    "correct_answer": "أناس عاديون (Normal People)",
+    "acceptable_answers": [],
+    "explanation": "فاز عن «أناس عاديون» بجائزة بافتا لأفضل ممثل."
+   }
+  }
+ },
+ {
+  "id": "P0001699",
+  "points": 500,
+  "subject": "Casey Neistat",
+  "type": "multiple_choice",
+  "question": "Which YouTube star and filmmaker is this?",
+  "options": [
+   "Casey Neistat",
+   "Mark Rober",
+   "Markiplier",
+   "Ryan Trahan"
+  ],
+  "correct_answer": "Casey Neistat",
+  "acceptable_answers": [],
+  "explanation": "Casey Neistat is an American filmmaker who became famous with his vlogs on YouTube.",
+  "hint": "He founded a creative space for video makers called 368.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A company he co-founded was bought by CNN.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "CNN acquired Beme, the multimedia company he had co-founded.",
+   "points": 100
+  },
+  "photo": {
+   "width": 953,
+   "height": 1024,
+   "author": "Tessa Bury",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Casey_Neistat.jpg",
+   "focus": [
+    0.53,
+    0.38
+   ],
+   "edited": "cropped",
+   "file": "P0001699_ca580e13.jpg"
+  },
+  "source": {
+   "title": "Casey Neistat",
+   "url": "https://en.wikipedia.org/wiki/Casey_Neistat"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "من نجم يوتيوب وصانع الأفلام هذا؟",
+   "options": [
+    "كيسي نايستات",
+    "مارك روبر",
+    "ماركيبلاير",
+    "رايان تراهان"
+   ],
+   "correct_answer": "كيسي نايستات",
+   "acceptable_answers": [],
+   "explanation": "كيسي نايستات صانع أفلام أمريكي اشتهر بمدوّناته المصوّرة على يوتيوب.",
+   "hint": "أسس مساحة إبداعية لصنّاع الفيديو اسمها «368».",
+   "bonus": {
+    "question": "اشترت شبكة «سي إن إن» شركة شارك في تأسيسها.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "استحوذت «سي إن إن» على شركة الوسائط «بيمي» التي شارك في تأسيسها."
+   }
+  }
+ },
+ {
+  "id": "P0001700",
+  "points": 500,
+  "subject": "Karlie Kloss",
+  "type": "text",
+  "question": "What do the free camps founded by this American supermodel teach girls?",
+  "options": [],
+  "correct_answer": "Coding",
+  "acceptable_answers": [
+   "Programming",
+   "Computer programming",
+   "Code",
+   "To code",
+   "How to code",
+   "Computer science",
+   "Computer coding"
+  ],
+  "explanation": "Karlie Kloss founded “Kode with Klossy”, free camps where girls learn to code.",
+  "hint": "You need a computer for it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which TV competition did she start hosting in 2019?",
+   "options": [
+    "American Idol",
+    "MasterChef",
+    "The Voice",
+    "Project Runway"
+   ],
+   "correct_answer": "Project Runway",
+   "acceptable_answers": [],
+   "explanation": "She hosted the fashion-design contest “Project Runway” in 2019 and 2020.",
+   "points": 100
+  },
+  "photo": {
+   "width": 636,
+   "height": 810,
+   "author": "Heather-L-Photo",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Karlie_Kloss_Loegering_(cropped).png",
+   "focus": [
+    0.56,
+    0.155
+   ],
+   "edited": "cropped",
+   "file": "P0001700_e5b81f09.jpg"
+  },
+  "source": {
+   "title": "Karlie Kloss",
+   "url": "https://en.wikipedia.org/wiki/Karlie_Kloss"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "ماذا تعلّم المخيمات المجانية التي أسستها عارضة الأزياء الأمريكية هذه للفتيات؟",
+   "options": [],
+   "correct_answer": "البرمجة",
+   "acceptable_answers": [
+    "برمجة",
+    "برمجة الحاسوب",
+    "برمجة الكمبيوتر",
+    "كتابة الأكواد",
+    "علوم الحاسوب",
+    "Coding",
+    "Programming",
+    "Computer programming",
+    "Code",
+    "To code",
+    "How to code",
+    "Computer science",
+    "Computer coding"
+   ],
+   "explanation": "أسست كارلي كلوس «كود ويذ كلوسي»، وهي مخيمات مجانية تتعلم فيها الفتيات البرمجة.",
+   "hint": "تحتاج إلى حاسوب لتمارسها.",
+   "bonus": {
+    "question": "أي برنامج مسابقات تلفزيوني بدأت تقديمه عام 2019؟",
+    "options": [
+     "أمريكان أيدول",
+     "ماستر شيف",
+     "ذا فويس",
+     "بروجكت رانواي"
+    ],
+    "correct_answer": "بروجكت رانواي",
+    "acceptable_answers": [],
+    "explanation": "قدّمت مسابقة تصميم الأزياء «بروجكت رانواي» في عامي 2019 و2020."
+   }
+  }
+ },
+ {
+  "id": "P0001701",
+  "points": 500,
+  "subject": "Alan Walker",
+  "type": "text",
+  "question": "Who is this Norwegian DJ and music producer?",
+  "options": [],
+  "correct_answer": "Alan Walker",
+  "acceptable_answers": [
+   "Walker",
+   "Allan Walker",
+   "Alan Olav Walker",
+   "DJ Walkzz"
+  ],
+  "explanation": "Alan Walker values his anonymity, so he usually hides behind a mask and a hoodie.",
+  "hint": "His family name means someone who goes on foot.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which song of 2015 made him world-famous?",
+   "options": [
+    "Faded",
+    "Levels",
+    "Firestone",
+    "Lean On"
+   ],
+   "correct_answer": "Faded",
+   "acceptable_answers": [],
+   "explanation": "“Faded” came out in December 2015 and went multi-platinum.",
+   "points": 100
+  },
+  "photo": {
+   "width": 853,
+   "height": 1000,
+   "author": "AMERICAN PATRIOT NEWS",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Alan_Walker_visits_Spangdahlem.jpg",
+   "focus": [
+    0.41,
+    0.245
+   ],
+   "edited": "cropped",
+   "file": "P0001701_bcd71097.jpg"
+  },
+  "source": {
+   "title": "Alan Walker (music producer)",
+   "url": "https://en.wikipedia.org/wiki/Alan_Walker_(music_producer)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:07",
+  "ar": {
+   "question": "من هذا المنسّق الموسيقي والمنتج النرويجي؟",
+   "options": [],
+   "correct_answer": "آلان ووكر",
+   "acceptable_answers": [
+    "ألان ووكر",
+    "ووكر",
+    "الان ووكر",
+    "آلان والكر",
+    "Alan Walker",
+    "Walker",
+    "Allan Walker",
+    "Alan Olav Walker",
+    "DJ Walkzz"
+   ],
+   "explanation": "يحرص آلان ووكر على خصوصيته، لذلك يختفي عادةً خلف قناع وغطاء رأس.",
+   "hint": "اسم عائلته يعني بالإنجليزية «الماشي».",
+   "bonus": {
+    "question": "أي أغنية صدرت عام 2015 جعلته مشهورًا حول العالم؟",
+    "options": [
+     "Faded",
+     "Levels",
+     "Firestone",
+     "Lean On"
+    ],
+    "correct_answer": "Faded",
+    "acceptable_answers": [],
+    "explanation": "صدرت أغنية «Faded» في ديسمبر 2015 وحققت مبيعات بلاتينية متعددة."
+   }
+  }
  }
 ]

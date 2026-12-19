@@ -3534,5 +3534,1811 @@
     "explanation": "بيعت أول مرة في اليابان عام 1996."
    }
   }
+ },
+ {
+  "id": "P0001428",
+  "points": 300,
+  "subject": "After Eight",
+  "type": "multiple_choice",
+  "question": "A very thin square of dark chocolate with soft mint inside. Which sweet is it?",
+  "options": [
+   "Lindt Lindor",
+   "Milka",
+   "After Eight",
+   "Ritter Sport"
+  ],
+  "correct_answer": "After Eight",
+  "acceptable_answers": [],
+  "explanation": "These are After Eight mint chocolate thins, first made in 1962.",
+  "hint": "Its name tells you what time of day to enjoy it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country was it created?",
+   "options": [
+    "Switzerland",
+    "United Kingdom",
+    "Belgium",
+    "United States"
+   ],
+   "correct_answer": "United Kingdom",
+   "acceptable_answers": [],
+   "explanation": "It was created at the Rowntree company in the UK. Nestlé took over Rowntree in 1988.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 451,
+   "author": "Picture taken by Adhishb",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:After_Eight_chocolate_thin_(adjusted).jpg",
+   "focus": [
+    0.35,
+    0.75
+   ],
+   "edited": "name removed from the wrapper",
+   "file": "P0001428_228667c7.jpg"
+  },
+  "source": {
+   "title": "After Eight",
+   "url": "https://en.wikipedia.org/wiki/After_Eight"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:52",
+  "ar": {
+   "question": "مربّع رقيق جدًا من الشوكولاتة الداكنة بداخله نعناع طري. ما هذه الحلوى؟",
+   "options": [
+    "ليندت ليندور",
+    "ميلكا",
+    "أفتر إيت",
+    "ريتر سبورت"
+   ],
+   "correct_answer": "أفتر إيت",
+   "acceptable_answers": [],
+   "explanation": "إنها رقائق الشوكولاتة بالنعناع أفتر إيت، التي صُنعت أول مرة عام 1962.",
+   "hint": "اسمها يخبرك بالوقت المناسب من اليوم للاستمتاع بها.",
+   "bonus": {
+    "question": "في أي بلد ابتُكرت؟",
+    "options": [
+     "سويسرا",
+     "المملكة المتحدة",
+     "بلجيكا",
+     "الولايات المتحدة"
+    ],
+    "correct_answer": "المملكة المتحدة",
+    "acceptable_answers": [],
+    "explanation": "ابتُكرت في شركة راونتري البريطانية، ثم استحوذت نستله على راونتري عام 1988."
+   }
+  }
+ },
+ {
+  "id": "P0001429",
+  "points": 300,
+  "subject": "GameCube",
+  "type": "text",
+  "question": "A purple box with a carrying handle and tiny discs. Which 2001 games console is it?",
+  "options": [],
+  "correct_answer": "GameCube",
+  "acceptable_answers": [
+   "Game Cube",
+   "Nintendo GameCube",
+   "Nintendo Game Cube",
+   "NGC"
+  ],
+  "explanation": "It is the Nintendo GameCube, released in Japan in September 2001. Its games came on small discs based on the MiniDVD.",
+  "hint": "Its name ends with the shape of its body.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was the first Nintendo console whose games came on discs and not on cartridges.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The GameCube was the first Nintendo console to use optical discs instead of ROM cartridges.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 574,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:GameCube-Console-Set.png",
+   "focus": [
+    0.1,
+    0.6
+   ],
+   "edited": "name and lettering removed",
+   "file": "P0001429_063bfa0a.jpg"
+  },
+  "source": {
+   "title": "GameCube",
+   "url": "https://en.wikipedia.org/wiki/GameCube"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:52",
+  "ar": {
+   "question": "صندوق بنفسجي بمقبض للحمل وأقراص صغيرة. ما اسم جهاز الألعاب هذا الذي صدر عام 2001؟",
+   "options": [],
+   "correct_answer": "جيم كيوب",
+   "acceptable_answers": [
+    "جيمكيوب",
+    "غيم كيوب",
+    "نينتندو جيم كيوب",
+    "GameCube",
+    "Nintendo GameCube"
+   ],
+   "explanation": "إنه نينتندو جيم كيوب الذي صدر في اليابان في سبتمبر 2001، وكانت ألعابه على أقراص صغيرة مشتقة من الميني دي في دي.",
+   "hint": "ينتهي اسمه بالشكل الهندسي لهيكله.",
+   "bonus": {
+    "question": "كان أول جهاز من نينتندو تأتي ألعابه على أقراص لا على خراطيش.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان جيم كيوب أول جهاز من نينتندو يستخدم الأقراص الضوئية بدلًا من الخراطيش."
+   }
+  }
+ },
+ {
+  "id": "P0001430",
+  "points": 300,
+  "subject": "Kiwi crossing sign (New Zealand)",
+  "type": "multiple_choice",
+  "question": "In which country would you drive past this warning sign?",
+  "options": [
+   "New Zealand",
+   "Australia",
+   "South Africa",
+   "Chile"
+  ],
+  "correct_answer": "New Zealand",
+  "acceptable_answers": [],
+  "explanation": "It warns of kiwis crossing the road. These birds live in the wild only in New Zealand.",
+  "hint": "People from this country have the same nickname as the bird on the sign.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This bird can fly short distances.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Kiwis cannot fly at all. Their tiny wings are hidden under hair-like feathers.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 668,
+   "author": "Michal Klajban",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kiwi_road_sign,_New_Zealand.JPG",
+   "focus": [
+    0.2,
+    0.15
+   ],
+   "edited": "stickers removed, cropped",
+   "file": "P0001430_d5aab810.jpg"
+  },
+  "source": {
+   "title": "Kiwi (bird)",
+   "url": "https://en.wikipedia.org/wiki/Kiwi_(bird)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:52",
+  "ar": {
+   "question": "في أي بلد قد تمر بسيارتك أمام هذه اللافتة التحذيرية؟",
+   "options": [
+    "نيوزيلندا",
+    "أستراليا",
+    "جنوب أفريقيا",
+    "تشيلي"
+   ],
+   "correct_answer": "نيوزيلندا",
+   "acceptable_answers": [],
+   "explanation": "تحذّر اللافتة من عبور طيور الكيوي التي لا تعيش في البرية إلا في نيوزيلندا.",
+   "hint": "يُلقَّب أهل هذا البلد باسم الطائر الظاهر على اللافتة.",
+   "bonus": {
+    "question": "يستطيع هذا الطائر الطيران لمسافات قصيرة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لا يستطيع الكيوي الطيران إطلاقًا، وجناحاه الصغيران مختفيان تحت ريش يشبه الشعر."
+   }
+  }
+ },
+ {
+  "id": "P0001431",
+  "points": 300,
+  "subject": "Tsunami evacuation sign (United States)",
+  "type": "multiple_choice",
+  "question": "The words are gone from this sign in an American seaside town. What does it show you?",
+  "options": [
+   "The way to a surf beach",
+   "The way to a water park",
+   "A road often under water",
+   "The escape route from a tsunami"
+  ],
+  "correct_answer": "The escape route from a tsunami",
+  "acceptable_answers": [],
+  "explanation": "It marks the route to leave the coast when a tsunami, a giant sea wave, is coming.",
+  "hint": "Follow the arrow as fast as you can when the sirens sound.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In the open sea a tsunami can travel as fast as a passenger jet.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "In open water tsunamis travel at about 500 to 1,000 km per hour.",
+   "points": 100
+  },
+  "photo": {
+   "width": 900,
+   "height": 630,
+   "author": "M.O. Stevens",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tsunami_evac_sign_Seaside_Oregon.JPG",
+   "focus": [
+    0.4,
+    0.3
+   ],
+   "edited": "words removed, cropped",
+   "file": "P0001431_8927e4be.jpg"
+  },
+  "source": {
+   "title": "Tsunami warning system",
+   "url": "https://en.wikipedia.org/wiki/Tsunami_warning_system"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:52",
+  "ar": {
+   "question": "مُحيت الكلمات عن هذه اللافتة في بلدة ساحلية أمريكية. إلى ماذا تشير؟",
+   "options": [
+    "الطريق إلى شاطئ ركوب الأمواج",
+    "الطريق إلى حديقة مائية",
+    "طريق تغمره المياه كثيرًا",
+    "طريق الهروب من تسونامي"
+   ],
+   "correct_answer": "طريق الهروب من تسونامي",
+   "acceptable_answers": [],
+   "explanation": "تدل على الطريق الذي يُسلك لمغادرة الساحل عند اقتراب تسونامي، أي موجة بحرية عملاقة.",
+   "hint": "اتبع السهم بأسرع ما يمكن عندما تنطلق صفارات الإنذار.",
+   "bonus": {
+    "question": "يمكن أن تنتقل موجات تسونامي في عرض البحر بسرعة طائرة ركاب.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تنتقل موجات تسونامي في المياه المفتوحة بسرعة تتراوح بين 500 و1000 كيلومتر في الساعة تقريبًا."
+   }
+  }
+ },
+ {
+  "id": "P0001432",
+  "points": 300,
+  "subject": "Segway",
+  "type": "text",
+  "question": "Lean forward and it rolls, lean back and it stops. What is this two-wheeler from 2001 called?",
+  "options": [],
+  "correct_answer": "Segway",
+  "acceptable_answers": [
+   "Segway HT",
+   "Segway PT",
+   "Segue",
+   "Segweg"
+  ],
+  "explanation": "It is the Segway, a self-balancing personal transporter invented by Dean Kamen and sold from 2001.",
+  "hint": "Tour groups in big cities often glide past on them. The name starts with S.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This vehicle is no longer made.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "In 2020 the company announced it would stop making the Segway personal transporter.",
+   "points": 100
+  },
+  "photo": {
+   "width": 730,
+   "height": 834,
+   "author": "Source: aleehk82 [1] Derivative work: 丁 ( talk )",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Black_x2_and_white_i2.jpg",
+   "focus": [
+    0.65,
+    0.6
+   ],
+   "edited": "name and lettering removed, cropped",
+   "file": "P0001432_db120986.jpg"
+  },
+  "source": {
+   "title": "Segway",
+   "url": "https://en.wikipedia.org/wiki/Segway"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:52",
+  "ar": {
+   "question": "مِل إلى الأمام فتسير، ومِل إلى الخلف فتتوقف. ما اسم هذه المركبة ذات العجلتين التي ظهرت عام 2001؟",
+   "options": [],
+   "correct_answer": "سيغواي",
+   "acceptable_answers": [
+    "سيجواي",
+    "سيقواي",
+    "سيغوي",
+    "سكوتر سيغواي",
+    "Segway"
+   ],
+   "explanation": "إنها سيغواي، مركبة شخصية تحفظ توازنها بنفسها، اخترعها دين كامين وطُرحت للبيع عام 2001.",
+   "hint": "كثيرًا ما تمر بها مجموعات السياح في المدن الكبرى، ويبدأ اسمها بحرف السين.",
+   "bonus": {
+    "question": "توقف إنتاج هذه المركبة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أعلنت الشركة عام 2020 أنها ستتوقف عن إنتاج مركبة سيغواي الشخصية."
+   }
+  }
+ },
+ {
+  "id": "P0001433",
+  "points": 400,
+  "subject": "Smarties",
+  "type": "multiple_choice",
+  "question": "In 2005 one colour of these sugar-coated chocolates was swapped for white for a while. Which colour?",
+  "options": [
+   "Green",
+   "Blue",
+   "Yellow",
+   "Pink"
+  ],
+  "correct_answer": "Blue",
+  "acceptable_answers": [],
+  "explanation": "Blue Smarties were replaced by white ones because of worries about the artificial food dye.",
+  "hint": "It is a colour you rarely find in natural food.",
+  "bonus": {
+   "type": "true_false",
+   "question": "These sweets were first made in Switzerland.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "They were first made in 1937 by Rowntree of York, in England.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 675,
+   "author": "Evan-Amos",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Smarties-UK-Candies_(cropped).jpg",
+   "focus": [
+    0.45,
+    0.3
+   ],
+   "edited": "cropped",
+   "file": "P0001433_f98ad371.jpg"
+  },
+  "source": {
+   "title": "Smarties",
+   "url": "https://en.wikipedia.org/wiki/Smarties"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:52",
+  "ar": {
+   "question": "في عام 2005 استُبدل لون من ألوان هذه الشوكولاتة المغلفة بالسكر باللون الأبيض لفترة. فأي لون؟",
+   "options": [
+    "الأخضر",
+    "الأزرق",
+    "الأصفر",
+    "الوردي"
+   ],
+   "correct_answer": "الأزرق",
+   "acceptable_answers": [],
+   "explanation": "استُبدلت حبات سمارتيز الزرقاء بأخرى بيضاء بسبب مخاوف من الصبغة الغذائية الصناعية.",
+   "hint": "لون نادرًا ما تجده في الأطعمة الطبيعية.",
+   "bonus": {
+    "question": "صُنعت هذه الحلوى أول مرة في سويسرا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "صنعتها شركة راونتري في مدينة يورك الإنجليزية أول مرة عام 1937."
+   }
+  }
+ },
+ {
+  "id": "P0001434",
+  "points": 400,
+  "subject": "Dubai chocolate",
+  "type": "text",
+  "question": "The crunchy green filling of this famous chocolate was inspired by which Arab dessert?",
+  "options": [],
+  "correct_answer": "Knafeh",
+  "acceptable_answers": [
+   "Kunafa",
+   "Kunafah",
+   "Kanafeh",
+   "Konafa",
+   "Knafe",
+   "Künefe"
+  ],
+  "explanation": "Dubai chocolate holds chopped kadayif pastry in a pistachio cream. Its creator wanted the taste of the knafeh her mother made.",
+  "hint": "The dessert is made of thin golden threads of pastry.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Besides pistachio, the cream inside is made with what?",
+   "options": [
+    "Tahini",
+    "Peanut butter",
+    "Date syrup",
+    "Coconut"
+   ],
+   "correct_answer": "Tahini",
+   "acceptable_answers": [],
+   "explanation": "The filling is chopped kadayif pastry with a pistachio and tahini cream.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 577,
+   "author": "Ionenlaser",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dubai_chocolate_on_a_plate_02.jpg",
+   "focus": [
+    0.2,
+    0.6
+   ],
+   "edited": "package in the background removed",
+   "file": "P0001434_10a43acf.jpg"
+  },
+  "source": {
+   "title": "Dubai chocolate",
+   "url": "https://en.wikipedia.org/wiki/Dubai_chocolate"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:52",
+  "ar": {
+   "question": "الحشوة الخضراء المقرمشة في هذه الشوكولاتة الشهيرة مستوحاة من أي حلوى عربية؟",
+   "options": [],
+   "correct_answer": "الكنافة",
+   "acceptable_answers": [
+    "كنافة",
+    "كنافه",
+    "الكنافه",
+    "Knafeh",
+    "Kunafa"
+   ],
+   "explanation": "تحتوي شوكولاتة دبي على عجينة الكنافة المفرومة مع كريمة الفستق، وقد أرادت صاحبة الفكرة استعادة طعم الكنافة التي كانت تعدّها والدتها.",
+   "hint": "تُصنع هذه الحلوى من خيوط رفيعة ذهبية من العجين.",
+   "bonus": {
+    "question": "إلى جانب الفستق، ممَّ تُصنع الكريمة في الداخل؟",
+    "options": [
+     "الطحينة",
+     "زبدة الفول السوداني",
+     "دبس التمر",
+     "جوز الهند"
+    ],
+    "correct_answer": "الطحينة",
+    "acceptable_answers": [],
+    "explanation": "الحشوة مزيج من عجينة الكنافة المفرومة وكريمة الفستق والطحينة."
+   }
+  }
+ },
+ {
+  "id": "P0001435",
+  "points": 400,
+  "subject": "iMac G3",
+  "type": "multiple_choice",
+  "question": "Which designer and his team gave this see-through 1998 computer its teardrop shape?",
+  "options": [
+   "Jony Ive",
+   "Dieter Rams",
+   "Philippe Starck",
+   "James Dyson"
+  ],
+  "correct_answer": "Jony Ive",
+  "acceptable_answers": [],
+  "explanation": "Jony Ive, Apple's head of design, and his team made the translucent iMac, sold from 1998.",
+  "hint": "He later shaped many other products of the same company, which has a fruit for a logo.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This computer still had a floppy disk drive.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The iMac dropped the floppy drive in favour of CD-ROM and USB, and journalists complained about the missing old technology.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 955,
+   "author": "Alterations by David Fuchs ; original by Rama , licensed CC-by-SA",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:IMac_G3_Bondi_Blue,_three-quarters_view.png",
+   "focus": [
+    0.2,
+    0.95
+   ],
+   "edited": "name and logo removed",
+   "file": "P0001435_cfdb5efd.jpg"
+  },
+  "source": {
+   "title": "IMac G3",
+   "url": "https://en.wikipedia.org/wiki/IMac_G3"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:52",
+  "ar": {
+   "question": "أي مصمم أعطى مع فريقه هذا الحاسوب الشفاف من عام 1998 شكله الشبيه بالدمعة؟",
+   "options": [
+    "جوني آيف",
+    "ديتر رامس",
+    "فيليب ستارك",
+    "جيمس دايسون"
+   ],
+   "correct_answer": "جوني آيف",
+   "acceptable_answers": [],
+   "explanation": "صمّم جوني آيف، رئيس التصميم في أبل، مع فريقه جهاز آي ماك الشفاف الذي بيع منذ عام 1998.",
+   "hint": "صمّم لاحقًا منتجات كثيرة للشركة نفسها التي شعارها ثمرة فاكهة.",
+   "bonus": {
+    "question": "كان في هذا الحاسوب مشغّل للأقراص المرنة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "استغنى آي ماك عن مشغّل الأقراص المرنة لصالح الأقراص المدمجة ومنافذ USB، وانتقد الصحفيون غياب التقنيات القديمة."
+   }
+  }
+ },
+ {
+  "id": "P0001436",
+  "points": 400,
+  "subject": "Simon (electronic game)",
+  "type": "multiple_choice",
+  "question": "It plays lights and sounds and you must repeat them in the same order. What is this 1978 game called?",
+  "options": [
+   "Merlin",
+   "Bop It",
+   "Simon",
+   "Lite-Brite"
+  ],
+  "correct_answer": "Simon",
+  "acceptable_answers": [],
+  "explanation": "This is Simon, a memory game launched in 1978. After each correct turn, the series of lights and tones gets longer.",
+  "hint": "It is a man's first name.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which city was it launched, at a famous nightclub?",
+   "options": [
+    "London",
+    "Tokyo",
+    "New York",
+    "Las Vegas"
+   ],
+   "correct_answer": "New York",
+   "acceptable_answers": [],
+   "explanation": "Simon was launched in 1978 at Studio 54 in New York City and was an immediate success.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 886,
+   "author": "Shritwod",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Simon_Electronic_Game.jpg",
+   "focus": [
+    0.25,
+    0.3
+   ],
+   "edited": "name and lettering removed",
+   "file": "P0001436_ec587712.jpg"
+  },
+  "source": {
+   "title": "Simon (game)",
+   "url": "https://en.wikipedia.org/wiki/Simon_(game)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:52",
+  "ar": {
+   "question": "تُصدر أضواءً وأصواتًا وعليك أن تكررها بالترتيب نفسه. ما اسم هذه اللعبة التي ظهرت عام 1978؟",
+   "options": [
+    "ميرلين",
+    "بوب إت",
+    "سايمون",
+    "لايت برايت"
+   ],
+   "correct_answer": "سايمون",
+   "acceptable_answers": [],
+   "explanation": "هذه لعبة الذاكرة سايمون التي أُطلقت عام 1978، وتطول سلسلة الأضواء والنغمات بعد كل محاولة صحيحة.",
+   "hint": "اسمها اسم رجل.",
+   "bonus": {
+    "question": "في أي مدينة أُطلقت اللعبة داخل نادٍ ليلي شهير؟",
+    "options": [
+     "لندن",
+     "طوكيو",
+     "نيويورك",
+     "لاس فيغاس"
+    ],
+    "correct_answer": "نيويورك",
+    "acceptable_answers": [],
+    "explanation": "أُطلقت سايمون عام 1978 في استوديو 54 بمدينة نيويورك ونجحت على الفور."
+   }
+  }
+ },
+ {
+  "id": "P0001437",
+  "points": 400,
+  "subject": "Moka pot",
+  "type": "multiple_choice",
+  "question": "This stove-top coffee maker is an icon of design. Which country did it conquer first, from 1933?",
+  "options": [
+   "France",
+   "Italy",
+   "Greece",
+   "Portugal"
+  ],
+  "correct_answer": "Italy",
+  "acceptable_answers": [],
+  "explanation": "It is the moka pot, made popular from 1933 by the Italian aluminium maker Alfonso Bialetti and his son Renato.",
+  "hint": "The same country gave us the words espresso and cappuccino.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "This pot is named after a port city in which Arab country?",
+   "options": [
+    "Oman",
+    "Yemen",
+    "Egypt",
+    "Morocco"
+   ],
+   "correct_answer": "Yemen",
+   "acceptable_answers": [],
+   "explanation": "It is named after the Yemeni city of Mokha, famous in the history of coffee.",
+   "points": 100
+  },
+  "photo": {
+   "width": 891,
+   "height": 1024,
+   "author": "Bialetti Industrie",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Moka_Express_Bialetti.png",
+   "focus": [
+    0.4,
+    0.02
+   ],
+   "edited": "name and mascot removed",
+   "file": "P0001437_edc325d0.jpg"
+  },
+  "source": {
+   "title": "Moka pot",
+   "url": "https://en.wikipedia.org/wiki/Moka_pot"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:52",
+  "ar": {
+   "question": "إبريق القهوة هذا الذي يوضع على الموقد من أيقونات التصميم. في أي بلد انتشر أولًا منذ عام 1933؟",
+   "options": [
+    "فرنسا",
+    "إيطاليا",
+    "اليونان",
+    "البرتغال"
+   ],
+   "correct_answer": "إيطاليا",
+   "acceptable_answers": [],
+   "explanation": "إنه إبريق الموكا الذي نشره منذ عام 1933 صانع الألومنيوم الإيطالي ألفونسو بياليتي وابنه ريناتو.",
+   "hint": "من البلد نفسه جاءتنا كلمتا إسبريسو وكابتشينو.",
+   "bonus": {
+    "question": "سُمي هذا الإبريق على اسم مدينة في أي بلد عربي؟",
+    "options": [
+     "عُمان",
+     "اليمن",
+     "مصر",
+     "المغرب"
+    ],
+    "correct_answer": "اليمن",
+    "acceptable_answers": [],
+    "explanation": "سُمي على اسم مدينة المخا اليمنية المعروفة في تاريخ القهوة."
+   }
+  }
+ },
+ {
+  "id": "P0001438",
+  "points": 400,
+  "subject": "AIBO robot dog",
+  "type": "multiple_choice",
+  "question": "These robot dogs were first sold in 1999. Which company makes them?",
+  "options": [
+   "Honda",
+   "Toyota",
+   "Samsung",
+   "Sony"
+  ],
+  "correct_answer": "Sony",
+  "acceptable_answers": [],
+  "explanation": "They are AIBO dogs by Sony. The first model came out in May 1999 and a new generation in January 2018.",
+  "hint": "The company is also known for music players and games consoles.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Besides meaning \"artificial intelligence robot\", their name sounds like which Japanese word?",
+   "options": [
+    "Puppy",
+    "Guard",
+    "Lucky",
+    "Partner"
+   ],
+   "correct_answer": "Partner",
+   "acceptable_answers": [],
+   "explanation": "AIBO stands for Artificial Intelligence Robot and sounds like the Japanese word aibo, meaning pal or partner.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 577,
+   "author": "Marco Wydmuch",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Red_Dot_Award_Product_Design_2000-2018_Aibos.jpg",
+   "focus": [
+    0.74,
+    0.22
+   ],
+   "edited": "award logos removed, cropped",
+   "file": "P0001438_e5f78df9.jpg"
+  },
+  "source": {
+   "title": "AIBO",
+   "url": "https://en.wikipedia.org/wiki/AIBO"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:52",
+  "ar": {
+   "question": "بيعت هذه الكلاب الآلية أول مرة عام 1999. أي شركة تصنعها؟",
+   "options": [
+    "هوندا",
+    "تويوتا",
+    "سامسونغ",
+    "سوني"
+   ],
+   "correct_answer": "سوني",
+   "acceptable_answers": [],
+   "explanation": "إنها كلاب آيبو من سوني. ظهر الطراز الأول في مايو 1999 وجاء جيل جديد في يناير 2018.",
+   "hint": "تُعرف الشركة أيضًا بمشغلات الموسيقى وأجهزة الألعاب.",
+   "bonus": {
+    "question": "اسمها اختصار لعبارة «روبوت بذكاء اصطناعي»، لكنه يشبه أيضًا أي كلمة يابانية؟",
+    "options": [
+     "جرو",
+     "حارس",
+     "محظوظ",
+     "رفيق"
+    ],
+    "correct_answer": "رفيق",
+    "acceptable_answers": [],
+    "explanation": "الاسم اختصار لعبارة تعني روبوتًا بذكاء اصطناعي، ويشبه في اليابانية كلمة «آيبو» التي تعني الرفيق أو الشريك."
+   }
+  }
+ },
+ {
+  "id": "P0001439",
+  "points": 400,
+  "subject": "Harrods",
+  "type": "multiple_choice",
+  "question": "This famous London department store was bought in 2010 by the state fund of which country?",
+  "options": [
+   "Kuwait",
+   "Saudi Arabia",
+   "Qatar",
+   "United Arab Emirates"
+  ],
+  "correct_answer": "Qatar",
+  "acceptable_answers": [],
+  "explanation": "Harrods in Knightsbridge was sold to the Qatar Investment Authority, the sovereign wealth fund of Qatar, in 2010.",
+  "hint": "This country hosted the football World Cup twelve years later.",
+  "bonus": {
+   "type": "true_false",
+   "question": "An earlier store on the same site burned down in the 1880s.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The first store, founded in 1849, burned down in 1881. The present building opened in 1905.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 711,
+   "author": "user: Sokkk y",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Harrods_(London).jpg",
+   "focus": [
+    0.2,
+    0.12
+   ],
+   "edited": "cropped",
+   "file": "P0001439_c9bff26f.jpg"
+  },
+  "source": {
+   "title": "Harrods",
+   "url": "https://en.wikipedia.org/wiki/Harrods"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "هذا المتجر اللندني الشهير اشتراه عام 2010 الصندوق السيادي لأي دولة؟",
+   "options": [
+    "الكويت",
+    "السعودية",
+    "قطر",
+    "الإمارات"
+   ],
+   "correct_answer": "قطر",
+   "acceptable_answers": [],
+   "explanation": "بيع متجر هارودز في حي نايتسبريدج عام 2010 إلى جهاز قطر للاستثمار، وهو الصندوق السيادي لدولة قطر.",
+   "hint": "استضافت هذه الدولة كأس العالم لكرة القدم بعد ذلك باثني عشر عامًا.",
+   "bonus": {
+    "question": "احترق متجر أقدم كان في الموقع نفسه في ثمانينيات القرن التاسع عشر.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تأسس المتجر الأول عام 1849 واحترق عام 1881، أما المبنى الحالي فافتُتح عام 1905."
+   }
+  }
+ },
+ {
+  "id": "P0001440",
+  "points": 400,
+  "subject": "View-Master",
+  "type": "text",
+  "question": "You slide in a cardboard disc, look inside and see tiny photos in 3D. What is this toy called?",
+  "options": [],
+  "correct_answer": "View-Master",
+  "acceptable_answers": [
+   "View Master",
+   "Viewmaster"
+  ],
+  "explanation": "It is a View-Master, introduced in 1939. It shows small colour slides in 3D, at first mostly travel views.",
+  "hint": "Its English name has two words: the first is what you enjoy from a window, the second means \"expert\".",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many 3D pictures are on one disc?",
+   "options": [
+    "Four",
+    "Seven",
+    "Ten",
+    "Sixteen"
+   ],
+   "correct_answer": "Seven",
+   "acceptable_answers": [],
+   "explanation": "Each thin cardboard disc, called a reel, holds seven 3D pairs of small colour photographs.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 953,
+   "author": "L'Ospite Inatteso",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:View_Master_-_Model_G_Red.jpg",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "edited": "lettering removed",
+   "file": "P0001440_953d089e.jpg"
+  },
+  "source": {
+   "title": "View-Master",
+   "url": "https://en.wikipedia.org/wiki/View-Master"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "تُدخل فيها قرصًا من الورق المقوّى وتنظر فترى صورًا صغيرة ثلاثية الأبعاد. ما اسم هذه اللعبة؟",
+   "options": [],
+   "correct_answer": "فيو ماستر",
+   "acceptable_answers": [
+    "فيوماستر",
+    "فيو-ماستر",
+    "View-Master",
+    "View Master",
+    "Viewmaster"
+   ],
+   "explanation": "إنها لعبة فيو ماستر التي ظهرت عام 1939، وتعرض شرائح ملونة صغيرة بالأبعاد الثلاثة، وكان معظمها في البداية مناظر سياحية.",
+   "hint": "اسمها الإنجليزي كلمتان: الأولى ما تستمتع به من النافذة، والثانية تعني «الخبير».",
+   "bonus": {
+    "question": "كم صورة ثلاثية الأبعاد يحمل القرص الواحد؟",
+    "options": [
+     "أربع",
+     "سبع",
+     "عشر",
+     "ست عشرة"
+    ],
+    "correct_answer": "سبع",
+    "acceptable_answers": [],
+    "explanation": "يحمل كل قرص رقيق من الورق المقوّى سبعة أزواج من الصور الملونة الصغيرة الثلاثية الأبعاد."
+   }
+  }
+ },
+ {
+  "id": "P0001441",
+  "points": 400,
+  "subject": "Orangina",
+  "type": "text",
+  "question": "A round little bottle and fizzy juice with real fruit pulp. Which French drink is it?",
+  "options": [],
+  "correct_answer": "Orangina",
+  "acceptable_answers": [
+   "Oranjina",
+   "Orangena"
+  ],
+  "explanation": "It is Orangina, a lightly sparkling drink with 12% citrus juice and 2% orange pulp.",
+  "hint": "Its name starts with the fruit inside and ends like a pet name.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In 1935 the recipe was bought by a French businessman who lived in which country?",
+   "options": [
+    "Tunisia",
+    "Lebanon",
+    "Algeria",
+    "Senegal"
+   ],
+   "correct_answer": "Algeria",
+   "acceptable_answers": [],
+   "explanation": "Léon Beton, who was based in Algeria, bought the formula from the Spanish pharmacist who had created it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 689,
+   "author": "cyclonebill from Copenhagen, Denmark",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Espresso_og_Orangina_(7752384608).jpg",
+   "focus": [
+    0.85,
+    0.5
+   ],
+   "edited": "name removed from the label, lettering removed, cropped",
+   "file": "P0001441_83f0ec7d.jpg"
+  },
+  "source": {
+   "title": "Orangina",
+   "url": "https://en.wikipedia.org/wiki/Orangina"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "زجاجة صغيرة مستديرة وعصير فوّار فيه لبّ فاكهة حقيقي. ما هذا المشروب الفرنسي؟",
+   "options": [],
+   "correct_answer": "أورانجينا",
+   "acceptable_answers": [
+    "اورانجينا",
+    "أورنجينا",
+    "أورانجينه",
+    "Orangina"
+   ],
+   "explanation": "إنه أورانجينا، وهو مشروب خفيف الفوران فيه 12% من عصير الحمضيات و2% من لبّ البرتقال.",
+   "hint": "يبدأ اسمه باسم الفاكهة التي فيه بالفرنسية والإنجليزية.",
+   "bonus": {
+    "question": "في عام 1935 اشترى الوصفة رجل أعمال فرنسي كان يقيم في أي بلد؟",
+    "options": [
+     "تونس",
+     "لبنان",
+     "الجزائر",
+     "السنغال"
+    ],
+    "correct_answer": "الجزائر",
+    "acceptable_answers": [],
+    "explanation": "اشترى ليون بيتون، الذي كان مقيمًا في الجزائر، الوصفة من الصيدلي الإسباني الذي ابتكرها."
+   }
+  }
+ },
+ {
+  "id": "P0001442",
+  "points": 400,
+  "subject": "Fiji Water",
+  "type": "text",
+  "question": "The water in this bottle comes from a Pacific island nation and carries its name. Which nation?",
+  "options": [],
+  "correct_answer": "Fiji",
+  "acceptable_answers": [
+   "Fiji Islands",
+   "Republic of Fiji"
+  ],
+  "explanation": "It is Fiji Water. According to the company, it comes from a natural underground source on the island of Viti Levu.",
+  "hint": "The name has only four letters. The islands lie north of New Zealand.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The company that sells this water has its headquarters on the same islands.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Fiji Water is owned by an American company and has its headquarters in Los Angeles, California.",
+   "points": 100
+  },
+  "photo": {
+   "width": 727,
+   "height": 1024,
+   "author": "Hayden Soloviev",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fiji_Water.jpg",
+   "focus": [
+    0.55,
+    0.75
+   ],
+   "edited": "name and lettering removed, cropped",
+   "file": "P0001442_8fe69739.jpg"
+  },
+  "source": {
+   "title": "Fiji Water",
+   "url": "https://en.wikipedia.org/wiki/Fiji_Water"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "الماء في هذه الزجاجة يأتي من دولة جزرية في المحيط الهادئ ويحمل اسمها. فأي دولة؟",
+   "options": [],
+   "correct_answer": "فيجي",
+   "acceptable_answers": [
+    "فيدجي",
+    "جزر فيجي",
+    "Fiji"
+   ],
+   "explanation": "إنها مياه فيجي، وتقول الشركة إنها تأتي من مصدر جوفي طبيعي في جزيرة فيتي ليفو.",
+   "hint": "اسم الدولة من أربعة أحرف، وتقع جزرها شمال نيوزيلندا.",
+   "bonus": {
+    "question": "يقع المقر الرئيسي للشركة التي تبيع هذه المياه في الجزر نفسها.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تملك مياه فيجي شركة أمريكية، ومقرها الرئيسي في لوس أنجلوس بولاية كاليفورنيا."
+   }
+  }
+ },
+ {
+  "id": "P0001443",
+  "points": 500,
+  "subject": "Jaffa Cakes",
+  "type": "multiple_choice",
+  "question": "In 1991 a British tax tribunal had to decide what these orange-filled treats really are. What did it rule?",
+  "options": [
+   "They are cakes",
+   "They are biscuits",
+   "They are sweets",
+   "They are fruit tarts"
+  ],
+  "correct_answer": "They are cakes",
+  "acceptable_answers": [],
+  "explanation": "The tribunal agreed with the maker, McVitie's: for tax purposes Jaffa Cakes are cakes, not biscuits.",
+  "hint": "Think of the soft sponge at the bottom.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The maker never registered their name as a trademark, so other companies use it too.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "McVitie's did not register the name, so other makers and supermarkets sell their own under the same name.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 512,
+   "author": "Richard Cocks",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jaffa_cakes_in_lightbox_01_(cropped).png",
+   "focus": [
+    0.35,
+    0.95
+   ],
+   "edited": "cropped",
+   "file": "P0001443_12380f6e.jpg"
+  },
+  "source": {
+   "title": "Jaffa Cakes",
+   "url": "https://en.wikipedia.org/wiki/Jaffa_Cakes"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "في عام 1991 كان على محكمة ضرائب بريطانية أن تحدد ماهية هذه الحلوى المحشوة بالبرتقال. فبمَ حكمت؟",
+   "options": [
+    "أنها كعك",
+    "أنها بسكويت",
+    "أنها سكاكر",
+    "أنها فطائر فاكهة"
+   ],
+   "correct_answer": "أنها كعك",
+   "acceptable_answers": [],
+   "explanation": "أيدت المحكمة الشركة المصنّعة ماكفيتيز: جافا كيك كعك لا بسكويت لأغراض الضريبة.",
+   "hint": "فكّر في القاعدة الإسفنجية الطرية في الأسفل.",
+   "bonus": {
+    "question": "لم تسجّل الشركة المصنّعة الاسم علامةً تجارية، ولذلك تستخدمه شركات أخرى أيضًا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "لم تسجّل ماكفيتيز الاسم، فصارت شركات ومتاجر أخرى تبيع منتجات مشابهة بالاسم نفسه."
+   }
+  }
+ },
+ {
+  "id": "P0001444",
+  "points": 500,
+  "subject": "Tim Tam",
+  "type": "text",
+  "question": "These chocolate-coated double biscuits have been a national favourite since 1964. In which country?",
+  "options": [],
+  "correct_answer": "Australia",
+  "acceptable_answers": [
+   "Aus",
+   "Commonwealth of Australia"
+  ],
+  "explanation": "They are Tim Tams, introduced by the Australian company Arnott's in 1964.",
+  "hint": "The country is famous for animals with pouches.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What lies between the two biscuits?",
+   "options": [
+    "Chocolate cream",
+    "Orange jelly",
+    "Caramel",
+    "Marshmallow"
+   ],
+   "correct_answer": "Chocolate cream",
+   "acceptable_answers": [],
+   "explanation": "Two malted biscuits are separated by a light chocolate cream filling.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 529,
+   "author": "Bilby",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tim_Tams.jpg",
+   "focus": [
+    0.45,
+    0.7
+   ],
+   "edited": "cropped",
+   "file": "P0001444_c831e558.jpg"
+  },
+  "source": {
+   "title": "Tim Tam",
+   "url": "https://en.wikipedia.org/wiki/Tim_Tam"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "هذا البسكويت المزدوج المغطى بالشوكولاتة من المأكولات المفضلة وطنيًا منذ عام 1964. في أي بلد؟",
+   "options": [],
+   "correct_answer": "أستراليا",
+   "acceptable_answers": [
+    "استراليا",
+    "Australia"
+   ],
+   "explanation": "إنه بسكويت تيم تام الذي طرحته شركة أرنوتس الأسترالية عام 1964.",
+   "hint": "يشتهر هذا البلد بحيواناته ذات الجراب.",
+   "bonus": {
+    "question": "ماذا يوجد بين قطعتي البسكويت؟",
+    "options": [
+     "كريمة الشوكولاتة",
+     "هلام البرتقال",
+     "الكراميل",
+     "المارشملو"
+    ],
+    "correct_answer": "كريمة الشوكولاتة",
+    "acceptable_answers": [],
+    "explanation": "تفصل بين قطعتي البسكويت بالشعير المنبّت حشوة خفيفة من كريمة الشوكولاتة."
+   }
+  }
+ },
+ {
+  "id": "P0001445",
+  "points": 500,
+  "subject": "Selfridges Building, Birmingham",
+  "type": "multiple_choice",
+  "question": "This silvery building is a branch of a British department store. In which city is it?",
+  "options": [
+   "Manchester",
+   "Liverpool",
+   "Leeds",
+   "Birmingham"
+  ],
+  "correct_answer": "Birmingham",
+  "acceptable_answers": [],
+  "explanation": "The Selfridges Building in Birmingham, England, was designed by Future Systems and completed in 2003.",
+  "hint": "The shopping centre it belongs to is called the Bullring.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "A picture of this building came as a desktop background with which computer system?",
+   "options": [
+    "Ubuntu",
+    "Mac OS X",
+    "Windows 98",
+    "Windows 7"
+   ],
+   "correct_answer": "Windows 7",
+   "acceptable_answers": [],
+   "explanation": "It is one of the backgrounds in the Architecture theme of Windows 7.",
+   "points": 100
+  },
+  "photo": {
+   "width": 995,
+   "height": 730,
+   "author": "Bs0u10e0",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Selfridges_Building,_Birmingham_(2012).jpg",
+   "focus": [
+    0.8,
+    0.35
+   ],
+   "edited": "name removed, cropped",
+   "file": "P0001445_727e14f7.jpg"
+  },
+  "source": {
+   "title": "Selfridges Birmingham",
+   "url": "https://en.wikipedia.org/wiki/Selfridges_Birmingham"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "هذا المبنى الفضي فرع لمتجر بريطاني كبير متعدد الأقسام. في أي مدينة يقع؟",
+   "options": [
+    "مانشستر",
+    "ليفربول",
+    "ليدز",
+    "برمنغهام"
+   ],
+   "correct_answer": "برمنغهام",
+   "acceptable_answers": [],
+   "explanation": "يقع مبنى سلفريدجز في مدينة برمنغهام بإنجلترا، واكتمل بناؤه عام 2003 وصممته شركة فيوتشر سيستمز.",
+   "hint": "يقع ضمن مركز تسوق يُدعى بولرينغ.",
+   "bonus": {
+    "question": "جاءت صورة لهذا المبنى خلفيةً لسطح المكتب مع أي نظام تشغيل؟",
+    "options": [
+     "أوبونتو",
+     "ماك أو إس",
+     "ويندوز 98",
+     "ويندوز 7"
+    ],
+    "correct_answer": "ويندوز 7",
+    "acceptable_answers": [],
+    "explanation": "هي إحدى خلفيات سمة العمارة في نظام ويندوز 7."
+   }
+  }
+ },
+ {
+  "id": "P0001446",
+  "points": 500,
+  "subject": "White Castle",
+  "type": "multiple_choice",
+  "question": "This American chain builds its restaurants like little castles. What has it been famous for since 1921?",
+  "options": [
+   "Fried chicken",
+   "Small square burgers",
+   "Fish and chips",
+   "Deep-dish pizza"
+  ],
+  "correct_answer": "Small square burgers",
+  "acceptable_answers": [],
+  "explanation": "This is White Castle, known for small square hamburgers called sliders. It is generally credited as the first fast food hamburger chain.",
+  "hint": "You eat them in a few bites and usually order several.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This chain is younger than McDonald's.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "White Castle was founded in 1921 in Wichita, Kansas. The first McDonald's restaurant opened in 1940.",
+   "points": 100
+  },
+  "photo": {
+   "width": 812,
+   "height": 590,
+   "author": "Ambrosia LaFluer",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:White_Castle_-_Shepherdsville,_KY_(50980684046).jpg",
+   "focus": [
+    0.6,
+    0.1
+   ],
+   "edited": "signs removed, cropped",
+   "file": "P0001446_b92ed0f8.jpg"
+  },
+  "source": {
+   "title": "White Castle (restaurant)",
+   "url": "https://en.wikipedia.org/wiki/White_Castle_(restaurant)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "تبني هذه السلسلة الأمريكية مطاعمها على هيئة قلاع صغيرة. بمَ تشتهر منذ عام 1921؟",
+   "options": [
+    "الدجاج المقلي",
+    "شطائر برغر صغيرة مربعة",
+    "السمك والبطاطس",
+    "البيتزا العميقة"
+   ],
+   "correct_answer": "شطائر برغر صغيرة مربعة",
+   "acceptable_answers": [],
+   "explanation": "هذا مطعم وايت كاسل الشهير بشطائر البرغر الصغيرة المربعة المسماة «سلايدر»، ويُعدّ عمومًا أول سلسلة وجبات سريعة للبرغر.",
+   "hint": "تؤكل الواحدة في بضع لقمات ويطلب الناس عادةً عددًا منها.",
+   "bonus": {
+    "question": "هذه السلسلة أحدث من ماكدونالدز.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تأسست وايت كاسل عام 1921 في ويتشيتا بولاية كانساس، بينما افتُتح أول مطعم ماكدونالدز عام 1940."
+   }
+  }
+ },
+ {
+  "id": "P0001447",
+  "points": 500,
+  "subject": "Inca Kola",
+  "type": "text",
+  "question": "This golden soda has been a national favourite since 1935. From which South American country does it come?",
+  "options": [],
+  "correct_answer": "Peru",
+  "acceptable_answers": [
+   "Perú",
+   "Republic of Peru"
+  ],
+  "explanation": "It is Inca Kola, invented in Peru in 1935 by the British immigrant Joseph Robinson Lindley.",
+  "hint": "Look at the old patterns on the label and think of the mountain empire that once ruled there.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is its main ingredient?",
+   "options": [
+    "Pineapple",
+    "Lemon verbena",
+    "Ginger",
+    "Saffron"
+   ],
+   "correct_answer": "Lemon verbena",
+   "acceptable_answers": [],
+   "explanation": "Its main ingredient is the herb lemon verbena. Americans often say it tastes like bubblegum.",
+   "points": 100
+  },
+  "photo": {
+   "width": 682,
+   "height": 1024,
+   "author": "Markus Leupold-Löwenthal",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:IncaKolaBottleGlass.jpg",
+   "focus": [
+    0.83,
+    0.58
+   ],
+   "edited": "name removed from the label",
+   "file": "P0001447_9b96f24a.jpg"
+  },
+  "source": {
+   "title": "Inca Kola",
+   "url": "https://en.wikipedia.org/wiki/Inca_Kola"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "هذا المشروب الغازي الذهبي محبوب في بلده منذ عام 1935. من أي بلد في أمريكا الجنوبية يأتي؟",
+   "options": [],
+   "correct_answer": "بيرو",
+   "acceptable_answers": [
+    "البيرو",
+    "Peru"
+   ],
+   "explanation": "إنه إنكا كولا الذي ابتكره في بيرو عام 1935 المهاجر البريطاني جوزيف روبنسون ليندلي.",
+   "hint": "انظر إلى النقوش القديمة على الملصق وفكّر في الإمبراطورية الجبلية التي حكمت هناك قديمًا.",
+   "bonus": {
+    "question": "ما مكوّنه الرئيسي؟",
+    "options": [
+     "الأناناس",
+     "رعي الحمام الليموني (لويزة)",
+     "الزنجبيل",
+     "الزعفران"
+    ],
+    "correct_answer": "رعي الحمام الليموني (لويزة)",
+    "acceptable_answers": [],
+    "explanation": "مكوّنه الرئيسي عشبة اللويزة الليمونية، ويقول الأمريكيون إن طعمه يشبه العلكة."
+   }
+  }
+ },
+ {
+  "id": "P0001448",
+  "points": 500,
+  "subject": "Etch A Sketch",
+  "type": "multiple_choice",
+  "question": "Turn the two knobs of this drawing toy and a dark line appears. What fills the back of the screen?",
+  "options": [
+   "Aluminium powder",
+   "Iron filings",
+   "Magnetic ink",
+   "Graphite dust"
+  ],
+  "correct_answer": "Aluminium powder",
+  "acceptable_answers": [],
+  "explanation": "This is an Etch A Sketch, sold since 1960. Its knobs move a stylus that scrapes aluminium powder off the back of the screen.",
+  "hint": "It is a light, silvery metal, also used for drink cans and kitchen foil.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "From which country was its inventor, André Cassagnes?",
+   "options": [
+    "France",
+    "Canada",
+    "Belgium",
+    "Switzerland"
+   ],
+   "correct_answer": "France",
+   "acceptable_answers": [],
+   "explanation": "André Cassagnes was from France. The Ohio Art Company in the United States produced the toy.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 761,
+   "author": "Etcha",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_drawing_on_an_Etch-A-Sketch.jpg",
+   "focus": [
+    0.0,
+    1.0
+   ],
+   "edited": "name and logo removed",
+   "file": "P0001448_2d9b06d6.jpg"
+  },
+  "source": {
+   "title": "Etch A Sketch",
+   "url": "https://en.wikipedia.org/wiki/Etch_A_Sketch"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "تدير مقبضَي لعبة الرسم هذه فيظهر خط داكن. ما الذي يملأ الجهة الخلفية للشاشة؟",
+   "options": [
+    "مسحوق الألومنيوم",
+    "برادة الحديد",
+    "حبر مغناطيسي",
+    "غبار الغرافيت"
+   ],
+   "correct_answer": "مسحوق الألومنيوم",
+   "acceptable_answers": [],
+   "explanation": "هذه لعبة إتش أ سكيتش المباعة منذ عام 1960، ويحرك المقبضان رأسًا يكشط مسحوق الألومنيوم عن ظهر الشاشة.",
+   "hint": "معدن فضي خفيف تُصنع منه أيضًا علب المشروبات ورقائق المطبخ.",
+   "bonus": {
+    "question": "من أي بلد كان مخترعها أندريه كاساني؟",
+    "options": [
+     "فرنسا",
+     "كندا",
+     "بلجيكا",
+     "سويسرا"
+    ],
+    "correct_answer": "فرنسا",
+    "acceptable_answers": [],
+    "explanation": "كان أندريه كاساني فرنسيًا، أما اللعبة فأنتجتها شركة أوهايو آرت الأمريكية."
+   }
+  }
+ },
+ {
+  "id": "P0001449",
+  "points": 500,
+  "subject": "Slinky",
+  "type": "multiple_choice",
+  "question": "This toy can \"walk\" down the stairs by itself. What was the job of the man who invented it in 1943?",
+  "options": [
+   "Clockmaker",
+   "Circus performer",
+   "Naval engineer",
+   "Physics teacher"
+  ],
+  "correct_answer": "Naval engineer",
+  "acceptable_answers": [],
+  "explanation": "The Slinky was invented by Richard T. James, an American naval engineer.",
+  "hint": "He worked for the people who sail the seas.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was first shown to shoppers in a department store in Philadelphia.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was successfully demonstrated at Gimbels department store in Philadelphia in November 1945.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 766,
+   "author": "Roger McLassus",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001449_d1609407.jpg"
+  },
+  "source": {
+   "title": "Slinky",
+   "url": "https://en.wikipedia.org/wiki/Slinky"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "تستطيع هذه اللعبة أن «تمشي» نازلةً الدرج وحدها. ماذا كانت مهنة مخترعها عام 1943؟",
+   "options": [
+    "صانع ساعات",
+    "لاعب سيرك",
+    "مهندس بحري",
+    "مدرّس فيزياء"
+   ],
+   "correct_answer": "مهندس بحري",
+   "acceptable_answers": [],
+   "explanation": "اخترع لعبة سلينكي ريتشارد جيمس، وهو مهندس أمريكي في البحرية.",
+   "hint": "كان عمله مرتبطًا بمن يبحرون في البحار.",
+   "bonus": {
+    "question": "عُرضت أول مرة على المتسوقين في متجر كبير بمدينة فيلادلفيا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "عُرضت بنجاح في متجر غيمبلز في فيلادلفيا في نوفمبر 1945."
+   }
+  }
+ },
+ {
+  "id": "P0001450",
+  "points": 500,
+  "subject": "Place of interest sign (Sweden)",
+  "type": "multiple_choice",
+  "question": "You see this looped sign by a road in Sweden. What does it point you to?",
+  "options": [
+   "A campsite",
+   "A place worth seeing",
+   "A motorway junction",
+   "A ferry harbour"
+  ],
+  "correct_answer": "A place worth seeing",
+  "acceptable_answers": [],
+  "explanation": "In the Nordic countries the looped square marks a place of interest.",
+  "hint": "Tourists with a camera should follow it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "On the keyboards of which company's computers is the same symbol printed?",
+   "options": [
+    "Dell",
+    "Toshiba",
+    "Apple",
+    "IBM"
+   ],
+   "correct_answer": "Apple",
+   "acceptable_answers": [],
+   "explanation": "The looped square is the symbol of the command key on Apple keyboards.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Transportstyrelsen",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sweden_road_sign_H22.svg",
+   "focus": [
+    0.2,
+    0.2
+   ],
+   "edited": "cropped",
+   "file": "P0001450_0c4d4b70.jpg"
+  },
+  "source": {
+   "title": "Looped square",
+   "url": "https://en.wikipedia.org/wiki/Looped_square"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "ترى هذه اللافتة ذات الحلقات على طريق في السويد. إلى ماذا ترشدك؟",
+   "options": [
+    "مخيّم",
+    "مكان يستحق الزيارة",
+    "تقاطع طرق سريعة",
+    "ميناء عبّارات"
+   ],
+   "correct_answer": "مكان يستحق الزيارة",
+   "acceptable_answers": [],
+   "explanation": "في بلدان الشمال الأوروبي يدل المربع ذو الحلقات على مكان يستحق الزيارة.",
+   "hint": "على السياح الذين يحملون كاميراتهم أن يتبعوها.",
+   "bonus": {
+    "question": "على لوحات مفاتيح حواسيب أي شركة يُطبع الرمز نفسه؟",
+    "options": [
+     "ديل",
+     "توشيبا",
+     "أبل",
+     "آي بي إم"
+    ],
+    "correct_answer": "أبل",
+    "acceptable_answers": [],
+    "explanation": "المربع ذو الحلقات هو رمز مفتاح الأوامر (كوماند) على لوحات مفاتيح أبل."
+   }
+  }
+ },
+ {
+  "id": "P0001451",
+  "points": 500,
+  "subject": "Irn-Bru",
+  "type": "multiple_choice",
+  "question": "This bright orange soda has been the top seller at home for over a century. In which part of the UK is it made?",
+  "options": [
+   "Wales",
+   "Cornwall",
+   "Northern Ireland",
+   "Scotland"
+  ],
+  "correct_answer": "Scotland",
+  "acceptable_answers": [],
+  "explanation": "It is Irn-Bru, made in Scotland since 1901 and often called the country's other national drink.",
+  "hint": "Men there sometimes wear kilts, and this drink even has its own tartan.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Its name sounds like \"iron brew\". Why did the maker change that spelling in 1946?",
+   "options": [
+    "Another firm owned the name",
+    "It was not really brewed",
+    "Nobody could spell it",
+    "Iron was too expensive"
+   ],
+   "correct_answer": "It was not really brewed",
+   "acceptable_answers": [],
+   "explanation": "A new law asked for product names to be literally true. The drink was not brewed and held very little iron.",
+   "points": 100
+  },
+  "photo": {
+   "width": 861,
+   "height": 1024,
+   "author": "Ubcule",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Barr_IRN-BRU_Sugar_Free_(3_of_3).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "lettering removed, cropped",
+   "file": "P0001451_0761aa36.jpg"
+  },
+  "source": {
+   "title": "Irn-Bru",
+   "url": "https://en.wikipedia.org/wiki/Irn-Bru"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "هذا المشروب الغازي البرتقالي اللامع هو الأكثر مبيعًا في موطنه منذ أكثر من قرن. في أي جزء من المملكة المتحدة يُصنع؟",
+   "options": [
+    "ويلز",
+    "كورنوال",
+    "أيرلندا الشمالية",
+    "اسكتلندا"
+   ],
+   "correct_answer": "اسكتلندا",
+   "acceptable_answers": [],
+   "explanation": "إنه آيرن برو الذي يُصنع في اسكتلندا منذ عام 1901، وكثيرًا ما يُسمى المشروب الوطني الآخر للبلاد.",
+   "hint": "يرتدي الرجال هناك التنورة التقليدية أحيانًا، ولهذا المشروب نقشة مربعات خاصة به.",
+   "bonus": {
+    "question": "يُنطق اسمه مثل عبارة «الحديد المخمَّر» بالإنجليزية. لماذا غيّرت الشركة تلك الكتابة عام 1946؟",
+    "options": [
+     "كان الاسم ملكًا لشركة أخرى",
+     "لم يكن مخمَّرًا في الحقيقة",
+     "لم يستطع أحد تهجئته",
+     "كان الحديد غاليًا"
+    ],
+    "correct_answer": "لم يكن مخمَّرًا في الحقيقة",
+    "acceptable_answers": [],
+    "explanation": "اشترط قانون جديد أن تكون أسماء المنتجات صحيحة حرفيًا، ولم يكن المشروب مخمَّرًا ولا يحتوي إلا على القليل من الحديد."
+   }
+  }
+ },
+ {
+  "id": "P0001452",
+  "points": 500,
+  "subject": "Penguin warning sign (South Africa)",
+  "type": "multiple_choice",
+  "question": "These birds do not live only in Antarctica! In which country does this road sign stand?",
+  "options": [
+   "Morocco",
+   "Brazil",
+   "South Africa",
+   "Greece"
+  ],
+  "correct_answer": "South Africa",
+  "acceptable_answers": [],
+  "explanation": "The sign stands near Boulders Beach by Cape Town, home to a colony of African penguins.",
+  "hint": "The country lies at the very tip of its continent.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Because of its loud call, the African penguin is also named after which animal?",
+   "options": [
+    "Dog",
+    "Lion",
+    "Sheep",
+    "Donkey"
+   ],
+   "correct_answer": "Donkey",
+   "acceptable_answers": [],
+   "explanation": "It is also called the jackass penguin because of its donkey-like noise.",
+   "points": 100
+  },
+  "photo": {
+   "width": 810,
+   "height": 540,
+   "author": "No machine-readable author provided. CaptainHaddock assumed (based on copyright claims).",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Manchot_3.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001452_148a45a8.jpg"
+  },
+  "source": {
+   "title": "African penguin",
+   "url": "https://en.wikipedia.org/wiki/African_penguin"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "هذه الطيور لا تعيش في القارة القطبية الجنوبية وحدها! في أي بلد تقف هذه اللافتة؟",
+   "options": [
+    "المغرب",
+    "البرازيل",
+    "جنوب أفريقيا",
+    "اليونان"
+   ],
+   "correct_answer": "جنوب أفريقيا",
+   "acceptable_answers": [],
+   "explanation": "تقف اللافتة قرب شاطئ بولدرز بجوار كيب تاون، حيث تعيش مستعمرة من البطاريق الأفريقية.",
+   "hint": "يقع هذا البلد في أقصى طرف قارته.",
+   "bonus": {
+    "question": "بسبب صوته العالي يُسمى البطريق الأفريقي أيضًا على اسم أي حيوان؟",
+    "options": [
+     "الكلب",
+     "الأسد",
+     "الخروف",
+     "الحمار"
+    ],
+    "correct_answer": "الحمار",
+    "acceptable_answers": [],
+    "explanation": "يُسمى أيضًا «البطريق الحمار» لأن صوته يشبه النهيق."
+   }
+  }
  }
 ]

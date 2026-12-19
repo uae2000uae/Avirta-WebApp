@@ -2888,5 +2888,1539 @@
     "explanation": "بحيرة الجنرال كاريرا بحيرة جليدية عميقة في باتاغونيا تتقاسمها تشيلي والأرجنتين، وتُسمّى في الأرجنتين بحيرة بوينس آيرس."
    }
   }
+ },
+ {
+  "id": "P0001060",
+  "points": 300,
+  "subject": "Students in an old library",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Grok made this library scene. Look at the sweatshirt of the student in front: its lettering is only broken, meaningless marks.",
+  "hint": "Try to read whatever is written on the clothes.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The ancient Library of Alexandria belonged to a larger institute dedicated to whom?",
+   "options": [
+    "The hero Heracles",
+    "Alexander the Great",
+    "The nine Muses",
+    "The pharaoh Ramses II"
+   ],
+   "correct_answer": "The nine Muses",
+   "acceptable_answers": [],
+   "explanation": "The library was part of the Mouseion, an institute dedicated to the Muses, who stood for the arts in Greek myth.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 680,
+   "author": "Grok. Prompt created by myself",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Image_of_a_Library_by_Grok.jpg",
+   "focus": [
+    0.95,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001060_6b366a11.jpg"
+  },
+  "source": {
+   "title": "Library of Alexandria",
+   "url": "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:33",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذا المشهد من صنع أداة Grok. انظر إلى سترة الطالب في المقدمة: الكتابة عليها مجرد علامات متقطعة بلا معنى.",
+   "hint": "حاول أن تقرأ ما هو مكتوب على الملابس.",
+   "bonus": {
+    "question": "كانت مكتبة الإسكندرية القديمة جزءًا من مؤسسة أكبر مكرّسة لمن؟",
+    "options": [
+     "البطل هرقل",
+     "الإسكندر الأكبر",
+     "ربّات الفنون التسع",
+     "الفرعون رمسيس الثاني"
+    ],
+    "correct_answer": "ربّات الفنون التسع",
+    "acceptable_answers": [],
+    "explanation": "كانت المكتبة جزءًا من «الموسيون»، وهي مؤسسة مكرّسة لربّات الفنون في الأساطير اليونانية."
+   }
+  }
+ },
+ {
+  "id": "P0001061",
+  "points": 300,
+  "subject": "Lake Hillier",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo of Lake Hillier on Middle Island, Western Australia, taken by Aussie Oc in April 2011. The lake really is this pink.",
+  "hint": "Look at the shore: does the ground around the colour look natural?",
+  "bonus": {
+   "type": "true_false",
+   "question": "Lake Hillier is a freshwater lake.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Lake Hillier is a saline (salty) lake, with only a thin strip of shore between it and the ocean.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Aussie Oc",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lake_Hillier_2_Middle_Island_Recherche_Archipelago_NR_IV-2011.JPG",
+   "focus": [
+    0.17,
+    0.68
+   ],
+   "file": "P0001061_92ea320b.jpg"
+  },
+  "source": {
+   "title": "Lake Hillier",
+   "url": "https://en.wikipedia.org/wiki/Lake_Hillier"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:33",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية لبحيرة هيلير في جزيرة ميدل بغرب أستراليا، التقطها Aussie Oc في أبريل 2011. البحيرة وردية هكذا فعلًا.",
+   "hint": "انظر إلى الشاطئ: هل تبدو الأرض المحيطة باللون طبيعية؟",
+   "bonus": {
+    "question": "بحيرة هيلير بحيرة مياه عذبة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "بحيرة هيلير مالحة، ولا يفصلها عن المحيط سوى شريط ضيق من الشاطئ."
+   }
+  }
+ },
+ {
+  "id": "P0001062",
+  "points": 300,
+  "subject": "Baby camel in the desert",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Gemini made this camel. Look at the feet: they are round, furry stubs, like those of a soft toy, with no toes to be seen.",
+  "hint": "Look at the feet and look for toes.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A female dromedary carries her calf for about 15 months before it is born.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Dromedary mothers give birth to a single calf after about 15 months of pregnancy.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 558,
+   "author": "джемини",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B5%D1%80%D0%B1%D0%BB%D1%8E%D0%B4%D0%B8%D0%BA.webp",
+   "focus": [
+    0.5,
+    0.99
+   ],
+   "file": "P0001062_b530c47e.jpg"
+  },
+  "source": {
+   "title": "Dromedary",
+   "url": "https://en.wikipedia.org/wiki/Dromedary"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:33",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذا الجمل الصغير من صنع Gemini. انظر إلى القدمين: إنهما كتلتان مستديرتان من الوبر كأقدام دمية، ولا تظهر فيهما أي أصابع.",
+   "hint": "انظر إلى القدمين وابحث عن الأصابع.",
+   "bonus": {
+    "question": "تحمل أنثى الجمل العربي صغيرها نحو 15 شهرًا قبل أن تلده.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تلد الناقة صغيرًا واحدًا بعد حمل يدوم نحو 15 شهرًا."
+   }
+  }
+ },
+ {
+  "id": "P0001063",
+  "points": 300,
+  "subject": "Ice sculpture in the Icehotel",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo by Lars Thulin of the main hall of the Icehotel in northern Sweden, made in 2014 by Alessandro Falca and AnnaSofia Mååg.",
+  "hint": "Think about what the walls and the lamp could be made of.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Where do the ice blocks used to build this hotel come from?",
+   "options": [
+    "A river",
+    "A glacier",
+    "The open sea",
+    "A factory"
+   ],
+   "correct_answer": "A river",
+   "acceptable_answers": [],
+   "explanation": "The ice is taken from the nearby Torne River, and the hotel is built again every winter.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 641,
+   "author": "Lars Thulin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:ICEHOTEL_Main_Hall_(2014)_by_Alessandro_Falca_%26_AnnaSofia_M%C3%A5%C3%A5g.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001063_2ec1b6bf.jpg"
+  },
+  "source": {
+   "title": "Icehotel (Jukkasjärvi)",
+   "url": "https://en.wikipedia.org/wiki/Icehotel_(Jukkasjärvi)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:33",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بعدسة لارس تولين للقاعة الرئيسية في فندق الجليد بشمال السويد، التي صمّمها أليساندرو فالكا وآنا صوفيا موغ عام 2014.",
+   "hint": "فكّر في المادة التي صُنعت منها الجدران والثريا.",
+   "bonus": {
+    "question": "من أين تأتي كتل الجليد المستخدمة في بناء هذا الفندق؟",
+    "options": [
+     "من نهر",
+     "من جبل جليدي",
+     "من البحر المفتوح",
+     "من مصنع"
+    ],
+    "correct_answer": "من نهر",
+    "acceptable_answers": [],
+    "explanation": "يؤخذ الجليد من نهر تورن القريب، ويُبنى الفندق من جديد كل شتاء."
+   }
+  }
+ },
+ {
+  "id": "P0001064",
+  "points": 300,
+  "subject": "Wat Rong Khun (White Temple)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo by JJ Harrison of Wat Rong Khun, the \"White Temple\" near Chiang Rai in Thailand, created by the artist Chalermchai Kositpipat.",
+  "hint": "Follow the white decorations: do they repeat in a regular way?",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "When did this white building open to visitors?",
+   "options": [
+    "1397",
+    "1697",
+    "1897",
+    "1997"
+   ],
+   "correct_answer": "1997",
+   "acceptable_answers": [],
+   "explanation": "It may look ancient, but the artist opened it to visitors in 1997.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 512,
+   "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wat_Rong_Khun_-_Chiang_Rai.jpg",
+   "focus": [
+    0.53,
+    0.2
+   ],
+   "file": "P0001064_3b19d7a4.jpg"
+  },
+  "source": {
+   "title": "Wat Rong Khun",
+   "url": "https://en.wikipedia.org/wiki/Wat_Rong_Khun"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:33",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بعدسة JJ Harrison لمعبد وات رونغ خون، «المعبد الأبيض» قرب شيانغ راي في تايلاند، وهو من تصميم الفنان تشالرمتشاي كوسيتبيبات.",
+   "hint": "تتبّع الزخارف البيضاء: هل تتكرر بانتظام؟",
+   "bonus": {
+    "question": "متى افتُتح هذا المبنى الأبيض للزوار؟",
+    "options": [
+     "1397",
+     "1697",
+     "1897",
+     "1997"
+    ],
+    "correct_answer": "1997",
+    "acceptable_answers": [],
+    "explanation": "قد يبدو قديمًا جدًا، لكن الفنان افتتحه للزوار عام 1997."
+   }
+  }
+ },
+ {
+  "id": "P0001065",
+  "points": 400,
+  "subject": "The Wave (Arizona)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo by Greg Bulla of The Wave, a sandstone rock formation in northern Arizona, USA. The stripes run through the stone itself.",
+  "hint": "Follow one stripe from end to end: does it ever break or melt into another?",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How are daily permits to walk to this fragile rock given out?",
+   "options": [
+    "By auction",
+    "By lottery",
+    "By a running race",
+    "By a written exam"
+   ],
+   "correct_answer": "By lottery",
+   "acceptable_answers": [],
+   "explanation": "So many people want to visit that a daily lottery decides who gets a permit.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 667,
+   "author": "Gb11111",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:TheWave_1600pixels.jpg",
+   "focus": [
+    0.65,
+    0.65
+   ],
+   "file": "P0001065_12f1c4dc.jpg"
+  },
+  "source": {
+   "title": "The Wave (Arizona)",
+   "url": "https://en.wikipedia.org/wiki/The_Wave_(Arizona)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:33",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بعدسة غريغ بولا لتكوين «الموجة»، وهو تكوين من الحجر الرملي في شمال أريزونا بالولايات المتحدة. الخطوط جزء من الحجر نفسه.",
+   "hint": "تتبّع أحد الخطوط من أوله إلى آخره: هل ينقطع أو يذوب في خط آخر؟",
+   "bonus": {
+    "question": "كيف تُمنح التصاريح اليومية لزيارة هذا الصخر الهش؟",
+    "options": [
+     "بالمزاد",
+     "بالقرعة",
+     "بسباق جري",
+     "باختبار كتابي"
+    ],
+    "correct_answer": "بالقرعة",
+    "acceptable_answers": [],
+    "explanation": "يرغب كثيرون في زيارته، لذلك تحدد قرعة يومية من يحصل على التصريح."
+   }
+  }
+ },
+ {
+  "id": "P0001066",
+  "points": 400,
+  "subject": "Windmills at Zaanse Schans",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Midjourney made this view of the Dutch windmills of Zaanse Schans. The two windmills are almost twins: the same green, with sails stopped in exactly the same position.",
+  "hint": "Compare the two windmills with each other.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Many of the historic wooden buildings at Zaanse Schans were moved there from other places.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "From 1961 to 1974, old buildings from the surrounding region were moved there on trailers to save them.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 512,
+   "author": "Sérgio Valle Duarte .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1_Zaanse_Schans,_Amsterdam.png",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "file": "P0001066_97c0b556.jpg"
+  },
+  "source": {
+   "title": "Zaanse Schans",
+   "url": "https://en.wikipedia.org/wiki/Zaanse_Schans"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:33",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذا المشهد لطواحين زانسه سخانس الهولندية من صنع Midjourney. الطاحونتان تكادان تكونان توأمين: اللون الأخضر نفسه، والأشرعة متوقفة في الوضع نفسه تمامًا.",
+   "hint": "قارن الطاحونتين إحداهما بالأخرى.",
+   "bonus": {
+    "question": "نُقل كثير من المباني الخشبية التاريخية في زانسه سخانس إليها من أماكن أخرى.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "بين عامي 1961 و1974 نُقلت مبانٍ قديمة من المنطقة المحيطة على مقطورات للحفاظ عليها."
+   }
+  }
+ },
+ {
+  "id": "P0001067",
+  "points": 400,
+  "subject": "Dosa with chutneys",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Gemini made this dosa. Its edge is thick and spongy like bread, although a real dosa is thin, and loose green leaves even lie inside the roll.",
+  "hint": "Look at how thick the edge is.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Dosa batter is made of rice and which other ingredient?",
+   "options": [
+    "Potato",
+    "Corn",
+    "Black gram",
+    "Oats"
+   ],
+   "correct_answer": "Black gram",
+   "acceptable_answers": [],
+   "explanation": "Rice and black gram, a small pulse, are ground together and left to ferment.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 840,
+   "author": "Author:Gemini AI",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dosa_IMAGE.png",
+   "focus": [
+    0.83,
+    0.65
+   ],
+   "edited": "cropped",
+   "file": "P0001067_85291633.jpg"
+  },
+  "source": {
+   "title": "Dosa (food)",
+   "url": "https://en.wikipedia.org/wiki/Dosa_(food)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "طبق الدوسا هذا من صنع Gemini. حافته سميكة وإسفنجية كالخبز مع أن الدوسا الحقيقية رقيقة، بل إن أوراقًا خضراء متناثرة داخل اللفة.",
+   "hint": "انظر إلى سُمك الحافة.",
+   "bonus": {
+    "question": "تُصنع عجينة الدوسا من الأرز ومكوّن آخر، فما هو؟",
+    "options": [
+     "البطاطس",
+     "الذرة",
+     "الماش الأسود",
+     "الشوفان"
+    ],
+    "correct_answer": "الماش الأسود",
+    "acceptable_answers": [],
+    "explanation": "يُطحن الأرز مع الماش الأسود، وهو من البقوليات الصغيرة، ثم يُترك الخليط ليختمر."
+   }
+  }
+ },
+ {
+  "id": "P0001068",
+  "points": 400,
+  "subject": "Crown shyness",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo, taken by Patrice78500 in a forest research centre in Kuala Lumpur, Malaysia. The trees leave gaps between their tops: \"crown shyness\".",
+  "hint": "You are looking straight up. Follow the bright lines.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What might the gaps between such treetops help to stop from spreading?",
+   "options": [
+    "Leaf-eating larvae",
+    "Monkeys",
+    "Tree frogs",
+    "Bird nests"
+   ],
+   "correct_answer": "Leaf-eating larvae",
+   "acceptable_answers": [],
+   "explanation": "Research suggests that the gaps may slow the spread of leaf-eating insect larvae from tree to tree.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 720,
+   "author": "Patrice78500",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dryobalanops_Aromatica_canopy.jpg",
+   "focus": [
+    0.88,
+    0.2
+   ],
+   "file": "P0001068_09519a9a.jpg"
+  },
+  "source": {
+   "title": "Crown shyness",
+   "url": "https://en.wikipedia.org/wiki/Crown_shyness"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية التقطها Patrice78500 في مركز لأبحاث الغابات في كوالالمبور بماليزيا. تترك الأشجار فراغات بين قممها، وتسمى الظاهرة «خجل التيجان».",
+   "hint": "أنت تنظر إلى أعلى مباشرة. تتبّع الخطوط المضيئة.",
+   "bonus": {
+    "question": "ما الذي قد تساعد الفراغات بين قمم هذه الأشجار على منع انتشاره؟",
+    "options": [
+     "يرقات تأكل الأوراق",
+     "القرود",
+     "ضفادع الأشجار",
+     "أعشاش الطيور"
+    ],
+    "correct_answer": "يرقات تأكل الأوراق",
+    "acceptable_answers": [],
+    "explanation": "تشير الأبحاث إلى أن الفراغات قد تبطئ انتقال اليرقات الآكلة للأوراق من شجرة إلى أخرى."
+   }
+  }
+ },
+ {
+  "id": "P0001069",
+  "points": 400,
+  "subject": "Vinicunca (Rainbow Mountain)",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo by Diego Aldrin Abanto Ricce of Vinicunca, the \"Rainbow Mountain\" in the Andes of Peru. Different minerals give the stripes their colours.",
+  "hint": "Look for small stones and plants on the coloured bands.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What used to cover this mountain until 2013?",
+   "options": [
+    "A pine forest",
+    "A lake",
+    "Volcanic ash",
+    "Glacier ice"
+   ],
+   "correct_answer": "Glacier ice",
+   "acceptable_answers": [],
+   "explanation": "The mountain was once hidden under glacier caps, which melted in 2013.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Diego Aldrin Abanto Ricce",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Monta%C3%B1aarcoirisperuabanto.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001069_30fad666.jpg"
+  },
+  "source": {
+   "title": "Vinicunca",
+   "url": "https://en.wikipedia.org/wiki/Vinicunca"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بعدسة دييغو ألدرين أبانتو ريتشي لجبل فينيكونكا، «جبل قوس قزح» في جبال الأنديز في بيرو. المعادن المختلفة هي التي تلوّن خطوطه.",
+   "hint": "ابحث عن حجارة صغيرة ونباتات على الأشرطة الملونة.",
+   "bonus": {
+    "question": "ماذا كان يغطي هذا الجبل حتى عام 2013؟",
+    "options": [
+     "غابة صنوبر",
+     "بحيرة",
+     "رماد بركاني",
+     "غطاء جليدي"
+    ],
+    "correct_answer": "غطاء جليدي",
+    "acceptable_answers": [],
+    "explanation": "كان الجبل مختفيًا تحت أغطية جليدية ذابت عام 2013."
+   }
+  }
+ },
+ {
+  "id": "P0001070",
+  "points": 400,
+  "subject": "Wreath with a black ribbon",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "An AI image tool on Poe.com made this wreath. Look at the flowers: a few petals droop and turn brown at the tip while all the others stay perfectly fresh.",
+  "hint": "Compare the petals of one flower with each other.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In the ancient Olympic Games, winning athletes got a wreath from which tree?",
+   "options": [
+    "Oak",
+    "Wild olive",
+    "Date palm",
+    "Fig"
+   ],
+   "correct_answer": "Wild olive",
+   "acceptable_answers": [],
+   "explanation": "Olympic winners in athletics received a wreath of wild olive, called a kotinos.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "I used Poe.com -- I cannot remember the specific AI software it chose for me - it was an AI image software.",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Memorial_Wreath.jpg",
+   "focus": [
+    0.05,
+    0.65
+   ],
+   "file": "P0001070_ee885158.jpg"
+  },
+  "source": {
+   "title": "Laurel wreath",
+   "url": "https://en.wikipedia.org/wiki/Laurel_wreath"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذا الإكليل من صنع أداة ذكاء اصطناعي على موقع Poe.com. انظر إلى الأزهار: بتلات قليلة متدلية وبنية الأطراف بينما بقية البتلات نضرة تمامًا.",
+   "hint": "قارن بتلات الزهرة الواحدة بعضها ببعض.",
+   "bonus": {
+    "question": "في الألعاب الأولمبية القديمة، من أي شجرة كان يُصنع إكليل الرياضيين الفائزين؟",
+    "options": [
+     "البلوط",
+     "الزيتون البري",
+     "النخيل",
+     "التين"
+    ],
+    "correct_answer": "الزيتون البري",
+    "acceptable_answers": [],
+    "explanation": "كان الفائزون في ألعاب القوى الأولمبية يتلقون إكليلًا من الزيتون البري يسمى «كوتينوس»."
+   }
+  }
+ },
+ {
+  "id": "P0001071",
+  "points": 400,
+  "subject": "Toledo metro station",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo by Zaiar95 of Toledo station on Line 1 of the Naples Metro in Italy. Countless small mosaic tiles cover its walls.",
+  "hint": "Look closely at the tiny squares.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This metro station opened in the 19th century.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Toledo station opened on 17 April 2012.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 643,
+   "author": "Zaiar95",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Toledo_(Metropolitana_di_Napoli_L1).jpg",
+   "focus": [
+    0.58,
+    0.08
+   ],
+   "file": "P0001071_3ebd8d7c.jpg"
+  },
+  "source": {
+   "title": "Toledo station (Naples)",
+   "url": "https://en.wikipedia.org/wiki/Toledo_station_(Naples)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بعدسة Zaiar95 لمحطة توليدو على الخط الأول لمترو نابولي في إيطاليا. تغطي جدرانها قطع فسيفساء صغيرة لا تُحصى.",
+   "hint": "دقّق في المربعات الصغيرة.",
+   "bonus": {
+    "question": "افتُتحت محطة المترو هذه في القرن التاسع عشر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "افتُتحت محطة توليدو في 17 أبريل 2012."
+   }
+  }
+ },
+ {
+  "id": "P0001072",
+  "points": 400,
+  "subject": "Phone at the dinner table",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Gemini made this family dinner. Read the phone: the same \"Urgent\" message comes again and again, and the small text under it is not real words.",
+  "hint": "Read the small text on the screen.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In some countries the law gives workers a right to switch off from work messages after hours.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It is called the \"right to disconnect\"; several countries in Europe, and Australia, have some form of it in law.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 598,
+   "author": "Gemini, Nizzan Zvi Cohen",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gemini_Generated_Image_-_the_right_to_disconnect.png",
+   "focus": [
+    0.27,
+    0.99
+   ],
+   "edited": "cropped",
+   "file": "P0001072_98a0bdb6.jpg"
+  },
+  "source": {
+   "title": "Right to disconnect",
+   "url": "https://en.wikipedia.org/wiki/Right_to_disconnect"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "عشاء العائلة هذا من صنع Gemini. اقرأ شاشة الهاتف: الرسالة «العاجلة» نفسها تتكرر، والنص الصغير تحتها ليس كلمات حقيقية.",
+   "hint": "اقرأ النص الصغير على الشاشة.",
+   "bonus": {
+    "question": "يمنح القانون في بعض الدول الموظفين حق الانقطاع عن رسائل العمل بعد الدوام.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يسمى «الحق في قطع الاتصال»، وتوجد صورة منه في قوانين عدة دول أوروبية وفي أستراليا."
+   }
+  }
+ },
+ {
+  "id": "P0001073",
+  "points": 400,
+  "subject": "Waitomo Glowworm Cave",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo by Michael Willison from the 1960s or 1970s: a tour boat in the Waitomo Glowworm Cave in New Zealand. The blue dots are living glowworms.",
+  "hint": "Compare the people in the boat with their reflections.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The species of glowworm in this cave lives only in New Zealand.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It is Arachnocampa luminosa, a glowworm found only in New Zealand.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1016,
+   "height": 1024,
+   "author": "Michael Willison",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Glowworm_Grotto,_Waitomo_Glowworm_Cave.jpg",
+   "focus": [
+    0.77,
+    0.89
+   ],
+   "file": "P0001073_efd7970f.jpg"
+  },
+  "source": {
+   "title": "Waitomo Glowworm Cave",
+   "url": "https://en.wikipedia.org/wiki/Waitomo_Glowworm_Cave"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بعدسة مايكل ويليسون من الستينيات أو السبعينيات لقارب سياحي في كهف وايتومو في نيوزيلندا. النقاط الزرقاء ديدان مضيئة حية.",
+   "hint": "قارن الركاب بانعكاسهم في الماء.",
+   "bonus": {
+    "question": "نوع الديدان المضيئة في هذا الكهف لا يعيش إلا في نيوزيلندا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "اسمه العلمي Arachnocampa luminosa، ولا يوجد إلا في نيوزيلندا."
+   }
+  }
+ },
+ {
+  "id": "P0001074",
+  "points": 400,
+  "subject": "Village surrounded by cliffs",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Gemini made this village. Look closely at the lane: the tiny people are only dark strokes without legs or faces.",
+  "hint": "Look for people on the road.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What holds the stones of a \"dry stone\" wall together?",
+   "options": [
+    "Lime mortar",
+    "Wet clay",
+    "Only the way they fit",
+    "Iron pins"
+   ],
+   "correct_answer": "Only the way they fit",
+   "acceptable_answers": [],
+   "explanation": "Dry stone walls use no mortar at all: carefully chosen stones lock into each other.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 627,
+   "author": "Kusuma Bintari",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Human_Settlement_Surrounded_by_Cliffs_Gemini_Generated.png",
+   "focus": [
+    0.68,
+    0.68
+   ],
+   "edited": "cropped",
+   "file": "P0001074_a458ec46.jpg"
+  },
+  "source": {
+   "title": "Dry stone",
+   "url": "https://en.wikipedia.org/wiki/Dry_stone"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذه القرية من صنع Gemini. دقّق في الطريق: الأشخاص الصغار مجرد خطوط داكنة بلا أرجل ولا وجوه.",
+   "hint": "ابحث عن أشخاص على الطريق.",
+   "bonus": {
+    "question": "ما الذي يثبّت حجارة الجدار المبني بطريقة «الحجر الجاف»؟",
+    "options": [
+     "ملاط الجير",
+     "الطين الرطب",
+     "تداخلها معًا فقط",
+     "مسامير حديدية"
+    ],
+    "correct_answer": "تداخلها معًا فقط",
+    "acceptable_answers": [],
+    "explanation": "لا يُستخدم أي ملاط في جدران الحجر الجاف، بل تُختار الحجارة بعناية لتتشابك معًا."
+   }
+  }
+ },
+ {
+  "id": "P0001075",
+  "points": 500,
+  "subject": "Badly wrapped gift",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "ChatGPT made this gift, as its source page says. There is no clear mistake: the creases, the torn tape and even the wood look right.",
+  "hint": "Check whether the dots bend with the creases of the paper.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A furoshiki, traditionally used in Japan to wrap things, is made of paper.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "A furoshiki is a wrapping cloth, traditionally made of silk or cotton.",
+   "points": 100
+  },
+  "photo": {
+   "width": 940,
+   "height": 922,
+   "author": "chatgpt",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Badly_wrapped_gift.jpg",
+   "focus": [
+    0.42,
+    0.32
+   ],
+   "file": "P0001075_1279c8f5.jpg"
+  },
+  "source": {
+   "title": "Furoshiki",
+   "url": "https://en.wikipedia.org/wiki/Furoshiki"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذه الهدية من صنع ChatGPT كما تذكر صفحة المصدر. لا يوجد خطأ واضح: الطيات والشريط الممزق وحتى الخشب تبدو كلها صحيحة.",
+   "hint": "تحقق مما إذا كانت النقاط تنثني مع طيات الورق.",
+   "bonus": {
+    "question": "الفوروشيكي، المستخدم تقليديًا في اليابان للتغليف، مصنوع من الورق.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "الفوروشيكي قطعة قماش للتغليف تُصنع تقليديًا من الحرير أو القطن."
+   }
+  }
+ },
+ {
+  "id": "P0001076",
+  "points": 500,
+  "subject": "Hanami dango and green tea",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "GPT made this picture of Japanese dango. The one small clue is on the sticks: wet green jelly runs along the wood, although the balls themselves look firm.",
+  "hint": "Look at the place where the sticks leave the sweets.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What are dango mainly made of?",
+   "options": [
+    "Wheat flour",
+    "Mashed potato",
+    "Rice flour",
+    "Ground almonds"
+   ],
+   "correct_answer": "Rice flour",
+   "acceptable_answers": [],
+   "explanation": "Dango are dumplings of regular and glutinous rice flour, usually three to five on a skewer.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 773,
+   "author": "さしみみ",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hanami_dango_and_green_tea.jpg",
+   "focus": [
+    0.59,
+    0.73
+   ],
+   "file": "P0001076_8c8e7e9e.jpg"
+  },
+  "source": {
+   "title": "Dango",
+   "url": "https://en.wikipedia.org/wiki/Dango"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذه الصورة لحلوى الدانغو اليابانية من صنع GPT. الدليل الصغير الوحيد على العودين: هلام أخضر رطب يسيل على الخشب مع أن الكرات نفسها تبدو متماسكة.",
+   "hint": "انظر إلى موضع خروج العودين من الحلوى.",
+   "bonus": {
+    "question": "ممَّ تُصنع حلوى الدانغو أساسًا؟",
+    "options": [
+     "دقيق القمح",
+     "البطاطس المهروسة",
+     "دقيق الأرز",
+     "اللوز المطحون"
+    ],
+    "correct_answer": "دقيق الأرز",
+    "acceptable_answers": [],
+    "explanation": "الدانغو كرات من دقيق الأرز العادي والأرز الدبق، وتوضع عادةً ثلاث إلى خمس كرات على عود."
+   }
+  }
+ },
+ {
+  "id": "P0001077",
+  "points": 500,
+  "subject": "Wagashi sweets",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo by Douglas Perkins of wagashi, traditional Japanese sweets, shaped like a skunk cabbage, a rose of Sharon, a hydrangea and a rose.",
+  "hint": "Decide whether you see a flower, plastic or something to eat.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Nerikiri, a kind of wagashi shaped like flowers, is kneaded from which paste?",
+   "options": [
+    "White bean paste",
+    "Almond paste",
+    "Peanut butter",
+    "Date paste"
+   ],
+   "correct_answer": "White bean paste",
+   "acceptable_answers": [],
+   "explanation": "Nerikiri is made by kneading white bean paste with sugar, yams and other ingredients.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Douglas Perkins",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wagashi_closeup_14.jpg",
+   "focus": [
+    0.5,
+    0.32
+   ],
+   "file": "P0001077_ee2442f1.jpg"
+  },
+  "source": {
+   "title": "Wagashi",
+   "url": "https://en.wikipedia.org/wiki/Wagashi"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بعدسة دوغلاس بيركنز لحلوى «واغاشي» اليابانية التقليدية، وقد شُكّلت على هيئة أزهار مثل الورد والكوبية.",
+   "hint": "قرّر: هل ترى زهرة أم بلاستيكًا أم شيئًا يؤكل؟",
+   "bonus": {
+    "question": "«نيريكيري» نوع من الواغاشي يُشكَّل كالأزهار، فمن أي معجون يُعجن؟",
+    "options": [
+     "معجون الفاصوليا البيضاء",
+     "معجون اللوز",
+     "زبدة الفول السوداني",
+     "معجون التمر"
+    ],
+    "correct_answer": "معجون الفاصوليا البيضاء",
+    "acceptable_answers": [],
+    "explanation": "يُصنع النيريكيري بعجن معجون الفاصوليا البيضاء مع السكر واليام ومكونات أخرى."
+   }
+  }
+ },
+ {
+  "id": "P0001078",
+  "points": 500,
+  "subject": "Roast leg of lamb",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "ChatGPT made this roast, as its source page says. There is no clear mistake, only a scene that is a little too perfect: every herb and potato sits just right.",
+  "hint": "Ask yourself whether the plate looks cooked or arranged.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is \"hogget\"?",
+   "options": [
+    "A cut of beef",
+    "A mix of spices",
+    "A pan for slow roasting",
+    "Meat of a second-year sheep"
+   ],
+   "correct_answer": "Meat of a second-year sheep",
+   "acceptable_answers": [],
+   "explanation": "Meat from a first-year sheep is lamb, from a second-year sheep hogget, and from an older one mutton.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "chatgpt",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gigot.png",
+   "focus": [
+    0.95,
+    0.12
+   ],
+   "file": "P0001078_c0994d77.jpg"
+  },
+  "source": {
+   "title": "Lamb and mutton",
+   "url": "https://en.wikipedia.org/wiki/Lamb_and_mutton"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذا الفخذ المشوي من صنع ChatGPT كما تذكر صفحة المصدر. لا يوجد خطأ واضح، بل مشهد مثالي أكثر من اللازم: كل عشبة وحبة بطاطس في مكانها تمامًا.",
+   "hint": "اسأل نفسك: هل يبدو الطبق مطبوخًا أم مرتبًا بعناية؟",
+   "bonus": {
+    "question": "ما معنى كلمة hogget في الإنجليزية؟",
+    "options": [
+     "قطعة من لحم البقر",
+     "خلطة توابل",
+     "قدر للشواء البطيء",
+     "لحم خروف في عامه الثاني"
+    ],
+    "correct_answer": "لحم خروف في عامه الثاني",
+    "acceptable_answers": [],
+    "explanation": "لحم الخروف في عامه الأول يسمى lamb، وفي عامه الثاني hogget، والأكبر سنًا mutton."
+   }
+  }
+ },
+ {
+  "id": "P0001079",
+  "points": 500,
+  "subject": "Vanilla macarons",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo by Michelle Naherny of vanilla macarons. Small cracks, crumbs and vanilla specks are different on every one.",
+  "hint": "Compare the rough edges with each other.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The ruffled edge around a macaron shell is called its \"foot\".",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The ruffled rim is called the \"foot\", in French \"pied\", or the \"crown\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 902,
+   "author": "Michelle Naherny",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:VanillaMacaron.jpg",
+   "focus": [
+    0.5,
+    0.38
+   ],
+   "file": "P0001079_39b612cf.jpg"
+  },
+  "source": {
+   "title": "Macaron",
+   "url": "https://en.wikipedia.org/wiki/Macaron"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بعدسة ميشيل ناهيرني لحلوى ماكارون بالفانيليا. الشقوق الدقيقة والفتات ونقاط الفانيليا تختلف من قطعة إلى أخرى.",
+   "hint": "قارن الحواف الخشنة بعضها ببعض.",
+   "bonus": {
+    "question": "الحافة المجعّدة حول قطعة الماكارون تسمى «القدم».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تسمى الحافة المجعّدة «القدم»، وبالفرنسية pied، أو «التاج»."
+   }
+  }
+ },
+ {
+  "id": "P0001080",
+  "points": 500,
+  "subject": "Hoya bella flowers",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo by Patrick Clenet of Hoya bella. Its star-shaped flowers look like porcelain, but they grow like this in nature.",
+  "hint": "Look at the surface of the petals and how the light falls on it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "By which common name are hoya plants known?",
+   "options": [
+    "Paper flowers",
+    "Waxflowers",
+    "Glass lilies",
+    "Silk roses"
+   ],
+   "correct_answer": "Waxflowers",
+   "acceptable_answers": [],
+   "explanation": "Hoyas, a group of over 500 species, are commonly called waxflowers.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Patrick Clenet",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hoyabella_092005.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0001080_3a1fcf0f.jpg"
+  },
+  "source": {
+   "title": "Hoya (plant)",
+   "url": "https://en.wikipedia.org/wiki/Hoya_(plant)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بعدسة باتريك كلينيه لنبات هويا بيلا. تبدو أزهاره النجمية كالخزف، لكنها تنمو هكذا في الطبيعة.",
+   "hint": "انظر إلى سطح البتلات وكيف يسقط عليه الضوء.",
+   "bonus": {
+    "question": "بأي اسم شائع تُعرف نباتات الهويا؟",
+    "options": [
+     "أزهار الورق",
+     "أزهار الشمع",
+     "زنابق الزجاج",
+     "ورود الحرير"
+    ],
+    "correct_answer": "أزهار الشمع",
+    "acceptable_answers": [],
+    "explanation": "تضم الهويا أكثر من 500 نوع، وتُعرف باسم أزهار الشمع."
+   }
+  }
+ },
+ {
+  "id": "P0001081",
+  "points": 500,
+  "subject": "Latte art",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo by Maxstein5 of a latte from a cafe in Boston, USA. The milk pattern is called a \"winged tulip\".",
+  "hint": "Look for small bubbles in the foam.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Latte art can only be made by pouring, never by drawing in the foam.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Latte art is made by pouring fine milk foam, but it can also be created or improved by drawing in the top layer.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Maxstein5",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Latte_with_winged_tulip_art.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001081_c0d04096.jpg"
+  },
+  "source": {
+   "title": "Latte art",
+   "url": "https://en.wikipedia.org/wiki/Latte_art"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بعدسة Maxstein5 لكوب لاتيه من مقهى في بوسطن بالولايات المتحدة. يسمى هذا الرسم «التوليب المجنّح».",
+   "hint": "ابحث عن فقاعات صغيرة في الرغوة.",
+   "bonus": {
+    "question": "لا يُصنع فن اللاتيه إلا بسكب الحليب، ولا يمكن صنعه بالرسم على الرغوة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يُصنع بسكب رغوة حليب ناعمة، لكن يمكن أيضًا رسم الأشكال أو تحسينها على الطبقة العليا من الرغوة."
+   }
+  }
+ },
+ {
+  "id": "P0001082",
+  "points": 500,
+  "subject": "Butler serving afternoon tea",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Nano Banana Pro made this butler, as its source page says. Almost nothing gives it away, but a teacup is squeezed behind the scones on the plate of the cake stand.",
+  "hint": "Look at how the things on the tray are arranged.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In a great house, the butler ranked below the footmen.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The butler was the senior male servant and had charge of the other male servants, such as the footmen.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 558,
+   "author": "제작자: Nano Banana Pro",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gemini_Generated_Image_hii02vhii02vhii0.png",
+   "focus": [
+    0.71,
+    0.74
+   ],
+   "file": "P0001082_1d1ecbef.jpg"
+  },
+  "source": {
+   "title": "Butler",
+   "url": "https://en.wikipedia.org/wiki/Butler"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "كبير الخدم هذا من صنع أداة Nano Banana Pro كما تذكر صفحة المصدر. لا يكاد شيء يكشفه، سوى فنجان محشور خلف الكعك على طبق الحامل.",
+   "hint": "انظر إلى ترتيب الأشياء على الصينية.",
+   "bonus": {
+    "question": "في البيوت الكبيرة كانت مرتبة كبير الخدم أدنى من مرتبة بقية الخدم الرجال.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان كبير الخدم أعلى الخدم الرجال مرتبة، وكان مسؤولًا عنهم."
+   }
+  }
+ },
+ {
+  "id": "P0001083",
+  "points": 500,
+  "subject": "Bowl of strained yogurt",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "AI made this bowl of süzmö, a Kyrgyz strained yogurt. The clue is the cloth: the curls of the red pattern run into each other and never repeat properly.",
+  "hint": "Follow the pattern on the cloth.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Strained yogurt becomes thick because flour is added to it.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It becomes thick because most of the watery whey is drained out of it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "жасалма интеллект түзгөн сүрөт.",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D0%B4%D1%8B%D0%BD_%D1%81%D0%B0%D0%BB%D1%82%D1%82%D1%83%D1%83_%D1%81%D2%AF%D0%B7%D0%BC%D3%A9%D1%81%D2%AF.webp",
+   "focus": [
+    0.05,
+    0.2
+   ],
+   "file": "P0001083_30638a16.jpg"
+  },
+  "source": {
+   "title": "Strained yogurt",
+   "url": "https://en.wikipedia.org/wiki/Strained_yogurt"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "هذا الوعاء من «سوزمو»، وهو لبن مصفّى قيرغيزي، من صنع الذكاء الاصطناعي. الدليل في القماش: لفائف النقش الأحمر تتداخل ولا تتكرر بانتظام.",
+   "hint": "تتبّع النقش على القماش.",
+   "bonus": {
+    "question": "يصبح اللبن المصفّى كثيفًا بسبب إضافة الدقيق إليه.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يصبح كثيفًا لأن معظم مصل اللبن السائل يُصفّى منه."
+   }
+  }
+ },
+ {
+  "id": "P0001084",
+  "points": 500,
+  "subject": "Predjama Castle",
+  "type": "true_false",
+  "question": "This picture was made by AI.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "This is a real photo by the Commons user Lettkemann of Predjama Castle in Slovenia, which was built right into the mouth of a cave.",
+  "hint": "Look at the line where the wall meets the rock.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Predjama Castle is less than 10 km from Postojna Cave.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The castle stands about 9 kilometres from Postojna Cave.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Lettkemann",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:H%C3%B6hlenburg_Predjama_in_Slovenien.jpg",
+   "focus": [
+    0.58,
+    0.65
+   ],
+   "file": "P0001084_6f388ce5.jpg"
+  },
+  "source": {
+   "title": "Predjama Castle",
+   "url": "https://en.wikipedia.org/wiki/Predjama_Castle"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "صُنعت هذه الصورة بالذكاء الاصطناعي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "هذه صورة حقيقية بعدسة المستخدم Lettkemann لقلعة بريدياما في سلوفينيا، التي بُنيت داخل فم كهف.",
+   "hint": "انظر إلى الخط الذي يلتقي فيه الجدار بالصخر.",
+   "bonus": {
+    "question": "تبعد قلعة بريدياما أقل من 10 كم عن كهف بوستوينا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تقع القلعة على بعد نحو 9 كيلومترات من كهف بوستوينا."
+   }
+  }
  }
 ]

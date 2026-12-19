@@ -3446,5 +3446,1771 @@
     "explanation": "كان اسم البلاد سيلان حتى أصبحت جمهورية سريلانكا عام 1972."
    }
   }
+ },
+ {
+  "id": "P0001209",
+  "points": 300,
+  "subject": "Flag of Nepal",
+  "type": "text",
+  "question": "This is the only national flag that is not a rectangle. Which country's flag is it?",
+  "options": [],
+  "correct_answer": "Nepal",
+  "acceptable_answers": [
+   "Federal Democratic Republic of Nepal",
+   "Nepaul"
+  ],
+  "explanation": "Nepal's flag joins two pennants, one above the other. It is the only non-rectangular national flag in the world.",
+  "hint": "Eight of the ten highest mountains in the world are in this country.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Until 1962, the sun and the moon on this flag had something they no longer have. What?",
+   "options": [
+    "Golden crowns",
+    "Human faces",
+    "Eagle wings",
+    "Crossed swords"
+   ],
+   "correct_answer": "Human faces",
+   "acceptable_answers": [],
+   "explanation": "The faces were removed in 1962 to give the flag a more modern look.",
+   "points": 100
+  },
+  "photo": {
+   "width": 840,
+   "height": 1024,
+   "author": "Drawn by Pumbaa80 , Achim1999",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg",
+   "focus": [
+    0.32,
+    0.45
+   ],
+   "file": "P0001209_d6643610.jpg"
+  },
+  "source": {
+   "title": "Flag of Nepal",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Nepal"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "هذا هو العلم الوطني الوحيد الذي ليس مستطيلًا، فعلم أي دولة هو؟",
+   "options": [],
+   "correct_answer": "نيبال",
+   "acceptable_answers": [
+    "النيبال",
+    "Nepal",
+    "Federal Democratic Republic of Nepal",
+    "Nepaul"
+   ],
+   "explanation": "يجمع علم نيبال رايتين مثلثتين إحداهما فوق الأخرى، وهو العلم الوطني الوحيد في العالم غير المستطيل.",
+   "hint": "تقع في هذه الدولة ثمانية من أعلى عشرة جبال في العالم.",
+   "bonus": {
+    "question": "حتى عام 1962 كان للشمس والقمر في هذا العلم شيء لم يعد موجودًا، فما هو؟",
+    "options": [
+     "تيجان ذهبية",
+     "وجوه بشرية",
+     "أجنحة نسر",
+     "سيوف متقاطعة"
+    ],
+    "correct_answer": "وجوه بشرية",
+    "acceptable_answers": [],
+    "explanation": "أزيلت الوجوه عام 1962 ليبدو العلم أكثر حداثة."
+   }
+  }
+ },
+ {
+  "id": "P0001210",
+  "points": 300,
+  "subject": "Maldives (island ringed by a coral lagoon)",
+  "type": "multiple_choice",
+  "question": "Islands like this one make up the lowest-lying country in the world. Which country is it?",
+  "options": [
+   "Maldives",
+   "Seychelles",
+   "Mauritius",
+   "Bahamas"
+  ],
+  "correct_answer": "Maldives",
+  "acceptable_answers": [],
+  "explanation": "The Maldives is a chain of 26 atolls in the Indian Ocean. On average the land is only about 1.5 metres above the sea.",
+  "hint": "It lies southwest of India and Sri Lanka.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The Maldives is the smallest country in Asia by land area.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Its land adds up to only about 298 square kilometres, spread over a huge area of sea.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 584,
+   "author": "Matheenfaiz",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anantara_Kihavah_-_Aerial_Hero_Shot_2024.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "file": "P0001210_a12e618f.jpg"
+  },
+  "source": {
+   "title": "Maldives",
+   "url": "https://en.wikipedia.org/wiki/Maldives"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "من جزر كهذه تتكوّن أكثر دول العالم انخفاضًا عن مستوى البحر، فما هي؟",
+   "options": [
+    "المالديف",
+    "سيشل",
+    "موريشيوس",
+    "جزر البهاما"
+   ],
+   "correct_answer": "المالديف",
+   "acceptable_answers": [],
+   "explanation": "المالديف سلسلة من 26 جزيرة مرجانية حلقية في المحيط الهندي، ويبلغ متوسط ارتفاع أرضها نحو متر ونصف فقط فوق سطح البحر.",
+   "hint": "تقع جنوب غربي الهند وسريلانكا.",
+   "bonus": {
+    "question": "المالديف هي أصغر دولة في آسيا من حيث مساحة اليابسة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "لا تتجاوز مساحة يابستها نحو 298 كيلومترًا مربعًا موزعة على مساحة بحرية شاسعة."
+   }
+  }
+ },
+ {
+  "id": "P0001211",
+  "points": 300,
+  "subject": "Florence (view over the Arno)",
+  "type": "multiple_choice",
+  "question": "Many historians call this Italian city the birthplace of the Renaissance. Which city is it?",
+  "options": [
+   "Venice",
+   "Florence",
+   "Milan",
+   "Naples"
+  ],
+  "correct_answer": "Florence",
+  "acceptable_answers": [],
+  "explanation": "Florence, the capital of Tuscany, grew rich from trade and banking and became the home of Renaissance art.",
+  "hint": "The powerful Medici family ruled here.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This city was once the capital of the Kingdom of Italy.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Florence was the capital from 1865 to 1871.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Giorgio Galeotti",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Firenze_-_Piazzale_Michelangelo,_Firenze,_Italy_-_April_6,_2015_02.jpg",
+   "focus": [
+    0.87,
+    0.6
+   ],
+   "file": "P0001211_6ca47c41.jpg"
+  },
+  "source": {
+   "title": "Florence",
+   "url": "https://en.wikipedia.org/wiki/Florence"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "يصف كثير من المؤرخين هذه المدينة الإيطالية بأنها مهد عصر النهضة، فما هي؟",
+   "options": [
+    "البندقية",
+    "فلورنسا",
+    "ميلانو",
+    "نابولي"
+   ],
+   "correct_answer": "فلورنسا",
+   "acceptable_answers": [],
+   "explanation": "ازدهرت فلورنسا، عاصمة إقليم توسكانا، بفضل التجارة والمال، وأصبحت موطن فنون عصر النهضة.",
+   "hint": "حكمتها عائلة ميديشي النافذة.",
+   "bonus": {
+    "question": "كانت هذه المدينة يومًا ما عاصمة مملكة إيطاليا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كانت فلورنسا العاصمة من عام 1865 إلى عام 1871."
+   }
+  }
+ },
+ {
+  "id": "P0001212",
+  "points": 300,
+  "subject": "Flag of Argentina",
+  "type": "multiple_choice",
+  "question": "Sky blue, white and a golden sun with a face: which country's flag is this?",
+  "options": [
+   "Uruguay",
+   "Honduras",
+   "Guatemala",
+   "Argentina"
+  ],
+  "correct_answer": "Argentina",
+  "acceptable_answers": [],
+  "explanation": "This is the flag of Argentina. The emblem in the middle is called the Sun of May.",
+  "hint": "Its football shirts have the same two colours.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The sun has been on this flag since it was first raised.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The flag was first raised in 1812. The sun was added in 1818.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 640,
+   "author": "Manuel Belgrano",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001212_c0829447.jpg"
+  },
+  "source": {
+   "title": "Flag of Argentina",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Argentina"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "أزرق سماوي وأبيض وشمس ذهبية لها وجه: علم أي دولة هذا؟",
+   "options": [
+    "الأوروغواي",
+    "هندوراس",
+    "غواتيمالا",
+    "الأرجنتين"
+   ],
+   "correct_answer": "الأرجنتين",
+   "acceptable_answers": [],
+   "explanation": "هذا علم الأرجنتين، ويُسمى الشعار في وسطه \"شمس مايو\".",
+   "hint": "قميص منتخبها لكرة القدم باللونين نفسيهما.",
+   "bonus": {
+    "question": "الشمس موجودة في هذا العلم منذ رُفع لأول مرة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "رُفع العلم أول مرة عام 1812، وأضيفت الشمس عام 1818."
+   }
+  }
+ },
+ {
+  "id": "P0001213",
+  "points": 300,
+  "subject": "Salalah (Darbat waterfalls near the city)",
+  "type": "text",
+  "question": "Every summer, monsoon rain turns the land around one Arab city this green. Which city is it?",
+  "options": [],
+  "correct_answer": "Salalah",
+  "acceptable_answers": [
+   "Salala",
+   "Salalah, Oman",
+   "Salallah"
+  ],
+  "explanation": "This is Wadi Darbat, near Salalah in southern Oman. The monsoon season, called khareef, brings many visitors every summer.",
+  "hint": "It is the largest city in the Omani region of Dhofar.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which fruits grow in the gardens of Salalah thanks to this climate?",
+   "options": [
+    "Apples and pears",
+    "Cherries and plums",
+    "Coconuts and bananas",
+    "Strawberries and kiwis"
+   ],
+   "correct_answer": "Coconuts and bananas",
+   "acceptable_answers": [],
+   "explanation": "The monsoon climate lets the city grow fruit such as coconuts and bananas.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Shobiha",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Darbat_Waterfalls,_Dhofar.jpg",
+   "focus": [
+    0.27,
+    0.45
+   ],
+   "file": "P0001213_4a937e68.jpg"
+  },
+  "source": {
+   "title": "Salalah",
+   "url": "https://en.wikipedia.org/wiki/Salalah"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "تكسو أمطار الصيف الموسمية الأرض حول مدينة عربية بهذه الخضرة كل عام، فما المدينة؟",
+   "options": [],
+   "correct_answer": "صلالة",
+   "acceptable_answers": [
+    "صلاله",
+    "مدينة صلالة",
+    "Salalah",
+    "Salala",
+    "Salalah, Oman",
+    "Salallah"
+   ],
+   "explanation": "هذا وادي دربات قرب صلالة في جنوب عُمان، ويجذب موسم الأمطار المعروف بالخريف كثيرًا من الزوار كل صيف.",
+   "hint": "هي أكبر مدن محافظة ظفار العُمانية.",
+   "bonus": {
+    "question": "ما الفواكه التي تنمو في بساتين صلالة بفضل هذا المناخ؟",
+    "options": [
+     "التفاح والكمثرى",
+     "الكرز والبرقوق",
+     "جوز الهند والموز",
+     "الفراولة والكيوي"
+    ],
+    "correct_answer": "جوز الهند والموز",
+    "acceptable_answers": [],
+    "explanation": "يتيح المناخ الموسمي للمدينة زراعة فواكه مثل جوز الهند والموز."
+   }
+  }
+ },
+ {
+  "id": "P0001214",
+  "points": 400,
+  "subject": "Budapest (the Danube and the Chain Bridge)",
+  "type": "text",
+  "question": "In 1873, towns on both banks of the Danube were joined to make this capital. Which city is it?",
+  "options": [],
+  "correct_answer": "Budapest",
+  "acceptable_answers": [
+   "Budapest, Hungary",
+   "Buda-Pest",
+   "Buda Pest"
+  ],
+  "explanation": "Buda, Pest and Óbuda were united in 1873. Together they became Budapest, the capital of Hungary.",
+  "hint": "Two of the old towns gave the capital its name.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Continental Europe's first underground train line opened in this city.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The line opened in 1896 and is still in use as metro line M1.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "Marc Ryckaert ( MJJR )",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Budapest_Panorama_R01.jpg",
+   "focus": [
+    0.72,
+    0.72
+   ],
+   "file": "P0001214_76947fa3.jpg"
+  },
+  "source": {
+   "title": "Budapest",
+   "url": "https://en.wikipedia.org/wiki/Budapest"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "في عام 1873 اتحدت بلدات على ضفتي نهر الدانوب لتصبح هذه العاصمة، فما هي؟",
+   "options": [],
+   "correct_answer": "بودابست",
+   "acceptable_answers": [
+    "بودابيست",
+    "بودا بست",
+    "Budapest",
+    "Budapest, Hungary",
+    "Buda-Pest",
+    "Buda Pest"
+   ],
+   "explanation": "اتحدت بودا وبست وأوبودا عام 1873 لتكوّن معًا بودابست عاصمة المجر.",
+   "hint": "أخذت العاصمة اسمها من اسمي اثنتين من البلدات القديمة.",
+   "bonus": {
+    "question": "افتُتح في هذه المدينة أول خط مترو أنفاق في البر الأوروبي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "افتُتح الخط عام 1896 وما زال يعمل باسم الخط M1."
+   }
+  }
+ },
+ {
+  "id": "P0001215",
+  "points": 400,
+  "subject": "Flag of Cambodia",
+  "type": "multiple_choice",
+  "question": "A famous old temple stands in the middle of this flag. Which country's flag is it?",
+  "options": [
+   "Thailand",
+   "Laos",
+   "Cambodia",
+   "Myanmar"
+  ],
+  "correct_answer": "Cambodia",
+  "acceptable_answers": [],
+  "explanation": "The white building is Angkor Wat, Cambodia's great temple. Red and blue are the country's traditional colours.",
+  "hint": "The people of this country speak Khmer.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This is the only national flag in the world that shows a building.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The flags of Portugal, San Marino and Spain show buildings too.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 656,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001215_a7022117.jpg"
+  },
+  "source": {
+   "title": "Flag of Cambodia",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Cambodia"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "يتوسط هذا العلم معبد قديم شهير، فعلم أي دولة هو؟",
+   "options": [
+    "تايلاند",
+    "لاوس",
+    "كمبوديا",
+    "ميانمار"
+   ],
+   "correct_answer": "كمبوديا",
+   "acceptable_answers": [],
+   "explanation": "المبنى الأبيض هو أنغكور وات، أعظم معابد كمبوديا، والأحمر والأزرق لوناها التقليديان.",
+   "hint": "يتحدث شعبها اللغة الخميرية.",
+   "bonus": {
+    "question": "هذا هو العلم الوطني الوحيد في العالم الذي يظهر فيه مبنى.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تظهر المباني أيضًا في أعلام البرتغال وسان مارينو وإسبانيا."
+   }
+  }
+ },
+ {
+  "id": "P0001216",
+  "points": 400,
+  "subject": "Austria (lakeside village of Hallstatt)",
+  "type": "multiple_choice",
+  "question": "A housing estate in China was built as a copy of this lakeside village. In which country is the real one?",
+  "options": [
+   "Austria",
+   "Switzerland",
+   "Germany",
+   "Norway"
+  ],
+  "correct_answer": "Austria",
+  "acceptable_answers": [],
+  "explanation": "This is Hallstatt in Austria. The copy in Guangdong, China, even has its church and its fountain.",
+  "hint": "The main road from here leads to Salzburg.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "For what has Hallstatt been known since prehistoric times?",
+   "options": [
+    "Carving clocks",
+    "Mining gold",
+    "Building ships",
+    "Producing salt"
+   ],
+   "correct_answer": "Producing salt",
+   "acceptable_answers": [],
+   "explanation": "Salt has been produced here since prehistoric times.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 706,
+   "author": "C.Stadler/Bwag",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_Zentrum_.JPG",
+   "focus": [
+    0.28,
+    0.62
+   ],
+   "file": "P0001216_9cc1a807.jpg"
+  },
+  "source": {
+   "title": "Hallstatt",
+   "url": "https://en.wikipedia.org/wiki/Hallstatt"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "بُني في الصين حي سكني على مثال هذه القرية المطلة على بحيرة، ففي أي دولة تقع القرية الأصلية؟",
+   "options": [
+    "النمسا",
+    "سويسرا",
+    "ألمانيا",
+    "النرويج"
+   ],
+   "correct_answer": "النمسا",
+   "acceptable_answers": [],
+   "explanation": "هذه هالشتات في النمسا، وفي نسختها في مقاطعة غوانغدونغ الصينية كنيسة ونافورة مثل الأصل.",
+   "hint": "الطريق الرئيسي منها يؤدي إلى سالزبورغ.",
+   "bonus": {
+    "question": "بماذا اشتهرت هالشتات منذ عصور ما قبل التاريخ؟",
+    "options": [
+     "نحت الساعات",
+     "استخراج الذهب",
+     "بناء السفن",
+     "إنتاج الملح"
+    ],
+    "correct_answer": "إنتاج الملح",
+    "acceptable_answers": [],
+    "explanation": "يُنتج الملح هنا منذ عصور ما قبل التاريخ."
+   }
+  }
+ },
+ {
+  "id": "P0001217",
+  "points": 400,
+  "subject": "Flag of Cyprus",
+  "type": "text",
+  "question": "One island country put its own map on its flag, above two olive branches. Which country is it?",
+  "options": [],
+  "correct_answer": "Cyprus",
+  "acceptable_answers": [
+   "Republic of Cyprus",
+   "Ciprus",
+   "Cypress"
+  ],
+  "explanation": "The flag of Cyprus shows the island with two olive branches, a sign of peace between its two communities.",
+  "hint": "It is in the eastern Mediterranean, not far from Lebanon and Syria.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the orange colour of the map stand for?",
+   "options": [
+    "Copper",
+    "Orange trees",
+    "The sunset",
+    "Clay pottery"
+   ],
+   "correct_answer": "Copper",
+   "acceptable_answers": [],
+   "explanation": "The colour stands for the island's large copper deposits, which may even have given it its name.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "İsmet Güney , SVG by User:Vzb83~commonswiki",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "file": "P0001217_6eb2fc57.jpg"
+  },
+  "source": {
+   "title": "Flag of Cyprus",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Cyprus"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "دولة جزيرة وضعت خريطتها على علمها فوق غصني زيتون، فما هي؟",
+   "options": [],
+   "correct_answer": "قبرص",
+   "acceptable_answers": [
+    "جمهورية قبرص",
+    "Cyprus",
+    "Republic of Cyprus",
+    "Ciprus",
+    "Cypress"
+   ],
+   "explanation": "يُظهر علم قبرص خريطة الجزيرة وتحتها غصنا زيتون رمزًا للسلام بين طائفتيها.",
+   "hint": "تقع في شرق البحر المتوسط، غير بعيدة عن لبنان وسوريا.",
+   "bonus": {
+    "question": "إلى ماذا يرمز اللون البرتقالي للخريطة؟",
+    "options": [
+     "النحاس",
+     "أشجار البرتقال",
+     "غروب الشمس",
+     "الفخار"
+    ],
+    "correct_answer": "النحاس",
+    "acceptable_answers": [],
+    "explanation": "يرمز اللون إلى مخزون الجزيرة الكبير من النحاس، وربما أخذت اسمها منه."
+   }
+  }
+ },
+ {
+  "id": "P0001218",
+  "points": 400,
+  "subject": "Namibia (dead trees of Deadvlei)",
+  "type": "multiple_choice",
+  "question": "Dead trees stand on white clay between giant red dunes. In which African country is this?",
+  "options": [
+   "Botswana",
+   "Namibia",
+   "Mali",
+   "Chad"
+  ],
+  "correct_answer": "Namibia",
+  "acceptable_answers": [],
+  "explanation": "This is Deadvlei, a dry clay pan in the Namib Desert in Namibia. Its name means \"dead marsh\".",
+  "hint": "It was once a German colony, in the southwest of the continent.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The desert here may be the oldest desert in the world.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Namib has been dry for roughly 55 to 80 million years.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:054d_Dead_camel_thorn_trees_in_Deadvlei_Photo_by_Giles_Laurent.jpg",
+   "focus": [
+    0.85,
+    0.5
+   ],
+   "file": "P0001218_8bebc9b8.jpg"
+  },
+  "source": {
+   "title": "Deadvlei",
+   "url": "https://en.wikipedia.org/wiki/Deadvlei"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:41",
+  "ar": {
+   "question": "أشجار ميتة تقف على طين أبيض بين كثبان حمراء عملاقة، ففي أي دولة إفريقية هذا المكان؟",
+   "options": [
+    "بوتسوانا",
+    "ناميبيا",
+    "مالي",
+    "تشاد"
+   ],
+   "correct_answer": "ناميبيا",
+   "acceptable_answers": [],
+   "explanation": "هذا \"ديدفلي\"، وهو منخفض طيني جاف في صحراء ناميب في ناميبيا، ومعنى اسمه \"المستنقع الميت\".",
+   "hint": "كانت مستعمرة ألمانية في جنوب غرب القارة.",
+   "bonus": {
+    "question": "قد تكون الصحراء الموجودة هنا أقدم صحراء في العالم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صحراء ناميب جافة منذ ما بين 55 و80 مليون سنة تقريبًا."
+   }
+  }
+ },
+ {
+  "id": "P0001219",
+  "points": 400,
+  "subject": "Algiers (the city above its bay)",
+  "type": "multiple_choice",
+  "question": "This North African capital spreads over the hills above a wide bay. Which city is it?",
+  "options": [
+   "Tunis",
+   "Tripoli",
+   "Rabat",
+   "Algiers"
+  ],
+  "correct_answer": "Algiers",
+  "acceptable_answers": [],
+  "explanation": "Algiers lies on a bay of the Mediterranean. Its old town, the Casbah, is a World Heritage Site.",
+  "hint": "Its whitewashed buildings gave it the nickname \"the White\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "In the Second World War, this city was for a time the centre of Free France.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Algiers was the administrative centre of Free France from 1942 to 1944.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 516,
+   "author": "Manini row",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:La_baie_d%27Alger_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "file": "P0001219_90d022ea.jpg"
+  },
+  "source": {
+   "title": "Algiers",
+   "url": "https://en.wikipedia.org/wiki/Algiers"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "تمتد هذه العاصمة في شمال إفريقيا على التلال المطلة على خليج واسع، فما هي؟",
+   "options": [
+    "تونس العاصمة",
+    "طرابلس",
+    "الرباط",
+    "الجزائر العاصمة"
+   ],
+   "correct_answer": "الجزائر العاصمة",
+   "acceptable_answers": [],
+   "explanation": "تطل الجزائر العاصمة على خليج في البحر المتوسط، ومدينتها القديمة \"القصبة\" من مواقع التراث العالمي.",
+   "hint": "لُقبت \"البيضاء\" لبياض مبانيها.",
+   "bonus": {
+    "question": "كانت هذه المدينة لفترة في الحرب العالمية الثانية مركزًا لفرنسا الحرة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كانت المدينة المركز الإداري لفرنسا الحرة من عام 1942 إلى عام 1944."
+   }
+  }
+ },
+ {
+  "id": "P0001220",
+  "points": 400,
+  "subject": "Frankfurt (skyline on the Main)",
+  "type": "multiple_choice",
+  "question": "These bank towers gave a German city the nickname \"Mainhattan\". Which city is it?",
+  "options": [
+   "Hamburg",
+   "Cologne",
+   "Frankfurt",
+   "Düsseldorf"
+  ],
+  "correct_answer": "Frankfurt",
+  "acceptable_answers": [],
+  "explanation": "Frankfurt stands on the River Main. Joined with \"Manhattan\", the river gave the skyline its name.",
+  "hint": "It has the busiest airport in Germany.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which European Union institution has its seat in this city?",
+   "options": [
+    "European Parliament",
+    "European Court of Justice",
+    "European Central Bank",
+    "European Commission"
+   ],
+   "correct_answer": "European Central Bank",
+   "acceptable_answers": [],
+   "explanation": "Frankfurt is home to the European Central Bank.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Dr. Thomas Liptak",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Skyline_von_der_Alten_Br%C3%BCcke.jpg",
+   "focus": [
+    0.58,
+    0.45
+   ],
+   "file": "P0001220_005b0c9b.jpg"
+  },
+  "source": {
+   "title": "Mainhattan",
+   "url": "https://en.wikipedia.org/wiki/Mainhattan"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "منحت أبراج البنوك هذه مدينةً ألمانية لقب \"ماينهاتن\"، فما المدينة؟",
+   "options": [
+    "هامبورغ",
+    "كولونيا",
+    "فرانكفورت",
+    "دوسلدورف"
+   ],
+   "correct_answer": "فرانكفورت",
+   "acceptable_answers": [],
+   "explanation": "تقع فرانكفورت على نهر الماين، ومن دمج اسم النهر مع \"مانهاتن\" جاء لقب أبراجها.",
+   "hint": "فيها أكثر مطارات ألمانيا ازدحامًا.",
+   "bonus": {
+    "question": "أي مؤسسة من مؤسسات الاتحاد الأوروبي مقرها في هذه المدينة؟",
+    "options": [
+     "البرلمان الأوروبي",
+     "محكمة العدل الأوروبية",
+     "البنك المركزي الأوروبي",
+     "المفوضية الأوروبية"
+    ],
+    "correct_answer": "البنك المركزي الأوروبي",
+    "acceptable_answers": [],
+    "explanation": "تحتضن فرانكفورت مقر البنك المركزي الأوروبي."
+   }
+  }
+ },
+ {
+  "id": "P0001221",
+  "points": 400,
+  "subject": "Sarajevo (city panorama along the Miljacka)",
+  "type": "text",
+  "question": "An archduke was shot in this city in 1914, and the First World War followed. Which city is it?",
+  "options": [],
+  "correct_answer": "Sarajevo",
+  "acceptable_answers": [
+   "Sarajevo, Bosnia and Herzegovina",
+   "Saraievo",
+   "Sarayevo"
+  ],
+  "explanation": "Archduke Franz Ferdinand was killed in Sarajevo in 1914. Today it is the capital of Bosnia and Herzegovina.",
+  "hint": "It grew up as an Ottoman town in the Balkans.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This city hosted the Summer Olympics in 1984.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Sarajevo hosted the 1984 Winter Olympics, in February, not the Summer Games.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 612,
+   "author": "Julian Nyča",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sarajevo_City_Panorama.JPG",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "file": "P0001221_0dabb98f.jpg"
+  },
+  "source": {
+   "title": "Sarajevo",
+   "url": "https://en.wikipedia.org/wiki/Sarajevo"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "في هذه المدينة أُطلق الرصاص على أرشيدوق عام 1914 فاندلعت الحرب العالمية الأولى، فما هي؟",
+   "options": [],
+   "correct_answer": "سراييفو",
+   "acceptable_answers": [
+    "ساراييفو",
+    "سراييڤو",
+    "سرايفو",
+    "Sarajevo",
+    "Sarajevo, Bosnia and Herzegovina",
+    "Saraievo",
+    "Sarayevo"
+   ],
+   "explanation": "اغتيل الأرشيدوق فرانز فرديناند عام 1914 في سراييفو، وهي اليوم عاصمة البوسنة والهرسك.",
+   "hint": "نشأت مدينةً عثمانية في البلقان.",
+   "bonus": {
+    "question": "استضافت هذه المدينة دورة الألعاب الأولمبية الصيفية عام 1984.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "استضافت سراييفو الألعاب الأولمبية الشتوية في فبراير 1984 لا الصيفية."
+   }
+  }
+ },
+ {
+  "id": "P0001222",
+  "points": 400,
+  "subject": "Copenhagen (Nyhavn canal)",
+  "type": "multiple_choice",
+  "question": "The fairy-tale writer Hans Christian Andersen had a home beside this canal. In which city is it?",
+  "options": [
+   "Amsterdam",
+   "Copenhagen",
+   "Stockholm",
+   "Oslo"
+  ],
+  "correct_answer": "Copenhagen",
+  "acceptable_answers": [],
+  "explanation": "This is Nyhavn in Copenhagen. Andersen, who wrote \"The Ugly Duckling\", lived at number 18 in his last years.",
+  "hint": "The statue of the Little Mermaid is in the same city.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The name of this canal, Nyhavn, means \"Old Harbour\".",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It means \"New Haven\", although the canal dates from the 17th century.",
+   "points": 100
+  },
+  "photo": {
+   "width": 845,
+   "height": 610,
+   "author": "Freepenguin",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Copenhagen_0985.JPG",
+   "focus": [
+    0.25,
+    0.5
+   ],
+   "edited": "cropped, shop signs removed",
+   "file": "P0001222_24c8f108.jpg"
+  },
+  "source": {
+   "title": "Nyhavn",
+   "url": "https://en.wikipedia.org/wiki/Nyhavn"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "سكن كاتب الحكايات هانس كريستيان أندرسن بجوار هذه القناة، ففي أي مدينة تقع؟",
+   "options": [
+    "أمستردام",
+    "كوبنهاغن",
+    "ستوكهولم",
+    "أوسلو"
+   ],
+   "correct_answer": "كوبنهاغن",
+   "acceptable_answers": [],
+   "explanation": "هذه قناة نيهافن في كوبنهاغن، وقد سكن أندرسن، مؤلف \"البطة القبيحة\"، في المنزل رقم 18 في سنواته الأخيرة.",
+   "hint": "يوجد تمثال \"الحورية الصغيرة\" في المدينة نفسها.",
+   "bonus": {
+    "question": "اسم هذه القناة \"نيهافن\" يعني \"الميناء القديم\".",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "معناه \"الميناء الجديد\"، مع أن القناة تعود إلى القرن السابع عشر."
+   }
+  }
+ },
+ {
+  "id": "P0001223",
+  "points": 400,
+  "subject": "Flag of Jamaica",
+  "type": "text",
+  "question": "People call this flag the \"Black, Green and Gold\". Which Caribbean island country does it belong to?",
+  "options": [],
+  "correct_answer": "Jamaica",
+  "acceptable_answers": [
+   "Jamaica island",
+   "Jamaika"
+  ],
+  "explanation": "Jamaica first used this flag on 6 August 1962, the day it became independent from the United Kingdom.",
+  "hint": "Usain Bolt and Bob Marley both came from here.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which country's flag is said to have inspired the diagonal cross?",
+   "options": [
+    "Greece",
+    "Norway",
+    "Switzerland",
+    "Scotland"
+   ],
+   "correct_answer": "Scotland",
+   "acceptable_answers": [],
+   "explanation": "The flag is said to have been directly inspired by the flag of Scotland.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 512,
+   "author": "The SVG code is valid . This vector image was created with Inkscape by SKopp , and then manually edited by Zscout370 , M",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001223_9aa57169.jpg"
+  },
+  "source": {
+   "title": "Flag of Jamaica",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Jamaica"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "يسميه الناس \"الأسود والأخضر والذهبي\"، فلأي دولة جزيرة في الكاريبي هذا العلم؟",
+   "options": [],
+   "correct_answer": "جامايكا",
+   "acceptable_answers": [
+    "جاميكا",
+    "جمايكا",
+    "Jamaica",
+    "Jamaica island",
+    "Jamaika"
+   ],
+   "explanation": "رفعت جامايكا هذا العلم أول مرة في 6 أغسطس 1962، يوم استقلالها عن المملكة المتحدة.",
+   "hint": "منها العدّاء يوسين بولت والمغني بوب مارلي.",
+   "bonus": {
+    "question": "علم أي بلد يُقال إنه ألهم تصميم الصليب المائل؟",
+    "options": [
+     "اليونان",
+     "النرويج",
+     "سويسرا",
+     "اسكتلندا"
+    ],
+    "correct_answer": "اسكتلندا",
+    "acceptable_answers": [],
+    "explanation": "يُقال إن تصميمه مستوحى مباشرة من علم اسكتلندا."
+   }
+  }
+ },
+ {
+  "id": "P0001224",
+  "points": 500,
+  "subject": "Flag of Turkmenistan",
+  "type": "text",
+  "question": "The patterns on the left of this flag stand for the country's famous carpets. Which country is it?",
+  "options": [],
+  "correct_answer": "Turkmenistan",
+  "acceptable_answers": [
+   "Turkmenia",
+   "Turkmenstan",
+   "Turkmanistan"
+  ],
+  "explanation": "The flag of Turkmenistan honours its carpet makers. Handmade Turkmen carpets are a symbol of the Turkmen people.",
+  "hint": "It is a Central Asian country that was once part of the Soviet Union.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The five stars recall the Five Pillars of Islam. What else do they stand for?",
+   "options": [
+    "The country's five regions",
+    "Five great rivers",
+    "Five old kings",
+    "Five languages"
+   ],
+   "correct_answer": "The country's five regions",
+   "acceptable_answers": [],
+   "explanation": "The stars stand for the five regions of Turkmenistan and the Five Pillars of Islam.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Unknown",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkmenistan.svg",
+   "focus": [
+    0.25,
+    0.4
+   ],
+   "file": "P0001224_a393e2d2.jpg"
+  },
+  "source": {
+   "title": "Flag of Turkmenistan",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Turkmenistan"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "ترمز النقوش على يسار هذا العلم إلى سجاد هذه الدولة الشهير، فما الدولة؟",
+   "options": [],
+   "correct_answer": "تركمانستان",
+   "acceptable_answers": [
+    "تركمنستان",
+    "توركمانستان",
+    "Turkmenistan",
+    "Turkmenia",
+    "Turkmenstan",
+    "Turkmanistan"
+   ],
+   "explanation": "يكرّم علم تركمانستان صناعة السجاد فيها، فالسجاد التركماني اليدوي رمز من رموز الشعب التركماني.",
+   "hint": "دولة في آسيا الوسطى كانت جزءًا من الاتحاد السوفيتي.",
+   "bonus": {
+    "question": "تذكّر النجوم الخمس بأركان الإسلام الخمسة، فإلى ماذا ترمز أيضًا؟",
+    "options": [
+     "أقاليم البلاد الخمسة",
+     "خمسة أنهار كبرى",
+     "خمسة ملوك قدامى",
+     "خمس لغات"
+    ],
+    "correct_answer": "أقاليم البلاد الخمسة",
+    "acceptable_answers": [],
+    "explanation": "ترمز النجوم إلى أقاليم تركمانستان الخمسة وإلى أركان الإسلام الخمسة."
+   }
+  }
+ },
+ {
+  "id": "P0001225",
+  "points": 500,
+  "subject": "Tallinn (town hall square at dusk)",
+  "type": "multiple_choice",
+  "question": "Skype was born in this Baltic capital with a medieval old town. Which city is it?",
+  "options": [
+   "Riga",
+   "Vilnius",
+   "Tallinn",
+   "Helsinki"
+  ],
+  "correct_answer": "Tallinn",
+  "acceptable_answers": [],
+  "explanation": "This is the old town hall square of Tallinn, the capital of Estonia. Companies such as Skype and Bolt were born in the city.",
+  "hint": "It looks across the Gulf of Finland.",
+  "bonus": {
+   "type": "true_false",
+   "question": "For centuries, most of the world knew this city by the name Reval.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Versions of the name Reval were used from the 13th century until the early 20th century.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Jorge Franganillo",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Raekoja_plats_at_night.jpg",
+   "focus": [
+    0.57,
+    0.5
+   ],
+   "file": "P0001225_284c9e1a.jpg"
+  },
+  "source": {
+   "title": "Tallinn",
+   "url": "https://en.wikipedia.org/wiki/Tallinn"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "وُلد تطبيق سكايب في هذه العاصمة على بحر البلطيق ذات البلدة القديمة من العصور الوسطى، فما هي؟",
+   "options": [
+    "ريغا",
+    "فيلنيوس",
+    "تالين",
+    "هلسنكي"
+   ],
+   "correct_answer": "تالين",
+   "acceptable_answers": [],
+   "explanation": "هذه ساحة دار البلدية القديمة في تالين عاصمة إستونيا، وفي المدينة وُلدت شركات مثل سكايب وبولت.",
+   "hint": "تطل على خليج فنلندا.",
+   "bonus": {
+    "question": "عرف معظم العالم هذه المدينة قرونًا باسم \"ريفال\".",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "استُخدم اسم ريفال بصيغ مختلفة من القرن الثالث عشر حتى أوائل القرن العشرين."
+   }
+  }
+ },
+ {
+  "id": "P0001226",
+  "points": 500,
+  "subject": "La Paz (cable cars over the city)",
+  "type": "multiple_choice",
+  "question": "In this high city in the Andes, people ride cable cars the way others ride a metro. Which city is it?",
+  "options": [
+   "Quito",
+   "Lima",
+   "Santiago",
+   "La Paz"
+  ],
+  "correct_answer": "La Paz",
+  "acceptable_answers": [],
+  "explanation": "La Paz in Bolivia lies about 3,650 metres above the sea. Its cable cars are the backbone of public transport.",
+  "hint": "The government of Bolivia has its seat here.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does this city's name mean in Spanish?",
+   "options": [
+    "The summit",
+    "The peace",
+    "The silver",
+    "The valley"
+   ],
+   "correct_answer": "The peace",
+   "acceptable_answers": [],
+   "explanation": "\"La Paz\" means \"the peace\". The full name is \"Our Lady of Peace\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Parallelepiped09",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Teleferico_de_La_Paz.jpg",
+   "focus": [
+    0.3,
+    0.4
+   ],
+   "file": "P0001226_4cf94b10.jpg"
+  },
+  "source": {
+   "title": "La Paz",
+   "url": "https://en.wikipedia.org/wiki/La_Paz"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "في هذه المدينة المرتفعة في جبال الأنديز يتنقل الناس بالتلفريك كما يتنقل غيرهم بالمترو، فما هي؟",
+   "options": [
+    "كيتو",
+    "ليما",
+    "سانتياغو",
+    "لاباز"
+   ],
+   "correct_answer": "لاباز",
+   "acceptable_answers": [],
+   "explanation": "تقع لاباز في بوليفيا على ارتفاع نحو 3650 مترًا فوق سطح البحر، والتلفريك فيها عماد النقل العام.",
+   "hint": "فيها مقر حكومة بوليفيا.",
+   "bonus": {
+    "question": "ماذا يعني اسم هذه المدينة بالإسبانية؟",
+    "options": [
+     "القمة",
+     "السلام",
+     "الفضة",
+     "الوادي"
+    ],
+    "correct_answer": "السلام",
+    "acceptable_answers": [],
+    "explanation": "\"لا باز\" تعني \"السلام\"، والاسم الكامل \"سيدة السلام\"."
+   }
+  }
+ },
+ {
+  "id": "P0001227",
+  "points": 500,
+  "subject": "Porto (bridge over the Douro)",
+  "type": "text",
+  "question": "The name of a whole country is said to come from this old city on the Douro River. Which city is it?",
+  "options": [],
+  "correct_answer": "Porto",
+  "acceptable_answers": [
+   "Oporto",
+   "Porto, Portugal"
+  ],
+  "explanation": "The city's old name, Portus Cale, is said to be the origin of the name Portugal.",
+  "hint": "The capital of that country is Lisbon.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This is the largest city in its country.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is the second largest city in Portugal, after Lisbon.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 632,
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Puente_Don_Luis_I,_Oporto,_Portugal,_2012-05-09,_DD_13.JPG",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "file": "P0001227_6bea00eb.jpg"
+  },
+  "source": {
+   "title": "Porto",
+   "url": "https://en.wikipedia.org/wiki/Porto"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "يُقال إن اسم دولة كاملة جاء من اسم هذه المدينة القديمة على نهر دورو، فما المدينة؟",
+   "options": [],
+   "correct_answer": "بورتو",
+   "acceptable_answers": [
+    "أوبورتو",
+    "بورتو البرتغالية",
+    "بورطو",
+    "Porto",
+    "Oporto",
+    "Porto, Portugal"
+   ],
+   "explanation": "يُقال إن اسم المدينة القديم \"بورتوس كالي\" هو أصل اسم البرتغال.",
+   "hint": "عاصمة تلك الدولة هي لشبونة.",
+   "bonus": {
+    "question": "هذه أكبر مدينة في بلدها.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "هي ثاني أكبر مدينة في البرتغال بعد لشبونة."
+   }
+  }
+ },
+ {
+  "id": "P0001228",
+  "points": 500,
+  "subject": "Nuuk (colourful houses by the fjord)",
+  "type": "text",
+  "question": "No other capital city in the world lies farther north than this one. What is it called?",
+  "options": [],
+  "correct_answer": "Nuuk",
+  "acceptable_answers": [
+   "Nuuk, Greenland",
+   "Godthåb",
+   "Godthab",
+   "Nuk"
+  ],
+  "explanation": "Nuuk is the capital of Greenland. It lies a few kilometres farther north than Reykjavík, the capital of Iceland.",
+  "hint": "It is the capital of the huge, icy island of Greenland.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the city's name mean in Greenlandic?",
+   "options": [
+    "Snow",
+    "Whale",
+    "Cape",
+    "North"
+   ],
+   "correct_answer": "Cape",
+   "acceptable_answers": [],
+   "explanation": "Nuuk means \"cape\": the city stands at the end of a fjord.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "amanderson2",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Very_colorful_houses_along_coast_Nuuk_Greenland.jpg",
+   "focus": [
+    0.75,
+    0.62
+   ],
+   "file": "P0001228_5948e57c.jpg"
+  },
+  "source": {
+   "title": "Nuuk",
+   "url": "https://en.wikipedia.org/wiki/Nuuk"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "لا توجد عاصمة في العالم أبعد شمالًا من هذه المدينة، فما اسمها؟",
+   "options": [],
+   "correct_answer": "نوك",
+   "acceptable_answers": [
+    "نووك",
+    "غودهوب",
+    "Nuuk",
+    "Nuuk, Greenland",
+    "Godthåb",
+    "Godthab",
+    "Nuk"
+   ],
+   "explanation": "نوك هي عاصمة غرينلاند، وتقع أبعد شمالًا من ريكيافيك عاصمة آيسلندا ببضعة كيلومترات.",
+   "hint": "هي عاصمة جزيرة غرينلاند الجليدية الضخمة.",
+   "bonus": {
+    "question": "ماذا يعني اسم المدينة باللغة الغرينلاندية؟",
+    "options": [
+     "ثلج",
+     "حوت",
+     "رأس بحري",
+     "شمال"
+    ],
+    "correct_answer": "رأس بحري",
+    "acceptable_answers": [],
+    "explanation": "تعني كلمة نوك \"الرأس البحري\"، فالمدينة تقع عند طرف مضيق بحري."
+   }
+  }
+ },
+ {
+  "id": "P0001229",
+  "points": 500,
+  "subject": "Tbilisi (the Kura and the Bridge of Peace)",
+  "type": "multiple_choice",
+  "question": "A glass footbridge called the Bridge of Peace crosses the river in this capital. Which city is it?",
+  "options": [
+   "Tbilisi",
+   "Yerevan",
+   "Minsk",
+   "Chișinău"
+  ],
+  "correct_answer": "Tbilisi",
+  "acceptable_answers": [],
+  "explanation": "Tbilisi, the capital of Georgia, lies on the Kura River. The steel and glass Bridge of Peace opened in 2010.",
+  "hint": "Europe and Asia meet in this region, the Caucasus.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This is a young city, founded by the Russian Empire in the 1800s.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Tbilisi was founded in the 5th century by King Vakhtang I.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Alexey Komarov",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg",
+   "focus": [
+    0.6,
+    0.57
+   ],
+   "file": "P0001229_b29c8367.jpg"
+  },
+  "source": {
+   "title": "Tbilisi",
+   "url": "https://en.wikipedia.org/wiki/Tbilisi"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "يعبر نهرَ هذه العاصمة جسرٌ زجاجي للمشاة اسمه \"جسر السلام\"، فما المدينة؟",
+   "options": [
+    "تبليسي",
+    "يريفان",
+    "مينسك",
+    "كيشيناو"
+   ],
+   "correct_answer": "تبليسي",
+   "acceptable_answers": [],
+   "explanation": "تقع تبليسي عاصمة جورجيا على نهر كورا، وافتُتح جسر السلام المصنوع من الفولاذ والزجاج عام 2010.",
+   "hint": "تقع في القوقاز حيث تلتقي أوروبا وآسيا.",
+   "bonus": {
+    "question": "هذه مدينة حديثة أسستها الإمبراطورية الروسية في القرن التاسع عشر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تأسست تبليسي في القرن الخامس على يد الملك فاختانغ الأول."
+   }
+  }
+ },
+ {
+  "id": "P0001230",
+  "points": 500,
+  "subject": "Slovenia (Lake Bled and its island)",
+  "type": "multiple_choice",
+  "question": "This lake in the Julian Alps has a tiny island with a church. In which small country is it?",
+  "options": [
+   "Slovakia",
+   "Croatia",
+   "Bulgaria",
+   "Slovenia"
+  ],
+  "correct_answer": "Slovenia",
+  "acceptable_answers": [],
+  "explanation": "This is Lake Bled in the northwest of Slovenia, about 55 kilometres from the capital, Ljubljana.",
+  "hint": "Its capital is Ljubljana.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This country has no coast on the sea.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Slovenia has a short coastline on the Adriatic Sea.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Canadianhockey91",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lake_Bled_from_the_Mountain.jpg",
+   "focus": [
+    0.52,
+    0.62
+   ],
+   "file": "P0001230_d8568034.jpg"
+  },
+  "source": {
+   "title": "Lake Bled",
+   "url": "https://en.wikipedia.org/wiki/Lake_Bled"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "في هذه البحيرة في جبال الألب جزيرة صغيرة عليها كنيسة، ففي أي دولة صغيرة تقع؟",
+   "options": [
+    "سلوفاكيا",
+    "كرواتيا",
+    "بلغاريا",
+    "سلوفينيا"
+   ],
+   "correct_answer": "سلوفينيا",
+   "acceptable_answers": [],
+   "explanation": "هذه بحيرة بليد في شمال غرب سلوفينيا، على بعد نحو 55 كيلومترًا من العاصمة ليوبليانا.",
+   "hint": "عاصمتها ليوبليانا.",
+   "bonus": {
+    "question": "ليس لهذه الدولة ساحل على البحر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لسلوفينيا ساحل قصير على البحر الأدرياتيكي."
+   }
+  }
+ },
+ {
+  "id": "P0001231",
+  "points": 500,
+  "subject": "Faroe Islands (Gásadalur)",
+  "type": "multiple_choice",
+  "question": "Until a tunnel was cut in 2004, no car could reach this clifftop village. On which islands is it?",
+  "options": [
+   "Faroe Islands",
+   "Canary Islands",
+   "Azores",
+   "Falkland Islands"
+  ],
+  "correct_answer": "Faroe Islands",
+  "acceptable_answers": [],
+  "explanation": "This is Gásadalur in the Faroe Islands. Before the tunnel, people had to walk over mountains more than 400 metres high.",
+  "hint": "They lie in the North Atlantic between Iceland and Norway.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "To which kingdom do these islands belong?",
+   "options": [
+    "Denmark",
+    "Norway",
+    "United Kingdom",
+    "Sweden"
+   ],
+   "correct_answer": "Denmark",
+   "acceptable_answers": [],
+   "explanation": "The Faroe Islands are a self-governing part of the Kingdom of Denmark.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Mike Maguire",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:G%C3%A1sadalur_(51256491640).jpg",
+   "focus": [
+    0.68,
+    0.6
+   ],
+   "file": "P0001231_2c48027b.jpg"
+  },
+  "source": {
+   "title": "Gásadalur",
+   "url": "https://en.wikipedia.org/wiki/Gásadalur"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "لم تصل السيارات إلى هذه القرية فوق الجرف إلا بعد شق نفق عام 2004، ففي أي جزر تقع؟",
+   "options": [
+    "جزر فارو",
+    "جزر الكناري",
+    "جزر الأزور",
+    "جزر فوكلاند"
+   ],
+   "correct_answer": "جزر فارو",
+   "acceptable_answers": [],
+   "explanation": "هذه قرية غاسادالور في جزر فارو، وكان الوصول إليها قبل النفق سيرًا فوق جبال يزيد ارتفاعها على 400 متر.",
+   "hint": "تقع في شمال المحيط الأطلسي بين آيسلندا والنرويج.",
+   "bonus": {
+    "question": "إلى أي مملكة تتبع هذه الجزر؟",
+    "options": [
+     "الدنمارك",
+     "النرويج",
+     "المملكة المتحدة",
+     "السويد"
+    ],
+    "correct_answer": "الدنمارك",
+    "acceptable_answers": [],
+    "explanation": "جزر فارو إقليم يتمتع بالحكم الذاتي ضمن مملكة الدنمارك."
+   }
+  }
+ },
+ {
+  "id": "P0001232",
+  "points": 500,
+  "subject": "Astana (buildings on the Ishim River)",
+  "type": "multiple_choice",
+  "question": "From 2019 to 2022 this capital in Central Asia carried the name of a president. Which city is it?",
+  "options": [
+   "Tashkent",
+   "Astana",
+   "Bishkek",
+   "Dushanbe"
+  ],
+  "correct_answer": "Astana",
+  "acceptable_answers": [],
+  "explanation": "Astana, the capital of Kazakhstan, was called Nur-Sultan in honour of Nursultan Nazarbayev. In 2022 it got its old name back.",
+  "hint": "It took over as capital from Almaty in 1997.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the name Astana mean in Kazakh?",
+   "options": [
+    "White city",
+    "Golden gate",
+    "Cold river",
+    "Capital"
+   ],
+   "correct_answer": "Capital",
+   "acceptable_answers": [],
+   "explanation": "The word simply means \"capital\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Dauren Nabijan",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astana_Esil_view.jpg",
+   "focus": [
+    0.63,
+    0.55
+   ],
+   "file": "P0001232_7636656c.jpg"
+  },
+  "source": {
+   "title": "Astana",
+   "url": "https://en.wikipedia.org/wiki/Astana"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "حملت هذه العاصمة في آسيا الوسطى اسم رئيس من عام 2019 إلى عام 2022، فما هي؟",
+   "options": [
+    "طشقند",
+    "أستانا",
+    "بيشكك",
+    "دوشنبه"
+   ],
+   "correct_answer": "أستانا",
+   "acceptable_answers": [],
+   "explanation": "سُميت أستانا عاصمة كازاخستان \"نور سلطان\" تكريمًا لنور سلطان نزارباييف، ثم استعادت اسمها عام 2022.",
+   "hint": "حلّت محل ألماتي عاصمةً للبلاد عام 1997.",
+   "bonus": {
+    "question": "ماذا يعني اسم أستانا باللغة الكازاخية؟",
+    "options": [
+     "المدينة البيضاء",
+     "البوابة الذهبية",
+     "النهر البارد",
+     "العاصمة"
+    ],
+    "correct_answer": "العاصمة",
+    "acceptable_answers": [],
+    "explanation": "تعني الكلمة ببساطة \"العاصمة\"."
+   }
+  }
+ },
+ {
+  "id": "P0001233",
+  "points": 500,
+  "subject": "Aden (Mualla district and the harbour)",
+  "type": "multiple_choice",
+  "question": "The oldest port district of this Arab city lies inside the crater of an ancient volcano. Which city is it?",
+  "options": [
+   "Mukalla",
+   "Port Sudan",
+   "Aden",
+   "Latakia"
+  ],
+  "correct_answer": "Aden",
+  "acceptable_answers": [],
+  "explanation": "The old port district of Aden in Yemen is even called Crater. It lies in an ancient volcano in the Shamsan Mountains.",
+  "hint": "A gulf near the mouth of the Red Sea is named after it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This city was once the capital of a separate country.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Aden was the capital of South Yemen from 1967 until the two Yemens united in 1990.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Ahmedxalkatheri",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:MallaDistrict.jpg",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "file": "P0001233_86e740d2.jpg"
+  },
+  "source": {
+   "title": "Crater (Aden)",
+   "url": "https://en.wikipedia.org/wiki/Crater_(Aden)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "يقع حي الميناء الأقدم في هذه المدينة العربية داخل فوهة بركان قديم، فما المدينة؟",
+   "options": [
+    "المكلا",
+    "بورتسودان",
+    "عدن",
+    "اللاذقية"
+   ],
+   "correct_answer": "عدن",
+   "acceptable_answers": [],
+   "explanation": "يُسمى حي الميناء القديم في عدن باليمن \"كريتر\" أي الفوهة، ويقع داخل بركان قديم في جبال شمسان.",
+   "hint": "سُمي باسمها خليج قرب مدخل البحر الأحمر.",
+   "bonus": {
+    "question": "كانت هذه المدينة يومًا ما عاصمة دولة مستقلة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كانت عدن عاصمة اليمن الجنوبي من عام 1967 حتى اتحاد شطري اليمن عام 1990."
+   }
+  }
  }
 ]

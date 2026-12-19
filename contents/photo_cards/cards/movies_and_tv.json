@@ -3478,5 +3478,1792 @@
     "explanation": "صوّر الأخوان لوميير قطارًا يصل إلى محطة لاسيوتا، أما «سرقة القطار الكبرى» و«القبلة» فمن أفلام إديسون، و«رحلة إلى القمر» لميلييس."
    }
   }
+ },
+ {
+  "id": "P0001353",
+  "points": 300,
+  "subject": "The Kid (1921 film)",
+  "type": "text",
+  "question": "Which silent-film star directed this 1921 film and also played the tramp who raises this little boy?",
+  "options": [],
+  "correct_answer": "Charlie Chaplin",
+  "acceptable_answers": [
+   "Chaplin",
+   "Charles Chaplin"
+  ],
+  "explanation": "This is The Kid (1921), written, directed by and starring Charlie Chaplin. Little Jackie Coogan plays the boy.",
+  "hint": "He had a small moustache, a bowler hat and a cane.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "As an adult, this boy, Jackie Coogan, played which character in the 1960s series The Addams Family?",
+   "options": [
+    "Gomez",
+    "Uncle Fester",
+    "Lurch",
+    "Cousin Itt"
+   ],
+   "correct_answer": "Uncle Fester",
+   "acceptable_answers": [],
+   "explanation": "Jackie Coogan became famous a second time as Uncle Fester in the 1960s television series.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Charlie Chaplin",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jackie_Coogan,_The_Kid_(1921).jpg",
+   "focus": [
+    0.58,
+    0.28
+   ],
+   "file": "P0001353_bab3e8be.jpg"
+  },
+  "source": {
+   "title": "The Kid (1921 film)",
+   "url": "https://en.wikipedia.org/wiki/The_Kid_(1921_film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "أي نجم من نجوم السينما الصامتة أخرج هذا الفيلم عام 1921 ومثّل فيه دور المتشرد الذي يربي هذا الطفل؟",
+   "options": [],
+   "correct_answer": "تشارلي شابلن",
+   "acceptable_answers": [
+    "شابلن",
+    "تشارلي تشابلن",
+    "شارلي شابلن",
+    "تشابلن",
+    "Charlie Chaplin",
+    "Chaplin"
+   ],
+   "explanation": "هذا فيلم «الصبي» (1921) الذي كتبه وأخرجه ومثّله تشارلي شابلن، والطفل هو جاكي كوغان.",
+   "hint": "كان له شارب صغير وقبعة مستديرة وعصا.",
+   "bonus": {
+    "question": "عندما كبر هذا الطفل، جاكي كوغان، أي شخصية لعب في مسلسل «عائلة آدامز» في الستينيات؟",
+    "options": [
+     "غوميز",
+     "العم فستر",
+     "ليرتش",
+     "القريب إت"
+    ],
+    "correct_answer": "العم فستر",
+    "acceptable_answers": [],
+    "explanation": "اشتهر جاكي كوغان مرة ثانية بدور العم فستر في مسلسل الستينيات."
+   }
+  }
+ },
+ {
+  "id": "P0001354",
+  "points": 300,
+  "subject": "Kermit the Frog",
+  "type": "multiple_choice",
+  "question": "Which puppeteer created this frog in 1955?",
+  "options": [
+   "Walt Disney",
+   "Frank Oz",
+   "Jim Henson",
+   "Gerry Anderson"
+  ],
+  "correct_answer": "Jim Henson",
+  "acceptable_answers": [],
+  "explanation": "Jim Henson created Kermit the Frog in 1955 and performed him until his own death in 1990.",
+  "hint": "He also made the Muppets for Sesame Street.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which song did Kermit sing in The Muppet Movie in 1979?",
+   "options": [
+    "Rainbow Connection",
+    "Over the Rainbow",
+    "Singin' in the Rain",
+    "What a Wonderful World"
+   ],
+   "correct_answer": "Rainbow Connection",
+   "acceptable_answers": [],
+   "explanation": "Kermit sang Rainbow Connection in The Muppet Movie, the first feature film with the Muppets.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 589,
+   "author": "Pattie",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kermit_puppet.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "edited": "cropped",
+   "file": "P0001354_1b85e02f.jpg"
+  },
+  "source": {
+   "title": "Kermit the Frog",
+   "url": "https://en.wikipedia.org/wiki/Kermit_the_Frog"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "أي محرّك دمى ابتكر هذا الضفدع عام 1955؟",
+   "options": [
+    "والت ديزني",
+    "فرانك أوز",
+    "جيم هينسون",
+    "جيري أندرسون"
+   ],
+   "correct_answer": "جيم هينسون",
+   "acceptable_answers": [],
+   "explanation": "ابتكر جيم هينسون الضفدع كيرميت عام 1955 وظل يحركه حتى وفاته عام 1990.",
+   "hint": "صنع أيضًا دمى «شارع سمسم».",
+   "bonus": {
+    "question": "أي أغنية غناها كيرميت في «فيلم الدمى المتحركة» (The Muppet Movie) عام 1979؟",
+    "options": [
+     "رينبو كونكشن",
+     "أوفر ذا رينبو",
+     "سينغن إن ذا رين",
+     "وات أ وندرفل وورلد"
+    ],
+    "correct_answer": "رينبو كونكشن",
+    "acceptable_answers": [],
+    "explanation": "غنى كيرميت «رينبو كونكشن» في أول فيلم سينمائي طويل للدمى المتحركة."
+   }
+  }
+ },
+ {
+  "id": "P0001355",
+  "points": 300,
+  "subject": "The Phantom of the Opera (1925 film)",
+  "type": "multiple_choice",
+  "question": "This man of a 1925 silent film haunts the opera house of which city?",
+  "options": [
+   "Paris",
+   "Vienna",
+   "Milan",
+   "London"
+  ],
+  "correct_answer": "Paris",
+  "acceptable_answers": [],
+  "explanation": "Lon Chaney plays the Phantom of the Opera, who haunts the Paris Opera House. The film is based on a novel by Gaston Leroux.",
+  "hint": "The novel behind the film was written in French.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The actor, Lon Chaney, invented this frightening make-up himself.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Chaney devised the make-up himself, and the studio kept it secret until the premiere.",
+   "points": 100
+  },
+  "photo": {
+   "width": 805,
+   "height": 1024,
+   "author": "Universal Pictures",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lon_Chaney_as_The_Phantom.jpg",
+   "focus": [
+    0.55,
+    0.25
+   ],
+   "file": "P0001355_9e9e277e.jpg"
+  },
+  "source": {
+   "title": "The Phantom of the Opera (1925 film)",
+   "url": "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1925_film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "هذا الرجل من فيلم صامت عام 1925 يسكن دار الأوبرا في أي مدينة؟",
+   "options": [
+    "باريس",
+    "فيينا",
+    "ميلانو",
+    "لندن"
+   ],
+   "correct_answer": "باريس",
+   "acceptable_answers": [],
+   "explanation": "يؤدي لون تشيني دور شبح الأوبرا الذي يسكن دار أوبرا باريس. والفيلم مأخوذ عن رواية لغاستون لورو.",
+   "hint": "الرواية الأصلية كُتبت بالفرنسية.",
+   "bonus": {
+    "question": "الممثل لون تشيني هو من ابتكر هذا المكياج المخيف بنفسه.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "ابتكر تشيني المكياج بنفسه، وأبقاه الاستوديو سرًا حتى العرض الأول."
+   }
+  }
+ },
+ {
+  "id": "P0001356",
+  "points": 300,
+  "subject": "Khao Phing Kan (The Man with the Golden Gun)",
+  "type": "text",
+  "question": "Since it appeared in a 1974 film, this bay in Thailand has been nicknamed after which film hero?",
+  "options": [],
+  "correct_answer": "James Bond",
+  "acceptable_answers": [
+   "Bond",
+   "007",
+   "Agent 007"
+  ],
+  "explanation": "The rock Ko Ta Pu and its island are popularly called James Bond Island, because a film of the series was shot here.",
+  "hint": "He works for a secret service and has a number.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which James Bond film was shot here in 1974?",
+   "options": [
+    "Goldfinger",
+    "Dr. No",
+    "Moonraker",
+    "The Man with the Golden Gun"
+   ],
+   "correct_answer": "The Man with the Golden Gun",
+   "acceptable_answers": [],
+   "explanation": "The islands were featured in The Man with the Golden Gun in 1974.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 673,
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Isla_Tapu,_Phuket,_Tailandia,_2013-08-20,_DD_36.JPG",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0001356_ca517db2.jpg"
+  },
+  "source": {
+   "title": "Khao Phing Kan",
+   "url": "https://en.wikipedia.org/wiki/Khao_Phing_Kan"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "منذ ظهوره في فيلم عام 1974، يُعرف هذا المكان في تايلاند باسم أي بطل سينمائي؟",
+   "options": [],
+   "correct_answer": "جيمس بوند",
+   "acceptable_answers": [
+    "بوند",
+    "007",
+    "العميل 007",
+    "James Bond",
+    "Bond"
+   ],
+   "explanation": "تُعرف صخرة كو تابو وجزيرتها باسم «جزيرة جيمس بوند»، لأن أحد أفلام السلسلة صُوّر هنا.",
+   "hint": "يعمل في جهاز سري وله رقم.",
+   "bonus": {
+    "question": "أي فيلم من أفلام جيمس بوند صُوّر هنا عام 1974؟",
+    "options": [
+     "غولدفينغر",
+     "دكتور نو",
+     "مونريكر",
+     "الرجل ذو المسدس الذهبي"
+    ],
+    "correct_answer": "الرجل ذو المسدس الذهبي",
+    "acceptable_answers": [],
+    "explanation": "ظهرت الجزيرتان في فيلم «الرجل ذو المسدس الذهبي» عام 1974."
+   }
+  }
+ },
+ {
+  "id": "P0001357",
+  "points": 300,
+  "subject": "USS Enterprise model (Star Trek)",
+  "type": "text",
+  "question": "This model was made for an American TV series that began in 1966. Which series?",
+  "options": [],
+  "correct_answer": "Star Trek",
+  "acceptable_answers": [
+   "Star Trek: The Original Series"
+  ],
+  "explanation": "This is an original model of the starship Enterprise from Star Trek, created by Gene Roddenberry and first shown in 1966.",
+  "hint": "Its most famous officer has pointed ears.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who was captain of this starship in the original series?",
+   "options": [
+    "James T. Kirk",
+    "Han Solo",
+    "Jean-Luc Picard",
+    "Buck Rogers"
+   ],
+   "correct_answer": "James T. Kirk",
+   "acceptable_answers": [],
+   "explanation": "Captain James T. Kirk, played by William Shatner, led the crew of the Enterprise.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Victor Grigas",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Original_USS_Enterprise_model_MIT_Museum_2026_IMG_0787_06.jpg",
+   "focus": [
+    0.35,
+    0.35
+   ],
+   "file": "P0001357_350ba35a.jpg"
+  },
+  "source": {
+   "title": "Star Trek: The Original Series",
+   "url": "https://en.wikipedia.org/wiki/Star_Trek:_The_Original_Series"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "صُنع هذا النموذج لمسلسل أمريكي بدأ عرضه عام 1966. ما اسم المسلسل؟",
+   "options": [],
+   "correct_answer": "ستار تريك",
+   "acceptable_answers": [
+    "ستار ترك",
+    "Star Trek",
+    "رحلة النجوم"
+   ],
+   "explanation": "هذا نموذج أصلي لسفينة الفضاء «إنتربرايز» من مسلسل «ستار تريك» الذي ابتكره جين رودنبري وبدأ عرضه عام 1966.",
+   "hint": "أشهر ضباط السفينة له أذنان مدببتان.",
+   "bonus": {
+    "question": "من كان قائد هذه السفينة في المسلسل الأصلي؟",
+    "options": [
+     "جيمس كيرك",
+     "هان سولو",
+     "جان لوك بيكارد",
+     "باك روجرز"
+    ],
+    "correct_answer": "جيمس كيرك",
+    "acceptable_answers": [],
+    "explanation": "قاد الكابتن جيمس كيرك، الذي أدى دوره ويليام شاتنر، طاقم «إنتربرايز»."
+   }
+  }
+ },
+ {
+  "id": "P0001358",
+  "points": 400,
+  "subject": "A Trip to the Moon (1902 film)",
+  "type": "text",
+  "question": "A capsule has landed on the Moon in this colourful film of 1902. Which French magician made the film?",
+  "options": [],
+  "correct_answer": "Georges Méliès",
+  "acceptable_answers": [
+   "Melies",
+   "Georges Melies",
+   "Méliès"
+  ],
+  "explanation": "This is a frame from a hand-coloured print of A Trip to the Moon (1902) by Georges Méliès, a French magician who became a film-maker.",
+  "hint": "His surname begins with M, and he is famous for early special effects.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which author's novels inspired this film?",
+   "options": [
+    "Victor Hugo",
+    "H. G. Wells",
+    "Jules Verne",
+    "Alexandre Dumas"
+   ],
+   "correct_answer": "Jules Verne",
+   "acceptable_answers": [],
+   "explanation": "The film was inspired by Jules Verne's novel From the Earth to the Moon and its sequel.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 721,
+   "author": "Georges Méliès",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Trip_to_the_Moon_Selenite_on_Shell.jpg",
+   "focus": [
+    0.66,
+    0.3
+   ],
+   "file": "P0001358_f0600f1d.jpg"
+  },
+  "source": {
+   "title": "A Trip to the Moon",
+   "url": "https://en.wikipedia.org/wiki/A_Trip_to_the_Moon"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "هبطت كبسولة على القمر في هذا الفيلم الملوّن من عام 1902. أي ساحر فرنسي صنع الفيلم؟",
+   "options": [],
+   "correct_answer": "جورج ميلييس",
+   "acceptable_answers": [
+    "ميلييس",
+    "جورج ميلياس",
+    "ميلياس",
+    "جورج ميليه",
+    "Georges Méliès",
+    "Georges Melies",
+    "Melies"
+   ],
+   "explanation": "هذه لقطة من نسخة ملوّنة باليد من فيلم «رحلة إلى القمر» (1902) للساحر الفرنسي جورج ميلييس الذي صار صانع أفلام.",
+   "hint": "يبدأ اسم عائلته بحرف الميم، واشتهر بالخدع السينمائية الأولى.",
+   "bonus": {
+    "question": "روايات أي كاتب ألهمت هذا الفيلم؟",
+    "options": [
+     "فيكتور هوغو",
+     "هربرت جورج ويلز",
+     "جول فيرن",
+     "ألكسندر دوما"
+    ],
+    "correct_answer": "جول فيرن",
+    "acceptable_answers": [],
+    "explanation": "استُلهم الفيلم من رواية جول فيرن «من الأرض إلى القمر» وتكملتها."
+   }
+  }
+ },
+ {
+  "id": "P0001359",
+  "points": 400,
+  "subject": "Chitty Chitty Bang Bang (film car)",
+  "type": "multiple_choice",
+  "question": "This famous film car comes from a children's novel. Who wrote it?",
+  "options": [
+   "Roald Dahl",
+   "J. M. Barrie",
+   "C. S. Lewis",
+   "Ian Fleming"
+  ],
+  "correct_answer": "Ian Fleming",
+  "acceptable_answers": [],
+  "explanation": "Chitty Chitty Bang Bang comes from the 1964 children's novel by Ian Fleming. Roald Dahl only helped to write the script of the 1968 film.",
+  "hint": "His other famous hero also loves special cars, but is a spy.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which actor had the main role in the 1968 film with this car?",
+   "options": [
+    "Gene Kelly",
+    "Cary Grant",
+    "Gene Wilder",
+    "Dick Van Dyke"
+   ],
+   "correct_answer": "Dick Van Dyke",
+   "acceptable_answers": [],
+   "explanation": "Dick Van Dyke starred in Chitty Chitty Bang Bang in 1968.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "Martin Pettitt",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chitty_Chitty_Bang_Bang_(automobile)_at_Classic_%26_Sports_Cars_By_the_Lake_(2010)_07.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "file": "P0001359_fd4fcc96.jpg"
+  },
+  "source": {
+   "title": "Chitty Chitty Bang Bang",
+   "url": "https://en.wikipedia.org/wiki/Chitty_Chitty_Bang_Bang"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "هذه السيارة السينمائية الشهيرة مأخوذة من رواية للأطفال. من كتبها؟",
+   "options": [
+    "رولد دال",
+    "جيمس باري",
+    "سي إس لويس",
+    "إيان فليمنغ"
+   ],
+   "correct_answer": "إيان فليمنغ",
+   "acceptable_answers": [],
+   "explanation": "ظهرت سيارة «تشيتي تشيتي بانغ بانغ» في رواية للأطفال كتبها إيان فليمنغ عام 1964. أما رولد دال فشارك فقط في كتابة سيناريو فيلم 1968.",
+   "hint": "بطله الآخر الشهير يحب السيارات الخاصة أيضًا، لكنه جاسوس.",
+   "bonus": {
+    "question": "أي ممثل أدى دور البطولة في فيلم 1968 الذي ظهرت فيه هذه السيارة؟",
+    "options": [
+     "جين كيلي",
+     "كاري غرانت",
+     "جين وايلدر",
+     "ديك فان دايك"
+    ],
+    "correct_answer": "ديك فان دايك",
+    "acceptable_answers": [],
+    "explanation": "كان ديك فان دايك بطل فيلم «تشيتي تشيتي بانغ بانغ» عام 1968."
+   }
+  }
+ },
+ {
+  "id": "P0001360",
+  "points": 400,
+  "subject": "Safety Last! (1923 film)",
+  "type": "multiple_choice",
+  "question": "Which star of silent comedy is hanging from the clock in this 1923 film?",
+  "options": [
+   "Buster Keaton",
+   "Harold Lloyd",
+   "Stan Laurel",
+   "Charlie Chaplin"
+  ],
+  "correct_answer": "Harold Lloyd",
+  "acceptable_answers": [],
+  "explanation": "Harold Lloyd hangs from the clock in Safety Last! (1923), one of the most famous images of silent film.",
+  "hint": "His film character always wore round glasses.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The actor made this film although he had lost a thumb and a finger a few years before.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Lloyd lost a thumb and forefinger in an accident with a prop bomb in 1919, and hid it with a special glove.",
+   "points": 100
+  },
+  "photo": {
+   "width": 746,
+   "height": 1024,
+   "author": "Harold Lloyd and Wesley Stout",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Safetylast-1.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "file": "P0001360_1addb883.jpg"
+  },
+  "source": {
+   "title": "Safety Last!",
+   "url": "https://en.wikipedia.org/wiki/Safety_Last!"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "أي نجم من نجوم الكوميديا الصامتة يتعلق بالساعة في هذا الفيلم من عام 1923؟",
+   "options": [
+    "باستر كيتون",
+    "هارولد لويد",
+    "ستان لوريل",
+    "تشارلي شابلن"
+   ],
+   "correct_answer": "هارولد لويد",
+   "acceptable_answers": [],
+   "explanation": "يتعلق هارولد لويد بالساعة في فيلم «السلامة أخيرًا!» (1923)، وهي من أشهر صور السينما الصامتة.",
+   "hint": "كانت شخصيته في الأفلام تضع دائمًا نظارة مستديرة.",
+   "bonus": {
+    "question": "مثّل هذا الممثل الفيلم رغم أنه فقد إبهامًا وإصبعًا قبل ذلك ببضع سنوات.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "فقد لويد إبهامه وسبابته في حادث بقنبلة ظنها مزيفة عام 1919، وكان يخفي ذلك بقفاز خاص."
+   }
+  }
+ },
+ {
+  "id": "P0001361",
+  "points": 400,
+  "subject": "Charade (1963 film)",
+  "type": "multiple_choice",
+  "question": "Cary Grant and Audrey Hepburn star in this comedy thriller set in Paris. What is it called?",
+  "options": [
+   "Sabrina",
+   "Funny Face",
+   "Charade",
+   "To Catch a Thief"
+  ],
+  "correct_answer": "Charade",
+  "acceptable_answers": [],
+  "explanation": "This is Charade (1963), directed by Stanley Donen and filmed on location in Paris.",
+  "hint": "The title is also the name of a guessing game without words.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who composed the music and the theme song of this film?",
+   "options": [
+    "John Williams",
+    "Henry Mancini",
+    "Ennio Morricone",
+    "Maurice Jarre"
+   ],
+   "correct_answer": "Henry Mancini",
+   "acceptable_answers": [],
+   "explanation": "Henry Mancini wrote the score, with the popular theme song Charade.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 552,
+   "author": "Directed and produced by Stanley Donen",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cary_Grant_and_Audrey_Hepburn_in_Charade_2.jpg",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "file": "P0001361_f262a473.jpg"
+  },
+  "source": {
+   "title": "Charade (1963 film)",
+   "url": "https://en.wikipedia.org/wiki/Charade_(1963_film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "كاري غرانت وأودري هيبورن بطلا هذا الفيلم الكوميدي المشوّق الذي تدور أحداثه في باريس. ما اسمه؟",
+   "options": [
+    "سابرينا",
+    "فاني فيس",
+    "تشاريد",
+    "تو كاتش أ ثيف"
+   ],
+   "correct_answer": "تشاريد",
+   "acceptable_answers": [],
+   "explanation": "هذا فيلم «تشاريد» (1963) من إخراج ستانلي دونن، وقد صُوّر في باريس نفسها.",
+   "hint": "عنوانه بالإنجليزية هو أيضًا اسم لعبة تخمين بلا كلام.",
+   "bonus": {
+    "question": "من ألّف موسيقى هذا الفيلم وأغنيته الرئيسية؟",
+    "options": [
+     "جون ويليامز",
+     "هنري مانشيني",
+     "إنيو موريكوني",
+     "موريس جار"
+    ],
+    "correct_answer": "هنري مانشيني",
+    "acceptable_answers": [],
+    "explanation": "ألّف هنري مانشيني موسيقى الفيلم وأغنيته الشهيرة."
+   }
+  }
+ },
+ {
+  "id": "P0001362",
+  "points": 400,
+  "subject": "Southfork Ranch (Dallas)",
+  "type": "text",
+  "question": "This Texas ranch house was the home of the rich Ewing family. In which TV series?",
+  "options": [],
+  "correct_answer": "Dallas",
+  "acceptable_answers": [
+   "Dallas (TV series)"
+  ],
+  "explanation": "Southfork Ranch near Dallas was the home of the oil-rich Ewings in the series Dallas, which ran from 1978 to 1991.",
+  "hint": "The series has the same name as a big Texan city.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In this series, a whole season turned out to be only a dream.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "All of season 9 was revealed to have been a dream of Pamela Ewing.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Sf46 at en.wikipedia",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SouthForkFront.jpg",
+   "focus": [
+    0.8,
+    0.5
+   ],
+   "file": "P0001362_62fb18b2.jpg"
+  },
+  "source": {
+   "title": "Southfork Ranch",
+   "url": "https://en.wikipedia.org/wiki/Southfork_Ranch"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "كان هذا المنزل في تكساس بيت عائلة يوينغ الثرية. في أي مسلسل؟",
+   "options": [],
+   "correct_answer": "دالاس",
+   "acceptable_answers": [
+    "دالس",
+    "Dallas"
+   ],
+   "explanation": "كانت مزرعة ساوثفورك بيت عائلة يوينغ، أصحاب النفط، في مسلسل «دالاس» الذي عُرض من 1978 إلى 1991.",
+   "hint": "يحمل المسلسل اسم مدينة كبيرة في تكساس.",
+   "bonus": {
+    "question": "في هذا المسلسل، تبيّن أن موسمًا كاملًا لم يكن إلا حلمًا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تبيّن أن أحداث الموسم التاسع كلها كانت حلمًا لباميلا يوينغ."
+   }
+  }
+ },
+ {
+  "id": "P0001363",
+  "points": 400,
+  "subject": "Sad Hill Cemetery (The Good, the Bad and the Ugly)",
+  "type": "text",
+  "question": "No one is buried here! This Spanish graveyard was built for a 1966 western with Clint Eastwood. Which one?",
+  "options": [],
+  "correct_answer": "The Good, the Bad and the Ugly",
+  "acceptable_answers": [
+   "The Good the Bad and the Ugly",
+   "Good Bad Ugly",
+   "The Good, The Bad & The Ugly"
+  ],
+  "explanation": "Sad Hill Cemetery near Burgos was built for Sergio Leone's The Good, the Bad and the Ugly (1966).",
+  "hint": "The title describes three men, each with one word.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who built these graves for the film?",
+   "options": [
+    "Students of architecture",
+    "Monks of a monastery",
+    "The Spanish Army",
+    "A circus company"
+   ],
+   "correct_answer": "The Spanish Army",
+   "acceptable_answers": [],
+   "explanation": "The Spanish Army built the cemetery in 1966, from a design by Carlo Simi.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "TurismoRuralArlanza",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cementerio_Sad_Hill_3.jpg",
+   "focus": [
+    0.45,
+    0.65
+   ],
+   "file": "P0001363_be04db62.jpg"
+  },
+  "source": {
+   "title": "Sad Hill Cemetery",
+   "url": "https://en.wikipedia.org/wiki/Sad_Hill_Cemetery"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "لا أحد مدفون هنا! بُنيت هذه المقبرة في إسبانيا لفيلم غربي من بطولة كلينت إيستوود عام 1966. ما هو؟",
+   "options": [],
+   "correct_answer": "الطيب والشرس والقبيح",
+   "acceptable_answers": [
+    "الطيب و الشرس و القبيح",
+    "الطيب والسيئ والقبيح",
+    "الطيب والشرير والقبيح",
+    "The Good, the Bad and the Ugly",
+    "The Good the Bad and the Ugly"
+   ],
+   "explanation": "بُنيت مقبرة «ساد هيل» قرب بورغوس لفيلم سيرجيو ليوني «الطيب والشرس والقبيح» (1966).",
+   "hint": "يصف العنوان ثلاثة رجال، كل واحد بكلمة.",
+   "bonus": {
+    "question": "من بنى هذه القبور من أجل الفيلم؟",
+    "options": [
+     "طلاب هندسة معمارية",
+     "رهبان أحد الأديرة",
+     "الجيش الإسباني",
+     "فرقة سيرك"
+    ],
+    "correct_answer": "الجيش الإسباني",
+    "acceptable_answers": [],
+    "explanation": "بنى الجيش الإسباني المقبرة عام 1966 وفق تصميم كارلو سيمي."
+   }
+  }
+ },
+ {
+  "id": "P0001364",
+  "points": 400,
+  "subject": "Edison's Black Maria film studio",
+  "type": "multiple_choice",
+  "question": "This dark hut in New Jersey was the world's first film studio. Which inventor owned it?",
+  "options": [
+   "Thomas Edison",
+   "Alexander Graham Bell",
+   "George Eastman",
+   "Nikola Tesla"
+  ],
+  "correct_answer": "Thomas Edison",
+  "acceptable_answers": [],
+  "explanation": "The Black Maria in West Orange, New Jersey, was Thomas Edison's film studio, the first in the world.",
+  "hint": "He is better known for the light bulb.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This inventor's first film machines showed the film to a whole hall of people.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "His Kinetoscope was not a projector: only one person at a time could look at the film through a peephole.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 613,
+   "author": "William Kennedy Dickson",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Black_Maria.jpg",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "file": "P0001364_8f8f5b1f.jpg"
+  },
+  "source": {
+   "title": "Edison's Black Maria",
+   "url": "https://en.wikipedia.org/wiki/Edison's_Black_Maria"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "كان هذا الكوخ الداكن في نيوجيرسي أول استوديو أفلام في العالم. أي مخترع كان يملكه؟",
+   "options": [
+    "توماس إديسون",
+    "ألكسندر غراهام بيل",
+    "جورج إيستمان",
+    "نيكولا تسلا"
+   ],
+   "correct_answer": "توماس إديسون",
+   "acceptable_answers": [],
+   "explanation": "كان استوديو «بلاك ماريا» في ويست أورنج بنيوجيرسي ملكًا لتوماس إديسون، وهو الأول في العالم.",
+   "hint": "اشتهر أكثر بالمصباح الكهربائي.",
+   "bonus": {
+    "question": "كانت أول أجهزة أفلام لهذا المخترع تعرض الفيلم لقاعة كاملة من الناس.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لم يكن جهازه «الكينيتوسكوب» جهاز إسقاط، بل كان شخص واحد فقط ينظر إلى الفيلم من ثقب صغير."
+   }
+  }
+ },
+ {
+  "id": "P0001365",
+  "points": 400,
+  "subject": "Haifaa al-Mansour (Wadjda)",
+  "type": "multiple_choice",
+  "question": "This director made the first feature film shot entirely in Saudi Arabia. What is its title?",
+  "options": [
+   "Theeb",
+   "Capernaum",
+   "Caramel",
+   "Wadjda"
+  ],
+  "correct_answer": "Wadjda",
+  "acceptable_answers": [],
+  "explanation": "Haifaa al-Mansour directed Wadjda (2012), the first feature film shot entirely in Saudi Arabia.",
+  "hint": "The title is the name of a girl.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Wadjda was the first film Saudi Arabia ever submitted for the Oscars.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was the Saudi entry for the 86th Academy Awards, the country's first submission, but it was not nominated.",
+   "points": 100
+  },
+  "photo": {
+   "width": 819,
+   "height": 1024,
+   "author": "Quejaytee",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Haifaa_Al-Mansour_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_01.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "file": "P0001365_ca484af4.jpg"
+  },
+  "source": {
+   "title": "Wadjda (film)",
+   "url": "https://en.wikipedia.org/wiki/Wadjda_(film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "أخرجت هذه المخرجة أول فيلم روائي طويل صُوّر بالكامل في السعودية. ما عنوانه؟",
+   "options": [
+    "ذيب",
+    "كفرناحوم",
+    "سكر بنات",
+    "وجدة"
+   ],
+   "correct_answer": "وجدة",
+   "acceptable_answers": [],
+   "explanation": "أخرجت هيفاء المنصور فيلم «وجدة» (2012)، وهو أول فيلم روائي طويل صُوّر بالكامل في السعودية.",
+   "hint": "العنوان هو اسم فتاة.",
+   "bonus": {
+    "question": "كان «وجدة» أول فيلم ترشحه السعودية للمنافسة على جوائز الأوسكار.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان مشاركة السعودية في الدورة 86 للأوسكار، وهي الأولى للبلاد، لكنه لم يصل إلى القائمة النهائية."
+   }
+  }
+ },
+ {
+  "id": "P0001366",
+  "points": 400,
+  "subject": "Villa Villekulla (Pippi Longstocking)",
+  "type": "text",
+  "question": "Which very strong red-haired girl lives in this house with a horse and a monkey?",
+  "options": [],
+  "correct_answer": "Pippi Longstocking",
+  "acceptable_answers": [
+   "Pippi",
+   "Pippi Langstrump",
+   "Pippi Långstrump"
+  ],
+  "explanation": "This is Villa Villekulla, the house of Pippi Longstocking, the heroine of Astrid Lindgren's books, films and TV series.",
+  "hint": "She is named after her long stockings.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the job of this girl's father in the stories?",
+   "options": [
+    "Pirate captain",
+    "Circus director",
+    "King's cook",
+    "Train driver"
+   ],
+   "correct_answer": "Pirate captain",
+   "acceptable_answers": [],
+   "explanation": "Pippi is the daughter of a buccaneer captain, and she loves to tell his adventures.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 769,
+   "author": "Janelo",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Original_Villa_Villekulla_i_Kneippbyn_1979.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "file": "P0001366_5a64a140.jpg"
+  },
+  "source": {
+   "title": "Pippi Longstocking",
+   "url": "https://en.wikipedia.org/wiki/Pippi_Longstocking"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:48",
+  "ar": {
+   "question": "أي فتاة قوية جدًا ذات شعر أحمر تعيش في هذا البيت مع حصان وقرد؟",
+   "options": [],
+   "correct_answer": "جنان ذات الجورب الطويل",
+   "acceptable_answers": [
+    "بيبي ذات الجورب الطويل",
+    "بيبي",
+    "جنان",
+    "بيبي لونغستوكينغ",
+    "ذات الجورب الطويل",
+    "Pippi Longstocking",
+    "Pippi"
+   ],
+   "explanation": "هذه «فيلا فيليكولا»، بيت بيبي (جنان) ذات الجورب الطويل، بطلة كتب أستريد ليندغرين وأفلامها ومسلسلاتها.",
+   "hint": "سُمّيت على اسم جواربها الطويلة.",
+   "bonus": {
+    "question": "ما عمل والد هذه الفتاة في القصص؟",
+    "options": [
+     "قبطان قراصنة",
+     "مدير سيرك",
+     "طباخ الملك",
+     "سائق قطار"
+    ],
+    "correct_answer": "قبطان قراصنة",
+    "acceptable_answers": [],
+    "explanation": "بيبي ابنة قبطان من قراصنة البحر، وهي تحب أن تحكي مغامراته."
+   }
+  }
+ },
+ {
+  "id": "P0001367",
+  "points": 400,
+  "subject": "Golden Bear (Berlin film festival)",
+  "type": "multiple_choice",
+  "question": "This golden bear is the top prize of the film festival in which city?",
+  "options": [
+   "Venice",
+   "Berlin",
+   "Toronto",
+   "Cannes"
+  ],
+  "correct_answer": "Berlin",
+  "acceptable_answers": [],
+  "explanation": "The Golden Bear is the highest prize of the Berlin International Film Festival.",
+  "hint": "The city has a bear on its flag.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which animal is the top prize of the Venice film festival?",
+   "options": [
+    "An eagle",
+    "A lion",
+    "A leopard",
+    "A horse"
+   ],
+   "correct_answer": "A lion",
+   "acceptable_answers": [],
+   "explanation": "Venice gives the Golden Lion. The Golden Bear, the Golden Lion and the Palme d'Or of Cannes are the great festival prizes.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%C4%B0lker_%C3%87atak_at_the_2026_Berlin_International_Film_Festival-61847.jpg",
+   "focus": [
+    0.38,
+    0.72
+   ],
+   "file": "P0001367_07694ae0.jpg"
+  },
+  "source": {
+   "title": "Golden Bear",
+   "url": "https://en.wikipedia.org/wiki/Golden_Bear"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "هذا الدب الذهبي هو الجائزة الكبرى لمهرجان السينما في أي مدينة؟",
+   "options": [
+    "البندقية",
+    "برلين",
+    "تورونتو",
+    "كان"
+   ],
+   "correct_answer": "برلين",
+   "acceptable_answers": [],
+   "explanation": "الدب الذهبي هو أعلى جائزة في مهرجان برلين السينمائي الدولي.",
+   "hint": "على علم هذه المدينة دب.",
+   "bonus": {
+    "question": "أي حيوان هو الجائزة الكبرى في مهرجان البندقية السينمائي؟",
+    "options": [
+     "نسر",
+     "أسد",
+     "فهد",
+     "حصان"
+    ],
+    "correct_answer": "أسد",
+    "acceptable_answers": [],
+    "explanation": "تمنح البندقية «الأسد الذهبي». والدب الذهبي والأسد الذهبي وسعفة كان الذهبية هي كبرى جوائز المهرجانات."
+   }
+  }
+ },
+ {
+  "id": "P0001368",
+  "points": 500,
+  "subject": "Laila (1927 film)",
+  "type": "multiple_choice",
+  "question": "Aziza Amir starred in 1927 in the first feature-length Egyptian film. What was it called?",
+  "options": [
+   "Zeinab",
+   "Fatma",
+   "Laila",
+   "Salama"
+  ],
+  "correct_answer": "Laila",
+  "acceptable_answers": [],
+  "explanation": "Aziza Amir is seen here in Laila (1927), the first feature-length Egyptian film. It was silent.",
+  "hint": "It is a woman's name, famous from an old Arab love story with Qays.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is this actress often called in Egypt?",
+   "options": [
+    "Star of the East",
+    "Cinderella of the Screen",
+    "Lady of the Arab Screen",
+    "Godmother of Egyptian cinema"
+   ],
+   "correct_answer": "Godmother of Egyptian cinema",
+   "acceptable_answers": [],
+   "explanation": "Aziza Amir is often called the godmother of Egyptian cinema; she was also a producer and screenwriter.",
+   "points": 100
+  },
+  "photo": {
+   "width": 949,
+   "height": 1024,
+   "author": "Wadad Orfi",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aziza_Amir_in_%E2%80%98Laila%E2%80%99_1927.jpg",
+   "focus": [
+    0.45,
+    0.2
+   ],
+   "file": "P0001368_35a19f36.jpg"
+  },
+  "source": {
+   "title": "Laila (1927 film)",
+   "url": "https://en.wikipedia.org/wiki/Laila_(1927_film)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "لعبت عزيزة أمير عام 1927 بطولة أول فيلم مصري روائي طويل. ما اسمه؟",
+   "options": [
+    "زينب",
+    "فاطمة",
+    "ليلى",
+    "سلامة"
+   ],
+   "correct_answer": "ليلى",
+   "acceptable_answers": [],
+   "explanation": "تظهر عزيزة أمير هنا في «ليلى» (1927)، أول فيلم مصري روائي طويل، وكان صامتًا.",
+   "hint": "هو اسم امرأة اشتهر في قصة حب عربية قديمة مع قيس.",
+   "bonus": {
+    "question": "بماذا تُلقب هذه الممثلة كثيرًا في مصر؟",
+    "options": [
+     "كوكب الشرق",
+     "سندريلا الشاشة",
+     "سيدة الشاشة العربية",
+     "عرّابة السينما المصرية"
+    ],
+    "correct_answer": "عرّابة السينما المصرية",
+    "acceptable_answers": [],
+    "explanation": "تُلقب عزيزة أمير بعرّابة السينما المصرية، وكانت أيضًا منتجة وكاتبة سيناريو."
+   }
+  }
+ },
+ {
+  "id": "P0001369",
+  "points": 500,
+  "subject": "Portmeirion (The Prisoner)",
+  "type": "multiple_choice",
+  "question": "In which 1960s TV series is a secret agent held captive in this pretty Welsh village?",
+  "options": [
+   "The Prisoner",
+   "The Saint",
+   "Mission: Impossible",
+   "The Avengers"
+  ],
+  "correct_answer": "The Prisoner",
+  "acceptable_answers": [],
+  "explanation": "Portmeirion in Wales was 'the Village' in The Prisoner (1967), with Patrick McGoohan as the captured agent.",
+  "hint": "The title says what the hero is in the village.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The hero has no name in the village. What do they call him?",
+   "options": [
+    "Number One",
+    "Number Six",
+    "Number Nine",
+    "Number Thirteen"
+   ],
+   "correct_answer": "Number Six",
+   "acceptable_answers": [],
+   "explanation": "He is only called Number Six.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 582,
+   "author": "Mike McBey",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Portmeirion,_Wales_(48559387366).jpg",
+   "focus": [
+    0.75,
+    0.3
+   ],
+   "file": "P0001369_ce83048c.jpg"
+  },
+  "source": {
+   "title": "Portmeirion",
+   "url": "https://en.wikipedia.org/wiki/Portmeirion"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "في أي مسلسل من الستينيات يُحتجز عميل سري في هذه القرية الجميلة في ويلز؟",
+   "options": [
+    "السجين",
+    "القديس",
+    "المهمة المستحيلة",
+    "المنتقمون (ذي أفنجرز)"
+   ],
+   "correct_answer": "السجين",
+   "acceptable_answers": [],
+   "explanation": "كانت بورتميريون في ويلز هي «القرية» في مسلسل «السجين» (1967)، وأدى باتريك مكغوهان دور العميل المحتجز.",
+   "hint": "يصف العنوان حال البطل في القرية.",
+   "bonus": {
+    "question": "ليس للبطل اسم في القرية. فماذا ينادونه؟",
+    "options": [
+     "رقم واحد",
+     "رقم ستة",
+     "رقم تسعة",
+     "رقم ثلاثة عشر"
+    ],
+    "correct_answer": "رقم ستة",
+    "acceptable_answers": [],
+    "explanation": "ينادونه «رقم ستة» فقط."
+   }
+  }
+ },
+ {
+  "id": "P0001370",
+  "points": 500,
+  "subject": "Steadicam",
+  "type": "text",
+  "question": "The operator wears the camera on his body, so it moves without shaking. What is this invention called?",
+  "options": [],
+  "correct_answer": "Steadicam",
+  "acceptable_answers": [
+   "Steady cam",
+   "Steadycam",
+   "Steadicam rig"
+  ],
+  "explanation": "The Steadicam, invented by Garrett Brown and introduced in 1975, lets an operator walk and film without shakes.",
+  "hint": "The name joins the English words for 'not shaking' and 'camera'.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which film did it follow a boxer running up some famous steps?",
+   "options": [
+    "Rocky",
+    "Raging Bull",
+    "Ali",
+    "Million Dollar Baby"
+   ],
+   "correct_answer": "Rocky",
+   "acceptable_answers": [],
+   "explanation": "Brown's invention filmed Rocky's training runs, including the climb up the museum steps in Philadelphia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Mike1024",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Steadicam_and_operator_in_front_of_crowd.jpg",
+   "focus": [
+    0.55,
+    0.2
+   ],
+   "file": "P0001370_e9d5267d.jpg"
+  },
+  "source": {
+   "title": "Steadicam",
+   "url": "https://en.wikipedia.org/wiki/Steadicam"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "يرتدي المصور الكاميرا على جسمه فتتحرك دون اهتزاز. ما اسم هذا الاختراع؟",
+   "options": [],
+   "correct_answer": "ستيدي كام",
+   "acceptable_answers": [
+    "ستيديكام",
+    "ستيدي كاميرا",
+    "ستديكام",
+    "Steadicam",
+    "Steadycam",
+    "Steady cam"
+   ],
+   "explanation": "«ستيدي كام» من اختراع غاريت براون وظهر عام 1975، ويتيح للمصور أن يمشي ويصور دون اهتزاز.",
+   "hint": "يجمع الاسم كلمتين إنجليزيتين: «ثابت» و«كاميرا».",
+   "bonus": {
+    "question": "في أي فيلم لاحق هذا الجهاز ملاكمًا يصعد درجًا شهيرًا؟",
+    "options": [
+     "روكي",
+     "ريجينغ بول",
+     "علي",
+     "مليون دولار بيبي"
+    ],
+    "correct_answer": "روكي",
+    "acceptable_answers": [],
+    "explanation": "صوّر اختراع براون تدريبات روكي، ومنها صعوده درج متحف فيلادلفيا."
+   }
+  }
+ },
+ {
+  "id": "P0001371",
+  "points": 500,
+  "subject": "Battleship Potemkin (1925 film)",
+  "type": "text",
+  "question": "This pram rolls down a huge staircase in a famous silent film of 1925. Name the film.",
+  "options": [],
+  "correct_answer": "Battleship Potemkin",
+  "acceptable_answers": [
+   "The Battleship Potemkin",
+   "Potemkin"
+  ],
+  "explanation": "This is the Odessa Steps scene from Battleship Potemkin (1925) by Sergei Eisenstein, copied in many later films.",
+  "hint": "The title names a warship.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This staircase was only a set, built for the film.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is a real staircase in Odesa, Ukraine. It got the nickname Potemkin Stairs from the film.",
+   "points": 100
+  },
+  "photo": {
+   "width": 912,
+   "height": 720,
+   "author": "Sergei Eisenstein",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Odessastepsbaby.jpg",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "file": "P0001371_857313ca.jpg"
+  },
+  "source": {
+   "title": "Potemkin Stairs",
+   "url": "https://en.wikipedia.org/wiki/Potemkin_Stairs"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "تتدحرج هذه العربة على درج ضخم في فيلم صامت شهير من عام 1925. ما اسم الفيلم؟",
+   "options": [],
+   "correct_answer": "المدرعة بوتمكين",
+   "acceptable_answers": [
+    "المدرعة بوتيمكين",
+    "البارجة بوتمكين",
+    "البارجة بوتيمكين",
+    "بوتمكين",
+    "بوتيمكين",
+    "Battleship Potemkin",
+    "Potemkin"
+   ],
+   "explanation": "هذا مشهد درج أوديسا من فيلم «المدرعة بوتمكين» (1925) لسيرغي أيزنشتاين، وقد قلدته أفلام كثيرة.",
+   "hint": "في العنوان اسم سفينة حربية.",
+   "bonus": {
+    "question": "كان هذا الدرج مجرد ديكور بُني للفيلم.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "إنه درج حقيقي في أوديسا بأوكرانيا، وقد أخذ لقب «درج بوتمكين» من الفيلم."
+   }
+  }
+ },
+ {
+  "id": "P0001372",
+  "points": 500,
+  "subject": "Laputa robot, Ghibli Museum (Castle in the Sky)",
+  "type": "multiple_choice",
+  "question": "This robot stands on the roof of a museum in Japan. Which Miyazaki film is it from?",
+  "options": [
+   "Spirited Away",
+   "Howl's Moving Castle",
+   "My Neighbor Totoro",
+   "Castle in the Sky"
+  ],
+  "correct_answer": "Castle in the Sky",
+  "acceptable_answers": [],
+  "explanation": "The robot soldier from Castle in the Sky (1986) stands at the Ghibli Museum in Mitaka, Tokyo.",
+  "hint": "The film is about a legendary island that flies.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This was the first film animated by Studio Ghibli.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Castle in the Sky (1986) was the first film to be animated by Studio Ghibli.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Kim Ahlström from Tokyo, Japan",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Laputian_Robot_at_the_Ghibli_Museum.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "file": "P0001372_843fe404.jpg"
+  },
+  "source": {
+   "title": "Castle in the Sky",
+   "url": "https://en.wikipedia.org/wiki/Castle_in_the_Sky"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "يقف هذا الروبوت على سطح متحف في اليابان. من أي فيلم للمخرج ميازاكي هو؟",
+   "options": [
+    "المخطوفة",
+    "قلعة هاول المتحركة",
+    "جاري توتورو",
+    "قلعة في السماء"
+   ],
+   "correct_answer": "قلعة في السماء",
+   "acceptable_answers": [],
+   "explanation": "يقف الروبوت الجندي من فيلم «قلعة في السماء» (1986) في متحف غيبلي في ميتاكا بطوكيو.",
+   "hint": "يدور الفيلم حول جزيرة أسطورية تطير.",
+   "bonus": {
+    "question": "كان هذا أول فيلم رسوم متحركة ينفذه استوديو غيبلي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان «قلعة في السماء» (1986) أول فيلم ينفذ رسومه استوديو غيبلي."
+   }
+  }
+ },
+ {
+  "id": "P0001373",
+  "points": 500,
+  "subject": "Foley sound studio",
+  "type": "multiple_choice",
+  "question": "This man records noises for a film with everyday objects. What is this craft called?",
+  "options": [
+   "Dubbing",
+   "Foley",
+   "Scoring",
+   "Looping"
+  ],
+  "correct_answer": "Foley",
+  "acceptable_answers": [],
+  "explanation": "Foley is the art of making everyday sounds for a film after shooting. It is named after the sound artist Jack Foley.",
+  "hint": "It is named after a man called Jack.",
+  "bonus": {
+   "type": "true_false",
+   "question": "These sounds are normally recorded while the actors are being filmed.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "They are added in post-production, after filming.",
+   "points": 100
+  },
+  "photo": {
+   "width": 843,
+   "height": 1024,
+   "author": "Vancouver Film School Retouched version by User:Quenhitran .",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Foley_Room_at_the_Sound_Design_Campus_(cropped).jpg",
+   "focus": [
+    0.42,
+    0.6
+   ],
+   "file": "P0001373_a4a98261.jpg"
+  },
+  "source": {
+   "title": "Foley (sound design)",
+   "url": "https://en.wikipedia.org/wiki/Foley_(sound_design)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "يسجل هذا الرجل أصواتًا لفيلم مستخدمًا أشياء من الحياة اليومية. ما اسم هذه الحرفة؟",
+   "options": [
+    "الدبلجة",
+    "فولي",
+    "التأليف الموسيقي",
+    "لوبينغ"
+   ],
+   "correct_answer": "فولي",
+   "acceptable_answers": [],
+   "explanation": "«فولي» هو فن صنع الأصوات اليومية للفيلم بعد التصوير، وسُمّي على اسم فنان الصوت جاك فولي.",
+   "hint": "سُمّيت على اسم رجل يُدعى جاك.",
+   "bonus": {
+    "question": "تُسجل هذه الأصوات عادةً أثناء تصوير الممثلين.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تُضاف في مرحلة ما بعد الإنتاج، أي بعد التصوير."
+   }
+  }
+ },
+ {
+  "id": "P0001374",
+  "points": 500,
+  "subject": "The Horse in Motion (1878)",
+  "type": "multiple_choice",
+  "question": "Which photographer took these pictures in 1878, an important step towards cinema?",
+  "options": [
+   "Louis Daguerre",
+   "Louis Le Prince",
+   "Eadweard Muybridge",
+   "Ansel Adams"
+  ],
+  "correct_answer": "Eadweard Muybridge",
+  "acceptable_answers": [],
+  "explanation": "Eadweard Muybridge made The Horse in Motion in June 1878. He later projected moving pictures with his zoopraxiscope.",
+  "hint": "The spelling of his first name is very unusual.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who paid for these photos, to learn how horses really move?",
+   "options": [
+    "Leland Stanford",
+    "Andrew Carnegie",
+    "John D. Rockefeller",
+    "Henry Ford"
+   ],
+   "correct_answer": "Leland Stanford",
+   "acceptable_answers": [],
+   "explanation": "Leland Stanford, an industrialist, former governor of California and horseman, commissioned the pictures.",
+   "points": 100
+  },
+  "photo": {
+   "width": 910,
+   "height": 440,
+   "author": "The Library of Congress",
+   "license": "No restrictions",
+   "license_url": "https://www.flickr.com/commons/usage/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Horse_in_motion._%22Abe_Edgington,%22_owned_by_Leland_Stanford;_driven_by_C._Marvin,_trotting_at_a_2-24_gait_over_the_Palo_Alto_track,_15th_June_1878_LOC_13624627695.jpg",
+   "focus": [
+    0.37,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001374_5f4bd6c1.jpg"
+  },
+  "source": {
+   "title": "The Horse in Motion",
+   "url": "https://en.wikipedia.org/wiki/The_Horse_in_Motion"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "أي مصور التقط هذه الصور عام 1878، فكانت خطوة مهمة نحو السينما؟",
+   "options": [
+    "لوي داغير",
+    "لوي لو برنس",
+    "إدوارد مويبريدج",
+    "أنسل آدامز"
+   ],
+   "correct_answer": "إدوارد مويبريدج",
+   "acceptable_answers": [],
+   "explanation": "صنع إدوارد مويبريدج «الحصان المتحرك» في يونيو 1878، ثم عرض لاحقًا صورًا متحركة بجهازه «الزوبراكسيسكوب».",
+   "hint": "كان يكتب اسمه الأول بالإنجليزية بطريقة غريبة جدًا.",
+   "bonus": {
+    "question": "من دفع تكاليف هذه الصور ليعرف كيف تتحرك الخيل حقًا؟",
+    "options": [
+     "ليلاند ستانفورد",
+     "أندرو كارنيغي",
+     "جون روكفلر",
+     "هنري فورد"
+    ],
+    "correct_answer": "ليلاند ستانفورد",
+    "acceptable_answers": [],
+    "explanation": "كلّف ليلاند ستانفورد، رجل الصناعة وحاكم كاليفورنيا السابق ومربي الخيل، بالتقاط الصور."
+   }
+  }
+ },
+ {
+  "id": "P0001375",
+  "points": 500,
+  "subject": "Ramanagara hills (Sholay)",
+  "type": "multiple_choice",
+  "question": "These rocky hills near Bengaluru were bandit country in which classic Indian film of 1975?",
+  "options": [
+   "Sholay",
+   "Deewaar",
+   "Don",
+   "Mother India"
+  ],
+  "correct_answer": "Sholay",
+  "acceptable_answers": [],
+  "explanation": "Sholay (1975), with Amitabh Bachchan and Dharmendra, was filmed at Ramanagara. The hills are also nicknamed the Sholay hills.",
+  "hint": "Its bandit chief is called Gabbar Singh.",
+  "bonus": {
+   "type": "true_false",
+   "question": "One cinema in Mumbai showed this film for more than five years.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It ran for more than five years at the Minerva theatre in Mumbai.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "KshitizBathwal",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ramanagara_.jpg",
+   "focus": [
+    0.72,
+    0.15
+   ],
+   "edited": "cropped",
+   "file": "P0001375_cfcce7e3.jpg"
+  },
+  "source": {
+   "title": "Ramanagara",
+   "url": "https://en.wikipedia.org/wiki/Ramanagara"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "كانت هذه التلال الصخرية قرب بنغالور أرض قطاع الطرق في أي فيلم هندي شهير من عام 1975؟",
+   "options": [
+    "الشعلة",
+    "ديوار",
+    "دون",
+    "الهند الأم"
+   ],
+   "correct_answer": "الشعلة",
+   "acceptable_answers": [],
+   "explanation": "صُوّر فيلم «الشعلة» (1975) من بطولة أميتاب باتشان ودارمندرا في راماناغارا، وتُعرف التلال أيضًا باسم «تلال شولاي».",
+   "hint": "زعيم العصابة في الفيلم اسمه غابار سينغ.",
+   "bonus": {
+    "question": "عرضت إحدى دور السينما في مومباي هذا الفيلم لأكثر من خمس سنوات.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "استمر عرضه أكثر من خمس سنوات في سينما مينرفا في مومباي."
+   }
+  }
+ },
+ {
+  "id": "P0001376",
+  "points": 500,
+  "subject": "Raj Mandir Cinema",
+  "type": "text",
+  "question": "This pink cinema opened in 1976 and became a symbol of its city. Which Indian city is it?",
+  "options": [],
+  "correct_answer": "Jaipur",
+  "acceptable_answers": [
+   "Jaypur",
+   "Jaipur, Rajasthan"
+  ],
+  "explanation": "Raj Mandir opened in 1976 in Jaipur, Rajasthan. Its shape is often compared to a meringue, and many Hindi films had their premiere here.",
+  "hint": "It is the capital of Rajasthan, the land of maharajas.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Behind this wide front there are twelve separate screens.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Raj Mandir has only one screen. It has been called the largest single-screen cinema in Asia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Chainwit.",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jaipur_Raj_Mandir_Cinema_15-07-2022_(img2).jpg",
+   "focus": [
+    0.25,
+    0.47
+   ],
+   "file": "P0001376_6d0f7c99.jpg"
+  },
+  "source": {
+   "title": "Raj Mandir Cinema",
+   "url": "https://en.wikipedia.org/wiki/Raj_Mandir_Cinema"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "افتُتحت هذه السينما الوردية عام 1976 وصارت رمزًا لمدينتها. ما هذه المدينة الهندية؟",
+   "options": [],
+   "correct_answer": "جايبور",
+   "acceptable_answers": [
+    "جيبور",
+    "جايبر",
+    "Jaipur"
+   ],
+   "explanation": "افتُتحت سينما راج ماندير عام 1976 في جايبور بولاية راجستان، ويُشبَّه شكلها بحلوى المارينغ، وشهدت العروض الأولى لكثير من الأفلام الهندية.",
+   "hint": "هي عاصمة راجستان، أرض المهراجات.",
+   "bonus": {
+    "question": "خلف هذه الواجهة العريضة اثنتا عشرة قاعة عرض.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "في راج ماندير شاشة واحدة فقط، وقد وُصفت بأنها أكبر سينما ذات شاشة واحدة في آسيا."
+   }
+  }
+ },
+ {
+  "id": "P0001377",
+  "points": 500,
+  "subject": "Kinetoscope parlor",
+  "type": "multiple_choice",
+  "question": "Edison's name is on these film machines of the 1890s. Which employee did most of the work on them?",
+  "options": [
+   "Nikola Tesla",
+   "Louis Le Prince",
+   "Edwin S. Porter",
+   "William Dickson"
+  ],
+  "correct_answer": "William Dickson",
+  "acceptable_answers": [],
+  "explanation": "William Kennedy Laurie Dickson largely developed the Kinetoscope in Edison's laboratory between 1889 and 1892.",
+  "hint": "He shares his first name with Shakespeare.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The first paying public saw these machines in Paris.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The first commercial showing opened in New York City on 14 April 1894, with ten films.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 810,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:KinetoscopeParlorbis.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "file": "P0001377_f5a8ad1c.jpg"
+  },
+  "source": {
+   "title": "Kinetoscope",
+   "url": "https://en.wikipedia.org/wiki/Kinetoscope"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "اسم إديسون مكتوب على أجهزة الأفلام هذه من تسعينيات القرن التاسع عشر. أي موظف لديه قام بمعظم العمل عليها؟",
+   "options": [
+    "نيكولا تسلا",
+    "لوي لو برنس",
+    "إدوين بورتر",
+    "ويليام ديكسون"
+   ],
+   "correct_answer": "ويليام ديكسون",
+   "acceptable_answers": [],
+   "explanation": "طوّر ويليام كينيدي لوري ديكسون معظم جهاز «الكينيتوسكوب» في مختبر إديسون بين عامي 1889 و1892.",
+   "hint": "يشترك مع شكسبير في الاسم الأول.",
+   "bonus": {
+    "question": "شاهد أول جمهور دافع للتذاكر هذه الأجهزة في باريس.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "افتُتح أول عرض تجاري في نيويورك في 14 أبريل 1894 بعشرة أفلام."
+   }
+  }
  }
 ]

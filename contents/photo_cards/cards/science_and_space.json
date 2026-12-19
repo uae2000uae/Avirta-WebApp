@@ -3623,5 +3623,1837 @@
     "explanation": "مدار تريتون تراجعي، وهذا دليل على أنه أُسر على الأرجح من حزام كايبر."
    }
   }
+ },
+ {
+  "id": "P0001503",
+  "points": 300,
+  "subject": "Dry ice",
+  "type": "multiple_choice",
+  "question": "This smoking white block is not frozen water. What is it made of?",
+  "options": [
+   "Nitrogen",
+   "Carbon dioxide",
+   "Oxygen",
+   "Helium"
+  ],
+  "correct_answer": "Carbon dioxide",
+  "acceptable_answers": [],
+  "explanation": "It is dry ice, the solid form of carbon dioxide. At normal air pressure it turns straight from a solid into a gas, without melting.",
+  "hint": "It is the same gas that makes the bubbles in soft drinks.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is dry ice mostly used for?",
+   "options": [
+    "Cooling things",
+    "Cleaning glass",
+    "Making paint",
+    "Softening water"
+   ],
+   "correct_answer": "Cooling things",
+   "acceptable_answers": [],
+   "explanation": "Dry ice is used mainly as a cooling agent, for example to keep frozen food cold. It leaves no puddle behind.",
+   "points": 100
+  },
+  "photo": {
+   "width": 847,
+   "height": 647,
+   "author": "KarolinaHalatek",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dry_Ice_1_(cropped).jpg",
+   "focus": [
+    0.07,
+    0.07
+   ],
+   "file": "P0001503_7a315544.jpg"
+  },
+  "source": {
+   "title": "Dry ice",
+   "url": "https://en.wikipedia.org/wiki/Dry_ice"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:56",
+  "ar": {
+   "question": "هذه الكتلة البيضاء التي يتصاعد منها البخار ليست ماءً متجمداً. مم تتكون؟",
+   "options": [
+    "النيتروجين",
+    "ثاني أكسيد الكربون",
+    "الأكسجين",
+    "الهيليوم"
+   ],
+   "correct_answer": "ثاني أكسيد الكربون",
+   "acceptable_answers": [],
+   "explanation": "إنها الثلج الجاف، وهو ثاني أكسيد الكربون في حالته الصلبة. ويتحول عند الضغط الجوي العادي من صلب إلى غاز مباشرة دون أن يذوب.",
+   "hint": "هو الغاز نفسه الذي يصنع الفقاعات في المشروبات الغازية.",
+   "bonus": {
+    "question": "فيمَ يُستخدم الثلج الجاف أساساً؟",
+    "options": [
+     "التبريد",
+     "تنظيف الزجاج",
+     "صناعة الدهانات",
+     "معالجة المياه"
+    ],
+    "correct_answer": "التبريد",
+    "acceptable_answers": [],
+    "explanation": "يُستخدم الثلج الجاف أساساً في التبريد، مثل حفظ الأطعمة المجمدة، ولا يترك وراءه ماءً."
+   }
+  }
+ },
+ {
+  "id": "P0001504",
+  "points": 300,
+  "subject": "Amber",
+  "type": "multiple_choice",
+  "question": "An ant was trapped in this golden \"stone\" long ago. What did the stone start out as?",
+  "options": [
+   "Melted sand",
+   "Sea salt",
+   "Tree resin",
+   "Wild honey"
+  ],
+  "correct_answer": "Tree resin",
+  "acceptable_answers": [],
+  "explanation": "Amber is fossilized tree resin. The resin begins soft and sticky, so small animals and bits of plants can get stuck inside it.",
+  "hint": "It was once soft and sticky, and it came out of something that grows.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Amber has been valued for its colour and beauty since the Stone Age.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "People have prized amber since Neolithic times, the last part of the Stone Age, and it is still used in jewellery.",
+   "points": 100
+  },
+  "photo": {
+   "width": 682,
+   "height": 1024,
+   "author": "Anders L. Damgaard - www.amber-inclusions.dk - Baltic-amber-beetle",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amber2.jpg",
+   "focus": [
+    0.46,
+    0.46
+   ],
+   "file": "P0001504_4d92573c.jpg"
+  },
+  "source": {
+   "title": "Amber",
+   "url": "https://en.wikipedia.org/wiki/Amber"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "حُبست نملة داخل هذا \"الحجر\" الذهبي منذ زمن بعيد. ماذا كان هذا الحجر في الأصل؟",
+   "options": [
+    "رملاً منصهراً",
+    "ملح بحر",
+    "راتنج أشجار",
+    "عسلاً برياً"
+   ],
+   "correct_answer": "راتنج أشجار",
+   "acceptable_answers": [],
+   "explanation": "الكهرمان هو راتنج أشجار متحجر. يكون الراتنج في البداية طرياً ولزجاً، فتعلق فيه حيوانات صغيرة وأجزاء من النباتات.",
+   "hint": "كان في البداية طرياً ولزجاً، وخرج من شيء ينمو.",
+   "bonus": {
+    "question": "يقدّر الناس الكهرمان للونه وجماله منذ العصر الحجري.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أحب الناس الكهرمان منذ العصر الحجري الحديث، وما زال يُستخدم في الحلي حتى اليوم."
+   }
+  }
+ },
+ {
+  "id": "P0001505",
+  "points": 300,
+  "subject": "International Prototype of the Kilogram",
+  "type": "text",
+  "question": "For 130 years, until 2019, the small metal cylinder under this glass defined a unit. Which unit?",
+  "options": [],
+  "correct_answer": "Kilogram",
+  "acceptable_answers": [
+   "The kilogram",
+   "Kilo",
+   "Kg",
+   "Kilogramme",
+   "The kilo"
+  ],
+  "explanation": "This is the International Prototype of the Kilogram, made of platinum and iridium. In 2019 a definition based on physical constants replaced it.",
+  "hint": "You use this unit at the market and on the bathroom scale.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Near which city is this cylinder locked in a vault?",
+   "options": [
+    "London",
+    "Geneva",
+    "Paris",
+    "Vienna"
+   ],
+   "correct_answer": "Paris",
+   "acceptable_answers": [],
+   "explanation": "It is kept in a basement vault in Saint-Cloud, on the outskirts of Paris. Three different keys are needed to open it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 824,
+   "height": 1024,
+   "author": "BIPM",
+   "license": "CC BY-SA 3.0 igo",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:International_prototype_of_the_kilogram_aka_Le_Grand_K.jpg",
+   "focus": [
+    0.49,
+    0.72
+   ],
+   "file": "P0001505_11a16421.jpg"
+  },
+  "source": {
+   "title": "International Prototype of the Kilogram",
+   "url": "https://en.wikipedia.org/wiki/International_Prototype_of_the_Kilogram"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "طوال 130 عاماً، وحتى 2019، عرّفت الأسطوانة المعدنية الصغيرة تحت هذا الزجاج وحدة قياس. ما هي؟",
+   "options": [],
+   "correct_answer": "الكيلوغرام",
+   "acceptable_answers": [
+    "كيلوغرام",
+    "الكيلو",
+    "كيلو",
+    "الكيلوجرام",
+    "كيلوجرام",
+    "كجم",
+    "كغ",
+    "Kilogram",
+    "Kg"
+   ],
+   "explanation": "هذا هو النموذج الدولي للكيلوغرام، وهو من البلاتين والإيريديوم. وفي عام 2019 حل محله تعريف يعتمد على ثوابت فيزيائية.",
+   "hint": "تستخدم هذه الوحدة في السوق وعلى ميزان الحمام.",
+   "bonus": {
+    "question": "قرب أي مدينة تُحفظ هذه الأسطوانة في خزنة؟",
+    "options": [
+     "لندن",
+     "جنيف",
+     "باريس",
+     "فيينا"
+    ],
+    "correct_answer": "باريس",
+    "acceptable_answers": [],
+    "explanation": "تُحفظ في قبو في سان كلو على أطراف باريس، ولا يُفتح إلا بثلاثة مفاتيح مختلفة."
+   }
+  }
+ },
+ {
+  "id": "P0001506",
+  "points": 300,
+  "subject": "Ferrofluid",
+  "type": "multiple_choice",
+  "question": "What is mixed into this black liquid, so that it grows spikes above the metal block?",
+  "options": [
+   "Air bubbles",
+   "Salt crystals",
+   "Magnetic particles",
+   "Glass dust"
+  ],
+  "correct_answer": "Magnetic particles",
+  "acceptable_answers": [],
+  "explanation": "This is ferrofluid, a liquid full of tiny magnetic particles. The block below the glass is a magnet.",
+  "hint": "The block under the glass is the same kind of thing that holds notes on a fridge door.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "NASA helped to invent this liquid in 1963. What did it want to move with it?",
+   "options": [
+    "Rocket fuel",
+    "Drinking water",
+    "Moon dust",
+    "Spacesuits"
+   ],
+   "correct_answer": "Rocket fuel",
+   "acceptable_answers": [],
+   "explanation": "The idea was to pull liquid rocket fuel towards a pump in weightlessness, using a magnetic field.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Gregory F. Maxwell PGP : 0xB0413BFA",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ferrofluid_Magnet_under_glass_edit.jpg",
+   "focus": [
+    0.5,
+    0.14
+   ],
+   "file": "P0001506_d0aae12c.jpg"
+  },
+  "source": {
+   "title": "Ferrofluid",
+   "url": "https://en.wikipedia.org/wiki/Ferrofluid"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "ما الذي خُلط بهذا السائل الأسود حتى تنمو فيه أشواك فوق القطعة المعدنية؟",
+   "options": [
+    "فقاعات هواء",
+    "بلورات ملح",
+    "جسيمات مغناطيسية",
+    "غبار زجاج"
+   ],
+   "correct_answer": "جسيمات مغناطيسية",
+   "acceptable_answers": [],
+   "explanation": "هذا سائل مغناطيسي مليء بجسيمات مغناطيسية دقيقة، والقطعة الموجودة تحت الزجاج مغناطيس.",
+   "hint": "القطعة الموجودة تحت الزجاج من نوع الأشياء التي تثبّت الأوراق على باب الثلاجة.",
+   "bonus": {
+    "question": "ساهمت ناسا في ابتكار هذا السائل عام 1963. ما الذي أرادت تحريكه به؟",
+    "options": [
+     "وقود الصواريخ",
+     "ماء الشرب",
+     "غبار القمر",
+     "بدلات الفضاء"
+    ],
+    "correct_answer": "وقود الصواريخ",
+    "acceptable_answers": [],
+    "explanation": "كانت الفكرة جذب وقود الصواريخ السائل نحو المضخة في حالة انعدام الوزن باستخدام مجال مغناطيسي."
+   }
+  }
+ },
+ {
+  "id": "P0001507",
+  "points": 300,
+  "subject": "Mercury (element)",
+  "type": "multiple_choice",
+  "question": "This metal is liquid at normal room temperature. Which metal is it?",
+  "options": [
+   "Tin",
+   "Silver",
+   "Aluminium",
+   "Mercury"
+  ],
+  "correct_answer": "Mercury",
+  "acceptable_answers": [],
+  "explanation": "It is mercury, also known as quicksilver. It is poisonous, so it should never be touched.",
+  "hint": "It used to be the silver line inside old glass thermometers.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This metal never turns solid, however cold it gets.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Mercury does freeze, but its freezing point is the lowest of any metal.",
+   "points": 100
+  },
+  "photo": {
+   "width": 944,
+   "height": 1024,
+   "author": "Bionerd",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pouring_liquid_mercury_bionerd.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001507_f90e58d3.jpg"
+  },
+  "source": {
+   "title": "Mercury (element)",
+   "url": "https://en.wikipedia.org/wiki/Mercury_(element)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "هذا المعدن سائل في درجة حرارة الغرفة العادية. ما هو؟",
+   "options": [
+    "القصدير",
+    "الفضة",
+    "الألمنيوم",
+    "الزئبق"
+   ],
+   "correct_answer": "الزئبق",
+   "acceptable_answers": [],
+   "explanation": "إنه الزئبق، وكان يُعرف بالإنجليزية باسم \"الفضة السريعة\". وهو سام، لذلك لا يجوز لمسه.",
+   "hint": "كان هو الخط الفضي داخل موازين الحرارة الزجاجية القديمة.",
+   "bonus": {
+    "question": "لا يتجمد هذا المعدن أبداً مهما اشتد البرد.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يتجمد الزئبق، لكن درجة تجمده هي الأدنى بين المعادن كلها."
+   }
+  }
+ },
+ {
+  "id": "P0001508",
+  "points": 400,
+  "subject": "Tardigrade",
+  "type": "text",
+  "question": "This tiny eight-legged animal is about half a millimetre long and famously tough. What is it called?",
+  "options": [],
+  "correct_answer": "Tardigrade",
+  "acceptable_answers": [
+   "Tardigrades",
+   "Water bear",
+   "Water bears",
+   "Moss piglet",
+   "Moss piglets"
+  ],
+  "explanation": "It is a tardigrade, also called a water bear. Some species survive extreme heat, cold, pressure, radiation and drying out.",
+  "hint": "Its nickname joins something you drink with a big furry animal.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Tardigrades have survived a trip into open space.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Tardigrades have survived exposure to outer space, which would quickly kill most other animals.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 894,
+   "author": "Schokraie E, Warnken U, Hotz-Wagenblatt A, Grohme MA, Hengherr S, et al. (2012)",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_(white_background).png",
+   "focus": [
+    0.1,
+    0.9
+   ],
+   "file": "P0001508_13f5b577.jpg"
+  },
+  "source": {
+   "title": "Tardigrade",
+   "url": "https://en.wikipedia.org/wiki/Tardigrade"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "هذا الكائن الصغير ذو الأرجل الثماني طوله نحو نصف مليمتر ومشهور بقدرته على التحمل. ما اسمه؟",
+   "options": [],
+   "correct_answer": "بطيء الخطو",
+   "acceptable_answers": [
+    "بطيئات الخطو",
+    "بطيئة الخطو",
+    "بطيء المشية",
+    "بطيئات المشية",
+    "بطيئة المشية",
+    "دب الماء",
+    "دببة الماء",
+    "تارديغراد",
+    "خنزير الطحلب",
+    "Tardigrade",
+    "Water bear"
+   ],
+   "explanation": "إنه بطيء الخطو، ويُسمى أيضاً دب الماء. تتحمل بعض أنواعه الحرارة والبرودة الشديدتين والضغط والإشعاع والجفاف.",
+   "hint": "لقبه يجمع بين شيء نشربه وحيوان كبير كثيف الفراء.",
+   "bonus": {
+    "question": "نجت بطيئات الخطو بعد تعرضها للفضاء الخارجي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "نجت بطيئات الخطو بعد تعرضها للفضاء الخارجي، وهو ما يقتل معظم الحيوانات الأخرى بسرعة."
+   }
+  }
+ },
+ {
+  "id": "P0001509",
+  "points": 400,
+  "subject": "Iron lung",
+  "type": "multiple_choice",
+  "question": "In the 1940s and 1950s, outbreaks of which disease filled hospital wards with machines like this?",
+  "options": [
+   "Malaria",
+   "Smallpox",
+   "Cholera",
+   "Polio"
+  ],
+  "correct_answer": "Polio",
+  "acceptable_answers": [],
+  "explanation": "This is an iron lung. It helped polio patients to breathe when the disease had paralysed their breathing muscles.",
+  "hint": "The disease could paralyse muscles. Vaccines have wiped it out in most of the world.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which part of the patient stayed outside the machine?",
+   "options": [
+    "The head",
+    "The feet",
+    "The arms",
+    "Nothing at all"
+   ],
+   "correct_answer": "The head",
+   "acceptable_answers": [],
+   "explanation": "The body was sealed inside and only the head stayed outside. Changing air pressure in the cylinder moved air in and out of the lungs.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 677,
+   "author": "Photo Credit: Content Providers(s): CDC/GHO/Mary Hilpertshauser",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Iron_lung_CDC.jpg",
+   "focus": [
+    0.8,
+    0.5
+   ],
+   "file": "P0001509_c515530b.jpg"
+  },
+  "source": {
+   "title": "Iron lung",
+   "url": "https://en.wikipedia.org/wiki/Iron_lung"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "في أربعينيات القرن الماضي وخمسينياته، أي مرض ملأ المستشفيات بأجهزة كهذه؟",
+   "options": [
+    "الملاريا",
+    "الجدري",
+    "الكوليرا",
+    "شلل الأطفال"
+   ],
+   "correct_answer": "شلل الأطفال",
+   "acceptable_answers": [],
+   "explanation": "هذه هي الرئة الحديدية، وقد ساعدت مرضى شلل الأطفال على التنفس بعد أن أصاب المرض عضلات التنفس لديهم.",
+   "hint": "كان هذا المرض يعطل العضلات، وقد قضت عليه اللقاحات في معظم أنحاء العالم.",
+   "bonus": {
+    "question": "أي جزء من المريض كان يبقى خارج الجهاز؟",
+    "options": [
+     "الرأس",
+     "القدمان",
+     "الذراعان",
+     "لا شيء"
+    ],
+    "correct_answer": "الرأس",
+    "acceptable_answers": [],
+    "explanation": "كان الجسم يُغلق عليه في الداخل ويبقى الرأس وحده في الخارج، ويدفع تغيّر ضغط الهواء النفَس إلى الرئتين ومنهما."
+   }
+  }
+ },
+ {
+  "id": "P0001510",
+  "points": 400,
+  "subject": "Cave of the Crystals",
+  "type": "multiple_choice",
+  "question": "Miners found this hot cave of giant crystals in April 2000. Which country is it in?",
+  "options": [
+   "Mexico",
+   "Chile",
+   "Argentina",
+   "Spain"
+  ],
+  "correct_answer": "Mexico",
+  "acceptable_answers": [],
+  "explanation": "It is the Cave of the Crystals in Naica, Mexico, 300 metres down. Its largest crystal is 11.4 metres long.",
+  "hint": "The state it lies in has the same name as a tiny breed of dog.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The giant crystals are a form of which common mineral?",
+   "options": [
+    "Rock salt",
+    "Quartz",
+    "Gypsum",
+    "Diamond"
+   ],
+   "correct_answer": "Gypsum",
+   "acceptable_answers": [],
+   "explanation": "They are selenite, which is a crystal form of gypsum.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Alexander Van Driessche",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cristales_cueva_de_Naica.JPG",
+   "focus": [
+    0.78,
+    0.8
+   ],
+   "file": "P0001510_1cc2a1de.jpg"
+  },
+  "source": {
+   "title": "Cave of the Crystals",
+   "url": "https://en.wikipedia.org/wiki/Cave_of_the_Crystals"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "اكتشف عمال منجم هذا الكهف الحار ذا البلورات العملاقة في أبريل 2000. في أي بلد يقع؟",
+   "options": [
+    "المكسيك",
+    "تشيلي",
+    "الأرجنتين",
+    "إسبانيا"
+   ],
+   "correct_answer": "المكسيك",
+   "acceptable_answers": [],
+   "explanation": "إنه كهف البلورات في نايكا بالمكسيك، على عمق 300 متر. ويبلغ طول أكبر بلورة فيه 11.4 متراً.",
+   "hint": "تحمل الولاية التي يقع فيها اسم سلالة كلاب صغيرة جداً.",
+   "bonus": {
+    "question": "البلورات العملاقة نوع من أي معدن شائع؟",
+    "options": [
+     "الملح الصخري",
+     "الكوارتز",
+     "الجبس",
+     "الألماس"
+    ],
+    "correct_answer": "الجبس",
+    "acceptable_answers": [],
+    "explanation": "إنها من السيلينيت، وهو شكل بلوري من الجبس."
+   }
+  }
+ },
+ {
+  "id": "P0001511",
+  "points": 400,
+  "subject": "Elephant clock",
+  "type": "text",
+  "question": "Which engineer of the Islamic world designed this elephant-shaped clock about 800 years ago?",
+  "options": [],
+  "correct_answer": "Al-Jazari",
+  "acceptable_answers": [
+   "Ismail al-Jazari",
+   "Jazari",
+   "Al Jazari",
+   "Aljazari",
+   "Badi al-Zaman al-Jazari"
+  ],
+  "explanation": "Ismail al-Jazari (1136-1206) described the elephant clock in his Book of Knowledge of Ingenious Mechanical Devices.",
+  "hint": "He lived from 1136 to 1206 and wrote a famous book about ingenious mechanical devices.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What made this clock run?",
+   "options": [
+    "Falling sand",
+    "A steel spring",
+    "A burning candle",
+    "Water"
+   ],
+   "correct_answer": "Water",
+   "acceptable_answers": [],
+   "explanation": "The elephant clock was a kind of water clock.",
+   "points": 100
+  },
+  "photo": {
+   "width": 654,
+   "height": 1024,
+   "author": "Al-Jazari",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Al-jazari_elephant_clock.png",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0001511_2bc5744c.jpg"
+  },
+  "source": {
+   "title": "Elephant clock",
+   "url": "https://en.wikipedia.org/wiki/Elephant_clock"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "أي مهندس من العالم الإسلامي صمم هذه الساعة التي على شكل فيل قبل نحو 800 عام؟",
+   "options": [],
+   "correct_answer": "الجزري",
+   "acceptable_answers": [
+    "إسماعيل الجزري",
+    "بديع الزمان الجزري",
+    "ابن الرزاز الجزري",
+    "ابن إسماعيل الجزري",
+    "Al-Jazari",
+    "Jazari"
+   ],
+   "explanation": "وصف إسماعيل الجزري (1136-1206) ساعة الفيل في كتابه عن الحيل الهندسية والآلات المبتكرة.",
+   "hint": "عاش بين عامي 1136 و1206، وألّف كتاباً شهيراً عن الآلات الميكانيكية المبتكرة.",
+   "bonus": {
+    "question": "ما الذي كان يشغّل هذه الساعة؟",
+    "options": [
+     "الرمل المتساقط",
+     "نابض فولاذي",
+     "شمعة مشتعلة",
+     "الماء"
+    ],
+    "correct_answer": "الماء",
+    "acceptable_answers": [],
+    "explanation": "ساعة الفيل نوع من الساعات المائية."
+   }
+  }
+ },
+ {
+  "id": "P0001512",
+  "points": 400,
+  "subject": "Coelacanth",
+  "type": "multiple_choice",
+  "question": "Scientists knew this fish only from fossils, until living ones were caught from 1938 on. Which fish is it?",
+  "options": [
+   "Sturgeon",
+   "Lungfish",
+   "Hagfish",
+   "Coelacanth"
+  ],
+  "correct_answer": "Coelacanth",
+  "acceptable_answers": [],
+  "explanation": "The coelacanth was thought to have died out about 66 million years ago. Then a living one was caught off South Africa.",
+  "hint": "It also lives around the Comoros Islands. It is often called a \"living fossil\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "A second living species of coelacanth was found near Indonesia.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The Indonesian coelacanth was discovered in the late 1990s. The first species lives off Africa.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 576,
+   "author": "Bruce A.S. Henderson",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast,_South_Africa,_on_22_November_2019.png",
+   "focus": [
+    0.2,
+    0.4
+   ],
+   "file": "P0001512_258e714e.jpg"
+  },
+  "source": {
+   "title": "Coelacanth",
+   "url": "https://en.wikipedia.org/wiki/Coelacanth"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "عرف العلماء هذه السمكة من الأحافير فقط، إلى أن صيدت أسماك حية منها منذ عام 1938. ما هي؟",
+   "options": [
+    "الحفش",
+    "السمكة الرئوية",
+    "الجريث",
+    "السيلاكانث"
+   ],
+   "correct_answer": "السيلاكانث",
+   "acceptable_answers": [],
+   "explanation": "ظن العلماء أن السيلاكانث انقرضت قبل نحو 66 مليون سنة، ثم صيدت سمكة حية منها قبالة جنوب أفريقيا.",
+   "hint": "تعيش أيضاً قرب جزر القمر، وكثيراً ما تُسمى \"أحفورة حية\".",
+   "bonus": {
+    "question": "عُثر على نوع ثانٍ حي من السيلاكانث قرب إندونيسيا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "اكتُشف السيلاكانث الإندونيسي في أواخر التسعينيات، أما النوع الأول فيعيش قرب سواحل أفريقيا."
+   }
+  }
+ },
+ {
+  "id": "P0001513",
+  "points": 400,
+  "subject": "Antikythera mechanism",
+  "type": "multiple_choice",
+  "question": "This ancient Greek machine of bronze gears came from a shipwreck. What could it predict?",
+  "options": [
+   "Eclipses",
+   "Earthquakes",
+   "Storms",
+   "Floods"
+  ],
+  "correct_answer": "Eclipses",
+  "acceptable_answers": [],
+  "explanation": "The Antikythera mechanism could predict eclipses and the positions of the Sun and Moon. It is the oldest known analogue computer.",
+  "hint": "Its users turned a handle to learn what would happen in the sky.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which city is this machine kept?",
+   "options": [
+    "Rome",
+    "Istanbul",
+    "London",
+    "Athens"
+   ],
+   "correct_answer": "Athens",
+   "acceptable_answers": [],
+   "explanation": "All its known pieces are in the National Archaeological Museum in Athens. It was found near the Greek island of Antikythera.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Logg Tandy",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Front).webp",
+   "focus": [
+    0.3,
+    0.2
+   ],
+   "file": "P0001513_a2b12732.jpg"
+  },
+  "source": {
+   "title": "Antikythera mechanism",
+   "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "هذه الآلة اليونانية القديمة ذات التروس البرونزية انتُشلت من سفينة غارقة. بماذا كانت تتنبأ؟",
+   "options": [
+    "الكسوف والخسوف",
+    "الزلازل",
+    "العواصف",
+    "الفيضانات"
+   ],
+   "correct_answer": "الكسوف والخسوف",
+   "acceptable_answers": [],
+   "explanation": "كانت آلية أنتيكيثيرا تتنبأ بالكسوف والخسوف ومواقع الشمس والقمر، وهي أقدم حاسوب تناظري معروف.",
+   "hint": "كان مستخدمها يدير مقبضاً ليعرف ما سيحدث في السماء.",
+   "bonus": {
+    "question": "في أي مدينة تُحفظ هذه الآلة؟",
+    "options": [
+     "روما",
+     "إسطنبول",
+     "لندن",
+     "أثينا"
+    ],
+    "correct_answer": "أثينا",
+    "acceptable_answers": [],
+    "explanation": "تُحفظ أجزاؤها المعروفة كلها في المتحف الأثري الوطني في أثينا، وقد عُثر عليها قرب جزيرة أنتيكيثيرا اليونانية."
+   }
+  }
+ },
+ {
+  "id": "P0001514",
+  "points": 400,
+  "subject": "Dmitri Mendeleev",
+  "type": "text",
+  "question": "This Russian chemist predicted elements that nobody had found yet. Who is he?",
+  "options": [],
+  "correct_answer": "Dmitri Mendeleev",
+  "acceptable_answers": [
+   "Mendeleev",
+   "Mendeleyev",
+   "Dmitri Mendeleyev",
+   "Dmitry Mendeleev",
+   "Dimitri Mendeleev"
+  ],
+  "explanation": "Dmitri Mendeleev created a version of the periodic table. With it he predicted germanium, gallium and scandium before they were discovered.",
+  "hint": "He is famous for a table that hangs in almost every chemistry classroom.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A chemical element has been named after him.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The synthetic element mendelevium is named in his honour.",
+   "points": 100
+  },
+  "photo": {
+   "width": 744,
+   "height": 1024,
+   "author": "Original: Unknown author Unknown author Upload: Germansociety2014",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dmitri_Mendeleev.jpg",
+   "focus": [
+    0.48,
+    0.3
+   ],
+   "file": "P0001514_ec9a2e5b.jpg"
+  },
+  "source": {
+   "title": "Dmitri Mendeleev",
+   "url": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "توقّع هذا الكيميائي الروسي وجود عناصر لم يكن أحد قد اكتشفها بعد. من هو؟",
+   "options": [],
+   "correct_answer": "ديمتري مندلييف",
+   "acceptable_answers": [
+    "مندلييف",
+    "ديميتري مندلييف",
+    "دميتري مندلييف",
+    "مندليف",
+    "مندلييڤ",
+    "منديلييف",
+    "Dmitri Mendeleev",
+    "Mendeleev"
+   ],
+   "explanation": "وضع ديمتري مندلييف نسخة من الجدول الدوري، وتوقع بواسطتها الجرمانيوم والغاليوم والسكانديوم قبل اكتشافها.",
+   "hint": "اشتهر بجدول معلّق في كل مختبر كيمياء مدرسي تقريباً.",
+   "bonus": {
+    "question": "سُمي عنصر كيميائي باسمه.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "سُمي العنصر الاصطناعي مندليفيوم تكريماً له."
+   }
+  }
+ },
+ {
+  "id": "P0001515",
+  "points": 400,
+  "subject": "Trilobite",
+  "type": "text",
+  "question": "This sea animal died out long before the dinosaurs did. What is this kind of fossil called?",
+  "options": [],
+  "correct_answer": "Trilobite",
+  "acceptable_answers": [
+   "Trilobites",
+   "A trilobite"
+  ],
+  "explanation": "It is a trilobite. Trilobites lived in the oceans for almost 270 million years, and more than 22,000 species have been described.",
+  "hint": "Count the long parts that run side by side down its body. Its name comes from them.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which group of animals do trilobites belong to?",
+   "options": [
+    "Fish",
+    "Reptiles",
+    "Arthropods",
+    "Corals"
+   ],
+   "correct_answer": "Arthropods",
+   "acceptable_answers": [],
+   "explanation": "Trilobites were arthropods: animals with a hard outer skeleton and jointed legs, like the spiders of today.",
+   "points": 100
+  },
+  "photo": {
+   "width": 798,
+   "height": 1024,
+   "author": "James St. John",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Elrathia_kingii_(fossil_trilobite)_(Wheeler_Formation,_Middle_Cambrian;_House_Range,_western_Utah,_USA)_5.jpg",
+   "focus": [
+    0.5,
+    0.05
+   ],
+   "file": "P0001515_7c0d880b.jpg"
+  },
+  "source": {
+   "title": "Trilobite",
+   "url": "https://en.wikipedia.org/wiki/Trilobite"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "انقرض هذا الحيوان البحري قبل الديناصورات بزمن طويل. ما اسم هذا النوع من الأحافير؟",
+   "options": [],
+   "correct_answer": "ثلاثي الفصوص",
+   "acceptable_answers": [
+    "ثلاثية الفصوص",
+    "ثلاثيات الفصوص",
+    "التريلوبيت",
+    "تريلوبيت",
+    "ترايلوبايت",
+    "Trilobite",
+    "Trilobites"
+   ],
+   "explanation": "إنه ثلاثي الفصوص. عاشت هذه الحيوانات في المحيطات نحو 270 مليون سنة، ووُصف منها أكثر من 22 ألف نوع.",
+   "hint": "يتكون اسمه العربي من كلمتين، وتشير أولاهما إلى عدد أقسام جسمه.",
+   "bonus": {
+    "question": "إلى أي مجموعة من الحيوانات ينتمي هذا الحيوان؟",
+    "options": [
+     "الأسماك",
+     "الزواحف",
+     "المفصليات",
+     "المرجان"
+    ],
+    "correct_answer": "المفصليات",
+    "acceptable_answers": [],
+    "explanation": "كانت ثلاثيات الفصوص من المفصليات، وهي حيوانات ذات هيكل خارجي صلب وأرجل مفصلية، مثل العناكب اليوم."
+   }
+  }
+ },
+ {
+  "id": "P0001516",
+  "points": 400,
+  "subject": "Magdeburg hemispheres",
+  "type": "multiple_choice",
+  "question": "In 1654, teams of horses could not pull these two metal half-spheres apart. What held them together?",
+  "options": [
+   "Strong glue",
+   "Air pressure",
+   "Magnets",
+   "Iron bolts"
+  ],
+  "correct_answer": "Air pressure",
+  "acceptable_answers": [],
+  "explanation": "The air inside had been pumped out, so the air outside pressed the halves together. When air was let in, they came apart easily.",
+  "hint": "It is all around you and is pressing on you right now.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Otto von Guericke, who thought of this show, also had which job in Magdeburg?",
+   "options": [
+    "Blacksmith",
+    "Judge",
+    "Baker",
+    "Mayor"
+   ],
+   "correct_answer": "Mayor",
+   "acceptable_answers": [],
+   "explanation": "Otto von Guericke was both a scientist and the mayor of Magdeburg. He had also invented the air pump he used.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 825,
+   "author": "Gaspar Schott",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Magdeburg.jpg",
+   "focus": [
+    0.5,
+    0.77
+   ],
+   "file": "P0001516_f8044a38.jpg"
+  },
+  "source": {
+   "title": "Magdeburg hemispheres",
+   "url": "https://en.wikipedia.org/wiki/Magdeburg_hemispheres"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "في عام 1654 عجزت مجموعات من الخيول عن فصل نصفي هذه الكرة المعدنية. ما الذي أبقاهما ملتصقين؟",
+   "options": [
+    "غراء قوي",
+    "ضغط الهواء",
+    "مغناطيس",
+    "مسامير حديدية"
+   ],
+   "correct_answer": "ضغط الهواء",
+   "acceptable_answers": [],
+   "explanation": "سُحب الهواء من الداخل، فضغط الهواء الخارجي النصفين معاً. وعندما أُدخل الهواء انفصلا بسهولة.",
+   "hint": "يحيط بك من كل جانب ويضغط عليك الآن.",
+   "bonus": {
+    "question": "صاحب هذا العرض هو أوتو فون غيريكه. ما الوظيفة التي شغلها أيضاً في ماغديبورغ؟",
+    "options": [
+     "حداد",
+     "قاضٍ",
+     "خباز",
+     "رئيس البلدية"
+    ],
+    "correct_answer": "رئيس البلدية",
+    "acceptable_answers": [],
+    "explanation": "كان أوتو فون غيريكه عالماً ورئيساً لبلدية ماغديبورغ، وهو أيضاً مخترع مضخة الهواء التي استخدمها."
+   }
+  }
+ },
+ {
+  "id": "P0001517",
+  "points": 400,
+  "subject": "First medical X-ray",
+  "type": "multiple_choice",
+  "question": "This X-ray from 1895 is one of the first ever made. Whose hand, with a ring on it, does it show?",
+  "options": [
+   "The discoverer's mother",
+   "The discoverer's assistant",
+   "The discoverer's wife",
+   "The discoverer himself"
+  ],
+  "correct_answer": "The discoverer's wife",
+  "acceptable_answers": [],
+  "explanation": "It is the hand of Anna Bertha, the wife of Wilhelm Röntgen. He was the physicist who discovered X-rays.",
+  "hint": "Look at the ring, and think about who is most likely to be at home with a scientist.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In 1901 the discoverer became the first person ever to receive which prize?",
+   "options": [
+    "Nobel Peace Prize",
+    "Nobel Prize in Physics",
+    "Nobel Prize in Medicine",
+    "Nobel Prize in Chemistry"
+   ],
+   "correct_answer": "Nobel Prize in Physics",
+   "acceptable_answers": [],
+   "explanation": "Wilhelm Röntgen received the very first Nobel Prize in Physics in 1901 for discovering X-rays.",
+   "points": 100
+  },
+  "photo": {
+   "width": 712,
+   "height": 1024,
+   "author": "Wilhelm Röntgen",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg",
+   "focus": [
+    0.23,
+    0.38
+   ],
+   "file": "P0001517_6fe1bdc9.jpg"
+  },
+  "source": {
+   "title": "Wilhelm Röntgen",
+   "url": "https://en.wikipedia.org/wiki/Wilhelm_Röntgen"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "هذه الصورة من عام 1895 من أولى صور الأشعة السينية. لمن اليد التي تحمل الخاتم؟",
+   "options": [
+    "والدة المكتشف",
+    "مساعدة المكتشف",
+    "زوجة المكتشف",
+    "المكتشف نفسه"
+   ],
+   "correct_answer": "زوجة المكتشف",
+   "acceptable_answers": [],
+   "explanation": "إنها يد آنا بيرتا زوجة فيلهلم رونتغن، الفيزيائي الذي اكتشف الأشعة السينية.",
+   "hint": "انظر إلى الخاتم، وفكر فيمن يكون غالباً في البيت مع العالِم.",
+   "bonus": {
+    "question": "في عام 1901 أصبح المكتشف أول من ينال جائزة معينة. ما هي؟",
+    "options": [
+     "نوبل للسلام",
+     "نوبل في الفيزياء",
+     "نوبل في الطب",
+     "نوبل في الكيمياء"
+    ],
+    "correct_answer": "نوبل في الفيزياء",
+    "acceptable_answers": [],
+    "explanation": "نال فيلهلم رونتغن أول جائزة نوبل في الفيزياء عام 1901 لاكتشافه الأشعة السينية."
+   }
+  }
+ },
+ {
+  "id": "P0001518",
+  "points": 500,
+  "subject": "Pitch drop experiment",
+  "type": "multiple_choice",
+  "question": "The black material in this funnel looks solid, but it drips about once in several years. What is it?",
+  "options": [
+   "Pitch",
+   "Graphite",
+   "Molten lead",
+   "Rubber"
+  ],
+  "correct_answer": "Pitch",
+  "acceptable_answers": [],
+  "explanation": "It is pitch, such as bitumen. The pitch drop experiment shows that it is really a very thick liquid that flows extremely slowly.",
+  "hint": "A very similar black, sticky material is used to surface roads.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "At which Australian university does this famous experiment stand?",
+   "options": [
+    "Sydney",
+    "Queensland",
+    "Melbourne",
+    "Adelaide"
+   ],
+   "correct_answer": "Queensland",
+   "acceptable_answers": [],
+   "explanation": "It is at the University of Queensland.",
+   "points": 100
+  },
+  "photo": {
+   "width": 680,
+   "height": 1024,
+   "author": "University_of_Queensland_Pitch_drop_experiment.jpg : John Mainstone derivative work: Amada44",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:University_of_Queensland_Pitch_drop_experiment-white_bg.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001518_35b8ed11.jpg"
+  },
+  "source": {
+   "title": "Pitch drop experiment",
+   "url": "https://en.wikipedia.org/wiki/Pitch_drop_experiment"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "تبدو المادة السوداء في هذا القمع صلبة، لكنها تقطر نحو مرة كل عدة سنوات. ما هي؟",
+   "options": [
+    "القار",
+    "الغرافيت",
+    "الرصاص المنصهر",
+    "المطاط"
+   ],
+   "correct_answer": "القار",
+   "acceptable_answers": [],
+   "explanation": "إنها القار، مثل الزفت. وتثبت تجربة قطرة القار أنه في الحقيقة سائل شديد اللزوجة يجري ببطء بالغ.",
+   "hint": "تُستخدم مادة سوداء لزجة شبيهة بها في رصف الطرق.",
+   "bonus": {
+    "question": "في أي جامعة أسترالية توجد هذه التجربة الشهيرة؟",
+    "options": [
+     "سيدني",
+     "كوينزلاند",
+     "ملبورن",
+     "أديلايد"
+    ],
+    "correct_answer": "كوينزلاند",
+    "acceptable_answers": [],
+    "explanation": "توجد في جامعة كوينزلاند."
+   }
+  }
+ },
+ {
+  "id": "P0001519",
+  "points": 500,
+  "subject": "Stromatolite",
+  "type": "multiple_choice",
+  "question": "The wavy layers in this ancient rock were built by living things. Which ones?",
+  "options": [
+   "Corals",
+   "Microbes",
+   "Sea sponges",
+   "Snails"
+  ],
+  "correct_answer": "Microbes",
+  "acceptable_answers": [],
+  "explanation": "This is a stromatolite. Mats of microbes such as cyanobacteria cemented sand together, layer after layer.",
+  "hint": "You would need a microscope to see a single one of the builders.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Structures like this no longer form anywhere on Earth today.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Living stromatolites are rare, but they still exist. The fossil ones record some of the oldest life on Earth.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 722,
+   "author": "Didier Descouens",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Stromatolithe_Pal%C3%A9oarch%C3%A9en_-_MNHT.PAL.2009.10.1.jpg",
+   "focus": [
+    0.65,
+    0.45
+   ],
+   "file": "P0001519_c8090a8a.jpg"
+  },
+  "source": {
+   "title": "Stromatolite",
+   "url": "https://en.wikipedia.org/wiki/Stromatolite"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "الطبقات المتموجة في هذه الصخرة القديمة بنتها كائنات حية. ما هي؟",
+   "options": [
+    "المرجان",
+    "الميكروبات",
+    "الإسفنج البحري",
+    "الحلزون"
+   ],
+   "correct_answer": "الميكروبات",
+   "acceptable_answers": [],
+   "explanation": "هذه صخرة ستروماتوليت، ألصقت فيها طبقات من الميكروبات، مثل البكتيريا الزرقاء، حبيبات الرمل طبقة فوق طبقة.",
+   "hint": "تحتاج إلى مجهر لترى واحداً من هؤلاء البنائين.",
+   "bonus": {
+    "question": "لم تعد مثل هذه التكوينات تنشأ في أي مكان على الأرض اليوم.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "الستروماتوليت الحي نادر لكنه ما زال موجوداً، أما المتحجر منه فيسجل بعضاً من أقدم أشكال الحياة على الأرض."
+   }
+  }
+ },
+ {
+  "id": "P0001520",
+  "points": 500,
+  "subject": "Physarum polycephalum",
+  "type": "multiple_choice",
+  "question": "This bright yellow network is creeping over a dead log. What is it?",
+  "options": [
+   "A lichen",
+   "A moss",
+   "Tree roots",
+   "A slime mold"
+  ],
+  "correct_answer": "A slime mold",
+  "acceptable_answers": [],
+  "explanation": "It is the slime mold Physarum polycephalum. It was once mistaken for a fungus, but it is a kind of amoeba.",
+  "hint": "People once took it for a fungus, but it can creep around and is closer to an amoeba.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Scientists study this organism to learn how living things move.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It is a model organism for research into movement, the growth of cells and how they react to chemicals.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 720,
+   "author": "frankenstoen",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Physarum_polycephalum_plasmodium.jpg",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "file": "P0001520_fa29f4ed.jpg"
+  },
+  "source": {
+   "title": "Physarum polycephalum",
+   "url": "https://en.wikipedia.org/wiki/Physarum_polycephalum"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "تزحف هذه الشبكة الصفراء الزاهية على جذع شجرة ميت. ما هي؟",
+   "options": [
+    "أُشنة",
+    "طحلب",
+    "جذور شجرة",
+    "عفن غروي"
+   ],
+   "correct_answer": "عفن غروي",
+   "acceptable_answers": [],
+   "explanation": "إنها العفن الغروي \"فيزاروم بوليسيفالوم\". ظنها الناس فطراً في الماضي، لكنها نوع من الأميبا.",
+   "hint": "ظنها الناس فطراً في الماضي، لكنها تستطيع الزحف وهي أقرب إلى الأميبا.",
+   "bonus": {
+    "question": "يدرس العلماء هذا الكائن ليفهموا كيف تتحرك الكائنات الحية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "هو كائن نموذجي في أبحاث الحركة ونمو الخلايا واستجابتها للمواد الكيميائية."
+   }
+  }
+ },
+ {
+  "id": "P0001521",
+  "points": 500,
+  "subject": "Diatom",
+  "type": "multiple_choice",
+  "question": "These tiny algae, seen through a microscope, live inside hard, clear cases. What are the cases made of?",
+  "options": [
+   "Chalk",
+   "Silica",
+   "Cellulose",
+   "Chitin"
+  ],
+  "correct_answer": "Silica",
+  "acceptable_answers": [],
+  "explanation": "These are diatoms. Their cell walls are made of silica, and they have been called \"living opals\".",
+  "hint": "Think of sand and window glass.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Dust full of old diatom shells blows from the Sahara and feeds which region?",
+   "options": [
+    "The Alps",
+    "Siberia",
+    "The Amazon basin",
+    "Antarctica"
+   ],
+   "correct_answer": "The Amazon basin",
+   "acceptable_answers": [],
+   "explanation": "Each year about 27 million tons of this dust crosses the Atlantic and fertilizes the Amazon basin.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 673,
+   "author": "Prof. Gordon T. Taylor, Stony Brook University",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Diatoms_through_the_microscope.jpg",
+   "focus": [
+    0.6,
+    0.3
+   ],
+   "file": "P0001521_ba9678e6.jpg"
+  },
+  "source": {
+   "title": "Diatom",
+   "url": "https://en.wikipedia.org/wiki/Diatom"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:57",
+  "ar": {
+   "question": "تعيش هذه الطحالب الدقيقة، التي تُرى بالمجهر، داخل علب صلبة شفافة. مم تتكون هذه العلب؟",
+   "options": [
+    "الطباشير",
+    "السيليكا",
+    "السليلوز",
+    "الكيتين"
+   ],
+   "correct_answer": "السيليكا",
+   "acceptable_answers": [],
+   "explanation": "هذه دياتومات، وجدران خلاياها من السيليكا، وقد وُصفت بأنها \"أوبال حي\".",
+   "hint": "فكر في الرمل وزجاج النوافذ.",
+   "bonus": {
+    "question": "يهب من الصحراء الكبرى غبار مليء بأصداف الدياتومات القديمة. أي منطقة يغذي تربتها؟",
+    "options": [
+     "جبال الألب",
+     "سيبيريا",
+     "حوض الأمازون",
+     "القارة القطبية الجنوبية"
+    ],
+    "correct_answer": "حوض الأمازون",
+    "acceptable_answers": [],
+    "explanation": "يعبر نحو 27 مليون طن من هذا الغبار المحيط الأطلسي كل عام ويخصّب حوض الأمازون."
+   }
+  }
+ },
+ {
+  "id": "P0001522",
+  "points": 500,
+  "subject": "Cherenkov radiation",
+  "type": "multiple_choice",
+  "question": "Water around a nuclear reactor can glow blue like this. Which Soviet physicist is the glow named after?",
+  "options": [
+   "Andrei Sakharov",
+   "Lev Landau",
+   "Pavel Cherenkov",
+   "Pyotr Kapitsa"
+  ],
+  "correct_answer": "Pavel Cherenkov",
+  "acceptable_answers": [],
+  "explanation": "It is called Cherenkov radiation. It appears when charged particles move through water faster than light does in water.",
+  "hint": "It is not Sakharov. He is known for helping to think up the tokamak, a fusion machine.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The cause of this glow is similar to the cause of which other effect?",
+   "options": [
+    "A rainbow",
+    "A sonic boom",
+    "An echo",
+    "A mirage"
+   ],
+   "correct_answer": "A sonic boom",
+   "acceptable_answers": [],
+   "explanation": "A sonic boom comes from something moving faster than sound. This glow comes from particles moving faster than light does in water.",
+   "points": 100
+  },
+  "photo": {
+   "width": 779,
+   "height": 1024,
+   "author": "Argonne National Laboratory",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Advanced_Test_Reactor.jpg",
+   "focus": [
+    0.45,
+    0.65
+   ],
+   "file": "P0001522_cadfaedc.jpg"
+  },
+  "source": {
+   "title": "Cherenkov radiation",
+   "url": "https://en.wikipedia.org/wiki/Cherenkov_radiation"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "قد يتوهج الماء حول المفاعل النووي بهذا اللون الأزرق. إلى أي فيزيائي سوفييتي يُنسب هذا التوهج؟",
+   "options": [
+    "أندريه ساخاروف",
+    "ليف لانداو",
+    "بافل تشيرنكوف",
+    "بيوتر كابيتسا"
+   ],
+   "correct_answer": "بافل تشيرنكوف",
+   "acceptable_answers": [],
+   "explanation": "يُسمى إشعاع تشيرنكوف، ويظهر عندما تتحرك جسيمات مشحونة في الماء أسرع من حركة الضوء فيه.",
+   "hint": "ليس ساخاروف، فقد اشتهر بمشاركته في ابتكار فكرة التوكاماك، وهو جهاز للاندماج النووي.",
+   "bonus": {
+    "question": "سبب هذا التوهج يشبه سبب ظاهرة أخرى. ما هي؟",
+    "options": [
+     "قوس قزح",
+     "دوي اختراق حاجز الصوت",
+     "الصدى",
+     "السراب"
+    ],
+    "correct_answer": "دوي اختراق حاجز الصوت",
+    "acceptable_answers": [],
+    "explanation": "ينتج دوي اختراق حاجز الصوت عن جسم أسرع من الصوت، وينتج هذا التوهج عن جسيمات أسرع من الضوء في الماء."
+   }
+  }
+ },
+ {
+  "id": "P0001523",
+  "points": 500,
+  "subject": "Tunguska event",
+  "type": "text",
+  "question": "A huge explosion in the sky flattened this Siberian forest in 1908. What is the event called?",
+  "options": [],
+  "correct_answer": "Tunguska event",
+  "acceptable_answers": [
+   "Tunguska",
+   "The Tunguska event",
+   "Tunguska explosion",
+   "Tunguska blast",
+   "Tunguska meteor"
+  ],
+  "explanation": "It was the Tunguska event. Scientists think a space rock 50-60 metres wide exploded several kilometres above the ground.",
+  "hint": "It is named after a river in Siberia that begins with \"T\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "Scientists reached the centre of the fallen forest within a few weeks.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Leonid Kulik found the centre of the blast only in 1927, about 19 years later.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 695,
+   "author": "Leonid Kulik, the expedition to the Tunguska event",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tunguska_Ereignis-1.jpg",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "file": "P0001523_d57fd6f8.jpg"
+  },
+  "source": {
+   "title": "Tunguska event",
+   "url": "https://en.wikipedia.org/wiki/Tunguska_event"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "في عام 1908 سوّى انفجار هائل في السماء هذه الغابة السيبيرية بالأرض. ما اسم هذا الحدث؟",
+   "options": [],
+   "correct_answer": "حدث تونغوسكا",
+   "acceptable_answers": [
+    "تونغوسكا",
+    "انفجار تونغوسكا",
+    "نيزك تونغوسكا",
+    "كارثة تونغوسكا",
+    "حادثة تونغوسكا",
+    "تونجوسكا",
+    "حدث تونجوسكا",
+    "انفجار تونجوسكا",
+    "Tunguska event",
+    "Tunguska"
+   ],
+   "explanation": "إنه حدث تونغوسكا. يرجح العلماء أن صخرة فضائية عرضها 50 إلى 60 متراً انفجرت على ارتفاع عدة كيلومترات.",
+   "hint": "سُمي على اسم نهر في سيبيريا يبدأ بحرف التاء.",
+   "bonus": {
+    "question": "وصل العلماء إلى مركز الغابة المدمرة خلال بضعة أسابيع.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لم يحدد ليونيد كوليك مركز الانفجار إلا في عام 1927، أي بعد نحو 19 عاماً."
+   }
+  }
+ },
+ {
+  "id": "P0001524",
+  "points": 500,
+  "subject": "Phobos (moon)",
+  "type": "text",
+  "question": "This battered little moon circles Mars in under eight hours. What is it called?",
+  "options": [],
+  "correct_answer": "Phobos",
+  "acceptable_answers": [
+   "Fobos",
+   "The moon Phobos"
+  ],
+  "explanation": "It is Phobos, the larger of the two moons of Mars. It goes round Mars faster than Mars itself turns.",
+  "hint": "It is named after the Greek god of fear. Think of the word for a strong fear of spiders or heights.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Phobos is slowly getting closer to Mars.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Phobos comes about 2 centimetres closer to Mars each year.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 966,
+   "author": "NASA / JPL-Caltech / University of Arizona",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Phobos_colour_2008.jpg",
+   "focus": [
+    1.0,
+    0.65
+   ],
+   "file": "P0001524_c58b7763.jpg"
+  },
+  "source": {
+   "title": "Phobos (moon)",
+   "url": "https://en.wikipedia.org/wiki/Phobos_(moon)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "يدور هذا القمر الصغير المليء بالفوهات حول المريخ في أقل من ثماني ساعات. ما اسمه؟",
+   "options": [],
+   "correct_answer": "فوبوس",
+   "acceptable_answers": [
+    "فوبس",
+    "Phobos"
+   ],
+   "explanation": "إنه فوبوس، أكبر قمري المريخ، وهو يدور حول المريخ أسرع من دوران المريخ حول نفسه.",
+   "hint": "سُمي على اسم إله الخوف عند الإغريق، ومن اسمه اشتُقت الكلمة التي تصف الخوف الشديد من العناكب أو المرتفعات.",
+   "bonus": {
+    "question": "يقترب فوبوس ببطء من المريخ.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يقترب فوبوس من المريخ نحو سنتيمترين كل عام."
+   }
+  }
+ },
+ {
+  "id": "P0001525",
+  "points": 500,
+  "subject": "The Book of Fixed Stars",
+  "type": "text",
+  "question": "Which astronomer wrote this Arabic book about the constellations, around the year 964?",
+  "options": [],
+  "correct_answer": "Al-Sufi",
+  "acceptable_answers": [
+   "Abd al-Rahman al-Sufi",
+   "Al Sufi",
+   "Sufi",
+   "Azophi",
+   "Abdul Rahman al-Sufi",
+   "Abd al-Rahman as-Sufi",
+   "As-Sufi"
+  ],
+  "explanation": "It is the Book of Fixed Stars by Abd al-Rahman al-Sufi. He joined the star catalogue of Ptolemy with Arab star lore.",
+  "hint": "He was Persian, and his last name starts with \"S\".",
+  "bonus": {
+   "type": "true_false",
+   "question": "The copy that the author wrote with his own hand still exists.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The original manuscript is lost. The book survives only because others copied it later.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 720,
+   "author": "Abd al-Rahman al-Sufi",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Unknown,_Iraq_-_The_Book_of_Fixed_Stars_-_Google_Art_Project_(cropped).jpg",
+   "focus": [
+    0.3,
+    0.8
+   ],
+   "file": "P0001525_b83baaa0.jpg"
+  },
+  "source": {
+   "title": "The Book of Fixed Stars",
+   "url": "https://en.wikipedia.org/wiki/The_Book_of_Fixed_Stars"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "أي فلكي ألّف هذا الكتاب العربي عن صور الكواكب نحو عام 964؟",
+   "options": [],
+   "correct_answer": "عبد الرحمن الصوفي",
+   "acceptable_answers": [
+    "الصوفي",
+    "أبو الحسين الصوفي",
+    "عبدالرحمن الصوفي",
+    "أبو الحسين عبد الرحمن الصوفي",
+    "Al-Sufi",
+    "Abd al-Rahman al-Sufi",
+    "Azophi"
+   ],
+   "explanation": "إنه كتاب صور الكواكب لعبد الرحمن الصوفي، وقد جمع فيه بين فهرس النجوم لبطليموس والمعارف العربية عن النجوم.",
+   "hint": "كان فارسياً، ويبدأ لقبه بحرف الصاد.",
+   "bonus": {
+    "question": "ما زالت النسخة التي كتبها المؤلف بخط يده موجودة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "فُقدت المخطوطة الأصلية، ولم يصلنا الكتاب إلا بفضل نسخ كتبها آخرون لاحقاً."
+   }
+  }
+ },
+ {
+  "id": "P0001526",
+  "points": 500,
+  "subject": "Superconductivity",
+  "type": "text",
+  "question": "Chilled to about -196 °C, this piece floats over magnets. What do we call a material that can do this?",
+  "options": [],
+  "correct_answer": "Superconductor",
+  "acceptable_answers": [
+   "Superconductors",
+   "A superconductor",
+   "Super conductor",
+   "Superconducting material",
+   "Superconductivity"
+  ],
+  "explanation": "It is a superconductor. When cold enough, it has zero electrical resistance and pushes magnetic fields out, so it can float.",
+  "hint": "The name says that it carries electricity extremely well.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What can an electric current do in a loop of this material?",
+   "options": [
+    "Fade within a second",
+    "Flow on and on without power",
+    "Make the loop glow red",
+    "Slowly melt the magnets"
+   ],
+   "correct_answer": "Flow on and on without power",
+   "acceptable_answers": [],
+   "explanation": "With no resistance, a current in such a loop can keep flowing indefinitely without any power source.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Henry Mühlpfordt",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Stickstoff_gek%C3%BChlter_Supraleiter_schwebt_%C3%BCber_Dauermagneten_2009-06-21.jpg",
+   "focus": [
+    0.5,
+    0.68
+   ],
+   "file": "P0001526_011e52dd.jpg"
+  },
+  "source": {
+   "title": "Superconductivity",
+   "url": "https://en.wikipedia.org/wiki/Superconductivity"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "بُرّدت هذه القطعة إلى نحو 196 درجة تحت الصفر فطفت فوق مغانط. ماذا تُسمى المواد القادرة على ذلك؟",
+   "options": [],
+   "correct_answer": "موصل فائق",
+   "acceptable_answers": [
+    "الموصل الفائق",
+    "موصل فائق التوصيل",
+    "الموصلات الفائقة",
+    "موصلات فائقة",
+    "فائق التوصيل",
+    "مادة فائقة التوصيل",
+    "الموصلية الفائقة",
+    "Superconductor"
+   ],
+   "explanation": "إنها موصل فائق. عندما تبرد بما يكفي تنعدم مقاومتها الكهربائية وتطرد المجالات المغناطيسية، فتستطيع أن تطفو.",
+   "hint": "يدل اسمها على أنها تنقل الكهرباء بكفاءة هائلة.",
+   "bonus": {
+    "question": "ماذا يمكن أن يفعل التيار الكهربائي في حلقة من هذه المادة؟",
+    "options": [
+     "يتلاشى خلال ثانية",
+     "يستمر في الجريان دون مصدر طاقة",
+     "يجعل الحلقة تتوهج بالأحمر",
+     "يذيب المغانط ببطء"
+    ],
+    "correct_answer": "يستمر في الجريان دون مصدر طاقة",
+    "acceptable_answers": [],
+    "explanation": "لأن المقاومة معدومة، يمكن أن يستمر التيار في مثل هذه الحلقة إلى أجل غير محدود دون مصدر طاقة."
+   }
+  }
+ },
+ {
+  "id": "P0001527",
+  "points": 500,
+  "subject": "Aerogel",
+  "type": "text",
+  "question": "This ghostly solid is extremely light and hardly lets any heat through. What is it called?",
+  "options": [],
+  "correct_answer": "Aerogel",
+  "acceptable_answers": [
+   "Aerogels",
+   "Silica aerogel",
+   "Aero gel"
+  ],
+  "explanation": "It is an aerogel. It is made by drying a gel so carefully that gas takes the place of the liquid and the shape stays.",
+  "hint": "Its name joins two words: one for what fills it, and one for the soft stuff it is made from.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A material like this can be made only from one substance, silica.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Silica came first, but aerogels can be made from many substances, such as alumina and carbon.",
+   "points": 100
+  },
+  "photo": {
+   "width": 879,
+   "height": 619,
+   "author": "Courtesy NASA/JPL-Caltech",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aerogel_hand.jpg",
+   "focus": [
+    0.15,
+    0.15
+   ],
+   "file": "P0001527_9fbf8cb0.jpg"
+  },
+  "source": {
+   "title": "Aerogel",
+   "url": "https://en.wikipedia.org/wiki/Aerogel"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "هذه المادة الصلبة الشبيهة بالشبح خفيفة للغاية ولا تكاد تمرر الحرارة. ما اسمها؟",
+   "options": [],
+   "correct_answer": "الهلام الهوائي",
+   "acceptable_answers": [
+    "هلام هوائي",
+    "إيروجيل",
+    "الإيروجيل",
+    "ايروجيل",
+    "أيروجيل",
+    "الأيروجيل",
+    "إيروجل",
+    "هلام الهواء",
+    "الجل الهوائي",
+    "Aerogel"
+   ],
+   "explanation": "إنها الهلام الهوائي، ويُصنع بتجفيف هلام بعناية شديدة حتى يحل الغاز محل السائل ويبقى الشكل كما هو.",
+   "hint": "يتكون اسمها من كلمتين: المادة الطرية التي صُنعت منها، وما يملؤها من الداخل.",
+   "bonus": {
+    "question": "لا يمكن صنع مادة كهذه إلا من السيليكا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كانت السيليكا هي الأولى، لكن يمكن صنعها من مواد كثيرة مثل الألومينا والكربون."
+   }
+  }
  }
 ]

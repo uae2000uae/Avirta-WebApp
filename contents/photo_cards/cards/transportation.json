@@ -3379,5 +3379,1784 @@
     "explanation": "كان لها محرك ثنائي الأشواط بأسطوانتين مبرد بالهواء، يُصدر دخانًا كثيرًا."
    }
   }
+ },
+ {
+  "id": "P0001627",
+  "points": 300,
+  "subject": "Queen Elizabeth 2 (QE2)",
+  "type": "text",
+  "question": "This famous liner crossed the Atlantic for decades. In which city did she open as a floating hotel in 2018?",
+  "options": [],
+  "correct_answer": "Dubai",
+  "acceptable_answers": [
+   "Dubai, UAE",
+   "Dubai, United Arab Emirates"
+  ],
+  "explanation": "Queen Elizabeth 2 left service in 2008 and opened to visitors in Dubai, at Mina Rashid, in April 2018.",
+  "hint": "The same city has an artificial island shaped like a palm tree.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which part of the United Kingdom was she built?",
+   "options": [
+    "England",
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "correct_answer": "Scotland",
+   "acceptable_answers": [],
+   "explanation": "She was built by John Brown & Company on the River Clyde in Scotland.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Own work by Balou46 . Cropped by HefePine23",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:VAE-dubai-QE_II_cropped.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001627_f93a74b4.jpg"
+  },
+  "source": {
+   "title": "Queen Elizabeth 2",
+   "url": "https://en.wikipedia.org/wiki/Queen_Elizabeth_2"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "عبرت هذه السفينة الشهيرة المحيط الأطلسي لعقود. في أي مدينة افتُتحت فندقًا عائمًا عام 2018؟",
+   "options": [],
+   "correct_answer": "دبي",
+   "acceptable_answers": [
+    "مدينة دبي",
+    "دبى",
+    "Dubai"
+   ],
+   "explanation": "خرجت \"كوين إليزابيث 2\" من الخدمة عام 2008، واستقبلت الزوار في ميناء راشد بدبي في أبريل 2018.",
+   "hint": "في المدينة نفسها جزيرة صناعية على شكل نخلة.",
+   "bonus": {
+    "question": "في أي جزء من المملكة المتحدة بُنيت؟",
+    "options": [
+     "إنجلترا",
+     "اسكتلندا",
+     "ويلز",
+     "أيرلندا الشمالية"
+    ],
+    "correct_answer": "اسكتلندا",
+    "acceptable_answers": [],
+    "explanation": "بنتها شركة جون براون على نهر كلايد في اسكتلندا."
+   }
+  }
+ },
+ {
+  "id": "P0001628",
+  "points": 300,
+  "subject": "Airbus Beluga",
+  "type": "multiple_choice",
+  "question": "Airbus built this plane to carry huge aircraft parts. Which sea animal is it nicknamed after?",
+  "options": [
+   "The blue whale",
+   "The hammerhead shark",
+   "The beluga whale",
+   "The bottlenose dolphin"
+  ],
+  "correct_answer": "The beluga whale",
+  "acceptable_answers": [],
+  "explanation": "Its official name is Super Transporter, but everybody calls it the Beluga because of its round white head.",
+  "hint": "This animal lives in the Arctic, and it is white.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Airbus built more than 100 planes of this first model.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Only five were built, and they flew wings and fuselage sections between Airbus factories.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "MarcelX42",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg-Finkenwerder_Airport_Airbus_Transport_International_Airbus_A300B4-608ST_F-GSTD_(DSC09656).jpg",
+   "focus": [
+    0.2,
+    0.4
+   ],
+   "edited": "name lettering removed",
+   "file": "P0001628_f5d649ca.jpg"
+  },
+  "source": {
+   "title": "Airbus Beluga",
+   "url": "https://en.wikipedia.org/wiki/Airbus_Beluga"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "صنعت إيرباص هذه الطائرة لنقل أجزاء الطائرات الضخمة. على اسم أي حيوان بحري لُقّبت؟",
+   "options": [
+    "الحوت الأزرق",
+    "قرش المطرقة",
+    "الحوت الأبيض (بيلوغا)",
+    "الدلفين قاروري الأنف"
+   ],
+   "correct_answer": "الحوت الأبيض (بيلوغا)",
+   "acceptable_answers": [],
+   "explanation": "اسمها الرسمي \"سوبر ترانسبورتر\"، لكن الجميع يسميها \"بيلوغا\" بسبب مقدمتها البيضاء المستديرة.",
+   "hint": "يعيش هذا الحيوان في القطب الشمالي ولونه فاتح جدًا.",
+   "bonus": {
+    "question": "صنعت إيرباص أكثر من 100 طائرة من هذا الطراز الأول.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "صُنعت منها خمس طائرات فقط، وكانت تنقل الأجنحة وأجزاء الهيكل بين مصانع إيرباص."
+   }
+  }
+ },
+ {
+  "id": "P0001629",
+  "points": 300,
+  "subject": "Ice resurfacer",
+  "type": "multiple_choice",
+  "question": "This machine smooths the ice in skating rinks. Many people call it by the surname of its inventor. What is it?",
+  "options": [
+   "Zamboni",
+   "Hoover",
+   "Diesel",
+   "Otis"
+  ],
+  "correct_answer": "Zamboni",
+  "acceptable_answers": [],
+  "explanation": "Frank Zamboni developed the first ice resurfacer in 1949, and his name became the everyday word for it.",
+  "hint": "An Italian-sounding surname that starts with the last letter of the English alphabet.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was invented in sunny California.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The first one was developed in Paramount, California, in 1949.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "Myrabella",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Surfaceuse.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001629_f572c065.jpg"
+  },
+  "source": {
+   "title": "Ice resurfacer",
+   "url": "https://en.wikipedia.org/wiki/Ice_resurfacer"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "تُنعّم هذه الآلة الجليد في صالات التزلج، ويسميها كثيرون باسم عائلة مخترعها. ما هو؟",
+   "options": [
+    "زامبوني",
+    "هوفر",
+    "ديزل",
+    "أوتيس"
+   ],
+   "correct_answer": "زامبوني",
+   "acceptable_answers": [],
+   "explanation": "طوّر فرانك زامبوني أول آلة لتسوية الجليد عام 1949، وصار اسمه الكلمة الشائعة لها.",
+   "hint": "اسم عائلة له رنّة إيطالية.",
+   "bonus": {
+    "question": "اختُرعت هذه الآلة في ولاية كاليفورنيا المشمسة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "طُوّرت أول آلة منها في مدينة باراماونت بكاليفورنيا عام 1949."
+   }
+  }
+ },
+ {
+  "id": "P0001630",
+  "points": 300,
+  "subject": "Harrier jump jet",
+  "type": "multiple_choice",
+  "question": "What made this military jet, first developed in the 1960s, so special?",
+  "options": [
+   "It flew without a pilot",
+   "It could land on water",
+   "It was invisible to radar",
+   "It could take off straight up"
+  ],
+  "correct_answer": "It could take off straight up",
+  "acceptable_answers": [],
+  "explanation": "The Harrier can take off and land vertically, so it could work from a forest clearing or even a car park.",
+  "hint": "It did not need a long runway.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is it named after?",
+   "options": [
+    "A bird of prey",
+    "A desert wind",
+    "A Greek god",
+    "A British river"
+   ],
+   "correct_answer": "A bird of prey",
+   "acceptable_answers": [],
+   "explanation": "The plane has the name of a bird of prey, the harrier.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Javier Rodríguez from Palma de Mallorca, España",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Spanish_EAV-8B_Harrier_II%2B_%22Cobra%22_(27448607244)_(cropped).jpg",
+   "focus": [
+    0.75,
+    0.1
+   ],
+   "file": "P0001630_f608b60d.jpg"
+  },
+  "source": {
+   "title": "Harrier jump jet",
+   "url": "https://en.wikipedia.org/wiki/Harrier_jump_jet"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "ما الذي جعل هذه الطائرة العسكرية، التي طُوّرت في الستينيات، مميزة جدًا؟",
+   "options": [
+    "كانت تطير من دون طيار",
+    "كانت تهبط على الماء",
+    "كانت غير مرئية للرادار",
+    "كانت تقلع عموديًا"
+   ],
+   "correct_answer": "كانت تقلع عموديًا",
+   "acceptable_answers": [],
+   "explanation": "تستطيع طائرة هارير الإقلاع والهبوط عموديًا، فكان بإمكانها العمل من ساحة في غابة أو حتى من موقف سيارات.",
+   "hint": "لم تكن بحاجة إلى مدرج طويل.",
+   "bonus": {
+    "question": "على اسم ماذا سُميت؟",
+    "options": [
+     "طائر جارح",
+     "ريح صحراوية",
+     "إله إغريقي",
+     "نهر بريطاني"
+    ],
+    "correct_answer": "طائر جارح",
+    "acceptable_answers": [],
+    "explanation": "تحمل الطائرة اسم طائر جارح يُسمى بالإنجليزية \"هارير\"."
+   }
+  }
+ },
+ {
+  "id": "P0001631",
+  "points": 300,
+  "subject": "Laufmaschine (dandy horse)",
+  "type": "multiple_choice",
+  "question": "This \"running machine\" of 1817 is regarded as the first bicycle. How did riders make it go?",
+  "options": [
+   "By turning a handle",
+   "By pushing the ground with their feet",
+   "By raising a small sail",
+   "By tying it to a horse"
+  ],
+  "correct_answer": "By pushing the ground with their feet",
+  "acceptable_answers": [],
+  "explanation": "It had no pedals. The rider sat on it and pushed with the feet, like a child on a balance bike.",
+  "hint": "Small children still learn to ride in the same way.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Its inventor, Karl Drais, was German.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Baron Karl Drais was a German inventor, and the machine is also called a \"draisine\" after him.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Gun Powder Ma",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Draisine_or_Laufmaschine,_around_1820._Archetype_of_the_Bicycle._Pic_01.jpg",
+   "focus": [
+    0.5,
+    0.32
+   ],
+   "file": "P0001631_e1ea10f5.jpg"
+  },
+  "source": {
+   "title": "Dandy horse",
+   "url": "https://en.wikipedia.org/wiki/Dandy_horse"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "تُعد \"آلة الجري\" هذه من عام 1817 أول دراجة هوائية. كيف كان الراكب يحركها؟",
+   "options": [
+    "بتدوير مقبض",
+    "بدفع الأرض بقدميه",
+    "برفع شراع صغير",
+    "بربطها بحصان"
+   ],
+   "correct_answer": "بدفع الأرض بقدميه",
+   "acceptable_answers": [],
+   "explanation": "لم تكن لها دوّاسات، فكان الراكب يجلس عليها ويدفع بقدميه كما يفعل الطفل على دراجة التوازن.",
+   "hint": "ما زال الأطفال الصغار يتعلمون الركوب بالطريقة نفسها.",
+   "bonus": {
+    "question": "كان مخترعها كارل درايس ألمانيًا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان البارون كارل درايس مخترعًا ألمانيًا، وتُسمى الآلة أيضًا \"درايزين\" نسبة إليه."
+   }
+  }
+ },
+ {
+  "id": "P0001632",
+  "points": 400,
+  "subject": "Vasa",
+  "type": "multiple_choice",
+  "question": "This Swedish warship set sail for the first time in 1628. What happened on that voyage?",
+  "options": [
+   "It caught fire in the harbour",
+   "It sank within minutes",
+   "It was captured by the enemy",
+   "It got lost in the fog"
+  ],
+  "correct_answer": "It sank within minutes",
+  "acceptable_answers": [],
+  "explanation": "The Vasa was too heavy at the top. It sailed only about 1,300 metres in Stockholm before the wind made it sink.",
+  "hint": "The king was certainly not happy with the builders that day.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How long did the ship lie on the seabed before it was raised?",
+   "options": [
+    "33 years",
+    "133 years",
+    "333 years",
+    "633 years"
+   ],
+   "correct_answer": "333 years",
+   "acceptable_answers": [],
+   "explanation": "It sank in 1628 and was raised in 1961, with its hull largely intact.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "JavierKohen",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Vasa_from_the_Bow.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001632_ba77c8af.jpg"
+  },
+  "source": {
+   "title": "Vasa (ship)",
+   "url": "https://en.wikipedia.org/wiki/Vasa_%28ship%29"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "أبحرت هذه السفينة الحربية السويدية لأول مرة عام 1628. ماذا حدث في تلك الرحلة؟",
+   "options": [
+    "احترقت في الميناء",
+    "غرقت خلال دقائق",
+    "استولى عليها العدو",
+    "تاهت في الضباب"
+   ],
+   "correct_answer": "غرقت خلال دقائق",
+   "acceptable_answers": [],
+   "explanation": "كان الجزء العلوي من سفينة \"فاسا\" ثقيلًا جدًا، فلم تبحر سوى نحو 1300 متر في ستوكهولم قبل أن تغرقها الريح.",
+   "hint": "لم يكن الملك راضيًا عن البنّائين في ذلك اليوم بالتأكيد.",
+   "bonus": {
+    "question": "كم بقيت السفينة في قاع البحر قبل انتشالها؟",
+    "options": [
+     "33 سنة",
+     "133 سنة",
+     "333 سنة",
+     "633 سنة"
+    ],
+    "correct_answer": "333 سنة",
+    "acceptable_answers": [],
+    "explanation": "غرقت عام 1628 وانتُشلت عام 1961 وهيكلها سليم إلى حد كبير."
+   }
+  }
+ },
+ {
+  "id": "P0001633",
+  "points": 400,
+  "subject": "Kon-Tiki",
+  "type": "text",
+  "question": "Thor Heyerdahl and his crew crossed an ocean on this simple raft in 1947. Which ocean?",
+  "options": [],
+  "correct_answer": "Pacific Ocean",
+  "acceptable_answers": [
+   "Pacific",
+   "The Pacific",
+   "The Pacific Ocean"
+  ],
+  "explanation": "The Kon-Tiki sailed from South America to the Polynesian islands, across the Pacific.",
+  "hint": "They started in South America and landed in Polynesia.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A film about the voyage won an Oscar.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The 1950 film \"Kon-Tiki\" won the Academy Award for best documentary.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 918,
+   "author": "Bahnfrend",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kon-Tiki,_Kon-Tiki_Museum,_2019_(02).jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "edited": "cropped",
+   "file": "P0001633_29674968.jpg"
+  },
+  "source": {
+   "title": "Kon-Tiki expedition",
+   "url": "https://en.wikipedia.org/wiki/Kon-Tiki_expedition"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "عبر ثور هايردال وطاقمه محيطًا على هذا الطوف البسيط عام 1947. أي محيط؟",
+   "options": [],
+   "correct_answer": "المحيط الهادئ",
+   "acceptable_answers": [
+    "الهادئ",
+    "المحيط الهادي",
+    "الهادي",
+    "الباسيفيك",
+    "Pacific Ocean",
+    "Pacific"
+   ],
+   "explanation": "أبحر الطوف \"كون-تيكي\" من أمريكا الجنوبية إلى جزر بولينيزيا عبر المحيط الهادئ.",
+   "hint": "انطلقوا من أمريكا الجنوبية ووصلوا إلى بولينيزيا.",
+   "bonus": {
+    "question": "فاز فيلم عن هذه الرحلة بجائزة أوسكار.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "فاز فيلم \"كون-تيكي\" عام 1950 بجائزة الأوسكار لأفضل فيلم وثائقي."
+   }
+  }
+ },
+ {
+  "id": "P0001634",
+  "points": 400,
+  "subject": "Hughes H-4 Hercules",
+  "type": "multiple_choice",
+  "question": "This giant flying boat made only one short flight, in 1947. What was it mostly built of?",
+  "options": [
+   "Wood",
+   "Steel",
+   "Aluminium",
+   "Fibreglass"
+  ],
+  "correct_answer": "Wood",
+  "acceptable_answers": [],
+  "explanation": "Aluminium was needed for the war, so the Hughes H-4 Hercules was made almost entirely of birch wood.",
+  "hint": "Metal was hard to get during the war, so the builders used something that grows.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What did its critics nickname it?",
+   "options": [
+    "Silver Swan",
+    "Flying Elephant",
+    "Iron Duck",
+    "Spruce Goose"
+   ],
+   "correct_answer": "Spruce Goose",
+   "acceptable_answers": [],
+   "explanation": "They called it the \"Spruce Goose\", although it was made of birch and not spruce.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 818,
+   "author": "SDASM Archives",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:H-4_Hercules_2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001634_d2a9c7ef.jpg"
+  },
+  "source": {
+   "title": "Hughes H-4 Hercules",
+   "url": "https://en.wikipedia.org/wiki/Hughes_H-4_Hercules"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "قام هذا القارب الطائر العملاق برحلة قصيرة واحدة فقط عام 1947. ممّ صُنع معظمه؟",
+   "options": [
+    "الخشب",
+    "الفولاذ",
+    "الألمنيوم",
+    "الألياف الزجاجية"
+   ],
+   "correct_answer": "الخشب",
+   "acceptable_answers": [],
+   "explanation": "كان الألمنيوم مطلوبًا للحرب، فصُنعت طائرة \"هيوز إتش-4 هرقل\" كلها تقريبًا من خشب البتولا.",
+   "hint": "كان الحصول على المعادن صعبًا في الحرب، فاستخدم الصانعون شيئًا ينمو.",
+   "bonus": {
+    "question": "ما اللقب الذي أطلقه عليها منتقدوها؟",
+    "options": [
+     "البجعة الفضية",
+     "الفيل الطائر",
+     "البطة الحديدية",
+     "الإوزة الخشبية (سبروس غوس)"
+    ],
+    "correct_answer": "الإوزة الخشبية (سبروس غوس)",
+    "acceptable_answers": [],
+    "explanation": "سمّوها \"سبروس غوس\" أي إوزة التنّوب، مع أنها صُنعت من خشب البتولا."
+   }
+  }
+ },
+ {
+  "id": "P0001635",
+  "points": 400,
+  "subject": "Solar Impulse",
+  "type": "text",
+  "question": "This plane runs on sunlight alone. In March 2015 its sister plane set off around the world from which Gulf city?",
+  "options": [],
+  "correct_answer": "Abu Dhabi",
+  "acceptable_answers": [
+   "Abu Dhabi, UAE",
+   "Abudhabi",
+   "Abu Dabi"
+  ],
+  "explanation": "Solar Impulse 2 left Abu Dhabi on 9 March 2015. Bertrand Piccard and André Borschberg took turns to fly it.",
+  "hint": "It is the capital of its country.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The plane in the photo could only fly in daylight.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "In July 2010 it stayed in the air for 26 hours, with nearly nine hours of night flying.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 560,
+   "author": "Brussels Airport",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SolarImpulse_HB-SIA_landing_Brussels_Airport_3-crop.jpg",
+   "focus": [
+    0.2,
+    0.75
+   ],
+   "file": "P0001635_b275384a.jpg"
+  },
+  "source": {
+   "title": "Solar Impulse",
+   "url": "https://en.wikipedia.org/wiki/Solar_Impulse"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "تعمل هذه الطائرة بضوء الشمس وحده. في مارس 2015 انطلقت شقيقتها في رحلة حول العالم من أي مدينة خليجية؟",
+   "options": [],
+   "correct_answer": "أبوظبي",
+   "acceptable_answers": [
+    "أبو ظبي",
+    "ابوظبي",
+    "ابو ظبي",
+    "Abu Dhabi"
+   ],
+   "explanation": "غادرت \"سولار إمبلس 2\" أبوظبي في 9 مارس 2015، وتناوب على قيادتها برتراند بيكار وأندريه بورشبرغ.",
+   "hint": "هي عاصمة دولتها.",
+   "bonus": {
+    "question": "كانت الطائرة التي في الصورة تستطيع الطيران في النهار فقط.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "بقيت في الجو 26 ساعة في يوليو 2010، منها نحو تسع ساعات من الطيران الليلي."
+   }
+  }
+ },
+ {
+  "id": "P0001636",
+  "points": 400,
+  "subject": "Wuppertal Schwebebahn",
+  "type": "text",
+  "question": "Since 1901, trains in this city have hung from their rail instead of running on top. In which country is it?",
+  "options": [],
+  "correct_answer": "Germany",
+  "acceptable_answers": [
+   "Federal Republic of Germany",
+   "Deutschland"
+  ],
+  "explanation": "This is the Schwebebahn in Wuppertal, Germany, the oldest electric elevated railway with hanging cars in the world.",
+  "hint": "The country is also famous for fast motorways without a general speed limit.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What lies below the trains for most of the route?",
+   "options": [
+    "A castle",
+    "A beach",
+    "A river",
+    "An airport"
+   ],
+   "correct_answer": "A river",
+   "acceptable_answers": [],
+   "explanation": "For about 10 of its 13 kilometres the line runs above the river Wupper.",
+   "points": 100
+  },
+  "photo": {
+   "width": 840,
+   "height": 630,
+   "author": "Smiley.toerist",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wuppertal_Schwebebahn_2006_4.jpg",
+   "focus": [
+    0.43,
+    0.63
+   ],
+   "edited": "direction sign removed, cropped",
+   "file": "P0001636_aa65ee98.jpg"
+  },
+  "source": {
+   "title": "Wuppertal Schwebebahn",
+   "url": "https://en.wikipedia.org/wiki/Wuppertal_Schwebebahn"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "منذ عام 1901 تتدلى القطارات في هذه المدينة من السكة بدل أن تسير فوقها. في أي دولة تقع؟",
+   "options": [],
+   "correct_answer": "ألمانيا",
+   "acceptable_answers": [
+    "المانيا",
+    "جمهورية ألمانيا الاتحادية",
+    "Germany"
+   ],
+   "explanation": "هذا هو القطار المعلق في مدينة فوبرتال الألمانية، أقدم قطار كهربائي مرتفع بعربات معلقة في العالم.",
+   "hint": "تشتهر الدولة أيضًا بطرق سريعة ليس عليها حد عام للسرعة.",
+   "bonus": {
+    "question": "ماذا يوجد تحت القطارات في معظم المسار؟",
+    "options": [
+     "قلعة",
+     "شاطئ",
+     "نهر",
+     "مطار"
+    ],
+    "correct_answer": "نهر",
+    "acceptable_answers": [],
+    "explanation": "يمتد نحو 10 كيلومترات من الخط البالغ 13 كيلومترًا فوق نهر فوبر."
+   }
+  }
+ },
+ {
+  "id": "P0001637",
+  "points": 400,
+  "subject": "Bell X-1",
+  "type": "multiple_choice",
+  "question": "In this experimental plane, Chuck Yeager became the first pilot to do what in level flight?",
+  "options": [
+   "Reach space",
+   "Cross the Atlantic",
+   "Fly faster than sound",
+   "Fly upside down"
+  ],
+  "correct_answer": "Fly faster than sound",
+  "acceptable_answers": [],
+  "explanation": "The Bell X-1 was the first piloted aeroplane to go faster than sound in level flight.",
+  "hint": "People on the ground could hear a loud boom.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This plane was powered by a jet engine.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It had a rocket engine, and it was the first of the American X-planes.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bell_X-1_46-062_(in_flight).jpg",
+   "focus": [
+    0.22,
+    0.3
+   ],
+   "file": "P0001637_03459cd9.jpg"
+  },
+  "source": {
+   "title": "Bell X-1",
+   "url": "https://en.wikipedia.org/wiki/Bell_X-1"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "في هذه الطائرة التجريبية، أصبح تشاك ييغر أول طيار يفعل ماذا في طيران أفقي؟",
+   "options": [
+    "يصل إلى الفضاء",
+    "يعبر المحيط الأطلسي",
+    "يطير أسرع من الصوت",
+    "يطير مقلوبًا"
+   ],
+   "correct_answer": "يطير أسرع من الصوت",
+   "acceptable_answers": [],
+   "explanation": "كانت \"بيل إكس-1\" أول طائرة بطيار تتجاوز سرعة الصوت في طيران أفقي.",
+   "hint": "كان الناس على الأرض يستطيعون سماع دويّ قوي.",
+   "bonus": {
+    "question": "كانت هذه الطائرة تعمل بمحرك نفاث.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كان لها محرك صاروخي، وكانت أولى طائرات \"إكس\" التجريبية الأمريكية."
+   }
+  }
+ },
+ {
+  "id": "P0001638",
+  "points": 400,
+  "subject": "Arktika (nuclear icebreaker)",
+  "type": "multiple_choice",
+  "question": "In 1977 this Soviet nuclear-powered ship became the first surface ship to reach which place?",
+  "options": [
+   "Antarctica",
+   "The North Pole",
+   "The wreck of the Titanic",
+   "The Bering Strait"
+  ],
+  "correct_answer": "The North Pole",
+  "acceptable_answers": [],
+  "explanation": "The icebreaker Arktika reached the North Pole on 17 August 1977, and she stayed in service until 2008.",
+  "hint": "Every direction from that place is south.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How thick is the ice that this ship could break?",
+   "options": [
+    "Up to 30 centimetres",
+    "Up to 80 centimetres",
+    "Nearly 3 metres",
+    "More than 15 metres"
+   ],
+   "correct_answer": "Nearly 3 metres",
+   "acceptable_answers": [],
+   "explanation": "Its heavy steel bow could break ice of about 2.8 metres.",
+   "points": 100
+  },
+  "photo": {
+   "width": 928,
+   "height": 696,
+   "author": "Nikolai Zaytsev / Николай Зайцев",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:RIAN_archive_186141_Nuclear_icebreaker_Arktika_(cropped).jpg",
+   "focus": [
+    0.6,
+    0.2
+   ],
+   "file": "P0001638_1df19cad.jpg"
+  },
+  "source": {
+   "title": "Arktika (1972 icebreaker)",
+   "url": "https://en.wikipedia.org/wiki/Arktika_%281972_icebreaker%29"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "في عام 1977 أصبحت هذه السفينة السوفيتية النووية أول سفينة سطح تصل إلى أي مكان؟",
+   "options": [
+    "القارة القطبية الجنوبية",
+    "القطب الشمالي",
+    "حطام سفينة تايتانيك",
+    "مضيق بيرينغ"
+   ],
+   "correct_answer": "القطب الشمالي",
+   "acceptable_answers": [],
+   "explanation": "وصلت كاسحة الجليد \"أركتيكا\" إلى القطب الشمالي في 17 أغسطس 1977، وبقيت في الخدمة حتى عام 2008.",
+   "hint": "كل الاتجاهات من ذلك المكان تشير إلى الجنوب.",
+   "bonus": {
+    "question": "ما سُمك الجليد الذي كانت هذه السفينة تستطيع كسره؟",
+    "options": [
+     "حتى 30 سنتيمترًا",
+     "حتى 80 سنتيمترًا",
+     "نحو 3 أمتار",
+     "أكثر من 15 مترًا"
+    ],
+    "correct_answer": "نحو 3 أمتار",
+    "acceptable_answers": [],
+    "explanation": "كانت مقدمتها الفولاذية الثقيلة تكسر جليدًا سمكه نحو 2.8 متر."
+   }
+  }
+ },
+ {
+  "id": "P0001639",
+  "points": 400,
+  "subject": "Blériot XI",
+  "type": "text",
+  "question": "In 1909 a plane like this made the first aeroplane flight across which stretch of sea?",
+  "options": [],
+  "correct_answer": "English Channel",
+  "acceptable_answers": [
+   "The English Channel",
+   "The Channel",
+   "La Manche",
+   "Strait of Dover"
+  ],
+  "explanation": "Louis Blériot flew his Blériot XI from France to England across the English Channel on 25 July 1909.",
+  "hint": "Today trains run in a tunnel underneath it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "A newspaper then wrote that \"Britain is no longer ...\" what?",
+   "options": [
+    "an empire",
+    "a kingdom",
+    "a friend",
+    "an island"
+   ],
+   "correct_answer": "an island",
+   "acceptable_answers": [],
+   "explanation": "The Daily Express used the headline \"Britain is no longer an Island.\"",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 673,
+   "author": "J.Klank",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bleriot_XI_Thulin_A_1910_a.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001639_df216322.jpg"
+  },
+  "source": {
+   "title": "Blériot XI",
+   "url": "https://en.wikipedia.org/wiki/Bl%C3%A9riot_XI"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "في عام 1909 قامت طائرة كهذه بأول رحلة بالطائرة فوق أي ممر مائي؟",
+   "options": [],
+   "correct_answer": "القناة الإنجليزية",
+   "acceptable_answers": [
+    "بحر المانش",
+    "المانش",
+    "قناة المانش",
+    "القنال الإنجليزي",
+    "القناة الانجليزية",
+    "English Channel"
+   ],
+   "explanation": "طار لويس بليريو بطائرته \"بليريو 11\" من فرنسا إلى إنجلترا فوق القناة الإنجليزية (بحر المانش) في 25 يوليو 1909.",
+   "hint": "تسير اليوم قطارات في نفق تحته.",
+   "bonus": {
+    "question": "كتبت صحيفة حينها: \"بريطانيا لم تعد ...\". ماذا؟",
+    "options": [
+     "إمبراطورية",
+     "مملكة",
+     "صديقة",
+     "جزيرة"
+    ],
+    "correct_answer": "جزيرة",
+    "acceptable_answers": [],
+    "explanation": "كان عنوان صحيفة ديلي إكسبريس: \"بريطانيا لم تعد جزيرة\"."
+   }
+  }
+ },
+ {
+  "id": "P0001640",
+  "points": 400,
+  "subject": "Tupolev Tu-144",
+  "type": "text",
+  "question": "This Soviet supersonic airliner looks very much like its famous rival. What joking nickname did it get?",
+  "options": [],
+  "correct_answer": "Concordski",
+  "acceptable_answers": [
+   "Concordsky",
+   "Konkordski",
+   "Koncordski",
+   "Concordeski",
+   "Concordskiy"
+  ],
+  "explanation": "The Tupolev Tu-144 was nicknamed \"Concordski\". It made its first flight two months before Concorde did.",
+  "hint": "Take the name of the British-French rival and give it a Russian ending.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It carried passengers for more than ten years.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Passenger flights lasted less than seven months, in 1977 and 1978.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 675,
+   "author": "clipperarctic",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tupolev_TU-144_(6060104119).jpg",
+   "focus": [
+    0.0,
+    0.45
+   ],
+   "file": "P0001640_1171da98.jpg"
+  },
+  "source": {
+   "title": "Tupolev Tu-144",
+   "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-144"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "تشبه هذه الطائرة السوفيتية الأسرع من الصوت منافستها الشهيرة كثيرًا. ما اللقب الطريف الذي أُطلق عليها؟",
+   "options": [],
+   "correct_answer": "كونكوردسكي",
+   "acceptable_answers": [
+    "كونكورد سكي",
+    "الكونكوردسكي",
+    "كونكوردسكى",
+    "Concordski"
+   ],
+   "explanation": "لُقّبت \"توبوليف تو-144\" بلقب \"كونكوردسكي\"، وقد طارت أول مرة قبل الكونكورد بشهرين.",
+   "hint": "خذ اسم المنافسة البريطانية الفرنسية وأضف إليه نهاية روسية.",
+   "bonus": {
+    "question": "نقلت هذه الطائرة الركاب لأكثر من عشر سنوات.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "استمرت رحلات الركاب أقل من سبعة أشهر بين عامي 1977 و1978."
+   }
+  }
+ },
+ {
+  "id": "P0001641",
+  "points": 400,
+  "subject": "Bathyscaphe Trieste",
+  "type": "text",
+  "question": "In 1960 two men went down in this vessel to the deepest point of the oceans. In which trench is it?",
+  "options": [],
+  "correct_answer": "Mariana Trench",
+  "acceptable_answers": [
+   "The Mariana Trench",
+   "Marianas Trench",
+   "Mariana",
+   "Challenger Deep"
+  ],
+  "explanation": "Jacques Piccard and Don Walsh reached the bottom of the Mariana Trench, almost 11 kilometres down.",
+  "hint": "It is in the western Pacific near the island of Guam.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was the family link between the designer and the pilot Jacques Piccard?",
+   "options": [
+    "Brothers",
+    "Father and son",
+    "Cousins",
+    "Husband and wife"
+   ],
+   "correct_answer": "Father and son",
+   "acceptable_answers": [],
+   "explanation": "Auguste Piccard designed the Trieste, and his son Jacques piloted it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 824,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "file": "P0001641_6e4ca81a.jpg"
+  },
+  "source": {
+   "title": "Trieste (bathyscaphe)",
+   "url": "https://en.wikipedia.org/wiki/Trieste_%28bathyscaphe%29"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "في عام 1960 نزل رجلان في هذه المركبة إلى أعمق نقطة في المحيطات. في أي خندق تقع؟",
+   "options": [],
+   "correct_answer": "خندق ماريانا",
+   "acceptable_answers": [
+    "ماريانا",
+    "أخدود ماريانا",
+    "خندق ماريانا البحري",
+    "Mariana Trench"
+   ],
+   "explanation": "وصل جاك بيكار ودون والش إلى قاع خندق ماريانا على عمق نحو 11 كيلومترًا.",
+   "hint": "يقع في غرب المحيط الهادئ قرب جزيرة غوام.",
+   "bonus": {
+    "question": "ما صلة القرابة بين مصمم المركبة وقائدها جاك بيكار؟",
+    "options": [
+     "أخوان",
+     "أب وابنه",
+     "ابنا عم",
+     "زوجان"
+    ],
+    "correct_answer": "أب وابنه",
+    "acceptable_answers": [],
+    "explanation": "صمّم أوغست بيكار المركبة \"ترييستي\"، وقادها ابنه جاك."
+   }
+  }
+ },
+ {
+  "id": "P0001642",
+  "points": 500,
+  "subject": "Piaggio Ape",
+  "type": "multiple_choice",
+  "question": "This little Italian three-wheeler comes from the makers of the Vespa, the \"wasp\". What does its name, Ape, mean?",
+  "options": [
+   "Ant",
+   "Monkey",
+   "Butterfly",
+   "Bee"
+  ],
+  "correct_answer": "Bee",
+  "acceptable_answers": [],
+  "explanation": "Ape (say \"AH-peh\") is Italian for bee. Like the insect, the little van is always busy working.",
+  "hint": "Another small flying insect, but this one makes something sweet.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Production of this vehicle ended in the 1960s.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It went on for many decades: the Ape has been built since 1948.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Xhienne",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Piaggio_Vespacar_APE_P400V_MPF.dsc01304.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001642_811468f5.jpg"
+  },
+  "source": {
+   "title": "Piaggio Ape",
+   "url": "https://en.wikipedia.org/wiki/Piaggio_Ape"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "هذه المركبة الإيطالية الصغيرة من صانعي \"فيسبا\" أي الدبور. ماذا يعني اسمها \"آبي\" (Ape)؟",
+   "options": [
+    "نملة",
+    "قرد",
+    "فراشة",
+    "نحلة"
+   ],
+   "correct_answer": "نحلة",
+   "acceptable_answers": [],
+   "explanation": "كلمة \"آبي\" تعني نحلة بالإيطالية، ومثل النحلة تعمل هذه المركبة الصغيرة دائمًا بجد.",
+   "hint": "حشرة طائرة صغيرة أخرى، لكنها تصنع شيئًا حلوًا.",
+   "bonus": {
+    "question": "توقف إنتاج هذه المركبة في الستينيات.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "استمر إنتاجها عقودًا طويلة، فهي تُصنع منذ عام 1948."
+   }
+  }
+ },
+ {
+  "id": "P0001643",
+  "points": 500,
+  "subject": "Sinclair C5",
+  "type": "multiple_choice",
+  "question": "This small electric tricycle of 1985 was a famous flop. What had made its British inventor rich before?",
+  "options": [
+   "Home computers",
+   "Vacuum cleaners",
+   "Racing cars",
+   "Toy trains"
+  ],
+  "correct_answer": "Home computers",
+  "acceptable_answers": [],
+  "explanation": "Clive Sinclair was known for his Sinclair Research home computers. The slow, open C5 did not repeat that success.",
+  "hint": "Children of the 1980s played games on his earlier products.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was its top speed?",
+   "options": [
+    "10 km/h",
+    "24 km/h",
+    "60 km/h",
+    "95 km/h"
+   ],
+   "correct_answer": "24 km/h",
+   "acceptable_answers": [],
+   "explanation": "Its maximum speed was only 24 km/h (15 miles per hour), and the battery ran down quickly.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 998,
+   "author": "Prioryman",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sinclair_C5_with_high_vis_mast.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "file": "P0001643_7a0c5e33.jpg"
+  },
+  "source": {
+   "title": "Sinclair C5",
+   "url": "https://en.wikipedia.org/wiki/Sinclair_C5"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "كانت هذه الدراجة الكهربائية ثلاثية العجلات من عام 1985 فشلًا شهيرًا. ما الذي أغنى مخترعها البريطاني قبلها؟",
+   "options": [
+    "الحواسيب المنزلية",
+    "المكانس الكهربائية",
+    "سيارات السباق",
+    "القطارات اللعبة"
+   ],
+   "correct_answer": "الحواسيب المنزلية",
+   "acceptable_answers": [],
+   "explanation": "اشتهر كلايف سنكلير بحواسيبه المنزلية، لكن مركبة \"سي 5\" البطيئة والمكشوفة للمطر لم تكرر ذلك النجاح.",
+   "hint": "لعب أطفال الثمانينيات على منتجاته السابقة.",
+   "bonus": {
+    "question": "كم كانت سرعتها القصوى؟",
+    "options": [
+     "10 كم/س",
+     "24 كم/س",
+     "60 كم/س",
+     "95 كم/س"
+    ],
+    "correct_answer": "24 كم/س",
+    "acceptable_answers": [],
+    "explanation": "كانت سرعتها القصوى 24 كيلومترًا في الساعة فقط، وكانت بطاريتها تنفد بسرعة."
+   }
+  }
+ },
+ {
+  "id": "P0001644",
+  "points": 500,
+  "subject": "Rutan Voyager",
+  "type": "multiple_choice",
+  "question": "What did this strange plane do in December 1986 that no plane had done before?",
+  "options": [
+   "Land on a moving ship",
+   "Fly over the North Pole",
+   "Carry a car",
+   "Circle the world without refuelling"
+  ],
+  "correct_answer": "Circle the world without refuelling",
+  "acceptable_answers": [],
+  "explanation": "The Voyager flew around the whole world without stopping or refuelling. Dick Rutan and Jeana Yeager were the pilots.",
+  "hint": "Think of Phileas Fogg and his 80 days, but without a single stop.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How long did the flight take?",
+   "options": [
+    "About 2 days",
+    "About 9 days",
+    "About 25 days",
+    "About 60 days"
+   ],
+   "correct_answer": "About 9 days",
+   "acceptable_answers": [],
+   "explanation": "It took off on 14 December and landed a little more than 9 days later.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 803,
+   "author": "NASA Armstrong Flight Research Center / NASA/Thomas Harrop",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voyager_aircraft_return_from_non-stop_trip_around_the_world_(EC87-0029-02).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001644_ef9a4e1f.jpg"
+  },
+  "source": {
+   "title": "Rutan Voyager",
+   "url": "https://en.wikipedia.org/wiki/Rutan_Voyager"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "ماذا فعلت هذه الطائرة الغريبة في ديسمبر 1986 ولم تفعله أي طائرة قبلها؟",
+   "options": [
+    "هبطت على سفينة متحركة",
+    "طارت فوق القطب الشمالي",
+    "نقلت سيارة",
+    "دارت حول العالم دون تزود بالوقود"
+   ],
+   "correct_answer": "دارت حول العالم دون تزود بالوقود",
+   "acceptable_answers": [],
+   "explanation": "دارت طائرة \"فوياجر\" حول العالم كله دون توقف أو تزود بالوقود، وقادها ديك روتان وجينا ييغر.",
+   "hint": "تذكّر فيلياس فوغ ورحلته في 80 يومًا، لكن من دون أي محطة.",
+   "bonus": {
+    "question": "كم استغرقت الرحلة؟",
+    "options": [
+     "نحو يومين",
+     "نحو 9 أيام",
+     "نحو 25 يومًا",
+     "نحو 60 يومًا"
+    ],
+    "correct_answer": "نحو 9 أيام",
+    "acceptable_answers": [],
+    "explanation": "أقلعت في 14 ديسمبر وهبطت بعد أكثر من 9 أيام بقليل."
+   }
+  }
+ },
+ {
+  "id": "P0001645",
+  "points": 500,
+  "subject": "Autogyro",
+  "type": "multiple_choice",
+  "question": "This is an autogyro, not a helicopter. What turns the large rotor on top while it flies?",
+  "options": [
+   "The engine",
+   "The air flowing through it",
+   "An electric motor",
+   "The pilot's pedals"
+  ],
+  "correct_answer": "The air flowing through it",
+  "acceptable_answers": [],
+  "explanation": "The engine only drives the propeller that pushes it forward. The moving air then spins the free rotor and gives lift.",
+  "hint": "Think of a paper windmill in the hand of a running child.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The autogyro was invented by an engineer from which country?",
+   "options": [
+    "Spain",
+    "Brazil",
+    "Sweden",
+    "Japan"
+   ],
+   "correct_answer": "Spain",
+   "acceptable_answers": [],
+   "explanation": "Juan de la Cierva from Spain first flew one in Madrid in January 1923.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Airwolfhound from Hertfordshire, UK",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:AutoGyro_Calidus_-_Shuttleworth_Season_Premiere_2016_(26422815634).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001645_e0b3dc26.jpg"
+  },
+  "source": {
+   "title": "Autogyro",
+   "url": "https://en.wikipedia.org/wiki/Autogyro"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "هذه طائرة \"أوتوجايرو\" وليست مروحية. ما الذي يدير الدوّار الكبير في أعلاها أثناء الطيران؟",
+   "options": [
+    "المحرك",
+    "الهواء المتدفق عبره",
+    "محرك كهربائي",
+    "دوّاسات الطيار"
+   ],
+   "correct_answer": "الهواء المتدفق عبره",
+   "acceptable_answers": [],
+   "explanation": "يدير المحرك المروحة التي تدفعها إلى الأمام فقط، ثم يدوّر الهواء المتحرك الدوّار الحر فيولّد قوة الرفع.",
+   "hint": "تخيّل مروحة ورقية في يد طفل يركض.",
+   "bonus": {
+    "question": "من أي دولة كان المهندس الذي اخترع الأوتوجايرو؟",
+    "options": [
+     "إسبانيا",
+     "البرازيل",
+     "السويد",
+     "اليابان"
+    ],
+    "correct_answer": "إسبانيا",
+    "acceptable_answers": [],
+    "explanation": "طار بها الإسباني خوان دي لا ثييربا أول مرة في مدريد في يناير 1923."
+   }
+  }
+ },
+ {
+  "id": "P0001646",
+  "points": 500,
+  "subject": "Union Pacific Big Boy",
+  "type": "multiple_choice",
+  "question": "Only 25 of these American giants, nicknamed \"Big Boy\", were built in the 1940s. What was their job?",
+  "options": [
+   "Carrying the president",
+   "Pulling fast night expresses",
+   "Hauling goods trains over mountains",
+   "Clearing snow from the tracks"
+  ],
+  "correct_answer": "Hauling goods trains over mountains",
+  "acceptable_answers": [],
+  "explanation": "The Union Pacific Big Boys pulled heavy freight trains over the Wasatch mountains between Utah and Wyoming.",
+  "hint": "Their strength mattered more than their speed.",
+  "bonus": {
+   "type": "true_false",
+   "question": "One of them was repaired and ran under steam again in 2019.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Number 4014 returned to service in 2019 for special excursion trips.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 827,
+   "author": "Association of American Railroads (railroad trade association)/photo by Union Pacific Railroad.",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Union_Pacific_Big_Boy_4000_1941.JPG",
+   "focus": [
+    0.2,
+    0.5
+   ],
+   "file": "P0001646_ac981134.jpg"
+  },
+  "source": {
+   "title": "Union Pacific Big Boy",
+   "url": "https://en.wikipedia.org/wiki/Union_Pacific_Big_Boy"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "صُنعت 25 قاطرة فقط من هذه القاطرات الأمريكية العملاقة \"بيغ بوي\" في الأربعينيات. ما مهمتها؟",
+   "options": [
+    "نقل الرئيس",
+    "جرّ القطارات الليلية السريعة",
+    "جرّ قطارات البضائع عبر الجبال",
+    "إزالة الثلج عن السكة"
+   ],
+   "correct_answer": "جرّ قطارات البضائع عبر الجبال",
+   "acceptable_answers": [],
+   "explanation": "كانت قاطرات \"بيغ بوي\" تجر قطارات البضائع الثقيلة عبر جبال واساتش بين يوتا ووايومنغ.",
+   "hint": "كانت قوتها أهم من سرعتها.",
+   "bonus": {
+    "question": "أُصلحت إحداها وعادت تعمل بالبخار عام 2019.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "عادت القاطرة رقم 4014 إلى العمل عام 2019 في رحلات خاصة."
+   }
+  }
+ },
+ {
+  "id": "P0001647",
+  "points": 500,
+  "subject": "Lun-class ekranoplan",
+  "type": "multiple_choice",
+  "question": "This Soviet giant with wings and eight engines is called an ekranoplan. How did it travel?",
+  "options": [
+   "Gliding just above the water",
+   "Flying high like a normal plane",
+   "Floating on the water like a ship",
+   "Diving like a submarine"
+  ],
+  "correct_answer": "Gliding just above the water",
+  "acceptable_answers": [],
+  "explanation": "It rode on a cushion of air under its wings, about four metres above the waves. This is called the ground effect.",
+  "hint": "It used a trick of the air that only works very close to a flat surface.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Under international rules it counts as a ship, not as an aircraft.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The International Maritime Organization classifies such craft as ships.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 472,
+   "author": "Vyacheslav Bukharov",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lun-class_ekranoplan_(2026-03-18)_-_0_4.jpg",
+   "focus": [
+    0.9,
+    0.62
+   ],
+   "file": "P0001647_72ee674a.jpg"
+  },
+  "source": {
+   "title": "Lun-class ekranoplan",
+   "url": "https://en.wikipedia.org/wiki/Lun-class_ekranoplan"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "يُسمى هذا العملاق السوفيتي ذو الجناحين والمحركات الثمانية \"إكرانوبلان\". كيف كان يتنقل؟",
+   "options": [
+    "منزلقًا فوق سطح الماء مباشرة",
+    "محلّقًا عاليًا كطائرة عادية",
+    "طافيًا على الماء كسفينة",
+    "غائصًا كغواصة"
+   ],
+   "correct_answer": "منزلقًا فوق سطح الماء مباشرة",
+   "acceptable_answers": [],
+   "explanation": "كان يركب وسادة هوائية تحت جناحيه على ارتفاع نحو أربعة أمتار فوق الأمواج، وهذا ما يسمى \"تأثير الأرض\".",
+   "hint": "كان يستغل ظاهرة هوائية لا تحدث إلا قريبًا جدًا من سطح مستوٍ.",
+   "bonus": {
+    "question": "يُعد بحسب القواعد الدولية سفينة لا طائرة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تصنّف المنظمة البحرية الدولية هذا النوع من المركبات ضمن السفن."
+   }
+  }
+ },
+ {
+  "id": "P0001648",
+  "points": 500,
+  "subject": "La Jamais Contente",
+  "type": "multiple_choice",
+  "question": "In 1899 this torpedo-shaped car was the first to drive faster than 100 km/h. What powered it?",
+  "options": [
+   "Steam",
+   "Petrol",
+   "Compressed air",
+   "Electricity"
+  ],
+  "correct_answer": "Electricity",
+  "acceptable_answers": [],
+  "explanation": "La Jamais Contente (here a replica) was a Belgian car with batteries and two electric motors.",
+  "hint": "Many modern cars have gone back to the same idea.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does its French name mean?",
+   "options": [
+    "The Little Rocket",
+    "The Never Satisfied",
+    "The Golden Arrow",
+    "The Fast Lady"
+   ],
+   "correct_answer": "The Never Satisfied",
+   "acceptable_answers": [],
+   "explanation": "La Jamais Contente means \"the never contented one\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jamais_Contente_(1899)_Replique,_Paris_Motor_Show_2018,_IMG_0467.jpg",
+   "focus": [
+    0.75,
+    0.5
+   ],
+   "edited": "small lettering removed",
+   "file": "P0001648_7d9f8999.jpg"
+  },
+  "source": {
+   "title": "La Jamais Contente",
+   "url": "https://en.wikipedia.org/wiki/La_Jamais_Contente"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "في عام 1899 كانت هذه السيارة الشبيهة بالطوربيد أول سيارة تتجاوز 100 كم/س. ما الذي كان يشغّلها؟",
+   "options": [
+    "البخار",
+    "البنزين",
+    "الهواء المضغوط",
+    "الكهرباء"
+   ],
+   "correct_answer": "الكهرباء",
+   "acceptable_answers": [],
+   "explanation": "كانت \"لا جاميه كونتانت\" (وهذه نسخة منها) سيارة بلجيكية تعمل ببطاريات ومحركين كهربائيين.",
+   "hint": "عادت سيارات حديثة كثيرة إلى الفكرة نفسها.",
+   "bonus": {
+    "question": "ماذا يعني اسمها الفرنسي؟",
+    "options": [
+     "الصاروخ الصغير",
+     "التي لا ترضى أبدًا",
+     "السهم الذهبي",
+     "السيدة السريعة"
+    ],
+    "correct_answer": "التي لا ترضى أبدًا",
+    "acceptable_answers": [],
+    "explanation": "تعني عبارة \"لا جاميه كونتانت\" التي لا ترضى أبدًا."
+   }
+  }
+ },
+ {
+  "id": "P0001649",
+  "points": 500,
+  "subject": "Norry (bamboo train)",
+  "type": "text",
+  "question": "People built these little trains themselves and rode them on old railway lines. In which Asian country?",
+  "options": [],
+  "correct_answer": "Cambodia",
+  "acceptable_answers": [
+   "Kingdom of Cambodia",
+   "Kampuchea"
+  ],
+  "explanation": "This is a norry, or bamboo train, from the area around Battambang in Cambodia.",
+  "hint": "The country's flag shows the temple of Angkor Wat.",
+  "bonus": {
+   "type": "true_false",
+   "question": "These simple trains could reach about 50 km/h.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "They ran at up to 50 km/h, faster than the official train service there.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Henry Flower at en.wikipedia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Norrydisassembled01.JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001649_8f1b1326.jpg"
+  },
+  "source": {
+   "title": "Norry",
+   "url": "https://en.wikipedia.org/wiki/Norry"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "صنع الناس هذه القطارات الصغيرة بأنفسهم وركبوها على سكك حديدية قديمة. في أي دولة آسيوية؟",
+   "options": [],
+   "correct_answer": "كمبوديا",
+   "acceptable_answers": [
+    "كامبوديا",
+    "مملكة كمبوديا",
+    "Cambodia"
+   ],
+   "explanation": "هذا هو \"نوري\" أو قطار الخيزران من منطقة باتامبانغ في كمبوديا.",
+   "hint": "يظهر معبد أنغكور وات على علم هذه الدولة.",
+   "bonus": {
+    "question": "كانت هذه القطارات البسيطة تبلغ سرعة نحو 50 كم/س.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كانت سرعتها تصل إلى 50 كم/س، أي أسرع من القطار الرسمي هناك."
+   }
+  }
+ },
+ {
+  "id": "P0001650",
+  "points": 500,
+  "subject": "Chiva bus",
+  "type": "multiple_choice",
+  "question": "Painted buses like this carry people, goods and animals through the mountains of which country?",
+  "options": [
+   "Bolivia",
+   "Colombia",
+   "Chile",
+   "Mexico"
+  ],
+  "correct_answer": "Colombia",
+  "acceptable_answers": [],
+  "explanation": "This is a chiva, a traditional country bus of Colombia. It usually wears the colours of the flag: yellow, blue and red.",
+  "hint": "The colours of its flag are yellow, blue and red, and it is famous for coffee.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the word \"chiva\" mean in Spanish?",
+   "options": [
+    "Parrot",
+    "Rainbow",
+    "Goat",
+    "Grandmother"
+   ],
+   "correct_answer": "Goat",
+   "acceptable_answers": [],
+   "explanation": "Chiva is Spanish for goat. The bus is also called \"escalera\", which means ladder.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Yves Picq",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Silvia_5006a.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001650_e7d9c3b0.jpg"
+  },
+  "source": {
+   "title": "Chiva bus",
+   "url": "https://en.wikipedia.org/wiki/Chiva_bus"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "تنقل حافلات مزخرفة كهذه الناس والبضائع والحيوانات عبر جبال أي دولة؟",
+   "options": [
+    "بوليفيا",
+    "كولومبيا",
+    "تشيلي",
+    "المكسيك"
+   ],
+   "correct_answer": "كولومبيا",
+   "acceptable_answers": [],
+   "explanation": "هذه \"تشيفا\"، الحافلة الريفية التقليدية في كولومبيا، وتُطلى عادة بألوان العلم: الأصفر والأزرق والأحمر.",
+   "hint": "ألوان علمها الأصفر والأزرق والأحمر، وتشتهر بالقهوة.",
+   "bonus": {
+    "question": "ماذا تعني كلمة \"تشيفا\" بالإسبانية؟",
+    "options": [
+     "ببغاء",
+     "قوس قزح",
+     "عنزة",
+     "جدة"
+    ],
+    "correct_answer": "عنزة",
+    "acceptable_answers": [],
+    "explanation": "تعني \"تشيفا\" عنزة بالإسبانية، وتُسمى الحافلة أيضًا \"إسكاليرا\" أي السلّم."
+   }
+  }
+ },
+ {
+  "id": "P0001651",
+  "points": 500,
+  "subject": "SS Great Britain",
+  "type": "multiple_choice",
+  "question": "This ship by Isambard Kingdom Brunel crossed the Atlantic in 1845. She was the first ship of which kind to do so?",
+  "options": [
+   "Wooden paddle steamer",
+   "Sailing clipper",
+   "Iron steamship",
+   "Steel warship"
+  ],
+  "correct_answer": "Iron steamship",
+  "acceptable_answers": [],
+  "explanation": "SS Great Britain was the first iron steamer to cross the Atlantic. It took her 14 days.",
+  "hint": "Think of what her hull is made of and what drove her.",
+  "bonus": {
+   "type": "true_false",
+   "question": "She later carried thousands of emigrants to Australia.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "From 1852 she sailed for many years with emigrants to Australia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 724,
+   "author": "mattbuck ( category )",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bristol_MMB_43_SS_Great_Britain.jpg",
+   "focus": [
+    0.33,
+    0.95
+   ],
+   "edited": "cropped",
+   "file": "P0001651_9421eacf.jpg"
+  },
+  "source": {
+   "title": "SS Great Britain",
+   "url": "https://en.wikipedia.org/wiki/SS_Great_Britain"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:04",
+  "ar": {
+   "question": "عبرت هذه السفينة من تصميم إيزامبارد برونيل الأطلسي عام 1845. كانت أول سفينة من أي نوع تفعل ذلك؟",
+   "options": [
+    "سفينة بخارية خشبية",
+    "سفينة شراعية سريعة",
+    "سفينة بخارية من الحديد",
+    "سفينة حربية من الفولاذ"
+   ],
+   "correct_answer": "سفينة بخارية من الحديد",
+   "acceptable_answers": [],
+   "explanation": "كانت \"إس إس غريت بريتن\" أول سفينة بخارية حديدية تعبر الأطلسي، واستغرقت رحلتها 14 يومًا.",
+   "hint": "فكّر في المادة التي صُنع منها هيكلها وفي ما كان يحركها.",
+   "bonus": {
+    "question": "نقلت لاحقًا آلاف المهاجرين إلى أستراليا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أبحرت منذ عام 1852 سنوات طويلة بالمهاجرين إلى أستراليا."
+   }
+  }
  }
 ]

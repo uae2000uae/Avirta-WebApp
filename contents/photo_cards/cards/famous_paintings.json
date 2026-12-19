@@ -424,5 +424,4953 @@
     "explanation": "يقف فيلاسكيث في يسار اللوحة وهو يعمل على قماشة كبيرة."
    }
   }
+ },
+ {
+  "id": "P0001234",
+  "points": 100,
+  "subject": "The Great Wave off Kanagawa",
+  "type": "text",
+  "question": "This may be the most copied picture of the sea ever made. Which country is it from?",
+  "options": [],
+  "correct_answer": "Japan",
+  "acceptable_answers": [
+   "Nippon"
+  ],
+  "explanation": "The Great Wave off Kanagawa was made by the Japanese artist Hokusai in 1831.",
+  "hint": "The small white mountain in the distance is Mount Fuji.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This picture is an oil painting on canvas.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is a woodblock print, so many copies were made. Only about 100 are thought to survive.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 688,
+   "author": "Katsushika Hokusai",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+   "focus": [
+    0.425,
+    0.275
+   ],
+   "file": "P0001234_f3b0a27f.jpg"
+  },
+  "source": {
+   "title": "The Great Wave off Kanagawa",
+   "url": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "ربما تكون هذه أشهر صورة للبحر في العالم. من أي بلد جاءت؟",
+   "options": [],
+   "correct_answer": "اليابان",
+   "acceptable_answers": [
+    "يابان",
+    "Japan",
+    "Nippon"
+   ],
+   "explanation": "«الموجة العظيمة قبالة كاناغاوا» عمل للفنان الياباني هوكوساي يعود إلى عام 1831.",
+   "hint": "الجبل الأبيض الصغير في الخلفية هو جبل فوجي.",
+   "bonus": {
+    "question": "هذه الصورة لوحة زيتية على قماش.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "إنها مطبوعة بقوالب خشبية، ولذلك صُنعت منها نسخ كثيرة لم يبقَ منها سوى نحو 100 نسخة."
+   }
+  }
+ },
+ {
+  "id": "P0001235",
+  "points": 100,
+  "subject": "Sunflowers",
+  "type": "text",
+  "question": "Van Gogh painted these flowers to decorate his friend's bedroom. Which flowers are they?",
+  "options": [],
+  "correct_answer": "Sunflowers",
+  "acceptable_answers": [
+   "Sunflower",
+   "Sun flowers",
+   "Sun flower"
+  ],
+  "explanation": "Van Gogh painted his vases of sunflowers in Arles, in the south of France, in 1888.",
+  "hint": "People eat their seeds and make cooking oil from them.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which painter was the friend he wanted to impress?",
+   "options": [
+    "Edgar Degas",
+    "Édouard Manet",
+    "Paul Cézanne",
+    "Paul Gauguin"
+   ],
+   "correct_answer": "Paul Gauguin",
+   "acceptable_answers": [],
+   "explanation": "He prepared the guest room of his Yellow House in Arles for Paul Gauguin.",
+   "points": 100
+  },
+  "photo": {
+   "width": 811,
+   "height": 1024,
+   "author": "Vincent van Gogh",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg",
+   "focus": [
+    0.575,
+    0.29
+   ],
+   "file": "P0001235_f6259188.jpg"
+  },
+  "source": {
+   "title": "Sunflowers (Van Gogh series)",
+   "url": "https://en.wikipedia.org/wiki/Sunflowers_(Van_Gogh_series)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "رسم فان غوخ هذه الزهور ليزيّن بها غرفة نوم صديقه. ما هذه الزهور؟",
+   "options": [],
+   "correct_answer": "دوّار الشمس",
+   "acceptable_answers": [
+    "دوار الشمس",
+    "عباد الشمس",
+    "عبّاد الشمس",
+    "زهور عباد الشمس",
+    "زهرة الشمس",
+    "تباع الشمس",
+    "Sunflowers",
+    "Sunflower"
+   ],
+   "explanation": "رسم فان غوخ مزهريات دوّار الشمس في مدينة آرل جنوب فرنسا عام 1888.",
+   "hint": "يأكل الناس بذورها ويصنعون منها زيت الطعام.",
+   "bonus": {
+    "question": "من الرسام الصديق الذي أراد أن يُبهره؟",
+    "options": [
+     "إدغار ديغا",
+     "إدوار مانيه",
+     "بول سيزان",
+     "بول غوغان"
+    ],
+    "correct_answer": "بول غوغان",
+    "acceptable_answers": [],
+    "explanation": "جهّز غرفة الضيوف في بيته الأصفر في آرل لبول غوغان."
+   }
+  }
+ },
+ {
+  "id": "P0001236",
+  "points": 100,
+  "subject": "Vertumnus",
+  "type": "multiple_choice",
+  "question": "Look closely: what is this man's face made of?",
+  "options": [
+   "Gold and jewels",
+   "Sea shells and fish",
+   "Birds and feathers",
+   "Fruit, vegetables and flowers"
+  ],
+  "correct_answer": "Fruit, vegetables and flowers",
+  "acceptable_answers": [],
+  "explanation": "The Italian painter Giuseppe Arcimboldo built this portrait from fruit, vegetables and flowers in 1591.",
+  "hint": "You could cook a soup with parts of him.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This funny face is the portrait of a real emperor.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It shows the Holy Roman Emperor Rudolf II as Vertumnus, a Roman god.",
+   "points": 100
+  },
+  "photo": {
+   "width": 826,
+   "height": 1024,
+   "author": "Giuseppe Arcimboldo",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vertumnus_%C3%A5rstidernas_gud_m%C3%A5lad_av_Giuseppe_Arcimboldo_1591_-_Skoklosters_slott_-_91503.jpg",
+   "focus": [
+    0.5,
+    0.245
+   ],
+   "file": "P0001236_84b4494e.jpg"
+  },
+  "source": {
+   "title": "Vertumnus (Arcimboldo)",
+   "url": "https://en.wikipedia.org/wiki/Vertumnus_(Arcimboldo)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "انظر جيدًا: ممّ يتكوّن وجه هذا الرجل؟",
+   "options": [
+    "ذهب وجواهر",
+    "أصداف وأسماك",
+    "طيور وريش",
+    "فواكه وخضراوات وزهور"
+   ],
+   "correct_answer": "فواكه وخضراوات وزهور",
+   "acceptable_answers": [],
+   "explanation": "كوّن الرسام الإيطالي جوزيبي أرتشيمبولدو هذه الصورة من الفواكه والخضراوات والزهور عام 1591.",
+   "hint": "يمكنك أن تطبخ حساءً من بعض أجزائه.",
+   "bonus": {
+    "question": "هذا الوجه الطريف صورة لإمبراطور حقيقي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "إنه الإمبراطور الروماني المقدس رودولف الثاني في هيئة شخصية أسطورية رومانية."
+   }
+  }
+ },
+ {
+  "id": "P0001237",
+  "points": 100,
+  "subject": "American Gothic",
+  "type": "text",
+  "question": "Grant Wood's serious farmer and his daughter are icons of which country?",
+  "options": [],
+  "correct_answer": "United States",
+  "acceptable_answers": [
+   "USA",
+   "US",
+   "America",
+   "United States of America",
+   "The United States",
+   "The USA",
+   "U.S.A."
+  ],
+  "explanation": "American Gothic was painted in 1930. The house behind them is in Eldon, Iowa.",
+  "hint": "The house in the picture stands in the state of Iowa.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who posed as the farmer?",
+   "options": [
+    "A film actor",
+    "The painter's father",
+    "The painter's dentist",
+    "The mayor of the town"
+   ],
+   "correct_answer": "The painter's dentist",
+   "acceptable_answers": [],
+   "explanation": "He was Byron McKeeby, the Wood family's dentist. The woman was the painter's sister Nan.",
+   "points": 100
+  },
+  "photo": {
+   "width": 847,
+   "height": 1024,
+   "author": "Grant Wood",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_(1930).jpg",
+   "focus": [
+    0.68,
+    0.17
+   ],
+   "file": "P0001237_04bfb6eb.jpg"
+  },
+  "source": {
+   "title": "American Gothic",
+   "url": "https://en.wikipedia.org/wiki/American_Gothic"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "هذا المزارع الجاد وابنته بريشة غرانت وود رمز لأي بلد؟",
+   "options": [],
+   "correct_answer": "الولايات المتحدة",
+   "acceptable_answers": [
+    "أمريكا",
+    "امريكا",
+    "الولايات المتحدة الأمريكية",
+    "أميركا",
+    "الولايات المتحدة الأميركية",
+    "United States",
+    "USA",
+    "America"
+   ],
+   "explanation": "رُسمت لوحة «القوطي الأمريكي» عام 1930، والبيت الظاهر فيها يقع في بلدة إلدون بولاية آيوا.",
+   "hint": "البيت الظاهر في اللوحة يقع في ولاية آيوا.",
+   "bonus": {
+    "question": "من وقف أمام الرسام ليمثّل دور المزارع؟",
+    "options": [
+     "ممثل سينمائي",
+     "والده",
+     "طبيب أسنانه",
+     "عمدة البلدة"
+    ],
+    "correct_answer": "طبيب أسنانه",
+    "acceptable_answers": [],
+    "explanation": "إنه بايرون ماكيبي طبيب أسنان عائلة وود، أما المرأة فهي نان أخت الرسام."
+   }
+  }
+ },
+ {
+  "id": "P0001238",
+  "points": 100,
+  "subject": "Water Lilies",
+  "type": "multiple_choice",
+  "question": "Claude Monet painted this pond about 250 times. Which flowers float on it?",
+  "options": [
+   "Roses",
+   "Water lilies",
+   "Daisies",
+   "Tulips"
+  ],
+  "correct_answer": "Water lilies",
+  "acceptable_answers": [],
+  "explanation": "Monet's Water Lilies are a series of about 250 oil paintings. They kept him busy for the last 31 years of his life.",
+  "hint": "Their round leaves lie flat on the pond.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The pond was in Monet's own garden.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was in the flower garden of his home in Giverny, France.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 984,
+   "author": "Claude Monet",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies_-_1906,_Ryerson.jpg",
+   "focus": [
+    0.5,
+    0.95
+   ],
+   "file": "P0001238_0665bd5b.jpg"
+  },
+  "source": {
+   "title": "Water Lilies (Monet series)",
+   "url": "https://en.wikipedia.org/wiki/Water_Lilies_(Monet_series)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "رسم كلود مونيه هذه البركة نحو 250 مرة. أي زهور تطفو عليها؟",
+   "options": [
+    "الورد",
+    "زنابق الماء",
+    "الأقحوان",
+    "التوليب"
+   ],
+   "correct_answer": "زنابق الماء",
+   "acceptable_answers": [],
+   "explanation": "«زنابق الماء» سلسلة من نحو 250 لوحة زيتية انشغل بها مونيه في آخر 31 عامًا من حياته.",
+   "hint": "أوراقها المستديرة تنبسط على سطح البركة.",
+   "bonus": {
+    "question": "كانت هذه البركة في حديقة مونيه نفسه.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كانت في حديقة بيته في قرية جيفرني بفرنسا."
+   }
+  }
+ },
+ {
+  "id": "P0001239",
+  "points": 100,
+  "subject": "Napoleon Crossing the Alps",
+  "type": "text",
+  "question": "Over which mountains is Napoleon leading his army on this rearing horse?",
+  "options": [],
+  "correct_answer": "The Alps",
+  "acceptable_answers": [
+   "Alps",
+   "Alpes",
+   "Swiss Alps",
+   "The Swiss Alps",
+   "Alps mountains"
+  ],
+  "explanation": "Jacques-Louis David painted Napoleon crossing the Alps by the Great St Bernard Pass, which he did in May 1800.",
+  "hint": "His army was on its way to Italy.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The painting shows the crossing just as it really happened.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is a strongly idealised view, made to show Napoleon as a hero.",
+   "points": 100
+  },
+  "photo": {
+   "width": 858,
+   "height": 1024,
+   "author": "Jacques-Louis David",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Napoleon_at_the_Great_St._Bernard_-_Jacques-Louis_David_-_Google_Cultural_Institute.jpg",
+   "focus": [
+    0.575,
+    0.125
+   ],
+   "file": "P0001239_9cffd1ce.jpg"
+  },
+  "source": {
+   "title": "Napoleon Crossing the Alps",
+   "url": "https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "أي جبال يعبرها نابليون بجيشه على هذا الحصان؟",
+   "options": [],
+   "correct_answer": "جبال الألب",
+   "acceptable_answers": [
+    "الألب",
+    "الالب",
+    "جبال الالب",
+    "The Alps",
+    "Alps"
+   ],
+   "explanation": "رسم جاك لوي دافيد نابليون وهو يعبر جبال الألب من ممر سان برنار الكبير، وقد حدث ذلك في مايو 1800.",
+   "hint": "كان جيشه في طريقه إلى إيطاليا.",
+   "bonus": {
+    "question": "تُظهر اللوحة العبور كما حدث في الواقع تمامًا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "إنها صورة مثالية مبالغ فيها تُظهر نابليون بطلًا."
+   }
+  }
+ },
+ {
+  "id": "P0001240",
+  "points": 100,
+  "subject": "Washington Crossing the Delaware",
+  "type": "multiple_choice",
+  "question": "Which American hero stands in this boat, leading his army across an icy river?",
+  "options": [
+   "George Washington",
+   "Thomas Jefferson",
+   "Benjamin Franklin",
+   "Abraham Lincoln"
+  ],
+  "correct_answer": "George Washington",
+  "acceptable_answers": [],
+  "explanation": "George Washington led his men across the river on the night of 25 December 1776 for a surprise attack. Emanuel Leutze painted it in 1851.",
+  "hint": "The capital of the United States has his name.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which river are they crossing?",
+   "options": [
+    "Hudson",
+    "Delaware",
+    "Potomac",
+    "Mississippi"
+   ],
+   "correct_answer": "Delaware",
+   "acceptable_answers": [],
+   "explanation": "It is the Delaware. After the crossing they won the Battle of Trenton in New Jersey.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 656,
+   "author": "Emanuel Leutze",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Washington_Crossing_the_Delaware_by_Emanuel_Leutze,_MMA-NYC,_1851.jpg",
+   "focus": [
+    0.29,
+    0.29
+   ],
+   "file": "P0001240_0422c9f2.jpg"
+  },
+  "source": {
+   "title": "Washington Crossing the Delaware (1851 paintings)",
+   "url": "https://en.wikipedia.org/wiki/Washington_Crossing_the_Delaware_(1851_paintings)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "أي بطل أمريكي يقف في هذا القارب ويقود جيشه عبر نهر جليدي؟",
+   "options": [
+    "جورج واشنطن",
+    "توماس جيفرسون",
+    "بنجامين فرانكلين",
+    "أبراهام لينكولن"
+   ],
+   "correct_answer": "جورج واشنطن",
+   "acceptable_answers": [],
+   "explanation": "عبر جورج واشنطن النهر برجاله ليلة 25 ديسمبر 1776 في هجوم مفاجئ، ورسم إيمانويل لويتزه المشهد عام 1851.",
+   "hint": "عاصمة الولايات المتحدة تحمل اسمه.",
+   "bonus": {
+    "question": "أي نهر يعبرون؟",
+    "options": [
+     "هدسون",
+     "ديلاوير",
+     "بوتوماك",
+     "ميسيسيبي"
+    ],
+    "correct_answer": "ديلاوير",
+    "acceptable_answers": [],
+    "explanation": "إنه نهر ديلاوير، وبعد العبور انتصروا في معركة ترنتون في نيوجيرسي."
+   }
+  }
+ },
+ {
+  "id": "P0001241",
+  "points": 100,
+  "subject": "A Sunday Afternoon on the Island of La Grande Jatte",
+  "type": "multiple_choice",
+  "question": "Come very close and this whole park is made of thousands of tiny... what?",
+  "options": [
+   "Coloured threads",
+   "Pieces of glass",
+   "Dots of paint",
+   "Paper squares"
+  ],
+  "correct_answer": "Dots of paint",
+  "acceptable_answers": [],
+  "explanation": "Georges Seurat built the scene from small dots of colour. This way of painting is called pointillism.",
+  "hint": "The method is called pointillism.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The park lies on the bank of which river?",
+   "options": [
+    "Seine",
+    "Danube",
+    "Rhine",
+    "Thames"
+   ],
+   "correct_answer": "Seine",
+   "acceptable_answers": [],
+   "explanation": "These are Parisians enjoying a Sunday on an island in the Seine.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Georges Seurat",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg",
+   "focus": [
+    0.35,
+    0.68
+   ],
+   "file": "P0001241_25fa6661.jpg"
+  },
+  "source": {
+   "title": "A Sunday Afternoon on the Island of La Grande Jatte",
+   "url": "https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "إذا اقتربت كثيرًا ستجد أن هذه الحديقة كلها مكوّنة من آلاف...؟",
+   "options": [
+    "الخيوط الملونة",
+    "قطع الزجاج",
+    "نقاط اللون",
+    "مربعات الورق"
+   ],
+   "correct_answer": "نقاط اللون",
+   "acceptable_answers": [],
+   "explanation": "بنى جورج سورا المشهد من نقاط لونية صغيرة، ويُسمى هذا الأسلوب «التنقيطية».",
+   "hint": "يُسمى هذا الأسلوب «التنقيطية».",
+   "bonus": {
+    "question": "على ضفة أي نهر تقع هذه الحديقة؟",
+    "options": [
+     "السين",
+     "الدانوب",
+     "الراين",
+     "التيمز"
+    ],
+    "correct_answer": "السين",
+    "acceptable_answers": [],
+    "explanation": "هؤلاء باريسيون يقضون يوم الأحد على جزيرة في نهر السين."
+   }
+  }
+ },
+ {
+  "id": "P0001242",
+  "points": 100,
+  "subject": "Whistler's Mother",
+  "type": "multiple_choice",
+  "question": "Who is the woman the painter James Whistler shows here?",
+  "options": [
+   "His teacher",
+   "His mother",
+   "His wife",
+   "Queen Victoria"
+  ],
+  "correct_answer": "His mother",
+  "acceptable_answers": [],
+  "explanation": "She is Anna McNeill Whistler, the painter's mother. He painted her in 1871.",
+  "hint": "Nobody knew the painter longer than she did.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Whistler's own title calls it an \"Arrangement in Grey and...\" which colour?",
+   "options": [
+    "Green",
+    "Black",
+    "Gold",
+    "Blue"
+   ],
+   "correct_answer": "Black",
+   "acceptable_answers": [],
+   "explanation": "Its real title is Arrangement in Grey and Black No. 1.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 911,
+   "author": "James McNeill Whistler",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg",
+   "focus": [
+    0.95,
+    0.2
+   ],
+   "file": "P0001242_eb426710.jpg"
+  },
+  "source": {
+   "title": "Whistler's Mother",
+   "url": "https://en.wikipedia.org/wiki/Whistler's_Mother"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "من هذه السيدة التي رسمها الفنان جيمس ويسلر؟",
+   "options": [
+    "معلمته",
+    "والدته",
+    "زوجته",
+    "الملكة فيكتوريا"
+   ],
+   "correct_answer": "والدته",
+   "acceptable_answers": [],
+   "explanation": "إنها آنا ماكنيل ويسلر والدة الرسام، وقد رسمها عام 1871.",
+   "hint": "لم يعرف أحدٌ الرسام أطول مما عرفته هي.",
+   "bonus": {
+    "question": "سمّى ويسلر لوحته «تنسيق باللون الرمادي و...» أي لون؟",
+    "options": [
+     "الأخضر",
+     "الأسود",
+     "الذهبي",
+     "الأزرق"
+    ],
+    "correct_answer": "الأسود",
+    "acceptable_answers": [],
+    "explanation": "عنوانها الأصلي هو «تنسيق بالرمادي والأسود رقم 1»."
+   }
+  }
+ },
+ {
+  "id": "P0001243",
+  "points": 100,
+  "subject": "Lady with an Ermine",
+  "type": "text",
+  "question": "The man who painted this lady also painted the Mona Lisa. Who was he?",
+  "options": [],
+  "correct_answer": "Leonardo da Vinci",
+  "acceptable_answers": [
+   "Leonardo",
+   "Da Vinci",
+   "Leonardo Da Vinci"
+  ],
+  "explanation": "Leonardo da Vinci painted the Lady with an Ermine in Milan around 1490.",
+  "hint": "He was also an inventor who drew flying machines.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "This painting is seen as a national treasure of which country?",
+   "options": [
+    "Austria",
+    "Russia",
+    "Poland",
+    "Spain"
+   ],
+   "correct_answer": "Poland",
+   "acceptable_answers": [],
+   "explanation": "A Polish prince bought it in 1798, and its home is the Czartoryski Museum in Kraków, Poland.",
+   "points": 100
+  },
+  "photo": {
+   "width": 762,
+   "height": 1024,
+   "author": "Leonardo da Vinci",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lady_with_an_Ermine_-_Leonardo_da_Vinci_(adjusted_levels).jpg",
+   "focus": [
+    0.605,
+    0.74
+   ],
+   "edited": "inscription removed",
+   "file": "P0001243_ca3d41e0.jpg"
+  },
+  "source": {
+   "title": "Lady with an Ermine",
+   "url": "https://en.wikipedia.org/wiki/Lady_with_an_Ermine"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "الرجل الذي رسم هذه السيدة رسم الموناليزا أيضًا. من هو؟",
+   "options": [],
+   "correct_answer": "ليوناردو دافنشي",
+   "acceptable_answers": [
+    "ليوناردو دا فينشي",
+    "دافنشي",
+    "ليوناردو",
+    "دا فينشي",
+    "Leonardo da Vinci",
+    "Leonardo",
+    "Da Vinci"
+   ],
+   "explanation": "رسم ليوناردو دافنشي «السيدة مع القاقم» في ميلانو نحو عام 1490.",
+   "hint": "كان مخترعًا أيضًا ورسم آلات للطيران.",
+   "bonus": {
+    "question": "تُعد هذه اللوحة كنزًا وطنيًا لأي بلد؟",
+    "options": [
+     "النمسا",
+     "روسيا",
+     "بولندا",
+     "إسبانيا"
+    ],
+    "correct_answer": "بولندا",
+    "acceptable_answers": [],
+    "explanation": "اشتراها أمير بولندي عام 1798، ومقرها متحف تشارتوريسكي في كراكوف ببولندا."
+   }
+  }
+ },
+ {
+  "id": "P0001244",
+  "points": 100,
+  "subject": "Black Square",
+  "type": "true_false",
+  "question": "This plain black square is a world-famous painting that changed modern art.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Kazimir Malevich painted Black Square in 1915. It opened a new kind of art made only of simple shapes.",
+  "hint": "Its painter called it the \"zero point of painting\".",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many painted versions of it did Malevich make?",
+   "options": [
+    "Only one",
+    "Twenty",
+    "One hundred",
+    "Four"
+   ],
+   "correct_answer": "Four",
+   "acceptable_answers": [],
+   "explanation": "There are four painted versions. Each differs slightly in size and texture.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Kazimir Malevich",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg",
+   "focus": [
+    0.155,
+    0.155
+   ],
+   "file": "P0001244_e540f11a.jpg"
+  },
+  "source": {
+   "title": "Black Square (painting)",
+   "url": "https://en.wikipedia.org/wiki/Black_Square_(painting)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "هذا المربع الأسود البسيط لوحة عالمية الشهرة غيّرت الفن الحديث.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "رسم كازيمير ماليفيتش «المربع الأسود» عام 1915، وافتتح به فنًا جديدًا قوامه الأشكال البسيطة وحدها.",
+   "hint": "وصفها رسامها بأنها «نقطة الصفر في الرسم».",
+   "bonus": {
+    "question": "كم نسخة مرسومة منها أنجز ماليفيتش؟",
+    "options": [
+     "نسخة واحدة فقط",
+     "عشرون نسخة",
+     "مئة نسخة",
+     "أربع نسخ"
+    ],
+    "correct_answer": "أربع نسخ",
+    "acceptable_answers": [],
+    "explanation": "هناك أربع نسخ مرسومة تختلف قليلًا في الحجم والملمس."
+   }
+  }
+ },
+ {
+  "id": "P0001245",
+  "points": 100,
+  "subject": "Café Terrace at Night",
+  "type": "multiple_choice",
+  "question": "What kind of place glows yellow under the stars in this Van Gogh painting?",
+  "options": [
+   "A theatre",
+   "A bakery",
+   "A café",
+   "A railway station"
+  ],
+  "correct_answer": "A café",
+  "acceptable_answers": [],
+  "explanation": "Van Gogh painted Café Terrace at Night in September 1888, outdoors in the town square.",
+  "hint": "People sit at its tables and order a drink.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This scene is in Paris.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is in Arles, in the south of France. The place was later rebuilt to look like the painting.",
+   "points": 100
+  },
+  "photo": {
+   "width": 822,
+   "height": 1024,
+   "author": "Vincent van Gogh",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_(Place_du_Forum)_1888.jpg",
+   "focus": [
+    0.275,
+    0.65
+   ],
+   "file": "P0001245_e8bb0023.jpg"
+  },
+  "source": {
+   "title": "Café Terrace at Night",
+   "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:42",
+  "ar": {
+   "question": "أي مكان يتوهج بالأصفر تحت النجوم في لوحة فان غوخ هذه؟",
+   "options": [
+    "مسرح",
+    "مخبز",
+    "مقهى",
+    "محطة قطار"
+   ],
+   "correct_answer": "مقهى",
+   "acceptable_answers": [],
+   "explanation": "رسم فان غوخ «شرفة المقهى ليلًا» في سبتمبر 1888 في ساحة المدينة.",
+   "hint": "يجلس الناس إلى طاولاته ويطلبون مشروبًا.",
+   "bonus": {
+    "question": "هذا المشهد في باريس.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "إنه في آرل جنوب فرنسا، وقد جُدّد المكان لاحقًا ليشبه اللوحة."
+   }
+  }
+ },
+ {
+  "id": "P0001246",
+  "points": 100,
+  "subject": "Self-Portrait with Bandaged Ear",
+  "type": "multiple_choice",
+  "question": "Van Gogh painted himself wearing a bandage. Which part of him was hurt?",
+  "options": [
+   "His hand",
+   "His eye",
+   "His nose",
+   "His ear"
+  ],
+  "correct_answer": "His ear",
+  "acceptable_answers": [],
+  "explanation": "This is his Self-Portrait with Bandaged Ear from 1889.",
+  "hint": "You need it to enjoy music.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "This painting also shows Van Gogh's love of prints from which country?",
+   "options": [
+    "Japan",
+    "Egypt",
+    "Mexico",
+    "India"
+   ],
+   "correct_answer": "Japan",
+   "acceptable_answers": [],
+   "explanation": "It includes inspiration from Japanese woodblock prints. One hangs on the wall behind him.",
+   "points": 100
+  },
+  "photo": {
+   "width": 842,
+   "height": 1024,
+   "author": "Vincent van Gogh",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-portrait_with_bandaged_ear_(1889,_Courtauld_Institute).jpg",
+   "focus": [
+    0.5,
+    0.425
+   ],
+   "file": "P0001246_d5168016.jpg"
+  },
+  "source": {
+   "title": "Self-Portrait with Bandaged Ear",
+   "url": "https://en.wikipedia.org/wiki/Self-Portrait_with_Bandaged_Ear"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "رسم فان غوخ نفسه وهو يضع ضمادة. ما الذي أُصيب منه؟",
+   "options": [
+    "يده",
+    "عينه",
+    "أنفه",
+    "أذنه"
+   ],
+   "correct_answer": "أذنه",
+   "acceptable_answers": [],
+   "explanation": "هذه لوحته «بورتريه ذاتي مع أذن مضمدة» من عام 1889.",
+   "hint": "تحتاج إليها لتستمتع بالموسيقى.",
+   "bonus": {
+    "question": "تُظهر هذه اللوحة أيضًا حب فان غوخ للمطبوعات الفنية من أي بلد؟",
+    "options": [
+     "اليابان",
+     "مصر",
+     "المكسيك",
+     "الهند"
+    ],
+    "correct_answer": "اليابان",
+    "acceptable_answers": [],
+    "explanation": "استلهم فيها المطبوعات الخشبية اليابانية، وتظهر إحداها على الجدار خلفه."
+   }
+  }
+ },
+ {
+  "id": "P0001247",
+  "points": 100,
+  "subject": "The Tower of Babel",
+  "type": "multiple_choice",
+  "question": "Which legendary tower, meant to reach the sky, did Bruegel paint here?",
+  "options": [
+   "The Tower of Babel",
+   "The Lighthouse of Alexandria",
+   "The Leaning Tower of Pisa",
+   "The Tower of London"
+  ],
+  "correct_answer": "The Tower of Babel",
+  "acceptable_answers": [],
+  "explanation": "Pieter Bruegel the Elder painted this version in 1563.",
+  "hint": "Its name comes from an ancient city in Iraq.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In the old story, what stopped the builders from finishing it?",
+   "options": [
+    "The king got bored",
+    "The gold ran out",
+    "They suddenly spoke different languages",
+    "A dragon attacked them"
+   ],
+   "correct_answer": "They suddenly spoke different languages",
+   "acceptable_answers": [],
+   "explanation": "In the story their speech was confused into many languages, so they could not understand each other.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 750,
+   "author": "Pieter Bruegel the Elder",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg",
+   "focus": [
+    0.575,
+    0.35
+   ],
+   "file": "P0001247_fb4544e8.jpg"
+  },
+  "source": {
+   "title": "The Tower of Babel (Bruegel)",
+   "url": "https://en.wikipedia.org/wiki/The_Tower_of_Babel_(Bruegel)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "أي برج أسطوري أُريد له أن يبلغ السماء رسمه بروغل هنا؟",
+   "options": [
+    "برج بابل",
+    "منارة الإسكندرية",
+    "برج بيزا المائل",
+    "برج لندن"
+   ],
+   "correct_answer": "برج بابل",
+   "acceptable_answers": [],
+   "explanation": "رسم بيتر بروغل الأكبر هذه النسخة عام 1563.",
+   "hint": "اسمه مأخوذ من مدينة قديمة في العراق.",
+   "bonus": {
+    "question": "في القصة القديمة، ما الذي منع البنّائين من إتمامه؟",
+    "options": [
+     "ملّ الملك من العمل",
+     "نفد الذهب",
+     "صاروا يتكلمون لغات مختلفة",
+     "هاجمهم تنين"
+    ],
+    "correct_answer": "صاروا يتكلمون لغات مختلفة",
+    "acceptable_answers": [],
+    "explanation": "تقول القصة إن لغتهم تفرّقت إلى لغات كثيرة فلم يعد بعضهم يفهم بعضًا."
+   }
+  }
+ },
+ {
+  "id": "P0001248",
+  "points": 200,
+  "subject": "Impression, Sunrise",
+  "type": "text",
+  "question": "The title of this misty harbour scene gave a whole art movement its name. Which movement?",
+  "options": [],
+  "correct_answer": "Impressionism",
+  "acceptable_answers": [
+   "Impressionist",
+   "Impressionists",
+   "The Impressionists"
+  ],
+  "explanation": "Monet called it \"Impression, Sunrise\". It was shown in Paris in 1874 and inspired the name Impressionism.",
+  "hint": "Monet, Renoir and Degas all belonged to this movement.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which French port did Monet paint here?",
+   "options": [
+    "Le Havre",
+    "Bordeaux",
+    "Marseille",
+    "Nice"
+   ],
+   "correct_answer": "Le Havre",
+   "acceptable_answers": [],
+   "explanation": "It is Le Havre, Monet's home town.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 794,
+   "author": "Claude Monet",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
+   "focus": [
+    0.575,
+    0.395
+   ],
+   "file": "P0001248_bc990e3d.jpg"
+  },
+  "source": {
+   "title": "Impression, Sunrise",
+   "url": "https://en.wikipedia.org/wiki/Impression,_Sunrise"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "عنوان لوحة الميناء الضبابي هذه أعطى حركة فنية كاملة اسمها. ما هي؟",
+   "options": [],
+   "correct_answer": "الانطباعية",
+   "acceptable_answers": [
+    "انطباعية",
+    "المدرسة الانطباعية",
+    "الحركة الانطباعية",
+    "التأثيرية",
+    "Impressionism"
+   ],
+   "explanation": "سمّى مونيه لوحته «انطباع، شروق الشمس»، وعُرضت في باريس عام 1874 فاستُلهم منها اسم الحركة.",
+   "hint": "انتمى إليها مونيه ورينوار وديغا.",
+   "bonus": {
+    "question": "أي ميناء فرنسي رسمه مونيه هنا؟",
+    "options": [
+     "لو هافر",
+     "بوردو",
+     "مرسيليا",
+     "نيس"
+    ],
+    "correct_answer": "لو هافر",
+    "acceptable_answers": [],
+    "explanation": "إنه ميناء لو هافر، المدينة التي نشأ فيها مونيه."
+   }
+  }
+ },
+ {
+  "id": "P0001249",
+  "points": 200,
+  "subject": "The Milkmaid",
+  "type": "text",
+  "question": "The painter of this quiet kitchen also painted Girl with a Pearl Earring. Who is he?",
+  "options": [],
+  "correct_answer": "Johannes Vermeer",
+  "acceptable_answers": [
+   "Vermeer",
+   "Jan Vermeer",
+   "Johannes Vermeer van Delft"
+  ],
+  "explanation": "Johannes Vermeer painted The Milkmaid around 1658. It hangs in the Rijksmuseum in Amsterdam.",
+  "hint": "He was Dutch, and his family name begins with V.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The painting is called The Milkmaid, but she is really a kitchen maid.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "She works in a kitchen, so some people call the painting The Kitchen Maid.",
+   "points": 100
+  },
+  "photo": {
+   "width": 911,
+   "height": 1024,
+   "author": "Johannes Vermeer",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png",
+   "focus": [
+    0.38,
+    0.68
+   ],
+   "file": "P0001249_0cf2c513.jpg"
+  },
+  "source": {
+   "title": "The Milkmaid (Vermeer)",
+   "url": "https://en.wikipedia.org/wiki/The_Milkmaid_(Vermeer)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "رسام هذا المطبخ الهادئ رسم أيضًا «الفتاة ذات القرط اللؤلؤي». من هو؟",
+   "options": [],
+   "correct_answer": "يوهانس فيرمير",
+   "acceptable_answers": [
+    "فيرمير",
+    "يان فيرمير",
+    "فرمير",
+    "يوهانس فرمير",
+    "Johannes Vermeer",
+    "Vermeer"
+   ],
+   "explanation": "رسم يوهانس فيرمير «بائعة الحليب» نحو عام 1658، وهي في متحف ريكز في أمستردام.",
+   "hint": "كان هولنديًا، ويبدأ اسم عائلته بحرف الفاء.",
+   "bonus": {
+    "question": "تُعرف اللوحة باسم «بائعة الحليب»، لكن المرأة في الحقيقة خادمة مطبخ.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "إنها تعمل في المطبخ، ولذلك يسميها بعضهم «خادمة المطبخ»."
+   }
+  }
+ },
+ {
+  "id": "P0001250",
+  "points": 200,
+  "subject": "The School of Athens",
+  "type": "multiple_choice",
+  "question": "Raphael painted the great thinkers of the ancient world in one hall. It is called \"The School of...\"?",
+  "options": [
+   "Alexandria",
+   "Athens",
+   "Baghdad",
+   "Rome"
+  ],
+  "correct_answer": "Athens",
+  "acceptable_answers": [],
+  "explanation": "The School of Athens was painted between 1509 and 1511 in the Vatican. Plato and Aristotle stand in the centre.",
+  "hint": "The two men in the centre are Plato and Aristotle.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Raphael painted this picture on canvas.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is a fresco. It decorates the rooms in the Vatican now called the Raphael Rooms.",
+   "points": 100
+  },
+  "photo": {
+   "width": 832,
+   "height": 703,
+   "author": "Raphael",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+   "focus": [
+    0.32,
+    0.65
+   ],
+   "edited": "cropped",
+   "file": "P0001250_db876885.jpg"
+  },
+  "source": {
+   "title": "The School of Athens",
+   "url": "https://en.wikipedia.org/wiki/The_School_of_Athens"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "جمع رافاييل كبار مفكري العالم القديم في قاعة واحدة. ما اسم اللوحة؟",
+   "options": [
+    "مدرسة الإسكندرية",
+    "مدرسة أثينا",
+    "مدرسة بغداد",
+    "مدرسة روما"
+   ],
+   "correct_answer": "مدرسة أثينا",
+   "acceptable_answers": [],
+   "explanation": "رُسمت «مدرسة أثينا» بين عامي 1509 و1511 في الفاتيكان، ويقف أفلاطون وأرسطو في وسطها.",
+   "hint": "الرجلان في الوسط هما أفلاطون وأرسطو.",
+   "bonus": {
+    "question": "رسم رافاييل هذه اللوحة على القماش.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "إنها لوحة جدارية (فريسكو) تزيّن القاعات المعروفة اليوم باسم «غرف رافاييل» في الفاتيكان."
+   }
+  }
+ },
+ {
+  "id": "P0001251",
+  "points": 200,
+  "subject": "Composition with Red, Blue and Yellow",
+  "type": "multiple_choice",
+  "question": "Black lines and three bright colours: which artist is famous for pictures like this?",
+  "options": [
+   "Piet Mondrian",
+   "Gustav Klimt",
+   "Salvador Dalí",
+   "Claude Monet"
+  ],
+  "correct_answer": "Piet Mondrian",
+  "acceptable_answers": [],
+  "explanation": "The Dutch painter Piet Mondrian made this in 1930. He used only red, blue, yellow, black, white and grey.",
+  "hint": "He was Dutch, and a pioneer of abstract art.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He painted abstract pictures like this from the very start of his career.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He began with figurative painting and slowly made his style more and more abstract.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1014,
+   "author": "Piet Mondrian",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
+   "focus": [
+    0.2,
+    0.8
+   ],
+   "edited": "cropped",
+   "file": "P0001251_4b465128.jpg"
+  },
+  "source": {
+   "title": "Piet Mondrian",
+   "url": "https://en.wikipedia.org/wiki/Piet_Mondrian"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "خطوط سوداء وثلاثة ألوان زاهية: أي فنان اشتهر بلوحات كهذه؟",
+   "options": [
+    "بيت موندريان",
+    "غوستاف كليمت",
+    "سلفادور دالي",
+    "كلود مونيه"
+   ],
+   "correct_answer": "بيت موندريان",
+   "acceptable_answers": [],
+   "explanation": "رسمها الهولندي بيت موندريان عام 1930، وقد اكتفى بالأحمر والأزرق والأصفر والأسود والأبيض والرمادي.",
+   "hint": "كان هولنديًا ومن رواد الفن التجريدي.",
+   "bonus": {
+    "question": "رسم لوحات تجريدية كهذه منذ بداية مسيرته.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "بدأ بالرسم الواقعي ثم صار أسلوبه تجريديًا شيئًا فشيئًا."
+   }
+  }
+ },
+ {
+  "id": "P0001252",
+  "points": 200,
+  "subject": "Athenaeum Portrait",
+  "type": "multiple_choice",
+  "question": "This painting was never finished, yet millions carry a copy of it. On which US banknote?",
+  "options": [
+   "20 dollars",
+   "5 dollars",
+   "100 dollars",
+   "1 dollar"
+  ],
+  "correct_answer": "1 dollar",
+  "acceptable_answers": [],
+  "explanation": "Gilbert Stuart's unfinished portrait of 1796 was the model for the face on the one-dollar bill.",
+  "hint": "It is the smallest American note.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who is this man?",
+   "options": [
+    "Andrew Jackson",
+    "Benjamin Franklin",
+    "Alexander Hamilton",
+    "George Washington"
+   ],
+   "correct_answer": "George Washington",
+   "acceptable_answers": [],
+   "explanation": "He is President George Washington at the age of 64, about three years before he died.",
+   "points": 100
+  },
+  "photo": {
+   "width": 788,
+   "height": 1024,
+   "author": "Gilbert Stuart",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_-_George_Washington_(The_Athenaeum_Portrait)_-_Google_Art_Project.jpg",
+   "focus": [
+    0.5,
+    0.38
+   ],
+   "file": "P0001252_bfcab40b.jpg"
+  },
+  "source": {
+   "title": "Athenaeum Portrait",
+   "url": "https://en.wikipedia.org/wiki/Athenaeum_Portrait"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "لم تكتمل هذه اللوحة قط، ومع ذلك يحمل الملايين نسخة منها. على أي ورقة نقدية أمريكية؟",
+   "options": [
+    "20 دولارًا",
+    "5 دولارات",
+    "100 دولار",
+    "دولار واحد"
+   ],
+   "correct_answer": "دولار واحد",
+   "acceptable_answers": [],
+   "explanation": "لوحة غيلبرت ستيوارت غير المكتملة من عام 1796 كانت نموذجًا للوجه على ورقة الدولار الواحد.",
+   "hint": "إنها أصغر فئة ورقية أمريكية.",
+   "bonus": {
+    "question": "من هذا الرجل؟",
+    "options": [
+     "أندرو جاكسون",
+     "بنجامين فرانكلين",
+     "ألكسندر هاميلتون",
+     "جورج واشنطن"
+    ],
+    "correct_answer": "جورج واشنطن",
+    "acceptable_answers": [],
+    "explanation": "إنه الرئيس جورج واشنطن في الرابعة والستين، قبل وفاته بنحو ثلاث سنوات."
+   }
+  }
+ },
+ {
+  "id": "P0001253",
+  "points": 200,
+  "subject": "Dürer's Rhinoceros",
+  "type": "true_false",
+  "question": "Albrecht Dürer drew this rhinoceros while looking at the living animal.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "Dürer never saw it. In 1515 he worked from a written description and a quick sketch by someone else.",
+  "hint": "Look at its armour plates and the extra little horn on its back.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The real animal had come by ship from India to which European city?",
+   "options": [
+    "Hamburg",
+    "Lisbon",
+    "London",
+    "Venice"
+   ],
+   "correct_answer": "Lisbon",
+   "acceptable_answers": [],
+   "explanation": "It reached Lisbon in 1515. It was the first living rhinoceros seen in Europe since Roman times.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 722,
+   "author": "Albrecht Dürer",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Rhinoceros_(NGA_1964.8.697)_enhanced.png",
+   "focus": [
+    0.86,
+    0.2
+   ],
+   "edited": "cropped",
+   "file": "P0001253_700789a9.jpg"
+  },
+  "source": {
+   "title": "Dürer's Rhinoceros",
+   "url": "https://en.wikipedia.org/wiki/D%C3%BCrer's_Rhinoceros"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "رسم ألبرخت دورر وحيد القرن هذا وهو ينظر إلى الحيوان الحي.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "لم يره دورر قط، بل اعتمد عام 1515 على وصف مكتوب ورسم سريع لشخص آخر.",
+   "hint": "انظر إلى صفائحه المدرعة والقرن الصغير الزائد على ظهره.",
+   "bonus": {
+    "question": "وصل الحيوان الحقيقي بالسفينة من الهند إلى أي مدينة أوروبية؟",
+    "options": [
+     "هامبورغ",
+     "لشبونة",
+     "لندن",
+     "البندقية"
+    ],
+    "correct_answer": "لشبونة",
+    "acceptable_answers": [],
+    "explanation": "وصل إلى لشبونة عام 1515، وكان أول وحيد قرن حي تراه أوروبا منذ عهد الرومان."
+   }
+  }
+ },
+ {
+  "id": "P0001254",
+  "points": 200,
+  "subject": "Paris Street; Rainy Day",
+  "type": "text",
+  "question": "Which European capital did Gustave Caillebotte paint on this rainy day?",
+  "options": [],
+  "correct_answer": "Paris",
+  "acceptable_answers": [
+   "Paris, France"
+  ],
+  "explanation": "Paris Street; Rainy Day shows a crossing near today's Place de Dublin in Paris, in 1877.",
+  "hint": "It is the French city of wide boulevards.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What did people praise when this painting was first shown in 1877?",
+   "options": [
+    "Its painting in a single hour",
+    "Its use of blue alone",
+    "Its almost photographic precision",
+    "Its lack of people"
+   ],
+   "correct_answer": "Its almost photographic precision",
+   "acceptable_answers": [],
+   "explanation": "It was widely praised for its photorealism at the Third Impressionist Exhibition in Paris.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 776,
+   "author": "Gustave Caillebotte",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street;_Rainy_Day_-_Google_Art_Project.jpg",
+   "focus": [
+    0.725,
+    0.38
+   ],
+   "file": "P0001254_bedfbae8.jpg"
+  },
+  "source": {
+   "title": "Paris Street; Rainy Day",
+   "url": "https://en.wikipedia.org/wiki/Paris_Street;_Rainy_Day"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "أي عاصمة أوروبية رسمها غوستاف كايبوت في هذا اليوم الماطر؟",
+   "options": [],
+   "correct_answer": "باريس",
+   "acceptable_answers": [
+    "باريز",
+    "مدينة باريس",
+    "Paris"
+   ],
+   "explanation": "تُظهر «شارع باريسي، يوم ماطر» تقاطعًا قرب ساحة دبلن الحالية في باريس عام 1877.",
+   "hint": "إنها المدينة الفرنسية ذات الشوارع الواسعة.",
+   "bonus": {
+    "question": "بمَ أُعجب الناس في هذه اللوحة حين عُرضت عام 1877؟",
+    "options": [
+     "رسمها في ساعة واحدة",
+     "استعمال الأزرق وحده",
+     "دقتها التي تشبه الصورة الفوتوغرافية",
+     "خلوّها من الناس"
+    ],
+    "correct_answer": "دقتها التي تشبه الصورة الفوتوغرافية",
+    "acceptable_answers": [],
+    "explanation": "أُشيد بواقعيتها الفوتوغرافية ودقتها في المعرض الانطباعي عام 1877."
+   }
+  }
+ },
+ {
+  "id": "P0001255",
+  "points": 200,
+  "subject": "Fine Wind, Clear Morning",
+  "type": "text",
+  "question": "Hokusai, who made The Great Wave, coloured this mountain red. Which mountain is it?",
+  "options": [],
+  "correct_answer": "Mount Fuji",
+  "acceptable_answers": [
+   "Fuji",
+   "Fujiyama",
+   "Mt Fuji",
+   "Fujisan",
+   "Mt. Fuji"
+  ],
+  "explanation": "The print is called Fine Wind, Clear Morning, but most people know it as Red Fuji.",
+  "hint": "It is the symbol of Japan.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "It belongs to a famous series. How many views does the series title promise?",
+   "options": [
+    "Twelve",
+    "Seven",
+    "One thousand",
+    "Thirty-six"
+   ],
+   "correct_answer": "Thirty-six",
+   "acceptable_answers": [],
+   "explanation": "The series is called Thirty-six Views of Mount Fuji. The Great Wave belongs to it too.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 692,
+   "author": "Katsushika Hokusai",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%E3%80%8C%E5%AF%8C%E5%B6%BD%E4%B8%89%E5%8D%81%E5%85%AD%E6%99%AF_%E5%87%B1%E9%A2%A8%E5%BF%AB%E6%99%B4%E3%80%8D-South_Wind,_Clear_Sky_(Gaif%C5%AB_kaisei),_also_known_as_Red_Fuji,_from_the_series_Thirty-six_Views_of_Mount_Fuji_(Fugaku_sanj%C5%ABrokkei)_MET_DP141062.jpg",
+   "focus": [
+    0.905,
+    0.2
+   ],
+   "edited": "cropped",
+   "file": "P0001255_91af5960.jpg"
+  },
+  "source": {
+   "title": "Fine Wind, Clear Morning",
+   "url": "https://en.wikipedia.org/wiki/Fine_Wind,_Clear_Morning"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "لوّن هوكوساي، صاحب «الموجة العظيمة»، هذا الجبل بالأحمر. ما هذا الجبل؟",
+   "options": [],
+   "correct_answer": "جبل فوجي",
+   "acceptable_answers": [
+    "فوجي",
+    "فوجي ياما",
+    "جبل فوجي ياما",
+    "Mount Fuji",
+    "Fuji"
+   ],
+   "explanation": "اسم هذه المطبوعة «ريح لطيفة وصباح صافٍ»، لكن أغلب الناس يعرفونها باسم «فوجي الأحمر».",
+   "hint": "إنه رمز اليابان.",
+   "bonus": {
+    "question": "تنتمي إلى سلسلة شهيرة. كم منظرًا يَعِد به عنوان السلسلة؟",
+    "options": [
+     "اثني عشر",
+     "سبعة",
+     "ألفًا",
+     "ستة وثلاثين"
+    ],
+    "correct_answer": "ستة وثلاثين",
+    "acceptable_answers": [],
+    "explanation": "عنوان السلسلة «ستة وثلاثون منظرًا لجبل فوجي»، ومنها «الموجة العظيمة» أيضًا."
+   }
+  }
+ },
+ {
+  "id": "P0001256",
+  "points": 200,
+  "subject": "The Gleaners",
+  "type": "multiple_choice",
+  "question": "What are these three women doing in the field?",
+  "options": [
+   "Pulling out weeds",
+   "Looking for a lost ring",
+   "Picking up leftover wheat",
+   "Planting potatoes"
+  ],
+  "correct_answer": "Picking up leftover wheat",
+  "acceptable_answers": [],
+  "explanation": "In The Gleaners (1857), Jean-François Millet shows poor women gathering stray stalks after the harvest.",
+  "hint": "The big harvest behind them is already finished.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Rich people in France loved this painting when it was first shown.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The upper classes received it poorly, because it showed the poorest workers with sympathy.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 766,
+   "author": "Jean-François Millet",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+   "focus": [
+    0.32,
+    0.65
+   ],
+   "file": "P0001256_b285ca78.jpg"
+  },
+  "source": {
+   "title": "The Gleaners",
+   "url": "https://en.wikipedia.org/wiki/The_Gleaners"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "ماذا تفعل هؤلاء النساء الثلاث في الحقل؟",
+   "options": [
+    "ينزعن الأعشاب الضارة",
+    "يبحثن عن خاتم ضائع",
+    "يلتقطن بقايا القمح",
+    "يزرعن البطاطس"
+   ],
+   "correct_answer": "يلتقطن بقايا القمح",
+   "acceptable_answers": [],
+   "explanation": "في لوحة «لاقطات السنابل» (1857) يصوّر جان فرانسوا ميليه نساء فقيرات يجمعن السنابل المتبقية بعد الحصاد.",
+   "hint": "الحصاد الكبير خلفهن انتهى بالفعل.",
+   "bonus": {
+    "question": "أحب الأثرياء في فرنسا هذه اللوحة حين عُرضت أول مرة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "استقبلتها الطبقات العليا استقبالًا سيئًا لأنها صوّرت أفقر العاملات بتعاطف."
+   }
+  }
+ },
+ {
+  "id": "P0001257",
+  "points": 200,
+  "subject": "Marie Antoinette with a Rose",
+  "type": "multiple_choice",
+  "question": "Which queen of France was painted holding this rose in 1783?",
+  "options": [
+   "Eleanor of Aquitaine",
+   "Anne of Austria",
+   "Catherine de' Medici",
+   "Marie Antoinette"
+  ],
+  "correct_answer": "Marie Antoinette",
+  "acceptable_answers": [],
+  "explanation": "It is Marie Antoinette. The painting belongs to the Palace of Versailles.",
+  "hint": "She was the wife of King Louis XVI.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The artist who painted her portraits was a woman.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Élisabeth Vigée Le Brun was the queen's portrait painter. She created about 660 portraits.",
+   "points": 100
+  },
+  "photo": {
+   "width": 843,
+   "height": 1024,
+   "author": "Élisabeth Louise Vigée Le Brun",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Louise_Elisabeth_Vig%C3%A9e-Lebrun_-_Marie-Antoinette_dit_%C2%AB_%C3%A0_la_Rose_%C2%BB_-_Google_Art_Project.jpg",
+   "focus": [
+    0.575,
+    0.2
+   ],
+   "file": "P0001257_d3602d11.jpg"
+  },
+  "source": {
+   "title": "Marie Antoinette with a Rose",
+   "url": "https://en.wikipedia.org/wiki/Marie_Antoinette_with_a_Rose"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "أي ملكة لفرنسا رُسمت وهي تمسك هذه الوردة عام 1783؟",
+   "options": [
+    "إليانور آكيتاين",
+    "آن النمساوية",
+    "كاترين دي ميديشي",
+    "ماري أنطوانيت"
+   ],
+   "correct_answer": "ماري أنطوانيت",
+   "acceptable_answers": [],
+   "explanation": "إنها ماري أنطوانيت، واللوحة من مقتنيات قصر فرساي.",
+   "hint": "كانت زوجة الملك لويس السادس عشر.",
+   "bonus": {
+    "question": "كانت صاحبة هذه اللوحة رسامة امرأة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "إنها إليزابيث فيجيه لو بران رسامة الملكة، وقد أنجزت نحو 660 صورة شخصية."
+   }
+  }
+ },
+ {
+  "id": "P0001258",
+  "points": 200,
+  "subject": "Portrait of Henry VIII of England",
+  "type": "text",
+  "question": "Hans Holbein painted this English king, who is remembered for his six marriages. Who is he?",
+  "options": [],
+  "correct_answer": "Henry VIII",
+  "acceptable_answers": [
+   "Henry the Eighth",
+   "King Henry VIII",
+   "Henry 8",
+   "Henry VIII of England",
+   "Henry 8th"
+  ],
+  "explanation": "This is King Henry VIII of England, painted by Hans Holbein the Younger.",
+  "hint": "His daughter was Queen Elizabeth I.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The painter Holbein was not English. Where was he from?",
+   "options": [
+    "Italy",
+    "Germany",
+    "Russia",
+    "Spain"
+   ],
+   "correct_answer": "Germany",
+   "acceptable_answers": [],
+   "explanation": "Hans Holbein the Younger was born in Augsburg, Germany, and worked in Switzerland and England.",
+   "points": 100
+  },
+  "photo": {
+   "width": 869,
+   "height": 1024,
+   "author": "Hans Holbein the Younger",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Enrique_VIII_de_Inglaterra,_por_Hans_Holbein_el_Joven.jpg",
+   "focus": [
+    0.5,
+    0.05
+   ],
+   "file": "P0001258_1a610c3e.jpg"
+  },
+  "source": {
+   "title": "Henry VIII",
+   "url": "https://en.wikipedia.org/wiki/Henry_VIII"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "رسم هانس هولباين هذا الملك الإنجليزي الذي اشتهر بزيجاته الست. من هو؟",
+   "options": [],
+   "correct_answer": "هنري الثامن",
+   "acceptable_answers": [
+    "الملك هنري الثامن",
+    "هنري 8",
+    "هنري الثامن ملك إنجلترا",
+    "Henry VIII"
+   ],
+   "explanation": "إنه هنري الثامن ملك إنجلترا بريشة هانس هولباين الأصغر.",
+   "hint": "ابنته هي الملكة إليزابيث الأولى.",
+   "bonus": {
+    "question": "لم يكن الرسام هولباين إنجليزيًا. من أين كان؟",
+    "options": [
+     "إيطاليا",
+     "ألمانيا",
+     "روسيا",
+     "إسبانيا"
+    ],
+    "correct_answer": "ألمانيا",
+    "acceptable_answers": [],
+    "explanation": "وُلد هانس هولباين الأصغر في أوغسبورغ بألمانيا، وعمل في سويسرا وإنجلترا."
+   }
+  }
+ },
+ {
+  "id": "P0001259",
+  "points": 200,
+  "subject": "Houses of Parliament, Sunset",
+  "type": "text",
+  "question": "Claude Monet painted this building beside the water again and again. In which city is it?",
+  "options": [],
+  "correct_answer": "London",
+  "acceptable_answers": [
+   "London, England"
+  ],
+  "explanation": "It is the Houses of Parliament in London. Monet painted it from a hospital across the river.",
+  "hint": "Big Ben stands at one end of this building.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Monet finished all these pictures on the spot, beside the river.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He kept working on them at home in Giverny, France, and even sent for photographs of London.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 905,
+   "author": "Claude Monet",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Houses_of_Parliament,_Sunset.jpg",
+   "focus": [
+    0.425,
+    0.35
+   ],
+   "file": "P0001259_3d1bec05.jpg"
+  },
+  "source": {
+   "title": "Houses of Parliament (Monet series)",
+   "url": "https://en.wikipedia.org/wiki/Houses_of_Parliament_(Monet_series)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "رسم كلود مونيه هذا المبنى على ضفة النهر مرات كثيرة. في أي مدينة يقع؟",
+   "options": [],
+   "correct_answer": "لندن",
+   "acceptable_answers": [
+    "مدينة لندن",
+    "لندن، إنجلترا",
+    "London"
+   ],
+   "explanation": "إنه مبنى البرلمان في لندن، وقد رسمه مونيه من مستشفى على الضفة المقابلة.",
+   "hint": "تقف ساعة بيغ بن عند أحد طرفيه.",
+   "bonus": {
+    "question": "أكمل مونيه هذه اللوحات كلها في مكانها على ضفة النهر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "واصل العمل عليها في بيته في جيفرني بفرنسا، بل طلب صورًا فوتوغرافية من لندن."
+   }
+  }
+ },
+ {
+  "id": "P0001260",
+  "points": 200,
+  "subject": "Pilgrims Going to Mecca",
+  "type": "text",
+  "question": "Léon Belly's caravan won a medal in Paris in 1861. To which city are these pilgrims going?",
+  "options": [],
+  "correct_answer": "Mecca",
+  "acceptable_answers": [
+   "Makkah",
+   "Makka",
+   "Mekka",
+   "Mecca, Saudi Arabia",
+   "Makkah al-Mukarramah"
+  ],
+  "explanation": "Pilgrims Going to Mecca is about 2.4 metres wide and is seen as a masterpiece of Orientalist painting.",
+  "hint": "Millions of people travel there for the Hajj.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The French state bought this painting from the artist.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was bought from Belly for the nation. Since 1983 it has been in the Musée d'Orsay in Paris.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 677,
+   "author": "Léon Belly",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Belly_Pilgrims_Going_to_Mecca.jpg",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "file": "P0001260_aec0c4c9.jpg"
+  },
+  "source": {
+   "title": "Pilgrims going to Mecca",
+   "url": "https://en.wikipedia.org/wiki/Pilgrims_going_to_Mecca"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "فازت قافلة الرسام ليون بيلي بميدالية في باريس عام 1861. إلى أي مدينة يتجه هؤلاء الحجاج؟",
+   "options": [],
+   "correct_answer": "مكة المكرمة",
+   "acceptable_answers": [
+    "مكة",
+    "مكه",
+    "مكة المكرمه",
+    "Mecca",
+    "Makkah"
+   ],
+   "explanation": "يبلغ عرض لوحة «حجاج ذاهبون إلى مكة» نحو 2.4 متر، وتُعد من روائع الفن الاستشراقي.",
+   "hint": "يقصدها الملايين لأداء فريضة الحج.",
+   "bonus": {
+    "question": "اشترت الدولة الفرنسية هذه اللوحة من الفنان.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "اشترتها من بيلي، وهي منذ عام 1983 في متحف أورسيه في باريس."
+   }
+  }
+ },
+ {
+  "id": "P0001261",
+  "points": 300,
+  "subject": "Portrait of Adele Bloch-Bauer I",
+  "type": "text",
+  "question": "Which Austrian painter covered this lady's portrait with real gold leaf?",
+  "options": [],
+  "correct_answer": "Gustav Klimt",
+  "acceptable_answers": [
+   "Klimt",
+   "Gustave Klimt"
+  ],
+  "explanation": "Gustav Klimt finished the Portrait of Adele Bloch-Bauer I in 1907, at the end of his \"golden phase\".",
+  "hint": "The same painter made The Kiss.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In 2006 it was sold for a price that was a record for a painting at that time.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It sold for 135 million US dollars, after a long legal fight gave it back to Adele's family.",
+   "points": 100
+  },
+  "photo": {
+   "width": 954,
+   "height": 1024,
+   "author": "Gustav Klimt",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt,_1907,_Adele_Bloch-Bauer_I,_Neue_Galerie_New_York.jpg",
+   "focus": [
+    0.725,
+    0.05
+   ],
+   "edited": "cropped",
+   "file": "P0001261_95b92511.jpg"
+  },
+  "source": {
+   "title": "Portrait of Adele Bloch-Bauer I",
+   "url": "https://en.wikipedia.org/wiki/Portrait_of_Adele_Bloch-Bauer_I"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "أي رسام نمساوي غطّى صورة هذه السيدة بورق الذهب الحقيقي؟",
+   "options": [],
+   "correct_answer": "غوستاف كليمت",
+   "acceptable_answers": [
+    "كليمت",
+    "جوستاف كليمت",
+    "غوستاف كليمنت",
+    "Gustav Klimt",
+    "Klimt"
+   ],
+   "explanation": "أنهى غوستاف كليمت صورة أديله بلوخ باور الأولى عام 1907 في ختام «مرحلته الذهبية».",
+   "hint": "هو نفسه رسام لوحة «القبلة».",
+   "bonus": {
+    "question": "بيعت عام 2006 بسعر كان رقمًا قياسيًا للوحة في ذلك الوقت.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "بيعت بـ135 مليون دولار بعد أن أعادتها معركة قضائية طويلة إلى عائلة أديله."
+   }
+  }
+ },
+ {
+  "id": "P0001262",
+  "points": 300,
+  "subject": "Wanderer above the Sea of Fog",
+  "type": "multiple_choice",
+  "question": "A lone man above a sea of fog: this painting is a symbol of which art movement?",
+  "options": [
+   "Impressionism",
+   "Surrealism",
+   "Romanticism",
+   "Cubism"
+  ],
+  "correct_answer": "Romanticism",
+  "acceptable_answers": [],
+  "explanation": "Wanderer above the Sea of Fog (c. 1818) by Caspar David Friedrich is one of the masterpieces of Romanticism.",
+  "hint": "It is about strong feelings and the power of nature.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The painter Caspar David Friedrich came from which country?",
+   "options": [
+    "Germany",
+    "Scotland",
+    "Russia",
+    "Norway"
+   ],
+   "correct_answer": "Germany",
+   "acceptable_answers": [],
+   "explanation": "He is generally considered the most important German artist of his generation.",
+   "points": 100
+  },
+  "photo": {
+   "width": 798,
+   "height": 1024,
+   "author": "Caspar David Friedrich",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "file": "P0001262_b1a015d1.jpg"
+  },
+  "source": {
+   "title": "Wanderer Above the Sea of Fog",
+   "url": "https://en.wikipedia.org/wiki/Wanderer_Above_the_Sea_of_Fog"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "رجل وحيد فوق بحر من الضباب: هذه اللوحة رمز لأي حركة فنية؟",
+   "options": [
+    "الانطباعية",
+    "السريالية",
+    "الرومانسية",
+    "التكعيبية"
+   ],
+   "correct_answer": "الرومانسية",
+   "acceptable_answers": [],
+   "explanation": "«المتجول فوق بحر الضباب» (نحو 1818) لكاسبار دافيد فريدريش من روائع الحركة الرومانسية.",
+   "hint": "إنها حركة المشاعر القوية ورهبة الطبيعة.",
+   "bonus": {
+    "question": "من أي بلد كان الرسام كاسبار دافيد فريدريش؟",
+    "options": [
+     "ألمانيا",
+     "اسكتلندا",
+     "روسيا",
+     "النرويج"
+    ],
+    "correct_answer": "ألمانيا",
+    "acceptable_answers": [],
+    "explanation": "يُعد عمومًا أهم فنان ألماني في جيله."
+   }
+  }
+ },
+ {
+  "id": "P0001263",
+  "points": 300,
+  "subject": "The Fighting Temeraire",
+  "type": "multiple_choice",
+  "question": "This proud old warship fought at Trafalgar. Where is the little steam tug taking her?",
+  "options": [
+   "To be broken up for scrap",
+   "To be turned into a museum",
+   "To a royal parade",
+   "To her last battle"
+  ],
+  "correct_answer": "To be broken up for scrap",
+  "acceptable_answers": [],
+  "explanation": "The Fighting Temeraire by J. M. W. Turner shows the ship's last trip up the Thames in 1838.",
+  "hint": "The sunset is a clue: it is a goodbye.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "On which banknote did this painting appear in 2020?",
+   "options": [
+    "The 50 euro note",
+    "The British £20 note",
+    "The US 10-dollar note",
+    "The Canadian 5-dollar note"
+   ],
+   "correct_answer": "The British £20 note",
+   "acceptable_answers": [],
+   "explanation": "It is on the £20 note, together with a self-portrait by Turner.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 761,
+   "author": "J. M. W. Turner",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg",
+   "focus": [
+    0.2,
+    0.725
+   ],
+   "file": "P0001263_35f9bcf7.jpg"
+  },
+  "source": {
+   "title": "The Fighting Temeraire",
+   "url": "https://en.wikipedia.org/wiki/The_Fighting_Temeraire"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "شاركت هذه السفينة الحربية العريقة في معركة الطرف الأغر. إلى أين تجرّها القاطرة البخارية الصغيرة؟",
+   "options": [
+    "إلى التفكيك والخردة",
+    "إلى تحويلها متحفًا",
+    "إلى استعراض ملكي",
+    "إلى معركتها الأخيرة"
+   ],
+   "correct_answer": "إلى التفكيك والخردة",
+   "acceptable_answers": [],
+   "explanation": "تصوّر لوحة «تيميرير المقاتلة» لويليام تيرنر رحلة السفينة الأخيرة في نهر التيمز عام 1838.",
+   "hint": "غروب الشمس إشارة إلى الوداع.",
+   "bonus": {
+    "question": "على أي ورقة نقدية ظهرت هذه اللوحة عام 2020؟",
+    "options": [
+     "ورقة 50 يورو",
+     "ورقة 20 جنيهًا إسترلينيًا",
+     "ورقة 10 دولارات أمريكية",
+     "ورقة 5 دولارات كندية"
+    ],
+    "correct_answer": "ورقة 20 جنيهًا إسترلينيًا",
+    "acceptable_answers": [],
+    "explanation": "تظهر على ورقة العشرين جنيهًا إسترلينيًا مع صورة ذاتية لتيرنر."
+   }
+  }
+ },
+ {
+  "id": "P0001264",
+  "points": 300,
+  "subject": "The Hay Wain",
+  "type": "multiple_choice",
+  "question": "This is one of England's best-loved country scenes. Who painted it?",
+  "options": [
+   "William Hogarth",
+   "John Constable",
+   "John Everett Millais",
+   "Joshua Reynolds"
+  ],
+  "correct_answer": "John Constable",
+  "acceptable_answers": [],
+  "explanation": "John Constable finished The Hay Wain in 1821. The river is the Stour, between Suffolk and Essex.",
+  "hint": "His family name is also a word for a British police officer.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The painting is called The Hay Wain. What is a \"wain\"?",
+   "options": [
+    "A small cottage",
+    "A wet summer",
+    "A farm wagon",
+    "A shallow river"
+   ],
+   "correct_answer": "A farm wagon",
+   "acceptable_answers": [],
+   "explanation": "It is an old word for a large farm wagon. Three horses are pulling it across the river.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 706,
+   "author": "John Constable",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:John_Constable_-_The_Hay_Wain_(1821).jpg",
+   "focus": [
+    0.65,
+    0.95
+   ],
+   "file": "P0001264_523847c1.jpg"
+  },
+  "source": {
+   "title": "The Hay Wain",
+   "url": "https://en.wikipedia.org/wiki/The_Hay_Wain"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "هذا من أحب مشاهد الريف إلى الإنجليز. من رسمه؟",
+   "options": [
+    "ويليام هوغارث",
+    "جون كونستابل",
+    "جون إيفرت ميليه",
+    "جوشوا رينولدز"
+   ],
+   "correct_answer": "جون كونستابل",
+   "acceptable_answers": [],
+   "explanation": "أنهى جون كونستابل «عربة القش» عام 1821، والنهر هو ستور بين مقاطعتي سوفولك وإسكس.",
+   "hint": "اسم عائلته يعني بالإنجليزية «شرطي».",
+   "bonus": {
+    "question": "عنوان اللوحة بالإنجليزية The Hay Wain. ما معنى كلمة wain؟",
+    "options": [
+     "كوخ صغير",
+     "صيف ماطر",
+     "عربة مزرعة",
+     "نهر ضحل"
+    ],
+    "correct_answer": "عربة مزرعة",
+    "acceptable_answers": [],
+    "explanation": "كلمة قديمة تعني عربة مزرعة كبيرة، وهنا تجرّها ثلاثة خيول عبر النهر."
+   }
+  }
+ },
+ {
+  "id": "P0001265",
+  "points": 300,
+  "subject": "The Ambassadors",
+  "type": "text",
+  "question": "Look at the strange stretched shape on the floor. Seen from the side, what does it become?",
+  "options": [],
+  "correct_answer": "A skull",
+  "acceptable_answers": [
+   "Skull",
+   "Human skull",
+   "A human skull",
+   "Skeleton head"
+  ],
+  "explanation": "Hans Holbein hid a stretched skull in The Ambassadors (1533). It looks right only from a sharp angle.",
+  "hint": "Pirates had one on their flag.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The lute on the shelf has a broken string. What did that stand for?",
+   "options": [
+    "A long journey",
+    "Great wealth",
+    "True love",
+    "Disagreement"
+   ],
+   "correct_answer": "Disagreement",
+   "acceptable_answers": [],
+   "explanation": "A lute with a broken string was a symbol of discord, which means people not getting along.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1016,
+   "author": "Hans Holbein the Younger",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg",
+   "focus": [
+    0.47,
+    1.0
+   ],
+   "edited": "cropped",
+   "file": "P0001265_0795b795.jpg"
+  },
+  "source": {
+   "title": "The Ambassadors (Holbein)",
+   "url": "https://en.wikipedia.org/wiki/The_Ambassadors_(Holbein)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "انظر إلى الشكل الغريب الممدود على الأرض. ماذا يصبح إذا نظرت إليه من الجانب؟",
+   "options": [],
+   "correct_answer": "جمجمة",
+   "acceptable_answers": [
+    "الجمجمة",
+    "جمجمة إنسان",
+    "جمجمة بشرية",
+    "Skull",
+    "A skull"
+   ],
+   "explanation": "أخفى هانس هولباين جمجمة ممدودة في لوحة «السفيران» (1533)، ولا تظهر صحيحة إلا من زاوية حادة.",
+   "hint": "كان القراصنة يضعونها على علمهم.",
+   "bonus": {
+    "question": "للعود على الرف وتر مقطوع. إلامَ كان يرمز؟",
+    "options": [
+     "السفر الطويل",
+     "الثراء الكبير",
+     "الحب الصادق",
+     "الخلاف"
+    ],
+    "correct_answer": "الخلاف",
+    "acceptable_answers": [],
+    "explanation": "كان العود مقطوع الوتر رمزًا للشقاق وعدم الانسجام بين الناس."
+   }
+  }
+ },
+ {
+  "id": "P0001266",
+  "points": 300,
+  "subject": "The Goldfinch",
+  "type": "text",
+  "question": "A prize-winning novel by Donna Tartt is named after this little painting. Which bird is it?",
+  "options": [],
+  "correct_answer": "Goldfinch",
+  "acceptable_answers": [
+   "The Goldfinch",
+   "A goldfinch",
+   "European goldfinch",
+   "Gold finch"
+  ],
+  "explanation": "Carel Fabritius painted The Goldfinch in 1654. Donna Tartt's novel won the Pulitzer Prize in 2014 and became a film.",
+  "hint": "Its English name begins with a precious metal.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The little bird is held by a chain.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Goldfinches were popular pets. They could even learn to pull up a tiny bucket of water.",
+   "points": 100
+  },
+  "photo": {
+   "width": 670,
+   "height": 1024,
+   "author": "Carel Fabritius",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fabritius-vink.jpg",
+   "focus": [
+    0.8,
+    0.26
+   ],
+   "file": "P0001266_d2c709c0.jpg"
+  },
+  "source": {
+   "title": "The Goldfinch (painting)",
+   "url": "https://en.wikipedia.org/wiki/The_Goldfinch_(painting)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "رواية دونا تارت الفائزة بجائزة بوليتزر تحمل اسم هذه اللوحة الصغيرة. ما هذا الطائر؟",
+   "options": [],
+   "correct_answer": "الحسون",
+   "acceptable_answers": [
+    "حسون",
+    "طائر الحسون",
+    "الحسون الذهبي",
+    "حسون أوروبي",
+    "Goldfinch",
+    "The Goldfinch"
+   ],
+   "explanation": "رسم كاريل فابريتيوس «الحسون» عام 1654، وفازت رواية دونا تارت بجائزة بوليتزر عام 2014 وصارت فيلمًا.",
+   "hint": "طائر صغير ملوّن حسن الصوت، ويبدأ اسمه بحرف الحاء.",
+   "bonus": {
+    "question": "الطائر الصغير مربوط بسلسلة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كانت طيور الحسون محبوبة في البيوت، بل كانت تتعلم رفع دلو ماء صغير."
+   }
+  }
+ },
+ {
+  "id": "P0001267",
+  "points": 300,
+  "subject": "Children's Games",
+  "type": "multiple_choice",
+  "question": "Look around this busy town. Bruegel filled it with over 90 different kinds of what?",
+  "options": [
+   "Jobs and trades",
+   "Farm animals",
+   "Children's games",
+   "Musical instruments"
+  ],
+  "correct_answer": "Children's games",
+  "acceptable_answers": [],
+  "explanation": "Children's Games was painted by Pieter Bruegel the Elder in 1560. Over 90 games have been identified in it.",
+  "hint": "Look for hoops, stilts and leapfrog.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which city does this painting hang?",
+   "options": [
+    "Vienna",
+    "Madrid",
+    "Paris",
+    "Amsterdam"
+   ],
+   "correct_answer": "Vienna",
+   "acceptable_answers": [],
+   "explanation": "It is in the Kunsthistorisches Museum in Vienna, together with other Bruegel masterpieces.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 744,
+   "author": "Pieter Bruegel the Elder",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg",
+   "focus": [
+    0.575,
+    0.875
+   ],
+   "file": "P0001267_0172622d.jpg"
+  },
+  "source": {
+   "title": "Children's Games (Bruegel)",
+   "url": "https://en.wikipedia.org/wiki/Children's_Games_(Bruegel)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "تأمل هذه البلدة المزدحمة. ملأها بروغل بأكثر من 90 نوعًا من...؟",
+   "options": [
+    "المهن والحرف",
+    "حيوانات المزرعة",
+    "ألعاب الأطفال",
+    "الآلات الموسيقية"
+   ],
+   "correct_answer": "ألعاب الأطفال",
+   "acceptable_answers": [],
+   "explanation": "رسم بيتر بروغل الأكبر «ألعاب الأطفال» عام 1560، وقد تعرّف الباحثون فيها إلى أكثر من 90 لعبة.",
+   "hint": "ابحث عن الأطواق والعصي الطويلة والقفز فوق الظهور.",
+   "bonus": {
+    "question": "في أي مدينة توجد هذه اللوحة؟",
+    "options": [
+     "فيينا",
+     "مدريد",
+     "باريس",
+     "أمستردام"
+    ],
+    "correct_answer": "فيينا",
+    "acceptable_answers": [],
+    "explanation": "إنها في متحف تاريخ الفنون في فيينا مع روائع أخرى لبروغل."
+   }
+  }
+ },
+ {
+  "id": "P0001268",
+  "points": 300,
+  "subject": "Portrait of Sultan Mehmed II",
+  "type": "text",
+  "question": "Which Ottoman sultan, the conqueror of Constantinople, was painted by this Italian artist?",
+  "options": [],
+  "correct_answer": "Mehmed II",
+  "acceptable_answers": [
+   "Mehmed the Conqueror",
+   "Mehmet II",
+   "Mehmed",
+   "Mehmet",
+   "Fatih Sultan Mehmet",
+   "Muhammad al-Fatih",
+   "Muhammad II",
+   "Mehmed Fatih",
+   "Sultan Mehmed II"
+  ],
+  "explanation": "Mehmed II took Constantinople in 1453, at the age of 21. The artist came to his court in 1479 and went home the next year.",
+  "hint": "A district of Istanbul, Fatih, is named after him.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The painter, Gentile Bellini, belonged to a leading family of artists in which city?",
+   "options": [
+    "Florence",
+    "Rome",
+    "Venice",
+    "Naples"
+   ],
+   "correct_answer": "Venice",
+   "acceptable_answers": [],
+   "explanation": "The Bellinis were Venice's leading family of painters, and he was also official portrait artist to its rulers.",
+   "points": 100
+  },
+  "photo": {
+   "width": 788,
+   "height": 1024,
+   "author": "Gentile Bellini",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Sultan_Mehmet_II.jpg",
+   "focus": [
+    0.47,
+    0.32
+   ],
+   "edited": "cropped",
+   "file": "P0001268_813da83f.jpg"
+  },
+  "source": {
+   "title": "Gentile Bellini",
+   "url": "https://en.wikipedia.org/wiki/Gentile_Bellini"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "أي سلطان عثماني، فاتح القسطنطينية، رسمه هذا الفنان الإيطالي؟",
+   "options": [],
+   "correct_answer": "محمد الفاتح",
+   "acceptable_answers": [
+    "محمد الثاني",
+    "السلطان محمد الفاتح",
+    "السلطان محمد الثاني",
+    "الفاتح",
+    "Mehmed II",
+    "Mehmed the Conqueror"
+   ],
+   "explanation": "فتح السلطان القسطنطينية عام 1453 وعمره 21 عامًا، ووصل الفنان إلى بلاطه عام 1479 ثم عاد إلى بلده في العام التالي.",
+   "hint": "كان عمره 21 عامًا حين دخل المدينة عام 1453.",
+   "bonus": {
+    "question": "كان الرسام جنتيلي بيليني من أشهر عائلة رسامين في أي مدينة؟",
+    "options": [
+     "فلورنسا",
+     "روما",
+     "البندقية",
+     "نابولي"
+    ],
+    "correct_answer": "البندقية",
+    "acceptable_answers": [],
+    "explanation": "كانت عائلة بيليني أبرز عائلات الرسامين في البندقية، وكان هو الرسام الرسمي لحكامها."
+   }
+  }
+ },
+ {
+  "id": "P0001269",
+  "points": 300,
+  "subject": "The Armada Portrait",
+  "type": "multiple_choice",
+  "question": "The ships behind this English queen recall her great victory of 1588. Who is she?",
+  "options": [
+   "Elizabeth I",
+   "Queen Victoria",
+   "Mary I",
+   "Queen Anne"
+  ],
+  "correct_answer": "Elizabeth I",
+  "acceptable_answers": [],
+  "explanation": "The Armada Portrait shows Elizabeth I, the Tudor queen, with symbols of royal power around her.",
+  "hint": "Her mother was Anne Boleyn.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Whose great fleet was defeated that year?",
+   "options": [
+    "France's",
+    "Denmark's",
+    "Portugal's",
+    "Spain's"
+   ],
+   "correct_answer": "Spain's",
+   "acceptable_answers": [],
+   "explanation": "It was the Spanish Armada. The painting celebrates its defeat.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 815,
+   "author": "Formerly attributed to George Gower",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_I_(Armada_Portrait).jpg",
+   "focus": [
+    0.5,
+    0.125
+   ],
+   "file": "P0001269_06e97364.jpg"
+  },
+  "source": {
+   "title": "Armada Portrait",
+   "url": "https://en.wikipedia.org/wiki/Armada_Portrait"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "السفن خلف هذه الملكة الإنجليزية تذكّر بانتصارها الكبير عام 1588. من هي؟",
+   "options": [
+    "إليزابيث الأولى",
+    "الملكة فيكتوريا",
+    "ماري الأولى",
+    "الملكة آن"
+   ],
+   "correct_answer": "إليزابيث الأولى",
+   "acceptable_answers": [],
+   "explanation": "تصوّر «لوحة الأرمادا» الملكة إليزابيث الأولى من أسرة تيودور تحيط بها رموز السلطة الملكية.",
+   "hint": "والدتها هي آن بولين.",
+   "bonus": {
+    "question": "أسطول أي بلد هُزم في تلك السنة؟",
+    "options": [
+     "فرنسا",
+     "الدنمارك",
+     "البرتغال",
+     "إسبانيا"
+    ],
+    "correct_answer": "إسبانيا",
+    "acceptable_answers": [],
+    "explanation": "إنه الأسطول الإسباني «الأرمادا»، واللوحة احتفال بهزيمته."
+   }
+  }
+ },
+ {
+  "id": "P0001270",
+  "points": 300,
+  "subject": "Arrival of the Normandy Train, Gare Saint-Lazare",
+  "type": "true_false",
+  "question": "Claude Monet painted this steamy Paris station from memory, at home in his garden.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "He painted on the spot, in the Gare Saint-Lazare itself, around 1877.",
+  "hint": "The Impressionists loved to paint what was right in front of them.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many works did Monet paint of this station?",
+   "options": [
+    "2",
+    "12",
+    "50",
+    "100"
+   ],
+   "correct_answer": "12",
+   "acceptable_answers": [],
+   "explanation": "This is one of 12 works. He showed eight of them at the Impressionist exhibition of 1877.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Claude Monet",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Arrival_of_the_Normandy_Train,_Gare_Saint-Lazare_-_Google_Art_Project.jpg",
+   "focus": [
+    0.65,
+    0.725
+   ],
+   "file": "P0001270_c1b60deb.jpg"
+  },
+  "source": {
+   "title": "Arrival of the Normandy Train, Gare Saint-Lazare",
+   "url": "https://en.wikipedia.org/wiki/Arrival_of_the_Normandy_Train,_Gare_Saint-Lazare"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "رسم كلود مونيه محطة باريس المليئة بالبخار هذه من ذاكرته في حديقة بيته.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "رسمها في مكانها داخل محطة سان لازار نفسها نحو عام 1877.",
+   "hint": "كان الانطباعيون يحبون رسم ما يرونه أمامهم مباشرة.",
+   "bonus": {
+    "question": "كم لوحة رسم مونيه لهذه المحطة؟",
+    "options": [
+     "2",
+     "12",
+     "50",
+     "100"
+    ],
+    "correct_answer": "12",
+    "acceptable_answers": [],
+    "explanation": "هذه واحدة من 12 لوحة، عرض ثماني منها في المعرض الانطباعي عام 1877."
+   }
+  }
+ },
+ {
+  "id": "P0001271",
+  "points": 300,
+  "subject": "Morning in a Pine Forest",
+  "type": "multiple_choice",
+  "question": "This bear family in the misty forest is one of the best-loved paintings of which country?",
+  "options": [
+   "Germany",
+   "Russia",
+   "Canada",
+   "Japan"
+  ],
+  "correct_answer": "Russia",
+  "acceptable_answers": [],
+  "explanation": "Morning in a Pine Forest came second in a poll of the most popular paintings in Russia.",
+  "hint": "The country stretches from Europe to the Pacific Ocean.",
+  "bonus": {
+   "type": "true_false",
+   "question": "One artist painted this whole picture alone.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is the work of both Ivan Shishkin and Konstantin Savitsky.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 694,
+   "author": "Ivan Shishkin / Konstantin Savitsky",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Utro_v_sosnovom_lesu.jpg",
+   "focus": [
+    0.41,
+    0.425
+   ],
+   "file": "P0001271_db40e17e.jpg"
+  },
+  "source": {
+   "title": "Morning in a Pine Forest",
+   "url": "https://en.wikipedia.org/wiki/Morning_in_a_Pine_Forest"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "عائلة الدببة هذه في الغابة الضبابية من أحب اللوحات إلى الناس في أي بلد؟",
+   "options": [
+    "ألمانيا",
+    "روسيا",
+    "كندا",
+    "اليابان"
+   ],
+   "correct_answer": "روسيا",
+   "acceptable_answers": [],
+   "explanation": "حلّت لوحة «صباح في غابة الصنوبر» ثانيةً في استطلاع لأكثر اللوحات شعبية في روسيا.",
+   "hint": "يمتد هذا البلد من أوروبا إلى المحيط الهادئ.",
+   "bonus": {
+    "question": "رسم فنان واحد هذه اللوحة كلها وحده.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "إنها من عمل إيفان شيشكين وكونستانتين سافيتسكي معًا."
+   }
+  }
+ },
+ {
+  "id": "P0001272",
+  "points": 300,
+  "subject": "Tiger in a Tropical Storm",
+  "type": "multiple_choice",
+  "question": "Henri Rousseau never saw a jungle. Where did he probably find the ideas for this one?",
+  "options": [
+   "On a tiger hunt in India",
+   "In a palace garden in Mexico",
+   "On a ship to Brazil",
+   "In the botanical gardens of Paris"
+  ],
+  "correct_answer": "In the botanical gardens of Paris",
+  "acceptable_answers": [],
+  "explanation": "Rousseau never left France. His ideas probably came from places such as the Jardin des Plantes in Paris, and from books.",
+  "hint": "He never left his own country, France.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was Rousseau's job before he became a full-time painter?",
+   "options": [
+    "Toll and tax collector",
+    "Gardener",
+    "Sailor",
+    "Zoo keeper"
+   ],
+   "correct_answer": "Toll and tax collector",
+   "acceptable_answers": [],
+   "explanation": "He collected tolls and taxes, so people called him Le Douanier, \"the customs officer\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 818,
+   "author": "Henri Rousseau",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Surprised-Rousseau.jpg",
+   "focus": [
+    0.35,
+    0.77
+   ],
+   "file": "P0001272_925a4b72.jpg"
+  },
+  "source": {
+   "title": "Tiger in a Tropical Storm",
+   "url": "https://en.wikipedia.org/wiki/Tiger_in_a_Tropical_Storm"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "لم يرَ هنري روسو غابة استوائية قط. من أين جاءته فكرة هذه الغابة على الأرجح؟",
+   "options": [
+    "من رحلة صيد في الهند",
+    "من حديقة قصر في المكسيك",
+    "من رحلة بحرية إلى البرازيل",
+    "من الحدائق النباتية في باريس"
+   ],
+   "correct_answer": "من الحدائق النباتية في باريس",
+   "acceptable_answers": [],
+   "explanation": "لم يغادر روسو فرنسا أبدًا، والأرجح أن أفكاره جاءت من أماكن مثل «حديقة النباتات» في باريس ومن الكتب.",
+   "hint": "لم يغادر بلده فرنسا أبدًا.",
+   "bonus": {
+    "question": "ماذا كان عمل روسو قبل أن يتفرغ للرسم؟",
+    "options": [
+     "جابي رسوم وضرائب",
+     "بستانيًا",
+     "بحّارًا",
+     "حارس حديقة حيوان"
+    ],
+    "correct_answer": "جابي رسوم وضرائب",
+    "acceptable_answers": [],
+    "explanation": "كان يجبي الرسوم والضرائب، ولذلك لُقّب «الجمركي»."
+   }
+  }
+ },
+ {
+  "id": "P0001273",
+  "points": 300,
+  "subject": "Laughing Cavalier",
+  "type": "multiple_choice",
+  "question": "This portrait by Frans Hals has a misleading name. What is the man supposed to be doing?",
+  "options": [
+   "Sleeping",
+   "Crying",
+   "Laughing",
+   "Singing"
+  ],
+  "correct_answer": "Laughing",
+  "acceptable_answers": [],
+  "explanation": "It is known as the Laughing Cavalier, but he only has a small smile. The Victorian public and press gave it the name.",
+  "hint": "His turned-up moustache is to blame.",
+  "bonus": {
+   "type": "true_false",
+   "question": "We know exactly who the man was.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "His name is not known. He remains one of the famous unknown faces of art.",
+   "points": 100
+  },
+  "photo": {
+   "width": 841,
+   "height": 1024,
+   "author": "Frans Hals",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cavalier_soldier_Hals-1624x.jpg",
+   "focus": [
+    0.425,
+    0.125
+   ],
+   "file": "P0001273_d1a3ebb8.jpg"
+  },
+  "source": {
+   "title": "Laughing Cavalier",
+   "url": "https://en.wikipedia.org/wiki/Laughing_Cavalier"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "لهذه اللوحة لفرانس هالس اسم مضلل. ماذا يُفترض أن الرجل يفعل؟",
+   "options": [
+    "ينام",
+    "يبكي",
+    "يضحك",
+    "يغني"
+   ],
+   "correct_answer": "يضحك",
+   "acceptable_answers": [],
+   "explanation": "تُعرف باسم «الفارس الضاحك»، لكنه يبتسم ابتسامة خفيفة فقط، وقد جاء الاسم من الجمهور والصحافة في العصر الفيكتوري.",
+   "hint": "السبب شاربه المرفوع إلى أعلى.",
+   "bonus": {
+    "question": "نعرف بالضبط من كان هذا الرجل.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "اسمه غير معروف، ويبقى من أشهر الوجوه المجهولة في الفن."
+   }
+  }
+ },
+ {
+  "id": "P0001274",
+  "points": 300,
+  "subject": "The Sea of Ice",
+  "type": "text",
+  "question": "Something is being crushed under these sharp blocks of ice. What is it?",
+  "options": [],
+  "correct_answer": "A ship",
+  "acceptable_answers": [
+   "Ship",
+   "Boat",
+   "A boat",
+   "Shipwreck",
+   "A shipwreck",
+   "Sailing ship",
+   "Wreck",
+   "A sailing ship"
+  ],
+  "explanation": "In The Sea of Ice (1823-1824), Caspar David Friedrich painted a shipwreck half-buried in the Arctic ice.",
+  "hint": "It once had sails.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A rich collector bought the painting at its first exhibition.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "People did not understand it, and it was still unsold when Friedrich died in 1840.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 766,
+   "author": "Caspar David Friedrich",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Das_Eismeer_-_Hamburger_Kunsthalle_-_02.jpg",
+   "focus": [
+    0.38,
+    0.35
+   ],
+   "file": "P0001274_46906b0b.jpg"
+  },
+  "source": {
+   "title": "The Sea of Ice",
+   "url": "https://en.wikipedia.org/wiki/The_Sea_of_Ice"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "شيء ما يتحطم بين كتل الجليد الحادة. ما هو؟",
+   "options": [],
+   "correct_answer": "سفينة",
+   "acceptable_answers": [
+    "سفينه",
+    "مركب",
+    "قارب",
+    "حطام سفينة",
+    "سفينة شراعية",
+    "السفينة",
+    "Ship",
+    "A ship",
+    "Boat"
+   ],
+   "explanation": "في «بحر الجليد» (1823-1824) رسم كاسبار دافيد فريدريش حطام سفينة نصف مدفون في جليد القطب الشمالي.",
+   "hint": "كانت لها أشرعة يومًا ما.",
+   "bonus": {
+    "question": "اشترى ثري اللوحة في أول معرض لها.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لم يفهمها الناس، وبقيت دون بيع حتى وفاة فريدريش عام 1840."
+   }
+  }
+ },
+ {
+  "id": "P0001275",
+  "points": 400,
+  "subject": "The Hunters in the Snow",
+  "type": "multiple_choice",
+  "question": "This winter scene by Bruegel belongs to a series of paintings. What did the series show?",
+  "options": [
+   "The four elements",
+   "The wonders of the world",
+   "The five senses",
+   "The times of the year"
+  ],
+  "correct_answer": "The times of the year",
+  "acceptable_answers": [],
+  "explanation": "The Hunters in the Snow (1565) shows December and January. Five paintings of the series still survive.",
+  "hint": "Another painting of the series shows the summer harvest.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "It was painted in oil. On what?",
+   "options": [
+    "Silk",
+    "Canvas",
+    "Wood",
+    "Copper"
+   ],
+   "correct_answer": "Wood",
+   "acceptable_answers": [],
+   "explanation": "Bruegel painted it on wood in 1565. It is now in Vienna.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 729,
+   "author": "Pieter Bruegel the Elder",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
+   "focus": [
+    0.125,
+    0.875
+   ],
+   "file": "P0001275_190213b6.jpg"
+  },
+  "source": {
+   "title": "The Hunters in the Snow",
+   "url": "https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "مشهد الشتاء هذا لبروغل جزء من سلسلة لوحات. ماذا كانت السلسلة تصوّر؟",
+   "options": [
+    "العناصر الأربعة",
+    "عجائب الدنيا",
+    "الحواس الخمس",
+    "أوقات السنة"
+   ],
+   "correct_answer": "أوقات السنة",
+   "acceptable_answers": [],
+   "explanation": "تصوّر «الصيادون في الثلج» (1565) شهري ديسمبر ويناير، وما زالت خمس لوحات من السلسلة باقية.",
+   "hint": "لوحة أخرى من السلسلة تصوّر حصاد الصيف.",
+   "bonus": {
+    "question": "رُسمت بالزيت على أي مادة؟",
+    "options": [
+     "الحرير",
+     "القماش",
+     "الخشب",
+     "النحاس"
+    ],
+    "correct_answer": "الخشب",
+    "acceptable_answers": [],
+    "explanation": "رسمها بروغل على الخشب عام 1565، وهي اليوم في فيينا."
+   }
+  }
+ },
+ {
+  "id": "P0001276",
+  "points": 400,
+  "subject": "Barge Haulers on the Volga",
+  "type": "text",
+  "question": "These exhausted men are pulling a boat along the bank of a great Russian river. Which river?",
+  "options": [],
+  "correct_answer": "Volga",
+  "acceptable_answers": [
+   "The Volga",
+   "Volga River",
+   "River Volga"
+  ],
+  "explanation": "Barge Haulers on the Volga (1870-1873) made the young Ilya Repin famous. He met the real men on his travels.",
+  "hint": "It is the longest river in Europe.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "One man in the group stands out. Who is he?",
+   "options": [
+    "A soldier in uniform",
+    "A young man in bright clothes",
+    "The owner of the ship",
+    "A woman with a child"
+   ],
+   "correct_answer": "A young man in bright clothes",
+   "acceptable_answers": [],
+   "explanation": "In the middle, a brightly coloured youth fights against his leather straps while the others have given up.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 556,
+   "author": "Ilya Repin",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ilia_Efimovich_Repin_(1844-1930)_-_Volga_Boatmen_(1870-1873).jpg",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001276_cca2cbe4.jpg"
+  },
+  "source": {
+   "title": "Barge Haulers on the Volga",
+   "url": "https://en.wikipedia.org/wiki/Barge_Haulers_on_the_Volga"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:43",
+  "ar": {
+   "question": "هؤلاء الرجال المنهكون يجرّون سفينة على ضفة نهر روسي عظيم. ما هذا النهر؟",
+   "options": [],
+   "correct_answer": "الفولغا",
+   "acceptable_answers": [
+    "فولغا",
+    "نهر الفولغا",
+    "الفولجا",
+    "نهر الفولجا",
+    "Volga"
+   ],
+   "explanation": "جعلت لوحة «جارّو المراكب على الفولغا» (1870-1873) الشاب إيليا ريبين مشهورًا، وقد التقى هؤلاء الرجال في أسفاره.",
+   "hint": "إنه أطول أنهار أوروبا.",
+   "bonus": {
+    "question": "يبرز واحد من بين المجموعة. من هو؟",
+    "options": [
+     "جندي بزيّه العسكري",
+     "شاب بألوان زاهية",
+     "صاحب السفينة",
+     "امرأة مع طفل"
+    ],
+    "correct_answer": "شاب بألوان زاهية",
+    "acceptable_answers": [],
+    "explanation": "في الوسط شاب بألوان زاهية يقاوم أحزمته الجلدية بينما استسلم الآخرون."
+   }
+  }
+ },
+ {
+  "id": "P0001277",
+  "points": 400,
+  "subject": "The Ninth Wave",
+  "type": "multiple_choice",
+  "question": "Old sailors said the waves grow until one giant comes. Which number is it in this painting's title?",
+  "options": [
+   "The ninth",
+   "The hundredth",
+   "The third",
+   "The fifth"
+  ],
+  "correct_answer": "The ninth",
+  "acceptable_answers": [],
+  "explanation": "The Ninth Wave (1850) is the best-known work of the sea painter Ivan Aivazovsky.",
+  "hint": "It is the last number with only one digit.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The people in the painting still have a chance to live.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The warm colours make the sea look less cruel, so a rescue seems possible.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 688,
+   "author": "Hovhannes Aivazovsky (1817 - 1900) – painter (Russian) Born in Rossiiskaya imperiya, Feodosia. Died in Rossiiskaya imper",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg",
+   "focus": [
+    0.35,
+    0.98
+   ],
+   "file": "P0001277_a01b98f2.jpg"
+  },
+  "source": {
+   "title": "The Ninth Wave",
+   "url": "https://en.wikipedia.org/wiki/The_Ninth_Wave"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "قال البحارة قديمًا إن الأمواج تكبر حتى تأتي موجة عملاقة. ما رقمها في عنوان هذه اللوحة؟",
+   "options": [
+    "التاسعة",
+    "المئة",
+    "الثالثة",
+    "الخامسة"
+   ],
+   "correct_answer": "التاسعة",
+   "acceptable_answers": [],
+   "explanation": "«الموجة التاسعة» (1850) أشهر أعمال رسام البحر إيفان أيفازوفسكي.",
+   "hint": "إنه آخر رقم من خانة واحدة.",
+   "bonus": {
+    "question": "ما زال أمام الناس في اللوحة أمل في النجاة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الألوان الدافئة تخفف قسوة البحر، ولذلك تبدو النجاة ممكنة."
+   }
+  }
+ },
+ {
+  "id": "P0001278",
+  "points": 400,
+  "subject": "Carnation, Lily, Lily, Rose",
+  "type": "multiple_choice",
+  "question": "Sargent could paint this scene for only a few minutes each evening. Why?",
+  "options": [
+   "The girls had to go to bed",
+   "He wanted one exact moment of dusk",
+   "The lanterns burned out fast",
+   "He had a job in the daytime"
+  ],
+  "correct_answer": "He wanted one exact moment of dusk",
+  "acceptable_answers": [],
+  "explanation": "John Singer Sargent painted Carnation, Lily, Lily, Rose outdoors in 1885 and 1886, only when the twilight was perfect.",
+  "hint": "Look at the light around the lanterns.",
+  "bonus": {
+   "type": "true_false",
+   "question": "When the real flowers died in autumn, he used artificial ones.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The work took so long that the flowers in the garden had to be replaced with artificial flowers.",
+   "points": 100
+  },
+  "photo": {
+   "width": 906,
+   "height": 1024,
+   "author": "John Singer Sargent",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_-_Carnation,_Lily,_Lily,_Rose_-_Google_Art_Project.jpg",
+   "focus": [
+    0.38,
+    0.32
+   ],
+   "file": "P0001278_f0addf6c.jpg"
+  },
+  "source": {
+   "title": "Carnation, Lily, Lily, Rose",
+   "url": "https://en.wikipedia.org/wiki/Carnation,_Lily,_Lily,_Rose"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "لم يكن سارجنت يرسم هذا المشهد إلا دقائق قليلة كل مساء. لماذا؟",
+   "options": [
+    "كان على الفتاتين أن تناما",
+    "أراد لحظة محددة من الغسق",
+    "كانت الفوانيس تنطفئ بسرعة",
+    "كان لديه عمل في النهار"
+   ],
+   "correct_answer": "أراد لحظة محددة من الغسق",
+   "acceptable_answers": [],
+   "explanation": "رسم جون سنجر سارجنت «قرنفل، زنبق، زنبق، ورد» في الهواء الطلق عامي 1885 و1886 حين يكون ضوء المساء مثاليًا فقط.",
+   "hint": "انظر إلى الضوء حول الفوانيس.",
+   "bonus": {
+    "question": "حين ذبلت الزهور الحقيقية في الخريف استعمل زهورًا صناعية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "استغرق العمل وقتًا طويلًا حتى استُبدلت زهور الحديقة بزهور صناعية."
+   }
+  }
+ },
+ {
+  "id": "P0001279",
+  "points": 400,
+  "subject": "Rain, Steam and Speed",
+  "type": "multiple_choice",
+  "question": "Turner hid a small animal here, running for its life in front of the train. Which animal?",
+  "options": [
+   "A fox",
+   "A hare",
+   "A dog",
+   "A deer"
+  ],
+  "correct_answer": "A hare",
+  "acceptable_answers": [],
+  "explanation": "In Rain, Steam and Speed, J. M. W. Turner painted a hare running from the train. It is very hard to see.",
+  "hint": "In a famous fable it loses a race to a tortoise.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was new about this painting in its time?",
+   "options": [
+    "It was painted at night",
+    "It showed a real accident",
+    "It was painted on metal",
+    "A locomotive was its main subject"
+   ],
+   "correct_answer": "A locomotive was its main subject",
+   "acceptable_answers": [],
+   "explanation": "Turner was the first painter to make a locomotive the subject of an academic painting.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 765,
+   "author": "J. M. W. Turner",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rain_Steam_and_Speed_the_Great_Western_Railway.jpg",
+   "focus": [
+    0.725,
+    0.65
+   ],
+   "file": "P0001279_45cc1483.jpg"
+  },
+  "source": {
+   "title": "Rain, Steam and Speed – The Great Western Railway",
+   "url": "https://en.wikipedia.org/wiki/Rain,_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "أخفى تيرنر هنا حيوانًا صغيرًا يركض هاربًا أمام القطار. ما هو؟",
+   "options": [
+    "ثعلب",
+    "أرنب بري",
+    "كلب",
+    "غزال"
+   ],
+   "correct_answer": "أرنب بري",
+   "acceptable_answers": [],
+   "explanation": "في لوحة «المطر والبخار والسرعة» رسم ويليام تيرنر أرنبًا بريًا يفرّ من القطار، وتصعب رؤيته كثيرًا.",
+   "hint": "في حكاية شهيرة يخسر السباق أمام السلحفاة.",
+   "bonus": {
+    "question": "ما الجديد في هذه اللوحة في زمنها؟",
+    "options": [
+     "رُسمت ليلًا",
+     "تصوّر حادثًا حقيقيًا",
+     "رُسمت على المعدن",
+     "موضوعها قاطرة بخارية"
+    ],
+    "correct_answer": "موضوعها قاطرة بخارية",
+    "acceptable_answers": [],
+    "explanation": "كان تيرنر أول رسام يجعل القاطرة موضوعًا للوحة أكاديمية."
+   }
+  }
+ },
+ {
+  "id": "P0001280",
+  "points": 400,
+  "subject": "Sudden Shower over Shin-Ōhashi Bridge",
+  "type": "text",
+  "question": "Which European painter liked this Japanese print by Hiroshige so much that he copied it in oils?",
+  "options": [],
+  "correct_answer": "Vincent van Gogh",
+  "acceptable_answers": [
+   "Van Gogh",
+   "Vincent",
+   "Gogh"
+  ],
+  "explanation": "Van Gogh made his own oil version of this 1857 print by Hiroshige.",
+  "hint": "He is also famous for a starry night and a yellow house.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What kind of weather did Hiroshige capture?",
+   "options": [
+    "An evening summer downpour",
+    "A spring fog",
+    "A sandstorm",
+    "A winter snowstorm"
+   ],
+   "correct_answer": "An evening summer downpour",
+   "acceptable_answers": [],
+   "explanation": "The print shows a sudden evening downpour in summer over the Sumida River.",
+   "points": 100
+  },
+  "photo": {
+   "width": 677,
+   "height": 1024,
+   "author": "Utagawa Hiroshige",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Utagawa_Hiroshige_-_Evening_Shower_at_Atake_and_the_Great_Bridge.jpg",
+   "focus": [
+    0.5,
+    0.725
+   ],
+   "edited": "cropped",
+   "file": "P0001280_200dda3b.jpg"
+  },
+  "source": {
+   "title": "Sudden Shower over Shin-Ōhashi bridge and Atake",
+   "url": "https://en.wikipedia.org/wiki/Sudden_Shower_over_Shin-%C5%8Chashi_bridge_and_Atake"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "أي رسام أوروبي أعجبته هذه المطبوعة اليابانية لهيروشيغه حتى نسخها بالألوان الزيتية؟",
+   "options": [],
+   "correct_answer": "فينسنت فان غوخ",
+   "acceptable_answers": [
+    "فان غوخ",
+    "فان جوخ",
+    "فينسنت فان جوخ",
+    "فان كوخ",
+    "Vincent van Gogh",
+    "Van Gogh"
+   ],
+   "explanation": "رسم فان غوخ نسخته الزيتية من هذه المطبوعة التي أنجزها هيروشيغه عام 1857.",
+   "hint": "اشتهر أيضًا بليلة مليئة بالنجوم وبيت أصفر.",
+   "bonus": {
+    "question": "أي طقس صوّره هيروشيغه؟",
+    "options": [
+     "مطر صيفي غزير عند المساء",
+     "ضباب ربيعي",
+     "عاصفة رملية",
+     "عاصفة ثلجية شتوية"
+    ],
+    "correct_answer": "مطر صيفي غزير عند المساء",
+    "acceptable_answers": [],
+    "explanation": "تصوّر المطبوعة مطرًا صيفيًا مفاجئًا عند المساء فوق نهر سوميدا."
+   }
+  }
+ },
+ {
+  "id": "P0001281",
+  "points": 400,
+  "subject": "Bal du moulin de la Galette",
+  "type": "text",
+  "question": "Renoir painted this sunny Sunday dance in which hilltop district of Paris?",
+  "options": [],
+  "correct_answer": "Montmartre",
+  "acceptable_answers": [
+   "Monmartre",
+   "Mont Martre",
+   "Montmartre, Paris"
+  ],
+  "explanation": "Bal du moulin de la Galette (1876) shows an ordinary Sunday afternoon in Montmartre.",
+  "hint": "The same district is known for the white church Sacré-Cœur.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The \"galette\" in the painting's name is something to eat.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "People came there on Sundays to dance and to eat galettes, a kind of flat cake.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 761,
+   "author": "Pierre-Auguste Renoir",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001281_4b8bb714.jpg"
+  },
+  "source": {
+   "title": "Bal du moulin de la Galette",
+   "url": "https://en.wikipedia.org/wiki/Bal_du_moulin_de_la_Galette"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "رسم رينوار حفل الرقص المشمس هذا في أي حي باريسي يقع على تلة؟",
+   "options": [],
+   "correct_answer": "مونمارتر",
+   "acceptable_answers": [
+    "مونمارت",
+    "مونتمارتر",
+    "حي مونمارتر",
+    "مونتمارت",
+    "Montmartre"
+   ],
+   "explanation": "تصوّر «حفل في مولان دو لا غاليت» (1876) ظهيرة يوم أحد عادي في مونمارتر.",
+   "hint": "في الحي نفسه كنيسة القلب الأقدس البيضاء.",
+   "bonus": {
+    "question": "كلمة «غاليت» في اسم اللوحة تعني شيئًا يؤكل.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان الناس يأتون يوم الأحد للرقص وأكل «الغاليت»، وهو نوع من الفطائر المسطحة."
+   }
+  }
+ },
+ {
+  "id": "P0001282",
+  "points": 400,
+  "subject": "The Skating Minister",
+  "type": "multiple_choice",
+  "question": "This elegant skater was a church minister. Of which country is he now a symbol?",
+  "options": [
+   "Switzerland",
+   "Norway",
+   "Canada",
+   "Scotland"
+  ],
+  "correct_answer": "Scotland",
+  "acceptable_answers": [],
+  "explanation": "The painting shows Reverend Robert Walker skating on Duddingston Loch. It is an icon of Scottish culture.",
+  "hint": "He is skating on a \"loch\", as lakes are called there.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The painting has been famous since the day it was finished.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It stayed in the family and was almost unknown until 1949.",
+   "points": 100
+  },
+  "photo": {
+   "width": 846,
+   "height": 1024,
+   "author": "Henry Raeburn",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Reverend_Robert_Walker_(1755_-_1808)_Skating_on_Duddingston_Loch.jpg",
+   "focus": [
+    0.74,
+    0.245
+   ],
+   "file": "P0001282_56ed5764.jpg"
+  },
+  "source": {
+   "title": "The Skating Minister",
+   "url": "https://en.wikipedia.org/wiki/The_Skating_Minister"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "كان هذا المتزلج الأنيق رجل دين. لأي بلد صار رمزًا؟",
+   "options": [
+    "سويسرا",
+    "النرويج",
+    "كندا",
+    "اسكتلندا"
+   ],
+   "correct_answer": "اسكتلندا",
+   "acceptable_answers": [],
+   "explanation": "تصوّر اللوحة القس روبرت ووكر يتزلج على بحيرة دادينغستون، وهي من رموز الثقافة الاسكتلندية.",
+   "hint": "في ذلك البلد تُسمى البحيرة «لوخ»، ومنها لوخ نس.",
+   "bonus": {
+    "question": "اشتهرت اللوحة منذ يوم اكتمالها.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "بقيت عند العائلة وكانت شبه مجهولة حتى عام 1949."
+   }
+  }
+ },
+ {
+  "id": "P0001283",
+  "points": 400,
+  "subject": "View of Delft",
+  "type": "multiple_choice",
+  "question": "Johannes Vermeer painted his home town across the water. Which Dutch town is it?",
+  "options": [
+   "Utrecht",
+   "Leiden",
+   "Delft",
+   "Haarlem"
+  ],
+  "correct_answer": "Delft",
+  "acceptable_answers": [],
+  "explanation": "View of Delft was painted around 1660. It is in the Mauritshuis in The Hague.",
+  "hint": "The town is also famous for its blue and white pottery.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Vermeer is known for his many city views like this one.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "This is his only cityscape. Most of his famous paintings show quiet rooms.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 850,
+   "author": "Johannes Vermeer",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vermeer-view-of-delft.jpg",
+   "focus": [
+    0.68,
+    0.83
+   ],
+   "file": "P0001283_c2e633d6.jpg"
+  },
+  "source": {
+   "title": "View of Delft",
+   "url": "https://en.wikipedia.org/wiki/View_of_Delft"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "رسم يوهانس فيرمير بلدته عبر الماء. أي بلدة هولندية هذه؟",
+   "options": [
+    "أوترخت",
+    "لايدن",
+    "دلفت",
+    "هارلم"
+   ],
+   "correct_answer": "دلفت",
+   "acceptable_answers": [],
+   "explanation": "رُسم «منظر دلفت» نحو عام 1660، وهو في متحف ماوريتشهاوس في لاهاي.",
+   "hint": "تشتهر البلدة أيضًا بخزفها الأزرق والأبيض.",
+   "bonus": {
+    "question": "اشتهر فيرمير برسم مناظر كثيرة للمدن مثل هذا المنظر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "هذا منظر المدينة الوحيد له، وأغلب لوحاته الشهيرة تصوّر غرفًا هادئة."
+   }
+  }
+ },
+ {
+  "id": "P0001284",
+  "points": 400,
+  "subject": "Along the River During the Qingming Festival",
+  "type": "multiple_choice",
+  "question": "This is part of China's most famous painting. Which Western work is used as its nickname?",
+  "options": [
+   "Mona Lisa",
+   "The Scream",
+   "The Starry Night",
+   "Girl with a Pearl Earring"
+  ],
+  "correct_answer": "Mona Lisa",
+  "acceptable_answers": [],
+  "explanation": "Along the River During the Qingming Festival has been called \"China's Mona Lisa\". Zhang Zeduan painted it in the Song dynasty.",
+  "hint": "The Western work is a portrait of a smiling woman.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How should you look at this very long scroll?",
+   "options": [
+    "From right to left",
+    "From the middle outwards",
+    "From left to right",
+    "From bottom to top"
+   ],
+   "correct_answer": "From right to left",
+   "acceptable_answers": [],
+   "explanation": "The viewer unrolls it from right to left, and new scenes of city life keep appearing.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 734,
+   "author": "Zhang Zeduan",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bianjing_city_gate.JPG",
+   "focus": [
+    0.38,
+    0.155
+   ],
+   "file": "P0001284_14746049.jpg"
+  },
+  "source": {
+   "title": "Along the River During the Qingming Festival",
+   "url": "https://en.wikipedia.org/wiki/Along_the_River_During_the_Qingming_Festival"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "هذا جزء من أشهر لوحة في الصين. باسم أي عمل غربي تُلقَّب؟",
+   "options": [
+    "الموناليزا",
+    "الصرخة",
+    "ليلة النجوم",
+    "الفتاة ذات القرط اللؤلؤي"
+   ],
+   "correct_answer": "الموناليزا",
+   "acceptable_answers": [],
+   "explanation": "تُلقّب لوحة «على ضفاف النهر في عيد تشينغ مينغ» بأنها «موناليزا الصين»، وقد رسمها جانغ زيدوان في عهد أسرة سونغ.",
+   "hint": "العمل الغربي صورة لامرأة تبتسم.",
+   "bonus": {
+    "question": "كيف تُشاهَد هذه اللفافة الطويلة جدًا؟",
+    "options": [
+     "من اليمين إلى اليسار",
+     "من الوسط إلى الطرفين",
+     "من اليسار إلى اليمين",
+     "من الأسفل إلى الأعلى"
+    ],
+    "correct_answer": "من اليمين إلى اليسار",
+    "acceptable_answers": [],
+    "explanation": "يفتحها المشاهد من اليمين إلى اليسار فتظهر مشاهد جديدة من حياة المدينة."
+   }
+  }
+ },
+ {
+  "id": "P0001285",
+  "points": 400,
+  "subject": "Independence or Death!",
+  "type": "text",
+  "question": "In this painting of 1888, riders on a small hill shout \"Independence or Death!\" Which country is being born?",
+  "options": [],
+  "correct_answer": "Brazil",
+  "acceptable_answers": [
+   "Brasil"
+  ],
+  "explanation": "Pedro Américo's painting is the best-known picture of Brazil's independence.",
+  "hint": "It is the largest country in South America.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which language is its original title, \"Independência ou Morte\"?",
+   "options": [
+    "French",
+    "Spanish",
+    "Italian",
+    "Portuguese"
+   ],
+   "correct_answer": "Portuguese",
+   "acceptable_answers": [],
+   "explanation": "It is Portuguese. The painting is also called the Cry of Ipiranga.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 548,
+   "author": "Pedro Américo",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Art_Project.jpg",
+   "focus": [
+    0.5,
+    0.425
+   ],
+   "file": "P0001285_0cf3502b.jpg"
+  },
+  "source": {
+   "title": "Independence or Death (painting)",
+   "url": "https://en.wikipedia.org/wiki/Independence_or_Death_(painting)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "في هذه اللوحة من عام 1888 يهتف الفرسان على التلة: «الاستقلال أو الموت!». أي بلد يولد هنا؟",
+   "options": [],
+   "correct_answer": "البرازيل",
+   "acceptable_answers": [
+    "برازيل",
+    "Brazil",
+    "Brasil"
+   ],
+   "explanation": "لوحة بيدرو أميريكو هي أشهر تصوير لاستقلال البرازيل.",
+   "hint": "إنه أكبر بلد في أمريكا الجنوبية.",
+   "bonus": {
+    "question": "بأي لغة كُتب عنوانها الأصلي «Independência ou Morte»؟",
+    "options": [
+     "الفرنسية",
+     "الإسبانية",
+     "الإيطالية",
+     "البرتغالية"
+    ],
+    "correct_answer": "البرتغالية",
+    "acceptable_answers": [],
+    "explanation": "إنها البرتغالية، وتُعرف اللوحة أيضًا باسم «صرخة إيبيرانغا»."
+   }
+  }
+ },
+ {
+  "id": "P0001286",
+  "points": 400,
+  "subject": "Shearing the Rams",
+  "type": "multiple_choice",
+  "question": "These men in a wooden shed are heroes of everyday life in one country. Which one?",
+  "options": [
+   "South Africa",
+   "Scotland",
+   "Argentina",
+   "Australia"
+  ],
+  "correct_answer": "Australia",
+  "acceptable_answers": [],
+  "explanation": "Tom Roberts painted Shearing the Rams in 1890. It honours the wool workers who helped to build Australia.",
+  "hint": "It is a country with many sheep, and kangaroos too.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which city can you see this painting?",
+   "options": [
+    "Brisbane",
+    "Perth",
+    "Melbourne",
+    "Sydney"
+   ],
+   "correct_answer": "Melbourne",
+   "acceptable_answers": [],
+   "explanation": "It belongs to the National Gallery of Victoria and hangs in Melbourne.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 681,
+   "author": "Tom Roberts",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tom_Roberts_-_Shearing_the_rams_-_Google_Art_Project.jpg",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "file": "P0001286_289bab32.jpg"
+  },
+  "source": {
+   "title": "Shearing the Rams",
+   "url": "https://en.wikipedia.org/wiki/Shearing_the_Rams"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "هؤلاء الرجال في السقيفة الخشبية أبطال الحياة اليومية في أحد البلدان. أي بلد؟",
+   "options": [
+    "جنوب أفريقيا",
+    "اسكتلندا",
+    "الأرجنتين",
+    "أستراليا"
+   ],
+   "correct_answer": "أستراليا",
+   "acceptable_answers": [],
+   "explanation": "رسم توم روبرتس «جزّ الكباش» عام 1890 تكريمًا لعمال الصوف الذين ساهموا في بناء أستراليا.",
+   "hint": "بلد فيه خراف كثيرة، وكناغر أيضًا.",
+   "bonus": {
+    "question": "في أي مدينة يمكنك أن ترى هذه اللوحة؟",
+    "options": [
+     "بريزبن",
+     "بيرث",
+     "ملبورن",
+     "سيدني"
+    ],
+    "correct_answer": "ملبورن",
+    "acceptable_answers": [],
+    "explanation": "إنها من مقتنيات معرض فيكتوريا الوطني، وتُعرض في ملبورن."
+   }
+  }
+ },
+ {
+  "id": "P0001287",
+  "points": 400,
+  "subject": "Stańczyk",
+  "type": "text",
+  "question": "While the court dances behind him, this worried man sits alone. What was his job at the Polish court?",
+  "options": [],
+  "correct_answer": "Court jester",
+  "acceptable_answers": [
+   "Jester",
+   "Royal jester",
+   "The court jester",
+   "Fool",
+   "Court fool",
+   "Clown",
+   "Joker"
+  ],
+  "explanation": "Jan Matejko painted Stańczyk in 1862. The jester is the only one worried about bad news from the war.",
+  "hint": "Look at his red clothes and the cap with bells.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the bad news he has just read?",
+   "options": [
+    "The palace is on fire",
+    "The city of Smolensk is lost",
+    "The harvest has failed",
+    "The king is dead"
+   ],
+   "correct_answer": "The city of Smolensk is lost",
+   "acceptable_answers": [],
+   "explanation": "The full title says that the ball goes on although Smolensk has been lost.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 762,
+   "author": "Jan Matejko",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Matejko,_Sta%C5%84czyk.jpg",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "file": "P0001287_319937de.jpg"
+  },
+  "source": {
+   "title": "Stańczyk (painting)",
+   "url": "https://en.wikipedia.org/wiki/Sta%C5%84czyk_(painting)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "البلاط يرقص خلفه وهذا الرجل القلق يجلس وحيدًا. ماذا كان عمله في البلاط البولندي؟",
+   "options": [],
+   "correct_answer": "مهرج البلاط",
+   "acceptable_answers": [
+    "مهرج",
+    "مهرّج",
+    "مهرج الملك",
+    "المهرج",
+    "مضحك الملك",
+    "بهلول",
+    "مهرّج البلاط",
+    "Jester",
+    "Court jester"
+   ],
+   "explanation": "رسم يان ماتيكو «ستانتشيك» عام 1862، والمهرج هو الوحيد القلق من أخبار الحرب السيئة.",
+   "hint": "انظر إلى ملابسه الحمراء وقبعته ذات الأجراس.",
+   "bonus": {
+    "question": "ما الخبر السيئ الذي قرأه للتو؟",
+    "options": [
+     "احتراق القصر",
+     "ضياع مدينة سمولينسك",
+     "فشل الحصاد",
+     "موت الملك"
+    ],
+    "correct_answer": "ضياع مدينة سمولينسك",
+    "acceptable_answers": [],
+    "explanation": "يذكر العنوان الكامل أن الحفل مستمر رغم ضياع سمولينسك."
+   }
+  }
+ },
+ {
+  "id": "P0001288",
+  "points": 400,
+  "subject": "The Arnolfini Portrait",
+  "type": "multiple_choice",
+  "question": "Jan van Eyck's couple of 1434 amazed people. It is an early masterpiece in which kind of paint?",
+  "options": [
+   "Oil paint",
+   "Egg tempera",
+   "Watercolour",
+   "Fresco"
+  ],
+  "correct_answer": "Oil paint",
+  "acceptable_answers": [],
+  "explanation": "The Arnolfini Portrait is one of the oldest very famous panels painted in oil and not in tempera.",
+  "hint": "It dries slowly, so the painter could blend the colours.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The rich husband, Arnolfini, was an Italian. What was his work?",
+   "options": [
+    "Merchant",
+    "Priest",
+    "Soldier",
+    "Doctor"
+   ],
+   "correct_answer": "Merchant",
+   "acceptable_answers": [],
+   "explanation": "He was an Italian merchant, and the couple probably lived in Bruges, in today's Belgium.",
+   "points": 100
+  },
+  "photo": {
+   "width": 749,
+   "height": 1024,
+   "author": "Jan van Eyck",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Arnolfini_portrait_(1434).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001288_5f638d7c.jpg"
+  },
+  "source": {
+   "title": "Arnolfini Portrait",
+   "url": "https://en.wikipedia.org/wiki/Arnolfini_Portrait"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "أدهشت لوحة يان فان إيك لهذين الزوجين الناس عام 1434. هي من أوائل الروائع بأي نوع من الألوان؟",
+   "options": [
+    "الألوان الزيتية",
+    "تمبرا البيض",
+    "الألوان المائية",
+    "الفريسكو"
+   ],
+   "correct_answer": "الألوان الزيتية",
+   "acceptable_answers": [],
+   "explanation": "«صورة أرنولفيني» من أقدم اللوحات الخشبية الشهيرة المرسومة بالزيت لا بالتمبرا.",
+   "hint": "تجف ببطء فيستطيع الرسام مزج الألوان.",
+   "bonus": {
+    "question": "كان الزوج الثري أرنولفيني إيطاليًا. ماذا كان عمله؟",
+    "options": [
+     "تاجرًا",
+     "كاهنًا",
+     "جنديًا",
+     "طبيبًا"
+    ],
+    "correct_answer": "تاجرًا",
+    "acceptable_answers": [],
+    "explanation": "كان تاجرًا إيطاليًا، ويُرجَّح أن الزوجين عاشا في بروج في بلجيكا الحالية."
+   }
+  }
+ },
+ {
+  "id": "P0001289",
+  "points": 500,
+  "subject": "The Tortoise Trainer",
+  "type": "multiple_choice",
+  "question": "Osman Hamdi Bey's man patiently trains tortoises. What is the painting usually thought to make fun of?",
+  "options": [
+   "The sultan's private zoo",
+   "The slow railway to Baghdad",
+   "Slow reforms in the Ottoman Empire",
+   "Lazy students at his art school"
+  ],
+  "correct_answer": "Slow reforms in the Ottoman Empire",
+  "acceptable_answers": [],
+  "explanation": "The Tortoise Trainer (1906) is usually seen as a satire on the slow attempts to modernise the Ottoman Empire.",
+  "hint": "Think of politics: what moves as slowly as a tortoise?",
+  "bonus": {
+   "type": "true_false",
+   "question": "The painter also founded the Istanbul Archaeology Museums.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Osman Hamdi Bey was also the Ottoman Empire's first archaeologist and first museum expert.",
+   "points": 100
+  },
+  "photo": {
+   "width": 680,
+   "height": 1024,
+   "author": "Osman Hamdi Bey",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg",
+   "focus": [
+    0.2,
+    1.0
+   ],
+   "edited": "cropped",
+   "file": "P0001289_4a5976e8.jpg"
+  },
+  "source": {
+   "title": "The Tortoise Trainer",
+   "url": "https://en.wikipedia.org/wiki/The_Tortoise_Trainer"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "رجل عثمان حمدي بك يدرّب السلاحف بصبر. ممّ تسخر اللوحة بحسب التفسير الشائع؟",
+   "options": [
+    "حديقة حيوان السلطان",
+    "بطء قطار بغداد",
+    "بطء الإصلاحات في الدولة العثمانية",
+    "كسل طلاب مدرسته الفنية"
+   ],
+   "correct_answer": "بطء الإصلاحات في الدولة العثمانية",
+   "acceptable_answers": [],
+   "explanation": "تُفسَّر لوحة «مدرّب السلاحف» (1906) عادةً بأنها سخرية من بطء محاولات تحديث الدولة العثمانية.",
+   "hint": "فكّر في السياسة: ما الذي يسير ببطء السلحفاة؟",
+   "bonus": {
+    "question": "أسس الرسام أيضًا متاحف إسطنبول للآثار.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان عثمان حمدي بك أيضًا أول عالم آثار وأول خبير متاحف في الدولة العثمانية."
+   }
+  }
+ },
+ {
+  "id": "P0001290",
+  "points": 500,
+  "subject": "Portrait of Juan de Pareja",
+  "type": "multiple_choice",
+  "question": "Juan de Pareja worked in Velázquez's studio, not as a free man. What did he also become himself?",
+  "options": [
+   "A sea captain",
+   "A painter",
+   "A court musician",
+   "A poet"
+  ],
+  "correct_answer": "A painter",
+  "acceptable_answers": [],
+  "explanation": "Juan de Pareja was enslaved by Velázquez when this portrait was made in Rome in 1650. He was a notable painter in his own right.",
+  "hint": "One of his own works hangs in the Prado museum in Madrid.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Velázquez gave him his freedom in the year this portrait was painted.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Velázquez freed him in 1650, the same year as the portrait.",
+   "points": 100
+  },
+  "photo": {
+   "width": 882,
+   "height": 1024,
+   "author": "Diego Velázquez",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Juan_Pareja,_by_Diego_Vel%C3%A1zquez.jpg",
+   "focus": [
+    0.5,
+    0.275
+   ],
+   "file": "P0001290_b8690c03.jpg"
+  },
+  "source": {
+   "title": "Portrait of Juan de Pareja",
+   "url": "https://en.wikipedia.org/wiki/Portrait_of_Juan_de_Pareja"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "عمل خوان دي باريخا في مرسم فيلاثكيث ولم يكن رجلًا حرًا. ماذا صار هو نفسه أيضًا؟",
+   "options": [
+    "قبطانًا بحريًا",
+    "رسامًا",
+    "موسيقيًا في البلاط",
+    "شاعرًا"
+   ],
+   "correct_answer": "رسامًا",
+   "acceptable_answers": [],
+   "explanation": "كان خوان دي باريخا مملوكًا لفيلاثكيث حين رُسمت هذه اللوحة في روما عام 1650، وكان هو نفسه رسامًا بارزًا.",
+   "hint": "أحد أعماله معروض في متحف البرادو في مدريد.",
+   "bonus": {
+    "question": "منحه فيلاثكيث حريته في السنة التي رُسمت فيها هذه اللوحة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "منحه فيلاثكيث حريته عام 1650، وهو عام رسم اللوحة نفسه."
+   }
+  }
+ },
+ {
+  "id": "P0001291",
+  "points": 500,
+  "subject": "View of Toledo",
+  "type": "text",
+  "question": "This stormy view of the Spanish city of Toledo is one of his rare landscapes. Who painted it?",
+  "options": [],
+  "correct_answer": "El Greco",
+  "acceptable_answers": [
+   "Greco",
+   "Domenikos Theotokopoulos",
+   "Doménikos Theotokópoulos"
+  ],
+  "explanation": "View of Toledo is one of only two surviving landscapes by El Greco. It is in the Metropolitan Museum in New York.",
+  "hint": "He is known by a nickname that means \"The Greek\".",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Experts often compare this painting with The Starry Night. What do both do so well?",
+   "options": [
+    "Horses",
+    "The sky",
+    "The sea",
+    "Human faces"
+   ],
+   "correct_answer": "The sky",
+   "acceptable_answers": [],
+   "explanation": "It is one of the best-known pictures of the sky in Western art, together with works by Van Gogh and Turner.",
+   "points": 100
+  },
+  "photo": {
+   "width": 907,
+   "height": 1024,
+   "author": "El Greco",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:El_Greco_View_of_Toledo.jpg",
+   "focus": [
+    0.65,
+    0.275
+   ],
+   "file": "P0001291_79eb9829.jpg"
+  },
+  "source": {
+   "title": "View of Toledo",
+   "url": "https://en.wikipedia.org/wiki/View_of_Toledo"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "هذا المنظر العاصف لمدينة طليطلة الإسبانية من المناظر الطبيعية النادرة لرسام كبير. من هو؟",
+   "options": [],
+   "correct_answer": "إل غريكو",
+   "acceptable_answers": [
+    "إل جريكو",
+    "ال غريكو",
+    "الغريكو",
+    "الجريكو",
+    "غريكو",
+    "ال جريكو",
+    "El Greco"
+   ],
+   "explanation": "«منظر طليطلة» واحدة من لوحتين فقط باقيتين للمناظر الطبيعية لإل غريكو، وهي في متحف المتروبوليتان في نيويورك.",
+   "hint": "اشتهر بلقب إسباني يعني «اليوناني».",
+   "bonus": {
+    "question": "كثيرًا ما تُذكر هذه اللوحة مع «ليلة النجوم». ما الذي تبرع فيه كلتاهما؟",
+    "options": [
+     "الخيول",
+     "السماء",
+     "البحر",
+     "وجوه الناس"
+    ],
+    "correct_answer": "السماء",
+    "acceptable_answers": [],
+    "explanation": "هي من أشهر صور السماء في الفن الغربي إلى جانب أعمال فان غوخ وتيرنر."
+   }
+  }
+ },
+ {
+  "id": "P0001292",
+  "points": 500,
+  "subject": "Nocturne in Black and Gold – The Falling Rocket",
+  "type": "multiple_choice",
+  "question": "Whistler went to court because of what a critic said about this picture. Who was the critic?",
+  "options": [
+   "Charles Dickens",
+   "John Ruskin",
+   "George Bernard Shaw",
+   "Oscar Wilde"
+  ],
+  "correct_answer": "John Ruskin",
+  "acceptable_answers": [],
+  "explanation": "Whistler sued John Ruskin after showing Nocturne in Black and Gold – The Falling Rocket in London in 1877.",
+  "hint": "The other three names are famous for novels and plays.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the painting really showing?",
+   "options": [
+    "A burning ship",
+    "A factory fire",
+    "A volcano at night",
+    "Fireworks over a park"
+   ],
+   "correct_answer": "Fireworks over a park",
+   "acceptable_answers": [],
+   "explanation": "It shows a fireworks display in the foggy night sky over Cremorne Gardens in London.",
+   "points": 100
+  },
+  "photo": {
+   "width": 770,
+   "height": 1024,
+   "author": "James McNeill Whistler",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Whistler-Nocturne_in_black_and_gold.jpg",
+   "focus": [
+    0.2,
+    0.725
+   ],
+   "file": "P0001292_a64cf9b2.jpg"
+  },
+  "source": {
+   "title": "Nocturne in Black and Gold – The Falling Rocket",
+   "url": "https://en.wikipedia.org/wiki/Nocturne_in_Black_and_Gold_%E2%80%93_The_Falling_Rocket"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "ذهب ويسلر إلى المحكمة بسبب ما قاله ناقد عن هذه اللوحة. من كان الناقد؟",
+   "options": [
+    "تشارلز ديكنز",
+    "جون راسكن",
+    "جورج برنارد شو",
+    "أوسكار وايلد"
+   ],
+   "correct_answer": "جون راسكن",
+   "acceptable_answers": [],
+   "explanation": "رفع ويسلر دعوى على جون راسكن بعد عرض «ليلية بالأسود والذهبي: الصاروخ الساقط» في لندن عام 1877.",
+   "hint": "الأسماء الثلاثة الأخرى اشتهرت بالروايات والمسرحيات.",
+   "bonus": {
+    "question": "ماذا تُظهر اللوحة في الحقيقة؟",
+    "options": [
+     "سفينة تحترق",
+     "حريقًا في مصنع",
+     "بركانًا في الليل",
+     "ألعابًا نارية فوق حديقة"
+    ],
+    "correct_answer": "ألعابًا نارية فوق حديقة",
+    "acceptable_answers": [],
+    "explanation": "تُظهر ألعابًا نارية في سماء ليلية ضبابية فوق حدائق كريمورن في لندن."
+   }
+  }
+ },
+ {
+  "id": "P0001293",
+  "points": 500,
+  "subject": "Federico da Montefeltro and Battista Sforza",
+  "type": "multiple_choice",
+  "question": "This couple in profile is one of the most famous double portraits in Italy. Who painted it?",
+  "options": [
+   "Titian",
+   "Sandro Botticelli",
+   "Piero della Francesca",
+   "Caravaggio"
+  ],
+  "correct_answer": "Piero della Francesca",
+  "acceptable_answers": [],
+  "explanation": "Piero della Francesca painted Federico da Montefeltro and Battista Sforza around 1473-1475. It is in the Uffizi in Florence.",
+  "hint": "His first name is the Italian form of Peter.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The lady had already died before the paintings were made.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Battista Sforza died in 1472, and the portraits are dated 1473-1475.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 720,
+   "author": "Piero della Francesca",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_044.jpg",
+   "focus": [
+    0.875,
+    0.275
+   ],
+   "file": "P0001293_323fdf54.jpg"
+  },
+  "source": {
+   "title": "Diptych of Federico da Montefeltro and Battista Sforza",
+   "url": "https://en.wikipedia.org/wiki/Diptych_of_Federico_da_Montefeltro_and_Battista_Sforza"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "هذان الزوجان من الجانب من أشهر الصور المزدوجة في إيطاليا. من رسمهما؟",
+   "options": [
+    "تيتيان",
+    "ساندرو بوتيتشيلي",
+    "بييرو ديلا فرانشيسكا",
+    "كارافاجيو"
+   ],
+   "correct_answer": "بييرو ديلا فرانشيسكا",
+   "acceptable_answers": [],
+   "explanation": "رسم بييرو ديلا فرانشيسكا فيديريكو دا مونتيفيلترو وباتيستا سفورزا نحو 1473-1475، واللوحة في متحف أوفيتزي في فلورنسا.",
+   "hint": "اسمه الأول هو الصيغة الإيطالية لاسم بطرس.",
+   "bonus": {
+    "question": "كانت السيدة قد توفيت قبل رسم اللوحتين.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "توفيت باتيستا سفورزا عام 1472، وتعود اللوحتان إلى 1473-1475."
+   }
+  }
+ },
+ {
+  "id": "P0001294",
+  "points": 500,
+  "subject": "Landscape with the Fall of Icarus",
+  "type": "text",
+  "question": "Nobody notices the two legs in the water near the ship. Which figure from Greek myth just fell in?",
+  "options": [],
+  "correct_answer": "Icarus",
+  "acceptable_answers": [
+   "Ikaros",
+   "Ikarus"
+  ],
+  "explanation": "It is Landscape with the Fall of Icarus, from a design by Pieter Bruegel the Elder. The farmer simply goes on working.",
+  "hint": "His wings were made of feathers and wax.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Experts are completely sure that Bruegel painted this very copy himself.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The design is his, but many think this is an early copy by an unknown artist.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 668,
+   "author": "After Pieter Bruegel the Elder",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Landscape_with_the_Fall_of_Icarus_-_Brussels,_Royal_Museums_of_Fine_Arts_of_Belgium_-_Google_Arts_%26_Culture.jpg",
+   "focus": [
+    0.95,
+    0.95
+   ],
+   "file": "P0001294_81b9b66e.jpg"
+  },
+  "source": {
+   "title": "Landscape with the Fall of Icarus",
+   "url": "https://en.wikipedia.org/wiki/Landscape_with_the_Fall_of_Icarus"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "لا أحد يلاحظ الساقين في الماء قرب السفينة. أي شخصية من الأساطير اليونانية سقطت للتو؟",
+   "options": [],
+   "correct_answer": "إيكاروس",
+   "acceptable_answers": [
+    "ايكاروس",
+    "إيكاروس بن ديدالوس",
+    "إكاروس",
+    "اكاروس",
+    "إيكار",
+    "Icarus"
+   ],
+   "explanation": "إنها «منظر طبيعي مع سقوط إيكاروس» من تصميم بيتر بروغل الأكبر، والمزارع يواصل عمله وكأن شيئًا لم يكن.",
+   "hint": "كان جناحاه من الريش والشمع.",
+   "bonus": {
+    "question": "الخبراء متأكدون تمامًا من أن بروغل رسم هذه النسخة بيده.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "التصميم له، لكن كثيرين يرون أنها نسخة مبكرة لفنان مجهول."
+   }
+  }
+ },
+ {
+  "id": "P0001295",
+  "points": 500,
+  "subject": "The Battle of San Romano",
+  "type": "multiple_choice",
+  "question": "Paolo Uccello's battle is a milestone in art. Look at the broken lances: what was he trying out?",
+  "options": [
+   "Perspective",
+   "Oil paint on glass",
+   "Pointillism",
+   "Painting from photographs"
+  ],
+  "correct_answer": "Perspective",
+  "acceptable_answers": [],
+  "explanation": "The Battle of San Romano shows how linear perspective developed in the early Renaissance. The fight took place in 1432.",
+  "hint": "It makes a flat picture look deep.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Florence was on one side of this battle. Which city's army was on the other?",
+   "options": [
+    "Naples",
+    "Venice",
+    "Siena",
+    "Genoa"
+   ],
+   "correct_answer": "Siena",
+   "acceptable_answers": [],
+   "explanation": "It was a battle between Florence and Siena. The three paintings are now in London, Florence and Paris.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 579,
+   "author": "Paolo Uccello",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:San_Romano_Battle_(Paolo_Uccello,_London)_01.jpg",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "file": "P0001295_f577b80f.jpg"
+  },
+  "source": {
+   "title": "The Battle of San Romano",
+   "url": "https://en.wikipedia.org/wiki/The_Battle_of_San_Romano"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:44",
+  "ar": {
+   "question": "معركة باولو أوتشيلو علامة فارقة في الفن. انظر إلى الرماح المكسورة: ماذا كان يجرّب؟",
+   "options": [
+    "المنظور",
+    "الرسم بالزيت على الزجاج",
+    "التنقيطية",
+    "الرسم عن الصور الفوتوغرافية"
+   ],
+   "correct_answer": "المنظور",
+   "acceptable_answers": [],
+   "explanation": "تكشف «معركة سان رومانو» تطور المنظور الخطي في بدايات عصر النهضة، وقد وقعت المعركة عام 1432.",
+   "hint": "يجعل الصورة المسطحة تبدو عميقة.",
+   "bonus": {
+    "question": "كانت فلورنسا أحد طرفي المعركة. جيش أي مدينة كان الطرف الآخر؟",
+    "options": [
+     "نابولي",
+     "البندقية",
+     "سيينا",
+     "جنوة"
+    ],
+    "correct_answer": "سيينا",
+    "acceptable_answers": [],
+    "explanation": "كانت المعركة بين فلورنسا وسيينا، واللوحات الثلاث اليوم في لندن وفلورنسا وباريس."
+   }
+  }
+ },
+ {
+  "id": "P0001296",
+  "points": 500,
+  "subject": "The Arrest of Pangeran Diponegoro",
+  "type": "multiple_choice",
+  "question": "Raden Saleh, a painter of Arab and Javanese descent, shows a prince being arrested. In which country?",
+  "options": [
+   "Malaysia",
+   "Thailand",
+   "Philippines",
+   "Indonesia"
+  ],
+  "correct_answer": "Indonesia",
+  "acceptable_answers": [],
+  "explanation": "The Arrest of Pangeran Diponegoro (1857) shows the capture of a Javanese prince in 1830. Raden Saleh is called the first modern Indonesian artist.",
+  "hint": "The prince lived on the island of Java.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The officers arresting the prince came from which European country?",
+   "options": [
+    "Spain",
+    "The Netherlands",
+    "Britain",
+    "Portugal"
+   ],
+   "correct_answer": "The Netherlands",
+   "acceptable_answers": [],
+   "explanation": "The country was then the Dutch East Indies. The general who captured him was Hendrik Merkus de Kock.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 645,
+   "author": "Raden Saleh",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Raden_Saleh_-_Diponegoro_arrest.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001296_5d96685a.jpg"
+  },
+  "source": {
+   "title": "The Arrest of Pangeran Diponegoro",
+   "url": "https://en.wikipedia.org/wiki/The_Arrest_of_Pangeran_Diponegoro"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "يصوّر رادين صالح، وهو رسام من أصل عربي وجاوي، اعتقال أمير. في أي بلد جرى ذلك؟",
+   "options": [
+    "ماليزيا",
+    "تايلاند",
+    "الفلبين",
+    "إندونيسيا"
+   ],
+   "correct_answer": "إندونيسيا",
+   "acceptable_answers": [],
+   "explanation": "تصوّر «اعتقال الأمير ديبونيغورو» (1857) أسر أمير جاوي عام 1830، ويُعد رادين صالح أول فنان إندونيسي حديث.",
+   "hint": "عاش الأمير في جزيرة جاوة.",
+   "bonus": {
+    "question": "من أي بلد أوروبي كان الضباط الذين اعتقلوا الأمير؟",
+    "options": [
+     "إسبانيا",
+     "هولندا",
+     "بريطانيا",
+     "البرتغال"
+    ],
+    "correct_answer": "هولندا",
+    "acceptable_answers": [],
+    "explanation": "كانت البلاد تُسمى حينها جزر الهند الشرقية الهولندية، والجنرال الذي أسره هو هندريك ميركوس دي كوك."
+   }
+  }
+ },
+ {
+  "id": "P0001297",
+  "points": 500,
+  "subject": "Maqamat al-Hariri illustration by al-Wasiti",
+  "type": "multiple_choice",
+  "question": "Al-Wasiti painted this in Iraq in 1237 for one of the most loved Arabic books. Which book?",
+  "options": [
+   "One Thousand and One Nights",
+   "Maqamat al-Hariri",
+   "The Book of Songs",
+   "Kalila wa-Dimna"
+  ],
+  "correct_answer": "Maqamat al-Hariri",
+  "acceptable_answers": [],
+  "explanation": "Yahya al-Wasiti wrote out and illustrated al-Hariri's Maqamat in 1237. The manuscript is now in the national library in Paris.",
+  "hint": "Its hero is Abu Zayd of Saruj, a clever talker.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The book's author came from Basra.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Al-Hariri of Basra (1054-1122) was a poet and a government official.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1017,
+   "author": "Yahya ibn Mahmud al-Wasiti",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yahy%C3%A2_ibn_Mahm%C3%BBd_al-W%C3%A2sit%C3%AE_005.jpg",
+   "focus": [
+    0.53,
+    0.38
+   ],
+   "file": "P0001297_40809e74.jpg"
+  },
+  "source": {
+   "title": "Yahya ibn Mahmud al-Wasiti",
+   "url": "https://en.wikipedia.org/wiki/Yahya_ibn_Mahmud_al-Wasiti"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "رسم الواسطي هذه المنمنمة في العراق عام 1237 لواحد من أحب الكتب العربية. أي كتاب؟",
+   "options": [
+    "ألف ليلة وليلة",
+    "مقامات الحريري",
+    "كتاب الأغاني",
+    "كليلة ودمنة"
+   ],
+   "correct_answer": "مقامات الحريري",
+   "acceptable_answers": [],
+   "explanation": "نسخ يحيى الواسطي هذا الكتاب وزيّنه بالرسوم عام 1237، والمخطوط اليوم في المكتبة الوطنية في باريس.",
+   "hint": "بطله أبو زيد السروجي صاحب اللسان البليغ.",
+   "bonus": {
+    "question": "كان مؤلف الكتاب من البصرة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان الحريري البصري (1054-1122) شاعرًا وموظفًا في الدولة."
+   }
+  }
+ },
+ {
+  "id": "P0001298",
+  "points": 500,
+  "subject": "One Hundred Horses",
+  "type": "multiple_choice",
+  "question": "This is part of a silk scroll painted in 1728 for the emperor of China. Where was its painter born?",
+  "options": [
+   "Mongolia",
+   "India",
+   "Japan",
+   "Italy"
+  ],
+  "correct_answer": "Italy",
+  "acceptable_answers": [],
+  "explanation": "One Hundred Horses is by Giuseppe Castiglione. In China he used the name Lang Shining.",
+  "hint": "His real first name was Giuseppe.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The complete scroll is more than 7 metres long.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It is 7.76 metres wide. This picture shows only a part of it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 877,
+   "height": 589,
+   "author": "Giuseppe Castiglione",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:One_Hundred_Horses_(part4)_(cropped).jpg",
+   "focus": [
+    0.725,
+    0.5
+   ],
+   "file": "P0001298_ad475317.jpg"
+  },
+  "source": {
+   "title": "One Hundred Horses",
+   "url": "https://en.wikipedia.org/wiki/One_Hundred_Horses"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "هذا جزء من لفافة حريرية رُسمت عام 1728 لإمبراطور الصين. أين وُلد رسامها؟",
+   "options": [
+    "منغوليا",
+    "الهند",
+    "اليابان",
+    "إيطاليا"
+   ],
+   "correct_answer": "إيطاليا",
+   "acceptable_answers": [],
+   "explanation": "«مئة حصان» من رسم جوزيبي كاستيليوني الذي عُرف في الصين باسم لانغ شينينغ.",
+   "hint": "اسمه الأول الحقيقي جوزيبي.",
+   "bonus": {
+    "question": "يزيد طول اللفافة الكاملة على 7 أمتار.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يبلغ عرضها 7.76 متر، وهذه الصورة جزء منها فقط."
+   }
+  }
+ },
+ {
+  "id": "P0001299",
+  "points": 500,
+  "subject": "Fate of the Animals",
+  "type": "multiple_choice",
+  "question": "A fire ruined the right side of Franz Marc's painting. Which famous friend repaired it in dull brown?",
+  "options": [
+   "Pablo Picasso",
+   "Henri Matisse",
+   "Paul Klee",
+   "Piet Mondrian"
+  ],
+  "correct_answer": "Paul Klee",
+  "acceptable_answers": [],
+  "explanation": "The fire happened after Marc's death in 1916. Paul Klee restored Fate of the Animals with the help of old photographs.",
+  "hint": "He was a Swiss-German painter with a very short family name.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Marc started the group \"The Blue Rider\" with which other painter?",
+   "options": [
+    "Gustav Klimt",
+    "Claude Monet",
+    "Wassily Kandinsky",
+    "Salvador Dalí"
+   ],
+   "correct_answer": "Wassily Kandinsky",
+   "acceptable_answers": [],
+   "explanation": "Marc and Kandinsky founded Der Blaue Reiter together.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 700,
+   "author": "Franz Marc",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Franz_Marc-The_fate_of_the_animals-1913.jpg",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "file": "P0001299_1554cb20.jpg"
+  },
+  "source": {
+   "title": "Fate of the Animals",
+   "url": "https://en.wikipedia.org/wiki/Fate_of_the_Animals"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "أتلف حريق الجانب الأيمن من لوحة فرانتس مارك. أي صديق شهير رمّمه بلون بني باهت؟",
+   "options": [
+    "بابلو بيكاسو",
+    "هنري ماتيس",
+    "بول كليه",
+    "بيت موندريان"
+   ],
+   "correct_answer": "بول كليه",
+   "acceptable_answers": [],
+   "explanation": "رمّم بول كليه لوحة «مصير الحيوانات» بعد وفاة مارك عام 1916 مستعينًا بصور فوتوغرافية قديمة لها.",
+   "hint": "رسام سويسري ألماني واسم عائلته قصير جدًا.",
+   "bonus": {
+    "question": "أسس مارك جماعة «الفارس الأزرق» مع أي رسام؟",
+    "options": [
+     "غوستاف كليمت",
+     "كلود مونيه",
+     "فاسيلي كاندينسكي",
+     "سلفادور دالي"
+    ],
+    "correct_answer": "فاسيلي كاندينسكي",
+    "acceptable_answers": [],
+    "explanation": "أسس مارك وكاندينسكي معًا جماعة «الفارس الأزرق»."
+   }
+  }
+ },
+ {
+  "id": "P0001300",
+  "points": 500,
+  "subject": "The Conjurer",
+  "type": "multiple_choice",
+  "question": "Everyone watches the conjurer's trick. What happened to this painting itself in December 1978?",
+  "options": [
+   "It was stolen from its museum",
+   "It was burned in a fire",
+   "It was found in an attic",
+   "It was cut in two"
+  ],
+  "correct_answer": "It was stolen from its museum",
+  "acceptable_answers": [],
+  "explanation": "The Conjurer, by Hieronymus Bosch or his workshop, was stolen from a French museum and came back two months later.",
+  "hint": "Like the ball under the cup, it disappeared.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The museum keeps it on open display every day.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is kept locked in a safe and is lent out only for special exhibitions.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 851,
+   "author": "Hieronymus Bosch and workshop / Workshop of Hieronymus Bosch / After Hieronymus Bosch",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_051.jpg",
+   "focus": [
+    0.95,
+    0.38
+   ],
+   "file": "P0001300_ac559d95.jpg"
+  },
+  "source": {
+   "title": "The Conjurer (painting)",
+   "url": "https://en.wikipedia.org/wiki/The_Conjurer_(painting)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "الجميع يراقب خدعة الحاوي. ماذا حدث للوحة نفسها في ديسمبر 1978؟",
+   "options": [
+    "سُرقت من متحفها",
+    "احترقت في حريق",
+    "عُثر عليها في عُلّية",
+    "قُطعت نصفين"
+   ],
+   "correct_answer": "سُرقت من متحفها",
+   "acceptable_answers": [],
+   "explanation": "سُرقت «الحاوي»، وهي من عمل هيرونيموس بوش أو مرسمه، من متحف فرنسي ثم عادت بعد شهرين.",
+   "hint": "اختفت مثل الكرة تحت الكأس.",
+   "bonus": {
+    "question": "يعرضها المتحف للزوار كل يوم.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تُحفظ في خزنة مقفلة ولا تُعار إلا للمعارض الخاصة."
+   }
+  }
+ },
+ {
+  "id": "P0001301",
+  "points": 500,
+  "subject": "The Umbrellas",
+  "type": "multiple_choice",
+  "question": "Renoir's The Umbrellas has been shown by turns in two cities. London is one. Which is the other?",
+  "options": [
+   "Edinburgh",
+   "New York",
+   "Amsterdam",
+   "Dublin"
+  ],
+  "correct_answer": "Dublin",
+  "acceptable_answers": [],
+  "explanation": "The painting belongs to the Lane Bequest, so London and the Hugh Lane gallery in Dublin have taken turns to show it.",
+  "hint": "It rains a lot in this island capital too.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Renoir painted the whole picture in one go.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He painted it in two phases in the 1880s, with years between them.",
+   "points": 100
+  },
+  "photo": {
+   "width": 651,
+   "height": 1024,
+   "author": "Pierre-Auguste Renoir",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir,_The_Umbrellas,_ca._1881-86.jpg",
+   "focus": [
+    0.2,
+    0.275
+   ],
+   "file": "P0001301_f0fe492e.jpg"
+  },
+  "source": {
+   "title": "The Umbrellas (Renoir)",
+   "url": "https://en.wikipedia.org/wiki/The_Umbrellas_(Renoir)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "عُرضت «المظلات» لرينوار بالتناوب في مدينتين. إحداهما لندن، فما الأخرى؟",
+   "options": [
+    "إدنبرة",
+    "نيويورك",
+    "أمستردام",
+    "دبلن"
+   ],
+   "correct_answer": "دبلن",
+   "acceptable_answers": [],
+   "explanation": "اللوحة من وصية هيو لين، ولذلك تناوبت لندن وغاليري هيو لين في دبلن على عرضها.",
+   "hint": "عاصمة جزيرة يكثر فيها المطر أيضًا.",
+   "bonus": {
+    "question": "رسم رينوار اللوحة كلها دفعة واحدة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "رسمها على مرحلتين في ثمانينيات القرن التاسع عشر."
+   }
+  }
+ },
+ {
+  "id": "P0001302",
+  "points": 500,
+  "subject": "Basket of Fruit",
+  "type": "multiple_choice",
+  "question": "Caravaggio's fruit was painted around 1599. Look closely: what is unusual about it?",
+  "options": [
+   "It has worm holes and dry leaves",
+   "It is made of glass",
+   "It casts no shadow",
+   "Every fruit is cut open"
+  ],
+  "correct_answer": "It has worm holes and dry leaves",
+  "acceptable_answers": [],
+  "explanation": "In Basket of Fruit, Caravaggio shows wormy leaves and damaged fruit. It may be about beauty that fades.",
+  "hint": "Would you buy it at the market?",
+  "bonus": {
+   "type": "true_false",
+   "question": "X-rays showed that Caravaggio used a canvas that had been painted on before.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Under the fruit there are older decorations in the style of his friend Prospero Orsi.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 810,
+   "author": "Caravaggio",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Canestra_di_frutta_(Caravaggio).jpg",
+   "focus": [
+    0.32,
+    0.8
+   ],
+   "file": "P0001302_0c0112d8.jpg"
+  },
+  "source": {
+   "title": "Basket of Fruit (Caravaggio)",
+   "url": "https://en.wikipedia.org/wiki/Basket_of_Fruit_(Caravaggio)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "رُسمت فاكهة كارافاجيو هذه نحو عام 1599. انظر جيدًا: ما الغريب فيها؟",
+   "options": [
+    "فيها ثقوب ديدان وأوراق جافة",
+    "مصنوعة من الزجاج",
+    "لا ظل لها",
+    "كل الثمار مقطوعة"
+   ],
+   "correct_answer": "فيها ثقوب ديدان وأوراق جافة",
+   "acceptable_answers": [],
+   "explanation": "في «سلة الفاكهة» رسم كارافاجيو أوراقًا منخورة وثمارًا متضررة، وربما أراد التعبير عن الجمال الزائل.",
+   "hint": "هل كنت ستشتريها من السوق؟",
+   "bonus": {
+    "question": "كشفت الأشعة السينية أن كارافاجيو استعمل قماشًا سبق الرسم عليه.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تحت الفاكهة زخارف أقدم بأسلوب صديقه بروسبيرو أورسي."
+   }
+  }
  }
 ]

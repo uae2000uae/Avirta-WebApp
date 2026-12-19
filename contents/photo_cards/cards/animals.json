@@ -3465,5 +3465,1800 @@
     "explanation": "لعينيه 12 نوعاً من المستقبلات الضوئية تمكّنه من تمييز الألوان والضوء المستقطب، أما الإنسان فله 3 أنواع من المخاريط."
    }
   }
+ },
+ {
+  "id": "P0001085",
+  "points": 300,
+  "subject": "Capybara",
+  "type": "multiple_choice",
+  "question": "This swimmer from South America is the largest living member of which animal group?",
+  "options": [
+   "Wild pigs",
+   "Otters",
+   "Rodents",
+   "Marsupials"
+  ],
+  "correct_answer": "Rodents",
+  "acceptable_answers": [],
+  "explanation": "It is a capybara, the largest living rodent. It lives close to rivers and lakes.",
+  "hint": "Mice and squirrels belong to the same group.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This animal feeds mainly on fish.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is a plant eater: it lives mainly on grasses and water plants.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Capybaracropped.jpg",
+   "focus": [
+    0.38,
+    0.42
+   ],
+   "file": "P0001085_baf8b9ae.jpg"
+  },
+  "source": {
+   "title": "Capybara",
+   "url": "https://en.wikipedia.org/wiki/Capybara"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:34",
+  "ar": {
+   "question": "هذا الحيوان السبّاح من أمريكا الجنوبية هو الأكبر حجماً بين الأحياء من أي مجموعة حيوانية؟",
+   "options": [
+    "الخنازير البرية",
+    "ثعالب الماء",
+    "القوارض",
+    "الجرابيات"
+   ],
+   "correct_answer": "القوارض",
+   "acceptable_answers": [],
+   "explanation": "إنه الكابيبارا، أكبر القوارض الحية. يعيش قرب الأنهار والبحيرات.",
+   "hint": "تنتمي الفئران والسناجب إلى المجموعة نفسها.",
+   "bonus": {
+    "question": "يتغذى هذا الحيوان على الأسماك بشكل أساسي.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "إنه حيوان عاشب، ويتغذى أساساً على الأعشاب والنباتات المائية."
+   }
+  }
+ },
+ {
+  "id": "P0001086",
+  "points": 300,
+  "subject": "Caracal",
+  "type": "text",
+  "question": "Which wild cat of Africa and the Middle East, with long tufts on its ears, is this?",
+  "options": [],
+  "correct_answer": "Caracal",
+  "acceptable_answers": [
+   "The caracal",
+   "Karakal",
+   "Karakul",
+   "Caracal cat",
+   "Desert lynx"
+  ],
+  "explanation": "This is a caracal. It has a plain sandy coat and long legs, and it is usually active at night.",
+  "hint": "Its name starts with C, and A is the only vowel in it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This cat can jump up and catch a flying bird in the air.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It can leap more than 3 metres high and take birds in mid-air.",
+   "points": 100
+  },
+  "photo": {
+   "width": 827,
+   "height": 1024,
+   "author": "Derek Keats",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Caracal_on_the_road,_early_morning_in_Kgalagadi_(36173878220)_(cropped).jpg",
+   "focus": [
+    0.15,
+    0.22
+   ],
+   "file": "P0001086_f6dc2610.jpg"
+  },
+  "source": {
+   "title": "Caracal",
+   "url": "https://en.wikipedia.org/wiki/Caracal"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "ما اسم هذا القط البري الذي يعيش في أفريقيا والشرق الأوسط، وتعلو أذنيه خصلتان طويلتان من الشعر؟",
+   "options": [],
+   "correct_answer": "عناق الأرض",
+   "acceptable_answers": [
+    "الوشق الصحراوي",
+    "وشق صحراوي",
+    "الوشق",
+    "وشق",
+    "عناق",
+    "الكاراكال",
+    "كاراكال",
+    "الكركل",
+    "كركل",
+    "Caracal"
+   ],
+   "explanation": "هذا هو عناق الأرض، ويُسمى أيضاً الوشق الصحراوي أو الكاراكال. فروه رملي بلا نقوش وأرجله طويلة، وينشط عادةً في الليل.",
+   "hint": "اسمه العربي القديم من كلمتين، وتبدأ الأولى بحرف العين.",
+   "bonus": {
+    "question": "يستطيع هذا القط أن يقفز ويمسك بطائر وهو يطير في الهواء.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يستطيع القفز إلى ارتفاع يزيد على 3 أمتار والإمساك بالطيور في الجو."
+   }
+  }
+ },
+ {
+  "id": "P0001087",
+  "points": 300,
+  "subject": "Portuguese man o' war",
+  "type": "true_false",
+  "question": "This floating sea creature with a painful sting is a jellyfish.",
+  "options": [],
+  "correct_answer": "False",
+  "acceptable_answers": [],
+  "explanation": "It only looks like one. The Portuguese man o' war is a colony: many tiny animals that live and work together as one.",
+  "hint": "Looks can be deceiving at sea.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How does this creature travel across the sea?",
+   "options": [
+    "It swims with its tentacles",
+    "The wind blows it along",
+    "It holds on to passing ships",
+    "It shoots out jets of water"
+   ],
+   "correct_answer": "The wind blows it along",
+   "acceptable_answers": [],
+   "explanation": "The gas-filled float on top carries a kind of sail, and the wind pushes it across the sea.",
+   "points": 100
+  },
+  "photo": {
+   "width": 747,
+   "height": 1024,
+   "author": "Image courtesy of Islands in the Sea 2002, NOAA/OER.",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Portuguese_Man-O-War_(Physalia_physalis).jpg",
+   "focus": [
+    0.5,
+    0.22
+   ],
+   "file": "P0001087_bd702462.jpg"
+  },
+  "source": {
+   "title": "Portuguese man o' war",
+   "url": "https://en.wikipedia.org/wiki/Portuguese_man_o%27_war"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "هذا الكائن البحري الطافي ذو اللسعة المؤلمة هو قنديل بحر.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "إنه يشبه القنديل فقط. رجل الحرب البرتغالي مستعمرة من كائنات صغيرة كثيرة تعيش وتعمل معاً كأنها حيوان واحد.",
+   "hint": "المظاهر خادعة في البحر.",
+   "bonus": {
+    "question": "كيف ينتقل هذا الكائن عبر البحر؟",
+    "options": [
+     "يسبح بلوامسه",
+     "تدفعه الريح",
+     "يتعلق بالسفن العابرة",
+     "ينفث تيارات من الماء"
+    ],
+    "correct_answer": "تدفعه الريح",
+    "acceptable_answers": [],
+    "explanation": "تعلو عوّامته المملوءة بالغاز ما يشبه الشراع، فتدفعه الريح عبر البحر."
+   }
+  }
+ },
+ {
+  "id": "P0001088",
+  "points": 300,
+  "subject": "Hamadryas baboon",
+  "type": "multiple_choice",
+  "question": "This monkey lives in south-west Arabia and the Horn of Africa. Which ancient people held it sacred?",
+  "options": [
+   "Greeks",
+   "Persians",
+   "Romans",
+   "Egyptians"
+  ],
+  "correct_answer": "Egyptians",
+  "acceptable_answers": [],
+  "explanation": "It is the hamadryas baboon, also called the sacred baboon. It appears in many roles in the religion of ancient Egypt.",
+  "hint": "These people also built the Great Pyramid of Giza.",
+  "bonus": {
+   "type": "true_false",
+   "question": "No other kind of baboon lives as far north as this one.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The hamadryas is the northernmost of all the baboons.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 768,
+   "author": "Dick Mudde",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Baviaan2.JPG",
+   "focus": [
+    0.68,
+    0.25
+   ],
+   "file": "P0001088_60c03a02.jpg"
+  },
+  "source": {
+   "title": "Hamadryas baboon",
+   "url": "https://en.wikipedia.org/wiki/Hamadryas_baboon"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "يعيش هذا القرد في جنوب غرب الجزيرة العربية والقرن الأفريقي. أي شعب قديم كان يقدّسه؟",
+   "options": [
+    "الإغريق",
+    "الفرس",
+    "الرومان",
+    "المصريون"
+   ],
+   "correct_answer": "المصريون",
+   "acceptable_answers": [],
+   "explanation": "إنه قرد الرُّبّاح (البابون الهمدري)، ويُسمى أيضاً البابون المقدس. ظهر بأدوار كثيرة في ديانة مصر القديمة.",
+   "hint": "هذا الشعب بنى الهرم الأكبر في الجيزة أيضاً.",
+   "bonus": {
+    "question": "لا يعيش أي نوع آخر من قردة البابون في مناطق أبعد شمالاً من هذا النوع.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "هذا النوع هو أبعد أنواع البابون انتشاراً نحو الشمال."
+   }
+  }
+ },
+ {
+  "id": "P0001089",
+  "points": 300,
+  "subject": "Southern cassowary",
+  "type": "multiple_choice",
+  "question": "This tall bird of Australia and New Guinea is often called the most dangerous in the world. What is it?",
+  "options": [
+   "Cassowary",
+   "Emu",
+   "Rhea",
+   "Turkey vulture"
+  ],
+  "correct_answer": "Cassowary",
+  "acceptable_answers": [],
+  "explanation": "It is a southern cassowary, a very heavy bird that cannot fly. If it is provoked it can cause serious injuries.",
+  "hint": "It is not the bird on the Australian coat of arms.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "According to the records, which bird actually kills more people than this one?",
+   "options": [
+    "Swan",
+    "Golden eagle",
+    "Ostrich",
+    "Goose"
+   ],
+   "correct_answer": "Ostrich",
+   "acceptable_answers": [],
+   "explanation": "The common ostrich kills two to three people a year in South Africa, more than the cassowary.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Summerdrought",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Southern_Cassowary_7071.jpg",
+   "focus": [
+    0.27,
+    0.38
+   ],
+   "file": "P0001089_45850f48.jpg"
+  },
+  "source": {
+   "title": "Southern cassowary",
+   "url": "https://en.wikipedia.org/wiki/Southern_cassowary"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "كثيراً ما يوصف هذا الطائر الطويل من أستراليا وغينيا الجديدة بأنه أخطر طائر في العالم. ما هو؟",
+   "options": [
+    "الشبنم",
+    "الإيمو",
+    "الريا",
+    "النسر الرومي"
+   ],
+   "correct_answer": "الشبنم",
+   "acceptable_answers": [],
+   "explanation": "إنه الشبنم الجنوبي (الكاسواري)، طائر ثقيل جداً لا يطير. وقد يسبب إصابات خطيرة إذا استُفز.",
+   "hint": "ليس هو الطائر الموجود على شعار أستراليا.",
+   "bonus": {
+    "question": "بحسب السجلات، أي طائر يقتل في الواقع بشراً أكثر من هذا الطائر؟",
+    "options": [
+     "البجعة",
+     "العقاب الذهبي",
+     "النعامة",
+     "الإوزة"
+    ],
+    "correct_answer": "النعامة",
+    "acceptable_answers": [],
+    "explanation": "تقتل النعامة شخصين إلى ثلاثة في السنة في جنوب أفريقيا، أي أكثر من الشبنم."
+   }
+  }
+ },
+ {
+  "id": "P0001090",
+  "points": 400,
+  "subject": "Bearded vulture",
+  "type": "text",
+  "question": "This mountain vulture lives mostly on something other meat eaters leave behind. What does it eat?",
+  "options": [],
+  "correct_answer": "Bones",
+  "acceptable_answers": [
+   "Bone",
+   "Animal bones",
+   "Bone marrow",
+   "The bones"
+  ],
+  "explanation": "The bearded vulture is the only known animal with a backbone whose food is 70 to 90 percent bone.",
+  "hint": "A dog would be happy to share this meal.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Under the name Homa, this bird appears in the myths of which land?",
+   "options": [
+    "Norway",
+    "Iran",
+    "Japan",
+    "Mexico"
+   ],
+   "correct_answer": "Iran",
+   "acceptable_answers": [],
+   "explanation": "The bearded vulture is also known as Homa, a bird of Iranian mythology.",
+   "points": 100
+  },
+  "photo": {
+   "width": 819,
+   "height": 1024,
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:010e_Wild_Bearded_Vulture_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg",
+   "focus": [
+    0.42,
+    0.53
+   ],
+   "file": "P0001090_7da9cd49.jpg"
+  },
+  "source": {
+   "title": "Bearded vulture",
+   "url": "https://en.wikipedia.org/wiki/Bearded_vulture"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "يعيش هذا النسر الجبلي أساساً على شيء تتركه آكلات اللحوم الأخرى. ماذا يأكل؟",
+   "options": [],
+   "correct_answer": "العظام",
+   "acceptable_answers": [
+    "عظام",
+    "العظم",
+    "عظم",
+    "عظام الحيوانات",
+    "نخاع العظام",
+    "Bones",
+    "Bone"
+   ],
+   "explanation": "النسر الملتحي هو الحيوان الفقاري الوحيد المعروف الذي تشكل العظام 70 إلى 90 في المئة من غذائه.",
+   "hint": "سيسرّ الكلبَ أن يشاركه هذه الوجبة.",
+   "bonus": {
+    "question": "يظهر هذا الطائر باسم «هما» في أساطير أي بلد؟",
+    "options": [
+     "النرويج",
+     "إيران",
+     "اليابان",
+     "المكسيك"
+    ],
+    "correct_answer": "إيران",
+    "acceptable_answers": [],
+    "explanation": "يُعرف النسر الملتحي أيضاً باسم «هما»، وهو طائر في الأساطير الإيرانية."
+   }
+  }
+ },
+ {
+  "id": "P0001091",
+  "points": 400,
+  "subject": "Rock hyrax",
+  "type": "multiple_choice",
+  "question": "This small animal lives among rocks in Africa and the Middle East. Which of these is its closest relative?",
+  "options": [
+   "Elephant",
+   "Rabbit",
+   "Squirrel",
+   "Hedgehog"
+  ],
+  "correct_answer": "Elephant",
+  "acceptable_answers": [],
+  "explanation": "It is a rock hyrax. It looks like a marmot, but hyraxes are much closer to elephants and to sea cows.",
+  "hint": "Do not judge by size!",
+  "bonus": {
+   "type": "true_false",
+   "question": "This animal is most active in the middle of the night.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is most active in the morning and the evening, because it does not control its body heat very well.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 892,
+   "author": "Prosthetic Head",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hyrax_on_the_Rocks.JPG",
+   "focus": [
+    0.27,
+    0.5
+   ],
+   "file": "P0001091_7bda8ba5.jpg"
+  },
+  "source": {
+   "title": "Rock hyrax",
+   "url": "https://en.wikipedia.org/wiki/Rock_hyrax"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "يعيش هذا الحيوان الصغير بين الصخور في أفريقيا والشرق الأوسط. أي من هذه الحيوانات أقرب إليه نسباً؟",
+   "options": [
+    "الفيل",
+    "الأرنب",
+    "السنجاب",
+    "القنفذ"
+   ],
+   "correct_answer": "الفيل",
+   "acceptable_answers": [],
+   "explanation": "إنه الوبر الصخري. يشبه المرموط، لكن الوبريات أقرب بكثير إلى الفيلة وأبقار البحر.",
+   "hint": "لا تحكم بالحجم!",
+   "bonus": {
+    "question": "يكون هذا الحيوان في ذروة نشاطه في منتصف الليل.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "ينشط أكثر في الصباح والمساء، لأنه لا يضبط حرارة جسمه جيداً."
+   }
+  }
+ },
+ {
+  "id": "P0001092",
+  "points": 400,
+  "subject": "Atlantic horseshoe crab",
+  "type": "multiple_choice",
+  "question": "This \"horseshoe crab\" is not a crab at all. Which animals are its closer relatives?",
+  "options": [
+   "Lobsters and shrimps",
+   "Starfish and sea urchins",
+   "Turtles and tortoises",
+   "Spiders and scorpions"
+  ],
+  "correct_answer": "Spiders and scorpions",
+  "acceptable_answers": [],
+  "explanation": "Horseshoe crabs are not crustaceans. They are closer to spiders and scorpions.",
+  "hint": "Its relatives live on land and have eight legs.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Laboratories take something from this animal to test for dangerous bacteria. What?",
+   "options": [
+    "Its eggs",
+    "Its blood",
+    "Its shell",
+    "Its tail"
+   ],
+   "correct_answer": "Its blood",
+   "acceptable_answers": [],
+   "explanation": "An extract of its blood cells reacts with poisons made by bacteria. The test is widely used.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 767,
+   "author": "Hans Hillewaert",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Limulus_polyphemus_(aq.).jpg",
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "file": "P0001092_47491892.jpg"
+  },
+  "source": {
+   "title": "Atlantic horseshoe crab",
+   "url": "https://en.wikipedia.org/wiki/Atlantic_horseshoe_crab"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "يُسمى هذا الحيوان «سرطان حدوة الحصان»، لكنه ليس سرطاناً أصلاً. أي الحيوانات أقرب إليه؟",
+   "options": [
+    "الكركند والروبيان",
+    "نجم البحر وقنفذ البحر",
+    "السلاحف البحرية والبرية",
+    "العناكب والعقارب"
+   ],
+   "correct_answer": "العناكب والعقارب",
+   "acceptable_answers": [],
+   "explanation": "سرطانات حدوة الحصان ليست من القشريات، بل هي أقرب إلى العناكب والعقارب.",
+   "hint": "أقاربه يعيشون على اليابسة ولهم ثماني أرجل.",
+   "bonus": {
+    "question": "تأخذ المختبرات شيئاً من هذا الحيوان للكشف عن البكتيريا الخطرة. ما هو؟",
+    "options": [
+     "بيضه",
+     "دمه",
+     "صدفته",
+     "ذيله"
+    ],
+    "correct_answer": "دمه",
+    "acceptable_answers": [],
+    "explanation": "يتفاعل مستخلص من خلايا دمه مع السموم التي تنتجها البكتيريا، وهذا الاختبار واسع الاستخدام."
+   }
+  }
+ },
+ {
+  "id": "P0001093",
+  "points": 400,
+  "subject": "Markhor",
+  "type": "text",
+  "question": "This wild goat with corkscrew horns is the national animal of which country?",
+  "options": [],
+  "correct_answer": "Pakistan",
+  "acceptable_answers": [
+   "Islamic Republic of Pakistan"
+  ],
+  "explanation": "It is a markhor, the national animal of Pakistan. It lives in the mountains of Central and South Asia.",
+  "hint": "This country has the Karakoram mountains in the north and a coast on the Arabian Sea.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does its name, markhor, literally mean?",
+   "options": [
+    "Cloud walker",
+    "King of the goats",
+    "Snake eater",
+    "Stone breaker"
+   ],
+   "correct_answer": "Snake eater",
+   "acceptable_answers": [],
+   "explanation": "\"Mar\" is snake and \"khor\" is eater. People once believed that it killed and ate snakes.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1012,
+   "height": 1024,
+   "author": "Rufus46",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Markhor_Schraubenziege_Capra_falconeri_Zoo_Augsburg-02.jpg",
+   "focus": [
+    0.58,
+    0.3
+   ],
+   "file": "P0001093_e1faea65.jpg"
+  },
+  "source": {
+   "title": "Markhor",
+   "url": "https://en.wikipedia.org/wiki/Markhor"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "هذا الماعز البري ذو القرون اللولبية هو الحيوان الوطني لأي دولة؟",
+   "options": [],
+   "correct_answer": "باكستان",
+   "acceptable_answers": [
+    "جمهورية باكستان الإسلامية",
+    "الباكستان",
+    "Pakistan"
+   ],
+   "explanation": "إنه المارخور، الحيوان الوطني لباكستان. يعيش في جبال وسط آسيا وجنوبها.",
+   "hint": "في شمال هذه الدولة جبال قراقرم، ولها ساحل على بحر العرب.",
+   "bonus": {
+    "question": "ماذا يعني اسمه «مارخور» حرفياً؟",
+    "options": [
+     "السائر على الغيوم",
+     "ملك الماعز",
+     "آكل الأفاعي",
+     "كاسر الحجارة"
+    ],
+    "correct_answer": "آكل الأفاعي",
+    "acceptable_answers": [],
+    "explanation": "«مار» تعني أفعى و«خور» تعني آكل. كان الناس يعتقدون قديماً أنه يقتل الأفاعي ويأكلها."
+   }
+  }
+ },
+ {
+  "id": "P0001094",
+  "points": 400,
+  "subject": "Quokka",
+  "type": "multiple_choice",
+  "question": "In 1696 a Dutch explorer named an island off Australia after these animals. What did he call it?",
+  "options": [
+   "Monkeys' island",
+   "Rats' nest island",
+   "Rabbits' island",
+   "Bears' island"
+  ],
+  "correct_answer": "Rats' nest island",
+  "acceptable_answers": [],
+  "explanation": "It is a quokka. Willem de Vlamingh wrote of a \"rats' nest island\", and it is still called Rottnest Island.",
+  "hint": "Think of an animal that nobody wants in the kitchen.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This animal belongs to the same family as the kangaroo.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It is a macropod, like kangaroos and wallabies, but only about as big as a house cat.",
+   "points": 100
+  },
+  "photo": {
+   "width": 738,
+   "height": 1024,
+   "author": "Christophe95",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Setonix_brachyurus_on_Rottnest_Island_1.jpg",
+   "focus": [
+    0.35,
+    0.53
+   ],
+   "file": "P0001094_e9843a16.jpg"
+  },
+  "source": {
+   "title": "Quokka",
+   "url": "https://en.wikipedia.org/wiki/Quokka"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "في عام 1696 سمّى مستكشف هولندي جزيرة قرب أستراليا نسبةً إلى هذه الحيوانات. ماذا سمّاها؟",
+   "options": [
+    "جزيرة القرود",
+    "جزيرة عش الجرذان",
+    "جزيرة الأرانب",
+    "جزيرة الدببة"
+   ],
+   "correct_answer": "جزيرة عش الجرذان",
+   "acceptable_answers": [],
+   "explanation": "إنه الكوكا. سمّاها فيليم دي فلامنغ «جزيرة عش الجرذان»، وما زالت تُعرف باسم جزيرة روتنست.",
+   "hint": "فكّر في حيوان لا يريده أحد في المطبخ.",
+   "bonus": {
+    "question": "ينتمي هذا الحيوان إلى الفصيلة نفسها التي ينتمي إليها الكنغر.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "إنه من فصيلة الكنغر والولب، لكنه بحجم القط المنزلي تقريباً."
+   }
+  }
+ },
+ {
+  "id": "P0001095",
+  "points": 400,
+  "subject": "Resplendent quetzal",
+  "type": "text",
+  "question": "This bird is the national animal of a country that also named its money after it. Which country?",
+  "options": [],
+  "correct_answer": "Guatemala",
+  "acceptable_answers": [
+   "Republic of Guatemala",
+   "Gwatemala",
+   "Guatamala"
+  ],
+  "explanation": "It is the resplendent quetzal. It is on the flag of Guatemala, and the money there is called the quetzal.",
+  "hint": "It is in Central America, on the southern border of Mexico.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The female has the same long, shining tail as the male.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Females are duller than males and have a shorter tail.",
+   "points": 100
+  },
+  "photo": {
+   "width": 731,
+   "height": 1024,
+   "author": "lwolfartist",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg",
+   "focus": [
+    0.57,
+    0.1
+   ],
+   "edited": "cropped",
+   "file": "P0001095_5d44e8d5.jpg"
+  },
+  "source": {
+   "title": "Resplendent quetzal",
+   "url": "https://en.wikipedia.org/wiki/Resplendent_quetzal"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "هذا الطائر هو الحيوان الوطني لدولة سمّت عملتها باسمه أيضاً. ما هي هذه الدولة؟",
+   "options": [],
+   "correct_answer": "غواتيمالا",
+   "acceptable_answers": [
+    "جواتيمالا",
+    "قواتيمالا",
+    "جمهورية غواتيمالا",
+    "Guatemala"
+   ],
+   "explanation": "إنه طائر الكيتزال البهي. يظهر على علم غواتيمالا، وعملتها تُسمى الكيتزال.",
+   "hint": "تقع في أمريكا الوسطى، على الحدود الجنوبية للمكسيك.",
+   "bonus": {
+    "question": "للأنثى ذيل طويل لامع مثل ذيل الذكر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "الإناث أقل بريقاً من الذكور وذيولها أقصر."
+   }
+  }
+ },
+ {
+  "id": "P0001096",
+  "points": 400,
+  "subject": "Leafcutter ant",
+  "type": "multiple_choice",
+  "question": "These ants carry pieces of leaf back to their nest. What do they use them for?",
+  "options": [
+   "Building bridges",
+   "Covering their eggs",
+   "Growing fungus",
+   "Closing the nest at night"
+  ],
+  "correct_answer": "Growing fungus",
+  "acceptable_answers": [],
+  "explanation": "They are leafcutter ants. They carry the leaves home and use them to farm a fungus.",
+  "hint": "They are farmers, and what they grow is related to mushrooms.",
+  "bonus": {
+   "type": "true_false",
+   "question": "One nest of these ants can hold more than three million of them.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "A nest can have about 3.5 million ants, and its mound can be more than 30 metres wide.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 720,
+   "author": "Pjt56",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atta_cephalotes-pjt.jpg",
+   "focus": [
+    0.7,
+    0.35
+   ],
+   "file": "P0001096_f59ddde0.jpg"
+  },
+  "source": {
+   "title": "Leafcutter ant",
+   "url": "https://en.wikipedia.org/wiki/Leafcutter_ant"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "يحمل هذا النمل قطعاً من أوراق الشجر إلى عشه. فيمَ يستخدمها؟",
+   "options": [
+    "بناء الجسور",
+    "تغطية البيض",
+    "زراعة الفطريات",
+    "إغلاق العش ليلاً"
+   ],
+   "correct_answer": "زراعة الفطريات",
+   "acceptable_answers": [],
+   "explanation": "إنه النمل قاطع الأوراق. يحمل الأوراق إلى عشه ويستخدمها لزراعة نوع من الفطريات.",
+   "hint": "إنه نمل مزارع، ومحصوله من أقارب عيش الغراب (المشروم).",
+   "bonus": {
+    "question": "يمكن أن يضم عش واحد من هذا النمل أكثر من ثلاثة ملايين نملة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "قد يضم العش نحو 3.5 مليون نملة، وقد يتجاوز عرض تلّته 30 متراً."
+   }
+  }
+ },
+ {
+  "id": "P0001097",
+  "points": 400,
+  "subject": "Sociable weaver nest",
+  "type": "multiple_choice",
+  "question": "Who built this giant shared home?",
+  "options": [
+   "Wild bees",
+   "Termites",
+   "Monkeys",
+   "Small birds"
+  ],
+  "correct_answer": "Small birds",
+  "acceptable_answers": [],
+  "explanation": "It is the shared nest of sociable weavers. Many of these small birds live in it side by side.",
+  "hint": "The builders brought the grass here through the air.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which of these countries do these builders live?",
+   "options": [
+    "Namibia",
+    "Morocco",
+    "Egypt",
+    "Nigeria"
+   ],
+   "correct_answer": "Namibia",
+   "acceptable_answers": [],
+   "explanation": "The sociable weaver lives only in southern Africa: in South Africa, Namibia and Botswana.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Harald Süpfle",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Webervogelnst_Auoblodge.JPG",
+   "focus": [
+    0.38,
+    0.5
+   ],
+   "file": "P0001097_019f7696.jpg"
+  },
+  "source": {
+   "title": "Sociable weaver",
+   "url": "https://en.wikipedia.org/wiki/Sociable_weaver"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "من بنى هذا المسكن المشترك الضخم؟",
+   "options": [
+    "النحل البري",
+    "النمل الأبيض",
+    "القرود",
+    "طيور صغيرة"
+   ],
+   "correct_answer": "طيور صغيرة",
+   "acceptable_answers": [],
+   "explanation": "إنه العش المشترك لطيور الحبّاك الاجتماعي. يعيش فيه كثير من هذه الطيور الصغيرة جنباً إلى جنب.",
+   "hint": "نقل البنّاؤون القش إلى هنا عبر الهواء.",
+   "bonus": {
+    "question": "في أي من هذه الدول تعيش هذه الكائنات البنّاءة؟",
+    "options": [
+     "ناميبيا",
+     "المغرب",
+     "مصر",
+     "نيجيريا"
+    ],
+    "correct_answer": "ناميبيا",
+    "acceptable_answers": [],
+    "explanation": "يعيش الحبّاك الاجتماعي في جنوب القارة الأفريقية فقط: في جنوب أفريقيا وناميبيا وبوتسوانا."
+   }
+  }
+ },
+ {
+  "id": "P0001098",
+  "points": 400,
+  "subject": "Archerfish",
+  "type": "multiple_choice",
+  "question": "This fish hunts insects that sit on plants above the water. What does it use to shoot them down?",
+  "options": [
+   "A jet of water",
+   "An electric shock",
+   "A sharp spine",
+   "A very loud click"
+  ],
+  "correct_answer": "A jet of water",
+  "acceptable_answers": [],
+  "explanation": "It is an archerfish. It shoots jets of water from its mouth, and the insects fall in.",
+  "hint": "Children play with a toy that works the same way.",
+  "bonus": {
+   "type": "true_false",
+   "question": "All kinds of this fish live far out in the open sea.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Most of them live in freshwater streams and ponds. A few can also live in the salty water of mangroves.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 731,
+   "author": "Chrumps",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Toxotes_jaculatrix.jpg",
+   "focus": [
+    0.17,
+    0.35
+   ],
+   "file": "P0001098_8275ffd7.jpg"
+  },
+  "source": {
+   "title": "Archerfish",
+   "url": "https://en.wikipedia.org/wiki/Archerfish"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "تصطاد هذه السمكة حشرات تقف على النباتات فوق الماء. بماذا تُسقطها؟",
+   "options": [
+    "بدفقة ماء",
+    "بصدمة كهربائية",
+    "بشوكة حادة",
+    "بطقطقة عالية جداً"
+   ],
+   "correct_answer": "بدفقة ماء",
+   "acceptable_answers": [],
+   "explanation": "إنها السمكة الرامية. تطلق من فمها دفقات ماء فتسقط الحشرات.",
+   "hint": "يلعب الأطفال بلعبة تعمل بالطريقة نفسها.",
+   "bonus": {
+    "question": "تعيش كل أنواع هذه السمكة بعيداً في عرض البحر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يعيش معظمها في جداول وبرك من المياه العذبة، ويستطيع بعضها العيش في مياه المانغروف المالحة."
+   }
+  }
+ },
+ {
+  "id": "P0001099",
+  "points": 400,
+  "subject": "Gharial",
+  "type": "text",
+  "question": "Which fish-eating relative of the crocodile, from the rivers of India and Nepal, is this?",
+  "options": [],
+  "correct_answer": "Gharial",
+  "acceptable_answers": [
+   "Gavial",
+   "The gharial",
+   "Garial",
+   "Ghariyal",
+   "Indian gharial"
+  ],
+  "explanation": "This is a gharial. Its long, narrow snout with 110 sharp teeth is perfect for catching fish.",
+  "hint": "Its name starts with G and comes from \"ghara\", an Indian clay pot.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How long can a large male of this animal grow?",
+   "options": [
+    "About 2 metres",
+    "About 6 metres",
+    "About 10 metres",
+    "About 14 metres"
+   ],
+   "correct_answer": "About 6 metres",
+   "acceptable_answers": [],
+   "explanation": "Males are 3 to 6 metres long. The gharial is among the longest of all living crocodilians.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gharial_(Gavialis_gangeticus)_male.jpg",
+   "focus": [
+    0.66,
+    0.48
+   ],
+   "file": "P0001099_06766876.jpg"
+  },
+  "source": {
+   "title": "Gharial",
+   "url": "https://en.wikipedia.org/wiki/Gharial"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "ما اسم هذا القريب للتمساح، الذي يأكل السمك ويعيش في أنهار الهند ونيبال؟",
+   "options": [],
+   "correct_answer": "الغريال",
+   "acceptable_answers": [
+    "غريال",
+    "غاريال",
+    "الغاريال",
+    "الجريال",
+    "جريال",
+    "الغافيال",
+    "غافيال",
+    "الجافيال",
+    "جافيال",
+    "Gharial",
+    "Gavial"
+   ],
+   "explanation": "هذا هو الغريال. خطمه الطويل الضيق وأسنانه الحادة الـ110 مثالية لصيد السمك.",
+   "hint": "يبدأ اسمه بحرف الغين، ويأتي من «غارا»، وهي جرّة فخارية هندية.",
+   "bonus": {
+    "question": "إلى أي طول يمكن أن يصل ذكر كبير من هذا الحيوان؟",
+    "options": [
+     "نحو مترين",
+     "نحو 6 أمتار",
+     "نحو 10 أمتار",
+     "نحو 14 متراً"
+    ],
+    "correct_answer": "نحو 6 أمتار",
+    "acceptable_answers": [],
+    "explanation": "يتراوح طول الذكور بين 3 و6 أمتار، والغريال من أطول التماسيح الحية."
+   }
+  }
+ },
+ {
+  "id": "P0001100",
+  "points": 500,
+  "subject": "Olm",
+  "type": "multiple_choice",
+  "question": "Heavy rain used to wash this pale cave animal out of the ground in Slovenia. What did people think it was?",
+  "options": [
+   "A lost sea snake",
+   "A ghost",
+   "A dragon's child",
+   "An unborn lamb"
+  ],
+  "correct_answer": "A dragon's child",
+  "acceptable_answers": [],
+  "explanation": "It is an olm, a cave salamander. A writer reported in 1689 that local people took it for a cave dragon's child.",
+  "hint": "Its \"parent\" was said to breathe fire.",
+  "bonus": {
+   "type": "true_false",
+   "question": "When it is fully grown, this animal leaves the water to hunt on land.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It eats, sleeps and breeds under water, and it keeps its outside gills when it is grown up.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 710,
+   "author": "Gzen92",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Prot%C3%A9e_anguillard_(Proteus_anguinus).jpg",
+   "focus": [
+    0.22,
+    0.85
+   ],
+   "file": "P0001100_cbf7edd3.jpg"
+  },
+  "source": {
+   "title": "Olm",
+   "url": "https://en.wikipedia.org/wiki/Olm"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "كانت الأمطار الغزيرة تجرف هذا الحيوان الشاحب من كهوف سلوفينيا. ماذا ظنه الناس؟",
+   "options": [
+    "ثعبان بحر تائهاً",
+    "شبحاً",
+    "صغير تنين",
+    "حَمَلاً لم يولد بعد"
+   ],
+   "correct_answer": "صغير تنين",
+   "acceptable_answers": [],
+   "explanation": "إنه الأولم، وهو سمندل كهوف. ذكر أحد الكتّاب عام 1689 أن السكان ظنوه من صغار تنين الكهف.",
+   "hint": "يقال إن «والده» ينفث النار.",
+   "bonus": {
+    "question": "عندما يكتمل نمو هذا الحيوان يغادر الماء ليصطاد على اليابسة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يأكل وينام ويتكاثر تحت الماء، ويحتفظ بخياشيمه الخارجية حتى بعد البلوغ."
+   }
+  }
+ },
+ {
+  "id": "P0001101",
+  "points": 500,
+  "subject": "Philippine tarsier",
+  "type": "multiple_choice",
+  "question": "The name of this little animal comes from a very long part of its body. Which part?",
+  "options": [
+   "Its eyes",
+   "Its fingers",
+   "Its tail",
+   "Its ankle"
+  ],
+  "correct_answer": "Its ankle",
+  "acceptable_answers": [],
+  "explanation": "It is a tarsier. Its name comes from the tarsus, the ankle bone, which is unusually long.",
+  "hint": "Forget those eyes! Look much lower down.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which group of animals does it belong to?",
+   "options": [
+    "Primates",
+    "Rodents",
+    "Marsupials",
+    "Bats"
+   ],
+   "correct_answer": "Primates",
+   "acceptable_answers": [],
+   "explanation": "Tarsiers are primates, like monkeys and apes. Today they live only in Southeast Asia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Philippine_tarsier_(Carlito_syrichta_fraterculus)_Bohol.jpg",
+   "focus": [
+    0.38,
+    0.38
+   ],
+   "file": "P0001101_7d27a9ce.jpg"
+  },
+  "source": {
+   "title": "Philippine tarsier",
+   "url": "https://en.wikipedia.org/wiki/Philippine_tarsier"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "اسم هذا الحيوان الصغير مأخوذ من اسم جزء طويل جداً من جسمه. ما هو؟",
+   "options": [
+    "عيناه",
+    "أصابعه",
+    "ذيله",
+    "كاحله"
+   ],
+   "correct_answer": "كاحله",
+   "acceptable_answers": [],
+   "explanation": "إنه التارسير (الترسير). اسمه مشتق من «تارسوس»، أي عظم الكاحل، وهو طويل على نحو غير مألوف.",
+   "hint": "انسَ العينين! انظر إلى الأسفل كثيراً.",
+   "bonus": {
+    "question": "إلى أي مجموعة من الحيوانات ينتمي؟",
+    "options": [
+     "الرئيسيات",
+     "القوارض",
+     "الجرابيات",
+     "الخفافيش"
+    ],
+    "correct_answer": "الرئيسيات",
+    "acceptable_answers": [],
+    "explanation": "التارسير من الرئيسيات مثل القردة. ولا يعيش اليوم إلا في جنوب شرق آسيا."
+   }
+  }
+ },
+ {
+  "id": "P0001102",
+  "points": 500,
+  "subject": "Binturong",
+  "type": "multiple_choice",
+  "question": "This animal of the Asian rainforest, also called the bearcat, smells like a snack. Which snack?",
+  "options": [
+   "Popcorn",
+   "Roasted nuts",
+   "Fried onions",
+   "Chocolate cake"
+  ],
+  "correct_answer": "Popcorn",
+  "acceptable_answers": [],
+  "explanation": "It is a binturong from South and Southeast Asia. Its scent glands give off a smell like popcorn.",
+  "hint": "People eat this snack at the cinema.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This animal can use its tail to hold on to branches.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It has a long, bushy tail that can grip, which helps in a life spent in the trees.",
+   "points": 100
+  },
+  "photo": {
+   "width": 800,
+   "height": 545,
+   "author": "Tassilo Rau",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Binturong_in_Overloon.jpg",
+   "focus": [
+    0.64,
+    0.4
+   ],
+   "file": "P0001102_f0164251.jpg"
+  },
+  "source": {
+   "title": "Binturong",
+   "url": "https://en.wikipedia.org/wiki/Binturong"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "هذا الحيوان من غابات آسيا، المعروف أيضاً بالقط الدب، تشبه رائحته رائحة وجبة خفيفة. ما هي؟",
+   "options": [
+    "الفشار",
+    "المكسرات المحمصة",
+    "البصل المقلي",
+    "كعكة الشوكولاتة"
+   ],
+   "correct_answer": "الفشار",
+   "acceptable_answers": [],
+   "explanation": "إنه البنتورونغ أو الزباد الأسود، من جنوب آسيا وجنوب شرقها. تفرز غدده رائحة تشبه رائحة الفشار.",
+   "hint": "يأكلها الناس في السينما.",
+   "bonus": {
+    "question": "يستطيع هذا الحيوان أن يمسك الأغصان بذيله.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "له ذيل طويل كثيف الشعر قادر على الإمساك، وهذا يساعده في حياته بين الأشجار."
+   }
+  }
+ },
+ {
+  "id": "P0001103",
+  "points": 500,
+  "subject": "Gerenuk",
+  "type": "text",
+  "question": "Which long-necked antelope of the Somali region, also called the giraffe gazelle, is this?",
+  "options": [],
+  "correct_answer": "Gerenuk",
+  "acceptable_answers": [
+   "The gerenuk",
+   "Gerenuck",
+   "Garanuug",
+   "Gerunuk"
+  ],
+  "explanation": "This is a gerenuk. Its neck and legs are long and thin, which is why people also call it the giraffe gazelle.",
+  "hint": "Its name starts with G, ends with K and has three syllables.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Only the males of this antelope have horns.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Females have none. The horns of the male are shaped like a lyre, an old string instrument.",
+   "points": 100
+  },
+  "photo": {
+   "width": 682,
+   "height": 1024,
+   "author": "Laura Wolf",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:San_diego_zoo_group_3_DSC_0908_(35305473932).jpg",
+   "focus": [
+    0.35,
+    0.3
+   ],
+   "file": "P0001103_54a9eddf.jpg"
+  },
+  "source": {
+   "title": "Gerenuk",
+   "url": "https://en.wikipedia.org/wiki/Gerenuk"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "ما اسم هذا الظبي الطويل العنق من منطقة الصومال، الذي يُلقّب أيضاً بالغزال الزرافي؟",
+   "options": [],
+   "correct_answer": "الجرنوق",
+   "acceptable_answers": [
+    "جرنوق",
+    "الجيرينوك",
+    "جيرينوك",
+    "الجرنوك",
+    "جرنوك",
+    "الغرنوق",
+    "غرنوق",
+    "غيرينوك",
+    "الغيرينوك",
+    "جرينوك",
+    "الجرينوك",
+    "Gerenuk"
+   ],
+   "explanation": "هذا هو الجرنوق (الجيرينوك). عنقه وأرجله طويلة ونحيلة، ولذلك يُسمى أيضاً الغزال الزرافي.",
+   "hint": "يبدأ اسمه بحرف الجيم، وأكثر أسمائه شيوعاً ينتهي بحرف القاف.",
+   "bonus": {
+    "question": "ذكور هذا الظبي وحدها لها قرون.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "لا قرون للإناث. أما قرون الذكر فتشبه في شكلها القيثارة القديمة."
+   }
+  }
+ },
+ {
+  "id": "P0001104",
+  "points": 500,
+  "subject": "Northern potoo",
+  "type": "text",
+  "question": "Which night bird of Central and South America sits still on a stump all day and looks like part of the wood?",
+  "options": [],
+  "correct_answer": "Potoo",
+  "acceptable_answers": [
+   "Common potoo",
+   "Northern potoo",
+   "The potoo",
+   "Potu",
+   "Pootoo",
+   "Urutau",
+   "Kakuy"
+  ],
+  "explanation": "This is a potoo. By day its colours hide it on the stump, and at night it hunts insects from its perch.",
+  "hint": "Its name has five letters, and three of them are O.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The Guarani people of South America call potoos \"urutau\". What does that mean?",
+   "options": [
+    "Lazy owl",
+    "Broken branch",
+    "Yellow eye",
+    "Ghost bird"
+   ],
+   "correct_answer": "Ghost bird",
+   "acceptable_answers": [],
+   "explanation": "\"Guyra\" means bird and \"tau\" means ghost. Its sad, haunting call fits the name.",
+   "points": 100
+  },
+  "photo": {
+   "width": 853,
+   "height": 900,
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Northern_potoo_(Nyctibius_jamaicensis_mexicanus)_Orange_Walk.jpg",
+   "focus": [
+    0.48,
+    0.2
+   ],
+   "edited": "cropped",
+   "file": "P0001104_c88d13f9.jpg"
+  },
+  "source": {
+   "title": "Potoo",
+   "url": "https://en.wikipedia.org/wiki/Potoo"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:35",
+  "ar": {
+   "question": "أي طائر ليلي من أمريكا الوسطى والجنوبية يقف نهاره كله ساكناً على جذع مكسور كأنه جزء من الخشب؟",
+   "options": [],
+   "correct_answer": "البوتو",
+   "acceptable_answers": [
+    "بوتو",
+    "البوتو الشائع",
+    "بوتو شائع",
+    "البوتو الشمالي",
+    "طائر البوتو",
+    "أوروتاو",
+    "Potoo",
+    "Common potoo",
+    "Northern potoo"
+   ],
+   "explanation": "هذا هو البوتو. تخفيه ألوانه نهاراً على جذع الشجرة، وفي الليل يصطاد الحشرات من مجثمه.",
+   "hint": "اسمه قصير، يبدأ بحرف الباء وينتهي بحرف الواو.",
+   "bonus": {
+    "question": "يسمي شعب الغواراني في أمريكا الجنوبية طيور البوتو «أوروتاو». ماذا يعني ذلك؟",
+    "options": [
+     "البومة الكسولة",
+     "الغصن المكسور",
+     "العين الصفراء",
+     "الطائر الشبح"
+    ],
+    "correct_answer": "الطائر الشبح",
+    "acceptable_answers": [],
+    "explanation": "«غويرا» تعني طائر و«تاو» تعني شبح. ونداؤه الحزين الغامض يناسب هذا الاسم."
+   }
+  }
+ },
+ {
+  "id": "P0001105",
+  "points": 500,
+  "subject": "Coconut crab",
+  "type": "multiple_choice",
+  "question": "This animal of the Indian and Pacific Ocean islands lives on land. It is really a giant kind of what?",
+  "options": [
+   "Lobster",
+   "Hermit crab",
+   "King crab",
+   "Shrimp"
+  ],
+  "correct_answer": "Hermit crab",
+  "acceptable_answers": [],
+  "explanation": "It is the coconut crab, a giant hermit crab that can weigh about 4 kilograms. Only the young ones still carry an empty shell.",
+  "hint": "Its smaller cousins are famous for living in borrowed shells.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What happens if a grown coconut crab stays under water too long?",
+   "options": [
+    "It drowns",
+    "It turns blue",
+    "It grows a new claw",
+    "It becomes smaller"
+   ],
+   "correct_answer": "It drowns",
+   "acceptable_answers": [],
+   "explanation": "A grown coconut crab breathes air with a special kind of lung, so it drowns if it stays in water.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Drew Avery",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Coconut_Crab_Birgus_latro.jpg",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "file": "P0001105_9cae251c.jpg"
+  },
+  "source": {
+   "title": "Coconut crab",
+   "url": "https://en.wikipedia.org/wiki/Coconut_crab"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "يعيش هذا الحيوان على اليابسة في جزر المحيطين الهندي والهادئ. فهو في الحقيقة نوع عملاق من ماذا؟",
+   "options": [
+    "الكركند",
+    "السرطان الناسك",
+    "السرطان الملكي",
+    "الروبيان"
+   ],
+   "correct_answer": "السرطان الناسك",
+   "acceptable_answers": [],
+   "explanation": "إنه سرطان جوز الهند، وهو سرطان ناسك عملاق قد يبلغ وزنه نحو 4 كيلوغرامات. وصغاره فقط هي التي تحمل صدفة فارغة.",
+   "hint": "أقاربه الأصغر حجماً مشهورون بالسكن في أصداف مستعارة.",
+   "bonus": {
+    "question": "ماذا يحدث إذا بقي سرطان جوز الهند البالغ تحت الماء وقتاً طويلاً؟",
+    "options": [
+     "يغرق",
+     "يصبح أزرق",
+     "تنمو له كلّابة جديدة",
+     "يصغر حجمه"
+    ],
+    "correct_answer": "يغرق",
+    "acceptable_answers": [],
+    "explanation": "يتنفس البالغ الهواء بنوع خاص من الرئات، ولذلك يغرق إذا بقي في الماء."
+   }
+  }
+ },
+ {
+  "id": "P0001106",
+  "points": 500,
+  "subject": "Takin",
+  "type": "text",
+  "question": "This heavy mountain animal is the national animal of a small kingdom. Which one?",
+  "options": [],
+  "correct_answer": "Bhutan",
+  "acceptable_answers": [
+   "Kingdom of Bhutan",
+   "Butan"
+  ],
+  "explanation": "It is a takin. It lives in the eastern Himalayas and is the national animal of Bhutan.",
+  "hint": "It lies in the Himalayas between India and China, and its flag shows a dragon.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which of these animals is the closest relative of the takin?",
+   "options": [
+    "Buffalo",
+    "Moose",
+    "Sheep",
+    "Horse"
+   ],
+   "correct_answer": "Sheep",
+   "acceptable_answers": [],
+   "explanation": "Genetic studies show that the takin is close to sheep, although it looks more like a musk ox.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 837,
+   "author": "P. Hughes",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bhutan---Takin.jpg",
+   "focus": [
+    0.28,
+    0.4
+   ],
+   "edited": "cropped",
+   "file": "P0001106_d0915946.jpg"
+  },
+  "source": {
+   "title": "Takin",
+   "url": "https://en.wikipedia.org/wiki/Takin"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "هذا الحيوان الجبلي الضخم هو الحيوان الوطني لمملكة صغيرة. ما هي؟",
+   "options": [],
+   "correct_answer": "بوتان",
+   "acceptable_answers": [
+    "مملكة بوتان",
+    "البوتان",
+    "Bhutan"
+   ],
+   "explanation": "إنه التاكين. يعيش في شرق جبال الهيمالايا، وهو الحيوان الوطني لبوتان.",
+   "hint": "تقع في الهيمالايا بين الهند والصين، وعلى علمها تنين.",
+   "bonus": {
+    "question": "أي من هذه الحيوانات هو الأقرب نسباً إلى التاكين؟",
+    "options": [
+     "الجاموس",
+     "الموظ",
+     "الخروف",
+     "الحصان"
+    ],
+    "correct_answer": "الخروف",
+    "acceptable_answers": [],
+    "explanation": "تُظهر الدراسات الوراثية أن التاكين قريب من الأغنام، مع أنه يشبه ثور المسك أكثر."
+   }
+  }
+ },
+ {
+  "id": "P0001107",
+  "points": 500,
+  "subject": "Pronghorn",
+  "type": "multiple_choice",
+  "question": "This is the fastest land mammal in the Americas. Which of these is its closest living relative?",
+  "options": [
+   "Horse",
+   "Reindeer",
+   "Gazelle",
+   "Giraffe"
+  ],
+  "correct_answer": "Giraffe",
+  "acceptable_answers": [],
+  "explanation": "It is a pronghorn. It looks like an antelope, but its closest living relatives are the giraffe and the okapi.",
+  "hint": "This African relative is famous for its height.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It can run faster than 80 kilometres an hour.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Pronghorns can reach about 88 kilometres (55 miles) an hour.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "U.S. Department of Agriculture Preston Keres/Office of Communications-Photography Services Center",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:20180711-FS-PJK-0577_TONED_(29575433328).jpg",
+   "focus": [
+    0.66,
+    0.5
+   ],
+   "file": "P0001107_0db80dac.jpg"
+  },
+  "source": {
+   "title": "Pronghorn",
+   "url": "https://en.wikipedia.org/wiki/Pronghorn"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "هذا أسرع حيوان ثديي بري في الأمريكتين. أي من هذه الحيوانات هو أقرب أقاربه الأحياء؟",
+   "options": [
+    "الحصان",
+    "الرنة",
+    "الغزال",
+    "الزرافة"
+   ],
+   "correct_answer": "الزرافة",
+   "acceptable_answers": [],
+   "explanation": "إنه البرونغهورن، ويُسمى بالعربية الظبي الأمريكي. لكنه ليس ظبياً حقيقياً: أقرب أقاربه الأحياء الزرافة والأوكابي.",
+   "hint": "قريبه الأفريقي مشهور بطوله.",
+   "bonus": {
+    "question": "يستطيع الركض بسرعة تزيد على 80 كيلومتراً في الساعة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تصل سرعته إلى نحو 88 كيلومتراً في الساعة."
+   }
+  }
+ },
+ {
+  "id": "P0001108",
+  "points": 500,
+  "subject": "Ocean sunfish",
+  "type": "multiple_choice",
+  "question": "The scientific name of this huge fish is Mola, a Latin word. What does it mean?",
+  "options": [
+   "Full moon",
+   "Millstone",
+   "Shield",
+   "Frying pan"
+  ],
+  "correct_answer": "Millstone",
+  "acceptable_answers": [],
+  "explanation": "It is the ocean sunfish. \"Mola\" is Latin for millstone, because of its round, flat shape.",
+  "hint": "You would need two of them to make flour.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A grown fish of this kind can weigh as much as 1,000 kilograms.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Adults usually weigh between about 250 and 1,000 kilograms. It is one of the largest bony fish in the world.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 800,
+   "author": "U.S. National Oceanic and Atmospheric Administration",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mola_mola.jpg",
+   "focus": [
+    0.75,
+    0.3
+   ],
+   "file": "P0001108_26b90bad.jpg"
+  },
+  "source": {
+   "title": "Ocean sunfish",
+   "url": "https://en.wikipedia.org/wiki/Ocean_sunfish"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "الاسم العلمي لهذه السمكة الضخمة هو «مولا»، وهي كلمة لاتينية. ما معناها؟",
+   "options": [
+    "البدر",
+    "حجر الرحى",
+    "الدرع",
+    "المقلاة"
+   ],
+   "correct_answer": "حجر الرحى",
+   "acceptable_answers": [],
+   "explanation": "إنها سمكة شمس المحيط. «مولا» تعني باللاتينية حجر الرحى، بسبب شكلها المستدير المسطح.",
+   "hint": "تحتاج إلى اثنين منه لصنع الطحين.",
+   "bonus": {
+    "question": "قد يصل وزن السمكة البالغة من هذا النوع إلى 1000 كيلوغرام.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يتراوح وزن البالغة عادةً بين نحو 250 و1000 كيلوغرام، وهي من أكبر الأسماك العظمية في العالم."
+   }
+  }
+ },
+ {
+  "id": "P0001109",
+  "points": 500,
+  "subject": "Tuatara",
+  "type": "text",
+  "question": "It looks like a lizard, but it is the last of a separate, ancient group. Which New Zealand reptile is it?",
+  "options": [],
+  "correct_answer": "Tuatara",
+  "acceptable_answers": [
+   "The tuatara",
+   "Tautara",
+   "Tuatarra",
+   "Sphenodon"
+  ],
+  "explanation": "This is a tuatara. Its relatives were common in the age of the dinosaurs, but only this one is left.",
+  "hint": "Its Māori name starts with T and has seven letters.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does its Māori name mean?",
+   "options": [
+    "Little dragon",
+    "Old as the stones",
+    "Peaks on the back",
+    "Walks at night"
+   ],
+   "correct_answer": "Peaks on the back",
+   "acceptable_answers": [],
+   "explanation": "The name fits the spiny crest along its back.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 768,
+   "author": "Sid Mosdell from New Zealand",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tuatara_(5205719005).jpg",
+   "focus": [
+    0.65,
+    0.45
+   ],
+   "file": "P0001109_58135bf5.jpg"
+  },
+  "source": {
+   "title": "Tuatara",
+   "url": "https://en.wikipedia.org/wiki/Tuatara"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:36",
+  "ar": {
+   "question": "يشبه السحلية، لكنه آخر من بقي من مجموعة قديمة مستقلة. ما اسم هذا الزاحف النيوزيلندي؟",
+   "options": [],
+   "correct_answer": "التواتارا",
+   "acceptable_answers": [
+    "تواتارا",
+    "طراطرة",
+    "الطراطرة",
+    "التواتار",
+    "تواتار",
+    "الطواطارا",
+    "طواطارا",
+    "توتارا",
+    "التوتارا",
+    "Tuatara"
+   ],
+   "explanation": "هذا هو التواتارا. كانت أقاربه منتشرة في عصر الديناصورات، ولم يبق منها سواه.",
+   "hint": "اسمه من لغة الماوري، ويبدأ بحرف التاء ويتكرر فيه هذا الحرف.",
+   "bonus": {
+    "question": "ماذا يعني اسمه بلغة الماوري؟",
+    "options": [
+     "التنين الصغير",
+     "قديم كالحجارة",
+     "قمم على الظهر",
+     "السائر ليلاً"
+    ],
+    "correct_answer": "قمم على الظهر",
+    "acceptable_answers": [],
+    "explanation": "يناسب الاسم العُرف الشائك الممتد على ظهره."
+   }
+  }
  }
 ]

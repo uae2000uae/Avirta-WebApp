@@ -3521,5 +3521,1764 @@
     "explanation": "طُرح فيرتشوال بوي عام 1995 وفشل تجاريًا، فأوقفت نينتندو إنتاجه عام 1996."
    }
   }
+ },
+ {
+  "id": "P0001602",
+  "points": 300,
+  "subject": "Slide rule",
+  "type": "text",
+  "question": "Engineers did their calculations with this sliding tool before pocket calculators. What is it called?",
+  "options": [],
+  "correct_answer": "Slide rule",
+  "acceptable_answers": [
+   "Slide ruler",
+   "Sliding rule",
+   "Sliderule",
+   "Slipstick"
+  ],
+  "explanation": "The slide rule was the most common calculating tool in science and engineering until pocket scientific calculators replaced it.",
+  "hint": "It looks like something you draw straight lines with, but its middle part moves.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which century was it developed?",
+   "options": [
+    "13th century",
+    "15th century",
+    "17th century",
+    "20th century"
+   ],
+   "correct_answer": "17th century",
+   "acceptable_answers": [],
+   "explanation": "William Oughtred and others developed it in the 1600s, using the new idea of logarithms.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 575,
+   "author": "ArnoldReinhold",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sliderule.PickettN902T.agr.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001602_78f049e7.jpg"
+  },
+  "source": {
+   "title": "Slide rule",
+   "url": "https://en.wikipedia.org/wiki/Slide_rule"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:01",
+  "ar": {
+   "question": "كان المهندسون يجرون حساباتهم بهذه الأداة المنزلقة قبل الآلات الحاسبة. ما اسمها؟",
+   "options": [],
+   "correct_answer": "المسطرة الحاسبة",
+   "acceptable_answers": [
+    "مسطرة حاسبة",
+    "المسطرة المنزلقة",
+    "مسطرة منزلقة",
+    "Slide rule"
+   ],
+   "explanation": "كانت المسطرة الحاسبة أكثر أدوات الحساب استخدامًا في العلوم والهندسة حتى حلّت محلها الآلات الحاسبة العلمية.",
+   "hint": "تشبه أداة نرسم بها الخطوط المستقيمة، لكن جزأها الأوسط يتحرك.",
+   "bonus": {
+    "question": "في أي قرن طُوّرت هذه الأداة؟",
+    "options": [
+     "القرن الثالث عشر",
+     "القرن الخامس عشر",
+     "القرن السابع عشر",
+     "القرن العشرون"
+    ],
+    "correct_answer": "القرن السابع عشر",
+    "acceptable_answers": [],
+    "explanation": "طوّرها ويليام أوتريد وآخرون في القرن السابع عشر بالاعتماد على فكرة اللوغاريتمات الجديدة آنذاك."
+   }
+  }
+ },
+ {
+  "id": "P0001603",
+  "points": 300,
+  "subject": "Mechanical Turk",
+  "type": "text",
+  "question": "This \"automatic\" machine of 1770 amazed Europe by playing which game?",
+  "options": [],
+  "correct_answer": "Chess",
+  "acceptable_answers": [
+   "Chess game",
+   "The game of chess"
+  ],
+  "explanation": "The Mechanical Turk seemed to play chess by itself, but a chess master hidden inside was moving the pieces.",
+  "hint": "The game ends when the king is trapped.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which of these famous people lost a game to it?",
+   "options": [
+    "George Washington",
+    "Napoleon Bonaparte",
+    "Queen Victoria",
+    "Peter the Great"
+   ],
+   "correct_answer": "Napoleon Bonaparte",
+   "acceptable_answers": [],
+   "explanation": "The machine beat Napoleon Bonaparte, and Benjamin Franklin as well.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 933,
+   "author": "Joseph Racknitz",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Racknitz_-_The_Turk_3.jpg",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "file": "P0001603_9f717234.jpg"
+  },
+  "source": {
+   "title": "Mechanical Turk",
+   "url": "https://en.wikipedia.org/wiki/Mechanical_Turk"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "أدهشت هذه الآلة \"الذكية\" أوروبا منذ عام 1770. أي لعبة كانت تلعبها؟",
+   "options": [],
+   "correct_answer": "الشطرنج",
+   "acceptable_answers": [
+    "شطرنج",
+    "لعبة الشطرنج",
+    "Chess"
+   ],
+   "explanation": "بدت آلة \"التركي الميكانيكي\" كأنها تلعب الشطرنج وحدها، لكن لاعبًا ماهرًا مختبئًا في داخلها كان يحرّك القطع.",
+   "hint": "تنتهي هذه اللعبة عندما يُحاصَر الملك.",
+   "bonus": {
+    "question": "أي من هؤلاء المشاهير خسر مباراة أمامها؟",
+    "options": [
+     "جورج واشنطن",
+     "نابليون بونابرت",
+     "الملكة فيكتوريا",
+     "بطرس الأكبر"
+    ],
+    "correct_answer": "نابليون بونابرت",
+    "acceptable_answers": [],
+    "explanation": "هزمت الآلة نابليون بونابرت، وهزمت بنجامين فرانكلين أيضًا."
+   }
+  }
+ },
+ {
+  "id": "P0001604",
+  "points": 300,
+  "subject": "Motorola DynaTAC",
+  "type": "multiple_choice",
+  "question": "The first handheld mobiles of this kind took 10 hours to charge. How long could you then talk?",
+  "options": [
+   "5 minutes",
+   "3 hours",
+   "30 minutes",
+   "12 hours"
+  ],
+  "correct_answer": "30 minutes",
+  "acceptable_answers": [],
+  "explanation": "The Motorola DynaTAC gave only 30 minutes of talk time after a charge of about 10 hours.",
+  "hint": "Enough for one TV comedy episode, but not for a whole film.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What did this kind of phone cost in the USA in 1984?",
+   "options": [
+    "About 100 dollars",
+    "About 400 dollars",
+    "About 4,000 dollars",
+    "About 40,000 dollars"
+   ],
+   "correct_answer": "About 4,000 dollars",
+   "acceptable_answers": [],
+   "explanation": "The DynaTAC was sold for 3,995 dollars in 1984, its first year in the shops.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 740,
+   "author": "Rico Shen",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2007Computex_e21Forum-MartinCooper.jpg",
+   "focus": [
+    0.28,
+    0.2
+   ],
+   "edited": "cropped",
+   "file": "P0001604_5cc42fca.jpg"
+  },
+  "source": {
+   "title": "DynaTAC",
+   "url": "https://en.wikipedia.org/wiki/DynaTAC"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "كان شحن أول الهواتف المحمولة من هذا النوع يستغرق 10 ساعات. كم كانت مدة التحدث بعدها؟",
+   "options": [
+    "5 دقائق",
+    "3 ساعات",
+    "30 دقيقة",
+    "12 ساعة"
+   ],
+   "correct_answer": "30 دقيقة",
+   "acceptable_answers": [],
+   "explanation": "كان هاتف موتورولا داينا تاك يتيح 30 دقيقة فقط من التحدث بعد شحن يستغرق نحو 10 ساعات.",
+   "hint": "تكفي لحلقة كوميدية واحدة، لكنها لا تكفي لفيلم كامل.",
+   "bonus": {
+    "question": "كم كان سعر هذا النوع من الهواتف في أمريكا عام 1984؟",
+    "options": [
+     "نحو 100 دولار",
+     "نحو 400 دولار",
+     "نحو 4000 دولار",
+     "نحو 40000 دولار"
+    ],
+    "correct_answer": "نحو 4000 دولار",
+    "acceptable_answers": [],
+    "explanation": "بيع هاتف داينا تاك بسعر 3995 دولارًا عام 1984، أول عام له في الأسواق."
+   }
+  }
+ },
+ {
+  "id": "P0001605",
+  "points": 300,
+  "subject": "Google Glass",
+  "type": "multiple_choice",
+  "question": "These smart glasses were pulled from sale in 2015 after complaints about their price and what else?",
+  "options": [
+   "Radiation",
+   "Privacy",
+   "Battery fires",
+   "Headaches"
+  ],
+  "correct_answer": "Privacy",
+  "acceptable_answers": [],
+  "explanation": "Google Glass had a small built-in camera, and many people feared it would break privacy laws.",
+  "hint": "Think of how you would feel if a stranger wearing them looked at you.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How did people usually give these glasses a command?",
+   "options": [
+    "By blinking twice",
+    "By typing in the air",
+    "By nodding",
+    "By speaking to them"
+   ],
+   "correct_answer": "By speaking to them",
+   "acceptable_answers": [],
+   "explanation": "Wearers talked to the Internet with voice commands in ordinary language.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Dan Leveille ( danlev on Wikimedia)",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Google_Glass_photo.JPG",
+   "focus": [
+    0.2,
+    0.68
+   ],
+   "file": "P0001605_153279c0.jpg"
+  },
+  "source": {
+   "title": "Google Glass",
+   "url": "https://en.wikipedia.org/wiki/Google_Glass"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "سُحبت هذه النظارات الذكية من السوق عام 2015 بعد شكاوى من سعرها ومن أمر آخر. ما هو؟",
+   "options": [
+    "الإشعاع",
+    "الخصوصية",
+    "احتراق البطارية",
+    "الصداع"
+   ],
+   "correct_answer": "الخصوصية",
+   "acceptable_answers": [],
+   "explanation": "كانت نظارات غوغل تحتوي على كاميرا صغيرة، فخشي كثيرون أن تنتهك قوانين الخصوصية.",
+   "hint": "تخيّل شعورك لو نظر إليك شخص غريب يرتديها.",
+   "bonus": {
+    "question": "كيف كان المستخدم يعطي الأوامر لهذه النظارات عادةً؟",
+    "options": [
+     "برمش العين مرتين",
+     "بالكتابة في الهواء",
+     "بهزّ الرأس",
+     "بالتحدث إليها"
+    ],
+    "correct_answer": "بالتحدث إليها",
+    "acceptable_answers": [],
+    "explanation": "كان المستخدمون يتواصلون مع الإنترنت بأوامر صوتية بلغتهم العادية."
+   }
+  }
+ },
+ {
+  "id": "P0001606",
+  "points": 300,
+  "subject": "Power Glove",
+  "type": "multiple_choice",
+  "question": "Which company's games console was this electronic glove made to control?",
+  "options": [
+   "Nintendo",
+   "Sega",
+   "Atari",
+   "Sony"
+  ],
+  "correct_answer": "Nintendo",
+  "acceptable_answers": [],
+  "explanation": "The Power Glove was a controller for the Nintendo Entertainment System. It was an early try at motion control.",
+  "hint": "Look at the plus-shaped button: the same company is the home of Mario.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Players praised this glove for being precise and easy to use.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was criticised for imprecise control that was hard to use, and its two games sold badly.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 478,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NES-Power-Glove.jpg",
+   "focus": [
+    0.6,
+    0.42
+   ],
+   "file": "P0001606_8cff7e46.jpg"
+  },
+  "source": {
+   "title": "Power Glove",
+   "url": "https://en.wikipedia.org/wiki/Power_Glove"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "صُنع هذا القفاز الإلكتروني للتحكم بجهاز ألعاب من أي شركة؟",
+   "options": [
+    "نينتندو",
+    "سيغا",
+    "أتاري",
+    "سوني"
+   ],
+   "correct_answer": "نينتندو",
+   "acceptable_answers": [],
+   "explanation": "كان \"باور غلوف\" أداة تحكم لجهاز نينتندو المنزلي، وكان محاولة مبكرة للتحكم بالحركة.",
+   "hint": "انظر إلى زر الاتجاهات الذي يشبه علامة الزائد: الشركة نفسها هي موطن \"ماريو\".",
+   "bonus": {
+    "question": "أشاد اللاعبون بدقة هذا القفاز وسهولة استخدامه.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "انتُقد القفاز لأن التحكم به كان صعبًا وغير دقيق، ولم تحقق لعبتاه مبيعات جيدة."
+   }
+  }
+ },
+ {
+  "id": "P0001607",
+  "points": 400,
+  "subject": "Theremin",
+  "type": "multiple_choice",
+  "question": "How does a musician play this electronic instrument?",
+  "options": [
+   "By blowing into the metal loop",
+   "By plucking the tall rod",
+   "By turning the knobs in rhythm",
+   "By moving the hands without touching it"
+  ],
+  "correct_answer": "By moving the hands without touching it",
+  "acceptable_answers": [],
+  "explanation": "The theremin has two metal antennas that sense where the hands are. It is played without any physical contact.",
+  "hint": "Its eerie sound seems to come out of thin air.",
+  "bonus": {
+   "type": "true_false",
+   "question": "One hand controls how high the note is, and the other controls how loud it is.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "One antenna sets the pitch and the other one the volume.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 830,
+   "author": "Hutschi",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Etherwave_Theremin_Kit.jpg",
+   "focus": [
+    0.0,
+    0.97
+   ],
+   "file": "P0001607_6a8c5c68.jpg"
+  },
+  "source": {
+   "title": "Theremin",
+   "url": "https://en.wikipedia.org/wiki/Theremin"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "كيف يعزف الموسيقي على هذه الآلة الإلكترونية؟",
+   "options": [
+    "بالنفخ في الحلقة المعدنية",
+    "بنقر القضيب الطويل",
+    "بتدوير الأزرار بإيقاع منتظم",
+    "بتحريك اليدين من دون لمسها"
+   ],
+   "correct_answer": "بتحريك اليدين من دون لمسها",
+   "acceptable_answers": [],
+   "explanation": "في آلة الثيرمين هوائيان معدنيان يستشعران موضع اليدين، ويُعزف عليها من دون أي لمس.",
+   "hint": "يبدو صوتها الغريب كأنه يخرج من الهواء.",
+   "bonus": {
+    "question": "تتحكم إحدى اليدين في حدّة النغمة، وتتحكم الأخرى في قوة الصوت.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يضبط أحد الهوائيين حدّة النغمة ويضبط الآخر مستوى الصوت."
+   }
+  }
+ },
+ {
+  "id": "P0001608",
+  "points": 400,
+  "subject": "Magnavox Odyssey",
+  "type": "multiple_choice",
+  "question": "This 1972 machine was the first home games console. How did players get pictures around its white dots?",
+  "options": [
+   "With a slide projector",
+   "With plastic sheets on the TV screen",
+   "With coloured light bulbs",
+   "With 3D paper glasses"
+  ],
+  "correct_answer": "With plastic sheets on the TV screen",
+  "acceptable_answers": [],
+  "explanation": "The Magnavox Odyssey showed only three dots and a line, so plastic overlays on the TV screen added the rest of the picture.",
+  "hint": "You had to walk up to the television before you started playing.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This console could play music and sound effects.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Odyssey made no sound at all, and it could not keep the score either.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 519,
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Console-Set.jpg",
+   "focus": [
+    0.02,
+    0.7
+   ],
+   "file": "P0001608_3946a2a4.jpg"
+  },
+  "source": {
+   "title": "Magnavox Odyssey",
+   "url": "https://en.wikipedia.org/wiki/Magnavox_Odyssey"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "هذا أول جهاز ألعاب منزلي، من عام 1972. كيف كان اللاعبون يضيفون الرسوم حول نقاطه البيضاء؟",
+   "options": [
+    "بجهاز عرض للشرائح",
+    "بألواح بلاستيكية على شاشة التلفاز",
+    "بمصابيح ملونة",
+    "بنظارات ورقية ثلاثية الأبعاد"
+   ],
+   "correct_answer": "بألواح بلاستيكية على شاشة التلفاز",
+   "acceptable_answers": [],
+   "explanation": "كان جهاز ماغنافوكس أوديسي يعرض ثلاث نقاط وخطًا فقط، فكانت الألواح البلاستيكية على الشاشة تكمل بقية الصورة.",
+   "hint": "كان عليك أن تقترب من التلفاز قبل أن تبدأ اللعب.",
+   "bonus": {
+    "question": "كان هذا الجهاز يصدر موسيقى ومؤثرات صوتية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لم يكن الأوديسي يصدر أي صوت، ولم يكن يستطيع حساب النقاط أيضًا."
+   }
+  }
+ },
+ {
+  "id": "P0001609",
+  "points": 400,
+  "subject": "Apple I",
+  "type": "text",
+  "question": "Who designed this circuit board, sold in 1976 as a famous company's very first computer?",
+  "options": [],
+  "correct_answer": "Steve Wozniak",
+  "acceptable_answers": [
+   "Wozniak",
+   "Stephen Wozniak",
+   "Woz"
+  ],
+  "explanation": "Steve Wozniak designed the Apple I. The idea of founding a company and selling it came from his friend Steve Jobs.",
+  "hint": "He and his friend Steve Jobs had the same first name.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What did buyers still have to add themselves?",
+   "options": [
+    "The processor",
+    "The video circuits",
+    "A case, power supply and keyboard",
+    "All the wiring"
+   ],
+   "correct_answer": "A case, power supply and keyboard",
+   "acceptable_answers": [],
+   "explanation": "The Apple I came as a ready-made board, but the buyer supplied the case, the power supply and the keyboard.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 589,
+   "author": "Achim Baqué",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CopsonApple1_2k_cropped.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001609_11bdbbe8.jpg"
+  },
+  "source": {
+   "title": "Apple I",
+   "url": "https://en.wikipedia.org/wiki/Apple_I"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "من صمّم هذه اللوحة الإلكترونية التي بيعت عام 1976 كأول حاسوب لشركة شهيرة؟",
+   "options": [],
+   "correct_answer": "ستيف وزنياك",
+   "acceptable_answers": [
+    "وزنياك",
+    "ستيف ووزنياك",
+    "ستيفن وزنياك",
+    "ووزنياك",
+    "Steve Wozniak",
+    "Wozniak"
+   ],
+   "explanation": "صمّم ستيف وزنياك حاسوب \"آبل 1\"، أما فكرة تأسيس الشركة وبيعه فجاءت من صديقه ستيف جوبز.",
+   "hint": "يشترك مع صديقه ستيف جوبز في الاسم الأول.",
+   "bonus": {
+    "question": "ماذا كان على المشتري أن يضيف بنفسه؟",
+    "options": [
+     "المعالج",
+     "دوائر الفيديو",
+     "الصندوق ومزوّد الطاقة ولوحة المفاتيح",
+     "جميع الأسلاك"
+    ],
+    "correct_answer": "الصندوق ومزوّد الطاقة ولوحة المفاتيح",
+    "acceptable_answers": [],
+    "explanation": "كان \"آبل 1\" يُباع لوحةً جاهزة، لكن على المشتري توفير الصندوق ومزوّد الطاقة ولوحة المفاتيح."
+   }
+  }
+ },
+ {
+  "id": "P0001610",
+  "points": 400,
+  "subject": "Apple Newton MessagePad",
+  "type": "multiple_choice",
+  "question": "This 1993 pocket device was the first of its kind to do what?",
+  "options": [
+   "Read handwriting",
+   "Take photos",
+   "Unlock with a fingerprint",
+   "Show moving maps"
+  ],
+  "correct_answer": "Read handwriting",
+  "acceptable_answers": [],
+  "explanation": "The Newton was the first digital assistant (PDA) with handwriting recognition: you wrote on the screen with its pen.",
+  "hint": "Look at what is lying next to it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Apple sold devices of this family for more than 20 years.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Apple sold the Newton family for only about five years, from 1993 to 1998.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 747,
+   "author": "Felix Winkelnkemper",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Apple_Newton_MessagePad_100_with_stylus.jpg",
+   "focus": [
+    0.46,
+    0.4
+   ],
+   "file": "P0001610_8946b2da.jpg"
+  },
+  "source": {
+   "title": "Apple Newton",
+   "url": "https://en.wikipedia.org/wiki/Apple_Newton"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "كان جهاز الجيب هذا من عام 1993 الأول من نوعه في أي ميزة؟",
+   "options": [
+    "قراءة خط اليد",
+    "التقاط الصور",
+    "الفتح ببصمة الإصبع",
+    "عرض خرائط متحركة"
+   ],
+   "correct_answer": "قراءة خط اليد",
+   "acceptable_answers": [],
+   "explanation": "كان جهاز نيوتن أول مساعد رقمي شخصي يتعرّف على خط اليد، إذ تكتب على شاشته بالقلم.",
+   "hint": "انظر إلى ما وُضع بجانبه.",
+   "bonus": {
+    "question": "باعت شركة آبل أجهزة هذه العائلة أكثر من 20 عامًا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "باعت آبل أجهزة نيوتن نحو خمس سنوات فقط، من 1993 إلى 1998."
+   }
+  }
+ },
+ {
+  "id": "P0001611",
+  "points": 400,
+  "subject": "Vectrex",
+  "type": "multiple_choice",
+  "question": "What could this 1982 home games console do without, unlike its rivals?",
+  "options": [
+   "A joystick",
+   "An electric socket",
+   "A television set",
+   "A loudspeaker"
+  ],
+  "correct_answer": "A television set",
+  "acceptable_answers": [],
+  "explanation": "The Vectrex had its own built-in screen, so it did not have to be connected to a TV like other consoles of its time.",
+  "hint": "Parents could watch the evening news while the children played.",
+  "bonus": {
+   "type": "true_false",
+   "question": "You could also buy a pair of 3D goggles for it.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The goggles were called the \"3D Imager\". A light pen for drawing on the screen was sold too.",
+   "points": 100
+  },
+  "photo": {
+   "width": 819,
+   "height": 1024,
+   "author": "Evan-Amos",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vectrex-Console-Set.jpg",
+   "focus": [
+    0.3,
+    0.25
+   ],
+   "file": "P0001611_ffcad888.jpg"
+  },
+  "source": {
+   "title": "Vectrex",
+   "url": "https://en.wikipedia.org/wiki/Vectrex"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "ما الذي لم يكن جهاز الألعاب المنزلي هذا من عام 1982 بحاجة إليه، بخلاف منافسيه؟",
+   "options": [
+    "عصا التحكم",
+    "مقبس الكهرباء",
+    "جهاز تلفاز",
+    "مكبر الصوت"
+   ],
+   "correct_answer": "جهاز تلفاز",
+   "acceptable_answers": [],
+   "explanation": "كان لجهاز فيكتركس شاشة مدمجة، فلم يكن يحتاج إلى التوصيل بالتلفاز كغيره من أجهزة زمنه.",
+   "hint": "كان الوالدان يستطيعان مشاهدة نشرة الأخبار بينما يلعب الأطفال.",
+   "bonus": {
+    "question": "كان بالإمكان شراء نظارات ثلاثية الأبعاد لهذا الجهاز.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان اسم النظارات \"3D Imager\"، وبيع معه أيضًا قلم ضوئي للرسم على الشاشة."
+   }
+  }
+ },
+ {
+  "id": "P0001612",
+  "points": 400,
+  "subject": "Colossus computer",
+  "type": "text",
+  "question": "At which secret British centre did this 1940s computer help to break German codes?",
+  "options": [],
+  "correct_answer": "Bletchley Park",
+  "acceptable_answers": [
+   "Bletchley",
+   "Bletchly Park",
+   "Bletchley Park, England"
+  ],
+  "explanation": "Colossus worked at Bletchley Park from early 1944. It is regarded as the first programmable electronic digital computer.",
+  "hint": "Alan Turing worked there too, on the Enigma code.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Its designer Tommy Flowers was an engineer for which service?",
+   "options": [
+    "The railways",
+    "The telephone network",
+    "The BBC",
+    "The London Underground"
+   ],
+   "correct_answer": "The telephone network",
+   "acceptable_answers": [],
+   "explanation": "Flowers was a research telephone engineer at the General Post Office.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Colossus.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "file": "P0001612_af916b38.jpg"
+  },
+  "source": {
+   "title": "Colossus computer",
+   "url": "https://en.wikipedia.org/wiki/Colossus_computer"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "في أي مركز بريطاني سري ساعد هذا الحاسوب من الأربعينيات على فك الشفرات الألمانية؟",
+   "options": [],
+   "correct_answer": "بلتشلي بارك",
+   "acceptable_answers": [
+    "بلتشلي",
+    "بليتشلي بارك",
+    "حديقة بلتشلي",
+    "متنزه بلتشلي",
+    "Bletchley Park",
+    "Bletchley"
+   ],
+   "explanation": "عمل حاسوب كولوسوس في بلتشلي بارك منذ أوائل عام 1944، ويُعد أول حاسوب رقمي إلكتروني قابل للبرمجة.",
+   "hint": "عمل فيه آلان تورينغ أيضًا على شفرة إنيغما.",
+   "bonus": {
+    "question": "كان مصمم الحاسوب تومي فلاورز مهندسًا في أي خدمة؟",
+    "options": [
+     "السكك الحديدية",
+     "شبكة الهاتف",
+     "هيئة الإذاعة البريطانية",
+     "مترو لندن"
+    ],
+    "correct_answer": "شبكة الهاتف",
+    "acceptable_answers": [],
+    "explanation": "كان فلاورز مهندس أبحاث هواتف في مكتب البريد العام البريطاني."
+   }
+  }
+ },
+ {
+  "id": "P0001613",
+  "points": 400,
+  "subject": "Kodak Brownie",
+  "type": "multiple_choice",
+  "question": "This box camera made photography cheap enough for families. What was the first one, from 1900, made of?",
+  "options": [
+   "Tin",
+   "Plastic",
+   "Leather",
+   "Cardboard"
+  ],
+  "correct_answer": "Cardboard",
+  "acceptable_answers": [],
+  "explanation": "The first Kodak Brownie was a simple cardboard box with a lens. It brought the snapshot to ordinary people.",
+  "hint": "Your online shopping usually arrives in it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What did the first one cost in the USA in 1900?",
+   "options": [
+    "1 dollar",
+    "15 dollars",
+    "50 dollars",
+    "200 dollars"
+   ],
+   "correct_answer": "1 dollar",
+   "acceptable_answers": [],
+   "explanation": "The Brownie cost one dollar: Kodak wanted to sell lots of film.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "cogdogblog",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2014-365-233_The_Basic_Brownie_Camera_(14809795240).jpg",
+   "focus": [
+    0.5,
+    0.58
+   ],
+   "file": "P0001613_03fa67b4.jpg"
+  },
+  "source": {
+   "title": "Kodak Brownie",
+   "url": "https://en.wikipedia.org/wiki/Kodak_Brownie"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "جعلت هذه الكاميرا الصندوقية التصوير في متناول العائلات. ممّ صُنعت أول نسخة منها عام 1900؟",
+   "options": [
+    "الصفيح",
+    "البلاستيك",
+    "الجلد",
+    "الورق المقوّى"
+   ],
+   "correct_answer": "الورق المقوّى",
+   "acceptable_answers": [],
+   "explanation": "كانت أول كاميرا \"كوداك براوني\" صندوقًا بسيطًا من الورق المقوّى مع عدسة، وقد أتاحت التصوير لعامة الناس.",
+   "hint": "غالبًا ما تصلك مشترياتك من الإنترنت داخله.",
+   "bonus": {
+    "question": "كم كان سعر أول نسخة منها في أمريكا عام 1900؟",
+    "options": [
+     "دولار واحد",
+     "15 دولارًا",
+     "50 دولارًا",
+     "200 دولار"
+    ],
+    "correct_answer": "دولار واحد",
+    "acceptable_answers": [],
+    "explanation": "كان سعر البراوني دولارًا واحدًا، لأن كوداك أرادت بيع الكثير من الأفلام."
+   }
+  }
+ },
+ {
+  "id": "P0001614",
+  "points": 400,
+  "subject": "Magic lantern",
+  "type": "text",
+  "question": "Long before cinema, this device threw painted glass pictures onto a wall. What is it called?",
+  "options": [],
+  "correct_answer": "Magic lantern",
+  "acceptable_answers": [
+   "Laterna magica",
+   "Lanterna magica",
+   "The magic lantern",
+   "Magic lamp projector"
+  ],
+  "explanation": "The magic lantern was an early image projector, developed in the 1600s. The slide projector later replaced it.",
+  "hint": "Two words: the first is what a wizard does, the second is a lamp you can carry.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The glass pictures had to be put in upside down.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Its single lens turns the picture over, so upside-down slides came out the right way up.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Andrei Niemimäki",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Magic_Lantern.jpg",
+   "focus": [
+    0.75,
+    0.58
+   ],
+   "file": "P0001614_12fb890d.jpg"
+  },
+  "source": {
+   "title": "Magic lantern",
+   "url": "https://en.wikipedia.org/wiki/Magic_lantern"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "قبل السينما بزمن طويل، كان هذا الجهاز يعرض صورًا مرسومة على الزجاج على الجدار. ما اسمه؟",
+   "options": [],
+   "correct_answer": "الفانوس السحري",
+   "acceptable_answers": [
+    "فانوس سحري",
+    "المصباح السحري",
+    "الفانوس السحرى",
+    "Magic lantern"
+   ],
+   "explanation": "كان الفانوس السحري جهاز عرض مبكرًا للصور طُوّر في القرن السابع عشر، ثم حل محله جهاز عرض الشرائح.",
+   "hint": "كلمتان: الأولى أداة إضاءة نراها كثيرًا في رمضان، والثانية من عالم السحرة.",
+   "bonus": {
+    "question": "كان يجب وضع الصور الزجاجية مقلوبة داخل الجهاز.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تقلب العدسة الواحدة الصورة، لذلك تظهر الشرائح المقلوبة بوضعها الصحيح."
+   }
+  }
+ },
+ {
+  "id": "P0001615",
+  "points": 400,
+  "subject": "Xerox Alto",
+  "type": "multiple_choice",
+  "question": "This 1973 computer already had a mouse and graphics on its screen. Which company developed it?",
+  "options": [
+   "IBM",
+   "Xerox",
+   "Apple",
+   "Hewlett-Packard"
+  ],
+  "correct_answer": "Xerox",
+  "acceptable_answers": [],
+  "explanation": "The Alto was developed at Xerox PARC in California. Its ideas later inspired Apple to make computers with a graphical screen.",
+  "hint": "The company was much better known for making paper copies.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was a great commercial success, sold in shops around the world.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Alto did not succeed commercially. About 2,000 were made, mostly for laboratories and universities.",
+   "points": 100
+  },
+  "photo": {
+   "width": 852,
+   "height": 650,
+   "author": "Bc4040",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Xero_Alto_Computer.jpg",
+   "focus": [
+    0.35,
+    0.97
+   ],
+   "edited": "cropped, maker's badge and label text removed",
+   "file": "P0001615_9b9fae63.jpg"
+  },
+  "source": {
+   "title": "Xerox Alto",
+   "url": "https://en.wikipedia.org/wiki/Xerox_Alto"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "كان لهذا الحاسوب من عام 1973 فأرة ورسوم على الشاشة. أي شركة طوّرته؟",
+   "options": [
+    "آي بي إم",
+    "زيروكس",
+    "آبل",
+    "هيوليت باكارد"
+   ],
+   "correct_answer": "زيروكس",
+   "acceptable_answers": [],
+   "explanation": "طُوّر حاسوب ألتو في مركز أبحاث زيروكس في كاليفورنيا، وألهمت أفكاره شركة آبل لاحقًا.",
+   "hint": "اشتهرت الشركة أكثر بآلات نسخ الأوراق.",
+   "bonus": {
+    "question": "حقق هذا الحاسوب نجاحًا تجاريًا كبيرًا وبيع في المتاجر حول العالم.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لم ينجح ألتو تجاريًا، وصُنع منه نحو 2000 جهاز معظمها للمختبرات والجامعات."
+   }
+  }
+ },
+ {
+  "id": "P0001616",
+  "points": 400,
+  "subject": "Nixie tube",
+  "type": "text",
+  "question": "Clocks and instruments once showed numbers in glass tubes like these. Which gas makes the digits glow orange?",
+  "options": [],
+  "correct_answer": "Neon",
+  "acceptable_answers": [
+   "Neon gas",
+   "Ne"
+  ],
+  "explanation": "These are Nixie tubes. They are filled with gas at low pressure, mostly neon, which glows orange when electricity passes.",
+  "hint": "The same gas gave its name to bright shop signs.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Each tube holds several separate metal digits, one behind the other.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "There is one shaped cathode for every number, and only the one with power lights up.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 718,
+   "author": "john.purvis",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nixie_tube_clock_(6808132153).jpg",
+   "focus": [
+    0.1,
+    0.5
+   ],
+   "file": "P0001616_335b7e6c.jpg"
+  },
+  "source": {
+   "title": "Nixie tube",
+   "url": "https://en.wikipedia.org/wiki/Nixie_tube"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "كانت الساعات والأجهزة تعرض الأرقام في أنابيب زجاجية كهذه. أي غاز يجعل الأرقام تتوهج بالبرتقالي؟",
+   "options": [],
+   "correct_answer": "النيون",
+   "acceptable_answers": [
+    "نيون",
+    "غاز النيون",
+    "Neon"
+   ],
+   "explanation": "هذه أنابيب نيكسي، وهي مملوءة بغاز منخفض الضغط معظمه نيون يتوهج بالبرتقالي عند مرور الكهرباء.",
+   "hint": "أعطى الغاز نفسه اسمه للافتات المتاجر المضيئة.",
+   "bonus": {
+    "question": "يحتوي كل أنبوب على أرقام معدنية منفصلة، واحد خلف الآخر.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "لكل رقم قطعة معدنية خاصة بشكله، ولا تضيء إلا القطعة التي تصلها الكهرباء."
+   }
+  }
+ },
+ {
+  "id": "P0001617",
+  "points": 500,
+  "subject": "Cray-1",
+  "type": "multiple_choice",
+  "question": "This 1970s supercomputer looks like a round sofa. What was hidden under its padded seats?",
+  "options": [
+   "Power supplies and cooling",
+   "Thousands of spare processors",
+   "Reels of magnetic tape",
+   "Paper printers"
+  ],
+  "correct_answer": "Power supplies and cooling",
+  "acceptable_answers": [],
+  "explanation": "The ring of benches around the Cray-1 covered its power supplies and its cooling system.",
+  "hint": "A machine this fast needs a lot of energy and gets very hot.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Where was the first one installed, in 1976?",
+   "options": [
+    "CERN, Geneva",
+    "The Pentagon",
+    "Cambridge University",
+    "Los Alamos laboratory"
+   ],
+   "correct_answer": "Los Alamos laboratory",
+   "acceptable_answers": [],
+   "explanation": "The first Cray-1 went to Los Alamos National Laboratory in the USA.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1000,
+   "author": "Irid Escent",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Science_Museum_20180227_132902_(49362732462).jpg",
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "file": "P0001617_2fe95870.jpg"
+  },
+  "source": {
+   "title": "Cray-1",
+   "url": "https://en.wikipedia.org/wiki/Cray-1"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "يبدو هذا الحاسوب العملاق من السبعينيات كأريكة دائرية. ماذا كان يختبئ تحت مقاعده المبطنة؟",
+   "options": [
+    "مزوّدات الطاقة ونظام التبريد",
+    "آلاف المعالجات الاحتياطية",
+    "بكرات الأشرطة المغناطيسية",
+    "طابعات ورقية"
+   ],
+   "correct_answer": "مزوّدات الطاقة ونظام التبريد",
+   "acceptable_answers": [],
+   "explanation": "كانت حلقة المقاعد حول حاسوب \"كراي 1\" تغطي مزوّدات الطاقة ونظام التبريد.",
+   "hint": "آلة بهذه السرعة تحتاج إلى طاقة كبيرة وتسخن كثيرًا.",
+   "bonus": {
+    "question": "أين رُكّب أول جهاز منه عام 1976؟",
+    "options": [
+     "سيرن في جنيف",
+     "البنتاغون",
+     "جامعة كامبريدج",
+     "مختبر لوس ألاموس"
+    ],
+    "correct_answer": "مختبر لوس ألاموس",
+    "acceptable_answers": [],
+    "explanation": "ذهب أول \"كراي 1\" إلى مختبر لوس ألاموس الوطني في الولايات المتحدة."
+   }
+  }
+ },
+ {
+  "id": "P0001618",
+  "points": 500,
+  "subject": "Curta calculator",
+  "type": "multiple_choice",
+  "question": "Its owners called this palm-sized machine with a crank the \"pepper grinder\". What was it made to do?",
+  "options": [
+   "Send secret messages",
+   "Measure light for photos",
+   "Do arithmetic",
+   "Wind a film reel"
+  ],
+  "correct_answer": "Do arithmetic",
+  "acceptable_answers": [],
+  "explanation": "The Curta is a mechanical calculator. It was considered the best portable one until electronic calculators came in the 1970s.",
+  "hint": "Look at the little digits beside the sliders on its side.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It needed a small battery to work.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is fully mechanical: you set the sliders and turn the crank by hand.",
+   "points": 100
+  },
+  "photo": {
+   "width": 758,
+   "height": 1024,
+   "author": "Own work",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Curta_-_National_Museum_of_Computing.jpg",
+   "focus": [
+    0.5,
+    0.9
+   ],
+   "file": "P0001618_896587bc.jpg"
+  },
+  "source": {
+   "title": "Curta",
+   "url": "https://en.wikipedia.org/wiki/Curta"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "أطلق أصحاب هذه الآلة الصغيرة ذات الذراع عليها اسم \"مطحنة الفلفل\". لماذا صُنعت؟",
+   "options": [
+    "لإرسال رسائل سرية",
+    "لقياس الضوء للتصوير",
+    "لإجراء العمليات الحسابية",
+    "للفّ بكرة الأفلام"
+   ],
+   "correct_answer": "لإجراء العمليات الحسابية",
+   "acceptable_answers": [],
+   "explanation": "الكورتا آلة حاسبة ميكانيكية، وعُدّت أفضل آلة حاسبة محمولة حتى ظهرت الآلات الإلكترونية في السبعينيات.",
+   "hint": "انظر إلى الأرقام الصغيرة بجانب المنزلقات على جانبها.",
+   "bonus": {
+    "question": "كانت تحتاج إلى بطارية صغيرة لتعمل.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "هي آلة ميكانيكية بالكامل: تضبط المنزلقات ثم تدير الذراع بيدك."
+   }
+  }
+ },
+ {
+  "id": "P0001619",
+  "points": 500,
+  "subject": "Phonautograph",
+  "type": "multiple_choice",
+  "question": "This 1857 invention was the first device to record sound. What could it not do?",
+  "options": [
+   "Record a human voice",
+   "Work indoors",
+   "Record music",
+   "Play the sound back"
+  ],
+  "correct_answer": "Play the sound back",
+  "acceptable_answers": [],
+  "explanation": "The phonautograph only drew sound waves as lines. Nobody could listen to its recordings at the time.",
+  "hint": "Its inventor hoped people would learn to read the lines with their eyes.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Some of its recordings were finally turned into sound in 2008.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The lines were scanned and a computer turned them into sound that could be heard.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 775,
+   "author": "Édouard-Léon Scott de Martinville (1817–1879)",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Phonautograph_1859.jpg",
+   "focus": [
+    0.65,
+    0.4
+   ],
+   "file": "P0001619_8181ee48.jpg"
+  },
+  "source": {
+   "title": "Phonautograph",
+   "url": "https://en.wikipedia.org/wiki/Phonautograph"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "كان هذا الاختراع من عام 1857 أول جهاز يسجل الصوت. ما الذي لم يكن يستطيع فعله؟",
+   "options": [
+    "تسجيل صوت الإنسان",
+    "العمل داخل المباني",
+    "تسجيل الموسيقى",
+    "إعادة تشغيل الصوت"
+   ],
+   "correct_answer": "إعادة تشغيل الصوت",
+   "acceptable_answers": [],
+   "explanation": "كان الفونوتوغراف يرسم موجات الصوت خطوطًا فقط، ولم يكن أحد يستطيع سماع تسجيلاته في زمنه.",
+   "hint": "تمنّى مخترعه أن يتعلم الناس قراءة الخطوط بأعينهم.",
+   "bonus": {
+    "question": "حُوّلت بعض تسجيلاته أخيرًا إلى صوت مسموع عام 2008.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "مُسحت الخطوط ضوئيًا، ثم حوّلها الحاسوب إلى صوت يمكن سماعه."
+   }
+  }
+ },
+ {
+  "id": "P0001620",
+  "points": 500,
+  "subject": "IBM 305 RAMAC",
+  "type": "multiple_choice",
+  "question": "In 1956 this room-sized IBM system was the first computer on sale with which part?",
+  "options": [
+   "A colour screen",
+   "A hard disk drive",
+   "A microchip",
+   "A mouse"
+  ],
+  "correct_answer": "A hard disk drive",
+  "acceptable_answers": [],
+  "explanation": "The IBM 305 RAMAC was the first commercial computer with a moving-head hard disk drive.",
+  "hint": "Laptops had a small one inside for many years, spinning quietly.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This system was designed mainly to forecast the weather.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was made for business accounting: the A in RAMAC stands for \"Accounting\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 686,
+   "author": "Norsk Teknisk Museum",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:IBM_305_RAMAC_system_(1).jpg",
+   "focus": [
+    0.8,
+    0.45
+   ],
+   "file": "P0001620_58aa4eba.jpg"
+  },
+  "source": {
+   "title": "IBM 305 RAMAC",
+   "url": "https://en.wikipedia.org/wiki/IBM_305_RAMAC"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:02",
+  "ar": {
+   "question": "كان هذا النظام الضخم من آي بي إم عام 1956 أول حاسوب تجاري يضم أي جزء؟",
+   "options": [
+    "شاشة ملونة",
+    "قرص صلب",
+    "رقاقة إلكترونية",
+    "فأرة"
+   ],
+   "correct_answer": "قرص صلب",
+   "acceptable_answers": [],
+   "explanation": "كان \"آي بي إم 305 راماك\" أول حاسوب تجاري يستخدم قرصًا صلبًا برؤوس متحركة.",
+   "hint": "ظلت الحواسيب المحمولة سنوات طويلة تحمل في داخلها واحدًا صغيرًا يدور بهدوء.",
+   "bonus": {
+    "question": "صُمم هذا النظام أساسًا للتنبؤ بالطقس.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "صُنع لأعمال المحاسبة في الشركات، وأحد حروف اسمه يرمز إلى كلمة \"محاسبة\"."
+   }
+  }
+ },
+ {
+  "id": "P0001621",
+  "points": 500,
+  "subject": "Hollerith tabulating machine",
+  "type": "text",
+  "question": "This machine read holes in cards. For which huge American government job of 1890 was it developed?",
+  "options": [],
+  "correct_answer": "The census",
+  "acceptable_answers": [
+   "Census",
+   "US census",
+   "Population census",
+   "Counting the population",
+   "Counting people",
+   "1890 census"
+  ],
+  "explanation": "Herman Hollerith's tabulating machine helped to process the data of the 1890 United States census.",
+  "hint": "It happens once every ten years, and every person matters.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Hollerith's company later became part of which computer giant?",
+   "options": [
+    "IBM",
+    "Intel",
+    "Microsoft",
+    "Hewlett-Packard"
+   ],
+   "correct_answer": "IBM",
+   "acceptable_answers": [],
+   "explanation": "It merged with other companies in 1911, and the new firm was renamed IBM in 1924.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Adam Schuster",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HollerithMachine.CHM.jpg",
+   "focus": [
+    0.4,
+    0.2
+   ],
+   "file": "P0001621_1df695b1.jpg"
+  },
+  "source": {
+   "title": "Tabulating machine",
+   "url": "https://en.wikipedia.org/wiki/Tabulating_machine"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "كانت هذه الآلة تقرأ الثقوب في البطاقات. لأي مهمة حكومية أمريكية ضخمة عام 1890 طُوّرت؟",
+   "options": [],
+   "correct_answer": "تعداد السكان",
+   "acceptable_answers": [
+    "التعداد",
+    "الإحصاء السكاني",
+    "إحصاء السكان",
+    "تعداد السكان الأمريكي",
+    "التعداد السكاني",
+    "Census"
+   ],
+   "explanation": "ساعدت آلة هيرمان هوليريث على معالجة بيانات تعداد سكان الولايات المتحدة عام 1890.",
+   "hint": "تتكرر كل عشر سنوات، ويُحسب فيها كل شخص.",
+   "bonus": {
+    "question": "أصبحت شركة هوليريث لاحقًا جزءًا من أي شركة حواسيب عملاقة؟",
+    "options": [
+     "آي بي إم",
+     "إنتل",
+     "مايكروسوفت",
+     "هيوليت باكارد"
+    ],
+    "correct_answer": "آي بي إم",
+    "acceptable_answers": [],
+    "explanation": "اندمجت مع شركات أخرى عام 1911، ثم سُمّيت الشركة الجديدة \"آي بي إم\" عام 1924."
+   }
+  }
+ },
+ {
+  "id": "P0001622",
+  "points": 500,
+  "subject": "Pascaline",
+  "type": "multiple_choice",
+  "question": "Blaise Pascal designed this adding machine in 1642 to help with his father's work. What was his father's job?",
+  "options": [
+   "Tax supervisor",
+   "Clockmaker",
+   "Ship builder",
+   "Court astronomer"
+  ],
+  "correct_answer": "Tax supervisor",
+  "acceptable_answers": [],
+  "explanation": "Pascal's father supervised taxes in Rouen, France, which meant long and tiring calculations.",
+  "hint": "He spent his days working out how much money people owed the king.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This machine could subtract as well as add.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It added and subtracted directly, and could multiply and divide by repeating those steps.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Rama",
+   "license": "CC BY-SA 3.0 fr",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pascaline-CnAM_823-1-IMG_1506-black.jpg",
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "file": "P0001622_11f8ac7b.jpg"
+  },
+  "source": {
+   "title": "Pascaline",
+   "url": "https://en.wikipedia.org/wiki/Pascaline"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "صمّم بليز باسكال آلة الجمع هذه عام 1642 ليساعد والده في عمله. ما وظيفة والده؟",
+   "options": [
+    "مشرف على الضرائب",
+    "صانع ساعات",
+    "باني سفن",
+    "فلكي في البلاط الملكي"
+   ],
+   "correct_answer": "مشرف على الضرائب",
+   "acceptable_answers": [],
+   "explanation": "كان والد باسكال يشرف على الضرائب في مدينة روان الفرنسية، وكان ذلك يتطلب حسابات طويلة ومتعبة.",
+   "hint": "كان يقضي أيامه في حساب ما يدين به الناس للملك من مال.",
+   "bonus": {
+    "question": "كانت هذه الآلة تستطيع الطرح والجمع معًا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كانت تجمع وتطرح مباشرة، وتضرب وتقسم بتكرار هاتين العمليتين."
+   }
+  }
+ },
+ {
+  "id": "P0001623",
+  "points": 500,
+  "subject": "Magnetic-core memory",
+  "type": "multiple_choice",
+  "question": "In this old computer part, wires pass through hundreds of tiny magnetic rings. What did each ring do?",
+  "options": [
+   "Cooled the wires",
+   "Blocked radio noise",
+   "Lit up one dot on the screen",
+   "Stored a single 0 or 1"
+  ],
+  "correct_answer": "Stored a single 0 or 1",
+  "acceptable_answers": [],
+  "explanation": "This is magnetic-core memory, the main computer memory from about 1955 to 1975. Each ring stored one bit.",
+  "hint": "Today a phone has billions of tiny parts that do the same job.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It forgot everything as soon as the power was switched off.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The rings stay magnetised, so they kept their data even without power.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Konstantin Lanzet",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:KL_CoreMemory.jpg",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "file": "P0001623_8dac8965.jpg"
+  },
+  "source": {
+   "title": "Magnetic-core memory",
+   "url": "https://en.wikipedia.org/wiki/Magnetic-core_memory"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "في هذه القطعة الحاسوبية القديمة تمر الأسلاك عبر مئات الحلقات المغناطيسية الصغيرة. ماذا كانت وظيفة كل حلقة؟",
+   "options": [
+    "تبريد الأسلاك",
+    "منع التشويش اللاسلكي",
+    "إضاءة نقطة على الشاشة",
+    "تخزين رقم واحد: 0 أو 1"
+   ],
+   "correct_answer": "تخزين رقم واحد: 0 أو 1",
+   "acceptable_answers": [],
+   "explanation": "هذه ذاكرة الحلقات المغناطيسية، وكانت الذاكرة الرئيسية للحواسيب من نحو 1955 إلى 1975، وتخزن كل حلقة بتًّا واحدًا.",
+   "hint": "في هاتفك اليوم مليارات الأجزاء الدقيقة التي تؤدي العمل نفسه.",
+   "bonus": {
+    "question": "كانت تنسى كل شيء بمجرد انقطاع الكهرباء.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تبقى الحلقات ممغنطة، لذلك كانت تحتفظ بالبيانات حتى من دون كهرباء."
+   }
+  }
+ },
+ {
+  "id": "P0001624",
+  "points": 500,
+  "subject": "Optical telegraph",
+  "type": "text",
+  "question": "Towers with moving arms like this one sent messages over long distances. In which country were they invented in 1792?",
+  "options": [],
+  "correct_answer": "France",
+  "acceptable_answers": [
+   "French",
+   "The French Republic"
+  ],
+  "explanation": "Claude Chappe invented this optical telegraph in France in 1792. His word \"télégraphe\" gave us \"telegraph\".",
+  "hint": "The country was in the middle of a famous revolution at that time.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How did the workers in the next tower read the message?",
+   "options": [
+    "With mirrors",
+    "Through a telescope",
+    "From drum beats",
+    "From smoke signals"
+   ],
+   "correct_answer": "Through a telescope",
+   "acceptable_answers": [],
+   "explanation": "They watched the arms through a telescope, then repeated the signal for the next tower.",
+   "points": 100
+  },
+  "photo": {
+   "width": 768,
+   "height": 1024,
+   "author": "Lokilech at German Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:OptischerTelegraf.jpg",
+   "focus": [
+    0.5,
+    0.12
+   ],
+   "file": "P0001624_98d3f369.jpg"
+  },
+  "source": {
+   "title": "Optical telegraph",
+   "url": "https://en.wikipedia.org/wiki/Optical_telegraph"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "كانت أبراج ذات أذرع متحركة كهذا البرج تنقل الرسائل لمسافات بعيدة. في أي دولة اختُرعت عام 1792؟",
+   "options": [],
+   "correct_answer": "فرنسا",
+   "acceptable_answers": [
+    "الفرنسية",
+    "الجمهورية الفرنسية",
+    "France"
+   ],
+   "explanation": "اخترع كلود شاب هذا التلغراف البصري في فرنسا عام 1792، ومن تسميته جاءت كلمة \"تلغراف\".",
+   "hint": "كانت الدولة حينها في خضم ثورة شهيرة.",
+   "bonus": {
+    "question": "كيف كان العاملون في البرج التالي يقرؤون الرسالة؟",
+    "options": [
+     "بالمرايا",
+     "بالتلسكوب",
+     "من قرع الطبول",
+     "من إشارات الدخان"
+    ],
+    "correct_answer": "بالتلسكوب",
+    "acceptable_answers": [],
+    "explanation": "كانوا يراقبون الأذرع بالتلسكوب، ثم يكررون الإشارة للبرج التالي."
+   }
+  }
+ },
+ {
+  "id": "P0001625",
+  "points": 500,
+  "subject": "Utah teapot",
+  "type": "multiple_choice",
+  "question": "Why is the shape of this teapot famous among people who make 3D computer graphics?",
+  "options": [
+   "It was the first 3D-printed object",
+   "It is their classic test model",
+   "It was the first animated film star",
+   "It hid the first webcam"
+  ],
+  "correct_answer": "It is their classic test model",
+  "acceptable_answers": [],
+  "explanation": "Martin Newell of the University of Utah turned a teapot into a 3D model in 1975. It has been a standard test object ever since.",
+  "hint": "It is the \"Hello, World!\" of their field.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The digital model was based on a real, ordinary teapot.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It copies the shape of an ordinary teapot of the Melitta brand.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "The wub",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Utah_Teapot_circa_1974,_Computer_History_Museum.jpg",
+   "focus": [
+    0.05,
+    0.45
+   ],
+   "file": "P0001625_afc1b990.jpg"
+  },
+  "source": {
+   "title": "Utah teapot",
+   "url": "https://en.wikipedia.org/wiki/Utah_teapot"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "لماذا يشتهر شكل إبريق الشاي هذا بين صانعي الرسوم الحاسوبية ثلاثية الأبعاد؟",
+   "options": [
+    "كان أول جسم يُطبع بتقنية ثلاثية الأبعاد",
+    "هو نموذجهم الكلاسيكي للاختبار",
+    "كان بطل أول فيلم رسوم متحركة",
+    "أخفى أول كاميرا ويب"
+   ],
+   "correct_answer": "هو نموذجهم الكلاسيكي للاختبار",
+   "acceptable_answers": [],
+   "explanation": "حوّل مارتن نيويل من جامعة يوتا إبريق شاي إلى نموذج ثلاثي الأبعاد عام 1975، وبقي جسم اختبار معتمدًا منذ ذلك الحين.",
+   "hint": "هو بمثابة عبارة \"مرحبًا أيها العالم\" في مجالهم.",
+   "bonus": {
+    "question": "استند النموذج الرقمي إلى إبريق شاي حقيقي وعادي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "نُسخ شكله من إبريق عادي يحمل علامة ميليتا."
+   }
+  }
+ },
+ {
+  "id": "P0001626",
+  "points": 500,
+  "subject": "First computer bug (moth)",
+  "type": "multiple_choice",
+  "question": "In 1947 engineers taped this moth into their logbook: it had got stuck in a computer. At which university?",
+  "options": [
+   "Princeton",
+   "Oxford",
+   "Harvard",
+   "Stanford"
+  ],
+  "correct_answer": "Harvard",
+  "acceptable_answers": [],
+  "explanation": "The moth was found inside the Harvard Mark II computer. The note calls it the \"first actual case of bug being found\".",
+  "hint": "Mark Zuckerberg started Facebook while he was a student there.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who paid for this huge computer?",
+   "options": [
+    "The US Navy",
+    "Henry Ford",
+    "A film studio",
+    "An airline"
+   ],
+   "correct_answer": "The US Navy",
+   "acceptable_answers": [],
+   "explanation": "The United States Navy financed the Mark II and used it for ballistic calculations.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 810,
+   "author": "Courtesy of the Naval Surface Warfare Center, Dahlgren, VA., 1988.",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg",
+   "focus": [
+    0.15,
+    0.72
+   ],
+   "file": "P0001626_da6d1d83.jpg"
+  },
+  "source": {
+   "title": "Harvard Mark II",
+   "url": "https://en.wikipedia.org/wiki/Harvard_Mark_II"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:03",
+  "ar": {
+   "question": "في عام 1947 ألصق المهندسون هذه العثة في دفترهم بعد أن علقت داخل حاسوب. في أي جامعة؟",
+   "options": [
+    "برينستون",
+    "أكسفورد",
+    "هارفارد",
+    "ستانفورد"
+   ],
+   "correct_answer": "هارفارد",
+   "acceptable_answers": [],
+   "explanation": "عُثر على العثة داخل حاسوب \"هارفارد مارك 2\"، وكُتب بجانبها أنها \"أول حالة فعلية للعثور على حشرة (bug)\".",
+   "hint": "أسّس مارك زوكربيرغ فيسبوك وهو طالب فيها.",
+   "bonus": {
+    "question": "من موّل هذا الحاسوب الضخم؟",
+    "options": [
+     "البحرية الأمريكية",
+     "هنري فورد",
+     "استوديو أفلام",
+     "شركة طيران"
+    ],
+    "correct_answer": "البحرية الأمريكية",
+    "acceptable_answers": [],
+    "explanation": "موّلت البحرية الأمريكية حاسوب \"مارك 2\" واستخدمته في حسابات المقذوفات."
+   }
+  }
  }
 ]

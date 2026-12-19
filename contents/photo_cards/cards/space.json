@@ -1834,5 +1834,3517 @@
     "explanation": "رصد غاله نبتون على بُعد أقل من درجة واحدة من الموقع الذي تنبأ به لوفيرييه رياضيًا."
    }
   }
+ },
+ {
+  "id": "P0001528",
+  "points": 100,
+  "subject": "Lunar eclipse",
+  "type": "multiple_choice",
+  "question": "The Moon turns red when it passes through the shadow of the Earth. What is this event called?",
+  "options": [
+   "Solar eclipse",
+   "Lunar eclipse",
+   "New moon",
+   "Meteor shower"
+  ],
+  "correct_answer": "Lunar eclipse",
+  "acceptable_answers": [],
+  "explanation": "In a lunar eclipse the Earth stands between the Sun and the Moon. People also call it a blood moon.",
+  "hint": "\"Lunar\" is the word for anything about the Moon.",
+  "bonus": {
+   "type": "true_false",
+   "question": "You need special glasses to watch it safely.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "A lunar eclipse is safe to watch without any eye protection.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Robert Jay GaBany",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lunar_eclipse_04-15-2014_by_R_Jay_GaBany.jpg",
+   "focus": [
+    0.15,
+    0.2
+   ],
+   "file": "P0001528_5d226000.jpg"
+  },
+  "source": {
+   "title": "Lunar eclipse",
+   "url": "https://en.wikipedia.org/wiki/Lunar_eclipse"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "يصير لون القمر أحمر حين يمر في ظل الأرض. ماذا تسمى هذه الظاهرة؟",
+   "options": [
+    "كسوف الشمس",
+    "خسوف القمر",
+    "المحاق",
+    "زخة شهب"
+   ],
+   "correct_answer": "خسوف القمر",
+   "acceptable_answers": [],
+   "explanation": "في الخسوف تقع الأرض بين الشمس والقمر، ويسميه الناس أيضًا «القمر الدموي».",
+   "hint": "كلمة تشبه «الكسوف»، لكنها تخص جارنا الليلي.",
+   "bonus": {
+    "question": "تحتاجون إلى نظارات خاصة لمشاهدته بأمان.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "مشاهدة خسوف القمر آمنة من دون أي حماية للعينين."
+   }
+  }
+ },
+ {
+  "id": "P0001529",
+  "points": 100,
+  "subject": "Meteor Crater",
+  "type": "multiple_choice",
+  "question": "What made this huge hole in the desert?",
+  "options": [
+   "A volcano",
+   "Miners",
+   "An earthquake",
+   "A rock from space"
+  ],
+  "correct_answer": "A rock from space",
+  "acceptable_answers": [],
+  "explanation": "A meteorite made it. Meteor Crater is about 1,200 metres wide and 170 metres deep.",
+  "hint": "It came from above.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country is this crater?",
+   "options": [
+    "United States",
+    "Egypt",
+    "Australia",
+    "Mexico"
+   ],
+   "correct_answer": "United States",
+   "acceptable_answers": [],
+   "explanation": "Meteor Crater lies in the desert of northern Arizona in the United States.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "National Map Seamless Server",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meteor_Crater_-_Arizona.jpg",
+   "focus": [
+    0.75,
+    0.3
+   ],
+   "file": "P0001529_52cdc477.jpg"
+  },
+  "source": {
+   "title": "Meteor Crater",
+   "url": "https://en.wikipedia.org/wiki/Meteor_Crater"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "ما الذي صنع هذه الحفرة الضخمة في الصحراء؟",
+   "options": [
+    "بركان",
+    "عمال مناجم",
+    "زلزال",
+    "صخرة من الفضاء"
+   ],
+   "correct_answer": "صخرة من الفضاء",
+   "acceptable_answers": [],
+   "explanation": "صنعها نيزك. يبلغ عرض الفوهة نحو 1200 متر وعمقها 170 مترًا.",
+   "hint": "فكّروا في السماء، لا في باطن الأرض.",
+   "bonus": {
+    "question": "في أي بلد تقع هذه الفوهة؟",
+    "options": [
+     "الولايات المتحدة",
+     "مصر",
+     "أستراليا",
+     "المكسيك"
+    ],
+    "correct_answer": "الولايات المتحدة",
+    "acceptable_answers": [],
+    "explanation": "تقع الفوهة في صحراء شمال ولاية أريزونا في الولايات المتحدة."
+   }
+  }
+ },
+ {
+  "id": "P0001530",
+  "points": 100,
+  "subject": "Ham the chimpanzee",
+  "type": "multiple_choice",
+  "question": "This is Ham, who flew to space in 1961. He gets an apple after landing. What kind of animal is he?",
+  "options": [
+   "Gorilla",
+   "Baboon",
+   "Chimpanzee",
+   "Orangutan"
+  ],
+  "correct_answer": "Chimpanzee",
+  "acceptable_answers": [],
+  "explanation": "Ham the chimpanzee flew on an American rocket on 31 January 1961. He was the first ape in space.",
+  "hint": "It is one of our closest living relatives, and it uses sticks and rocks as tools.",
+  "bonus": {
+   "type": "true_false",
+   "question": "He flew to space before the first human did.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Ham flew in January 1961, and Yuri Gagarin followed in April of the same year.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 822,
+   "author": "U.S. Senate. Committee on Aeronautical and Space Sciences. (7/24/1958 - 2/11/1977)",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Photograph_of_Ham_the_Chimpanzee_Reaching_for_an_Apple_after_Landing_Safely_inside_a_Mercury_Capsule_-_DPLA_-_2cf63f2c1265b620e70073f454aaac24.jpg",
+   "focus": [
+    0.85,
+    0.06
+   ],
+   "file": "P0001530_e5eaa8ab.jpg"
+  },
+  "source": {
+   "title": "Ham (chimpanzee)",
+   "url": "https://en.wikipedia.org/wiki/Ham_(chimpanzee)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "هذا «هام» الذي طار إلى الفضاء عام 1961، ويتلقى تفاحة بعد الهبوط. أي حيوان هو؟",
+   "options": [
+    "غوريلا",
+    "بابون",
+    "شمبانزي",
+    "إنسان الغاب"
+   ],
+   "correct_answer": "شمبانزي",
+   "acceptable_answers": [],
+   "explanation": "طار الشمبانزي هام على متن صاروخ أمريكي في 31 يناير 1961، وكان أول فرد من القردة العليا يصل إلى الفضاء.",
+   "hint": "من أقرب الكائنات الحية إلينا، ويستخدم العصي والحجارة أدوات.",
+   "bonus": {
+    "question": "طار إلى الفضاء قبل أول إنسان.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "طار هام في يناير 1961، ثم تبعه يوري غاغارين في أبريل من العام نفسه."
+   }
+  }
+ },
+ {
+  "id": "P0001531",
+  "points": 100,
+  "subject": "Laika",
+  "type": "true_false",
+  "question": "This dog, Laika, was the first animal to circle the Earth in space.",
+  "options": [],
+  "correct_answer": "True",
+  "acceptable_answers": [],
+  "explanation": "Laika orbited the Earth in the Soviet spacecraft Sputnik 2 in November 1957.",
+  "hint": "She became one of the most famous dogs in the world.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Where did Laika live before she became a space dog?",
+   "options": [
+    "In the Kremlin",
+    "On a farm",
+    "In a zoo",
+    "On the streets of Moscow"
+   ],
+   "correct_answer": "On the streets of Moscow",
+   "acceptable_answers": [],
+   "explanation": "She was a stray dog from the streets of Moscow.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 708,
+   "author": "Музей космонавтики / Главархив Москвы",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Laika_in_1957.jpg",
+   "focus": [
+    0.38,
+    0.5
+   ],
+   "file": "P0001531_a3571602.jpg"
+  },
+  "source": {
+   "title": "Laika",
+   "url": "https://en.wikipedia.org/wiki/Laika"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "كانت هذه الكلبة، لايكا، أول حيوان يدور حول الأرض في الفضاء.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "دارت لايكا حول الأرض على متن المركبة السوفيتية سبوتنيك 2 في نوفمبر 1957.",
+   "hint": "صارت من أشهر الكلاب في العالم.",
+   "bonus": {
+    "question": "أين كانت لايكا تعيش قبل أن تصبح كلبة فضاء؟",
+    "options": [
+     "في الكرملين",
+     "في مزرعة",
+     "في حديقة حيوان",
+     "في شوارع موسكو"
+    ],
+    "correct_answer": "في شوارع موسكو",
+    "acceptable_answers": [],
+    "explanation": "كانت كلبة ضالة من شوارع موسكو."
+   }
+  }
+ },
+ {
+  "id": "P0001532",
+  "points": 100,
+  "subject": "Nile at night from space",
+  "type": "text",
+  "question": "From space, city lights draw a glowing line through the dark desert of Egypt. Which river is this?",
+  "options": [],
+  "correct_answer": "The Nile",
+  "acceptable_answers": [
+   "Nile",
+   "River Nile",
+   "Nile River",
+   "The River Nile"
+  ],
+  "explanation": "Cities and villages shine all along the Nile. The bright fan at the top is the Nile Delta.",
+  "hint": "The pharaohs lived on its banks.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This river ends in the Red Sea.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Nile flows into the Mediterranean Sea.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 612,
+   "author": "ISS Expedition 25 crew",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nile_River_Delta_at_Night.JPG",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "edited": "cropped",
+   "file": "P0001532_6c5a4b7a.jpg"
+  },
+  "source": {
+   "title": "Nile",
+   "url": "https://en.wikipedia.org/wiki/Nile"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "من الفضاء ترسم أضواء المدن خطًا متوهجًا في صحراء مصر المظلمة. ما هذا النهر؟",
+   "options": [],
+   "correct_answer": "النيل",
+   "acceptable_answers": [
+    "نهر النيل",
+    "نيل",
+    "Nile",
+    "The Nile"
+   ],
+   "explanation": "تضيء المدن والقرى على طول نهر النيل، أما المروحة الساطعة في الأعلى فهي دلتا النيل.",
+   "hint": "عاش الفراعنة على ضفافه.",
+   "bonus": {
+    "question": "يصب هذا النهر في البحر الأحمر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يصب نهر النيل في البحر الأبيض المتوسط."
+   }
+  }
+ },
+ {
+  "id": "P0001533",
+  "points": 100,
+  "subject": "Palm Jumeirah from space",
+  "type": "text",
+  "question": "An astronaut took this photo from the International Space Station. Which city does this island belong to?",
+  "options": [],
+  "correct_answer": "Dubai",
+  "acceptable_answers": [
+   "Dubai City",
+   "Dubay",
+   "Dubia"
+  ],
+  "explanation": "It is the Palm Jumeirah in Dubai, an artificial island in the shape of a palm tree.",
+  "hint": "The Burj Khalifa tower stands in this city too.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This island was made by people.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was built from the sea floor up by land reclamation.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 998,
+   "author": "Member of the Expedition 22 crew.",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Artificial_Archipelagos,_Dubai,_United_Arab_Emirates_ISS022-E-024940_lrg_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0001533_2997f423.jpg"
+  },
+  "source": {
+   "title": "Palm Jumeirah",
+   "url": "https://en.wikipedia.org/wiki/Palm_Jumeirah"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "التقط رائد فضاء هذه الصورة من محطة الفضاء الدولية. إلى أي مدينة تنتمي هذه الجزيرة؟",
+   "options": [],
+   "correct_answer": "دبي",
+   "acceptable_answers": [
+    "مدينة دبي",
+    "دبيّ",
+    "Dubai"
+   ],
+   "explanation": "إنها نخلة جميرا في دبي، وهي جزيرة اصطناعية على شكل نخلة.",
+   "hint": "في هذه المدينة أيضًا برج خليفة.",
+   "bonus": {
+    "question": "هذه الجزيرة من صنع الإنسان.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أُنشئت الجزيرة بردم البحر."
+   }
+  }
+ },
+ {
+  "id": "P0001534",
+  "points": 100,
+  "subject": "Hope probe",
+  "type": "multiple_choice",
+  "question": "This is a model of Hope, the space probe of the United Arab Emirates. Which planet did it travel to?",
+  "options": [
+   "Mars",
+   "Venus",
+   "Jupiter",
+   "Mercury"
+  ],
+  "correct_answer": "Mars",
+  "acceptable_answers": [],
+  "explanation": "The Hope probe, Misbar Al-Amal, went into orbit around Mars on 9 February 2021.",
+  "hint": "It is called the Red Planet.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the probe study there?",
+   "options": [
+    "Oceans",
+    "Earthquakes",
+    "The weather",
+    "Plants"
+   ],
+   "correct_answer": "The weather",
+   "acceptable_answers": [],
+   "explanation": "It studies the weather on Mars, for example dust storms and how it changes through the day and the seasons.",
+   "points": 100
+  },
+  "photo": {
+   "width": 813,
+   "height": 1024,
+   "author": "BugWarp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Emirates_Mars_Mission_mockup_at_IAC_2021_01_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.0
+   ],
+   "file": "P0001534_3e33735f.jpg"
+  },
+  "source": {
+   "title": "Emirates Mars Mission",
+   "url": "https://en.wikipedia.org/wiki/Emirates_Mars_Mission"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "هذا نموذج لمسبار الأمل، المسبار الفضائي لدولة الإمارات. إلى أي كوكب سافر؟",
+   "options": [
+    "المريخ",
+    "الزهرة",
+    "المشتري",
+    "عطارد"
+   ],
+   "correct_answer": "المريخ",
+   "acceptable_answers": [],
+   "explanation": "دخل مسبار الأمل مداره حول المريخ في 9 فبراير 2021.",
+   "hint": "يسمى الكوكب الأحمر.",
+   "bonus": {
+    "question": "ماذا يدرس المسبار هناك؟",
+    "options": [
+     "المحيطات",
+     "الزلازل",
+     "الطقس",
+     "النباتات"
+    ],
+    "correct_answer": "الطقس",
+    "acceptable_answers": [],
+    "explanation": "يدرس طقس المريخ، مثل العواصف الغبارية وتغيّر الأحوال خلال اليوم والفصول."
+   }
+  }
+ },
+ {
+  "id": "P0001535",
+  "points": 100,
+  "subject": "Sultan Al Neyadi",
+  "type": "multiple_choice",
+  "question": "Sultan Al Neyadi prepares a spacesuit. In 2023 he became the first Arab to do a spacewalk. Which country is he from?",
+  "options": [
+   "Qatar",
+   "Oman",
+   "United Arab Emirates",
+   "Bahrain"
+  ],
+  "correct_answer": "United Arab Emirates",
+  "acceptable_answers": [],
+  "explanation": "Sultan Al Neyadi is from the UAE. He later became the country's Minister of State for Youth Affairs.",
+  "hint": "Abu Dhabi is its capital.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How long was his mission on the space station?",
+   "options": [
+    "6 days",
+    "6 weeks",
+    "6 months",
+    "6 years"
+   ],
+   "correct_answer": "6 months",
+   "acceptable_answers": [],
+   "explanation": "He was the first Arab to serve on a six-month mission on the International Space Station.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "NASA Johnson Space Center",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:UAE_astronaut_Sultan_Alneyadi_prepares_a_spacesuit_for_a_spacewalk_(iss069e003933).jpg",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "file": "P0001535_950933eb.jpg"
+  },
+  "source": {
+   "title": "Sultan Al Neyadi",
+   "url": "https://en.wikipedia.org/wiki/Sultan_Al_Neyadi"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "سلطان النيادي يجهّز بدلة فضاء. في عام 2023 أصبح أول عربي يسير في الفضاء. من أي بلد هو؟",
+   "options": [
+    "قطر",
+    "عُمان",
+    "الإمارات",
+    "البحرين"
+   ],
+   "correct_answer": "الإمارات",
+   "acceptable_answers": [],
+   "explanation": "سلطان النيادي من دولة الإمارات، وقد أصبح لاحقًا وزير دولة لشؤون الشباب.",
+   "hint": "عاصمته أبوظبي.",
+   "bonus": {
+    "question": "كم استمرت مهمته على محطة الفضاء؟",
+    "options": [
+     "6 أيام",
+     "6 أسابيع",
+     "6 أشهر",
+     "6 سنوات"
+    ],
+    "correct_answer": "6 أشهر",
+    "acceptable_answers": [],
+    "explanation": "كان أول عربي يشارك في مهمة مدتها ستة أشهر على محطة الفضاء الدولية."
+   }
+  }
+ },
+ {
+  "id": "P0001536",
+  "points": 100,
+  "subject": "Spacewalk",
+  "type": "text",
+  "question": "This astronaut has left his spacecraft and floats outside, high above the Earth. What is this called?",
+  "options": [],
+  "correct_answer": "A spacewalk",
+  "acceptable_answers": [
+   "Spacewalk",
+   "Space walk",
+   "A space walk",
+   "Spacewalking",
+   "Space walking",
+   "EVA",
+   "Extravehicular activity"
+  ],
+  "explanation": "It is a spacewalk. In 1984 Bruce McCandless was the first to do one without a line to his spacecraft.",
+  "hint": "The word joins \"space\" with what you do with your feet.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What carries him around out there?",
+   "options": [
+    "Wings",
+    "A backpack with small jets",
+    "A long elastic rope",
+    "A parachute"
+   ],
+   "correct_answer": "A backpack with small jets",
+   "acceptable_answers": [],
+   "explanation": "He is wearing the Manned Maneuvering Unit, a backpack that let astronauts fly freely.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg",
+   "focus": [
+    0.55,
+    0.15
+   ],
+   "file": "P0001536_ba26c703.jpg"
+  },
+  "source": {
+   "title": "Bruce McCandless II",
+   "url": "https://en.wikipedia.org/wiki/Bruce_McCandless_II"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "خرج رائد الفضاء هذا من مركبته وهو يسبح في الخارج عاليًا فوق الأرض. ماذا يسمى ذلك؟",
+   "options": [],
+   "correct_answer": "السير في الفضاء",
+   "acceptable_answers": [
+    "سير في الفضاء",
+    "المشي في الفضاء",
+    "مشي في الفضاء",
+    "السباحة في الفضاء",
+    "سباحة في الفضاء",
+    "سير فضائي",
+    "Spacewalk",
+    "Space walk"
+   ],
+   "explanation": "إنه السير في الفضاء. وكان بروس ماكاندلس عام 1984 أول من فعل ذلك من دون حبل يربطه بمركبته.",
+   "hint": "اسمه يجمع المكان الذي هو فيه وما نفعله بأقدامنا.",
+   "bonus": {
+    "question": "ما الذي يحمله وينقله هناك؟",
+    "options": [
+     "أجنحة",
+     "حقيبة ظهر بنفاثات صغيرة",
+     "حبل مطاطي طويل",
+     "مظلة"
+    ],
+    "correct_answer": "حقيبة ظهر بنفاثات صغيرة",
+    "acceptable_answers": [],
+    "explanation": "يرتدي وحدة المناورة المأهولة، وهي حقيبة ظهر تتيح لرواد الفضاء التحليق بحرية."
+   }
+  }
+ },
+ {
+  "id": "P0001537",
+  "points": 100,
+  "subject": "Apollo 11 flag salute",
+  "type": "multiple_choice",
+  "question": "An astronaut salutes a flag in July 1969. Where was this photo taken?",
+  "options": [
+   "In the Sahara",
+   "On Mars",
+   "On the Moon",
+   "In Antarctica"
+  ],
+  "correct_answer": "On the Moon",
+  "acceptable_answers": [],
+  "explanation": "Buzz Aldrin stands on the Moon during Apollo 11, the first mission to land people there.",
+  "hint": "We can see this place from Earth on most nights.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who walked there first, just before this astronaut?",
+   "options": [
+    "Neil Armstrong",
+    "Yuri Gagarin",
+    "John Glenn",
+    "Michael Collins"
+   ],
+   "correct_answer": "Neil Armstrong",
+   "acceptable_answers": [],
+   "explanation": "Neil Armstrong was the first person on the Moon, and Buzz Aldrin was the second.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1014,
+   "height": 1024,
+   "author": "NASA / Neil A. Armstrong",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Buzz_salutes_the_U.S._Flag.jpg",
+   "focus": [
+    0.75,
+    0.38
+   ],
+   "file": "P0001537_2e9d7dd3.jpg"
+  },
+  "source": {
+   "title": "Buzz Aldrin",
+   "url": "https://en.wikipedia.org/wiki/Buzz_Aldrin"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "رائد فضاء يحيّي علمًا في يوليو 1969. أين التُقطت هذه الصورة؟",
+   "options": [
+    "في الصحراء الكبرى",
+    "على المريخ",
+    "على القمر",
+    "في القارة القطبية الجنوبية"
+   ],
+   "correct_answer": "على القمر",
+   "acceptable_answers": [],
+   "explanation": "يقف باز ألدرين على القمر في رحلة أبولو 11، أول رحلة أنزلت بشرًا هناك.",
+   "hint": "نستطيع رؤية هذا المكان من الأرض في معظم الليالي.",
+   "bonus": {
+    "question": "من مشى هناك أولًا، قبل هذا الرائد بقليل؟",
+    "options": [
+     "نيل أرمسترونغ",
+     "يوري غاغارين",
+     "جون غلين",
+     "مايكل كولينز"
+    ],
+    "correct_answer": "نيل أرمسترونغ",
+    "acceptable_answers": [],
+    "explanation": "كان نيل أرمسترونغ أول إنسان على القمر، وكان باز ألدرين الثاني."
+   }
+  }
+ },
+ {
+  "id": "P0001538",
+  "points": 100,
+  "subject": "Weightlessness",
+  "type": "multiple_choice",
+  "question": "Inside a space station, people can easily \"stand\" upside down like this. Why?",
+  "options": [
+   "They wear magnets",
+   "They are weightless",
+   "They have very strong arms",
+   "The station is spinning fast"
+  ],
+  "correct_answer": "They are weightless",
+  "acceptable_answers": [],
+  "explanation": "On board there is no feeling of weight, so there is no real up or down.",
+  "hint": "They float like feathers.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Another name for this is \"zero-g\".",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Weightlessness is also called zero-g, after the g in g-force.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 678,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Foale_ZeroG.jpg",
+   "focus": [
+    0.55,
+    0.15
+   ],
+   "file": "P0001538_82791652.jpg"
+  },
+  "source": {
+   "title": "Weightlessness",
+   "url": "https://en.wikipedia.org/wiki/Weightlessness"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "داخل محطة الفضاء يستطيع الناس «الوقوف» رأسًا على عقب بسهولة هكذا. لماذا؟",
+   "options": [
+    "يلبسون مغناطيسات",
+    "لأنهم في حالة انعدام الوزن",
+    "أذرعهم قوية جدًا",
+    "لأن المحطة تدور بسرعة"
+   ],
+   "correct_answer": "لأنهم في حالة انعدام الوزن",
+   "acceptable_answers": [],
+   "explanation": "لا يشعر من على متنها بأي وزن، فلا يوجد فوق أو تحت حقيقيان.",
+   "hint": "يطفون مثل الريش.",
+   "bonus": {
+    "question": "تسمى هذه الحالة أيضًا «زيرو جي».",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يسمى انعدام الوزن أيضًا «زيرو جي»، نسبة إلى حرف g الذي يرمز إلى قوة التسارع."
+   }
+  }
+ },
+ {
+  "id": "P0001539",
+  "points": 100,
+  "subject": "Aurora",
+  "type": "multiple_choice",
+  "question": "What are these colourful lights in the night sky called?",
+  "options": [
+   "The Milky Way",
+   "A rainbow",
+   "Northern lights",
+   "A lightning storm"
+  ],
+  "correct_answer": "Northern lights",
+  "acceptable_answers": [],
+  "explanation": "They are the northern lights, or aurora borealis. This photo was taken in Alaska.",
+  "hint": "You can see them best in cold places near the North Pole.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What causes them?",
+   "options": [
+    "City lights",
+    "Particles from the Sun",
+    "Reflections from ice",
+    "Shooting stars"
+   ],
+   "correct_answer": "Particles from the Sun",
+   "acceptable_answers": [],
+   "explanation": "Charged particles from the Sun hit the upper atmosphere and make it glow.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 667,
+   "author": "United States Air Force photo by Senior Airman Joshua Strang",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg",
+   "focus": [
+    0.35,
+    0.3
+   ],
+   "file": "P0001539_454eac11.jpg"
+  },
+  "source": {
+   "title": "Aurora",
+   "url": "https://en.wikipedia.org/wiki/Aurora"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "ماذا تسمى هذه الأضواء الملونة في سماء الليل؟",
+   "options": [
+    "درب التبانة",
+    "قوس قزح",
+    "الشفق القطبي",
+    "عاصفة برق"
+   ],
+   "correct_answer": "الشفق القطبي",
+   "acceptable_answers": [],
+   "explanation": "إنه الشفق القطبي الشمالي، وقد التُقطت هذه الصورة في ألاسكا.",
+   "hint": "تُرى بأوضح شكل في الأماكن الباردة قرب القطب الشمالي.",
+   "bonus": {
+    "question": "ما سببها؟",
+    "options": [
+     "أضواء المدن",
+     "جسيمات من الشمس",
+     "انعكاسات من الجليد",
+     "الشهب"
+    ],
+    "correct_answer": "جسيمات من الشمس",
+    "acceptable_answers": [],
+    "explanation": "تصطدم جسيمات مشحونة من الشمس بالغلاف الجوي العلوي فتجعله يتوهج."
+   }
+  }
+ },
+ {
+  "id": "P0001540",
+  "points": 200,
+  "subject": "Black hole M87*",
+  "type": "text",
+  "question": "This famous picture from 2019 was the first ever of something that swallows even light. What is it?",
+  "options": [],
+  "correct_answer": "A black hole",
+  "acceptable_answers": [
+   "Black hole",
+   "Blackhole",
+   "A blackhole",
+   "Black holes"
+  ],
+  "explanation": "It is the giant black hole in the middle of the galaxy Messier 87. The glowing ring is hot matter around it.",
+  "hint": "Its name is a colour and an opening.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was used to take the picture?",
+   "options": [
+    "The Hubble telescope",
+    "A camera on the Moon",
+    "Radio telescopes around the world",
+    "A probe sent close to it"
+   ],
+   "correct_answer": "Radio telescopes around the world",
+   "acceptable_answers": [],
+   "explanation": "The Event Horizon Telescope is a worldwide network of radio telescopes working together.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Event Horizon Telescope , uploader cropped and converted TIF to JPG",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001540_288ccd13.jpg"
+  },
+  "source": {
+   "title": "Black hole",
+   "url": "https://en.wikipedia.org/wiki/Black_hole"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "هذه الصورة الشهيرة من عام 2019 هي الأولى على الإطلاق لشيء يبتلع حتى الضوء. ما هو؟",
+   "options": [],
+   "correct_answer": "ثقب أسود",
+   "acceptable_answers": [
+    "الثقب الأسود",
+    "ثقب اسود",
+    "الثقب الاسود",
+    "Black hole"
+   ],
+   "explanation": "إنه الثقب الأسود العملاق في وسط مجرة مسييه 87، والحلقة المتوهجة مادة ساخنة من حوله.",
+   "hint": "اسمه فتحة ولون.",
+   "bonus": {
+    "question": "بماذا التُقطت الصورة؟",
+    "options": [
+     "تلسكوب هابل",
+     "كاميرا على القمر",
+     "تلسكوبات راديوية حول العالم",
+     "مسبار اقترب منه"
+    ],
+    "correct_answer": "تلسكوبات راديوية حول العالم",
+    "acceptable_answers": [],
+    "explanation": "تلسكوب أفق الحدث شبكة عالمية من التلسكوبات الراديوية تعمل معًا."
+   }
+  }
+ },
+ {
+  "id": "P0001541",
+  "points": 200,
+  "subject": "Yuri Gagarin",
+  "type": "text",
+  "question": "On 12 April 1961 this man became the first human in space. Who is he?",
+  "options": [],
+  "correct_answer": "Yuri Gagarin",
+  "acceptable_answers": [
+   "Gagarin",
+   "Yuri Gagarine",
+   "Juri Gagarin",
+   "Iouri Gagarine",
+   "Yury Gagarin"
+  ],
+  "explanation": "The Soviet pilot Yuri Gagarin circled the Earth once in the spacecraft Vostok 1.",
+  "hint": "His first name is Yuri.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How long did his flight last?",
+   "options": [
+    "Less than 2 hours",
+    "One day",
+    "Three days",
+    "One week"
+   ],
+   "correct_answer": "Less than 2 hours",
+   "acceptable_answers": [],
+   "explanation": "The whole flight took only 108 minutes.",
+   "points": 100
+  },
+  "photo": {
+   "width": 819,
+   "height": 1024,
+   "author": "Arto Jousi / /Suomen valokuvataiteen museo / Alma Media / Uuden Suomen kokoelma; Restored by Adam Cuerden",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_(1961)_-_Restoration.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "file": "P0001541_3e846cf3.jpg"
+  },
+  "source": {
+   "title": "Yuri Gagarin",
+   "url": "https://en.wikipedia.org/wiki/Yuri_Gagarin"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "في 12 أبريل 1961 أصبح هذا الرجل أول إنسان يصعد إلى الفضاء. من هو؟",
+   "options": [],
+   "correct_answer": "يوري غاغارين",
+   "acceptable_answers": [
+    "غاغارين",
+    "جاجارين",
+    "يوري جاجارين",
+    "قاقارين",
+    "يوري قاقارين",
+    "Yuri Gagarin",
+    "Gagarin"
+   ],
+   "explanation": "دار الطيار السوفيتي يوري غاغارين حول الأرض دورة واحدة على متن المركبة فوستوك 1.",
+   "hint": "اسمه الأول يوري.",
+   "bonus": {
+    "question": "كم استغرقت رحلته؟",
+    "options": [
+     "أقل من ساعتين",
+     "يومًا واحدًا",
+     "ثلاثة أيام",
+     "أسبوعًا"
+    ],
+    "correct_answer": "أقل من ساعتين",
+    "acceptable_answers": [],
+    "explanation": "استغرقت الرحلة كلها 108 دقائق فقط."
+   }
+  }
+ },
+ {
+  "id": "P0001542",
+  "points": 200,
+  "subject": "Ingenuity (helicopter)",
+  "type": "multiple_choice",
+  "question": "This little helicopter was the first aircraft to fly on another world. On which planet did it fly?",
+  "options": [
+   "Venus",
+   "Mars",
+   "Mercury",
+   "Saturn"
+  ],
+  "correct_answer": "Mars",
+  "acceptable_answers": [],
+  "explanation": "NASA's helicopter Ingenuity made its first flight on Mars on 19 April 2021.",
+  "hint": "Look at the colour of the ground.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A pilot on Earth steered it live with a joystick.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Radio signals take several minutes to reach Mars, so it flew by itself, following plans sent from Earth.",
+   "points": 100
+  },
+  "photo": {
+   "width": 880,
+   "height": 660,
+   "author": "semeion.photo Credit: NASA/JPL-Caltech/ASU/Simeon Schmauß",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NASA%27s_Ingenuity_helicopter_on_Mars_by_Perseverance_Mastcam-Z,_Sol_768_(53475637956).jpg",
+   "focus": [
+    0.43,
+    0.33
+   ],
+   "edited": "cropped",
+   "file": "P0001542_c3839d06.jpg"
+  },
+  "source": {
+   "title": "Ingenuity (helicopter)",
+   "url": "https://en.wikipedia.org/wiki/Ingenuity_(helicopter)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "كانت هذه المروحية الصغيرة أول طائرة تحلّق في عالم آخر. فوق أي كوكب حلّقت؟",
+   "options": [
+    "الزهرة",
+    "المريخ",
+    "عطارد",
+    "زحل"
+   ],
+   "correct_answer": "المريخ",
+   "acceptable_answers": [],
+   "explanation": "قامت مروحية ناسا «إنجينيويتي» بأول تحليق لها على المريخ في 19 أبريل 2021.",
+   "hint": "انظروا إلى لون الأرض.",
+   "bonus": {
+    "question": "كان طيار على الأرض يقودها مباشرة بعصا تحكم.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تحتاج إشارات الراديو إلى عدة دقائق لتصل إلى المريخ، لذلك كانت تطير وحدها وفق خطط تُرسل من الأرض."
+   }
+  }
+ },
+ {
+  "id": "P0001543",
+  "points": 200,
+  "subject": "Lunar Roving Vehicle",
+  "type": "multiple_choice",
+  "question": "Apollo astronauts drove this car in 1971. Where is it today?",
+  "options": [
+   "In a museum in Washington",
+   "At the bottom of the sea",
+   "Burned up in space",
+   "Still on the Moon"
+  ],
+  "correct_answer": "Still on the Moon",
+  "acceptable_answers": [],
+  "explanation": "All three lunar rovers, from Apollo 15, 16 and 17, were left on the Moon.",
+  "hint": "It only ever had a one-way ticket.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What did this car run on?",
+   "options": [
+    "Batteries",
+    "Solar panels",
+    "Petrol",
+    "Steam"
+   ],
+   "correct_answer": "Batteries",
+   "acceptable_answers": [],
+   "explanation": "The lunar rover was a battery-powered electric car, built by Boeing.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 678,
+   "author": "NASA/Dave Scott; cropped by User:Bubba73",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Apollo15LunarRover.jpg",
+   "focus": [
+    0.6,
+    0.75
+   ],
+   "file": "P0001543_b0df7ccc.jpg"
+  },
+  "source": {
+   "title": "Lunar Roving Vehicle",
+   "url": "https://en.wikipedia.org/wiki/Lunar_Roving_Vehicle"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "قاد رواد أبولو هذه السيارة عام 1971. أين هي اليوم؟",
+   "options": [
+    "في متحف في واشنطن",
+    "في قاع البحر",
+    "احترقت في الفضاء",
+    "ما زالت على القمر"
+   ],
+   "correct_answer": "ما زالت على القمر",
+   "acceptable_answers": [],
+   "explanation": "تُركت العربات القمرية الثلاث لرحلات أبولو 15 و16 و17 كلها على القمر.",
+   "hint": "كانت تذكرتها ذهابًا بلا عودة.",
+   "bonus": {
+    "question": "بماذا كانت تعمل هذه السيارة؟",
+    "options": [
+     "البطاريات",
+     "الألواح الشمسية",
+     "البنزين",
+     "البخار"
+    ],
+    "correct_answer": "البطاريات",
+    "acceptable_answers": [],
+    "explanation": "كانت العربة القمرية سيارة كهربائية تعمل بالبطاريات، وصنعتها شركة بوينغ."
+   }
+  }
+ },
+ {
+  "id": "P0001544",
+  "points": 200,
+  "subject": "Space toilet",
+  "type": "multiple_choice",
+  "question": "Astronauts use a machine like this every day, and it works with moving air instead of water. What is it?",
+  "options": [
+   "A washing machine",
+   "A toilet",
+   "A coffee machine",
+   "A vacuum cleaner"
+  ],
+  "correct_answer": "A toilet",
+  "acceptable_answers": [],
+  "explanation": "It is a space toilet. Without weight nothing falls down, so a stream of air carries the waste away.",
+  "hint": "Every home has one, usually next to the bathroom sink.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The air it uses is cleaned and goes back into the cabin.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The air is filtered first to remove smells and bacteria.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1000,
+   "height": 718,
+   "author": "Don DeBold from San Jose, CA, USA",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Space_Toilet_(8687080967).jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "edited": "cropped",
+   "file": "P0001544_357cefaf.jpg"
+  },
+  "source": {
+   "title": "Space toilet",
+   "url": "https://en.wikipedia.org/wiki/Space_toilet"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "يستخدم رواد الفضاء جهازًا كهذا كل يوم، وهو يعمل بتيار هواء بدلًا من الماء. ما هو؟",
+   "options": [
+    "غسالة ملابس",
+    "مرحاض",
+    "آلة قهوة",
+    "مكنسة كهربائية"
+   ],
+   "correct_answer": "مرحاض",
+   "acceptable_answers": [],
+   "explanation": "إنه مرحاض فضائي. لا شيء يسقط إلى الأسفل في انعدام الوزن، لذلك يسحب تيار الهواء الفضلات.",
+   "hint": "يوجد في كل بيت، وغالبًا بجانب مغسلة الحمّام.",
+   "bonus": {
+    "question": "يُنقّى الهواء الذي يستخدمه ثم يعود إلى المقصورة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يُرشَّح الهواء أولًا للتخلص من الروائح والبكتيريا."
+   }
+  }
+ },
+ {
+  "id": "P0001545",
+  "points": 200,
+  "subject": "Rayyanah Barnawi",
+  "type": "multiple_choice",
+  "question": "In 2023 Rayyanah Barnawi became the first woman astronaut from her country. Which country is it?",
+  "options": [
+   "Saudi Arabia",
+   "Kuwait",
+   "Egypt",
+   "Jordan"
+  ],
+  "correct_answer": "Saudi Arabia",
+  "acceptable_answers": [],
+  "explanation": "Rayyanah Barnawi is the first Saudi woman astronaut. She flew to the space station on Axiom Mission 2 in May 2023.",
+  "hint": "Riyadh is its capital.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is her profession?",
+   "options": [
+    "Pilot",
+    "Maths teacher",
+    "Architect",
+    "Biomedical researcher"
+   ],
+   "correct_answer": "Biomedical researcher",
+   "acceptable_answers": [],
+   "explanation": "She is a biomedical researcher, and flew as a mission specialist.",
+   "points": 100
+  },
+  "photo": {
+   "width": 729,
+   "height": 1024,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rayyanah_Barnawi_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "file": "P0001545_4cae6c2d.jpg"
+  },
+  "source": {
+   "title": "Rayyanah Barnawi",
+   "url": "https://en.wikipedia.org/wiki/Rayyanah_Barnawi"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:58",
+  "ar": {
+   "question": "في عام 2023 أصبحت ريانة برناوي أول رائدة فضاء من بلدها. ما هو هذا البلد؟",
+   "options": [
+    "السعودية",
+    "الكويت",
+    "مصر",
+    "الأردن"
+   ],
+   "correct_answer": "السعودية",
+   "acceptable_answers": [],
+   "explanation": "ريانة برناوي أول رائدة فضاء سعودية، وقد سافرت إلى محطة الفضاء ضمن مهمة أكسيوم 2 في مايو 2023.",
+   "hint": "عاصمته الرياض.",
+   "bonus": {
+    "question": "ما مهنتها؟",
+    "options": [
+     "طيارة",
+     "معلمة رياضيات",
+     "مهندسة معمارية",
+     "باحثة في الطب الحيوي"
+    ],
+    "correct_answer": "باحثة في الطب الحيوي",
+    "acceptable_answers": [],
+    "explanation": "هي باحثة في الطب الحيوي، وشاركت في الرحلة بصفة أخصائية مهمة."
+   }
+  }
+ },
+ {
+  "id": "P0001546",
+  "points": 200,
+  "subject": "Big Dipper",
+  "type": "text",
+  "question": "Seven bright stars make the shape of a pan with a long handle. What is this star pattern called?",
+  "options": [],
+  "correct_answer": "The Big Dipper",
+  "acceptable_answers": [
+   "Big Dipper",
+   "The Plough",
+   "Plough",
+   "The Plow",
+   "Ursa Major",
+   "Great Bear",
+   "The Great Bear",
+   "Big Bear"
+  ],
+  "explanation": "The Big Dipper, also called the Plough, is part of the constellation Ursa Major, the Great Bear.",
+  "hint": "It is named after a big spoon for scooping up water.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Two of its stars point the way to the North Star.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "A line through the two front stars of the bowl, Merak and Dubhe, leads to Polaris.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "BreakdownDiode",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Big_Dipper_20210116.jpg",
+   "focus": [
+    0.83,
+    0.32
+   ],
+   "file": "P0001546_8b48c15a.jpg"
+  },
+  "source": {
+   "title": "Big Dipper",
+   "url": "https://en.wikipedia.org/wiki/Big_Dipper"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "ترسم سبعة نجوم ساطعة شكل مقلاة بيد طويلة. ما اسم هذا الشكل النجمي؟",
+   "options": [],
+   "correct_answer": "بنات نعش الكبرى",
+   "acceptable_answers": [
+    "بنات نعش",
+    "المغرفة الكبرى",
+    "المغرفة",
+    "المحراث",
+    "الدب الأكبر",
+    "الدب الاكبر",
+    "Big Dipper",
+    "The Big Dipper",
+    "Plough",
+    "Ursa Major"
+   ],
+   "explanation": "بنات نعش الكبرى، وتسمى أيضًا المغرفة الكبرى، جزء من كوكبة الدب الأكبر.",
+   "hint": "يبدأ اسمها العربي القديم بكلمة «بنات».",
+   "bonus": {
+    "question": "يدلّنا نجمان منها على نجم الشمال.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الخط المار بنجمي مقدمة المغرفة، المراق والدبة، يقود إلى نجم القطب الشمالي."
+   }
+  }
+ },
+ {
+  "id": "P0001547",
+  "points": 300,
+  "subject": "Pleiades",
+  "type": "text",
+  "question": "People have also called this bright star cluster the Seven Sisters. What is its best-known name?",
+  "options": [],
+  "correct_answer": "The Pleiades",
+  "acceptable_answers": [
+   "Pleiades",
+   "Pleiade",
+   "Thurayya",
+   "Al-Thurayya",
+   "Thuraya",
+   "Messier 45",
+   "M45"
+  ],
+  "explanation": "The Pleiades is one of the nearest star clusters to Earth, about 444 light-years away, in the constellation Taurus.",
+  "hint": "A satellite phone company from the Emirates carries its Arabic name.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The cluster has exactly seven stars.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It contains over 1,000 stars. Only the brightest six or seven are easy to see with the naked eye.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 661,
+   "author": "Yaumgui24",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Pleiades_Epsilon-180ED_extender_1.5x_ASI2600MC_Pro.png",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0001547_37f56603.jpg"
+  },
+  "source": {
+   "title": "Pleiades",
+   "url": "https://en.wikipedia.org/wiki/Pleiades"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "يُطلق على هذا العنقود النجمي الساطع بالإنجليزية اسم «الأخوات السبع». ما اسمه العربي المشهور؟",
+   "options": [],
+   "correct_answer": "الثريا",
+   "acceptable_answers": [
+    "ثريا",
+    "عنقود الثريا",
+    "The Pleiades",
+    "Pleiades"
+   ],
+   "explanation": "الثريا من أقرب العناقيد النجمية إلى الأرض، وتبعد نحو 444 سنة ضوئية في كوكبة الثور.",
+   "hint": "هو أيضًا اسم نسائي، ونسمّي به المصباح الكبير المعلّق في السقف.",
+   "bonus": {
+    "question": "يتكون العنقود من سبعة نجوم فقط.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يضم أكثر من 1000 نجم، لكن العين المجردة ترى بسهولة ألمع ستة أو سبعة منها فقط."
+   }
+  }
+ },
+ {
+  "id": "P0001548",
+  "points": 300,
+  "subject": "Canadarm2",
+  "type": "multiple_choice",
+  "question": "This long robotic arm helps to build and repair the space station. Which country gave it to the project?",
+  "options": [
+   "Japan",
+   "Canada",
+   "Germany",
+   "Italy"
+  ],
+  "correct_answer": "Canada",
+  "acceptable_answers": [],
+  "explanation": "The arm is called Canadarm2. It was made for the Canadian Space Agency and launched in 2001.",
+  "hint": "This country has a maple leaf on its flag.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The arm is fixed in one place and cannot move along the station.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It can travel along rails on the long backbone of the station.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 675,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:STS-114_Steve_Robinson_on_Canadarm2.jpg",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "edited": "lettering removed from the arm",
+   "file": "P0001548_25a7b543.jpg"
+  },
+  "source": {
+   "title": "Canadarm2",
+   "url": "https://en.wikipedia.org/wiki/Canadarm2"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "تساعد هذه الذراع الآلية الطويلة في بناء محطة الفضاء وإصلاحها. أي بلد قدّمها للمشروع؟",
+   "options": [
+    "اليابان",
+    "كندا",
+    "ألمانيا",
+    "إيطاليا"
+   ],
+   "correct_answer": "كندا",
+   "acceptable_answers": [],
+   "explanation": "اسم الذراع «كندارم 2»، وقد صُنعت لوكالة الفضاء الكندية وأُطلقت عام 2001.",
+   "hint": "على علم هذا البلد ورقة شجرة القيقب.",
+   "bonus": {
+    "question": "الذراع مثبتة في مكان واحد ولا تستطيع التنقل على المحطة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تستطيع الذراع التنقل على قضبان تمتد على طول هيكل المحطة."
+   }
+  }
+ },
+ {
+  "id": "P0001549",
+  "points": 300,
+  "subject": "Valentina Tereshkova",
+  "type": "text",
+  "question": "In June 1963 she became the first woman in space. Who is she?",
+  "options": [],
+  "correct_answer": "Valentina Tereshkova",
+  "acceptable_answers": [
+   "Tereshkova",
+   "Valentina",
+   "Valentina Tereskova",
+   "Tereskova",
+   "V. Tereshkova"
+  ],
+  "explanation": "The Soviet cosmonaut Valentina Tereshkova flew alone on Vostok 6. She orbited the Earth 48 times in almost three days.",
+  "hint": "Her first name begins with the same letter as her spacecraft, Vostok 6.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Where did she work before she became a cosmonaut?",
+   "options": [
+    "In a hospital",
+    "In a circus",
+    "In a bank",
+    "In a textile factory"
+   ],
+   "correct_answer": "In a textile factory",
+   "acceptable_answers": [],
+   "explanation": "She was a textile factory worker, and an amateur skydiver in her free time.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1014,
+   "height": 1024,
+   "author": "Alexander Mokletsov / Александр Моклецов",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:RIAN_archive_612748_Valentina_Tereshkova.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "file": "P0001549_43d42b92.jpg"
+  },
+  "source": {
+   "title": "Valentina Tereshkova",
+   "url": "https://en.wikipedia.org/wiki/Valentina_Tereshkova"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "في يونيو 1963 أصبحت أول امرأة تصعد إلى الفضاء. من هي؟",
+   "options": [],
+   "correct_answer": "فالنتينا تيريشكوفا",
+   "acceptable_answers": [
+    "تيريشكوفا",
+    "فالنتينا",
+    "فالنتينا تريشكوفا",
+    "تريشكوفا",
+    "Valentina Tereshkova",
+    "Tereshkova"
+   ],
+   "explanation": "حلّقت رائدة الفضاء السوفيتية فالنتينا تيريشكوفا وحدها على متن فوستوك 6، ودارت حول الأرض 48 مرة في نحو ثلاثة أيام.",
+   "hint": "يبدأ اسمها الأول بحرف الفاء، مثل اسم مركبتها فوستوك 6.",
+   "bonus": {
+    "question": "أين كانت تعمل قبل أن تصبح رائدة فضاء؟",
+    "options": [
+     "في مستشفى",
+     "في سيرك",
+     "في بنك",
+     "في مصنع نسيج"
+    ],
+    "correct_answer": "في مصنع نسيج",
+    "acceptable_answers": [],
+    "explanation": "كانت عاملة في مصنع نسيج، وكانت تهوى القفز بالمظلات."
+   }
+  }
+ },
+ {
+  "id": "P0001550",
+  "points": 300,
+  "subject": "Saturn's hexagon",
+  "type": "multiple_choice",
+  "question": "A giant six-sided cloud pattern spins around the north pole of this planet. Which planet is it?",
+  "options": [
+   "Jupiter",
+   "Uranus",
+   "Neptune",
+   "Saturn"
+  ],
+  "correct_answer": "Saturn",
+  "acceptable_answers": [],
+  "explanation": "The hexagon sits at Saturn's north pole. It was discovered on pictures from the Voyager mission in 1981.",
+  "hint": "Look at the edges of the picture: what surrounds this planet?",
+  "bonus": {
+   "type": "true_false",
+   "question": "Each side of the hexagon is longer than the Earth is wide.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The sides are about 14,500 km long, some 2,000 km more than the diameter of the Earth.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1023,
+   "author": "Kevin Gill from Los Angeles, CA, United States",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Saturn_-_July_24_2013_(48594309686).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001550_58c077a2.jpg"
+  },
+  "source": {
+   "title": "Saturn's hexagon",
+   "url": "https://en.wikipedia.org/wiki/Saturn%27s_hexagon"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "يدور نمط سحابي عملاق سداسي الأضلاع حول القطب الشمالي لهذا الكوكب. أي كوكب هو؟",
+   "options": [
+    "المشتري",
+    "أورانوس",
+    "نبتون",
+    "زحل"
+   ],
+   "correct_answer": "زحل",
+   "acceptable_answers": [],
+   "explanation": "يقع الشكل السداسي عند القطب الشمالي لزحل، وقد اكتُشف في صور مهمة فوياجر عام 1981.",
+   "hint": "انظروا إلى أطراف الصورة: ما الذي يحيط بهذا الكوكب؟",
+   "bonus": {
+    "question": "كل ضلع من أضلاع الشكل السداسي أطول من قطر الأرض.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يبلغ طول الضلع نحو 14500 كيلومتر، أي أكثر من قطر الأرض بنحو 2000 كيلومتر."
+   }
+  }
+ },
+ {
+  "id": "P0001551",
+  "points": 300,
+  "subject": "Baikonur Cosmodrome",
+  "type": "multiple_choice",
+  "question": "The Sun is low behind the launch pad at Baikonur, where the first human space flight began. Which country is it in?",
+  "options": [
+   "Kazakhstan",
+   "Russia",
+   "Ukraine",
+   "Mongolia"
+  ],
+  "correct_answer": "Kazakhstan",
+  "acceptable_answers": [],
+  "explanation": "The Baikonur Cosmodrome lies in the steppe of Kazakhstan. Russia rents it.",
+  "hint": "It is the largest country in the world without an ocean coast.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Sputnik 1, the first satellite, was launched from here too.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Both Sputnik 1 and Yuri Gagarin's Vostok 1 started from Baikonur.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Bill Ingalls",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Baikonur_Cosmodrome_Soyuz_launch_pad.jpg",
+   "focus": [
+    0.45,
+    0.9
+   ],
+   "file": "P0001551_2ba241a1.jpg"
+  },
+  "source": {
+   "title": "Baikonur Cosmodrome",
+   "url": "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "تبدو الشمس منخفضة خلف منصة الإطلاق في بايكونور حيث بدأت أول رحلة بشرية إلى الفضاء. في أي بلد تقع؟",
+   "options": [
+    "كازاخستان",
+    "روسيا",
+    "أوكرانيا",
+    "منغوليا"
+   ],
+   "correct_answer": "كازاخستان",
+   "acceptable_answers": [],
+   "explanation": "تقع قاعدة بايكونور الفضائية في سهوب كازاخستان، وتستأجرها روسيا.",
+   "hint": "إنه أكبر بلد في العالم بلا منفذ على المحيط.",
+   "bonus": {
+    "question": "أُطلق من هنا أيضًا سبوتنيك 1، أول قمر صناعي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "انطلق كل من سبوتنيك 1 ومركبة يوري غاغارين فوستوك 1 من بايكونور."
+   }
+  }
+ },
+ {
+  "id": "P0001552",
+  "points": 300,
+  "subject": "Sultan bin Salman Al Saud",
+  "type": "text",
+  "question": "This Saudi prince floats aboard a Space Shuttle in 1985. He was the first Arab in space. Who is he?",
+  "options": [],
+  "correct_answer": "Sultan bin Salman",
+  "acceptable_answers": [
+   "Prince Sultan bin Salman",
+   "Sultan bin Salman Al Saud",
+   "Sultan bin Salman bin Abdulaziz",
+   "Sultan Salman Al-Saud",
+   "Prince Sultan"
+  ],
+  "explanation": "Prince Sultan bin Salman flew on the Space Shuttle Discovery in June 1985. He was also the first Muslim and the first royal in space.",
+  "hint": "He is a son of King Salman.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was his job before the flight?",
+   "options": [
+    "Doctor",
+    "Air force pilot",
+    "Teacher",
+    "Ship captain"
+   ],
+   "correct_answer": "Air force pilot",
+   "acceptable_answers": [],
+   "explanation": "He was a pilot in the Royal Saudi Air Force.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 710,
+   "author": "NASA ID: 51g-04-010",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sultan_bin_Salman_bin_Abdulaziz_Al_Saud_logging_notes_STS-51-G.jpg",
+   "focus": [
+    0.06,
+    0.2
+   ],
+   "file": "P0001552_7e51cbf8.jpg"
+  },
+  "source": {
+   "title": "Sultan bin Salman Al Saud",
+   "url": "https://en.wikipedia.org/wiki/Sultan_bin_Salman_Al_Saud"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "يسبح هذا الأمير السعودي داخل مكوك فضاء عام 1985. كان أول عربي يصعد إلى الفضاء. من هو؟",
+   "options": [],
+   "correct_answer": "الأمير سلطان بن سلمان",
+   "acceptable_answers": [
+    "سلطان بن سلمان",
+    "سلطان بن سلمان آل سعود",
+    "سلطان بن سلمان بن عبدالعزيز",
+    "الأمير سلطان",
+    "Sultan bin Salman"
+   ],
+   "explanation": "حلّق الأمير سلطان بن سلمان على متن مكوك الفضاء ديسكفري في يونيو 1985، وكان أيضًا أول مسلم وأول فرد من أسرة ملكية في الفضاء.",
+   "hint": "هو أحد أبناء الملك سلمان.",
+   "bonus": {
+    "question": "ماذا كان يعمل قبل الرحلة؟",
+    "options": [
+     "طبيبًا",
+     "طيارًا في القوات الجوية",
+     "معلمًا",
+     "قبطان سفينة"
+    ],
+    "correct_answer": "طيارًا في القوات الجوية",
+    "acceptable_answers": [],
+    "explanation": "كان طيارًا في القوات الجوية الملكية السعودية."
+   }
+  }
+ },
+ {
+  "id": "P0001553",
+  "points": 400,
+  "subject": "Apollo 13 air filter box",
+  "type": "text",
+  "question": "On the way home in 1970, astronauts built the grey box from spare parts to keep their air clean. Which mission was it?",
+  "options": [],
+  "correct_answer": "Apollo 13",
+  "acceptable_answers": [
+   "13",
+   "Apollo XIII",
+   "Apollo13",
+   "Apollo thirteen"
+  ],
+  "explanation": "After an oxygen tank exploded on Apollo 13, the crew used the lunar module as a lifeboat. This home-made air filter helped them survive.",
+  "hint": "Tom Hanks played the commander in the film about it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The crew still landed on the Moon before coming home.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The landing was cancelled. They looped around the Moon and returned safely to Earth on 17 April 1970.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Kim Dismukes",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Apollo13_apparatus.jpg",
+   "focus": [
+    0.7,
+    0.4
+   ],
+   "file": "P0001553_aacd86f9.jpg"
+  },
+  "source": {
+   "title": "Apollo 13",
+   "url": "https://en.wikipedia.org/wiki/Apollo_13"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "في طريق العودة عام 1970 صنع رواد الفضاء الصندوق الرمادي من قطع متوفرة لتنقية هوائهم. ما هي الرحلة؟",
+   "options": [],
+   "correct_answer": "أبولو 13",
+   "acceptable_answers": [
+    "13",
+    "ابولو 13",
+    "أبولو ١٣",
+    "ابولو ١٣",
+    "Apollo 13"
+   ],
+   "explanation": "بعد انفجار خزان أكسجين في أبولو 13 استخدم الطاقم المركبة القمرية كقارب نجاة، وساعده مرشّح الهواء هذا على البقاء على قيد الحياة.",
+   "hint": "أدى توم هانكس دور قائد الرحلة في الفيلم الذي يروي قصتها.",
+   "bonus": {
+    "question": "هبط الطاقم رغم ذلك على القمر قبل العودة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أُلغي الهبوط، فدار الطاقم حول القمر وعاد سالمًا إلى الأرض في 17 أبريل 1970."
+   }
+  }
+ },
+ {
+  "id": "P0001554",
+  "points": 400,
+  "subject": "Ring Nebula",
+  "type": "text",
+  "question": "A dying star puffed out this glowing shell of gas. The nebula is named after its shape. What is it called?",
+  "options": [],
+  "correct_answer": "Ring Nebula",
+  "acceptable_answers": [
+   "The Ring Nebula",
+   "Ring",
+   "The Ring",
+   "Messier 57",
+   "M57"
+  ],
+  "explanation": "The Ring Nebula was discovered by Charles Messier in 1779. A small telescope is enough to see it.",
+  "hint": "You can wear one on your finger.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which constellation, named after a small harp, do we see it?",
+   "options": [
+    "Lyra",
+    "Orion",
+    "Leo",
+    "Pegasus"
+   ],
+   "correct_answer": "Lyra",
+   "acceptable_answers": [],
+   "explanation": "The Ring Nebula lies in the northern constellation Lyra.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1010,
+   "height": 1024,
+   "author": "ESA/Webb, NASA, CSA, M. Barlow, N. Cox, R. Wesson",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Webb_captures_detailed_beauty_of_Ring_Nebula_(NIRCam_image)_(weic2320b).jpg",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "file": "P0001554_fb6c2fc0.jpg"
+  },
+  "source": {
+   "title": "Ring Nebula",
+   "url": "https://en.wikipedia.org/wiki/Ring_Nebula"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "نفث نجم يحتضر هذه القشرة المتوهجة من الغاز، وسُمّي السديم على اسم شكله. ما اسمه؟",
+   "options": [],
+   "correct_answer": "سديم الحلقة",
+   "acceptable_answers": [
+    "الحلقة",
+    "السديم الحلقي",
+    "سديم الخاتم",
+    "الخاتم",
+    "Ring Nebula",
+    "Ring"
+   ],
+   "explanation": "اكتشف شارل مسييه سديم الحلقة عام 1779، ويكفي تلسكوب صغير لرؤيته.",
+   "hint": "نلبس في الإصبع شيئًا بهذا الشكل.",
+   "bonus": {
+    "question": "في أي كوكبة سُمّيت على اسم آلة وترية نراه؟",
+    "options": [
+     "القيثارة",
+     "الجبار",
+     "الأسد",
+     "الفرس الأعظم"
+    ],
+    "correct_answer": "القيثارة",
+    "acceptable_answers": [],
+    "explanation": "يقع سديم الحلقة في كوكبة القيثارة الشمالية."
+   }
+  }
+ },
+ {
+  "id": "P0001555",
+  "points": 400,
+  "subject": "Skylab",
+  "type": "text",
+  "question": "This was the first space station of the United States, launched in 1973. What was it called?",
+  "options": [],
+  "correct_answer": "Skylab",
+  "acceptable_answers": [
+   "Sky Lab",
+   "Skylab Space Station"
+  ],
+  "explanation": "Three crews of three astronauts lived and worked on Skylab between May 1973 and February 1974.",
+  "hint": "Its name joins two short words: what is above our heads, and a place for experiments.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was the first space station ever.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was the second. The Soviet station Salyut 1 came first.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 834,
+   "author": "NASA (Crew of Skylab 4 )",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Skylab_(SL-4).jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0001555_bced8f41.jpg"
+  },
+  "source": {
+   "title": "Skylab",
+   "url": "https://en.wikipedia.org/wiki/Skylab"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "كانت هذه أول محطة فضائية للولايات المتحدة، وأُطلقت عام 1973. ما اسمها؟",
+   "options": [],
+   "correct_answer": "سكايلاب",
+   "acceptable_answers": [
+    "سكاي لاب",
+    "مختبر السماء",
+    "Skylab"
+   ],
+   "explanation": "عاش وعمل على متن سكايلاب ثلاثة أطقم من ثلاثة رواد بين مايو 1973 وفبراير 1974.",
+   "hint": "يجمع اسمها كلمتين إنجليزيتين قصيرتين: ما فوق رؤوسنا، ومكان إجراء التجارب.",
+   "bonus": {
+    "question": "كانت أول محطة فضائية في التاريخ.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كانت الثانية، فقد سبقتها المحطة السوفيتية ساليوت 1."
+   }
+  }
+ },
+ {
+  "id": "P0001556",
+  "points": 400,
+  "subject": "Voyager Golden Record",
+  "type": "multiple_choice",
+  "question": "Both Voyager probes carry a record like this into deep space. Who led the team that chose its sounds and pictures?",
+  "options": [
+   "Stephen Hawking",
+   "Carl Sagan",
+   "Neil Armstrong",
+   "Wernher von Braun"
+  ],
+  "correct_answer": "Carl Sagan",
+  "acceptable_answers": [],
+  "explanation": "A committee chaired by the astronomer Carl Sagan chose 116 images and many sounds of life on Earth.",
+  "hint": "He was an astronomer at Cornell University and wrote the book Pale Blue Dot.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In how many languages does the record say hello?",
+   "options": [
+    "5",
+    "15",
+    "55",
+    "155"
+   ],
+   "correct_answer": "55",
+   "acceptable_answers": [],
+   "explanation": "It carries spoken greetings in 55 languages.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1023,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_-_GPN-2000-001976.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001556_63466850.jpg"
+  },
+  "source": {
+   "title": "Contents of the Voyager Golden Record",
+   "url": "https://en.wikipedia.org/wiki/Contents_of_the_Voyager_Golden_Record"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "يحمل كل من مسباري فوياجر أسطوانة كهذه إلى أعماق الفضاء. من قاد الفريق الذي اختار أصواتها وصورها؟",
+   "options": [
+    "ستيفن هوكينغ",
+    "كارل ساغان",
+    "نيل أرمسترونغ",
+    "فيرنر فون براون"
+   ],
+   "correct_answer": "كارل ساغان",
+   "acceptable_answers": [],
+   "explanation": "اختارت لجنة برئاسة الفلكي كارل ساغان 116 صورة وأصواتًا كثيرة من الحياة على الأرض.",
+   "hint": "كان فلكيًا في جامعة كورنيل، وألّف كتاب «نقطة زرقاء باهتة».",
+   "bonus": {
+    "question": "بكم لغة تلقي الأسطوانة التحية؟",
+    "options": [
+     "5",
+     "15",
+     "55",
+     "155"
+    ],
+    "correct_answer": "55",
+    "acceptable_answers": [],
+    "explanation": "تحمل الأسطوانة تحيات منطوقة بـ55 لغة."
+   }
+  }
+ },
+ {
+  "id": "P0001557",
+  "points": 400,
+  "subject": "Crawler-transporter",
+  "type": "multiple_choice",
+  "question": "NASA first used this giant on tracks in the Apollo years. What is its job?",
+  "options": [
+   "Digging flame trenches",
+   "Towing ships",
+   "Clearing the runway",
+   "Carrying rockets to the launch pad"
+  ],
+  "correct_answer": "Carrying rockets to the launch pad",
+  "acceptable_answers": [],
+  "explanation": "The two crawler-transporters carry rockets from the huge assembly building to the launch pad.",
+  "hint": "Its load stands upright on top of it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It also carried the Space Shuttles.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The crawlers carried Saturn rockets first, and then Space Shuttles from 1981 to 2011.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 680,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Crawler-Transporter.jpg",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "file": "P0001557_1be89e34.jpg"
+  },
+  "source": {
+   "title": "Crawler-transporter",
+   "url": "https://en.wikipedia.org/wiki/Crawler-transporter"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "استخدمت ناسا هذا العملاق المجنزر أول مرة في سنوات رحلات أبولو. ما مهمته؟",
+   "options": [
+    "حفر خنادق اللهب",
+    "قطر السفن",
+    "تنظيف المدرج",
+    "نقل الصواريخ إلى منصة الإطلاق"
+   ],
+   "correct_answer": "نقل الصواريخ إلى منصة الإطلاق",
+   "acceptable_answers": [],
+   "explanation": "تنقل الناقلتان المجنزرتان الصواريخ من مبنى التجميع الضخم إلى منصة الإطلاق.",
+   "hint": "تقف حمولته منتصبة فوقه.",
+   "bonus": {
+    "question": "نقل أيضًا مكوكات الفضاء.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "نقلت هذه المركبات صواريخ ساتورن أولًا، ثم مكوكات الفضاء من 1981 إلى 2011."
+   }
+  }
+ },
+ {
+  "id": "P0001558",
+  "points": 400,
+  "subject": "Buran (spacecraft)",
+  "type": "multiple_choice",
+  "question": "This is Buran, the Soviet space shuttle. What was special about its only space flight, in 1988?",
+  "options": [
+   "Nobody was on board",
+   "It flew around the Moon",
+   "It landed on the sea",
+   "It carried a dog"
+  ],
+  "correct_answer": "Nobody was on board",
+  "acceptable_answers": [],
+  "explanation": "Buran made one flight into space, in 1988, and it flew without a crew.",
+  "hint": "Who was flying it?",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does its Russian name mean?",
+   "options": [
+    "Blizzard",
+    "Victory",
+    "Eagle",
+    "Star"
+   ],
+   "correct_answer": "Blizzard",
+   "acceptable_answers": [],
+   "explanation": "Buran is the Russian word for a blizzard, a heavy snowstorm.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 541,
+   "author": "MASTER SGT. DAVE CASEY",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Buran_on_An-225_(Le_Bourget_1989)_(cropped).JPEG",
+   "focus": [
+    0.15,
+    0.6
+   ],
+   "file": "P0001558_24150378.jpg"
+  },
+  "source": {
+   "title": "Buran (spacecraft)",
+   "url": "https://en.wikipedia.org/wiki/Buran_(spacecraft)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "هذا «بوران»، مكوك الفضاء السوفيتي. ما الذي ميّز رحلته الفضائية الوحيدة عام 1988؟",
+   "options": [
+    "لم يكن على متنه أحد",
+    "دار حول القمر",
+    "هبط على البحر",
+    "حمل كلبًا"
+   ],
+   "correct_answer": "لم يكن على متنه أحد",
+   "acceptable_answers": [],
+   "explanation": "قام بوران برحلة واحدة إلى الفضاء عام 1988، وكانت من دون طاقم.",
+   "hint": "من كان يقوده؟",
+   "bonus": {
+    "question": "ماذا يعني اسمه بالروسية؟",
+    "options": [
+     "عاصفة ثلجية",
+     "نصر",
+     "نسر",
+     "نجمة"
+    ],
+    "correct_answer": "عاصفة ثلجية",
+    "acceptable_answers": [],
+    "explanation": "بوران كلمة روسية تعني العاصفة الثلجية."
+   }
+  }
+ },
+ {
+  "id": "P0001559",
+  "points": 400,
+  "subject": "Comet Shoemaker–Levy 9",
+  "type": "multiple_choice",
+  "question": "In July 1994 huge dark marks like this one appeared on Jupiter. What had caused them?",
+  "options": [
+   "Erupting volcanoes",
+   "Pieces of a comet hitting it",
+   "Shadows of its moons",
+   "Giant lightning storms"
+  ],
+  "correct_answer": "Pieces of a comet hitting it",
+  "acceptable_answers": [],
+  "explanation": "Comet Shoemaker-Levy 9 had broken apart, and its pieces crashed into Jupiter in July 1994.",
+  "hint": "It came from outside, one lump after another.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The comet was already circling Jupiter before it crashed.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Jupiter had captured it, probably 20 to 30 years earlier.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 604,
+   "author": "Credit: Hubble Space Telescope Jupiter Imaging Team.",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Impact_site_of_fragment_G.png",
+   "focus": [
+    0.4,
+    0.3
+   ],
+   "file": "P0001559_16fec420.jpg"
+  },
+  "source": {
+   "title": "Comet Shoemaker–Levy 9",
+   "url": "https://en.wikipedia.org/wiki/Comet_Shoemaker%E2%80%93Levy_9"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "في يوليو 1994 ظهرت على المشتري علامات داكنة ضخمة كهذه. ما الذي سبّبها؟",
+   "options": [
+    "براكين ثائرة",
+    "شظايا مذنب اصطدمت به",
+    "ظلال أقماره",
+    "عواصف برق عملاقة"
+   ],
+   "correct_answer": "شظايا مذنب اصطدمت به",
+   "acceptable_answers": [],
+   "explanation": "تفتت المذنب شوميكر-ليفي 9 واصطدمت قطعه بالمشتري في يوليو 1994.",
+   "hint": "جاءت من الخارج، كتلة تلو الأخرى.",
+   "bonus": {
+    "question": "كان المذنب يدور حول المشتري قبل أن يصطدم به.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان المشتري قد أسره على الأرجح قبل ذلك بنحو 20 إلى 30 سنة."
+   }
+  }
+ },
+ {
+  "id": "P0001560",
+  "points": 400,
+  "subject": "Very Large Telescope",
+  "type": "multiple_choice",
+  "question": "Four giant telescopes stand on this mountain, with the Pacific in the distance. Which desert is this?",
+  "options": [
+   "Mojave",
+   "Sonoran",
+   "Gobi",
+   "Atacama"
+  ],
+  "correct_answer": "Atacama",
+  "acceptable_answers": [],
+  "explanation": "The Very Large Telescope stands on Cerro Paranal in the Atacama Desert of northern Chile.",
+  "hint": "It is in South America.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The four telescopes have names from the Mapuche language. What are they named after?",
+   "options": [
+    "Local birds",
+    "Famous kings",
+    "Mountains",
+    "Objects in the sky"
+   ],
+   "correct_answer": "Objects in the sky",
+   "acceptable_answers": [],
+   "explanation": "Antu, Kueyen, Melipal and Yepun are all words for objects in the sky.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 717,
+   "author": "ESO/G. Hüdepohl ( atacamaphoto.com )",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Paranal_and_the_Pacific_at_sunset_(dsc4088,_retouched,_cropped).jpg",
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "file": "P0001560_54f0b5f0.jpg"
+  },
+  "source": {
+   "title": "Very Large Telescope",
+   "url": "https://en.wikipedia.org/wiki/Very_Large_Telescope"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "تقف أربعة تلسكوبات عملاقة على هذا الجبل والمحيط الهادئ في الأفق. ما هذه الصحراء؟",
+   "options": [
+    "موهافي",
+    "سونورا",
+    "غوبي",
+    "أتاكاما"
+   ],
+   "correct_answer": "أتاكاما",
+   "acceptable_answers": [],
+   "explanation": "يقف التلسكوب الكبير جدًا على جبل سيرو بارانال في صحراء أتاكاما شمال تشيلي.",
+   "hint": "تقع في أمريكا الجنوبية.",
+   "bonus": {
+    "question": "تحمل التلسكوبات الأربعة أسماء من لغة المابوتشي. على ماذا تدل؟",
+    "options": [
+     "طيور محلية",
+     "ملوك مشهورون",
+     "جبال",
+     "أجرام السماء"
+    ],
+    "correct_answer": "أجرام السماء",
+    "acceptable_answers": [],
+    "explanation": "أنتو وكوين ومليبال ويبون كلها كلمات تدل على أجرام سماوية."
+   }
+  }
+ },
+ {
+  "id": "P0001561",
+  "points": 400,
+  "subject": "Einstein ring",
+  "type": "text",
+  "question": "Gravity bends the light of a distant galaxy into a ring around a nearer one. Which scientist is such a ring named after?",
+  "options": [],
+  "correct_answer": "Albert Einstein",
+  "acceptable_answers": [
+   "Einstein",
+   "A. Einstein"
+  ],
+  "explanation": "It is called an Einstein ring. The heavy galaxy in the middle bends the light coming from behind it: a gravitational lens.",
+  "hint": "He gave us the theory of relativity.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The ring is a belt of dust and rocks around the galaxy.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is light from another object far behind, which looks like a ring because the two line up perfectly with us.",
+   "points": 100
+  },
+  "photo": {
+   "width": 800,
+   "height": 800,
+   "author": "European Space Agency",
+   "license": "CC BY-SA 3.0 igo",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Close-up_of_the_Einstein_ring_around_galaxy_NGC_6505_ESA506346.jpg",
+   "focus": [
+    0.75,
+    0.35
+   ],
+   "file": "P0001561_bb1e3a86.jpg"
+  },
+  "source": {
+   "title": "Einstein ring",
+   "url": "https://en.wikipedia.org/wiki/Einstein_ring"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "تحني الجاذبية ضوء مجرة بعيدة فيظهر حلقةً حول مجرة أقرب. على اسم أي عالم سُمّيت هذه الحلقة؟",
+   "options": [],
+   "correct_answer": "ألبرت أينشتاين",
+   "acceptable_answers": [
+    "أينشتاين",
+    "اينشتاين",
+    "آينشتاين",
+    "أنشتاين",
+    "Albert Einstein",
+    "Einstein"
+   ],
+   "explanation": "تُسمى «حلقة أينشتاين»: المجرة الثقيلة في الوسط تحني الضوء القادم من خلفها، فتعمل كعدسة جاذبية.",
+   "hint": "هو صاحب النظرية النسبية.",
+   "bonus": {
+    "question": "الحلقة حزام من الغبار والصخور حول المجرة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "إنها ضوء جرم آخر بعيد في الخلف، يبدو حلقةً لأن الجرمين على خط واحد معنا تمامًا."
+   }
+  }
+ },
+ {
+  "id": "P0001562",
+  "points": 400,
+  "subject": "Stephan's Quintet",
+  "type": "multiple_choice",
+  "question": "Count the galaxies in this famous group, seen by Hubble. What is the group called?",
+  "options": [
+   "Seyfert's Sextet",
+   "The Leo Triplet",
+   "Robert's Quartet",
+   "Stephan's Quintet"
+  ],
+  "correct_answer": "Stephan's Quintet",
+  "acceptable_answers": [],
+  "explanation": "Stephan's Quintet is a group of five galaxies in the constellation Pegasus, discovered by Édouard Stephan in 1877.",
+  "hint": "Look closely at the middle: two galaxies there are almost touching.",
+  "bonus": {
+   "type": "true_false",
+   "question": "All five galaxies really belong together in space.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Only four form a real group. The other one just appears next to them in our sky.",
+   "points": 100
+  },
+  "photo": {
+   "width": 918,
+   "height": 1024,
+   "author": "NASA, ESA, and the Hubble SM4 ERO Team",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Stephan%27s_Quintet_Hubble_2009.full_denoise.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "file": "P0001562_45bdc74d.jpg"
+  },
+  "source": {
+   "title": "Stephan's Quintet",
+   "url": "https://en.wikipedia.org/wiki/Stephan%27s_Quintet"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "عدّوا المجرات في هذه المجموعة الشهيرة التي صوّرها هابل. ما اسم المجموعة؟",
+   "options": [
+    "سداسية سيفرت",
+    "ثلاثية الأسد",
+    "رباعية روبرت",
+    "خماسية ستيفان"
+   ],
+   "correct_answer": "خماسية ستيفان",
+   "acceptable_answers": [],
+   "explanation": "خماسية ستيفان مجموعة من خمس مجرات في كوكبة الفرس الأعظم، اكتشفها إدوار ستيفان عام 1877.",
+   "hint": "دققوا في الوسط: هناك مجرتان تكادان تتلامسان.",
+   "bonus": {
+    "question": "المجرات الخمس كلها متجاورة فعلًا في الفضاء.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أربع منها فقط تشكّل مجموعة حقيقية، أما الأخرى فتبدو بجانبها في سمائنا لا أكثر."
+   }
+  }
+ },
+ {
+  "id": "P0001563",
+  "points": 500,
+  "subject": "Ceres (dwarf planet)",
+  "type": "text",
+  "question": "This dwarf planet, with its strange bright spots, circles the Sun in the asteroid belt. What is it called?",
+  "options": [],
+  "correct_answer": "Ceres",
+  "acceptable_answers": [
+   "1 Ceres",
+   "Planet Ceres"
+  ],
+  "explanation": "Ceres was the first object found in the asteroid belt. Giuseppe Piazzi discovered it on 1 January 1801.",
+  "hint": "It has the name of the Roman goddess of grain crops. Think of your breakfast bowl.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which spacecraft came to study it in 2015?",
+   "options": [
+    "Cassini",
+    "Dawn",
+    "Messenger",
+    "Galileo"
+   ],
+   "correct_answer": "Dawn",
+   "acceptable_answers": [],
+   "explanation": "NASA's Dawn spacecraft reached Ceres in 2015.",
+   "points": 100
+  },
+  "photo": {
+   "width": 852,
+   "height": 836,
+   "author": "Justin Cowart",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ceres_-_RC3_-_Haulani_Crater_(22381131691)_(cropped).jpg",
+   "focus": [
+    0.45,
+    0.65
+   ],
+   "file": "P0001563_45081896.jpg"
+  },
+  "source": {
+   "title": "Ceres (dwarf planet)",
+   "url": "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "يدور هذا الكوكب القزم ذو البقع الساطعة الغريبة حول الشمس في حزام الكويكبات. ما اسمه؟",
+   "options": [],
+   "correct_answer": "سيريس",
+   "acceptable_answers": [
+    "سيرس",
+    "سيريز",
+    "Ceres"
+   ],
+   "explanation": "سيريس أول جرم اكتُشف في حزام الكويكبات، وقد اكتشفه جوزيبي بياتسي في 1 يناير 1801.",
+   "hint": "يحمل اسم إلهة الحبوب عند الرومان. فكّروا فيما يؤكل مع الحليب صباحًا.",
+   "bonus": {
+    "question": "أي مركبة فضائية وصلت لدراسته عام 2015؟",
+    "options": [
+     "كاسيني",
+     "داون",
+     "ماسنجر",
+     "غاليليو"
+    ],
+    "correct_answer": "داون",
+    "acceptable_answers": [],
+    "explanation": "وصلت مركبة ناسا «داون» إلى سيريس عام 2015."
+   }
+  }
+ },
+ {
+  "id": "P0001564",
+  "points": 500,
+  "subject": "Farouk El-Baz",
+  "type": "text",
+  "question": "The man in glasses at the Moon map is an Egyptian-born scientist who helped choose Apollo's landing sites. Who is he?",
+  "options": [],
+  "correct_answer": "Farouk El-Baz",
+  "acceptable_answers": [
+   "El-Baz",
+   "El Baz",
+   "Farouk El Baz",
+   "Farouk Elbaz",
+   "Elbaz",
+   "Al-Baz",
+   "Farouk Al-Baz"
+  ],
+  "explanation": "Farouk El-Baz is an Egyptian-American geologist. He helped select the Apollo landing sites and trained the astronauts to observe and photograph the Moon.",
+  "hint": "His family name is the Arabic word for a falcon-like hunting bird.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which museum idea came from him?",
+   "options": [
+    "Touching a real Moon rock",
+    "Walking in a Moon suit",
+    "Tasting astronaut food",
+    "Riding in a lunar rover"
+   ],
+   "correct_answer": "Touching a real Moon rock",
+   "acceptable_answers": [],
+   "explanation": "He came up with the idea of Moon rocks that museum visitors can touch.",
+   "points": 100
+  },
+  "photo": {
+   "width": 800,
+   "height": 639,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Farouk_El-Baz2.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0001564_6a232b3b.jpg"
+  },
+  "source": {
+   "title": "Farouk El-Baz",
+   "url": "https://en.wikipedia.org/wiki/Farouk_El-Baz"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "الرجل ذو النظارة المنحني على خريطة القمر عالم مصري المولد ساعد في اختيار مواقع هبوط رحلات أبولو. من هو؟",
+   "options": [],
+   "correct_answer": "فاروق الباز",
+   "acceptable_answers": [
+    "الباز",
+    "د. فاروق الباز",
+    "Farouk El-Baz",
+    "El-Baz"
+   ],
+   "explanation": "فاروق الباز جيولوجي مصري أمريكي، شارك في اختيار مواقع هبوط رحلات أبولو ودرّب رواد الفضاء على مراقبة القمر وتصويره.",
+   "hint": "اسم عائلته هو اسم طائر جارح يشبه الصقر.",
+   "bonus": {
+    "question": "أي فكرة من أفكار المتاحف كان هو صاحبها؟",
+    "options": [
+     "لمس صخرة حقيقية من القمر",
+     "المشي ببدلة القمر",
+     "تذوق طعام رواد الفضاء",
+     "ركوب عربة قمرية"
+    ],
+    "correct_answer": "لمس صخرة حقيقية من القمر",
+    "acceptable_answers": [],
+    "explanation": "هو صاحب فكرة عرض صخور قمرية يستطيع زوار المتحف لمسها."
+   }
+  }
+ },
+ {
+  "id": "P0001565",
+  "points": 500,
+  "subject": "Wabar meteorite",
+  "type": "multiple_choice",
+  "question": "This meteorite slice comes from the Wabar craters in the Empty Quarter. What was Philby looking for when he found them?",
+  "options": [
+   "A lost city",
+   "Oil",
+   "A water well",
+   "A crashed plane"
+  ],
+  "correct_answer": "A lost city",
+  "acceptable_answers": [],
+  "explanation": "In 1932 the British explorer St John Philby was searching the sands for the legendary city of Ubar. He found meteorite craters instead.",
+  "hint": "An old legend told of it, buried under the sand.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country are the Wabar craters?",
+   "options": [
+    "Oman",
+    "Yemen",
+    "United Arab Emirates",
+    "Saudi Arabia"
+   ],
+   "correct_answer": "Saudi Arabia",
+   "acceptable_answers": [],
+   "explanation": "The Empty Quarter reaches into several countries, but the craters are in Saudi Arabia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 950,
+   "height": 720,
+   "author": "Aram Dulyan ( User:Aramgutang )",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Widmanstatten_patterns_1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001565_68ad191f.jpg"
+  },
+  "source": {
+   "title": "Wabar craters",
+   "url": "https://en.wikipedia.org/wiki/Wabar_craters"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "هذه شريحة نيزك من فوهات وبار في الربع الخالي. عمّ كان المستكشف فيلبي يبحث حين عثر على الفوهات؟",
+   "options": [
+    "مدينة مفقودة",
+    "النفط",
+    "بئر ماء",
+    "طائرة محطمة"
+   ],
+   "correct_answer": "مدينة مفقودة",
+   "acceptable_answers": [],
+   "explanation": "عام 1932 كان المستكشف البريطاني سانت جون فيلبي يبحث في الرمال عن مدينة أوبار الأسطورية، فعثر على فوهات نيزكية.",
+   "hint": "تحكي عنه أسطورة قديمة أنه مدفون تحت الرمال.",
+   "bonus": {
+    "question": "في أي بلد تقع فوهات وبار؟",
+    "options": [
+     "عُمان",
+     "اليمن",
+     "الإمارات",
+     "السعودية"
+    ],
+    "correct_answer": "السعودية",
+    "acceptable_answers": [],
+    "explanation": "يمتد الربع الخالي إلى عدة بلدان، لكن الفوهات تقع في السعودية."
+   }
+  }
+ },
+ {
+  "id": "P0001566",
+  "points": 500,
+  "subject": "Iapetus (moon)",
+  "type": "multiple_choice",
+  "question": "One half of this moon of Saturn is bright and icy, the other half dark as coal. Which moon is it?",
+  "options": [
+   "Iapetus",
+   "Rhea",
+   "Dione",
+   "Tethys"
+  ],
+  "correct_answer": "Iapetus",
+  "acceptable_answers": [],
+  "explanation": "Iapetus has a dark leading side and a bright trailing side. It also has a huge mountain ridge along its equator.",
+  "hint": "It is the outermost of Saturn's large moons, and its name starts with a vowel.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who discovered this moon in 1671?",
+   "options": [
+    "Galileo Galilei",
+    "William Herschel",
+    "Isaac Newton",
+    "Giovanni Cassini"
+   ],
+   "correct_answer": "Giovanni Cassini",
+   "acceptable_answers": [],
+   "explanation": "Giovanni Domenico Cassini discovered Iapetus in 1671.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 978,
+   "author": "Anonymsiy",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Iapetus_as_seen_by_Cassini_True_Color.png",
+   "focus": [
+    0.75,
+    0.4
+   ],
+   "file": "P0001566_81a5105b.jpg"
+  },
+  "source": {
+   "title": "Iapetus (moon)",
+   "url": "https://en.wikipedia.org/wiki/Iapetus_(moon)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "نصف هذا القمر من أقمار زحل ساطع جليدي، ونصفه الآخر داكن كالفحم. أي قمر هو؟",
+   "options": [
+    "إيابيتوس",
+    "ريا",
+    "ديون",
+    "تيثيس"
+   ],
+   "correct_answer": "إيابيتوس",
+   "acceptable_answers": [],
+   "explanation": "لإيابيتوس وجه أمامي داكن ووجه خلفي ساطع، كما تمتد سلسلة جبلية ضخمة على طول خط استوائه.",
+   "hint": "هو أبعد أقمار زحل الكبيرة عنه، ويبدأ اسمه بحرف الألف.",
+   "bonus": {
+    "question": "من اكتشف هذا القمر عام 1671؟",
+    "options": [
+     "غاليليو غاليلي",
+     "ويليام هيرشل",
+     "إسحاق نيوتن",
+     "جيوفاني كاسيني"
+    ],
+    "correct_answer": "جيوفاني كاسيني",
+    "acceptable_answers": [],
+    "explanation": "اكتشف جيوفاني دومينيكو كاسيني القمر إيابيتوس عام 1671."
+   }
+  }
+ },
+ {
+  "id": "P0001567",
+  "points": 500,
+  "subject": "Arrokoth",
+  "type": "multiple_choice",
+  "question": "On New Year's Day 2019 a spacecraft flew past this \"snowman\" out beyond Pluto. Which spacecraft was it?",
+  "options": [
+   "Juno",
+   "New Horizons",
+   "Dawn",
+   "Rosetta"
+  ],
+  "correct_answer": "New Horizons",
+  "acceptable_answers": [],
+  "explanation": "NASA's New Horizons flew past Arrokoth on 1 January 2019. It is a small icy world of two lobes joined by a narrow neck.",
+  "hint": "The same spacecraft had flown past Pluto before.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Arrokoth was found with the help of the Hubble Space Telescope.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The team used Hubble to look for distant objects the spacecraft could visit, and found Arrokoth in 2014.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 821,
+   "author": "NASA/JHUAPL/SwRI/Roman Tkachenko",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Reworked_composite_image_of_Arrokoth_rotated.png",
+   "focus": [
+    0.43,
+    0.3
+   ],
+   "file": "P0001567_ecec5336.jpg"
+  },
+  "source": {
+   "title": "486958 Arrokoth",
+   "url": "https://en.wikipedia.org/wiki/486958_Arrokoth"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:59",
+  "ar": {
+   "question": "في أول أيام عام 2019 مرّت مركبة فضائية قرب «رجل الثلج» هذا البعيد وراء بلوتو. ما هي المركبة؟",
+   "options": [
+    "جونو",
+    "نيو هورايزونز",
+    "داون",
+    "روزيتا"
+   ],
+   "correct_answer": "نيو هورايزونز",
+   "acceptable_answers": [],
+   "explanation": "مرّت مركبة ناسا نيو هورايزونز قرب أروكوث في 1 يناير 2019، وهو جرم جليدي صغير من فصّين يصل بينهما عنق ضيق.",
+   "hint": "المركبة نفسها كانت قد مرّت قبل ذلك قرب بلوتو.",
+   "bonus": {
+    "question": "اكتُشف أروكوث بمساعدة تلسكوب هابل الفضائي.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "استخدم الفريق تلسكوب هابل للبحث عن أجرام بعيدة يمكن للمركبة زيارتها، فعثر على أروكوث عام 2014."
+   }
+  }
+ },
+ {
+  "id": "P0001568",
+  "points": 500,
+  "subject": "Bennu",
+  "type": "multiple_choice",
+  "question": "This asteroid, Bennu, is named after a mythical bird linked with the Sun and rebirth. Whose mythology is it from?",
+  "options": [
+   "Ancient Greece",
+   "The Vikings",
+   "The Aztecs",
+   "Ancient Egypt"
+  ],
+  "correct_answer": "Ancient Egypt",
+  "acceptable_answers": [],
+  "explanation": "Bennu was an ancient Egyptian mythological bird associated with the Sun, creation and rebirth.",
+  "hint": "These people also built pyramids beside a great river.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A spacecraft has brought pieces of this asteroid back to Earth.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "OSIRIS-REx touched Bennu in October 2020, and its sample capsule landed on Earth in September 2023.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "NASA/Goddard/University of Arizona",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bennu_mosaic_OSIRIS-REx_(square).png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001568_d3d705a6.jpg"
+  },
+  "source": {
+   "title": "101955 Bennu",
+   "url": "https://en.wikipedia.org/wiki/101955_Bennu"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "سُمّي هذا الكويكب «بينو» على اسم طائر أسطوري يرتبط بالشمس والبعث. إلى أساطير أي حضارة يعود؟",
+   "options": [
+    "اليونان القديمة",
+    "الفايكنغ",
+    "الأزتك",
+    "مصر القديمة"
+   ],
+   "correct_answer": "مصر القديمة",
+   "acceptable_answers": [],
+   "explanation": "بينو طائر أسطوري عند المصريين القدماء ارتبط بالشمس والخلق والبعث.",
+   "hint": "بنى هؤلاء القوم الأهرامات قرب نهر عظيم.",
+   "bonus": {
+    "question": "أعادت مركبة فضائية قطعًا من هذا الكويكب إلى الأرض.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "لمست مركبة أوسايرس-ريكس سطح بينو في أكتوبر 2020، وهبطت كبسولة العينات على الأرض في سبتمبر 2023."
+   }
+  }
+ },
+ {
+  "id": "P0001569",
+  "points": 500,
+  "subject": "Lunar laser reflector",
+  "type": "multiple_choice",
+  "question": "Apollo 11 left this device on the Moon in 1969. What do scientists use it for?",
+  "options": [
+   "Measuring the Moon's distance",
+   "Recording moonquakes",
+   "Taking photos of Earth",
+   "Counting meteorites"
+  ],
+  "correct_answer": "Measuring the Moon's distance",
+  "acceptable_answers": [],
+  "explanation": "It is a reflector. Scientists time how long a signal takes to come back, and work out the exact distance between Earth and the Moon.",
+  "hint": "It needs no battery. Like a reflector on a bicycle, it only sends back what reaches it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What do scientists send to it from Earth?",
+   "options": [
+    "Sound waves",
+    "Laser light",
+    "X-rays",
+    "Small rockets"
+   ],
+   "correct_answer": "Laser light",
+   "acceptable_answers": [],
+   "explanation": "Pulses of laser light bounce off the reflector and return to Earth.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1014,
+   "height": 1024,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_11_Lunar_Laser_Ranging_Experiment.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "file": "P0001569_b610a388.jpg"
+  },
+  "source": {
+   "title": "Lunar Laser Ranging experiments",
+   "url": "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiments"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "تركت رحلة أبولو 11 هذا الجهاز على القمر عام 1969. فيمَ يستخدمه العلماء؟",
+   "options": [
+    "قياس بُعد القمر عن الأرض",
+    "تسجيل الزلازل القمرية",
+    "التقاط صور للأرض",
+    "إحصاء النيازك"
+   ],
+   "correct_answer": "قياس بُعد القمر عن الأرض",
+   "acceptable_answers": [],
+   "explanation": "إنه عاكس: يقيس العلماء زمن عودة الإشارة فيحسبون المسافة الدقيقة بين الأرض والقمر.",
+   "hint": "لا يحتاج إلى بطارية، فهو كعاكس الدراجة يعيد ما يصل إليه فقط.",
+   "bonus": {
+    "question": "ماذا يرسل العلماء إليه من الأرض؟",
+    "options": [
+     "موجات صوتية",
+     "ضوء الليزر",
+     "أشعة سينية",
+     "صواريخ صغيرة"
+    ],
+    "correct_answer": "ضوء الليزر",
+    "acceptable_answers": [],
+    "explanation": "ترتد نبضات من ضوء الليزر عن العاكس وتعود إلى الأرض."
+   }
+  }
+ },
+ {
+  "id": "P0001570",
+  "points": 500,
+  "subject": "Fallen Astronaut",
+  "type": "multiple_choice",
+  "question": "In 1971 Apollo 15 left this plaque and tiny aluminium figure on the Moon. Whom do they honour?",
+  "options": [
+   "The first Moon walkers",
+   "People who died for space travel",
+   "The builders of the rocket",
+   "Famous astronomers"
+  ],
+  "correct_answer": "People who died for space travel",
+  "acceptable_answers": [],
+  "explanation": "The Fallen Astronaut figure and its plaque honour 14 astronauts and cosmonauts who died in the advancement of space exploration.",
+  "hint": "Look at how the little figure is lying.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The crew told the world about the figure while they were still on the Moon.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "They kept the little memorial secret until after the mission.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fallen_Astronaut.jpg",
+   "focus": [
+    0.6,
+    0.7
+   ],
+   "file": "P0001570_9a22acce.jpg"
+  },
+  "source": {
+   "title": "Fallen Astronaut",
+   "url": "https://en.wikipedia.org/wiki/Fallen_Astronaut"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "عام 1971 تركت رحلة أبولو 15 هذه اللوحة ومجسّمًا صغيرًا من الألمنيوم على القمر. مَن يُكرَّم بهما؟",
+   "options": [
+    "أول من مشى على القمر",
+    "من ماتوا في سبيل رحلات الفضاء",
+    "بناة الصاروخ",
+    "فلكيون مشهورون"
+   ],
+   "correct_answer": "من ماتوا في سبيل رحلات الفضاء",
+   "acceptable_answers": [],
+   "explanation": "يكرّم مجسّم «رائد الفضاء الساقط» ولوحته 14 رائد فضاء ماتوا في سبيل استكشاف الفضاء.",
+   "hint": "انظروا كيف يستلقي المجسّم الصغير.",
+   "bonus": {
+    "question": "أخبر الطاقم العالم بأمر المجسّم وهو لا يزال على القمر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "أبقى الطاقم هذا النصب الصغير سرًا حتى انتهاء المهمة."
+   }
+  }
+ },
+ {
+  "id": "P0001571",
+  "points": 500,
+  "subject": "Martian blueberries",
+  "type": "text",
+  "question": "These tiny balls were found all over a plain on Mars in 2004. Scientists named them after a fruit. Which one?",
+  "options": [],
+  "correct_answer": "Blueberries",
+  "acceptable_answers": [
+   "Blueberry",
+   "Blue berries",
+   "Blue berry",
+   "Martian blueberries"
+  ],
+  "explanation": "The little iron-rich balls look bluish next to the red ground of Mars, so the rover team called them \"blueberries\".",
+  "hint": "In colour pictures they look different from the red ground, and that colour is in the name.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which rover found them?",
+   "options": [
+    "Curiosity",
+    "Sojourner",
+    "Perseverance",
+    "Opportunity"
+   ],
+   "correct_answer": "Opportunity",
+   "acceptable_answers": [],
+   "explanation": "Opportunity found them on Meridiani Planum, the plain where it landed in January 2004.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Opportunity rover's Microscopic Imager team",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1M132266947EFF05AMP2987M2M1.Bluberries.inside.Eagle.Crater.Sol.46.jpg",
+   "focus": [
+    0.35,
+    0.2
+   ],
+   "file": "P0001571_0322d1e7.jpg"
+  },
+  "source": {
+   "title": "Martian spherules",
+   "url": "https://en.wikipedia.org/wiki/Martian_spherules"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "عُثر على هذه الكرات الصغيرة في سهل على المريخ عام 2004، وسمّاها العلماء باسم فاكهة. ما هي؟",
+   "options": [],
+   "correct_answer": "التوت الأزرق",
+   "acceptable_answers": [
+    "توت أزرق",
+    "توت ازرق",
+    "بلوبيري",
+    "Blueberries",
+    "Blueberry"
+   ],
+   "explanation": "تبدو هذه الكرات الغنية بالحديد مائلة إلى الزرقة بجانب أرض المريخ الحمراء، فسمّاها فريق المركبة «التوت الأزرق».",
+   "hint": "في الصور الملونة يختلف لونها عن أرض المريخ الحمراء، وهذا اللون جزء من الاسم.",
+   "bonus": {
+    "question": "أي مركبة جوالة عثرت عليها؟",
+    "options": [
+     "كيوريوسيتي",
+     "سوجورنر",
+     "برسيفيرنس",
+     "أوبورتيونيتي"
+    ],
+    "correct_answer": "أوبورتيونيتي",
+    "acceptable_answers": [],
+    "explanation": "عثرت عليها المركبة أوبورتيونيتي في سهل ميريدياني حيث هبطت في يناير 2004."
+   }
+  }
+ },
+ {
+  "id": "P0001572",
+  "points": 500,
+  "subject": "Mimas (moon)",
+  "type": "text",
+  "question": "The giant crater on Saturn's moon Mimas is named after the man who found this moon, and also the planet Uranus. Who?",
+  "options": [],
+  "correct_answer": "William Herschel",
+  "acceptable_answers": [
+   "Herschel",
+   "Sir William Herschel",
+   "Frederick William Herschel",
+   "Hershel",
+   "William Hershel"
+  ],
+  "explanation": "William Herschel discovered Uranus in 1781 and Mimas in 1789. The crater is about a third as wide as the whole moon.",
+  "hint": "He was a musician from Hanover who moved to Britain and built large telescopes.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Mimas is made mostly of iron.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Its low density shows that it is mostly water ice, with only a little rock.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 993,
+   "author": "NASA / JPL-Caltech / Space Science Institute",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mimas_Cassini_(cropped).jpg",
+   "focus": [
+    0.9,
+    0.38
+   ],
+   "file": "P0001572_7afda02b.jpg"
+  },
+  "source": {
+   "title": "Mimas",
+   "url": "https://en.wikipedia.org/wiki/Mimas"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "سُمّيت الفوهة العملاقة على ميماس، قمر زحل، باسم مكتشف هذا القمر ومكتشف كوكب أورانوس أيضًا. من هو؟",
+   "options": [],
+   "correct_answer": "ويليام هيرشل",
+   "acceptable_answers": [
+    "هيرشل",
+    "وليم هيرشل",
+    "وليام هيرشل",
+    "وليام هرشل",
+    "هرشل",
+    "William Herschel",
+    "Herschel"
+   ],
+   "explanation": "اكتشف ويليام هيرشل أورانوس عام 1781 وميماس عام 1789. ويبلغ عرض الفوهة نحو ثلث عرض القمر كله.",
+   "hint": "كان موسيقيًا من هانوفر انتقل إلى بريطانيا وصنع تلسكوبات كبيرة.",
+   "bonus": {
+    "question": "يتكون ميماس في معظمه من الحديد.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تدل كثافته المنخفضة على أن معظمه جليد مائي مع قليل من الصخور."
+   }
+  }
+ },
+ {
+  "id": "P0001573",
+  "points": 500,
+  "subject": "Manicouagan crater",
+  "type": "multiple_choice",
+  "question": "This ring-shaped lake is easy to spot from space. In which country is it?",
+  "options": [
+   "Finland",
+   "Russia",
+   "Canada",
+   "Sweden"
+  ],
+  "correct_answer": "Canada",
+  "acceptable_answers": [],
+  "explanation": "Lake Manicouagan is in Quebec, Canada. The lake and its round island are sometimes called the \"eye of Quebec\".",
+  "hint": "The people of this region speak French.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What made this huge ring?",
+   "options": [
+    "A volcano",
+    "A meteorite",
+    "A glacier",
+    "A mine"
+   ],
+   "correct_answer": "A meteorite",
+   "acceptable_answers": [],
+   "explanation": "A meteorite about 5 km wide hit here around 214 million years ago.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1004,
+   "height": 1024,
+   "author": "Copernicus Sentinel-2, ESA",
+   "license": "CC BY-SA 3.0 igo",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Manicouagan_Reservoir_by_Sentinel-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001573_53381fc6.jpg"
+  },
+  "source": {
+   "title": "Manicouagan Reservoir",
+   "url": "https://en.wikipedia.org/wiki/Manicouagan_Reservoir"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "هذه البحيرة الحلقية الشكل سهلة التمييز من الفضاء. في أي بلد تقع؟",
+   "options": [
+    "فنلندا",
+    "روسيا",
+    "كندا",
+    "السويد"
+   ],
+   "correct_answer": "كندا",
+   "acceptable_answers": [],
+   "explanation": "تقع بحيرة مانيكواغان في كيبيك في كندا، وتُعرف مع جزيرتها المستديرة أحيانًا باسم «عين كيبيك».",
+   "hint": "يتحدث سكان هذه المنطقة اللغة الفرنسية.",
+   "bonus": {
+    "question": "ما الذي صنع هذه الحلقة الضخمة؟",
+    "options": [
+     "بركان",
+     "نيزك",
+     "نهر جليدي",
+     "منجم"
+    ],
+    "correct_answer": "نيزك",
+    "acceptable_answers": [],
+    "explanation": "سقط هنا نيزك عرضه نحو 5 كيلومترات قبل نحو 214 مليون سنة."
+   }
+  }
+ },
+ {
+  "id": "P0001574",
+  "points": 500,
+  "subject": "Supernova 1987A",
+  "type": "multiple_choice",
+  "question": "The light of this exploding star reached us in February 1987. In which galaxy did it blow up?",
+  "options": [
+   "Large Magellanic Cloud",
+   "Andromeda Galaxy",
+   "Milky Way",
+   "Triangulum Galaxy"
+  ],
+  "correct_answer": "Large Magellanic Cloud",
+  "acceptable_answers": [],
+  "explanation": "Supernova 1987A lit up in the Large Magellanic Cloud, a small galaxy that orbits our own.",
+  "hint": "The galaxy has the name of the Portuguese explorer whose fleet first sailed around the world.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The star really exploded in the year 1987.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It exploded long before that. Its light needed about 168,000 years to reach us.",
+   "points": 100
+  },
+  "photo": {
+   "width": 900,
+   "height": 900,
+   "author": "IMAGE: NASA, ESA, A. Angelich (NRAO, AUI, NSF)",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Multiwavelength_View_of_Supernova_1987A_(Hubble,_Chandra,_ALMA)_(2019-13-4324-Image).png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001574_94028b9f.jpg"
+  },
+  "source": {
+   "title": "SN 1987A",
+   "url": "https://en.wikipedia.org/wiki/SN_1987A"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "وصل إلينا ضوء هذا النجم المنفجر في فبراير 1987. في أي مجرة انفجر؟",
+   "options": [
+    "سحابة ماجلان الكبرى",
+    "مجرة المرأة المسلسلة",
+    "درب التبانة",
+    "مجرة المثلث"
+   ],
+   "correct_answer": "سحابة ماجلان الكبرى",
+   "acceptable_answers": [],
+   "explanation": "سطع المستعر الأعظم 1987A في سحابة ماجلان الكبرى، وهي مجرة صغيرة تدور حول مجرتنا.",
+   "hint": "تحمل المجرة اسم مستكشف برتغالي كان أسطوله أول من أبحر حول العالم.",
+   "bonus": {
+    "question": "انفجر النجم فعلًا في عام 1987.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "انفجر قبل ذلك بزمن طويل، إذ احتاج ضوؤه إلى نحو 168 ألف سنة ليصل إلينا."
+   }
+  }
+ },
+ {
+  "id": "P0001575",
+  "points": 500,
+  "subject": "Miranda (moon)",
+  "type": "multiple_choice",
+  "question": "This patchwork moon of Uranus, Miranda, is named after a character from Shakespeare. In which play does she appear?",
+  "options": [
+   "The Tempest",
+   "Hamlet",
+   "Macbeth",
+   "Romeo and Juliet"
+  ],
+  "correct_answer": "The Tempest",
+  "acceptable_answers": [],
+  "explanation": "Miranda is named after the character in The Tempest. Gerard Kuiper discovered the moon in 1948.",
+  "hint": "The title is another word for a violent storm.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which spacecraft took its close-up pictures in 1986?",
+   "options": [
+    "Cassini",
+    "Galileo",
+    "Pioneer 10",
+    "Voyager 2"
+   ],
+   "correct_answer": "Voyager 2",
+   "acceptable_answers": [],
+   "explanation": "Voyager 2 photographed Miranda when it flew past Uranus in January 1986.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "zelario12",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Miranda_mosaic_in_color_-_Voyager_2.png",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "file": "P0001575_287830a6.jpg"
+  },
+  "source": {
+   "title": "Miranda (moon)",
+   "url": "https://en.wikipedia.org/wiki/Miranda_(moon)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "قمر أورانوس هذا ذو السطح المرقّع اسمه ميراندا، على اسم شخصية عند شكسبير. في أي مسرحية تظهر؟",
+   "options": [
+    "العاصفة",
+    "هاملت",
+    "ماكبث",
+    "روميو وجولييت"
+   ],
+   "correct_answer": "العاصفة",
+   "acceptable_answers": [],
+   "explanation": "سُمّي ميراندا على اسم شخصية في مسرحية «العاصفة»، واكتشفه جيرارد كايبر عام 1948.",
+   "hint": "عنوان المسرحية حالة من حالات الطقس العنيف.",
+   "bonus": {
+    "question": "أي مركبة فضائية التقطت صوره القريبة عام 1986؟",
+    "options": [
+     "كاسيني",
+     "غاليليو",
+     "بايونير 10",
+     "فوياجر 2"
+    ],
+    "correct_answer": "فوياجر 2",
+    "acceptable_answers": [],
+    "explanation": "صوّرت فوياجر 2 القمر ميراندا حين مرّت قرب أورانوس في يناير 1986."
+   }
+  }
+ },
+ {
+  "id": "P0001576",
+  "points": 500,
+  "subject": "HL Tauri",
+  "type": "multiple_choice",
+  "question": "A very young star glows in the middle of this disc. What may be forming in the dark rings around it?",
+  "options": [
+   "Black holes",
+   "Galaxies",
+   "Planets",
+   "Neutron stars"
+  ],
+  "correct_answer": "Planets",
+  "acceptable_answers": [],
+  "explanation": "The dark bands in the disc around the star HL Tauri may show where planets are being born.",
+  "hint": "Our own Sun has eight of them.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This star is about as old as our Sun.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "HL Tauri is thought to be less than 100,000 years old, so it is still a baby star.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "ALMA (ESO/NAOJ/NRAO)",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HL_Tau_protoplanetary_disk.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001576_d72c5037.jpg"
+  },
+  "source": {
+   "title": "HL Tauri",
+   "url": "https://en.wikipedia.org/wiki/HL_Tauri"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:21:00",
+  "ar": {
+   "question": "يتوهج نجم فتيّ جدًا في وسط هذا القرص. ما الذي قد يتكوّن في الحلقات الداكنة من حوله؟",
+   "options": [
+    "ثقوب سوداء",
+    "مجرات",
+    "كواكب",
+    "نجوم نيوترونية"
+   ],
+   "correct_answer": "كواكب",
+   "acceptable_answers": [],
+   "explanation": "قد تدل الحلقات الداكنة في القرص المحيط بالنجم «إتش إل الثور» على أماكن ولادة الكواكب.",
+   "hint": "لشمسنا ثمانية منها.",
+   "bonus": {
+    "question": "عمر هذا النجم قريب من عمر شمسنا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يُعتقد أن عمره أقل من 100 ألف سنة، فهو لا يزال نجمًا وليدًا."
+   }
+  }
  }
 ]

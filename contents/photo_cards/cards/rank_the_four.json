@@ -5108,5 +5108,2570 @@
     "explanation": "فازت به عن «عطلة رومانية» (1953) مع غريغوري بيك."
    }
   }
+ },
+ {
+  "id": "P0001478",
+  "points": 300,
+  "subject": "Rank: instruments by strings",
+  "type": "multiple_choice",
+  "question": "Rank these instruments by their number of strings, most first.",
+  "options": [
+   "B, D, C, A",
+   "C, B, D, A",
+   "C, B, A, D",
+   "C, D, A, B"
+  ],
+  "correct_answer": "C, B, D, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Grand piano: about 230, B Concert harp: 47, D Guitar: 6, A Violin: 4. Most piano keys strike three strings at once.",
+  "hint": "Look inside the largest one: most of its keys strike three strings each.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many keys does a modern piano have?",
+   "options": [
+    "66",
+    "76",
+    "88",
+    "102"
+   ],
+   "correct_answer": "88",
+   "acceptable_answers": [],
+   "explanation": "A modern piano has 88 black and white keys.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Just plain Bill, Alachkarani, Gryffindor, User:Martin Möller Talk",
+   "license": "CC0, CC BY 4.0, CC BY-SA 3.0, CC BY-SA 2.0 de",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Violin_VL100.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Just plain Bill",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Violin_VL100.png"
+    },
+    {
+     "label": "B",
+     "author": "Alachkarani",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Joe_Chahoud_-_Harpist.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Gryffindor",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Steinway_Vienna_002.JPG"
+    },
+    {
+     "label": "D",
+     "author": "User:Martin Möller Talk",
+     "license": "CC BY-SA 2.0 de",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+     "source_url": "https://commons.wikimedia.org/wiki/File:GuitareClassique5.png"
+    }
+   ],
+   "file": "P0001478_bd694da8.jpg"
+  },
+  "source": {
+   "title": "Piano",
+   "url": "https://en.wikipedia.org/wiki/Piano"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:55",
+  "ar": {
+   "question": "رتّب هذه الآلات حسب عدد الأوتار، من الأكثر إلى الأقل.",
+   "options": [
+    "B, D, C, A",
+    "C, B, D, A",
+    "C, B, A, D",
+    "C, D, A, B"
+   ],
+   "correct_answer": "C, B, D, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C البيانو الكبير: نحو 230، B القيثارة (الهارب): 47، D الغيتار: 6، A الكمان: 4. معظم مفاتيح البيانو تضرب ثلاثة أوتار معًا.",
+   "hint": "انظر داخل أكبرها: معظم مفاتيحه يضرب كل منها ثلاثة أوتار.",
+   "bonus": {
+    "question": "كم مفتاحًا في البيانو الحديث؟",
+    "options": [
+     "66",
+     "76",
+     "88",
+     "102"
+    ],
+    "correct_answer": "88",
+    "acceptable_answers": [],
+    "explanation": "في البيانو الحديث 88 مفتاحًا أبيض وأسود."
+   }
+  }
+ },
+ {
+  "id": "P0001479",
+  "points": 300,
+  "subject": "Rank: animals by length of pregnancy",
+  "type": "multiple_choice",
+  "question": "How long are these animals pregnant? Rank them from longest to shortest.",
+  "options": [
+   "A, D, C, B",
+   "D, A, B, C",
+   "D, B, A, C",
+   "D, A, C, B"
+  ],
+  "correct_answer": "D, A, C, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Elephant: about 22 months, A Giraffe: about 14 months, C Horse: about 11 months, B Lion: about 3.5 months.",
+  "hint": "Large plant-eaters carry their young much longer than big cats.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: a newborn foal can stand and run shortly after birth.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Foals are on their feet soon after birth, ready to flee from danger.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Charles J. Sharp, Giles Laurent, Larissa Allen, Bernard DUPONT from FRANCE",
+   "license": "CC BY-SA 4.0, CC BY-SA 3.0, CC BY-SA 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Masai_giraffes_(Giraffa_tippelskirchi)_Arusha.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Charles J. Sharp",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Masai_giraffes_(Giraffa_tippelskirchi)_Arusha.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Giles Laurent",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Larissa Allen",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Friesian_Horse_Side_View_3.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Bernard DUPONT from FRANCE",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:African_Elephant_(Loxodonta_africana)_bull_(31100819046).jpg"
+    }
+   ],
+   "file": "P0001479_f2b667f9.jpg"
+  },
+  "source": {
+   "title": "List of mammalian gestation durations",
+   "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:55",
+  "ar": {
+   "question": "كم تدوم مدة الحمل لدى هذه الحيوانات؟ رتّبها من الأطول إلى الأقصر.",
+   "options": [
+    "A, D, C, B",
+    "D, A, B, C",
+    "D, B, A, C",
+    "D, A, C, B"
+   ],
+   "correct_answer": "D, A, C, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D الفيل: نحو 22 شهرًا، A الزرافة: نحو 14 شهرًا، C الحصان: نحو 11 شهرًا، B الأسد: نحو 3.5 أشهر.",
+   "hint": "آكلات النبات الكبيرة تحمل صغارها مدة أطول بكثير من السنوريات الكبيرة.",
+   "bonus": {
+    "question": "صح أم خطأ: يستطيع المهر الوقوف والجري بعد ولادته بوقت قصير.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يقف المهر على قدميه بعد الولادة بقليل ليكون مستعدًا للهرب من الخطر."
+   }
+  }
+ },
+ {
+  "id": "P0001480",
+  "points": 300,
+  "subject": "Rank: team sports by players",
+  "type": "multiple_choice",
+  "question": "Rank these sports by the number of players one team has on the field or court, most first.",
+  "options": [
+   "B, C, A, D",
+   "C, A, B, D",
+   "B, A, D, C",
+   "B, C, D, A"
+  ],
+  "correct_answer": "B, C, A, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Rugby union: 15, C Football: 11, A Volleyball: 6, D Basketball: 5.",
+  "hint": "A rugby scrum alone needs eight players of each team.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: basketball was invented in Canada.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The Canadian-American teacher James Naismith invented it in 1891 in Springfield, in the United States.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Fernando Frazão/Agência Brasil, Caroline Léna Becker, Rick Dikeman, kris krüg from Vancouver, Canada",
+   "license": "CC BY 3.0 br, CC BY 3.0, CC BY-SA 3.0, CC BY-SA 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Brasil_vence_a_Fran%C3%A7a_no_v%C3%B4lei_masculino_1037987-15.08.2016_ffz-6369.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Fernando Frazão/Agência Brasil",
+     "license": "CC BY 3.0 br",
+     "license_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Brasil_vence_a_Fran%C3%A7a_no_v%C3%B4lei_masculino_1037987-15.08.2016_ffz-6369.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Caroline Léna Becker",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:2014_Women%27s_Six_Nations_Championship_-_France_Italy_(51).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Rick Dikeman",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Football_in_Bloomington,_Indiana,_1995.jpg"
+    },
+    {
+     "label": "D",
+     "author": "kris krüg from Vancouver, Canada",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:USA_vs._China_Mens_Basketball_-_Beijing_2008_Olympic_Games_(2751923597).jpg"
+    }
+   ],
+   "file": "P0001480_8bd2aab7.jpg"
+  },
+  "source": {
+   "title": "Rugby union",
+   "url": "https://en.wikipedia.org/wiki/Rugby_union"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:55",
+  "ar": {
+   "question": "رتّب هذه الرياضات حسب عدد لاعبي الفريق الواحد داخل الملعب، من الأكثر إلى الأقل.",
+   "options": [
+    "B, C, A, D",
+    "C, A, B, D",
+    "B, A, D, C",
+    "B, C, D, A"
+   ],
+   "correct_answer": "B, C, A, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B اتحاد الرغبي: 15، C كرة القدم: 11، A الكرة الطائرة: 6، D كرة السلة: 5.",
+   "hint": "التحام الرغبي (السكرم) وحده يحتاج ثمانية لاعبين من كل فريق.",
+   "bonus": {
+    "question": "صح أم خطأ: ابتُكرت كرة السلة في كندا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "ابتكرها المعلم الكندي الأمريكي جيمس نايسميث عام 1891 في سبرينغفيلد بالولايات المتحدة."
+   }
+  }
+ },
+ {
+  "id": "P0001481",
+  "points": 300,
+  "subject": "Rank: famous snacks and drinks by age",
+  "type": "multiple_choice",
+  "question": "When did these brands come on the market? Rank them from oldest to newest.",
+  "options": [
+   "D, A, B, C",
+   "A, B, C, D",
+   "A, D, B, C",
+   "A, D, C, B"
+  ],
+  "correct_answer": "A, D, B, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Coca-Cola: 1886, D KitKat: 1935, B Nutella: 1964, C Red Bull: 1987.",
+  "hint": "One is from the 19th century, one from the 1930s, one from the 1960s and one from the 1980s.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Red Bull was developed from a drink that already existed in which country?",
+   "options": [
+    "Japan",
+    "Austria",
+    "Thailand",
+    "United States"
+   ],
+   "correct_answer": "Thailand",
+   "acceptable_answers": [],
+   "explanation": "It comes from the Thai drink Krating Daeng.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "DYVER, Janine from South Korea, United States, Axxter99, Evan-Amos",
+   "license": "CC BY-SA 4.0, CC BY 2.0, Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Coca_Cola_Flasche_-_Original_Taste.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "DYVER",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Coca_Cola_Flasche_-_Original_Taste.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Janine from South Korea, United States",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Nutella_for_breakfast_-_Flickr_-_love.jsc.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Axxter99",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Red_Bull_Mini,_Cape_Town.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Evan-Amos",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Kit-Kat-Type-Variations.jpg"
+    }
+   ],
+   "file": "P0001481_0dc36396.jpg"
+  },
+  "source": {
+   "title": "Nutella",
+   "url": "https://en.wikipedia.org/wiki/Nutella"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:55",
+  "ar": {
+   "question": "متى ظهرت هذه العلامات في الأسواق؟ رتّبها من الأقدم إلى الأحدث.",
+   "options": [
+    "D, A, B, C",
+    "A, B, C, D",
+    "A, D, B, C",
+    "A, D, C, B"
+   ],
+   "correct_answer": "A, D, B, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A كوكاكولا: 1886، D كيت كات: 1935، B نوتيلا: 1964، C ريد بُل: 1987.",
+   "hint": "واحدة من القرن التاسع عشر، وواحدة من ثلاثينيات القرن العشرين، وأخرى من ستينياته، وأخرى من ثمانينياته.",
+   "bonus": {
+    "question": "طُوّر ريد بُل من مشروب كان موجودًا في أي بلد؟",
+    "options": [
+     "اليابان",
+     "النمسا",
+     "تايلاند",
+     "الولايات المتحدة"
+    ],
+    "correct_answer": "تايلاند",
+    "acceptable_answers": [],
+    "explanation": "أصله المشروب التايلاندي «كراتينغ داينغ»."
+   }
+  }
+ },
+ {
+  "id": "P0001482",
+  "points": 300,
+  "subject": "Rank: foods by fat",
+  "type": "multiple_choice",
+  "question": "Rank these foods by fat per 100 g, most fat first.",
+  "options": [
+   "C, A, D, B",
+   "C, D, B, A",
+   "C, A, B, D",
+   "A, C, B, D"
+  ],
+  "correct_answer": "C, A, D, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Butter: about 81 g, A Almonds: about 50 g, D Cheddar cheese: about 33 g, B Avocado: about 15 g.",
+  "hint": "The fruit on the tree is mostly water.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: cheddar cheese is named after a village in Switzerland.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Cheddar is a village in Somerset, in the south-west of England.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Ivar Leidus, B.navez, Matěj Baťha, J.P.Lon",
+   "license": "CC BY-SA 4.0, CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Ivar Leidus",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg"
+    },
+    {
+     "label": "B",
+     "author": "B.navez",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG"
+    },
+    {
+     "label": "C",
+     "author": "Matěj Baťha",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0v%C3%A9dsk%C3%BD_kol%C3%A1%C4%8D_naruby_904_(cropped).JPG"
+    },
+    {
+     "label": "D",
+     "author": "J.P.Lon",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Somerset-Cheddar.jpg"
+    }
+   ],
+   "file": "P0001482_31809db9.jpg"
+  },
+  "source": {
+   "title": "Butter",
+   "url": "https://en.wikipedia.org/wiki/Butter"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:55",
+  "ar": {
+   "question": "رتّب هذه الأطعمة حسب كمية الدهون في كل 100 غرام، من الأكثر إلى الأقل.",
+   "options": [
+    "C, A, D, B",
+    "C, D, B, A",
+    "C, A, B, D",
+    "A, C, B, D"
+   ],
+   "correct_answer": "C, A, D, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C الزبدة: نحو 81 غرامًا، A اللوز: نحو 50 غرامًا، D جبن الشيدر: نحو 33 غرامًا، B الأفوكادو: نحو 15 غرامًا.",
+   "hint": "الثمرة التي على الشجرة معظمها ماء.",
+   "bonus": {
+    "question": "صح أم خطأ: سُمّي جبن الشيدر على اسم قرية في سويسرا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "شيدر قرية في مقاطعة سومرست جنوب غرب إنجلترا."
+   }
+  }
+ },
+ {
+  "id": "P0001483",
+  "points": 400,
+  "subject": "Rank: planets by rotation time",
+  "type": "multiple_choice",
+  "question": "How long do these planets take to spin once? Rank them from longest to shortest.",
+  "options": [
+   "C, A, B, D",
+   "C, B, D, A",
+   "C, B, A, D",
+   "A, C, B, D"
+  ],
+  "correct_answer": "C, B, A, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Venus: 243 Earth days, B Mercury: about 59 Earth days, A Mars: 24.6 hours, D Jupiter: 9.9 hours.",
+  "hint": "A Mars, B Mercury, C Venus, D Jupiter.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: on Venus, one spin takes longer than one trip around the Sun.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Venus goes round the Sun in about 225 Earth days.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "ESA & MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA, CC BY-SA 3.0 IGO, National Aeronautics and Space Administration / Johns Hopkins University Applied Physics Laboratory / Carnegie Instituti, Omarius257, NASA/JPL/University of Arizona",
+   "license": "CC BY-SA 3.0 igo, Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:OSIRIS_Mars_true_color.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "ESA & MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA, CC BY-SA 3.0 IGO",
+     "license": "CC BY-SA 3.0 igo",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+     "source_url": "https://commons.wikimedia.org/wiki/File:OSIRIS_Mars_true_color.jpg"
+    },
+    {
+     "label": "B",
+     "author": "National Aeronautics and Space Administration / Johns Hopkins University Applied Physics Laboratory / Carnegie Instituti",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07-edit1.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Omarius257",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Venus_Mariner_10_true_color.png"
+    },
+    {
+     "label": "D",
+     "author": "NASA/JPL/University of Arizona",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Jupiter_by_Cassini-Huygens.jpg"
+    }
+   ],
+   "file": "P0001483_dce8b17c.jpg"
+  },
+  "source": {
+   "title": "Venus",
+   "url": "https://en.wikipedia.org/wiki/Venus"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:55",
+  "ar": {
+   "question": "كم تستغرق هذه الكواكب لتدور حول نفسها مرة واحدة؟ رتّبها من الأطول إلى الأقصر.",
+   "options": [
+    "C, A, B, D",
+    "C, B, D, A",
+    "C, B, A, D",
+    "A, C, B, D"
+   ],
+   "correct_answer": "C, B, A, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C الزهرة: 243 يومًا أرضيًا، B عطارد: نحو 59 يومًا أرضيًا، A المريخ: 24.6 ساعة، D المشتري: 9.9 ساعات.",
+   "hint": "A المريخ، B عطارد، C الزهرة، D المشتري.",
+   "bonus": {
+    "question": "صح أم خطأ: على الزهرة تستغرق دورة واحدة حول النفس وقتًا أطول من دورة حول الشمس.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تدور الزهرة حول الشمس في نحو 225 يومًا أرضيًا."
+   }
+  }
+ },
+ {
+  "id": "P0001484",
+  "points": 400,
+  "subject": "Rank: Arab countries by area (sights)",
+  "type": "multiple_choice",
+  "question": "Each sight stands in a different Arab country. Rank the four countries by area, largest first.",
+  "options": [
+   "B, D, A, C",
+   "D, B, C, A",
+   "D, A, B, C",
+   "D, B, A, C"
+  ],
+  "correct_answer": "D, B, A, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Algeria (Martyrs' Memorial): 2.38 million km², B Egypt (Giza): about 1 million km², A Iraq (Ziggurat of Ur): 438,000 km², C Jordan (Petra): 89,000 km².",
+  "hint": "A Iraq (Ziggurat of Ur), B Egypt (Giza), C Jordan (Petra), D Algeria (Martyrs' Memorial).",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which people made Petra their capital?",
+   "options": [
+    "The Phoenicians",
+    "The Nabataeans",
+    "The Sumerians",
+    "The Assyrians"
+   ],
+   "correct_answer": "The Nabataeans",
+   "acceptable_answers": [],
+   "explanation": "The Nabataeans, an Arab people, grew rich there on the incense trade.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Tla2006 at English Wikipedia, M1chu, Susanahajer, Poudou99",
+   "license": "Public domain, CC BY-SA 3.0, CC BY 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Tla2006 at English Wikipedia",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg"
+    },
+    {
+     "label": "B",
+     "author": "M1chu",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Khafre_and_Sphinx,_Giza,_Greater_Cairo,_Egypt.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Susanahajer",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Al_khazneh.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Poudou99",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Alger_Memorial-du-Martyr_IMG_1160.JPG"
+    }
+   ],
+   "file": "P0001484_0bb46264.jpg"
+  },
+  "source": {
+   "title": "Geography of the Arab world",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_the_Arab_world"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:55",
+  "ar": {
+   "question": "كل معلم يقع في بلد عربي مختلف. رتّب البلدان الأربعة حسب المساحة، من الأكبر إلى الأصغر.",
+   "options": [
+    "B, D, A, C",
+    "D, B, C, A",
+    "D, A, B, C",
+    "D, B, A, C"
+   ],
+   "correct_answer": "D, B, A, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D الجزائر (مقام الشهيد): 2.38 مليون كم²، B مصر (الجيزة): نحو مليون كم²، A العراق (زقورة أور): 438 ألف كم²، C الأردن (البتراء): 89 ألف كم².",
+   "hint": "A العراق (زقورة أور)، B مصر (الجيزة)، C الأردن (البتراء)، D الجزائر (مقام الشهيد).",
+   "bonus": {
+    "question": "أي شعب جعل البتراء عاصمته؟",
+    "options": [
+     "الفينيقيون",
+     "الأنباط",
+     "السومريون",
+     "الآشوريون"
+    ],
+    "correct_answer": "الأنباط",
+    "acceptable_answers": [],
+    "explanation": "الأنباط شعب عربي اغتنى هناك من تجارة البخور."
+   }
+  }
+ },
+ {
+  "id": "P0001485",
+  "points": 400,
+  "subject": "Rank: bridges by main span",
+  "type": "multiple_choice",
+  "question": "Rank these bridges by their longest single span, longest first.",
+  "options": [
+   "C, D, B, A",
+   "D, C, B, A",
+   "D, C, A, B",
+   "D, B, C, A"
+  ],
+  "correct_answer": "D, C, B, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Akashi Kaikyo Bridge: 1,991 m, C Golden Gate Bridge: 1,280 m, B Sydney Harbour Bridge: 503 m, A Tower Bridge: 61 m.",
+  "hint": "A Tower Bridge, B Sydney Harbour Bridge, C Golden Gate Bridge, D Akashi Kaikyo Bridge.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the nickname of the Sydney Harbour Bridge?",
+   "options": [
+    "The Rainbow",
+    "The Harp",
+    "The Coathanger",
+    "The Old Comb"
+   ],
+   "correct_answer": "The Coathanger",
+   "acceptable_answers": [],
+   "explanation": "It got the name from the shape of its arch.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Diliff, Servite et contribuere, Frank Schulenburg, clear_and_sunny",
+   "license": "CC BY-SA 3.0, CC0, CC BY-SA 4.0, CC BY 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_London_Feb_2006.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Diliff",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_London_Feb_2006.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Servite et contribuere",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sydney_Harbour_Bridge-16_October_2025.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Frank Schulenburg",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg"
+    },
+    {
+     "label": "D",
+     "author": "clear_and_sunny",
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E7%9F%B3%E6%B5%B7%E5%B3%A1%E5%A4%A7%E6%A9%8B_-_panoramio_(1)_(cropped).jpg"
+    }
+   ],
+   "file": "P0001485_9fc23a92.jpg"
+  },
+  "source": {
+   "title": "Akashi Kaikyo Bridge",
+   "url": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:55",
+  "ar": {
+   "question": "رتّب هذه الجسور حسب أطول امتداد بين دعامتين، من الأطول إلى الأقصر.",
+   "options": [
+    "C, D, B, A",
+    "D, C, B, A",
+    "D, C, A, B",
+    "D, B, C, A"
+   ],
+   "correct_answer": "D, C, B, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D جسر أكاشي كايكيو: 1991 م، C جسر البوابة الذهبية: 1280 م، B جسر ميناء سيدني: 503 م، A جسر البرج: 61 م.",
+   "hint": "A جسر البرج، B جسر ميناء سيدني، C جسر البوابة الذهبية، D جسر أكاشي كايكيو.",
+   "bonus": {
+    "question": "ما لقب جسر ميناء سيدني؟",
+    "options": [
+     "قوس قزح",
+     "القيثارة",
+     "علّاقة الملابس",
+     "المشط القديم"
+    ],
+    "correct_answer": "علّاقة الملابس",
+    "acceptable_answers": [],
+    "explanation": "جاءه اللقب من شكل قوسه."
+   }
+  }
+ },
+ {
+  "id": "P0001486",
+  "points": 400,
+  "subject": "Rank: gemstones by hardness",
+  "type": "multiple_choice",
+  "question": "Rank these gemstones from hardest to softest.",
+  "options": [
+   "B, D, C, A",
+   "C, B, D, A",
+   "B, D, A, C",
+   "B, C, D, A"
+  ],
+  "correct_answer": "B, D, C, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Diamond: 10 on the Mohs scale, D Topaz: 8, C Turquoise: 5 to 6, A Amber: 2 to 2.5.",
+  "hint": "A Amber, B Diamond, C Turquoise, D Topaz.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: amber is a stone that formed in volcanoes.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Amber is tree resin that turned to fossil over millions of years.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "uploaded with permission from User Lanzi by Ra'ike on de.wikipedia, Steve Jurvetson, Adrian Pingstone, Parent Géry",
+   "license": "CC BY-SA 3.0, CC BY 2.0, Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amber_Bernstein_many_stones.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "uploaded with permission from User Lanzi by Ra'ike on de.wikipedia",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Amber_Bernstein_many_stones.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Steve Jurvetson",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_synthetic_diamond.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Adrian Pingstone",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Turquoise.pebble.700pix.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Parent Géry",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Topaze,_quartz_fum%C3%A9_1.jpg"
+    }
+   ],
+   "file": "P0001486_b381c668.jpg"
+  },
+  "source": {
+   "title": "Mohs scale",
+   "url": "https://en.wikipedia.org/wiki/Mohs_scale"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:55",
+  "ar": {
+   "question": "رتّب هذه الأحجار الكريمة من الأصلب إلى الألين.",
+   "options": [
+    "B, D, C, A",
+    "C, B, D, A",
+    "B, D, A, C",
+    "B, C, D, A"
+   ],
+   "correct_answer": "B, D, C, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B الألماس: 10 على مقياس موس، D التوباز: 8، C الفيروز: من 5 إلى 6، A الكهرمان: من 2 إلى 2.5.",
+   "hint": "A الكهرمان، B الألماس، C الفيروز، D التوباز.",
+   "bonus": {
+    "question": "صح أم خطأ: الكهرمان حجر تكوّن في البراكين.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "الكهرمان راتنج أشجار تحجّر عبر ملايين السنين."
+   }
+  }
+ },
+ {
+  "id": "P0001487",
+  "points": 400,
+  "subject": "Rank: composers by birth",
+  "type": "multiple_choice",
+  "question": "Rank these composers by year of birth, earliest first.",
+  "options": [
+   "C, A, B, D",
+   "A, B, C, D",
+   "A, C, D, B",
+   "A, C, B, D"
+  ],
+  "correct_answer": "A, C, D, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Johann Sebastian Bach: 1685, C Wolfgang Amadeus Mozart: 1756, D Ludwig van Beethoven: 1770, B Frédéric Chopin: 1810.",
+  "hint": "A Johann Sebastian Bach, B Frédéric Chopin, C Wolfgang Amadeus Mozart, D Ludwig van Beethoven.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: Mozart was born in Vienna.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "He was born in Salzburg and moved to Vienna as an adult.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Elias Gottlob Haussmann, Louis-Auguste Bisson, Johann Nepomuk della Croce, Joseph Karl Stieler",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Elias Gottlob Haussmann",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Louis-Auguste Bisson",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg"
+    },
+    {
+     "label": "C",
+     "author": "Johann Nepomuk della Croce",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Joseph Karl Stieler",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg"
+    }
+   ],
+   "file": "P0001487_bb28a57c.jpg"
+  },
+  "source": {
+   "title": "Johann Sebastian Bach",
+   "url": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:55",
+  "ar": {
+   "question": "رتّب هؤلاء الموسيقيين حسب سنة الميلاد، من الأقدم إلى الأحدث.",
+   "options": [
+    "C, A, B, D",
+    "A, B, C, D",
+    "A, C, D, B",
+    "A, C, B, D"
+   ],
+   "correct_answer": "A, C, D, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A يوهان سباستيان باخ: 1685، C فولفغانغ أماديوس موزارت: 1756، D لودفيغ فان بيتهوفن: 1770، B فريدريك شوبان: 1810.",
+   "hint": "A يوهان سباستيان باخ، B فريدريك شوبان، C فولفغانغ أماديوس موزارت، D لودفيغ فان بيتهوفن.",
+   "bonus": {
+    "question": "صح أم خطأ: وُلد موزارت في فيينا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "وُلد في سالزبورغ وانتقل إلى فيينا شابًا."
+   }
+  }
+ },
+ {
+  "id": "P0001488",
+  "points": 400,
+  "subject": "Rank: rivers by length (cities)",
+  "type": "multiple_choice",
+  "question": "Each city lies on a famous river. Rank the four rivers by length, longest first.",
+  "options": [
+   "A, B, C, D",
+   "B, C, A, D",
+   "B, A, C, D",
+   "B, A, D, C"
+  ],
+  "correct_answer": "B, A, D, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Nile (Cairo): about 6,650 km, A Danube (Budapest): 2,850 km, D Rhine (Cologne): about 1,230 km, C Thames (London): 346 km.",
+  "hint": "A Danube (Budapest), B Nile (Cairo), C Thames (London), D Rhine (Cologne).",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Into which sea does the Danube flow?",
+   "options": [
+    "Black Sea",
+    "Adriatic Sea",
+    "Baltic Sea",
+    "North Sea"
+   ],
+   "correct_answer": "Black Sea",
+   "acceptable_answers": [],
+   "explanation": "It reaches the Black Sea through a large delta in Romania.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Visions of Domino, Wael El Sisi, Ilya Grigorik, Martin Falbisoner",
+   "license": "CC BY 2.0, CC BY-SA 3.0, CC BY-SA 4.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:View_from_Gell%C3%A9rt_Hill_to_the_Danube,_Hungary_-_Budapest_(28493220635).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Visions of Domino",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:View_from_Gell%C3%A9rt_Hill_to_the_Danube,_Hungary_-_Budapest_(28493220635).jpg"
+    },
+    {
+     "label": "B",
+     "author": "Wael El Sisi",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Cairo_From_Tower_(cropped).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Ilya Grigorik",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg"
+    },
+    {
+     "label": "D",
+     "author": "Martin Falbisoner",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Kranh%C3%A4user_Cologne,_April_2018_-01.jpg"
+    }
+   ],
+   "file": "P0001488_21df051b.jpg"
+  },
+  "source": {
+   "title": "Danube",
+   "url": "https://en.wikipedia.org/wiki/Danube"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:55",
+  "ar": {
+   "question": "كل مدينة تقع على نهر مشهور. رتّب الأنهار الأربعة حسب الطول، من الأطول إلى الأقصر.",
+   "options": [
+    "A, B, C, D",
+    "B, C, A, D",
+    "B, A, C, D",
+    "B, A, D, C"
+   ],
+   "correct_answer": "B, A, D, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B النيل (القاهرة): نحو 6650 كم، A الدانوب (بودابست): 2850 كم، D الراين (كولونيا): نحو 1230 كم، C التايمز (لندن): 346 كم.",
+   "hint": "A الدانوب (بودابست)، B النيل (القاهرة)، C التايمز (لندن)، D الراين (كولونيا).",
+   "bonus": {
+    "question": "في أي بحر يصب نهر الدانوب؟",
+    "options": [
+     "البحر الأسود",
+     "البحر الأدرياتيكي",
+     "بحر البلطيق",
+     "بحر الشمال"
+    ],
+    "correct_answer": "البحر الأسود",
+    "acceptable_answers": [],
+    "explanation": "يصل إلى البحر الأسود عبر دلتا كبيرة في رومانيا."
+   }
+  }
+ },
+ {
+  "id": "P0001489",
+  "points": 400,
+  "subject": "Rank: sports balls by weight",
+  "type": "multiple_choice",
+  "question": "Rank these balls by their official weight, heaviest first.",
+  "options": [
+   "C, D, B, A",
+   "C, D, A, B",
+   "D, C, A, B",
+   "C, B, A, D"
+  ],
+  "correct_answer": "C, D, B, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Football: 410 to 450 g, D Cricket ball: about 160 g, B Tennis ball: about 58 g, A Golf ball: at most 46 g.",
+  "hint": "A Golf ball, B Tennis ball, C Football, D Cricket ball.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is at the centre of a cricket ball?",
+   "options": [
+    "Cork",
+    "Rubber",
+    "Wood",
+    "Air"
+   ],
+   "correct_answer": "Cork",
+   "acceptable_answers": [],
+   "explanation": "The cork core is wound with string and covered with leather.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Lotus Head from Johannesburg, Gauteng, South Africa, Miscellaneous contributor, OhanaUnited Talk page, Unknown",
+   "license": "CC BY-SA 3.0, CC0, CC BY-SA 4.0, CC BY 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Golfball.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Lotus Head from Johannesburg, Gauteng, South Africa",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Golfball.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Miscellaneous contributor",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Closeup_of_a_tennis_ball_(2).jpg"
+    },
+    {
+     "label": "C",
+     "author": "OhanaUnited Talk page",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Adidas_Trionda_ball.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Unknown",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Cricket-ball-red-madeinaustralia.jpg"
+    }
+   ],
+   "file": "P0001489_6af084d4.jpg"
+  },
+  "source": {
+   "title": "Cricket ball",
+   "url": "https://en.wikipedia.org/wiki/Cricket_ball"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:55",
+  "ar": {
+   "question": "رتّب هذه الكرات حسب وزنها الرسمي، من الأثقل إلى الأخف.",
+   "options": [
+    "C, D, B, A",
+    "C, D, A, B",
+    "D, C, A, B",
+    "C, B, A, D"
+   ],
+   "correct_answer": "C, D, B, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C كرة القدم: من 410 إلى 450 غرامًا، D كرة الكريكيت: نحو 160 غرامًا، B كرة التنس: نحو 58 غرامًا، A كرة الغولف: 46 غرامًا على الأكثر.",
+   "hint": "A كرة الغولف، B كرة التنس، C كرة القدم، D كرة الكريكيت.",
+   "bonus": {
+    "question": "ماذا يوجد في قلب كرة الكريكيت؟",
+    "options": [
+     "الفلين",
+     "المطاط",
+     "الخشب",
+     "الهواء"
+    ],
+    "correct_answer": "الفلين",
+    "acceptable_answers": [],
+    "explanation": "قلبها من الفلين يُلف بالخيط ويُغطى بالجلد."
+   }
+  }
+ },
+ {
+  "id": "P0001490",
+  "points": 400,
+  "subject": "Rank: giant statues by height",
+  "type": "multiple_choice",
+  "question": "Rank these statues by height, tallest first. The pedestal does not count.",
+  "options": [
+   "C, A, D, B",
+   "C, A, B, D",
+   "A, C, D, B",
+   "C, D, A, B"
+  ],
+  "correct_answer": "C, A, B, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: C Statue of Unity: 182 m, A The Motherland Calls: about 85 m with its sword, B Statue of Liberty: 46 m, D Christ the Redeemer: 30 m.",
+  "hint": "A The Motherland Calls, B Statue of Liberty, C Statue of Unity, D Christ the Redeemer.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: the Statue of Unity in India shows Mahatma Gandhi.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It shows Sardar Patel, the first deputy prime minister of independent India.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "VladFedotov, Elcobbola, Snehrashmi, Artyominc",
+   "license": "CC BY-SA 4.0, Public domain, CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4._%D0%9C%D0%B0%D0%BC%D0%B5%D0%B2_%D0%BA%D1%83%D1%80%D0%B3%D0%B0%D0%BD._%D0%A0%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0-%D0%BC%D0%B0%D1%82%D1%8C_%D0%B7%D0%BE%D0%B2%D0%B5%D1%82.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "VladFedotov",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4._%D0%9C%D0%B0%D0%BC%D0%B5%D0%B2_%D0%BA%D1%83%D1%80%D0%B3%D0%B0%D0%BD._%D0%A0%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0-%D0%BC%D0%B0%D1%82%D1%8C_%D0%B7%D0%BE%D0%B2%D0%B5%D1%82.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Elcobbola",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_7.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Snehrashmi",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Unity.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Artyominc",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Christ_on_Corcovado_mountain.JPG"
+    }
+   ],
+   "file": "P0001490_d5b4ae7e.jpg"
+  },
+  "source": {
+   "title": "Statue of Unity",
+   "url": "https://en.wikipedia.org/wiki/Statue_of_Unity"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:55",
+  "ar": {
+   "question": "رتّب هذه التماثيل حسب الارتفاع من الأعلى إلى الأقصر، دون حساب القاعدة.",
+   "options": [
+    "C, A, D, B",
+    "C, A, B, D",
+    "A, C, D, B",
+    "C, D, A, B"
+   ],
+   "correct_answer": "C, A, B, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C تمثال الوحدة: 182 م، A تمثال «الوطن الأم ينادي»: نحو 85 م مع السيف، B تمثال الحرية: 46 م، D تمثال المسيح الفادي: 30 م.",
+   "hint": "A تمثال «الوطن الأم ينادي»، B تمثال الحرية، C تمثال الوحدة، D تمثال المسيح الفادي.",
+   "bonus": {
+    "question": "صح أم خطأ: تمثال الوحدة في الهند هو للمهاتما غاندي.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "هو تمثال سردار باتيل، أول نائب لرئيس وزراء الهند المستقلة."
+   }
+  }
+ },
+ {
+  "id": "P0001491",
+  "points": 400,
+  "subject": "Rank: giant wheels by height",
+  "type": "multiple_choice",
+  "question": "Rank these giant wheels from tallest to shortest.",
+  "options": [
+   "A, B, D, C",
+   "A, D, B, C",
+   "D, C, A, B",
+   "A, D, C, B"
+  ],
+  "correct_answer": "A, D, C, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Ain Dubai: 250 m, D Singapore Flyer: 165 m, C London Eye: 135 m, B Riesenrad in Vienna: 65 m.",
+  "hint": "A Ain Dubai, B Riesenrad in Vienna, C London Eye, D Singapore Flyer.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In 2014 the Singapore Flyer lost its title of tallest wheel to a wheel in which city?",
+   "options": [
+    "Las Vegas",
+    "Tokyo",
+    "Beijing",
+    "Orlando"
+   ],
+   "correct_answer": "Las Vegas",
+   "acceptable_answers": [],
+   "explanation": "The High Roller in Las Vegas is 167.6 metres tall.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "anoldent, Thomas Ledl, Khamtran, DvTor8303",
+   "license": "CC BY-SA 2.0, CC BY-SA 4.0, CC BY-SA 3.0, CC0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2022_Ain_Dubai_6_(51824167326).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "anoldent",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:2022_Ain_Dubai_6_(51824167326).jpg"
+    },
+    {
+     "label": "B",
+     "author": "Thomas Ledl",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Wien_Riesenrad.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Khamtran",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:London-Eye-2009.JPG"
+    },
+    {
+     "label": "D",
+     "author": "DvTor8303",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Singapore_Flyer_20250903.jpg"
+    }
+   ],
+   "file": "P0001491_a051d05f.jpg"
+  },
+  "source": {
+   "title": "Ain Dubai",
+   "url": "https://en.wikipedia.org/wiki/Ain_Dubai"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:55",
+  "ar": {
+   "question": "رتّب هذه العجلات الدوّارة العملاقة من الأعلى إلى الأقصر.",
+   "options": [
+    "A, B, D, C",
+    "A, D, B, C",
+    "D, C, A, B",
+    "A, D, C, B"
+   ],
+   "correct_answer": "A, D, C, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A عين دبي: 250 م، D سنغافورة فلاير: 165 م، C عين لندن: 135 م، B عجلة ريزنراد في فيينا: 65 م.",
+   "hint": "A عين دبي، B عجلة ريزنراد في فيينا، C عين لندن، D سنغافورة فلاير.",
+   "bonus": {
+    "question": "في عام 2014 فقدت سنغافورة فلاير لقب أعلى عجلة لصالح عجلة في أي مدينة؟",
+    "options": [
+     "لاس فيغاس",
+     "طوكيو",
+     "بكين",
+     "أورلاندو"
+    ],
+    "correct_answer": "لاس فيغاس",
+    "acceptable_answers": [],
+    "explanation": "يبلغ ارتفاع «هاي رولر» في لاس فيغاس 167.6 مترًا."
+   }
+  }
+ },
+ {
+  "id": "P0001492",
+  "points": 400,
+  "subject": "Rank: tech founders' companies by age",
+  "type": "multiple_choice",
+  "question": "Each man helped to found a famous company. Rank the four companies from oldest to newest.",
+  "options": [
+   "D, C, A, B",
+   "D, A, B, C",
+   "A, D, B, C",
+   "D, A, C, B"
+  ],
+  "correct_answer": "D, A, B, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Steve Jobs (Apple): 1976, A Jeff Bezos (Amazon): 1994, B Larry Page (Google): 1998, C Mark Zuckerberg (Facebook): 2004.",
+  "hint": "A Jeff Bezos (Amazon), B Larry Page (Google), C Mark Zuckerberg (Facebook), D Steve Jobs (Apple).",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What did Amazon sell when it started?",
+   "options": [
+    "Music CDs",
+    "Books",
+    "Toys",
+    "Computers"
+   ],
+   "correct_answer": "Books",
+   "acceptable_answers": [],
+   "explanation": "Amazon began as an online bookstore.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Seattle City Council from Seattle, Stansfield PL, Anthony Quintano from Honolulu, HI, United States, Matthew Yohe ( talk )",
+   "license": "CC BY 2.0, CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jeff_Bezos_at_Amazon_Spheres_Grand_Opening_in_Seattle_-_2018_(39074799225)_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Seattle City Council from Seattle",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Jeff_Bezos_at_Amazon_Spheres_Grand_Opening_in_Seattle_-_2018_(39074799225)_(cropped).jpg"
+    },
+    {
+     "label": "B",
+     "author": "Stansfield PL",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Larry_Page_in_the_European_Parliament,_17.06.2009_(cropped_2).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Anthony Quintano from Honolulu, HI, United States",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_F8_2018_Keynote_(cropped_2).jpg"
+    },
+    {
+     "label": "D",
+     "author": "Matthew Yohe ( talk )",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_Headshot_2010-CROP.jpg"
+    }
+   ],
+   "file": "P0001492_96676eea.jpg"
+  },
+  "source": {
+   "title": "Jeff Bezos",
+   "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:56",
+  "ar": {
+   "question": "شارك كل رجل منهم في تأسيس شركة مشهورة. رتّب الشركات الأربع من الأقدم إلى الأحدث.",
+   "options": [
+    "D, C, A, B",
+    "D, A, B, C",
+    "A, D, B, C",
+    "D, A, C, B"
+   ],
+   "correct_answer": "D, A, B, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D ستيف جوبز (آبل): 1976، A جيف بيزوس (أمازون): 1994، B لاري بيج (غوغل): 1998، C مارك زوكربيرغ (فيسبوك): 2004.",
+   "hint": "A جيف بيزوس (أمازون)، B لاري بيج (غوغل)، C مارك زوكربيرغ (فيسبوك)، D ستيف جوبز (آبل).",
+   "bonus": {
+    "question": "ماذا كانت أمازون تبيع عند انطلاقها؟",
+    "options": [
+     "الأقراص الموسيقية",
+     "الكتب",
+     "الألعاب",
+     "الحواسيب"
+    ],
+    "correct_answer": "الكتب",
+    "acceptable_answers": [],
+    "explanation": "بدأت أمازون متجرًا للكتب على الإنترنت."
+   }
+  }
+ },
+ {
+  "id": "P0001493",
+  "points": 500,
+  "subject": "Rank: metals by density",
+  "type": "multiple_choice",
+  "question": "Imagine a cube of the same size of each metal. Rank the metals from heaviest to lightest.",
+  "options": [
+   "B, C, D, A",
+   "B, A, D, C",
+   "B, A, C, D",
+   "A, C, B, D"
+  ],
+  "correct_answer": "B, A, C, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: B Gold: 19.3 g per cm³, A Mercury: 13.5, C Lead: 11.3, D Iron: 7.9.",
+  "hint": "A Mercury, B Gold, C Lead, D Iron.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The chemical symbol Pb comes from the Latin name of which metal?",
+   "options": [
+    "Platinum",
+    "Mercury",
+    "Lead",
+    "Iron"
+   ],
+   "correct_answer": "Lead",
+   "acceptable_answers": [],
+   "explanation": "The Latin word is plumbum.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Alby ( talk ), Szaaman, User:Raboe001, Andrey Butko",
+   "license": "CC BY-SA 3.0, Public domain, CC BY-SA 2.5",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pound-coin-floating-in-mercury.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Alby ( talk )",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pound-coin-floating-in-mercury.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Szaaman",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Gold_bullion_2.jpg"
+    },
+    {
+     "label": "C",
+     "author": "User:Raboe001",
+     "license": "CC BY-SA 2.5",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Angeln_zubehoer_grundblei_01.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Andrey Butko",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:2011-09-17._%D0%9A%D1%83%D0%B7%D0%BD%D0%B5%D1%87%D0%BD%D1%8B%D0%B9_%D1%84%D0%B5%D1%81%D1%82%D0%B8%D0%B2%D0%B0%D0%BB%D1%8C_%D0%B2_%D0%94%D0%BE%D0%BD%D0%B5%D1%86%D0%BA%D0%B5_286.jpg"
+    }
+   ],
+   "file": "P0001493_c5bd9358.jpg"
+  },
+  "source": {
+   "title": "Density",
+   "url": "https://en.wikipedia.org/wiki/Density"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:56",
+  "ar": {
+   "question": "تخيّل مكعبًا بالحجم نفسه من كل معدن. رتّب المعادن من الأثقل إلى الأخف.",
+   "options": [
+    "B, C, D, A",
+    "B, A, D, C",
+    "B, A, C, D",
+    "A, C, B, D"
+   ],
+   "correct_answer": "B, A, C, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B الذهب: 19.3 غ لكل سم³، A الزئبق: 13.5، C الرصاص: 11.3، D الحديد: 7.9.",
+   "hint": "A الزئبق، B الذهب، C الرصاص، D الحديد.",
+   "bonus": {
+    "question": "الرمز الكيميائي Pb مأخوذ من الاسم اللاتيني لأي معدن؟",
+    "options": [
+     "البلاتين",
+     "الزئبق",
+     "الرصاص",
+     "الحديد"
+    ],
+    "correct_answer": "الرصاص",
+    "acceptable_answers": [],
+    "explanation": "الكلمة اللاتينية هي «بلومبوم»."
+   }
+  }
+ },
+ {
+  "id": "P0001494",
+  "points": 500,
+  "subject": "Rank: Ferraris by age",
+  "type": "multiple_choice",
+  "question": "Rank these Ferrari models from oldest to newest.",
+  "options": [
+   "C, D, A, B",
+   "D, C, B, A",
+   "C, A, B, D",
+   "C, D, B, A"
+  ],
+  "correct_answer": "C, D, A, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: C 250 GTO: 1962, D Testarossa: 1984, A F50: 1995, B Enzo: 2002.",
+  "hint": "A F50, B Enzo, C 250 GTO, D Testarossa.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: more than a thousand 250 GTOs were built.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Only 36 were made, which is why they sell for tens of millions of dollars.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "MrWalkr, Axion23, Alexander Migl",
+   "license": "CC BY-SA 4.0, CC BY 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1999_Ferrari_F50.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "MrWalkr",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:1999_Ferrari_F50.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Axion23",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Orange_Enzo_Ferrari_(7191948164).jpg"
+    },
+    {
+     "label": "C",
+     "author": "MrWalkr",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:1962_Ferrari_250_GTO_SP25.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Alexander Migl",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa_IMG_3043.jpg"
+    }
+   ],
+   "file": "P0001494_a21a847e.jpg"
+  },
+  "source": {
+   "title": "Ferrari 250 GTO",
+   "url": "https://en.wikipedia.org/wiki/Ferrari_250_GTO"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:56",
+  "ar": {
+   "question": "رتّب طرازات فيراري هذه من الأقدم إلى الأحدث.",
+   "options": [
+    "C, D, A, B",
+    "D, C, B, A",
+    "C, A, B, D",
+    "C, D, B, A"
+   ],
+   "correct_answer": "C, D, A, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C 250 جي تي أو: 1962، D تيستاروسا: 1984، A إف 50: 1995، B إنزو: 2002.",
+   "hint": "A إف 50، B إنزو، C 250 جي تي أو، D تيستاروسا.",
+   "bonus": {
+    "question": "صح أم خطأ: صُنعت أكثر من ألف سيارة من طراز 250 جي تي أو.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "صُنعت 36 سيارة فقط، ولهذا تُباع بعشرات ملايين الدولارات."
+   }
+  }
+ },
+ {
+  "id": "P0001495",
+  "points": 500,
+  "subject": "Rank: rockets by height",
+  "type": "multiple_choice",
+  "question": "Rank these rockets by their height on the launch pad, tallest first.",
+  "options": [
+   "D, B, A, C",
+   "D, C, B, A",
+   "B, D, A, C",
+   "D, B, C, A"
+  ],
+  "correct_answer": "D, B, C, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Saturn V: 111 m, B Falcon 9: 70 m, C Space Shuttle: 56 m, A Vostok: 38 m.",
+  "hint": "A Vostok, B Falcon 9, C Space Shuttle, D Saturn V.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many Saturn V rockets were launched?",
+   "options": [
+    "6",
+    "13",
+    "28",
+    "45"
+   ],
+   "correct_answer": "13",
+   "acceptable_answers": [],
+   "explanation": "All 13 were launched from Florida between 1967 and 1973.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Sergei Arssenev, SpaceX Photos, NASA",
+   "license": "CC BY-SA 4.0, CC0, Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Semyorka_Rocket_R7_by_Sergei_Korolyov_in_VDNH_Ostankino_RAF0540.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Sergei Arssenev",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Semyorka_Rocket_R7_by_Sergei_Korolyov_in_VDNH_Ostankino_RAF0540.jpg"
+    },
+    {
+     "label": "B",
+     "author": "SpaceX Photos",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source_url": "https://commons.wikimedia.org/wiki/File:ORBCOMM-2_(23802549782).jpg"
+    },
+    {
+     "label": "C",
+     "author": "NASA",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_launching.jpg"
+    },
+    {
+     "label": "D",
+     "author": "NASA",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_4_Launch_-_GPN-2000-000044.jpg"
+    }
+   ],
+   "file": "P0001495_8cb2199c.jpg"
+  },
+  "source": {
+   "title": "Saturn V",
+   "url": "https://en.wikipedia.org/wiki/Saturn_V"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:56",
+  "ar": {
+   "question": "رتّب هذه الصواريخ حسب ارتفاعها على منصة الإطلاق، من الأعلى إلى الأقصر.",
+   "options": [
+    "D, B, A, C",
+    "D, C, B, A",
+    "B, D, A, C",
+    "D, B, C, A"
+   ],
+   "correct_answer": "D, B, C, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D ساتورن 5: 111 م، B فالكون 9: 70 م، C مكوك الفضاء: 56 م، A فوستوك: 38 م.",
+   "hint": "A فوستوك، B فالكون 9، C مكوك الفضاء، D ساتورن 5.",
+   "bonus": {
+    "question": "كم صاروخًا من طراز ساتورن 5 أُطلق؟",
+    "options": [
+     "6",
+     "13",
+     "28",
+     "45"
+    ],
+    "correct_answer": "13",
+    "acceptable_answers": [],
+    "explanation": "أُطلقت الصواريخ الثلاثة عشر كلها من فلوريدا بين 1967 و1973."
+   }
+  }
+ },
+ {
+  "id": "P0001496",
+  "points": 500,
+  "subject": "Rank: moons by size",
+  "type": "multiple_choice",
+  "question": "These moons are not shown at the same scale. Rank them by diameter, largest first.",
+  "options": [
+   "A, C, B, D",
+   "B, A, D, C",
+   "A, B, D, C",
+   "A, B, C, D"
+  ],
+  "correct_answer": "A, B, D, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Titan (Saturn): about 5,150 km, B Our Moon: 3,474 km, D Triton (Neptune): about 2,707 km, C Enceladus (Saturn): about 500 km.",
+  "hint": "A Titan (Saturn), B Our Moon, C Enceladus (Saturn), D Triton (Neptune).",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: Triton circles Neptune in the opposite direction to the planet's spin.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It is the only large moon in the Solar System that does so.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "NASA/JPL/Space Science Institute, Luc Viatour, NASA/JPL/USGS, NASA / Ted Stryk",
+   "license": "Public domain, CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Titan_globe.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "NASA/JPL/Space Science Institute",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Titan_globe.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Luc Viatour",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Full_Moon_Luc_Viatour.jpg"
+    },
+    {
+     "label": "C",
+     "author": "NASA/JPL/USGS",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Enceladus_from_Voyager.jpg"
+    },
+    {
+     "label": "D",
+     "author": "NASA / Ted Stryk",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Triton_color_global_view.jpg"
+    }
+   ],
+   "file": "P0001496_0e09ed5f.jpg"
+  },
+  "source": {
+   "title": "Titan (moon)",
+   "url": "https://en.wikipedia.org/wiki/Titan_(moon)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:56",
+  "ar": {
+   "question": "هذه الأقمار ليست معروضة بالمقياس نفسه. رتّبها حسب القطر، من الأكبر إلى الأصغر.",
+   "options": [
+    "A, C, B, D",
+    "B, A, D, C",
+    "A, B, D, C",
+    "A, B, C, D"
+   ],
+   "correct_answer": "A, B, D, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A تيتان (زحل): نحو 5150 كم، B قمر الأرض: 3474 كم، D ترايتون (نبتون): نحو 2707 كم، C إنسيلادوس (زحل): نحو 500 كم.",
+   "hint": "A تيتان (زحل)، B قمر الأرض، C إنسيلادوس (زحل)، D ترايتون (نبتون).",
+   "bonus": {
+    "question": "صح أم خطأ: يدور ترايتون حول نبتون بعكس اتجاه دوران الكوكب حول نفسه.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "هو القمر الكبير الوحيد في المجموعة الشمسية الذي يفعل ذلك."
+   }
+  }
+ },
+ {
+  "id": "P0001497",
+  "points": 500,
+  "subject": "Rank: cities by altitude",
+  "type": "multiple_choice",
+  "question": "Rank these cities by their height above sea level, highest first.",
+  "options": [
+   "B, C, D, A",
+   "C, B, D, A",
+   "C, D, B, A",
+   "C, B, A, D"
+  ],
+  "correct_answer": "C, B, D, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: C La Paz: about 3,650 m, B Sanaa: about 2,300 m, D Johannesburg: about 1,750 m, A Madrid: about 660 m.",
+  "hint": "A Madrid, B Sanaa, C La Paz, D Johannesburg.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which large lake lies north-west of La Paz?",
+   "options": [
+    "Lake Victoria",
+    "Lake Titicaca",
+    "Lake Maracaibo",
+    "Lake Nicaragua"
+   ],
+   "correct_answer": "Lake Titicaca",
+   "acceptable_answers": [],
+   "explanation": "Lake Titicaca lies less than 70 km from the city.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Felipe Gabaldón, Dan from Brussels, Europe, Parallelepiped09, Mark Hillary",
+   "license": "CC BY 2.0, CC BY-SA 2.0, CC BY-SA 4.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_(Madrid)_1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Felipe Gabaldón",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_(Madrid)_1.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Dan from Brussels, Europe",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sana%27a_(2286825748).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Parallelepiped09",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Vista_del_centro_de_La_Paz.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Mark Hillary",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Johannesburg_skyline_2017.jpg"
+    }
+   ],
+   "file": "P0001497_ecc8efff.jpg"
+  },
+  "source": {
+   "title": "La Paz",
+   "url": "https://en.wikipedia.org/wiki/La_Paz"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:56",
+  "ar": {
+   "question": "رتّب هذه المدن حسب ارتفاعها عن سطح البحر، من الأعلى إلى الأخفض.",
+   "options": [
+    "B, C, D, A",
+    "C, B, D, A",
+    "C, D, B, A",
+    "C, B, A, D"
+   ],
+   "correct_answer": "C, B, D, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: C لاباز: نحو 3650 م، B صنعاء: نحو 2300 م، D جوهانسبرغ: نحو 1750 م، A مدريد: نحو 660 م.",
+   "hint": "A مدريد، B صنعاء، C لاباز، D جوهانسبرغ.",
+   "bonus": {
+    "question": "أي بحيرة كبيرة تقع شمال غرب لاباز؟",
+    "options": [
+     "بحيرة فيكتوريا",
+     "بحيرة تيتيكاكا",
+     "بحيرة ماراكايبو",
+     "بحيرة نيكاراغوا"
+    ],
+    "correct_answer": "بحيرة تيتيكاكا",
+    "acceptable_answers": [],
+    "explanation": "تبعد بحيرة تيتيكاكا عن المدينة أقل من 70 كم."
+   }
+  }
+ },
+ {
+  "id": "P0001498",
+  "points": 500,
+  "subject": "Rank: divers of the sea by depth",
+  "type": "multiple_choice",
+  "question": "Rank these animals by the deepest dive ever recorded, deepest first.",
+  "options": [
+   "D, C, B, A",
+   "C, D, A, B",
+   "D, A, C, B",
+   "D, C, A, B"
+  ],
+  "correct_answer": "D, C, A, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Cuvier's beaked whale: 2,992 m, C Southern elephant seal: 2,388 m, A Leatherback turtle: about 1,280 m, B Emperor penguin: 564 m.",
+  "hint": "A Leatherback turtle, B Emperor penguin, C Southern elephant seal, D Cuvier's beaked whale.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How long was the longest recorded dive of a Cuvier's beaked whale?",
+   "options": [
+    "22 minutes",
+    "52 minutes",
+    "112 minutes",
+    "222 minutes"
+   ],
+   "correct_answer": "222 minutes",
+   "acceptable_answers": [],
+   "explanation": "That is more than three and a half hours on one breath.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "U.S. Fish and Wildlife Service Southeast Region, This illustration was made by Samuel Blanc . If you plan on using it, an email to samuel @ sblanc.com would be greatly a, Antoine Lamielle, Jörg Mazur",
+   "license": "Public domain, CC BY-SA 3.0, CC BY-SA 4.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leatherback_sea_turtle_Tinglar,_USVI_(5839996547).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "U.S. Fish and Wildlife Service Southeast Region",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Leatherback_sea_turtle_Tinglar,_USVI_(5839996547).jpg"
+    },
+    {
+     "label": "B",
+     "author": "This illustration was made by Samuel Blanc . If you plan on using it, an email to samuel @ sblanc.com would be greatly a",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Emperor_Penguin_Manchot_empereur.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Antoine Lamielle",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:2020-11_Kerguelen_Islands_-_Southern_elephant_seal_30.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Jörg Mazur",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ziphius_carvirostris.jpg"
+    }
+   ],
+   "file": "P0001498_b89be869.jpg"
+  },
+  "source": {
+   "title": "Cuvier's beaked whale",
+   "url": "https://en.wikipedia.org/wiki/Cuvier%27s_beaked_whale"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:56",
+  "ar": {
+   "question": "رتّب هذه الحيوانات حسب أعمق غوصة سُجلت لها، من الأعمق إلى الأقل عمقًا.",
+   "options": [
+    "D, C, B, A",
+    "C, D, A, B",
+    "D, A, C, B",
+    "D, C, A, B"
+   ],
+   "correct_answer": "D, C, A, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D حوت كوفييه المنقاري: 2992 م، C فيل البحر الجنوبي: 2388 م، A السلحفاة جلدية الظهر: نحو 1280 م، B البطريق الإمبراطور: 564 م.",
+   "hint": "A السلحفاة جلدية الظهر، B البطريق الإمبراطور، C فيل البحر الجنوبي، D حوت كوفييه المنقاري.",
+   "bonus": {
+    "question": "كم دامت أطول غوصة مسجلة لحوت كوفييه المنقاري؟",
+    "options": [
+     "22 دقيقة",
+     "52 دقيقة",
+     "112 دقيقة",
+     "222 دقيقة"
+    ],
+    "correct_answer": "222 دقيقة",
+    "acceptable_answers": [],
+    "explanation": "أي أكثر من ثلاث ساعات ونصف بنفَس واحد."
+   }
+  }
+ },
+ {
+  "id": "P0001499",
+  "points": 500,
+  "subject": "Rank: famous ships by launch",
+  "type": "multiple_choice",
+  "question": "Rank these ships by the year they were launched, oldest first.",
+  "options": [
+   "B, D, C, A",
+   "B, C, D, A",
+   "B, D, A, C",
+   "C, B, D, A"
+  ],
+  "correct_answer": "B, D, C, A",
+  "acceptable_answers": [],
+  "explanation": "Right order: B HMS Victory: 1765, D Cutty Sark: 1869, C Titanic: 1911, A Queen Elizabeth 2: 1967.",
+  "hint": "A Queen Elizabeth 2, B HMS Victory, C Titanic, D Cutty Sark.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was the Cutty Sark built to carry from China?",
+   "options": [
+    "Silk",
+    "Tea",
+    "Rice",
+    "Porcelain"
+   ],
+   "correct_answer": "Tea",
+   "acceptable_answers": [],
+   "explanation": "She was one of the last and fastest tea clippers.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "663highland, User:Cimosteve (modified by MARC912374 ), Unknown author Unknown author, Ethan Doyle White",
+   "license": "CC BY 2.5, CC0, Public domain, CC BY-SA 4.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Osaka_RMS_Queen_Elizabeth2_06bs.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "663highland",
+     "license": "CC BY 2.5",
+     "license_url": "https://creativecommons.org/licenses/by/2.5",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Osaka_RMS_Queen_Elizabeth2_06bs.jpg"
+    },
+    {
+     "label": "B",
+     "author": "User:Cimosteve (modified by MARC912374 )",
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source_url": "https://commons.wikimedia.org/wiki/File:HMSVictoryPortsmouthEngland_(version_2).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Unknown author Unknown author",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_sea_trials_April_2,_1912.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Ethan Doyle White",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Northeast_View_of_the_Cutty_Sark_in_Greenwich.jpg"
+    }
+   ],
+   "file": "P0001499_386fd9b0.jpg"
+  },
+  "source": {
+   "title": "Cutty Sark",
+   "url": "https://en.wikipedia.org/wiki/Cutty_Sark"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:56",
+  "ar": {
+   "question": "رتّب هذه السفن حسب سنة إنزالها إلى الماء، من الأقدم إلى الأحدث.",
+   "options": [
+    "B, D, C, A",
+    "B, C, D, A",
+    "B, D, A, C",
+    "C, B, D, A"
+   ],
+   "correct_answer": "B, D, C, A",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: B فيكتوري: 1765، D كاتي سارك: 1869، C تيتانيك: 1911، A الملكة إليزابيث 2: 1967.",
+   "hint": "A الملكة إليزابيث 2، B فيكتوري، C تيتانيك، D كاتي سارك.",
+   "bonus": {
+    "question": "ما البضاعة التي بُنيت كاتي سارك لنقلها من الصين؟",
+    "options": [
+     "الحرير",
+     "الشاي",
+     "الأرز",
+     "الخزف"
+    ],
+    "correct_answer": "الشاي",
+    "acceptable_answers": [],
+    "explanation": "كانت من آخر سفن الشاي الشراعية وأسرعها."
+   }
+  }
+ },
+ {
+  "id": "P0001500",
+  "points": 500,
+  "subject": "Rank: ship canals by length",
+  "type": "multiple_choice",
+  "question": "Rank these ship canals by length, longest first.",
+  "options": [
+   "D, B, A, C",
+   "A, D, C, B",
+   "A, D, B, C",
+   "A, B, D, C"
+  ],
+  "correct_answer": "A, D, B, C",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Suez Canal: 193 km, D Kiel Canal: 98 km, B Panama Canal: 82 km, C Corinth Canal: 6.4 km.",
+  "hint": "A Suez Canal, B Panama Canal, C Corinth Canal, D Kiel Canal.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: ships on the Suez Canal pass through no locks at all.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The seas at both ends are almost level, so the water flows freely.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "AashayBaindur, User:Stan Shebs, Winston Cooke, Ichwarsnur",
+   "license": "CC BY-SA 3.0, CC BY-SA 4.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Capesize_bulk_carrier_at_Suez_Canal_Bridge.JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "AashayBaindur",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Capesize_bulk_carrier_at_Suez_Canal_Bridge.JPG"
+    },
+    {
+     "label": "B",
+     "author": "User:Stan Shebs",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Panama_Canal_Gatun_Locks.jpg"
+    },
+    {
+     "label": "C",
+     "author": "Winston Cooke",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Corinth_Canal_in_Greece.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Ichwarsnur",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Kiel_Holtenau_Leuchtturm_Luftbildaufnahme_Schleuse.jpg"
+    }
+   ],
+   "file": "P0001500_979b103d.jpg"
+  },
+  "source": {
+   "title": "Suez Canal",
+   "url": "https://en.wikipedia.org/wiki/Suez_Canal"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:56",
+  "ar": {
+   "question": "رتّب هذه القنوات الملاحية حسب الطول، من الأطول إلى الأقصر.",
+   "options": [
+    "D, B, A, C",
+    "A, D, C, B",
+    "A, D, B, C",
+    "A, B, D, C"
+   ],
+   "correct_answer": "A, D, B, C",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A قناة السويس: 193 كم، D قناة كييل: 98 كم، B قناة بنما: 82 كم، C قناة كورنث: 6.4 كم.",
+   "hint": "A قناة السويس، B قناة بنما، C قناة كورنث، D قناة كييل.",
+   "bonus": {
+    "question": "صح أم خطأ: لا تمر السفن في قناة السويس بأي أهوسة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "مستوى البحرين عند طرفيها متقارب، فتجري المياه فيها بحرية."
+   }
+  }
+ },
+ {
+  "id": "P0001501",
+  "points": 500,
+  "subject": "Rank: modern buildings by opening",
+  "type": "multiple_choice",
+  "question": "Rank these modern buildings by the year they opened, oldest first.",
+  "options": [
+   "D, A, B, C",
+   "D, A, C, B",
+   "A, D, C, B",
+   "D, C, B, A"
+  ],
+  "correct_answer": "D, A, C, B",
+  "acceptable_answers": [],
+  "explanation": "Right order: D Sydney Opera House: 1973, A Louvre Pyramid (Paris): 1989, C Guggenheim Museum (Bilbao): 1997, B The Gherkin (London): 2004.",
+  "hint": "A Louvre Pyramid (Paris), B The Gherkin (London), C Guggenheim Museum (Bilbao), D Sydney Opera House.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who designed the Guggenheim Museum in Bilbao?",
+   "options": [
+    "Zaha Hadid",
+    "Norman Foster",
+    "Renzo Piano",
+    "Frank Gehry"
+   ],
+   "correct_answer": "Frank Gehry",
+   "acceptable_answers": [],
+   "explanation": "The Canadian-American architect Frank Gehry designed it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Benh LIEU SONG ( Flickr ), Paste at English Wikipedia, Georges Jansoone, Mfield , Matthew Field, http://www.photography.mattfield.com",
+   "license": "CC BY-SA 4.0, Public domain, CC BY 2.5, CC BY-SA 3.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Louvre_Courtyard,_Looking_West.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Benh LIEU SONG ( Flickr )",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Louvre_Courtyard,_Looking_West.jpg"
+    },
+    {
+     "label": "B",
+     "author": "Paste at English Wikipedia",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:30_St_Mary_Axe,_%27Gherkin%27.JPG"
+    },
+    {
+     "label": "C",
+     "author": "Georges Jansoone",
+     "license": "CC BY 2.5",
+     "license_url": "https://creativecommons.org/licenses/by/2.5",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Bilbao.Guggenheim13.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Mfield , Matthew Field, http://www.photography.mattfield.com",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg"
+    }
+   ],
+   "file": "P0001501_7db76e24.jpg"
+  },
+  "source": {
+   "title": "Sydney Opera House",
+   "url": "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:56",
+  "ar": {
+   "question": "رتّب هذه المباني الحديثة حسب سنة الافتتاح، من الأقدم إلى الأحدث.",
+   "options": [
+    "D, A, B, C",
+    "D, A, C, B",
+    "A, D, C, B",
+    "D, C, B, A"
+   ],
+   "correct_answer": "D, A, C, B",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: D دار أوبرا سيدني: 1973، A هرم اللوفر (باريس): 1989، C متحف غوغنهايم (بلباو): 1997، B مبنى «الخيارة» (لندن): 2004.",
+   "hint": "A هرم اللوفر (باريس)، B مبنى «الخيارة» (لندن)، C متحف غوغنهايم (بلباو)، D دار أوبرا سيدني.",
+   "bonus": {
+    "question": "من صمّم متحف غوغنهايم في بلباو؟",
+    "options": [
+     "زها حديد",
+     "نورمان فوستر",
+     "رينزو بيانو",
+     "فرانك غيري"
+    ],
+    "correct_answer": "فرانك غيري",
+    "acceptable_answers": [],
+    "explanation": "صمّمه المعماري الكندي الأمريكي فرانك غيري."
+   }
+  }
+ },
+ {
+  "id": "P0001502",
+  "points": 500,
+  "subject": "Rank: basketball legends by NBA titles",
+  "type": "multiple_choice",
+  "question": "Rank these basketball legends by NBA championships won as a player, most first.",
+  "options": [
+   "A, C, B, D",
+   "A, B, D, C",
+   "C, B, A, D",
+   "A, C, D, B"
+  ],
+  "correct_answer": "A, C, B, D",
+  "acceptable_answers": [],
+  "explanation": "Right order: A Bill Russell: 11, C Michael Jordan: 6, B Shaquille O'Neal: 4, D Dirk Nowitzki: 1.",
+  "hint": "A Bill Russell, B Shaquille O'Neal, C Michael Jordan, D Dirk Nowitzki.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: Michael Jordan also played professional baseball.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "He was a professional baseball player too.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 684,
+   "author": "Unknown author Unknown author, TechCrunch, Uncredited, Keith Allison from Baltimore, USA",
+   "license": "Public domain, CC BY 2.0, CC BY-SA 2.0",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bill_russell_dribbling_(cropped).jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "four photos combined",
+   "parts": [
+    {
+     "label": "A",
+     "author": "Unknown author Unknown author",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Bill_russell_dribbling_(cropped).jpg"
+    },
+    {
+     "label": "B",
+     "author": "TechCrunch",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_2023_-_Day_1_(cropped).jpg"
+    },
+    {
+     "label": "C",
+     "author": "Uncredited",
+     "license": "Public domain",
+     "license_url": "",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Jordan_dunk_contest_February_1985.jpg"
+    },
+    {
+     "label": "D",
+     "author": "Keith Allison from Baltimore, USA",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dirk_Nowitzki_2_(cropped).jpg"
+    }
+   ],
+   "file": "P0001502_1c6aa6f6.jpg"
+  },
+  "source": {
+   "title": "Bill Russell",
+   "url": "https://en.wikipedia.org/wiki/Bill_Russell"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:56",
+  "ar": {
+   "question": "رتّب أساطير كرة السلة هؤلاء حسب ألقاب دوري NBA التي أحرزوها لاعبين، من الأكثر إلى الأقل.",
+   "options": [
+    "A, C, B, D",
+    "A, B, D, C",
+    "C, B, A, D",
+    "A, C, D, B"
+   ],
+   "correct_answer": "A, C, B, D",
+   "acceptable_answers": [],
+   "explanation": "الترتيب الصحيح: A بيل راسل: 11، C مايكل جوردان: 6، B شاكيل أونيل: 4، D ديرك نوفيتسكي: 1.",
+   "hint": "A بيل راسل، B شاكيل أونيل، C مايكل جوردان، D ديرك نوفيتسكي.",
+   "bonus": {
+    "question": "صح أم خطأ: لعب مايكل جوردان البيسبول أيضًا محترفًا.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "احترف لعبة البيسبول أيضًا."
+   }
+  }
  }
 ]

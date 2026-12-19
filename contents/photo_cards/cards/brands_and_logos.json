@@ -3547,5 +3547,1817 @@
     "explanation": "يخفي الجبل المرسوم على العبوة شكل دب، رمز مدينة برن التي ابتُكرت فيها توبليرون."
    }
   }
+ },
+ {
+  "id": "P0001159",
+  "points": 300,
+  "subject": "Vespa scooter",
+  "type": "multiple_choice",
+  "question": "This Italian scooter brand is named after which animal?",
+  "options": [
+   "Bee",
+   "Dragonfly",
+   "Wasp",
+   "Hummingbird"
+  ],
+  "correct_answer": "Wasp",
+  "acceptable_answers": [],
+  "explanation": "This is a Vespa. The word is Italian for wasp.",
+  "hint": "It is a buzzing insect that can sting you more than once.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which company has built these scooters since 1946?",
+   "options": [
+    "Ducati",
+    "Piaggio",
+    "Lambretta",
+    "Aprilia"
+   ],
+   "correct_answer": "Piaggio",
+   "acceptable_answers": [],
+   "explanation": "Piaggio of Pontedera, Italy, has built the Vespa since 1946.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 616,
+   "author": "No machine-readable author provided. Kylet assumed (based on copyright claims).",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:PerthVespa.jpg",
+   "focus": [
+    0.26,
+    0.3
+   ],
+   "edited": "cropped",
+   "file": "P0001159_f3e8282a.jpg"
+  },
+  "source": {
+   "title": "Vespa",
+   "url": "https://en.wikipedia.org/wiki/Vespa"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "علامة الدراجات الإيطالية هذه تحمل اسم أي كائن؟",
+   "options": [
+    "النحلة",
+    "اليعسوب",
+    "الدبور",
+    "الطائر الطنان"
+   ],
+   "correct_answer": "الدبور",
+   "acceptable_answers": [],
+   "explanation": "هذه دراجة فيسبا، والكلمة تعني «الدبور» بالإيطالية.",
+   "hint": "حشرة طنّانة قد تلسعك أكثر من مرة.",
+   "bonus": {
+    "question": "أي شركة تصنع هذه الدراجات منذ عام 1946؟",
+    "options": [
+     "دوكاتي",
+     "بياجيو",
+     "لامبريتا",
+     "أبريليا"
+    ],
+    "correct_answer": "بياجيو",
+    "acceptable_answers": [],
+    "explanation": "تصنع شركة بياجيو من مدينة بونتيديرا الإيطالية دراجات فيسبا منذ عام 1946."
+   }
+  }
+ },
+ {
+  "id": "P0001160",
+  "points": 300,
+  "subject": "Jollibee",
+  "type": "text",
+  "question": "This smiling bee welcomes guests to a fast-food chain. In which Asian country did the chain start?",
+  "options": [],
+  "correct_answer": "Philippines",
+  "acceptable_answers": [
+   "The Philippines",
+   "Phillipines",
+   "Filipines"
+  ],
+  "explanation": "Jollibee was established in the Philippines in 1978 by Tony Tan Caktiong.",
+  "hint": "The country is made up of thousands of islands and its capital is Manila.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which dish is this chain best known for?",
+   "options": [
+    "Fried chicken",
+    "Sushi",
+    "Pizza",
+    "Noodle soup"
+   ],
+   "correct_answer": "Fried chicken",
+   "acceptable_answers": [],
+   "explanation": "Jollibee is best known for its fried chicken, called Chickenjoy.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 766,
+   "author": "Zarate123",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jollibee_restaurants_(Rizal,_Nueva_Ecija)_02.jpg",
+   "focus": [
+    0.64,
+    0.6
+   ],
+   "edited": "cropped",
+   "file": "P0001160_0073d7fe.jpg"
+  },
+  "source": {
+   "title": "Jollibee",
+   "url": "https://en.wikipedia.org/wiki/Jollibee"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "هذه النحلة المبتسمة ترحب بضيوف سلسلة وجبات سريعة. في أي بلد آسيوي بدأت السلسلة؟",
+   "options": [],
+   "correct_answer": "الفلبين",
+   "acceptable_answers": [
+    "الفليبين",
+    "فلبين",
+    "Philippines"
+   ],
+   "explanation": "أسس توني تان كاكتيونغ سلسلة جوليبي في الفلبين عام 1978.",
+   "hint": "يتكون هذا البلد من آلاف الجزر وعاصمته مانيلا.",
+   "bonus": {
+    "question": "بأي طبق تشتهر هذه السلسلة أكثر من غيره؟",
+    "options": [
+     "الدجاج المقلي",
+     "السوشي",
+     "البيتزا",
+     "حساء النودلز"
+    ],
+    "correct_answer": "الدجاج المقلي",
+    "acceptable_answers": [],
+    "explanation": "تشتهر جوليبي خصوصًا بدجاجها المقلي المسمى «تشيكن جوي»."
+   }
+  }
+ },
+ {
+  "id": "P0001161",
+  "points": 300,
+  "subject": "Havaianas",
+  "type": "multiple_choice",
+  "question": "These rubber flip-flops became a symbol of which country's beach life?",
+  "options": [
+   "Brazil",
+   "Mexico",
+   "Thailand",
+   "Spain"
+  ],
+  "correct_answer": "Brazil",
+  "acceptable_answers": [],
+  "explanation": "Havaianas are a Brazilian brand, created in 1962, and have become a symbol of Brazilian culture.",
+  "hint": "Think of Copacabana beach.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the brand's name mean in the local language?",
+   "options": [
+    "Sandy feet",
+    "Sunny days",
+    "Hawaiians",
+    "Little waves"
+   ],
+   "correct_answer": "Hawaiians",
+   "acceptable_answers": [],
+   "explanation": "The name is the feminine form of the Portuguese word for Hawaiians, a homage to Hawaii.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 666,
+   "author": "Jacek Halicki",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2023_Japonki_Havaianas_(1).jpg",
+   "focus": [
+    0.2,
+    0.65
+   ],
+   "file": "P0001161_d5775a6b.jpg"
+  },
+  "source": {
+   "title": "Havaianas",
+   "url": "https://en.wikipedia.org/wiki/Havaianas"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "أصبحت هذه النعال المطاطية رمزًا لحياة الشاطئ في أي بلد؟",
+   "options": [
+    "البرازيل",
+    "المكسيك",
+    "تايلاند",
+    "إسبانيا"
+   ],
+   "correct_answer": "البرازيل",
+   "acceptable_answers": [],
+   "explanation": "هافاياناس علامة برازيلية ظهرت عام 1962 وصارت من رموز الثقافة البرازيلية.",
+   "hint": "فكّر في شاطئ كوباكابانا.",
+   "bonus": {
+    "question": "ماذا يعني اسم العلامة بلغة ذلك البلد؟",
+    "options": [
+     "أقدام رملية",
+     "أيام مشمسة",
+     "سكان هاواي",
+     "موجات صغيرة"
+    ],
+    "correct_answer": "سكان هاواي",
+    "acceptable_answers": [],
+    "explanation": "الاسم هو صيغة المؤنث لكلمة «سكان هاواي» بالبرتغالية، تكريمًا لجزر هاواي."
+   }
+  }
+ },
+ {
+  "id": "P0001162",
+  "points": 300,
+  "subject": "7-Eleven",
+  "type": "text",
+  "question": "The two numbers in this shop chain's name once told customers something useful. What?",
+  "options": [],
+  "correct_answer": "Opening hours",
+  "acceptable_answers": [
+   "The opening hours",
+   "Hours",
+   "Open from 7 to 11",
+   "Business hours",
+   "Opening times",
+   "7 am to 11 pm",
+   "Working hours"
+  ],
+  "explanation": "In 1946 the stores were renamed 7-Eleven to show their long hours: from 7 in the morning to 11 at night.",
+  "hint": "Think of a shop you need early in the morning or late at night.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This chain began as an ice company in Texas.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It was founded in 1927 as the Southland Ice Company and ran an ice house in Dallas.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 651,
+   "author": "MaedaAkihiko",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:7-Eleven_Oita-Matsubaramachi-Store.jpg",
+   "focus": [
+    0.45,
+    0.38
+   ],
+   "edited": "cropped",
+   "file": "P0001162_fd97af07.jpg"
+  },
+  "source": {
+   "title": "7-Eleven",
+   "url": "https://en.wikipedia.org/wiki/7-Eleven"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "كان الرقمان في اسم سلسلة المتاجر هذه يخبران الزبائن بشيء مفيد. ما هو؟",
+   "options": [],
+   "correct_answer": "ساعات العمل",
+   "acceptable_answers": [
+    "أوقات العمل",
+    "ساعات الدوام",
+    "مواعيد الفتح",
+    "أوقات الفتح والإغلاق",
+    "من 7 إلى 11",
+    "Opening hours"
+   ],
+   "explanation": "غُيّر اسم المتاجر عام 1946 إلى سفن إليفن للدلالة على ساعات عملها الطويلة: من السابعة صباحًا حتى الحادية عشرة ليلًا.",
+   "hint": "فكّر في متجر تحتاج إليه في الصباح الباكر أو في وقت متأخر من الليل.",
+   "bonus": {
+    "question": "بدأت هذه السلسلة شركةً لبيع الثلج في تكساس.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تأسست عام 1927 باسم شركة ساوثلاند للثلج، وكانت تدير مخزن ثلج في دالاس."
+   }
+  }
+ },
+ {
+  "id": "P0001163",
+  "points": 300,
+  "subject": "Velcro",
+  "type": "text",
+  "question": "Seen very close, these little hooks grab soft loops. Which brand name does everyone use for this fastener?",
+  "options": [],
+  "correct_answer": "Velcro",
+  "acceptable_answers": [
+   "Velcro tape",
+   "Velkro",
+   "Velcrow"
+  ],
+  "explanation": "It is Velcro. One side has tiny hooks and the other soft loops, and they cling together when pressed.",
+  "hint": "You find it on children's shoes, and it makes a ripping sound when you open it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This fastener was already in use in the 1800s.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It was only invented in the middle of the 20th century.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Alexander Klink",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Velcro_Hooks.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "edited": "cropped",
+   "file": "P0001163_d498bf78.jpg"
+  },
+  "source": {
+   "title": "Velcro",
+   "url": "https://en.wikipedia.org/wiki/Velcro"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "هذه الخطافات الصغيرة المكبَّرة تتشبث بحلقات ناعمة. ما الاسم التجاري الذي يطلقه الناس على هذا الشريط اللاصق؟",
+   "options": [],
+   "correct_answer": "فيلكرو",
+   "acceptable_answers": [
+    "فلكرو",
+    "الفيلكرو",
+    "فلكروا",
+    "Velcro"
+   ],
+   "explanation": "إنه الفيلكرو: على أحد الوجهين خطافات دقيقة وعلى الآخر حلقات ناعمة، فيلتصقان عند الضغط.",
+   "hint": "تجده على أحذية الأطفال، ويُصدر صوت تمزق عند فتحه.",
+   "bonus": {
+    "question": "كان هذا الشريط مستخدمًا في القرن التاسع عشر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "لم يُخترع إلا في منتصف القرن العشرين."
+   }
+  }
+ },
+ {
+  "id": "P0001164",
+  "points": 400,
+  "subject": "Subaru emblem",
+  "type": "multiple_choice",
+  "question": "The stars on this Japanese car badge show a real group of stars. Which one?",
+  "options": [
+   "The Great Bear",
+   "Orion",
+   "The Southern Cross",
+   "The Pleiades"
+  ],
+  "correct_answer": "The Pleiades",
+  "acceptable_answers": [],
+  "explanation": "It is the Subaru badge. Subaru is the Japanese name of the Pleiades star cluster, also called the Seven Sisters.",
+  "hint": "This cluster is known in Arabic as Al-Thurayya.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The logo shows exactly seven stars.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Only six stars are shown, because tradition says one of the Seven Sisters is invisible.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 485,
+   "author": "Subaru Corporation",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Subaru_logo_(transparent).svg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001164_3cd0625e.jpg"
+  },
+  "source": {
+   "title": "Subaru",
+   "url": "https://en.wikipedia.org/wiki/Subaru"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "النجوم على شعار السيارات الياباني هذا تمثل مجموعة نجوم حقيقية. فما هي؟",
+   "options": [
+    "الدب الأكبر",
+    "الجبار",
+    "الصليب الجنوبي",
+    "الثريا"
+   ],
+   "correct_answer": "الثريا",
+   "acceptable_answers": [],
+   "explanation": "إنه شعار سوبارو، وهو الاسم الياباني لعنقود الثريا المعروف أيضًا بالشقيقات السبع.",
+   "hint": "عنقود صغير لامع كثيرًا ما ذكره الشعراء العرب.",
+   "bonus": {
+    "question": "يُظهر الشعار سبعة نجوم بالضبط.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تظهر ستة نجوم فقط، لأن الحكايات القديمة تقول إن إحدى الشقيقات السبع لا تُرى."
+   }
+  }
+ },
+ {
+  "id": "P0001165",
+  "points": 400,
+  "subject": "Nivea",
+  "type": "multiple_choice",
+  "question": "This skin-care brand's name comes from a Latin word that describes its classic cream. What does it mean?",
+  "options": [
+   "Soft as silk",
+   "Snow-white",
+   "Fresh water",
+   "Young forever"
+  ],
+  "correct_answer": "Snow-white",
+  "acceptable_answers": [],
+  "explanation": "Nivea comes from the Latin adjective niveus, meaning snow-white.",
+  "hint": "Think of the colour of the cream.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This brand is French.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Nivea is German. It belongs to Beiersdorf, a company based in Hamburg.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Beiersdof AG",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:NIVEA_logo_2021.svg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001165_9430615a.jpg"
+  },
+  "source": {
+   "title": "Nivea",
+   "url": "https://en.wikipedia.org/wiki/Nivea"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "اسم علامة العناية بالبشرة هذه مأخوذ من كلمة لاتينية تصف كريمها الشهير. ماذا تعني؟",
+   "options": [
+    "ناعم كالحرير",
+    "أبيض كالثلج",
+    "ماء عذب",
+    "شباب دائم"
+   ],
+   "correct_answer": "أبيض كالثلج",
+   "acceptable_answers": [],
+   "explanation": "اسم نيفيا مأخوذ من الصفة اللاتينية «نيفيوس» التي تعني «أبيض كالثلج».",
+   "hint": "فكّر في لون الكريم.",
+   "bonus": {
+    "question": "هذه العلامة فرنسية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "نيفيا علامة ألمانية تملكها شركة بايرسدورف ومقرها هامبورغ."
+   }
+  }
+ },
+ {
+  "id": "P0001166",
+  "points": 400,
+  "subject": "Chupa Chups",
+  "type": "multiple_choice",
+  "question": "This lollipop brand was founded in 1958. In which country?",
+  "options": [
+   "Spain",
+   "Italy",
+   "Netherlands",
+   "United States"
+  ],
+  "correct_answer": "Spain",
+  "acceptable_answers": [],
+  "explanation": "Chupa Chups was founded in Spain by Enric Bernat.",
+  "hint": "Its name comes from a verb in the language of that country.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the verb behind the brand's name mean?",
+   "options": [
+    "To smile",
+    "To suck",
+    "To share",
+    "To roll"
+   ],
+   "correct_answer": "To suck",
+   "acceptable_answers": [],
+   "explanation": "The name comes from the Spanish verb chupar, which means to suck.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Chupa Chups",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chupa_Chups_logo.svg",
+   "focus": [
+    0.5,
+    0.0
+   ],
+   "file": "P0001166_028219a0.jpg"
+  },
+  "source": {
+   "title": "Chupa Chups",
+   "url": "https://en.wikipedia.org/wiki/Chupa_Chups"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "تأسست علامة المصّاصات هذه عام 1958. في أي بلد؟",
+   "options": [
+    "إسبانيا",
+    "إيطاليا",
+    "هولندا",
+    "الولايات المتحدة"
+   ],
+   "correct_answer": "إسبانيا",
+   "acceptable_answers": [],
+   "explanation": "أسس إنريك بيرنات علامة تشوبا تشوبس في إسبانيا.",
+   "hint": "اسمها مأخوذ من فعل في لغة ذلك البلد.",
+   "bonus": {
+    "question": "ماذا يعني الفعل الذي جاء منه الاسم؟",
+    "options": [
+     "يبتسم",
+     "يمصّ",
+     "يشارك",
+     "يدحرج"
+    ],
+    "correct_answer": "يمصّ",
+    "acceptable_answers": [],
+    "explanation": "الاسم مأخوذ من الفعل الإسباني «تشوبار» الذي يعني «يمصّ»."
+   }
+  }
+ },
+ {
+  "id": "P0001167",
+  "points": 400,
+  "subject": "BlackBerry",
+  "type": "multiple_choice",
+  "question": "This phone with its tiny keyboard was once every manager's favourite. From which country was its maker?",
+  "options": [
+   "Finland",
+   "South Korea",
+   "Canada",
+   "United States"
+  ],
+  "correct_answer": "Canada",
+  "acceptable_answers": [],
+  "explanation": "It is a BlackBerry, made by the Canadian company Research In Motion, later called BlackBerry Limited.",
+  "hint": "A red leaf is on this country's flag.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was the very first device of this brand, launched in 1999?",
+   "options": [
+    "A music player",
+    "A camera",
+    "A calculator",
+    "A two-way pager"
+   ],
+   "correct_answer": "A two-way pager",
+   "acceptable_answers": [],
+   "explanation": "The first one was the two-way pager Inter@ctive Pager 950. The first BlackBerry mobile phone followed in 2002.",
+   "points": 100
+  },
+  "photo": {
+   "width": 740,
+   "height": 1024,
+   "author": "個人",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BlackBerry_Bold9700.jpg",
+   "focus": [
+    0.5,
+    0.85
+   ],
+   "edited": "cropped",
+   "file": "P0001167_12aeefe8.jpg"
+  },
+  "source": {
+   "title": "BlackBerry",
+   "url": "https://en.wikipedia.org/wiki/BlackBerry"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:38",
+  "ar": {
+   "question": "كان هذا الهاتف ذو لوحة المفاتيح الصغيرة مفضلًا لدى المديرين. من أي بلد كانت الشركة المصنّعة له؟",
+   "options": [
+    "فنلندا",
+    "كوريا الجنوبية",
+    "كندا",
+    "الولايات المتحدة"
+   ],
+   "correct_answer": "كندا",
+   "acceptable_answers": [],
+   "explanation": "إنه بلاك بيري من شركة ريسيرش إن موشن الكندية التي سُميت لاحقًا بلاك بيري المحدودة.",
+   "hint": "على علم هذا البلد ورقة شجر حمراء.",
+   "bonus": {
+    "question": "ما أول جهاز حمل هذه العلامة عام 1999؟",
+    "options": [
+     "مشغل موسيقى",
+     "كاميرا",
+     "آلة حاسبة",
+     "جهاز نداء ثنائي الاتجاه"
+    ],
+    "correct_answer": "جهاز نداء ثنائي الاتجاه",
+    "acceptable_answers": [],
+    "explanation": "كان أول جهاز نداءً ثنائي الاتجاه، أما أول هاتف محمول من بلاك بيري فصدر عام 2002."
+   }
+  }
+ },
+ {
+  "id": "P0001168",
+  "points": 400,
+  "subject": "Versace",
+  "type": "text",
+  "question": "The logo of this Italian fashion house shows a woman from Greek myth. Who is she?",
+  "options": [],
+  "correct_answer": "Medusa",
+  "acceptable_answers": [
+   "The Medusa",
+   "Gorgon Medusa"
+  ],
+  "explanation": "Versace's logo is inspired by Medusa. Founder Gianni Versace came from Calabria, once part of ancient Greater Greece.",
+  "hint": "She had snakes for hair, and one look at her turned people to stone.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which decade was this fashion house founded?",
+   "options": [
+    "1920s",
+    "1950s",
+    "1970s",
+    "1990s"
+   ],
+   "correct_answer": "1970s",
+   "acceptable_answers": [],
+   "explanation": "Gianni Versace founded the company in 1978.",
+   "points": 100
+  },
+  "photo": {
+   "width": 910,
+   "height": 800,
+   "author": "Marek Śliwecki",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_-_Kurf%C3%BCrstendamm_193-194.jpg",
+   "focus": [
+    0.4,
+    0.12
+   ],
+   "edited": "cropped",
+   "file": "P0001168_ec7b080f.jpg"
+  },
+  "source": {
+   "title": "Versace",
+   "url": "https://en.wikipedia.org/wiki/Versace"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "يُظهر شعار دار الأزياء الإيطالية هذه امرأة من الأساطير اليونانية. من هي؟",
+   "options": [],
+   "correct_answer": "ميدوسا",
+   "acceptable_answers": [
+    "ميدوزا",
+    "مدوسا",
+    "Medusa"
+   ],
+   "explanation": "شعار فيرساتشي مستوحى من ميدوسا، فالمؤسس جياني فيرساتشي من كالابريا التي كانت جزءًا من بلاد اليونان الكبرى قديمًا.",
+   "hint": "كان شعرها من الأفاعي، ومن ينظر إليها يتحول إلى حجر.",
+   "bonus": {
+    "question": "في أي عقد تأسست دار الأزياء هذه؟",
+    "options": [
+     "العشرينيات",
+     "الخمسينيات",
+     "السبعينيات",
+     "التسعينيات"
+    ],
+    "correct_answer": "السبعينيات",
+    "acceptable_answers": [],
+    "explanation": "أسس جياني فيرساتشي الشركة عام 1978."
+   }
+  }
+ },
+ {
+  "id": "P0001169",
+  "points": 400,
+  "subject": "Puma",
+  "type": "text",
+  "question": "The founder of this sports brand quarrelled with his brother in 1948. Which rival brand did the brother create?",
+  "options": [],
+  "correct_answer": "Adidas",
+  "acceptable_answers": [
+   "Addidas",
+   "Adidas AG"
+  ],
+  "explanation": "Rudolf Dassler founded Puma and his brother Adolf \"Adi\" Dassler founded Adidas after they split up their shoe factory.",
+  "hint": "The rival brand is named after the brother's nickname, Adi.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What name did the founder first give to his new company?",
+   "options": [
+    "Dasso",
+    "Leo",
+    "Ruda",
+    "Bavaria"
+   ],
+   "correct_answer": "Ruda",
+   "acceptable_answers": [],
+   "explanation": "It was first called Ruda, from Rudolf Dassler, and was renamed Puma soon after.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 512,
+   "author": "Aarp65",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zeppelinstra%C3%9Fe_2_Herzogenaurach_03.JPG",
+   "focus": [
+    0.35,
+    0.22
+   ],
+   "edited": "cropped",
+   "file": "P0001169_24c943a1.jpg"
+  },
+  "source": {
+   "title": "Puma (brand)",
+   "url": "https://en.wikipedia.org/wiki/Puma_(brand)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "تخاصم مؤسس هذه العلامة الرياضية مع أخيه عام 1948. ما العلامة المنافسة التي أسسها الأخ؟",
+   "options": [],
+   "correct_answer": "أديداس",
+   "acceptable_answers": [
+    "اديداس",
+    "Adidas"
+   ],
+   "explanation": "أسس رودولف داسلر شركة بوما، وأسس أخوه أدولف «آدي» داسلر شركة أديداس بعد أن انفصلا وكانا يملكان معًا مصنع أحذية.",
+   "hint": "سُميت العلامة المنافسة على لقب الأخ: «آدي».",
+   "bonus": {
+    "question": "ما الاسم الأول الذي أطلقه المؤسس على شركته الجديدة؟",
+    "options": [
+     "داسو",
+     "ليو",
+     "رودا",
+     "بافاريا"
+    ],
+    "correct_answer": "رودا",
+    "acceptable_answers": [],
+    "explanation": "سُميت أولًا «رودا» اختصارًا لاسم رودولف داسلر، ثم غُيّر الاسم إلى بوما."
+   }
+  }
+ },
+ {
+  "id": "P0001170",
+  "points": 400,
+  "subject": "Haribo",
+  "type": "multiple_choice",
+  "question": "The name of this sweets maker is built from its founder's name and his home city. Which German city?",
+  "options": [
+   "Bochum",
+   "Bonn",
+   "Bottrop",
+   "Boppard"
+  ],
+  "correct_answer": "Bonn",
+  "acceptable_answers": [],
+  "explanation": "Haribo stands for Hans Riegel, Bonn.",
+  "hint": "It was the capital of West Germany.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which year did this company make the very first gummy bears?",
+   "options": [
+    "1892",
+    "1922",
+    "1952",
+    "1982"
+   ],
+   "correct_answer": "1922",
+   "acceptable_answers": [],
+   "explanation": "Haribo created the first gummy candy in 1922, shaped like little bears.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 766,
+   "author": "Frank Vincentz",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Solingen_-_Haribo_02_ies.jpg",
+   "focus": [
+    0.28,
+    0.08
+   ],
+   "edited": "cropped",
+   "file": "P0001170_43cc3aaa.jpg"
+  },
+  "source": {
+   "title": "Haribo",
+   "url": "https://en.wikipedia.org/wiki/Haribo"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "اسم صانع الحلويات هذا مركّب من اسم مؤسسه ومدينته. فأي مدينة ألمانية هي؟",
+   "options": [
+    "بوخوم",
+    "بون",
+    "بوتروب",
+    "بوبارد"
+   ],
+   "correct_answer": "بون",
+   "acceptable_answers": [],
+   "explanation": "كلمة هاريبو اختصار لعبارة: هانس ريغل، بون.",
+   "hint": "كانت عاصمة ألمانيا الغربية.",
+   "bonus": {
+    "question": "في أي عام صنعت هذه الشركة أول دببة جيلاتينية في العالم؟",
+    "options": [
+     "1892",
+     "1922",
+     "1952",
+     "1982"
+    ],
+    "correct_answer": "1922",
+    "acceptable_answers": [],
+    "explanation": "صنعت هاريبو أول حلوى جيلاتينية عام 1922 على شكل دببة صغيرة."
+   }
+  }
+ },
+ {
+  "id": "P0001171",
+  "points": 400,
+  "subject": "Maersk",
+  "type": "text",
+  "question": "This giant container ship belongs to Maersk. From which country is the company?",
+  "options": [],
+  "correct_answer": "Denmark",
+  "acceptable_answers": [
+   "Danmark",
+   "Danish",
+   "Kingdom of Denmark"
+  ],
+  "explanation": "Maersk is a Danish shipping company based in Copenhagen.",
+  "hint": "LEGO bricks come from the same country.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was founded by a father and his son.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Peter Mærsk Møller and his son Arnold Peter Møller founded it in 1904.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 478,
+   "author": "Stefan Brending ( 2eight )",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2023_Emma_Maersk_-_IMO_9321483_-_by_2eight_-_9SC4259.jpg",
+   "focus": [
+    0.7,
+    0.3
+   ],
+   "edited": "cropped",
+   "file": "P0001171_11848af6.jpg"
+  },
+  "source": {
+   "title": "Maersk",
+   "url": "https://en.wikipedia.org/wiki/Maersk"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "سفينة الحاويات العملاقة هذه تملكها شركة ميرسك. من أي بلد هذه الشركة؟",
+   "options": [],
+   "correct_answer": "الدنمارك",
+   "acceptable_answers": [
+    "الدانمارك",
+    "دنمارك",
+    "الدانمرك",
+    "Denmark"
+   ],
+   "explanation": "ميرسك شركة شحن دنماركية مقرها كوبنهاغن.",
+   "hint": "من البلد نفسه تأتي مكعبات ليغو.",
+   "bonus": {
+    "question": "أسسها أب وابنه.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "أسسها بيتر ميرسك مولر وابنه أرنولد بيتر مولر عام 1904."
+   }
+  }
+ },
+ {
+  "id": "P0001172",
+  "points": 400,
+  "subject": "Samsung",
+  "type": "multiple_choice",
+  "question": "These towers in Seoul are Samsung's headquarters. As what did the company begin in 1938?",
+  "options": [
+   "A shipyard",
+   "A toy factory",
+   "A radio station",
+   "A trading company"
+  ],
+  "correct_answer": "A trading company",
+  "acceptable_answers": [],
+  "explanation": "Lee Byung-chul founded Samsung in 1938 as a trading company. It moved into food, textiles and insurance before electronics.",
+  "hint": "It made its money by buying and selling goods.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which decade did this company enter the electronics business?",
+   "options": [
+    "1940s",
+    "1960s",
+    "1980s",
+    "1990s"
+   ],
+   "correct_answer": "1960s",
+   "acceptable_answers": [],
+   "explanation": "Samsung entered the electronics industry in the late 1960s.",
+   "points": 100
+  },
+  "photo": {
+   "width": 870,
+   "height": 760,
+   "author": "Oskar Alexanderson",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Samsung_headquarters.jpg",
+   "focus": [
+    0.2,
+    0.0
+   ],
+   "edited": "cropped",
+   "file": "P0001172_bc49f55d.jpg"
+  },
+  "source": {
+   "title": "Samsung",
+   "url": "https://en.wikipedia.org/wiki/Samsung"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "هذه الأبراج في سيول هي مقر سامسونغ. كيف بدأت الشركة نشاطها عام 1938؟",
+   "options": [
+    "حوضًا لبناء السفن",
+    "مصنع ألعاب",
+    "محطة إذاعية",
+    "شركة تجارية"
+   ],
+   "correct_answer": "شركة تجارية",
+   "acceptable_answers": [],
+   "explanation": "أسس لي بيونغ تشول سامسونغ عام 1938 لتكون شركة تجارية، ثم دخلت مجالات الأغذية والمنسوجات والتأمين قبل الإلكترونيات.",
+   "hint": "كانت تكسب المال من شراء البضائع وبيعها.",
+   "bonus": {
+    "question": "في أي عقد دخلت هذه الشركة مجال الإلكترونيات؟",
+    "options": [
+     "الأربعينيات",
+     "الستينيات",
+     "الثمانينيات",
+     "التسعينيات"
+    ],
+    "correct_answer": "الستينيات",
+    "acceptable_answers": [],
+    "explanation": "دخلت سامسونغ صناعة الإلكترونيات في أواخر الستينيات."
+   }
+  }
+ },
+ {
+  "id": "P0001173",
+  "points": 400,
+  "subject": "Goodyear Blimp",
+  "type": "multiple_choice",
+  "question": "The tyre maker on this airship is named after the inventor Charles Goodyear. What did he invent?",
+  "options": [
+   "The spare wheel",
+   "The bicycle",
+   "Vulcanised rubber",
+   "The car jack"
+  ],
+  "correct_answer": "Vulcanised rubber",
+  "acceptable_answers": [],
+  "explanation": "Charles Goodyear invented vulcanised rubber. The tyre company named after him was founded in 1898.",
+  "hint": "It is the material that tyres are made from.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This company once built airships for the United States Navy.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Goodyear built hundreds of airships in the 20th century, mostly for the US Navy.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 460,
+   "author": "Levdr1lp",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wingfoot_One_(N1A).jpg",
+   "focus": [
+    0.42,
+    0.35
+   ],
+   "edited": "cropped",
+   "file": "P0001173_bb8154b3.jpg"
+  },
+  "source": {
+   "title": "Goodyear Blimp",
+   "url": "https://en.wikipedia.org/wiki/Goodyear_Blimp"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "شركة الإطارات المكتوب اسمها على هذا المنطاد سُميت على اسم المخترع تشارلز غوديير. ماذا اخترع؟",
+   "options": [
+    "العجلة الاحتياطية",
+    "الدراجة الهوائية",
+    "المطاط المُفلكَن",
+    "رافعة السيارة"
+   ],
+   "correct_answer": "المطاط المُفلكَن",
+   "acceptable_answers": [],
+   "explanation": "اخترع تشارلز غوديير المطاط المفلكن، أي المعالَج ليصبح أقوى. وتأسست شركة الإطارات التي تحمل اسمه عام 1898.",
+   "hint": "إنها المادة التي تُصنع منها الإطارات.",
+   "bonus": {
+    "question": "صنعت هذه الشركة في الماضي مناطيد للبحرية الأمريكية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "صنعت غوديير مئات المناطيد في القرن العشرين، معظمها للبحرية الأمريكية."
+   }
+  }
+ },
+ {
+  "id": "P0001174",
+  "points": 500,
+  "subject": "Montblanc",
+  "type": "multiple_choice",
+  "question": "This pen maker has a French name and Swiss owners. In which country was it founded in 1906?",
+  "options": [
+   "Germany",
+   "France",
+   "Switzerland",
+   "Austria"
+  ],
+  "correct_answer": "Germany",
+  "acceptable_answers": [],
+  "explanation": "Montblanc was founded in Berlin, Germany, in 1906 and is based in Hamburg.",
+  "hint": "Its home today is a big port city on the river Elbe.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the company named after?",
+   "options": [
+    "A mountain",
+    "Its founder",
+    "A queen",
+    "A street in Paris"
+   ],
+   "correct_answer": "A mountain",
+   "acceptable_answers": [],
+   "explanation": "It is named after Mont Blanc, the highest mountain in the Alps.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 681,
+   "author": "Johnson Watch",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Montblanc-Starwalker-ballpoint-pen.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "edited": "cropped",
+   "file": "P0001174_533541b7.jpg"
+  },
+  "source": {
+   "title": "Montblanc (company)",
+   "url": "https://en.wikipedia.org/wiki/Montblanc_(company)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "صانع الأقلام هذا يحمل اسمًا فرنسيًا ومالكوه سويسريون. في أي بلد تأسس عام 1906؟",
+   "options": [
+    "ألمانيا",
+    "فرنسا",
+    "سويسرا",
+    "النمسا"
+   ],
+   "correct_answer": "ألمانيا",
+   "acceptable_answers": [],
+   "explanation": "تأسست مونبلان في برلين بألمانيا عام 1906 ومقرها في هامبورغ.",
+   "hint": "مقرها اليوم في مدينة ساحلية كبرى على نهر إلبه.",
+   "bonus": {
+    "question": "على اسم ماذا سُميت الشركة؟",
+    "options": [
+     "جبل",
+     "مؤسسها",
+     "ملكة",
+     "شارع في باريس"
+    ],
+    "correct_answer": "جبل",
+    "acceptable_answers": [],
+    "explanation": "سُميت على اسم مون بلان، أعلى جبل في جبال الألب."
+   }
+  }
+ },
+ {
+  "id": "P0001175",
+  "points": 500,
+  "subject": "Maserati",
+  "type": "multiple_choice",
+  "question": "This car maker moved to Modena later. In which Italian city was it founded in 1914?",
+  "options": [
+   "Turin",
+   "Milan",
+   "Florence",
+   "Bologna"
+  ],
+  "correct_answer": "Bologna",
+  "acceptable_answers": [],
+  "explanation": "Maserati was established in Bologna on 1 December 1914. Its headquarters are now in Modena.",
+  "hint": "A famous pasta sauce with minced meat is named after this city.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which car group became the owner of this company in 2021?",
+   "options": [
+    "Volkswagen",
+    "BMW",
+    "Toyota",
+    "Stellantis"
+   ],
+   "correct_answer": "Stellantis",
+   "acceptable_answers": [],
+   "explanation": "Maserati has belonged to Stellantis since 2021.",
+   "points": 100
+  },
+  "photo": {
+   "width": 940,
+   "height": 890,
+   "author": "Arnaud 25",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Maserati_Mod%C3%A8ne_0002.JPG",
+   "focus": [
+    0.78,
+    0.07
+   ],
+   "edited": "cropped",
+   "file": "P0001175_d058c0a3.jpg"
+  },
+  "source": {
+   "title": "Maserati",
+   "url": "https://en.wikipedia.org/wiki/Maserati"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "انتقلت شركة السيارات هذه لاحقًا إلى مودينا. في أي مدينة إيطالية تأسست عام 1914؟",
+   "options": [
+    "تورينو",
+    "ميلانو",
+    "فلورنسا",
+    "بولونيا"
+   ],
+   "correct_answer": "بولونيا",
+   "acceptable_answers": [],
+   "explanation": "تأسست مازيراتي في مدينة بولونيا الإيطالية في الأول من ديسمبر 1914، ومقرها اليوم في مودينا.",
+   "hint": "تُنسب إليها صلصة معكرونة شهيرة باللحم المفروم.",
+   "bonus": {
+    "question": "أي مجموعة سيارات صارت مالكة لهذه الشركة عام 2021؟",
+    "options": [
+     "فولكس فاغن",
+     "بي إم دبليو",
+     "تويوتا",
+     "ستيلانتس"
+    ],
+    "correct_answer": "ستيلانتس",
+    "acceptable_answers": [],
+    "explanation": "تتبع مازيراتي مجموعة ستيلانتس منذ عام 2021."
+   }
+  }
+ },
+ {
+  "id": "P0001176",
+  "points": 500,
+  "subject": "Rolex",
+  "type": "multiple_choice",
+  "question": "This crown stands for Swiss watches, but the company was founded elsewhere in 1905. In which city?",
+  "options": [
+   "Paris",
+   "London",
+   "Munich",
+   "Vienna"
+  ],
+  "correct_answer": "London",
+  "acceptable_answers": [],
+  "explanation": "Rolex began in London in 1905 and moved its base to Geneva after the First World War.",
+  "hint": "You can hear Big Ben there.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The word Rolex is the surname of the founder.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The founders were Hans Wilsdorf and Alfred Davis. Rolex was registered as a brand name in 1908.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Hans Wilsdorf",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Logo_da_Rolex.png",
+   "focus": [
+    0.5,
+    0.12
+   ],
+   "file": "P0001176_cbc27049.jpg"
+  },
+  "source": {
+   "title": "Rolex",
+   "url": "https://en.wikipedia.org/wiki/Rolex"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "يرمز هذا التاج إلى الساعات السويسرية، لكن الشركة تأسست خارج سويسرا عام 1905. في أي مدينة؟",
+   "options": [
+    "باريس",
+    "لندن",
+    "ميونخ",
+    "فيينا"
+   ],
+   "correct_answer": "لندن",
+   "acceptable_answers": [],
+   "explanation": "بدأت رولكس في لندن عام 1905 ثم نقلت مقرها إلى جنيف بعد الحرب العالمية الأولى.",
+   "hint": "تُسمع فيها دقات ساعة بيغ بن.",
+   "bonus": {
+    "question": "كلمة رولكس هي اسم عائلة المؤسس.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "المؤسسان هما هانس ويلسدورف وألفريد ديفيس، وسُجّلت رولكس اسمًا تجاريًا عام 1908."
+   }
+  }
+ },
+ {
+  "id": "P0001177",
+  "points": 500,
+  "subject": "Nipper (His Master's Voice)",
+  "type": "text",
+  "question": "This dog listening to an old music machine became a record label's trademark. What is the painting called?",
+  "options": [],
+  "correct_answer": "His Master's Voice",
+  "acceptable_answers": [
+   "HMV",
+   "His Masters Voice",
+   "Master's Voice"
+  ],
+  "explanation": "Francis Barraud painted his dog Nipper in 1898. The picture, His Master's Voice, became a world-famous trademark.",
+  "hint": "A British chain of music shops used the three initials of the title.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The dog was still alive when this picture was painted.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Nipper died in 1895 and was painted three years later, in 1898.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 758,
+   "author": "Francis Barraud",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:OriginalNipper.jpg",
+   "focus": [
+    0.74,
+    0.28
+   ],
+   "file": "P0001177_3e161666.jpg"
+  },
+  "source": {
+   "title": "Nipper",
+   "url": "https://en.wikipedia.org/wiki/Nipper"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "هذا الكلب الذي يصغي إلى آلة موسيقى قديمة صار علامة تجارية لشركة أسطوانات. ما اسم اللوحة؟",
+   "options": [],
+   "correct_answer": "صوت سيده",
+   "acceptable_answers": [
+    "صوت صاحبه",
+    "صوت السيد",
+    "His Master's Voice",
+    "HMV"
+   ],
+   "explanation": "رسم فرانسيس بارو كلبه نيبر عام 1898، وصارت لوحته «صوت سيده» علامة تجارية عالمية الشهرة.",
+   "hint": "يتحدث العنوان عن الشخص الذي يظن الكلب أنه يسمعه.",
+   "bonus": {
+    "question": "كان الكلب حيًا عندما رُسمت هذه اللوحة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "مات نيبر عام 1895 ورُسمت اللوحة بعد ذلك بثلاث سنوات، عام 1898."
+   }
+  }
+ },
+ {
+  "id": "P0001178",
+  "points": 500,
+  "subject": "Spirit of Ecstasy (Rolls-Royce)",
+  "type": "multiple_choice",
+  "question": "This figure stands on the bonnet of Rolls-Royce cars. What is she called?",
+  "options": [
+   "Spirit of Ecstasy",
+   "Lady of the Wind",
+   "Silver Angel",
+   "Goddess of Speed"
+  ],
+  "correct_answer": "Spirit of Ecstasy",
+  "acceptable_answers": [],
+  "explanation": "She is the Spirit of Ecstasy, a woman leaning forward with her arms stretched out behind her.",
+  "hint": "Her name speaks of a ghostly being and of great joy.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What looks like wings on this figure is really what?",
+   "options": [
+    "Feathers",
+    "Billowing cloth",
+    "Flames",
+    "Leaves"
+   ],
+   "correct_answer": "Billowing cloth",
+   "acceptable_answers": [],
+   "explanation": "Billowing cloth runs from her arms to her back and looks like wings.",
+   "points": 100
+  },
+  "photo": {
+   "width": 853,
+   "height": 625,
+   "author": "Jajko26",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Spirit_of_Ecstasy_hood_ornament.jpg",
+   "focus": [
+    0.5,
+    0.43
+   ],
+   "edited": "cropped",
+   "file": "P0001178_5202c3be.jpg"
+  },
+  "source": {
+   "title": "Spirit of Ecstasy",
+   "url": "https://en.wikipedia.org/wiki/Spirit_of_Ecstasy"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "يقف هذا التمثال الصغير على مقدمة سيارات رولز رويس. ما اسمه؟",
+   "options": [
+    "روح النشوة",
+    "سيدة الريح",
+    "الملاك الفضي",
+    "إلهة السرعة"
+   ],
+   "correct_answer": "روح النشوة",
+   "acceptable_answers": [],
+   "explanation": "إنه تمثال «روح النشوة»: امرأة تنحني إلى الأمام وذراعاها ممدودتان خلفها.",
+   "hint": "يجمع الاسم بين كلمة تعني كائنًا غير مرئي وكلمة تعني الفرح الغامر.",
+   "bonus": {
+    "question": "ما يبدو جناحين في هذا التمثال هو في الحقيقة ماذا؟",
+    "options": [
+     "ريش",
+     "قماش متطاير",
+     "لهب",
+     "أوراق شجر"
+    ],
+    "correct_answer": "قماش متطاير",
+    "acceptable_answers": [],
+    "explanation": "يمتد القماش المتطاير من ذراعيها إلى ظهرها فيبدو كالأجنحة."
+   }
+  }
+ },
+ {
+  "id": "P0001179",
+  "points": 500,
+  "subject": "Hyundai",
+  "type": "multiple_choice",
+  "question": "This carmaker's Korean name is a normal word. What does it mean?",
+  "options": [
+   "Three stars",
+   "Harmony",
+   "Modernity",
+   "Rising sun"
+  ],
+  "correct_answer": "Modernity",
+  "acceptable_answers": [],
+  "explanation": "Hyundai means modernity. The Hyundai Motor Company was established in 1967.",
+  "hint": "Think of the opposite of old-fashioned.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which luxury car brand belongs to the same company?",
+   "options": [
+    "Genesis",
+    "Lexus",
+    "Infiniti",
+    "Acura"
+   ],
+   "correct_answer": "Genesis",
+   "acceptable_answers": [],
+   "explanation": "Genesis is Hyundai's luxury car brand.",
+   "points": 100
+  },
+  "photo": {
+   "width": 870,
+   "height": 750,
+   "author": "HappyMidnight",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HyundaiMotorsCompany_KiaMotorsCompany.jpg",
+   "focus": [
+    0.85,
+    0.0
+   ],
+   "edited": "cropped",
+   "file": "P0001179_307f20d1.jpg"
+  },
+  "source": {
+   "title": "Hyundai Motor Company",
+   "url": "https://en.wikipedia.org/wiki/Hyundai_Motor_Company"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "اسم شركة السيارات هذه كلمة كورية عادية. ماذا تعني؟",
+   "options": [
+    "ثلاث نجوم",
+    "الانسجام",
+    "الحداثة",
+    "الشمس المشرقة"
+   ],
+   "correct_answer": "الحداثة",
+   "acceptable_answers": [],
+   "explanation": "تعني كلمة هيونداي «الحداثة». تأسست شركة هيونداي للسيارات عام 1967.",
+   "hint": "فكّر في عكس القِدَم.",
+   "bonus": {
+    "question": "أي علامة سيارات فاخرة تتبع الشركة نفسها؟",
+    "options": [
+     "جينيسيس",
+     "لكزس",
+     "إنفينيتي",
+     "أكورا"
+    ],
+    "correct_answer": "جينيسيس",
+    "acceptable_answers": [],
+    "explanation": "جينيسيس هي علامة السيارات الفاخرة لشركة هيونداي."
+   }
+  }
+ },
+ {
+  "id": "P0001180",
+  "points": 500,
+  "subject": "Taco Bell",
+  "type": "text",
+  "question": "There is a bell in this Mexican-style food chain's logo. After what or whom is it really named?",
+  "options": [],
+  "correct_answer": "Its founder, Glen Bell",
+  "acceptable_answers": [
+   "Glen Bell",
+   "Founder",
+   "The founder",
+   "Its founder"
+  ],
+  "explanation": "The chain is named after Glen Bell, who founded it in California in 1962.",
+  "hint": "It is not about a ringing sound: think of the person who started it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which drinks company owned this chain from 1978 to 1997?",
+   "options": [
+    "Coca-Cola",
+    "Nestlé",
+    "PepsiCo",
+    "Red Bull"
+   ],
+   "correct_answer": "PepsiCo",
+   "acceptable_answers": [],
+   "explanation": "PepsiCo bought Taco Bell in 1978 and spun off its restaurants in 1997.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 715,
+   "author": "Raysonho @ Open Grid Scheduler / Scalable Grid Engine",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:TacoBellRichmondHill.jpg",
+   "focus": [
+    0.58,
+    0.05
+   ],
+   "edited": "cropped",
+   "file": "P0001180_1e52a278.jpg"
+  },
+  "source": {
+   "title": "Taco Bell",
+   "url": "https://en.wikipedia.org/wiki/Taco_Bell"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "في شعار سلسلة الأطعمة المكسيكية هذه جرس. على اسم ماذا أو من سُميت في الحقيقة؟",
+   "options": [],
+   "correct_answer": "مؤسسها غلين بيل",
+   "acceptable_answers": [
+    "غلين بيل",
+    "المؤسس",
+    "مؤسسها",
+    "جلين بيل",
+    "Glen Bell"
+   ],
+   "explanation": "سُميت السلسلة على اسم غلين بيل الذي أسسها في كاليفورنيا عام 1962.",
+   "hint": "ليس الأمر متعلقًا بالرنين، بل بالشخص الذي بدأ السلسلة.",
+   "bonus": {
+    "question": "أي شركة مشروبات ملكت هذه السلسلة من 1978 إلى 1997؟",
+    "options": [
+     "كوكاكولا",
+     "نستله",
+     "بيبسيكو",
+     "ريد بُل"
+    ],
+    "correct_answer": "بيبسيكو",
+    "acceptable_answers": [],
+    "explanation": "اشترت بيبسيكو تاكو بيل عام 1978 وفصلت مطاعمها عنها عام 1997."
+   }
+  }
+ },
+ {
+  "id": "P0001181",
+  "points": 500,
+  "subject": "Tetra Pak",
+  "type": "multiple_choice",
+  "question": "This Swedish company makes drink cartons. Its name comes from the shape of its first carton. What shape?",
+  "options": [
+   "A cube",
+   "A pyramid with four faces",
+   "A cylinder",
+   "A ball"
+  ],
+  "correct_answer": "A pyramid with four faces",
+  "acceptable_answers": [],
+  "explanation": "The first Tetra Pak carton was a tetrahedron, a solid with four triangular faces.",
+  "hint": "\"Tetra\" is Greek for a number.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The first cartons were made of paper coated with plastic.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Erik Wallenberg's innovation was a tetrahedron-shaped carton of plastic-coated paper.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tetra_Pak_engl_201x_logo.svg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0001181_0b282c33.jpg"
+  },
+  "source": {
+   "title": "Tetra Pak",
+   "url": "https://en.wikipedia.org/wiki/Tetra_Pak"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "تصنع هذه الشركة السويدية عبوات المشروبات الكرتونية، واسمها مأخوذ من شكل أول عبوة لها. فما الشكل؟",
+   "options": [
+    "مكعب",
+    "هرم بأربعة أوجه",
+    "أسطوانة",
+    "كرة"
+   ],
+   "correct_answer": "هرم بأربعة أوجه",
+   "acceptable_answers": [],
+   "explanation": "كانت أول عبوة من تتراباك على شكل رباعي الأوجه، أي مجسم بأربعة أوجه مثلثة.",
+   "hint": "كلمة «تترا» في اليونانية تعني عددًا.",
+   "bonus": {
+    "question": "كانت العبوات الأولى من ورق مغلف بالبلاستيك.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان ابتكار إريك فالنبرغ عبوة رباعية الأوجه من الورق المغلف بالبلاستيك."
+   }
+  }
+ },
+ {
+  "id": "P0001182",
+  "points": 500,
+  "subject": "Dr. Martens",
+  "type": "multiple_choice",
+  "question": "The first Dr. Martens boot is called the 1460. Where does the number come from?",
+  "options": [
+   "Its price in pence",
+   "The factory's address",
+   "The number of stitches",
+   "Its launch date"
+  ],
+  "correct_answer": "Its launch date",
+  "acceptable_answers": [],
+  "explanation": "The first pair came out on 1 April 1960, written 1/4/60.",
+  "hint": "Put two dots or slashes between the digits.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The sister shoe is called the 1461. How long after the boot did it come out?",
+   "options": [
+    "One day",
+    "One month",
+    "One year",
+    "Ten years"
+   ],
+   "correct_answer": "One year",
+   "acceptable_answers": [],
+   "explanation": "The 1461 shoe was introduced on 1 April 1961.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "User Pixel23 on en.wikipedia",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DM_stitching.jpg",
+   "focus": [
+    0.75,
+    0.75
+   ],
+   "edited": "cropped",
+   "file": "P0001182_e67e8ae2.jpg"
+  },
+  "source": {
+   "title": "Dr. Martens",
+   "url": "https://en.wikipedia.org/wiki/Dr._Martens"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "يُسمى أول حذاء من دكتور مارتنز «1460». من أين جاء الرقم؟",
+   "options": [
+    "سعره بالبنس",
+    "عنوان المصنع",
+    "عدد الغرز",
+    "تاريخ إطلاقه"
+   ],
+   "correct_answer": "تاريخ إطلاقه",
+   "acceptable_answers": [],
+   "explanation": "صدر أول زوج منه في الأول من أبريل 1960، ويُكتب التاريخ 1/4/60.",
+   "hint": "ضع نقطتين أو شرطتين مائلتين بين الأرقام.",
+   "bonus": {
+    "question": "يُسمى الحذاء الشقيق «1461». بعد كم من الوقت صدر؟",
+    "options": [
+     "يوم واحد",
+     "شهر واحد",
+     "سنة واحدة",
+     "عشر سنوات"
+    ],
+    "correct_answer": "سنة واحدة",
+    "acceptable_answers": [],
+    "explanation": "صدر حذاء 1461 في الأول من أبريل 1961."
+   }
+  }
+ },
+ {
+  "id": "P0001183",
+  "points": 500,
+  "subject": "MGM lion",
+  "type": "multiple_choice",
+  "question": "In the MGM film logo this lion sits under the Latin motto \"Ars Gratia Artis\". What does it mean?",
+  "options": [
+   "The king of stories",
+   "Dreams never end",
+   "Art for art's sake",
+   "Light and sound"
+  ],
+  "correct_answer": "Art for art's sake",
+  "acceptable_answers": [],
+  "explanation": "It is the motto of Metro-Goldwyn-Mayer and means art for art's sake.",
+  "hint": "The same noun appears twice in the motto.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The same lion was used in the studio's logo all the time.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Eight different lions were used between 1916 and 2021. Since then the logo shows a computer-made lion.",
+   "points": 100
+  },
+  "photo": {
+   "width": 907,
+   "height": 673,
+   "author": "Pacific & Atlantic Photos",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leo_the_MGM_lion_1928.jpg",
+   "focus": [
+    0.35,
+    0.05
+   ],
+   "file": "P0001183_6d921003.jpg"
+  },
+  "source": {
+   "title": "Leo the Lion (MGM)",
+   "url": "https://en.wikipedia.org/wiki/Leo_the_Lion_(MGM)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:39",
+  "ar": {
+   "question": "في شعار أفلام مترو غولدوين ماير تعلو هذا الأسدَ عبارة لاتينية: «أرس غراتيا أرتيس». ماذا تعني؟",
+   "options": [
+    "ملك الحكايات",
+    "الأحلام لا تنتهي",
+    "الفن من أجل الفن",
+    "ضوء وصوت"
+   ],
+   "correct_answer": "الفن من أجل الفن",
+   "acceptable_answers": [],
+   "explanation": "إنها عبارة شركة مترو غولدوين ماير، ومعناها «الفن من أجل الفن».",
+   "hint": "تتكرر الكلمة نفسها مرتين في العبارة.",
+   "bonus": {
+    "question": "استُخدم الأسد نفسه في شعار الاستوديو طوال الوقت.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "استُخدمت ثمانية أسود مختلفة بين عامي 1916 و2021، ثم صار الأسد مرسومًا بالحاسوب."
+   }
+  }
  }
 ]

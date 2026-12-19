@@ -3672,5 +3672,1850 @@
     "explanation": "يستطيع الطاووس الطيران رغم ذيله الطويل، ويطير إلى الأشجار العالية ليبيت فيها."
    }
   }
+ },
+ {
+  "id": "P0001378",
+  "points": 300,
+  "subject": "Car tire",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Car tire",
+  "acceptable_answers": [
+   "tire",
+   "tyre",
+   "car tyre",
+   "tire tread",
+   "tyre tread",
+   "wheel",
+   "car wheel"
+  ],
+  "explanation": "It is the tread of a tire: the rubber that touches the road. The grooves molded into it are called the tread pattern.",
+  "hint": "You see four of these on almost every street, and a fifth is often hidden.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Snow tires have smaller gaps in their tread than ordinary tires.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is the other way round: snow tires have larger gaps, which give more grip on snow and ice.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Unknown",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tire_tread.jpg",
+   "focus": [
+    0.32,
+    0.575
+   ],
+   "file": "P0001378_d3f2db0b.jpg"
+  },
+  "source": {
+   "title": "Tire tread",
+   "url": "https://en.wikipedia.org/wiki/Tire_tread"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "إطار سيارة",
+   "acceptable_answers": [
+    "إطار",
+    "تاير",
+    "كفر",
+    "كفر سيارة",
+    "عجلة",
+    "عجلة سيارة",
+    "دولاب",
+    "car tire",
+    "tire",
+    "tyre"
+   ],
+   "explanation": "هذا مداس إطار سيارة، أي المطاط الذي يلامس الطريق. وتُسمى الأخاديد المحفورة فيه نقشة الإطار.",
+   "hint": "ترى أربعة منه في كل سيارة تقريبًا، والخامس مخبأ في الغالب.",
+   "bonus": {
+    "question": "الفراغات في مداس إطارات الثلج أصغر منها في الإطارات العادية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "العكس هو الصحيح: فراغات إطارات الثلج أكبر، وهذا يزيد تماسكها على الثلج والجليد."
+   }
+  }
+ },
+ {
+  "id": "P0001379",
+  "points": 300,
+  "subject": "Grater",
+  "type": "text",
+  "question": "What household tool is this, seen from very close?",
+  "options": [],
+  "correct_answer": "Grater",
+  "acceptable_answers": [
+   "cheese grater",
+   "box grater",
+   "shredder",
+   "cheese shredder"
+  ],
+  "explanation": "It is a box grater, a metal kitchen tool with sharp openings of different sizes on its sides.",
+  "hint": "Look at the small sharp teeth. A block of cheese gets smaller here.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This box shape is the most common type of this kitchen tool.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Box graters are the most common. Paddle, rasp and rotary drum graters are other styles.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 787,
+   "author": "Photograph: Frank C. Müller , Baden-Baden",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kuechenreibe_(fcm).jpg",
+   "focus": [
+    0.575,
+    0.425
+   ],
+   "file": "P0001379_60f26743.jpg"
+  },
+  "source": {
+   "title": "Grater",
+   "url": "https://en.wikipedia.org/wiki/Grater"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "ما هذه الأداة المنزلية التي تظهر عن قرب شديد؟",
+   "options": [],
+   "correct_answer": "مبشرة",
+   "acceptable_answers": [
+    "مبشرة جبن",
+    "برّاشة",
+    "براشة",
+    "بشّارة",
+    "مبرشة",
+    "grater",
+    "cheese grater"
+   ],
+   "explanation": "إنها مبشرة صندوقية، وهي أداة مطبخ معدنية في جوانبها فتحات حادة مختلفة الأحجام.",
+   "hint": "انظر إلى الأسنان الصغيرة الحادة. قطعة الجبن تصغر هنا.",
+   "bonus": {
+    "question": "هذا الشكل الصندوقي هو النوع الأكثر شيوعًا من أداة المطبخ هذه.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "المبشرة الصندوقية هي الأكثر شيوعًا، وهناك أيضًا المسطحة والأسطوانية الدوّارة والشبيهة بالمبرد."
+   }
+  }
+ },
+ {
+  "id": "P0001380",
+  "points": 300,
+  "subject": "Matches",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Matches",
+  "acceptable_answers": [
+   "match",
+   "matchsticks",
+   "matchstick",
+   "match heads",
+   "match sticks"
+  ],
+  "explanation": "These are the heads of wooden matches. The colored head is a bead of active ingredients and a binder, and it lights by friction.",
+  "hint": "One quick scratch and it is all over for them.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Safety matches can be lit on any rough surface.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Safety matches light only on a specially prepared surface. The kind that lights on any rough surface is called \"strike-anywhere\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 630,
+   "author": "Rolf Dietrich Brecher from Germany",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pictures_of_Matchstick_men_(27190457189).jpg",
+   "focus": [
+    0.0,
+    0.35
+   ],
+   "file": "P0001380_3eaa90e9.jpg"
+  },
+  "source": {
+   "title": "Match",
+   "url": "https://en.wikipedia.org/wiki/Match"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "أعواد ثقاب",
+   "acceptable_answers": [
+    "عود ثقاب",
+    "كبريت",
+    "أعواد كبريت",
+    "عود كبريت",
+    "ثقاب",
+    "شخاط",
+    "matches",
+    "match",
+    "matchsticks"
+   ],
+   "explanation": "هذه رؤوس أعواد ثقاب خشبية. الرأس الملوّن خليط من مواد فعّالة ومادة رابطة، ويشتعل بالاحتكاك.",
+   "hint": "حكّة سريعة واحدة وينتهي أمرها.",
+   "bonus": {
+    "question": "يمكن إشعال أعواد ثقاب الأمان على أي سطح خشن.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "ثقاب الأمان لا يشتعل إلا على سطح مُعدّ خصيصًا له، أما الذي يشتعل على أي سطح خشن فهو نوع آخر."
+   }
+  }
+ },
+ {
+  "id": "P0001381",
+  "points": 300,
+  "subject": "Colander",
+  "type": "multiple_choice",
+  "question": "You see only a part of it. What is this object?",
+  "options": [
+   "Loudspeaker",
+   "Watering can",
+   "Shower head",
+   "Colander"
+  ],
+  "correct_answer": "Colander",
+  "acceptable_answers": [],
+  "explanation": "It is an old enamel colander. Water runs out through the holes while the pasta or vegetables stay inside.",
+  "hint": "Pasta lovers reach for it when the pot has boiled.",
+  "bonus": {
+   "type": "true_false",
+   "question": "A sieve has bigger holes than a colander.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "A sieve has a much finer mesh than a colander. Both are used for straining.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Unknown",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ge%C3%ABmailleerd_vergiet_-_INDUS_V08877.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001381_a90d15c3.jpg"
+  },
+  "source": {
+   "title": "Colander",
+   "url": "https://en.wikipedia.org/wiki/Colander"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "لا ترى سوى جزء من هذا الشيء. ما هو؟",
+   "options": [
+    "سماعة صوت",
+    "إبريق سقي الزرع",
+    "رأس دش الاستحمام",
+    "مصفاة مطبخ"
+   ],
+   "correct_answer": "مصفاة مطبخ",
+   "acceptable_answers": [],
+   "explanation": "إنها مصفاة قديمة مطلية بالمينا. يخرج الماء من الثقوب وتبقى المعكرونة أو الخضار في الداخل.",
+   "hint": "يحتاج إليها محبو المعكرونة بعد أن يغلي القدر.",
+   "bonus": {
+    "question": "ثقوب المنخل أكبر من ثقوب مصفاة المطبخ.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "شبكة المنخل أدق بكثير من ثقوب المصفاة، وكلاهما يُستخدم للتصفية."
+   }
+  }
+ },
+ {
+  "id": "P0001382",
+  "points": 300,
+  "subject": "Miswak",
+  "type": "text",
+  "question": "What is this object, known all over the Arab world?",
+  "options": [],
+  "correct_answer": "Miswak",
+  "acceptable_answers": [
+   "siwak",
+   "sewak",
+   "miswaak",
+   "meswak",
+   "tooth stick",
+   "teeth cleaning twig",
+   "natural toothbrush",
+   "arak stick"
+  ],
+  "explanation": "It is a miswak, a natural toothbrush. The bark at the end is peeled away, and the fibers inside act as bristles.",
+  "hint": "People used it long before toothpaste came in a tube.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "From which tree does this twig come?",
+   "options": [
+    "Ghaf",
+    "Sidr",
+    "Acacia",
+    "Arak"
+   ],
+   "correct_answer": "Arak",
+   "acceptable_answers": [],
+   "explanation": "It comes from the arak, Salvadora persica, which is also known as the toothbrush tree.",
+   "points": 100
+  },
+  "photo": {
+   "width": 922,
+   "height": 691,
+   "author": "Nvilko",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mishwak.jpg",
+   "focus": [
+    1.0,
+    0.35
+   ],
+   "file": "P0001382_b9c5d7d9.jpg"
+  },
+  "source": {
+   "title": "Miswak",
+   "url": "https://en.wikipedia.org/wiki/Miswak"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "ما هذا الشيء المعروف في كل العالم العربي؟",
+   "options": [],
+   "correct_answer": "مسواك",
+   "acceptable_answers": [
+    "سواك",
+    "السواك",
+    "المسواك",
+    "عود أراك",
+    "miswak",
+    "siwak"
+   ],
+   "explanation": "إنه المسواك، وهو فرشاة أسنان طبيعية. يُقشر اللحاء عند طرفه فتعمل الألياف في داخله عمل الشعيرات.",
+   "hint": "استخدمه الناس قبل معجون الأسنان بزمن طويل.",
+   "bonus": {
+    "question": "من أي شجرة يأتي هذا العود؟",
+    "options": [
+     "الغاف",
+     "السدر",
+     "السنط",
+     "الأراك"
+    ],
+    "correct_answer": "الأراك",
+    "acceptable_answers": [],
+    "explanation": "يأتي من شجرة الأراك التي تُعرف أيضًا بشجرة فرشاة الأسنان."
+   }
+  }
+ },
+ {
+  "id": "P0001383",
+  "points": 400,
+  "subject": "Corrugated cardboard",
+  "type": "text",
+  "question": "Which material is this, seen from very close?",
+  "options": [],
+  "correct_answer": "Cardboard",
+  "acceptable_answers": [
+   "corrugated cardboard",
+   "cardboard box",
+   "carton",
+   "corrugated fiberboard",
+   "corrugated paper"
+  ],
+  "explanation": "It is torn corrugated cardboard: a wavy sheet of paper together with one or two flat sheets. It is used for making boxes.",
+  "hint": "Almost everything you order online arrives in it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In which country was corrugated paper patented in 1856?",
+   "options": [
+    "Japan",
+    "England",
+    "Germany",
+    "United States"
+   ],
+   "correct_answer": "England",
+   "acceptable_answers": [],
+   "explanation": "Corrugated paper was patented in England in 1856. Its use in shipping boxes was not patented until 1871.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Richard Wheeler ( Zephyris )",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Corrugated_Cardboard.JPG",
+   "focus": [
+    0.125,
+    0.575
+   ],
+   "file": "P0001383_bc70b1eb.jpg"
+  },
+  "source": {
+   "title": "Corrugated fiberboard",
+   "url": "https://en.wikipedia.org/wiki/Corrugated_fiberboard"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:49",
+  "ar": {
+   "question": "ما هذه المادة التي تظهر عن قرب شديد؟",
+   "options": [],
+   "correct_answer": "كرتون",
+   "acceptable_answers": [
+    "كرتون مضلع",
+    "كرتون مموج",
+    "ورق مقوى",
+    "كارتون",
+    "صندوق كرتون",
+    "cardboard",
+    "corrugated cardboard"
+   ],
+   "explanation": "إنه كرتون مموّج ممزق: طبقة ورق متموجة معها طبقة مستوية أو طبقتان، وتُصنع منه الصناديق.",
+   "hint": "يصلك فيه تقريبًا كل ما تطلبه عبر الإنترنت.",
+   "bonus": {
+    "question": "في أي بلد سُجّلت براءة اختراع الورق المموّج عام 1856؟",
+    "options": [
+     "اليابان",
+     "إنجلترا",
+     "ألمانيا",
+     "الولايات المتحدة"
+    ],
+    "correct_answer": "إنجلترا",
+    "acceptable_answers": [],
+    "explanation": "سُجّلت براءة اختراع الورق المموّج في إنجلترا عام 1856، ولم يُسجَّل استخدامه في صناديق الشحن إلا عام 1871."
+   }
+  }
+ },
+ {
+  "id": "P0001384",
+  "points": 400,
+  "subject": "Dried limes (loomi)",
+  "type": "text",
+  "question": "These are sold in markets across the Gulf. What are they?",
+  "options": [],
+  "correct_answer": "Dried limes",
+  "acceptable_answers": [
+   "loomi",
+   "dried lime",
+   "black lime",
+   "black limes",
+   "dried lemon",
+   "dried lemons",
+   "black lemon",
+   "limes",
+   "limoo amani",
+   "noomi basra"
+  ],
+  "explanation": "They are dried limes, also called loomi, in the market of Manama, Bahrain. They lose their water in the sun and turn dark.",
+  "hint": "They were green once. Now they give a sour taste to rice and stews.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "People in Iraq name this ingredient after one of their cities. Which one?",
+   "options": [
+    "Mosul",
+    "Najaf",
+    "Basra",
+    "Baghdad"
+   ],
+   "correct_answer": "Basra",
+   "acceptable_answers": [],
+   "explanation": "In Iraq it is called \"noomi Basra\", which means lemon from Basra.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Theinfo",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Loomi_at_market_in_Bahrain.JPG",
+   "focus": [
+    0.65,
+    0.35
+   ],
+   "file": "P0001384_a782c309.jpg"
+  },
+  "source": {
+   "title": "Dried lime",
+   "url": "https://en.wikipedia.org/wiki/Dried_lime"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "تُباع هذه في أسواق الخليج. ما هي؟",
+   "options": [],
+   "correct_answer": "لومي",
+   "acceptable_answers": [
+    "ليمون أسود",
+    "ليمون مجفف",
+    "لومي أسود",
+    "نومي بصرة",
+    "نومي",
+    "لومي يابس",
+    "ليمون يابس",
+    "ليمون",
+    "loomi",
+    "dried limes",
+    "dried lime",
+    "black lime"
+   ],
+   "explanation": "إنه اللومي، أي الليمون المجفف، والصورة من سوق المنامة في البحرين. يفقد الليمون ماءه تحت الشمس ويصبح داكنًا.",
+   "hint": "كان أخضر اللون يومًا ما، وهو الآن يعطي الرز والمرق طعمًا حامضًا.",
+   "bonus": {
+    "question": "يسمّي العراقيون هذا المكوّن باسم إحدى مدنهم. أي مدينة؟",
+    "options": [
+     "الموصل",
+     "النجف",
+     "البصرة",
+     "بغداد"
+    ],
+    "correct_answer": "البصرة",
+    "acceptable_answers": [],
+    "explanation": "يُسمى في العراق «نومي بصرة»، أي ليمون البصرة."
+   }
+  }
+ },
+ {
+  "id": "P0001385",
+  "points": 400,
+  "subject": "Steel wool",
+  "type": "text",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [],
+  "correct_answer": "Steel wool",
+  "acceptable_answers": [
+   "wire wool",
+   "iron wool",
+   "steel wool pad",
+   "wire sponge",
+   "brillo",
+   "steel wool scrubber"
+  ],
+  "explanation": "It is a roll of steel wool, a bundle of very fine steel threads. It scrubs pots and smooths wood and metal.",
+  "hint": "Half of its name sounds like something from a sheep, but a burnt pot fears it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It is made by pulling a thick wire through a tool that shaves thin threads off it.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "A heavy steel wire is pulled through a toothed die, which removes thin, sharp shavings.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 810,
+   "author": "Johan",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Steel-wool.jpg",
+   "focus": [
+    0.275,
+    0.305
+   ],
+   "file": "P0001385_0c169913.jpg"
+  },
+  "source": {
+   "title": "Steel wool",
+   "url": "https://en.wikipedia.org/wiki/Steel_wool"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [],
+   "correct_answer": "سلك تنظيف",
+   "acceptable_answers": [
+    "صوف فولاذي",
+    "صوف الفولاذ",
+    "سلك المواعين",
+    "سلك غسيل الصحون",
+    "سلك جلي",
+    "ليفة سلك",
+    "ليفة حديد",
+    "ليفة معدنية",
+    "سلك",
+    "سيم",
+    "سلك مواعين",
+    "steel wool",
+    "wire wool"
+   ],
+   "explanation": "إنها لفة من سلك التنظيف، ويُسمى أيضًا الصوف الفولاذي، وهو خيوط فولاذ رفيعة جدًا لفرك القدور وصقل الخشب والمعادن.",
+   "hint": "له اسم آخر يذكّرك بالخروف، لكن القدر المحترق يخافه.",
+   "bonus": {
+    "question": "يُصنع هذا بسحب سلك سميك عبر أداة تقشر منه خيوطًا رفيعة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يُسحب سلك فولاذي سميك عبر قالب مسنّن ينزع منه نُجارة رفيعة حادة."
+   }
+  }
+ },
+ {
+  "id": "P0001386",
+  "points": 400,
+  "subject": "Corduroy",
+  "type": "text",
+  "question": "Which kind of cloth is this?",
+  "options": [],
+  "correct_answer": "Corduroy",
+  "acceptable_answers": [
+   "cord",
+   "corduroy fabric",
+   "cords",
+   "cord fabric"
+  ],
+  "explanation": "It is corduroy, a cloth with raised, soft ridges that look like cords lying side by side.",
+  "hint": "Think of soft winter trousers with ridges you can feel with your finger.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This cloth and velvet both come from the same older cloth, called fustian.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Both velvet and corduroy derive from fustian fabric.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Ludek",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mansestr.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001386_10aca058.jpg"
+  },
+  "source": {
+   "title": "Corduroy",
+   "url": "https://en.wikipedia.org/wiki/Corduroy"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "ما نوع هذا القماش؟",
+   "options": [],
+   "correct_answer": "مخمل مضلع",
+   "acceptable_answers": [
+    "قماش مخمل مضلع",
+    "قطيفة مضلعة",
+    "كوردروي",
+    "كوردوروي",
+    "كودري",
+    "قطيفة",
+    "مخمل",
+    "corduroy"
+   ],
+   "explanation": "إنه المخمل المضلع، ويُعرف بالكوردروي، وهو قماش له خطوط بارزة ناعمة تشبه الحبال المتجاورة.",
+   "hint": "فكّر في بنطال شتوي ناعم له خطوط بارزة تشعر بها بإصبعك.",
+   "bonus": {
+    "question": "يعود هذا القماش والمخمل العادي إلى أصل واحد، وهو قماش قديم يُسمى الفستيان.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كلاهما مشتق من قماش الفستيان القديم."
+   }
+  }
+ },
+ {
+  "id": "P0001387",
+  "points": 400,
+  "subject": "Romanesco",
+  "type": "text",
+  "question": "What is the name of this vegetable?",
+  "options": [],
+  "correct_answer": "Romanesco",
+  "acceptable_answers": [
+   "romanesco broccoli",
+   "romanesco cauliflower",
+   "roman cauliflower",
+   "broccoli romanesco",
+   "roman broccoli"
+  ],
+  "explanation": "It is romanesco, a kind of cauliflower. Each small cone is built from smaller cones of the same shape.",
+  "hint": "Its name points to the capital of Italy, the region it is believed to come from.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The same pattern repeats here at smaller and smaller sizes. What is such a shape called?",
+   "options": [
+    "Prism",
+    "Fractal",
+    "Helix",
+    "Hexagon"
+   ],
+   "correct_answer": "Fractal",
+   "acceptable_answers": [],
+   "explanation": "A fractal looks similar at different scales. Romanesco is a natural shape that comes close to one.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 819,
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Romanesco_broccoli_(Brassica_oleracea).jpg",
+   "focus": [
+    0.575,
+    0.5
+   ],
+   "file": "P0001387_e5f4dec9.jpg"
+  },
+  "source": {
+   "title": "Romanesco broccoli",
+   "url": "https://en.wikipedia.org/wiki/Romanesco_broccoli"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "ما اسم هذه الخضار؟",
+   "options": [],
+   "correct_answer": "رومانسكو",
+   "acceptable_answers": [
+    "بروكلي رومانسكو",
+    "قرنبيط رومانسكو",
+    "رومانيسكو",
+    "رومنسكو",
+    "بروكلي روماني",
+    "قرنبيط روماني",
+    "romanesco",
+    "romanesco broccoli"
+   ],
+   "explanation": "إنه الرومانسكو، وهو نوع من القرنبيط. كل مخروط صغير مكوّن من مخاريط أصغر بالشكل نفسه.",
+   "hint": "يشير اسمه إلى عاصمة إيطاليا، ويُعتقد أنه جاء من منطقتها.",
+   "bonus": {
+    "question": "يتكرر النمط نفسه هنا بأحجام أصغر فأصغر. ماذا يُسمى هذا الشكل؟",
+    "options": [
+     "موشور",
+     "كسيرية (فراكتال)",
+     "لولب",
+     "سداسي"
+    ],
+    "correct_answer": "كسيرية (فراكتال)",
+    "acceptable_answers": [],
+    "explanation": "الكسيرية شكل يبدو متشابهًا بمقاييس مختلفة، والرومانسكو مثال طبيعي قريب منها."
+   }
+  }
+ },
+ {
+  "id": "P0001388",
+  "points": 400,
+  "subject": "Durian",
+  "type": "text",
+  "question": "Which fruit has a skin like this?",
+  "options": [],
+  "correct_answer": "Durian",
+  "acceptable_answers": [
+   "durian fruit",
+   "durians"
+  ],
+  "explanation": "These sharp thorns cover the durian of Southeast Asia, known in some regions as the \"king of fruits\". It can weigh 3 kilos.",
+  "hint": "You would smell it long before you see it.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Some hotels in Southeast Asia do not allow people to bring in this fruit.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Its strong smell can stay for days, so some hotels and public transport services there ban it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 681,
+   "author": "takato marui from Osaka, Japan",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Durian_with_sharp_thorns.jpg",
+   "focus": [
+    0.425,
+    0.425
+   ],
+   "file": "P0001388_4b9f9fed.jpg"
+  },
+  "source": {
+   "title": "Durian",
+   "url": "https://en.wikipedia.org/wiki/Durian"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "أي فاكهة لها قشرة كهذه؟",
+   "options": [],
+   "correct_answer": "دوريان",
+   "acceptable_answers": [
+    "فاكهة الدوريان",
+    "الدوريان",
+    "دريان",
+    "durian"
+   ],
+   "explanation": "تغطي هذه الأشواك الحادة فاكهة الدوريان في جنوب شرق آسيا، وتُعرف في بعض المناطق بـ«ملك الفواكه»، وقد يبلغ وزنها 3 كيلوغرامات.",
+   "hint": "ستشم رائحتها قبل أن تراها بوقت طويل.",
+   "bonus": {
+    "question": "تمنع بعض الفنادق في جنوب شرق آسيا إدخال هذه الفاكهة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "قد تبقى رائحتها القوية أيامًا، لذلك تمنعها بعض الفنادق ووسائل النقل العام هناك."
+   }
+  }
+ },
+ {
+  "id": "P0001389",
+  "points": 400,
+  "subject": "Salmon roe",
+  "type": "multiple_choice",
+  "question": "What are these shiny orange balls?",
+  "options": [
+   "Tapioca pearls",
+   "Salmon eggs",
+   "Jelly sweets",
+   "Sea buckthorn berries"
+  ],
+  "correct_answer": "Salmon eggs",
+  "acceptable_answers": [],
+  "explanation": "They are salmon eggs, also known as red caviar, served on a spoon made of mother-of-pearl.",
+  "hint": "Look at the dark spot inside each ball. Something could have grown there.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What are these called in a Japanese sushi restaurant?",
+   "options": [
+    "Wasabi",
+    "Unagi",
+    "Nori",
+    "Ikura"
+   ],
+   "correct_answer": "Ikura",
+   "acceptable_answers": [],
+   "explanation": "In Japan they are called ikura, from the Russian word \"ikra\", which means caviar or fish eggs in general.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "THOR",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Caviar_spoons.jpg",
+   "focus": [
+    0.275,
+    0.8
+   ],
+   "file": "P0001389_c733fba6.jpg"
+  },
+  "source": {
+   "title": "Red caviar",
+   "url": "https://en.wikipedia.org/wiki/Red_caviar"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "ما هذه الكرات البرتقالية اللامعة؟",
+   "options": [
+    "حبات التابيوكا",
+    "بيض السلمون",
+    "حلوى الجيلي",
+    "ثمار نبق البحر"
+   ],
+   "correct_answer": "بيض السلمون",
+   "acceptable_answers": [],
+   "explanation": "إنها بيض سمك السلمون، ويُعرف بالكافيار الأحمر، وهو مقدَّم هنا في ملعقة من الصدف.",
+   "hint": "انظر إلى البقعة الداكنة داخل كل كرة، كان يمكن أن ينمو فيها شيء.",
+   "bonus": {
+    "question": "ماذا تُسمى هذه في مطاعم السوشي اليابانية؟",
+    "options": [
+     "واسابي",
+     "أوناغي",
+     "نوري",
+     "إيكورا"
+    ],
+    "correct_answer": "إيكورا",
+    "acceptable_answers": [],
+    "explanation": "تُسمى في اليابان «إيكورا»، وأصلها الكلمة الروسية «إكرا» التي تعني الكافيار أو بيض السمك."
+   }
+  }
+ },
+ {
+  "id": "P0001390",
+  "points": 400,
+  "subject": "Chain mail",
+  "type": "text",
+  "question": "A man could wear this 400 years ago. What is it?",
+  "options": [],
+  "correct_answer": "Chain mail",
+  "acceptable_answers": [
+   "chainmail",
+   "mail",
+   "armour",
+   "armor",
+   "chain armour",
+   "chain armor",
+   "mail armour",
+   "mail armor",
+   "hauberk",
+   "coat of mail",
+   "chain-mail"
+  ],
+  "explanation": "It is a coat of chain mail: small metal rings linked into a mesh. This one is from El Bayadh in Algeria, 17th century.",
+  "hint": "Every small curve you see is a ring of metal. It was made to stop swords.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It is still used today to protect people from shark bites.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Chain mail is still in use against the bites of sharks, and also in butchery.",
+   "points": 100
+  },
+  "photo": {
+   "width": 853,
+   "height": 1000,
+   "author": "Riad Salih",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cotte_de_Maille,_El_Bayadh,_Alg%C3%A9rie,_17%C3%A8me_si%C3%A8cle.jpg",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "edited": "cropped",
+   "file": "P0001390_2b9b5750.jpg"
+  },
+  "source": {
+   "title": "Chain mail",
+   "url": "https://en.wikipedia.org/wiki/Chain_mail"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "كان الرجل يرتدي هذا قبل 400 عام. ما هو؟",
+   "options": [],
+   "correct_answer": "درع زرد",
+   "acceptable_answers": [
+    "درع",
+    "زرد",
+    "الزرد",
+    "زردية",
+    "درع حلقات",
+    "درع حلقي",
+    "درع من الحلقات",
+    "درع معدني",
+    "chain mail",
+    "chainmail",
+    "mail armour"
+   ],
+   "explanation": "إنه درع من الزرد: حلقات معدنية صغيرة متشابكة. وهذا الدرع من البيّض في الجزائر من القرن السابع عشر.",
+   "hint": "كل انحناءة صغيرة تراها حلقة من المعدن، وقد صُنع ليصد السيوف.",
+   "bonus": {
+    "question": "ما زال هذا يُستخدم اليوم للحماية من عضات أسماك القرش.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "ما زال الزرد يُستخدم للحماية من عضات القرش، وفي مهنة الجزارة أيضًا."
+   }
+  }
+ },
+ {
+  "id": "P0001391",
+  "points": 400,
+  "subject": "Rebar",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Steel bars for concrete",
+   "Drill bits",
+   "Bicycle chains",
+   "Long screws"
+  ],
+  "correct_answer": "Steel bars for concrete",
+  "acceptable_answers": [],
+  "explanation": "They are reinforcing steel bars, or rebar. They strengthen concrete, which is weak when it is pulled.",
+  "hint": "The towers of Dubai and Riyadh are full of them, but you never see them.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Why do these bars have ribs on their surface?",
+   "options": [
+    "To keep rust away",
+    "To make them lighter",
+    "To let them cool faster",
+    "To grip the concrete"
+   ],
+   "correct_answer": "To grip the concrete",
+   "acceptable_answers": [],
+   "explanation": "The ribs give a better bond with the concrete, so the bars do not slip.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 795,
+   "author": "W.carter",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_bunch_of_rebar.jpg",
+   "focus": [
+    0.575,
+    0.875
+   ],
+   "file": "P0001391_33a1970b.jpg"
+  },
+  "source": {
+   "title": "Rebar",
+   "url": "https://en.wikipedia.org/wiki/Rebar"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "حديد تسليح للبناء",
+    "رؤوس مثاقب",
+    "سلاسل دراجات",
+    "براغٍ طويلة"
+   ],
+   "correct_answer": "حديد تسليح للبناء",
+   "acceptable_answers": [],
+   "explanation": "إنها قضبان حديد التسليح. تقوّي الخرسانة لأن الخرسانة ضعيفة أمام قوى الشد.",
+   "hint": "أبراج دبي والرياض مليئة به، لكنك لا تراه أبدًا.",
+   "bonus": {
+    "question": "لماذا توجد نتوءات على سطح هذه القضبان؟",
+    "options": [
+     "لمنع الصدأ",
+     "لتخفيف وزنها",
+     "لتبرد أسرع",
+     "لتتماسك مع الخرسانة"
+    ],
+    "correct_answer": "لتتماسك مع الخرسانة",
+    "acceptable_answers": [],
+    "explanation": "تزيد النتوءات ترابط القضبان مع الخرسانة فلا تنزلق داخلها."
+   }
+  }
+ },
+ {
+  "id": "P0001392",
+  "points": 400,
+  "subject": "Tatreez embroidery",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Mosaic tiles",
+   "Bead curtain",
+   "Cross-stitch embroidery",
+   "Knotted carpet"
+  ],
+  "correct_answer": "Cross-stitch embroidery",
+  "acceptable_answers": [],
+  "explanation": "It is hand embroidery in cross-stitch, called tatreez in Arabic, from a traditional Beersheba dress.",
+  "hint": "Thousands of tiny X shapes, and a lot of patience.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "UNESCO recognized this embroidery in 2021 as part of the heritage of which people?",
+   "options": [
+    "Moroccan",
+    "Palestinian",
+    "Yemeni",
+    "Egyptian"
+   ],
+   "correct_answer": "Palestinian",
+   "acceptable_answers": [],
+   "explanation": "UNESCO recognized Palestinian embroidery in 2021. Its colors and motifs represent regional identity.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 779,
+   "author": "Ma'moun Othman",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Embroidery_from_Beersheba_Dress_(Palestinian_Thobe)_(2).jpg",
+   "focus": [
+    0.425,
+    0.8
+   ],
+   "edited": "cropped",
+   "file": "P0001392_d9c56863.jpg"
+  },
+  "source": {
+   "title": "Tatreez",
+   "url": "https://en.wikipedia.org/wiki/Tatreez"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "بلاط فسيفساء",
+    "ستارة من الخرز",
+    "تطريز بالغرز المتقاطعة",
+    "سجادة معقودة"
+   ],
+   "correct_answer": "تطريز بالغرز المتقاطعة",
+   "acceptable_answers": [],
+   "explanation": "إنه تطريز يدوي بالغرز المتقاطعة من ثوب تقليدي من بئر السبع.",
+   "hint": "آلاف العلامات الصغيرة على شكل حرف X، وصبر طويل.",
+   "bonus": {
+    "question": "اعترفت اليونسكو بهذا الفن عام 2021 ضمن تراث أي شعب؟",
+    "options": [
+     "المغربي",
+     "الفلسطيني",
+     "اليمني",
+     "المصري"
+    ],
+    "correct_answer": "الفلسطيني",
+    "acceptable_answers": [],
+    "explanation": "اعترفت اليونسكو بالتطريز الفلسطيني عام 2021، وتدل ألوانه وزخارفه على هوية كل منطقة."
+   }
+  }
+ },
+ {
+  "id": "P0001393",
+  "points": 500,
+  "subject": "Rice vermicelli",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Horse tail hair",
+   "Optical fibers",
+   "Rice noodles",
+   "Broom bristles"
+  ],
+  "correct_answer": "Rice noodles",
+  "acceptable_answers": [],
+  "explanation": "These are dry rice noodles of a thin kind, called rice vermicelli.",
+  "hint": "A few minutes in hot water change them completely.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What do some makers add to make them clearer and chewier?",
+   "options": [
+    "Tapioca starch",
+    "Egg yolk",
+    "Baking powder",
+    "Olive oil"
+   ],
+   "correct_answer": "Tapioca starch",
+   "acceptable_answers": [],
+   "explanation": "Tapioca or corn starch is sometimes added so that they become more transparent and chewy.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Popo le Chien",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rice_vermicelli.jpg",
+   "focus": [
+    0.68,
+    0.65
+   ],
+   "file": "P0001393_9ac4e79b.jpg"
+  },
+  "source": {
+   "title": "Rice vermicelli",
+   "url": "https://en.wikipedia.org/wiki/Rice_vermicelli"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "شعر ذيل حصان",
+    "ألياف بصرية",
+    "نودلز الأرز",
+    "شعيرات مكنسة"
+   ],
+   "correct_answer": "نودلز الأرز",
+   "acceptable_answers": [],
+   "explanation": "إنها نودلز أرز جافة من نوع رفيع يُسمى شعيرية الأرز.",
+   "hint": "بضع دقائق في الماء الساخن تغيّرها تمامًا.",
+   "bonus": {
+    "question": "ماذا يضيف إليها بعض الصانعين لتصبح أكثر شفافية ومطاطية؟",
+    "options": [
+     "نشا التابيوكا",
+     "صفار البيض",
+     "مسحوق الخَبز",
+     "زيت الزيتون"
+    ],
+    "correct_answer": "نشا التابيوكا",
+    "acceptable_answers": [],
+    "explanation": "يُضاف إليها أحيانًا نشا التابيوكا أو نشا الذرة لتصبح أكثر شفافية ومطاطية."
+   }
+  }
+ },
+ {
+  "id": "P0001394",
+  "points": 500,
+  "subject": "Cork board",
+  "type": "multiple_choice",
+  "question": "Which material is this?",
+  "options": [
+   "Crushed peanuts",
+   "Sandstone",
+   "Fried onions",
+   "Cork"
+  ],
+  "correct_answer": "Cork",
+  "acceptable_answers": [],
+  "explanation": "It is cork, made into a sheet from small pieces. Cork is a layer of the bark of the cork oak.",
+  "hint": "It floats, it stops bottles, and you can pin notes to it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Who examined this material under a microscope, which led him to name the \"cell\"?",
+   "options": [
+    "Isaac Newton",
+    "Louis Pasteur",
+    "Robert Hooke",
+    "Gregor Mendel"
+   ],
+   "correct_answer": "Robert Hooke",
+   "acceptable_answers": [],
+   "explanation": "Robert Hooke looked at cork under his microscope. This led him to discover and name the cell.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Unknown",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cork.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001394_c5b4bfc9.jpg"
+  },
+  "source": {
+   "title": "Cork (material)",
+   "url": "https://en.wikipedia.org/wiki/Cork_(material)"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "ما هذه المادة؟",
+   "options": [
+    "فول سوداني مجروش",
+    "حجر رملي",
+    "بصل مقلي",
+    "فلين"
+   ],
+   "correct_answer": "فلين",
+   "acceptable_answers": [],
+   "explanation": "إنه الفلين، وهو هنا لوح مصنوع من قطع صغيرة. والفلين طبقة من لحاء شجرة بلوط الفلين.",
+   "hint": "يطفو على الماء، وتُسد به الزجاجات، ويمكنك تثبيت الملاحظات عليه.",
+   "bonus": {
+    "question": "من فحص هذه المادة تحت المجهر فأطلق اسم «الخلية»؟",
+    "options": [
+     "إسحاق نيوتن",
+     "لويس باستور",
+     "روبرت هوك",
+     "غريغور مندل"
+    ],
+    "correct_answer": "روبرت هوك",
+    "acceptable_answers": [],
+    "explanation": "فحص روبرت هوك الفلين تحت المجهر، فقاده ذلك إلى اكتشاف الخلية وتسميتها."
+   }
+  }
+ },
+ {
+  "id": "P0001395",
+  "points": 500,
+  "subject": "Puff pastry dough",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Puff pastry dough",
+   "Stack of old paper",
+   "Layers of limestone",
+   "Block of cheese"
+  ],
+  "correct_answer": "Puff pastry dough",
+  "acceptable_answers": [],
+  "explanation": "It is raw puff pastry. The dough is folded and rolled with butter again and again, which makes all these thin layers.",
+  "hint": "Look at the white powder next to it. The oven comes next.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It rises in the oven because it contains yeast.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It is lifted by steam. The fat between the layers melts and its water turns to steam, which puffs the layers apart.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 1024,
+   "author": "Popo le Chien",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pate_feuilletee_2.jpg",
+   "focus": [
+    0.575,
+    0.575
+   ],
+   "file": "P0001395_060234ae.jpg"
+  },
+  "source": {
+   "title": "Puff pastry",
+   "url": "https://en.wikipedia.org/wiki/Puff_pastry"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "عجينة مورّقة",
+    "رزمة ورق قديمة",
+    "طبقات من الحجر الجيري",
+    "قالب جبن"
+   ],
+   "correct_answer": "عجينة مورّقة",
+   "acceptable_answers": [],
+   "explanation": "إنها عجينة مورّقة نيئة. تُطوى العجينة مع الزبدة وتُفرد مرة بعد مرة فتتكون هذه الطبقات الرقيقة.",
+   "hint": "انظر إلى المسحوق الأبيض بجانبها. الخطوة التالية هي الفرن.",
+   "bonus": {
+    "question": "تنتفخ هذه في الفرن لأنها تحتوي على الخميرة.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يرفعها البخار: تذوب الدهون بين الطبقات ويتحول ماؤها إلى بخار يباعد بينها."
+   }
+  }
+ },
+ {
+  "id": "P0001396",
+  "points": 500,
+  "subject": "Sand dollar",
+  "type": "multiple_choice",
+  "question": "What are these short white spines part of?",
+  "options": [
+   "Hedgehog",
+   "Cactus",
+   "Sand dollar",
+   "Wool rug"
+  ],
+  "correct_answer": "Sand dollar",
+  "acceptable_answers": [],
+  "explanation": "It is a living sand dollar, photographed in Mayotte. The petal pattern on its back shows through the fine spines.",
+  "hint": "It lives in the sea, it is flat and round, and its English name sounds like money.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "This animal is a flat kind of which sea creature?",
+   "options": [
+    "Crab",
+    "Sea urchin",
+    "Jellyfish",
+    "Sponge"
+   ],
+   "correct_answer": "Sea urchin",
+   "acceptable_answers": [],
+   "explanation": "Sand dollars are flat sea urchins that burrow into the sand.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Frédéric Ducarme",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Clypeaster_reticulatus.jpg",
+   "focus": [
+    0.65,
+    0.35
+   ],
+   "file": "P0001396_467ef5b1.jpg"
+  },
+  "source": {
+   "title": "Sand dollar",
+   "url": "https://en.wikipedia.org/wiki/Sand_dollar"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "هذه الأشواك البيضاء القصيرة جزء من ماذا؟",
+   "options": [
+    "قنفذ بري",
+    "صبار",
+    "دولار الرمل",
+    "سجادة صوف"
+   ],
+   "correct_answer": "دولار الرمل",
+   "acceptable_answers": [],
+   "explanation": "إنه دولار الرمل حيًا، والصورة من جزيرة مايوت. يظهر نقش البتلات على ظهره من خلال الأشواك الدقيقة.",
+   "hint": "يعيش في البحر، وهو مسطح ومستدير، واسمه يذكّر بالنقود.",
+   "bonus": {
+    "question": "هذا الحيوان نوع مسطح من أي كائن بحري؟",
+    "options": [
+     "السلطعون",
+     "قنفذ البحر",
+     "قنديل البحر",
+     "الإسفنج"
+    ],
+    "correct_answer": "قنفذ البحر",
+    "acceptable_answers": [],
+    "explanation": "دولار الرمل من قنافذ البحر المسطحة التي تدفن نفسها في الرمل."
+   }
+  }
+ },
+ {
+  "id": "P0001397",
+  "points": 500,
+  "subject": "Barnacles",
+  "type": "text",
+  "question": "Which sea creatures are fixed to this rock?",
+  "options": [],
+  "correct_answer": "Barnacles",
+  "acceptable_answers": [
+   "barnacle",
+   "acorn barnacle",
+   "acorn barnacles"
+  ],
+  "explanation": "They are barnacles on Lundy Island in the UK. Adults stay fixed in one place.",
+  "hint": "Ship owners hate them: they cover the hull and slow the ship down.",
+  "bonus": {
+   "type": "true_false",
+   "question": "These creatures are molluscs, like mussels and oysters.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "They are crustaceans, related to crabs and lobsters.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "MichaelMaggs",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chthamalus_stellatus.jpg",
+   "focus": [
+    0.65,
+    0.425
+   ],
+   "file": "P0001397_ba5a329f.jpg"
+  },
+  "source": {
+   "title": "Barnacle",
+   "url": "https://en.wikipedia.org/wiki/Barnacle"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "أي كائنات بحرية تلتصق بهذه الصخرة؟",
+   "options": [],
+   "correct_answer": "برنقيل",
+   "acceptable_answers": [
+    "البرنقيل",
+    "برنقيلات",
+    "البرنقيلات",
+    "هدابيات الأرجل",
+    "barnacles",
+    "barnacle"
+   ],
+   "explanation": "إنها البرنقيلات في جزيرة لندي في المملكة المتحدة. وتبقى البالغة منها ثابتة في مكان واحد.",
+   "hint": "يكرهها أصحاب السفن لأنها تغطي بدن السفينة وتبطئها.",
+   "bonus": {
+    "question": "هذه الكائنات من الرخويات مثل بلح البحر والمحار.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "إنها من القشريات، وهي قريبة من السلطعون والكركند."
+   }
+  }
+ },
+ {
+  "id": "P0001398",
+  "points": 500,
+  "subject": "Morel mushroom",
+  "type": "text",
+  "question": "What is this? It grows wild in the forest.",
+  "options": [],
+  "correct_answer": "Morel mushroom",
+  "acceptable_answers": [
+   "morel",
+   "morels",
+   "morchella",
+   "mushroom",
+   "wild mushroom",
+   "fungus"
+  ],
+  "explanation": "It is the cap of a morel, a wild mushroom prized by gourmet cooks. This one is from the Białowieża Forest in Poland.",
+  "hint": "It looks like a honeycomb, but it is a treasure for chefs, especially in French cooking.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It is safe to eat raw.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Morels can be toxic when they are raw or not cooked enough.",
+   "points": 100
+  },
+  "photo": {
+   "width": 766,
+   "height": 1024,
+   "author": "Beentree",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Morchella_conica_1_beentree.jpg",
+   "focus": [
+    0.575,
+    0.35
+   ],
+   "file": "P0001398_3d67f920.jpg"
+  },
+  "source": {
+   "title": "Morchella",
+   "url": "https://en.wikipedia.org/wiki/Morchella"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "ما هذا؟ إنه ينمو بريًا في الغابة.",
+   "options": [],
+   "correct_answer": "فطر الموريل",
+   "acceptable_answers": [
+    "فطر الغوشنة",
+    "الغوشنة",
+    "غوشنة",
+    "موريل",
+    "فطر",
+    "مشروم",
+    "فطر المورشيلا",
+    "morel",
+    "morel mushroom",
+    "mushroom"
+   ],
+   "explanation": "إنها قبعة فطر الموريل (الغوشنة)، وهو فطر بري يقدّره الطهاة كثيرًا. وهذا من غابة بياوفيجا في بولندا.",
+   "hint": "يشبه خلية النحل، لكنه كنز للطهاة، خصوصًا في المطبخ الفرنسي.",
+   "bonus": {
+    "question": "يمكن أكله نيئًا بأمان.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "قد يكون هذا الفطر سامًا إذا أُكل نيئًا أو لم يُطبخ جيدًا."
+   }
+  }
+ },
+ {
+  "id": "P0001399",
+  "points": 500,
+  "subject": "Nutmeg fruit",
+  "type": "text",
+  "question": "Which spice comes from the seed inside this fruit?",
+  "options": [],
+  "correct_answer": "Nutmeg",
+  "acceptable_answers": [
+   "nutmeg seed",
+   "nutmegs",
+   "nutmeg spice"
+  ],
+  "explanation": "It is a nutmeg fruit that has split open. The seed is nutmeg, and the red covering around it is a second spice, mace.",
+  "hint": "You grate a little of it over white sauce or warm milk.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The true nutmeg tree is native to the islands of which country?",
+   "options": [
+    "Brazil",
+    "Madagascar",
+    "Indonesia",
+    "Cuba"
+   ],
+   "correct_answer": "Indonesia",
+   "acceptable_answers": [],
+   "explanation": "The tree is native to the Banda Islands in Indonesia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Schlawensko",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nutmeg_fruit_with_mace.jpg",
+   "focus": [
+    0.38,
+    0.5
+   ],
+   "file": "P0001399_0b853b26.jpg"
+  },
+  "source": {
+   "title": "Nutmeg",
+   "url": "https://en.wikipedia.org/wiki/Nutmeg"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "أي بهار يأتي من البذرة داخل هذه الثمرة؟",
+   "options": [],
+   "correct_answer": "جوزة الطيب",
+   "acceptable_answers": [
+    "جوز الطيب",
+    "الجوزة",
+    "جوزة",
+    "جوز بوا",
+    "nutmeg"
+   ],
+   "explanation": "إنها ثمرة جوزة الطيب وقد انشقت. البذرة هي جوزة الطيب، والغلاف الأحمر حولها بهار ثانٍ هو البسباسة.",
+   "hint": "يُبشر القليل منه فوق الصلصة البيضاء أو الحليب الدافئ.",
+   "bonus": {
+    "question": "الموطن الأصلي لشجرة جوزة الطيب جزر تتبع أي بلد؟",
+    "options": [
+     "البرازيل",
+     "مدغشقر",
+     "إندونيسيا",
+     "كوبا"
+    ],
+    "correct_answer": "إندونيسيا",
+    "acceptable_answers": [],
+    "explanation": "الموطن الأصلي للشجرة هو جزر باندا في إندونيسيا."
+   }
+  }
+ },
+ {
+  "id": "P0001400",
+  "points": 500,
+  "subject": "Fiddleheads",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Grapevine tendrils",
+   "Young fern leaves",
+   "Chameleon's tail",
+   "Banana flower"
+  ],
+  "correct_answer": "Young fern leaves",
+  "acceptable_answers": [],
+  "explanation": "They are fiddleheads: young fern leaves that are still rolled up. They are picked early and eaten as a vegetable.",
+  "hint": "Come back in a few weeks and they will have unrolled.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The young leaves of all these plants are safe to eat.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Not all are: those of bracken, one kind of fern, contain a compound that is linked to its toxicity.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Ɱ",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fiddlehead_closeup.png",
+   "focus": [
+    0.425,
+    0.575
+   ],
+   "file": "P0001400_4fee5e7e.jpg"
+  },
+  "source": {
+   "title": "Fiddlehead",
+   "url": "https://en.wikipedia.org/wiki/Fiddlehead"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:50",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "محاليق العنب",
+    "أوراق سرخس صغيرة",
+    "ذيل حرباء",
+    "زهرة موز"
+   ],
+   "correct_answer": "أوراق سرخس صغيرة",
+   "acceptable_answers": [],
+   "explanation": "إنها أوراق سرخس صغيرة ما زالت ملفوفة. تُقطف مبكرًا وتؤكل كالخضار.",
+   "hint": "عُد إليها بعد أسابيع وستجدها قد انبسطت.",
+   "bonus": {
+    "question": "الأوراق الصغيرة لكل أنواع هذا النبات آمنة للأكل.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "ليست كلها آمنة: ففي أوراق سرخس «البراكن» مركّب يرتبط بسمّيته."
+   }
+  }
+ },
+ {
+  "id": "P0001401",
+  "points": 500,
+  "subject": "Agate",
+  "type": "multiple_choice",
+  "question": "What are you looking at here?",
+  "options": [
+   "Blown glass",
+   "Oil painting",
+   "Flowing lava",
+   "Agate stone"
+  ],
+  "correct_answer": "Agate stone",
+  "acceptable_answers": [],
+  "explanation": "It is an agate from Malawi, cut open. Agate is a stone made of bands of different colors, and it is used in jewelry.",
+  "hint": "It looks like a painting, but nature made it inside volcanic rock.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Many dull stones of this kind are treated to improve their color before they are sold.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Many of the duller agates on the market are artificially treated to enhance their color.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 848,
+   "author": "James St. John",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Malawi_Agate_(Malawi,_southeastern_Africa)_(32734668126).jpg",
+   "focus": [
+    0.38,
+    0.5
+   ],
+   "file": "P0001401_4311e40f.jpg"
+  },
+  "source": {
+   "title": "Agate",
+   "url": "https://en.wikipedia.org/wiki/Agate"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:51",
+  "ar": {
+   "question": "إلى ماذا تنظر هنا؟",
+   "options": [
+    "زجاج منفوخ",
+    "لوحة زيتية",
+    "حمم بركانية",
+    "حجر عقيق"
+   ],
+   "correct_answer": "حجر عقيق",
+   "acceptable_answers": [],
+   "explanation": "إنه حجر عقيق مقطوع من ملاوي. والعقيق حجر مكوّن من طبقات متعددة الألوان ويُستخدم في الحلي.",
+   "hint": "يبدو كلوحة فنية، لكن الطبيعة صنعته داخل صخور بركانية.",
+   "bonus": {
+    "question": "تُعالَج أحجار باهتة كثيرة من هذا النوع لتحسين لونها قبل بيعها.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كثير من أحجار العقيق الباهتة في الأسواق معالَج صناعيًا لتحسين لونه."
+   }
+  }
+ },
+ {
+  "id": "P0001402",
+  "points": 500,
+  "subject": "Nori",
+  "type": "multiple_choice",
+  "question": "What is shown in this zoomed-in photo?",
+  "options": [
+   "Dried seaweed",
+   "Vine leaves",
+   "Dried henna",
+   "Green marble"
+  ],
+  "correct_answer": "Dried seaweed",
+  "acceptable_answers": [],
+  "explanation": "These are sheets of nori, the dried seaweed that is wrapped around sushi rolls.",
+  "hint": "You have probably eaten it wrapped around rice.",
+  "bonus": {
+   "type": "true_false",
+   "question": "These sheets are made in a way that is similar to making paper.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The seaweed is shredded and dried on racks, a process that resembles papermaking.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 761,
+   "author": "Alice Wiegand, ( Lyzzy )",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nori.jpg",
+   "focus": [
+    0.17,
+    0.425
+   ],
+   "file": "P0001402_0d454a06.jpg"
+  },
+  "source": {
+   "title": "Nori",
+   "url": "https://en.wikipedia.org/wiki/Nori"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:51",
+  "ar": {
+   "question": "ما الذي يظهر في هذه الصورة المقرّبة؟",
+   "options": [
+    "طحالب بحرية مجففة",
+    "ورق عنب",
+    "حناء مجففة",
+    "رخام أخضر"
+   ],
+   "correct_answer": "طحالب بحرية مجففة",
+   "acceptable_answers": [],
+   "explanation": "إنها أوراق النوري، وهي الطحالب البحرية المجففة التي تُلف حول السوشي.",
+   "hint": "ربما أكلتها ملفوفة حول الأرز.",
+   "bonus": {
+    "question": "تُصنع هذه الأوراق بطريقة تشبه صناعة الورق.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تُفرم الطحالب وتُجفف على رفوف، وهي عملية تشبه صناعة الورق."
+   }
+  }
  }
 ]

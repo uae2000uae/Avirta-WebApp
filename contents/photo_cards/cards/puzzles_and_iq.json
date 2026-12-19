@@ -3559,5 +3559,1697 @@
     "explanation": "ستة أوجه في كل منها تسعة مربعات: 6 × 9 = 54."
    }
   }
+ },
+ {
+  "id": "P0001453",
+  "points": 300,
+  "subject": "Dots and bars",
+  "type": "text",
+  "question": "The signs stand for the numbers below them. Which number is the last one?",
+  "options": [],
+  "correct_answer": "18",
+  "acceptable_answers": [
+   "eighteen",
+   "١٨"
+  ],
+  "explanation": "A dot is 1 and a bar is 5, so three bars and three dots make 18. The Maya wrote their numbers with such dots and bars.",
+  "hint": "First find out what one bar is worth.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many signs, dots and bars together, do you need to write 14?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "9"
+   ],
+   "correct_answer": "6",
+   "acceptable_answers": [],
+   "explanation": "Two bars and four dots: 10 + 4 = 14, so six signs.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001453_38fe7f35.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "كل رمز يدل على العدد المكتوب تحته. ما العدد الأخير؟",
+   "options": [],
+   "correct_answer": "18",
+   "acceptable_answers": [
+    "١٨",
+    "ثمانية عشر",
+    "ثماني عشرة",
+    "eighteen"
+   ],
+   "explanation": "النقطة تساوي 1 والخط يساوي 5، فثلاثة خطوط وثلاث نقاط تساوي 18. هكذا كتب شعب المايا أعدادهم.",
+   "hint": "اعرف أولًا كم يساوي الخط الواحد.",
+   "bonus": {
+    "question": "كم رمزًا، نقاطًا وخطوطًا معًا، تحتاج لكتابة العدد 14؟",
+    "options": [
+     "5",
+     "6",
+     "7",
+     "9"
+    ],
+    "correct_answer": "6",
+    "acceptable_answers": [],
+    "explanation": "خطان وأربع نقاط: 10 + 4 = 14، أي ستة رموز."
+   }
+  }
+ },
+ {
+  "id": "P0001454",
+  "points": 300,
+  "subject": "Missing domino",
+  "type": "multiple_choice",
+  "question": "Which domino is missing in the row?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "C",
+  "acceptable_answers": [],
+  "explanation": "The top half loses one dot each time: 6, 5, 4, 3. The bottom half gains two: 0, 2, 4, 6.",
+  "hint": "Follow the top halves first, then the bottom halves.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: all four dominoes of the finished row have the same number of dots.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "They have 6, 7, 8 and 9 dots: one more each time.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001454_eb1e4695.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "أي قطعة دومينو تنقص في الصف؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "C",
+   "acceptable_answers": [],
+   "explanation": "النصف العلوي ينقص نقطة كل مرة: 6 ثم 5 ثم 4 ثم 3، والنصف السفلي يزيد نقطتين: 0 ثم 2 ثم 4 ثم 6.",
+   "hint": "تتبّع الأنصاف العلوية أولًا ثم السفلية.",
+   "bonus": {
+    "question": "صح أم خطأ: القطع الأربع في الصف المكتمل لها العدد نفسه من النقاط.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "عدد نقاطها 6 و7 و8 و9، أي تزيد واحدة كل مرة."
+   }
+  }
+ },
+ {
+  "id": "P0001455",
+  "points": 300,
+  "subject": "Three shapes and numbers",
+  "type": "multiple_choice",
+  "question": "Which number is inside the circle and the triangle, but outside the square?",
+  "options": [
+   "7",
+   "8",
+   "5",
+   "3"
+  ],
+  "correct_answer": "7",
+  "acceptable_answers": [],
+  "explanation": "Only the 7 lies where just the circle and the triangle overlap. The 8 lies in all three shapes.",
+  "hint": "Cover the square with your hand first.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What do all the numbers inside the square add up to?",
+   "options": [
+    "10",
+    "16",
+    "18",
+    "20"
+   ],
+   "correct_answer": "18",
+   "acceptable_answers": [],
+   "explanation": "5 + 8 + 3 + 2 = 18.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001455_3063303b.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "أي عدد يقع داخل الدائرة والمثلث معًا، لكن خارج المربع؟",
+   "options": [
+    "7",
+    "8",
+    "5",
+    "3"
+   ],
+   "correct_answer": "7",
+   "acceptable_answers": [],
+   "explanation": "العدد 7 وحده يقع حيث تتقاطع الدائرة والمثلث فقط، أما 8 فيقع داخل الأشكال الثلاثة.",
+   "hint": "غطِّ المربع بيدك أولًا.",
+   "bonus": {
+    "question": "ما مجموع كل الأعداد الواقعة داخل المربع؟",
+    "options": [
+     "10",
+     "16",
+     "18",
+     "20"
+    ],
+    "correct_answer": "18",
+    "acceptable_answers": [],
+    "explanation": "5 + 8 + 3 + 2 = 18."
+   }
+  }
+ },
+ {
+  "id": "P0001456",
+  "points": 300,
+  "subject": "Linked rings",
+  "type": "multiple_choice",
+  "question": "You may cut only one ring so that all four come apart. Which one?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "B",
+  "acceptable_answers": [],
+  "explanation": "Every other ring is linked through B. Rings C and D only lie on top of each other.",
+  "hint": "Look closely at each crossing: which ring is on top, which is below?",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: if you cut ring A instead, the other three come apart too.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "C and D would still hang on ring B.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001456_3d40496b.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "يمكنك قص حلقة واحدة فقط لتنفصل الحلقات الأربع كلها. أيها تقص؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "B",
+   "acceptable_answers": [],
+   "explanation": "كل حلقة أخرى متشابكة مع B، أما C وD فإحداهما موضوعة فوق الأخرى فقط.",
+   "hint": "انظر جيدًا عند كل تقاطع: أي حلقة فوق وأيها تحت؟",
+   "bonus": {
+    "question": "صح أم خطأ: إذا قصصت الحلقة A بدلًا منها تنفصل الثلاث الأخرى أيضًا.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تبقى C وD معلّقتين بالحلقة B."
+   }
+  }
+ },
+ {
+  "id": "P0001457",
+  "points": 300,
+  "subject": "Calculator upside down",
+  "type": "multiple_choice",
+  "question": "You turn this calculator upside down. Which number do you read now?",
+  "options": [
+   "58692",
+   "58962",
+   "26985",
+   "29658"
+  ],
+  "correct_answer": "58692",
+  "acceptable_answers": [],
+  "explanation": "The digits come in the opposite order, and 6 and 9 change places. 2, 5 and 8 look the same upside down.",
+  "hint": "Start with the last digit and turn each one in your mind.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which of these numbers looks the same upside down on a calculator?",
+   "options": [
+    "286",
+    "696",
+    "909",
+    "609"
+   ],
+   "correct_answer": "609",
+   "acceptable_answers": [],
+   "explanation": "Turned around, 609 becomes 609 again. 286 becomes 982, 696 becomes 969 and 909 becomes 606.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001457_ed184897.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:53",
+  "ar": {
+   "question": "تقلب هذه الآلة الحاسبة رأسًا على عقب. أي عدد تقرأ الآن؟",
+   "options": [
+    "58692",
+    "58962",
+    "26985",
+    "29658"
+   ],
+   "correct_answer": "58692",
+   "acceptable_answers": [],
+   "explanation": "يصبح ترتيب الأرقام معكوسًا، ويتبادل 6 و9 مكانيهما، أما 2 و5 و8 فتبقى كما هي عند القلب.",
+   "hint": "ابدأ من الرقم الأخير واقلب كل رقم في ذهنك.",
+   "bonus": {
+    "question": "أي من هذه الأعداد يبقى كما هو عند قلب الآلة الحاسبة؟",
+    "options": [
+     "286",
+     "696",
+     "909",
+     "609"
+    ],
+    "correct_answer": "609",
+    "acceptable_answers": [],
+    "explanation": "عند القلب يبقى 609 كما هو، أما 286 فيصبح 982 و696 يصبح 969 و909 يصبح 606."
+   }
+  }
+ },
+ {
+  "id": "P0001458",
+  "points": 400,
+  "subject": "Balls and a cube in water",
+  "type": "text",
+  "question": "All three glasses start with the same water. By how many marks does the cube raise it?",
+  "options": [],
+  "correct_answer": "5",
+  "acceptable_answers": [
+   "five",
+   "٥"
+  ],
+  "explanation": "Two balls raise the water from 4 to 10, so one ball raises it by 3. The cube adds the rest: 12 - 4 - 3 = 5.",
+  "hint": "First find out what one ball does.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: three balls would raise the water more than two cubes.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Three balls raise it by 9 marks, two cubes by 10.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001458_9fe4981e.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "في الأوعية الثلاثة كمية الماء نفسها في البداية. كم علامة يرفع المكعب الماء؟",
+   "options": [],
+   "correct_answer": "5",
+   "acceptable_answers": [
+    "٥",
+    "خمسة",
+    "خمس",
+    "five"
+   ],
+   "explanation": "كرتان ترفعان الماء من 4 إلى 10، فالكرة الواحدة ترفعه 3، والباقي للمكعب: 12 - 4 - 3 = 5.",
+   "hint": "اعرف أولًا كم ترفع الكرة الواحدة.",
+   "bonus": {
+    "question": "صح أم خطأ: ثلاث كرات ترفع الماء أكثر من مكعبين.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "ثلاث كرات ترفعه 9 علامات، ومكعبان يرفعانه 10."
+   }
+  }
+ },
+ {
+  "id": "P0001459",
+  "points": 400,
+  "subject": "Light and mirrors",
+  "type": "multiple_choice",
+  "question": "The light beam bounces off the mirrors. At which letter does it leave the box?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "D",
+  "acceptable_answers": [],
+  "explanation": "It goes up, left, down, right, down and right again, and the last mirror sends it up and out at D.",
+  "hint": "Follow it with your finger and turn a right angle at every mirror.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: the beam touches every mirror in the box.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It hits only seven of the eleven mirrors.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001459_15974394.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "ينعكس شعاع الضوء عن المرايا. عند أي حرف يخرج من الصندوق؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "D",
+   "acceptable_answers": [],
+   "explanation": "يصعد ثم يتجه يسارًا ثم ينزل ثم يمينًا ثم ينزل ثم يمينًا، وتوجهه المرآة الأخيرة إلى الأعلى ليخرج عند D.",
+   "hint": "تتبّعه بإصبعك، وانعطف بزاوية قائمة عند كل مرآة.",
+   "bonus": {
+    "question": "صح أم خطأ: يلمس الشعاع كل المرايا في الصندوق.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يصطدم بسبع مرايا فقط من أصل إحدى عشرة."
+   }
+  }
+ },
+ {
+  "id": "P0001460",
+  "points": 400,
+  "subject": "Area on squared paper",
+  "type": "text",
+  "question": "Each small square counts as 1. How large is the coloured area?",
+  "options": [],
+  "correct_answer": "21",
+  "acceptable_answers": [
+   "twenty-one",
+   "twenty one",
+   "٢١"
+  ],
+  "explanation": "Draw a frame of 8 by 5 around it: 40 squares. The four corner triangles take away 4.5 + 5 + 4.5 + 5 = 19, so 21 are left.",
+  "hint": "Draw a frame around the shape and take away the four corners.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: the coloured area covers more than half of the whole sheet.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "The sheet has 10 × 6 = 60 squares, and half of that is 30.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001460_ff1a7816.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "كل مربع صغير يساوي 1. ما مساحة الجزء الملوّن؟",
+   "options": [],
+   "correct_answer": "21",
+   "acceptable_answers": [
+    "٢١",
+    "واحد وعشرون",
+    "إحدى وعشرون",
+    "twenty-one"
+   ],
+   "explanation": "ارسم حوله إطارًا 8 × 5 أي 40 مربعًا. المثلثات الأربعة في الزوايا تساوي 4.5 + 5 + 4.5 + 5 = 19، فيبقى 21.",
+   "hint": "ارسم إطارًا حول الشكل واطرح الزوايا الأربع.",
+   "bonus": {
+    "question": "صح أم خطأ: يغطي الجزء الملوّن أكثر من نصف الورقة كلها.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "في الورقة 10 × 6 = 60 مربعًا، ونصفها 30."
+   }
+  }
+ },
+ {
+  "id": "P0001461",
+  "points": 400,
+  "subject": "Match hexagons",
+  "type": "text",
+  "question": "How many matches do you need for a row of 10 hexagons?",
+  "options": [],
+  "correct_answer": "51",
+  "acceptable_answers": [
+   "fifty-one",
+   "fifty one",
+   "٥١"
+  ],
+  "explanation": "The first hexagon takes 6 matches. Each of the other nine needs only 5 more: 6 + 45 = 51.",
+  "hint": "Neighbours share one match.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many hexagons can you build in this way with exactly 101 matches?",
+   "options": [
+    "17",
+    "19",
+    "20",
+    "21"
+   ],
+   "correct_answer": "20",
+   "acceptable_answers": [],
+   "explanation": "Every hexagon takes 5 matches, plus one extra for the first: 20 × 5 + 1 = 101.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001461_3c7cf6b0.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "كم عود ثقاب تحتاج لصف من 10 أشكال سداسية؟",
+   "options": [],
+   "correct_answer": "51",
+   "acceptable_answers": [
+    "٥١",
+    "واحد وخمسون",
+    "إحدى وخمسون",
+    "fifty-one"
+   ],
+   "explanation": "الشكل الأول يحتاج 6 أعواد، وكل واحد من التسعة الباقية يحتاج 5 فقط: 6 + 45 = 51.",
+   "hint": "كل شكلين متجاورين يشتركان في عود واحد.",
+   "bonus": {
+    "question": "كم شكلًا سداسيًا تبني بهذه الطريقة بـ101 عود بالضبط؟",
+    "options": [
+     "17",
+     "19",
+     "20",
+     "21"
+    ],
+    "correct_answer": "20",
+    "acceptable_answers": [],
+    "explanation": "كل شكل يحتاج 5 أعواد مع عود إضافي للأول: 20 × 5 + 1 = 101."
+   }
+  }
+ },
+ {
+  "id": "P0001462",
+  "points": 400,
+  "subject": "Fill the hole",
+  "type": "multiple_choice",
+  "question": "Which piece fills the hole exactly? You may turn it, but not flip it over.",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "D",
+  "acceptable_answers": [],
+  "explanation": "Give D a quarter turn to the left and it fits. A is its mirror image, and in B and C one square sits in the wrong place.",
+  "hint": "Look at the two ends of the long bar: to which side do the arms point?",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: piece B is made of more small squares than piece D.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "All four pieces are made of seven squares.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001462_3e9065cf.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "أي قطعة تملأ الفراغ تمامًا؟ يمكنك تدويرها لكن دون قلبها.",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "D",
+   "acceptable_answers": [],
+   "explanation": "أدر D ربع دورة إلى اليسار فتناسب الفراغ. القطعة A صورتها في المرآة، وفي B وC مربع في غير مكانه.",
+   "hint": "انظر إلى طرفي الشريط الطويل: إلى أي جهة يتجه كل ذراع؟",
+   "bonus": {
+    "question": "صح أم خطأ: القطعة B مكوّنة من مربعات صغيرة أكثر من القطعة D.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "القطع الأربع كلها مكوّنة من سبعة مربعات."
+   }
+  }
+ },
+ {
+  "id": "P0001463",
+  "points": 400,
+  "subject": "Sequence: arrow and dot",
+  "type": "multiple_choice",
+  "question": "Which picture comes next in the row?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "B",
+  "acceptable_answers": [],
+  "explanation": "The arrow keeps turning by the same angle, the dot walks from corner to corner, and it is red and white in turn.",
+  "hint": "Watch the dot first: where does it go and which colour does it have?",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: in the ninth picture of the row the arrow points straight up again.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Eight turns of 135 degrees make exactly three full circles.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001463_27fa4b8c.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "أي صورة تأتي بعد ذلك في الصف؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "B",
+   "acceptable_answers": [],
+   "explanation": "يدور السهم بالزاوية نفسها كل مرة، وتنتقل النقطة من زاوية إلى أخرى، وتكون حمراء وبيضاء بالتناوب.",
+   "hint": "راقب النقطة أولًا: أين تذهب وما لونها؟",
+   "bonus": {
+    "question": "صح أم خطأ: في الصورة التاسعة من الصف يشير السهم إلى الأعلى من جديد.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "ثماني دورات بزاوية 135 درجة تساوي ثلاث دورات كاملة بالضبط."
+   }
+  }
+ },
+ {
+  "id": "P0001464",
+  "points": 400,
+  "subject": "Towers from the front",
+  "type": "multiple_choice",
+  "question": "The numbers tell how many blocks stand on each square. What do you see from the arrow?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "C",
+  "acceptable_answers": [],
+  "explanation": "From the front you see only the tallest tower in each column: 2, 3, 3 and 4 blocks.",
+  "hint": "A low tower hides behind a high one, so look for the highest in each column.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many blocks are used in all?",
+   "options": [
+    "18",
+    "20",
+    "22",
+    "24"
+   ],
+   "correct_answer": "22",
+   "acceptable_answers": [],
+   "explanation": "7 at the back, 8 in the middle and 7 in front make 22.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001464_2b763d44.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "تدل الأعداد على عدد المكعبات فوق كل مربع. ماذا ترى من جهة السهم؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "C",
+   "acceptable_answers": [],
+   "explanation": "من الأمام لا ترى إلا أعلى برج في كل عمود: 2 ثم 3 ثم 3 ثم 4.",
+   "hint": "البرج المنخفض يختفي خلف العالي، فابحث عن الأعلى في كل عمود.",
+   "bonus": {
+    "question": "كم مكعبًا استُخدم في المجموع؟",
+    "options": [
+     "18",
+     "20",
+     "22",
+     "24"
+    ],
+    "correct_answer": "22",
+    "acceptable_answers": [],
+    "explanation": "7 في الخلف و8 في الوسط و7 في الأمام، والمجموع 22."
+   }
+  }
+ },
+ {
+  "id": "P0001465",
+  "points": 400,
+  "subject": "Coloured part of a square",
+  "type": "multiple_choice",
+  "question": "What part of the large square is coloured green?",
+  "options": [
+   "3/8",
+   "1/2",
+   "1/3",
+   "5/8"
+  ],
+  "correct_answer": "3/8",
+  "acceptable_answers": [],
+  "explanation": "Each square inside is half as large as the one around it. Green is 1/2 - 1/4 + 1/8 = 3/8.",
+  "hint": "How much smaller is each square than the one around it?",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "One more square is drawn inside the middle one in the same way. What part of the whole is it?",
+   "options": [
+    "1/10",
+    "1/12",
+    "1/16",
+    "1/32"
+   ],
+   "correct_answer": "1/16",
+   "acceptable_answers": [],
+   "explanation": "The middle square is 1/8 of the whole, and half of that is 1/16.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001465_ba157f9c.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "ما الجزء الملوّن بالأخضر من المربع الكبير؟",
+   "options": [
+    "3/8",
+    "1/2",
+    "1/3",
+    "5/8"
+   ],
+   "correct_answer": "3/8",
+   "acceptable_answers": [],
+   "explanation": "كل مربع في الداخل نصف المربع المحيط به، فالأخضر يساوي 1/2 - 1/4 + 1/8 = 3/8.",
+   "hint": "كم يصغر كل مربع عن المربع المحيط به؟",
+   "bonus": {
+    "question": "نرسم مربعًا آخر داخل المربع الأوسط بالطريقة نفسها. ما نسبته من المربع الكبير؟",
+    "options": [
+     "1/10",
+     "1/12",
+     "1/16",
+     "1/32"
+    ],
+    "correct_answer": "1/16",
+    "acceptable_answers": [],
+    "explanation": "المربع الأوسط يساوي 1/8 من الكل، ونصفه 1/16."
+   }
+  }
+ },
+ {
+  "id": "P0001466",
+  "points": 400,
+  "subject": "Hidden squares",
+  "type": "multiple_choice",
+  "question": "How many squares of all sizes are in this figure?",
+  "options": [
+   "8",
+   "9",
+   "10",
+   "12"
+  ],
+  "correct_answer": "10",
+  "acceptable_answers": [],
+  "explanation": "One large square, four quarters, one in the middle of the same size as a quarter, and four small ones: 10.",
+  "hint": "There are three different sizes. Count each size by itself.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: the four smallest squares together cover a quarter of the whole figure.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The middle square they form is half as wide and half as high as the whole.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001466_9d8e70fd.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "كم مربعًا من كل الأحجام في هذا الشكل؟",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "12"
+   ],
+   "correct_answer": "10",
+   "acceptable_answers": [],
+   "explanation": "مربع كبير، وأربعة أرباع، وواحد في الوسط بحجم الربع، وأربعة صغيرة: المجموع 10.",
+   "hint": "هناك ثلاثة أحجام مختلفة، فعُدّ كل حجم على حدة.",
+   "bonus": {
+    "question": "صح أم خطأ: المربعات الأربعة الصغرى معًا تغطي ربع الشكل كله.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "المربع الأوسط المكوّن منها عرضه نصف عرض الشكل وارتفاعه نصف ارتفاعه."
+   }
+  }
+ },
+ {
+  "id": "P0001467",
+  "points": 400,
+  "subject": "Number wheel",
+  "type": "multiple_choice",
+  "question": "Which number is missing in the wheel?",
+  "options": [
+   "20",
+   "18",
+   "19",
+   "23"
+  ],
+  "correct_answer": "20",
+  "acceptable_answers": [],
+  "explanation": "Each green number is three times the yellow number opposite it, minus one: 3 × 7 - 1 = 20.",
+  "hint": "Compare each number with the one opposite it.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "By the same rule, which number would stand opposite a yellow 10?",
+   "options": [
+    "27",
+    "28",
+    "29",
+    "31"
+   ],
+   "correct_answer": "29",
+   "acceptable_answers": [],
+   "explanation": "3 × 10 - 1 = 29.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001467_ca216e97.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "ما العدد الناقص في العجلة؟",
+   "options": [
+    "20",
+    "18",
+    "19",
+    "23"
+   ],
+   "correct_answer": "20",
+   "acceptable_answers": [],
+   "explanation": "كل عدد في الجزء الأخضر يساوي ثلاثة أمثال العدد الأصفر المقابل له ناقص واحد: 3 × 7 - 1 = 20.",
+   "hint": "قارن كل عدد بالعدد المقابل له.",
+   "bonus": {
+    "question": "بالقاعدة نفسها، أي عدد يقابل العدد 10 في الجزء الأصفر؟",
+    "options": [
+     "27",
+     "28",
+     "29",
+     "31"
+    ],
+    "correct_answer": "29",
+    "acceptable_answers": [],
+    "explanation": "3 × 10 - 1 = 29."
+   }
+  }
+ },
+ {
+  "id": "P0001468",
+  "points": 500,
+  "subject": "Rolling die",
+  "type": "multiple_choice",
+  "question": "The die rolls square by square along the red path. Opposite faces add up to 7. What is on top at the end?",
+  "options": [
+   "4",
+   "3",
+   "6",
+   "1"
+  ],
+  "correct_answer": "3",
+  "acceptable_answers": [],
+  "explanation": "The top face shows 4, then 5, 6, 2 and at last 3.",
+  "hint": "Roll it one square at a time: the hidden face behind comes up on top.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: if it rolls straight back one square, the 2 is on top again.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Rolling back undoes the last roll, and 2 was on top before it.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001468_67a367d5.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "يتدحرج النرد مربعًا بعد مربع على المسار الأحمر، ومجموع كل وجهين متقابلين 7. ما العدد في الأعلى عند النهاية؟",
+   "options": [
+    "4",
+    "3",
+    "6",
+    "1"
+   ],
+   "correct_answer": "3",
+   "acceptable_answers": [],
+   "explanation": "يظهر في الأعلى 4 ثم 5 ثم 6 ثم 2 وأخيرًا 3.",
+   "hint": "دحرجه مربعًا واحدًا كل مرة: الوجه المخفي في الخلف يصعد إلى الأعلى.",
+   "bonus": {
+    "question": "صح أم خطأ: إذا عاد مربعًا واحدًا إلى الخلف ظهر العدد 2 في الأعلى من جديد.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "الرجوع يلغي الدحرجة الأخيرة، وكان 2 في الأعلى قبلها."
+   }
+  }
+ },
+ {
+  "id": "P0001469",
+  "points": 500,
+  "subject": "Three views of a cube",
+  "type": "multiple_choice",
+  "question": "You see the same cube three times, with a different shape on each side. What is opposite the circle?",
+  "options": [
+   "Star",
+   "Triangle",
+   "Ring",
+   "Cross"
+  ],
+  "correct_answer": "Cross",
+  "acceptable_answers": [],
+  "explanation": "The circle touches the ring, the square, the star and the triangle. Only the cross is left for the opposite side.",
+  "hint": "Shapes you can see together are never opposite each other.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many sides of the cube share an edge with the circle?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct_answer": "4",
+   "acceptable_answers": [],
+   "explanation": "Every side of a cube touches four others; only the opposite one it never meets.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001469_83582e05.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "ترى المكعب نفسه ثلاث مرات، وعلى كل وجه شكل مختلف. ما الشكل المقابل للدائرة؟",
+   "options": [
+    "نجمة",
+    "مثلث",
+    "حلقة",
+    "علامة زائد"
+   ],
+   "correct_answer": "علامة زائد",
+   "acceptable_answers": [],
+   "explanation": "الدائرة تجاور الحلقة والمربع والنجمة والمثلث، فلا يبقى للوجه المقابل إلا علامة الزائد.",
+   "hint": "الأشكال التي تراها معًا لا تكون متقابلة أبدًا.",
+   "bonus": {
+    "question": "كم وجهًا من المكعب يشترك مع وجه الدائرة في حافة؟",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "correct_answer": "4",
+    "acceptable_answers": [],
+    "explanation": "كل وجه في المكعب يجاور أربعة وجوه، ولا يلتقي الوجه المقابل أبدًا."
+   }
+  }
+ },
+ {
+  "id": "P0001470",
+  "points": 500,
+  "subject": "Which cube from this pattern",
+  "type": "multiple_choice",
+  "question": "You fold this pattern into a cube, pictures outside. Which cube can it be?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "C",
+  "acceptable_answers": [],
+  "explanation": "In A and D you see two shapes together that end up opposite each other. In B the three shapes go round the wrong way.",
+  "hint": "Find the pairs of opposite sides first; they can never be seen together.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which shape ends up opposite the brown square?",
+   "options": [
+    "Red circle",
+    "Green ring",
+    "Red star",
+    "Four dots"
+   ],
+   "correct_answer": "Red circle",
+   "acceptable_answers": [],
+   "explanation": "They are two steps apart in one straight row, so they face each other.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001470_0c15b415.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "تطوي هذا الشكل مكعبًا والرسوم إلى الخارج. أي مكعب يمكن أن ينتج؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "C",
+   "acceptable_answers": [],
+   "explanation": "في A وD ترى معًا شكلين يصبحان متقابلين بعد الطي، وفي B تدور الأشكال الثلاثة بالاتجاه المعاكس.",
+   "hint": "ابحث أولًا عن الأوجه المتقابلة، فهي لا تُرى معًا أبدًا.",
+   "bonus": {
+    "question": "أي رسم يصبح مقابلًا للمربع البني؟",
+    "options": [
+     "الدائرة الحمراء",
+     "الحلقة الخضراء",
+     "النجمة الحمراء",
+     "النقاط الأربع"
+    ],
+    "correct_answer": "الدائرة الحمراء",
+    "acceptable_answers": [],
+    "explanation": "يفصل بينهما مربع واحد في صف مستقيم، فيصبحان متقابلين."
+   }
+  }
+ },
+ {
+  "id": "P0001471",
+  "points": 500,
+  "subject": "Matrix: turning hands",
+  "type": "multiple_choice",
+  "question": "Which dial completes the square?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "B",
+  "acceptable_answers": [],
+  "explanation": "Read the hands as hours: the first two add up to the third, and after 12 you start again. 5 + 10 = 15, and that is 3.",
+  "hint": "Think of clocks, and add.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "By the same rule, the first two hands point to 8 and 9. Where does the third one point?",
+   "options": [
+    "1",
+    "5",
+    "7",
+    "11"
+   ],
+   "correct_answer": "5",
+   "acceptable_answers": [],
+   "explanation": "8 + 9 = 17, and 17 - 12 = 5.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001471_a11e0696.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "أي قرص يكمل المربع؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "B",
+   "acceptable_answers": [],
+   "explanation": "اقرأ العقارب كأنها ساعات: مجموع الأول والثاني هو الثالث، وبعد 12 نبدأ من جديد. 5 + 10 = 15 أي 3.",
+   "hint": "فكّر في الساعات، ثم اجمع.",
+   "bonus": {
+    "question": "بالقاعدة نفسها، يشير أول عقربين إلى 8 و9. إلى أين يشير الثالث؟",
+    "options": [
+     "1",
+     "5",
+     "7",
+     "11"
+    ],
+    "correct_answer": "5",
+    "acceptable_answers": [],
+    "explanation": "8 + 9 = 17، و17 - 12 = 5."
+   }
+  }
+ },
+ {
+  "id": "P0001472",
+  "points": 500,
+  "subject": "Knight to the star",
+  "type": "text",
+  "question": "A chess knight moves in an L: two squares and one aside. Dark squares are closed. Fewest moves to the star?",
+  "options": [],
+  "correct_answer": "6",
+  "acceptable_answers": [
+   "six",
+   "٦"
+  ],
+  "explanation": "The closed squares leave only one route of six moves, a long way round through the top left part of the board.",
+  "hint": "Work backwards: from which squares can the knight reach the star?",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: with no closed squares, the knight could reach the star in three moves.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Each move changes the square colour. Both squares have the same colour, so the number of moves is always even.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001472_f5523c0f.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "يتحرك حصان الشطرنج على شكل L: مربعان ثم واحد جانبًا، والمربعات الداكنة مغلقة. ما أقل عدد من النقلات إلى النجمة؟",
+   "options": [],
+   "correct_answer": "6",
+   "acceptable_answers": [
+    "٦",
+    "ستة",
+    "ست",
+    "six"
+   ],
+   "explanation": "المربعات المغلقة تترك طريقًا واحدًا من ست نقلات، وهو يلتف عبر الجزء الأعلى الأيسر من اللوحة.",
+   "hint": "ابدأ من النهاية: من أي مربعات يصل الحصان إلى النجمة؟",
+   "bonus": {
+    "question": "صح أم خطأ: دون مربعات مغلقة يصل الحصان إلى النجمة في ثلاث نقلات.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "كل نقلة تغيّر لون المربع، والمربعان من اللون نفسه، فعدد النقلات زوجي دائمًا."
+   }
+  }
+ },
+ {
+  "id": "P0001473",
+  "points": 500,
+  "subject": "Lamp code",
+  "type": "text",
+  "question": "Six rows of lamps and their numbers. Which number does the last row show?",
+  "options": [],
+  "correct_answer": "11",
+  "acceptable_answers": [
+   "eleven",
+   "١١"
+  ],
+  "explanation": "From left to right the lamps are worth 8, 4, 2 and 1. Lit are 8 + 2 + 1 = 11. Computers count in this way.",
+  "hint": "Find out what each single lamp is worth. Each is worth twice its right neighbour.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the highest number that four such lamps can show?",
+   "options": [
+    "12",
+    "14",
+    "15",
+    "16"
+   ],
+   "correct_answer": "15",
+   "acceptable_answers": [],
+   "explanation": "With all lamps lit it is 8 + 4 + 2 + 1 = 15.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001473_1af43465.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "ستة صفوف من المصابيح وأعدادها. أي عدد يظهره الصف الأخير؟",
+   "options": [],
+   "correct_answer": "11",
+   "acceptable_answers": [
+    "١١",
+    "أحد عشر",
+    "إحدى عشرة",
+    "eleven"
+   ],
+   "explanation": "قيم المصابيح من اليسار إلى اليمين هي 8 و4 و2 و1، والمضاء منها 8 + 2 + 1 = 11. هكذا تعدّ الحواسيب.",
+   "hint": "اعرف قيمة كل مصباح وحده؛ كل مصباح ضعف جاره الأيمن.",
+   "bonus": {
+    "question": "ما أكبر عدد يمكن أن تظهره أربعة مصابيح كهذه؟",
+    "options": [
+     "12",
+     "14",
+     "15",
+     "16"
+    ],
+    "correct_answer": "15",
+    "acceptable_answers": [],
+    "explanation": "إذا أُضيئت كلها كان المجموع 8 + 4 + 2 + 1 = 15."
+   }
+  }
+ },
+ {
+  "id": "P0001474",
+  "points": 500,
+  "subject": "The turned figure",
+  "type": "multiple_choice",
+  "question": "Which figure below is the same as the one above, only turned?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": "D",
+  "acceptable_answers": [],
+  "explanation": "A and C are mirror images of it, and in B the single cube sits in another place.",
+  "hint": "Two long arms meet in a corner. To which side does the short end point?",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many cubes is the figure above built of, if none is hidden?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct_answer": "6",
+   "acceptable_answers": [],
+   "explanation": "Three in the tower, two more on top going back, and one at the foot.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001474_d3350454.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "أي شكل في الأسفل هو الشكل العلوي نفسه لكن بعد تدويره؟",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_answer": "D",
+   "acceptable_answers": [],
+   "explanation": "الشكلان A وC صورتان له في المرآة، وفي B المكعب المنفرد في مكان آخر.",
+   "hint": "ذراعان طويلان يلتقيان في زاوية، فإلى أي جهة يتجه الطرف القصير؟",
+   "bonus": {
+    "question": "من كم مكعبًا يتكون الشكل العلوي إذا لم يكن هناك مكعب مخفي؟",
+    "options": [
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "correct_answer": "6",
+    "acceptable_answers": [],
+    "explanation": "ثلاثة في البرج، واثنان في الأعلى إلى الخلف، وواحد عند القاعدة."
+   }
+  }
+ },
+ {
+  "id": "P0001475",
+  "points": 500,
+  "subject": "Angle of the clock hands",
+  "type": "multiple_choice",
+  "question": "How many degrees is the marked angle between the two hands?",
+  "options": [
+   "100",
+   "90",
+   "105",
+   "120"
+  ],
+  "correct_answer": "100",
+  "acceptable_answers": [],
+  "explanation": "At 7:20 the long hand stands at 120 degrees. The short hand has moved on from the 7 to 220 degrees.",
+  "hint": "From one number to the next it is 30 degrees, and the short hand is not exactly on the 7.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: at 8:30 the angle between the hands is smaller than 90 degrees.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The short hand is halfway between 8 and 9, so the angle is 75 degrees.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001475_93d059bd.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "كم درجة الزاوية المحددة بين العقربين؟",
+   "options": [
+    "100",
+    "90",
+    "105",
+    "120"
+   ],
+   "correct_answer": "100",
+   "acceptable_answers": [],
+   "explanation": "عند 7:20 يكون العقرب الطويل عند 120 درجة، وقد تقدّم القصير من الرقم 7 إلى 220 درجة.",
+   "hint": "بين كل رقمين 30 درجة، والعقرب القصير ليس على الرقم 7 تمامًا.",
+   "bonus": {
+    "question": "صح أم خطأ: عند 8:30 تكون الزاوية بين العقربين أصغر من 90 درجة.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يكون العقرب القصير في منتصف المسافة بين 8 و9، فالزاوية 75 درجة."
+   }
+  }
+ },
+ {
+  "id": "P0001476",
+  "points": 500,
+  "subject": "Shortest road",
+  "type": "text",
+  "question": "The numbers are kilometres. How long is the shortest way from A to B?",
+  "options": [],
+  "correct_answer": "18",
+  "acceptable_answers": [
+   "eighteen",
+   "١٨"
+  ],
+  "explanation": "The shortest way starts at the bottom: 7 + 1 + 6 + 4 = 18 km.",
+  "hint": "The road that starts shortest is not the best one. Use the very short road in the middle.",
+  "bonus": {
+   "type": "true_false",
+   "question": "True or false: if the road of 1 km is closed, the shortest way is 19 km long.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Then the best way starts at the top: 4 + 5 + 6 + 4 = 19.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001476_d6ccf3f2.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "الأعداد بالكيلومترات. كم طول أقصر طريق من A إلى B؟",
+   "options": [],
+   "correct_answer": "18",
+   "acceptable_answers": [
+    "١٨",
+    "ثمانية عشر",
+    "ثماني عشرة",
+    "eighteen"
+   ],
+   "explanation": "يبدأ أقصر طريق من الأسفل: 7 + 1 + 6 + 4 = 18 كم.",
+   "hint": "الطريق الذي بدايته أقصر ليس الأفضل. استفد من الطريق القصير جدًا في الوسط.",
+   "bonus": {
+    "question": "صح أم خطأ: إذا أُغلق الطريق الذي طوله 1 كم يصبح أقصر طريق 19 كم.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "عندها يبدأ الطريق الأفضل من الأعلى: 4 + 5 + 6 + 4 = 19."
+   }
+  }
+ },
+ {
+  "id": "P0001477",
+  "points": 500,
+  "subject": "Pyramid of balls",
+  "type": "text",
+  "question": "This pile has a square base and no gaps inside. How many balls is it made of?",
+  "options": [],
+  "correct_answer": "55",
+  "acceptable_answers": [
+   "fifty-five",
+   "fifty five",
+   "٥٥"
+  ],
+  "explanation": "The layers are squares: 25 + 16 + 9 + 4 + 1 = 55.",
+  "hint": "Every layer is a square. Start with the single ball on top.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "How many balls would one more layer underneath need?",
+   "options": [
+    "25",
+    "30",
+    "36",
+    "49"
+   ],
+   "correct_answer": "36",
+   "acceptable_answers": [],
+   "explanation": "The next layer would be 6 by 6 balls.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Avirta",
+   "license": "Own work",
+   "license_url": "",
+   "source_url": "",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001477_e295c9ef.jpg"
+  },
+  "source": {},
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:54",
+  "ar": {
+   "question": "قاعدة هذه الكومة مربعة ولا فراغ في داخلها. من كم كرة تتكون؟",
+   "options": [],
+   "correct_answer": "55",
+   "acceptable_answers": [
+    "٥٥",
+    "خمسة وخمسون",
+    "خمس وخمسون",
+    "fifty-five"
+   ],
+   "explanation": "كل طبقة مربع: 25 + 16 + 9 + 4 + 1 = 55.",
+   "hint": "كل طبقة مربعة. ابدأ بالكرة الوحيدة في الأعلى.",
+   "bonus": {
+    "question": "كم كرة تحتاج طبقة أخرى في الأسفل؟",
+    "options": [
+     "25",
+     "30",
+     "36",
+     "49"
+    ],
+    "correct_answer": "36",
+    "acceptable_answers": [],
+    "explanation": "ستكون الطبقة التالية 6 × 6 كرات."
+   }
+  }
  }
 ]

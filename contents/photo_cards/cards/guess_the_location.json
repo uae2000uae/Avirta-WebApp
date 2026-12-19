@@ -3479,5 +3479,1793 @@
     "explanation": "استضافت قطر كأس العالم 2022، وهي أول نسخة تُقام في العالم العربي."
    }
   }
+ },
+ {
+  "id": "P0001303",
+  "points": 300,
+  "subject": "Fez (tannery vats)",
+  "type": "text",
+  "question": "Leather has been softened and dyed in stone vats like these for centuries. In which Moroccan city are they?",
+  "options": [],
+  "correct_answer": "Fez",
+  "acceptable_answers": [
+   "Fes",
+   "Fès",
+   "Fez, Morocco"
+  ],
+  "explanation": "This is the Chouara Tannery, the largest and one of the oldest tanneries in the old town of Fez.",
+  "hint": "A famous red hat shares its English name with this city.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which famous place of learning was founded in this city in the 9th century?",
+   "options": [
+    "Al-Azhar",
+    "Al-Zaytuna",
+    "Al-Qarawiyyin",
+    "House of Wisdom"
+   ],
+   "correct_answer": "Al-Qarawiyyin",
+   "acceptable_answers": [],
+   "explanation": "Al-Qarawiyyin was founded by a woman, Fatima al-Fihri, in 857-859.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 569,
+   "author": "Uwe Brodrecht",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chouara_Tannery_-_154_-_Marokko_Handybilder_2018_-_Fes_(27347707917).jpg",
+   "focus": [
+    0.55,
+    0.65
+   ],
+   "file": "P0001303_64d3ab4e.jpg"
+  },
+  "source": {
+   "title": "Chouara Tannery",
+   "url": "https://en.wikipedia.org/wiki/Chouara_Tannery"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "تُليَّن الجلود وتُصبغ في أحواض حجرية كهذه منذ قرون، ففي أي مدينة مغربية تقع؟",
+   "options": [],
+   "correct_answer": "فاس",
+   "acceptable_answers": [
+    "مدينة فاس",
+    "Fez",
+    "Fes",
+    "Fès",
+    "Fez, Morocco"
+   ],
+   "explanation": "هذه دباغة شوارة، أكبر المدابغ في مدينة فاس القديمة ومن أقدمها.",
+   "hint": "يشترك اسم المدينة بالإنجليزية مع اسم الطربوش الأحمر الشهير.",
+   "bonus": {
+    "question": "أي صرح علمي شهير تأسس في هذه المدينة في القرن التاسع الميلادي؟",
+    "options": [
+     "الأزهر",
+     "الزيتونة",
+     "القرويين",
+     "بيت الحكمة"
+    ],
+    "correct_answer": "القرويين",
+    "acceptable_answers": [],
+    "explanation": "أسست فاطمة الفهرية جامع القرويين بين عامي 857 و859."
+   }
+  }
+ },
+ {
+  "id": "P0001304",
+  "points": 300,
+  "subject": "New Orleans (iron balconies of the French Quarter)",
+  "type": "multiple_choice",
+  "question": "This old district of iron balconies is called the French Quarter. In which American city is it?",
+  "options": [
+   "New Orleans",
+   "Boston",
+   "Miami",
+   "San Francisco"
+  ],
+  "correct_answer": "New Orleans",
+  "acceptable_answers": [],
+  "explanation": "The French Quarter is the oldest part of New Orleans, founded by French colonists in 1718.",
+  "hint": "It lies on the Mississippi and is famous for its music.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Most of the old buildings here date from the time of French rule.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Most were built in the late 1700s, when Spain ruled the city, or after the United States bought it in 1803.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Sami99tr",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:French_Quarter03_New_Orleans.JPG",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "file": "P0001304_6c35ebb0.jpg"
+  },
+  "source": {
+   "title": "French Quarter",
+   "url": "https://en.wikipedia.org/wiki/French_Quarter"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "يُسمى هذا الحي القديم ذو الشرفات الحديدية \"الحي الفرنسي\"، ففي أي مدينة أمريكية يقع؟",
+   "options": [
+    "نيو أورلينز",
+    "بوسطن",
+    "ميامي",
+    "سان فرانسيسكو"
+   ],
+   "correct_answer": "نيو أورلينز",
+   "acceptable_answers": [],
+   "explanation": "الحي الفرنسي هو أقدم أحياء نيو أورلينز التي أسسها مستعمرون فرنسيون عام 1718.",
+   "hint": "تقع على نهر المسيسيبي وتشتهر بموسيقاها.",
+   "bonus": {
+    "question": "يعود معظم المباني القديمة هنا إلى زمن الحكم الفرنسي.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "بُني معظمها في أواخر القرن الثامن عشر تحت الحكم الإسباني، أو بعد أن اشترت الولايات المتحدة المدينة عام 1803."
+   }
+  }
+ },
+ {
+  "id": "P0001305",
+  "points": 300,
+  "subject": "Myanmar (leg-rowing fisherman on Inle Lake)",
+  "type": "multiple_choice",
+  "question": "Fishermen on this lake row with one leg wrapped around the oar. In which country is it?",
+  "options": [
+   "Cambodia",
+   "Laos",
+   "Myanmar",
+   "Nepal"
+  ],
+  "correct_answer": "Myanmar",
+  "acceptable_answers": [],
+  "explanation": "This is Inle Lake in Myanmar. The Intha people who live around it are known for rowing with one leg.",
+  "hint": "Its largest city is Yangon.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What was this country's official English name until 1989?",
+   "options": [
+    "Siam",
+    "Burma",
+    "Ceylon",
+    "Formosa"
+   ],
+   "correct_answer": "Burma",
+   "acceptable_answers": [],
+   "explanation": "It was officially called Burma until 1989, and many people still use the old name.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Inle_Lake,_Fisherman_rowing_the_boat,_Myanmar.jpg",
+   "focus": [
+    0.38,
+    0.42
+   ],
+   "file": "P0001305_cbcb72f2.jpg"
+  },
+  "source": {
+   "title": "Inle Lake",
+   "url": "https://en.wikipedia.org/wiki/Inle_Lake"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "يجدّف الصيادون في هذه البحيرة بساق واحدة تلتف حول المجداف، ففي أي دولة تقع؟",
+   "options": [
+    "كمبوديا",
+    "لاوس",
+    "ميانمار",
+    "نيبال"
+   ],
+   "correct_answer": "ميانمار",
+   "acceptable_answers": [],
+   "explanation": "هذه بحيرة إنلي في ميانمار، ويشتهر شعب الإنتا الذي يعيش حولها بالتجديف بساق واحدة.",
+   "hint": "أكبر مدنها يانغون.",
+   "bonus": {
+    "question": "ماذا كان الاسم الرسمي لهذه الدولة حتى عام 1989؟",
+    "options": [
+     "سيام",
+     "بورما",
+     "سيلان",
+     "فورموزا"
+    ],
+    "correct_answer": "بورما",
+    "acceptable_answers": [],
+    "explanation": "كان اسمها الرسمي بورما حتى عام 1989، وما زال كثيرون يستخدمون الاسم القديم."
+   }
+  }
+ },
+ {
+  "id": "P0001306",
+  "points": 300,
+  "subject": "Damascus (market street in the old city)",
+  "type": "multiple_choice",
+  "question": "This market street is in an Arab capital that poets call the \"City of Jasmine\". Which city is it?",
+  "options": [
+   "Baghdad",
+   "Amman",
+   "Cairo",
+   "Damascus"
+  ],
+  "correct_answer": "Damascus",
+  "acceptable_answers": [],
+  "explanation": "This is the old city of Damascus, one of the oldest continuously inhabited cities in the world.",
+  "hint": "Its own people often call it Al-Sham.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This city was once the capital of the Umayyad Caliphate.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Damascus was the Umayyad capital from 661 to 750.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 688,
+   "author": "Bassel Khabbaz",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Old_City_of_Damascus_-_Alley.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "edited": "cropped",
+   "file": "P0001306_9e76fda6.jpg"
+  },
+  "source": {
+   "title": "Damascus",
+   "url": "https://en.wikipedia.org/wiki/Damascus"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "يقع هذا السوق في عاصمة عربية يسميها الشعراء \"مدينة الياسمين\"، فما هي؟",
+   "options": [
+    "بغداد",
+    "عمّان",
+    "القاهرة",
+    "دمشق"
+   ],
+   "correct_answer": "دمشق",
+   "acceptable_answers": [],
+   "explanation": "هذه دمشق القديمة، وهي من أقدم مدن العالم المأهولة باستمرار.",
+   "hint": "كثيرًا ما يسميها أهلها \"الشام\".",
+   "bonus": {
+    "question": "كانت هذه المدينة يومًا ما عاصمة الخلافة الأموية.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كانت دمشق عاصمة الأمويين من عام 661 إلى عام 750."
+   }
+  }
+ },
+ {
+  "id": "P0001307",
+  "points": 300,
+  "subject": "Tunisia (cave house in Matmata)",
+  "type": "multiple_choice",
+  "question": "This home is cut into the earth in a country where the first \"Star Wars\" film was shot. Which country?",
+  "options": [
+   "Morocco",
+   "Tunisia",
+   "Libya",
+   "Egypt"
+  ],
+  "correct_answer": "Tunisia",
+  "acceptable_answers": [],
+  "explanation": "This is Matmata in southern Tunisia. Scenes of the first \"Star Wars\" film were shot in the country in 1976.",
+  "hint": "It lies between Algeria and Libya.",
+  "bonus": {
+   "type": "true_false",
+   "question": "To make a home here, people first dig a big open pit, then cut rooms into its sides.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Some homes have several pits joined by passages like trenches.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 766,
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Matmata_house.jpg",
+   "focus": [
+    0.47,
+    0.68
+   ],
+   "file": "P0001307_ef0c8f96.jpg"
+  },
+  "source": {
+   "title": "Matmata, Tunisia",
+   "url": "https://en.wikipedia.org/wiki/Matmata,_Tunisia"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "نُحت هذا المنزل في الأرض في دولة صُوّر فيها أول أفلام \"حرب النجوم\"، فما الدولة؟",
+   "options": [
+    "المغرب",
+    "تونس",
+    "ليبيا",
+    "مصر"
+   ],
+   "correct_answer": "تونس",
+   "acceptable_answers": [],
+   "explanation": "هذه قرية مطماطة في جنوب تونس، وقد صُوّرت مشاهد من أول أفلام \"حرب النجوم\" في البلاد عام 1976.",
+   "hint": "تقع بين الجزائر وليبيا.",
+   "bonus": {
+    "question": "لبناء منزل هنا يحفر الناس أولًا حفرة كبيرة مفتوحة ثم ينحتون الغرف في جوانبها.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "تتكوّن بعض المنازل من عدة حفر تصل بينها ممرات تشبه الخنادق."
+   }
+  }
+ },
+ {
+  "id": "P0001308",
+  "points": 400,
+  "subject": "Zanzibar (carved door in Stone Town)",
+  "type": "text",
+  "question": "This carved door is in Stone Town, the old heart of a spice island off East Africa. Which island?",
+  "options": [],
+  "correct_answer": "Zanzibar",
+  "acceptable_answers": [
+   "Zanzibar Island",
+   "Unguja",
+   "Zanzibar, Tanzania"
+  ],
+  "explanation": "Stone Town is the old part of Zanzibar City. Its buildings mix Arab, Persian, Indian and European styles.",
+  "hint": "Sultans once ruled here. Today it belongs to Tanzania.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which famous singer was born on this island in 1946?",
+   "options": [
+    "Elton John",
+    "Bob Marley",
+    "Cat Stevens",
+    "Freddie Mercury"
+   ],
+   "correct_answer": "Freddie Mercury",
+   "acceptable_answers": [],
+   "explanation": "The lead singer of Queen was born in Zanzibar as Farrokh Bulsara.",
+   "points": 100
+  },
+  "photo": {
+   "width": 800,
+   "height": 900,
+   "author": "This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but please mention me as the author. I would",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rectangular_Carved_Door_Stone_Town_Oct26_A7CR_14405.jpg",
+   "focus": [
+    0.47,
+    0.35
+   ],
+   "edited": "cropped",
+   "file": "P0001308_c36fddb6.jpg"
+  },
+  "source": {
+   "title": "Stone Town",
+   "url": "https://en.wikipedia.org/wiki/Stone_Town"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "هذا الباب المنقوش في \"المدينة الحجرية\"، القلب القديم لجزيرة توابل قرب شرق إفريقيا، فما الجزيرة؟",
+   "options": [],
+   "correct_answer": "زنجبار",
+   "acceptable_answers": [
+    "جزيرة زنجبار",
+    "أونغوجا",
+    "زنزبار",
+    "Zanzibar",
+    "Zanzibar Island",
+    "Unguja",
+    "Zanzibar, Tanzania"
+   ],
+   "explanation": "المدينة الحجرية هي الجزء القديم من مدينة زنجبار، وتمزج مبانيها بين الطرز العربية والفارسية والهندية والأوروبية.",
+   "hint": "حكمها السلاطين قديمًا، وهي اليوم تابعة لتنزانيا.",
+   "bonus": {
+    "question": "أي مغنٍّ شهير وُلد في هذه الجزيرة عام 1946؟",
+    "options": [
+     "إلتون جون",
+     "بوب مارلي",
+     "كات ستيفنز",
+     "فريدي ميركوري"
+    ],
+    "correct_answer": "فريدي ميركوري",
+    "acceptable_answers": [],
+    "explanation": "وُلد مغني فرقة \"كوين\" في زنجبار باسم فروخ بولسارا."
+   }
+  }
+ },
+ {
+  "id": "P0001309",
+  "points": 400,
+  "subject": "Dhaka (cycle rickshaws)",
+  "type": "multiple_choice",
+  "question": "This South Asian capital is known for its decorated rickshaws, an art honoured by UNESCO. Which city is it?",
+  "options": [
+   "Kathmandu",
+   "Colombo",
+   "Islamabad",
+   "Dhaka"
+  ],
+  "correct_answer": "Dhaka",
+  "acceptable_answers": [],
+  "explanation": "Dhaka, the capital of Bangladesh, is known for its rickshaws. Their painting is on a UNESCO heritage list.",
+  "hint": "Most people in this city speak Bengali.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In Mughal times, this city was the centre of trade in a famous fine cloth. Which cloth?",
+   "options": [
+    "Muslin",
+    "Velvet",
+    "Denim",
+    "Cashmere"
+   ],
+   "correct_answer": "Muslin",
+   "acceptable_answers": [],
+   "explanation": "Dhaka was the hub of the muslin trade in Bengal.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Nasir Khan Saikat @ flickr from Dhaka, Bangladesh",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rickshaw_Parking_at_Dhaka_(9601873282).jpg",
+   "focus": [
+    0.47,
+    0.48
+   ],
+   "file": "P0001309_5c46d3d8.jpg"
+  },
+  "source": {
+   "title": "Dhaka",
+   "url": "https://en.wikipedia.org/wiki/Dhaka"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "تشتهر هذه العاصمة في جنوب آسيا بعربات الريكشا المزخرفة، وهو فن كرّمته اليونسكو، فما المدينة؟",
+   "options": [
+    "كاتماندو",
+    "كولومبو",
+    "إسلام آباد",
+    "دكا"
+   ],
+   "correct_answer": "دكا",
+   "acceptable_answers": [],
+   "explanation": "تشتهر دكا عاصمة بنغلاديش بعربات الريكشا، ورسومها مدرجة في قائمة اليونسكو للتراث.",
+   "hint": "يتحدث معظم سكانها اللغة البنغالية.",
+   "bonus": {
+    "question": "كانت هذه المدينة في عهد المغول مركز تجارة قماش رقيق شهير، فما هو؟",
+    "options": [
+     "الموسلين",
+     "المخمل",
+     "الدنيم",
+     "الكشمير"
+    ],
+    "correct_answer": "الموسلين",
+    "acceptable_answers": [],
+    "explanation": "كانت دكا مركز تجارة الموسلين في البنغال."
+   }
+  }
+ },
+ {
+  "id": "P0001310",
+  "points": 400,
+  "subject": "Guatemala (painted buses in Antigua)",
+  "type": "multiple_choice",
+  "question": "Old US school buses get bright paint in this country, once the heart of the Maya world. Which country is it?",
+  "options": [
+   "Costa Rica",
+   "Panama",
+   "Guatemala",
+   "Venezuela"
+  ],
+  "correct_answer": "Guatemala",
+  "acceptable_answers": [],
+  "explanation": "These buses were photographed in Antigua, Guatemala. The core of the Maya civilisation was in this country.",
+  "hint": "It is in Central America and shares a border with Mexico.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "In Panama, brightly painted buses like these have a scary nickname. What is it?",
+   "options": [
+    "Black Ghosts",
+    "Red Devils",
+    "Iron Dragons",
+    "Night Wolves"
+   ],
+   "correct_answer": "Red Devils",
+   "acceptable_answers": [],
+   "explanation": "They are called \"Diablos Rojos\", which means Red Devils.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 678,
+   "author": "Roberto Zuñiga",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Colorful_Buses_in_Antigua_Guatemala,_2020.jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "edited": "route signs removed",
+   "file": "P0001310_b4187c8a.jpg"
+  },
+  "source": {
+   "title": "Chicken bus",
+   "url": "https://en.wikipedia.org/wiki/Chicken_bus"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "تُطلى حافلات مدرسية أمريكية قديمة بألوان زاهية في هذه الدولة التي كانت قلب عالم المايا، فما هي؟",
+   "options": [
+    "كوستاريكا",
+    "بنما",
+    "غواتيمالا",
+    "فنزويلا"
+   ],
+   "correct_answer": "غواتيمالا",
+   "acceptable_answers": [],
+   "explanation": "صُوّرت هذه الحافلات في مدينة أنتيغوا في غواتيمالا، وكان مركز حضارة المايا في هذه البلاد.",
+   "hint": "تقع في أمريكا الوسطى ولها حدود مع المكسيك.",
+   "bonus": {
+    "question": "للحافلات الملونة مثل هذه في بنما لقب مخيف، فما هو؟",
+    "options": [
+     "الأشباح السوداء",
+     "الشياطين الحمر",
+     "التنانين الحديدية",
+     "ذئاب الليل"
+    ],
+    "correct_answer": "الشياطين الحمر",
+    "acceptable_answers": [],
+    "explanation": "تُسمى \"ديابلوس روخوس\" أي الشياطين الحمر."
+   }
+  }
+ },
+ {
+  "id": "P0001311",
+  "points": 400,
+  "subject": "France (half-timbered houses in Colmar)",
+  "type": "multiple_choice",
+  "question": "This town has passed between Germany and its neighbour several times. In which country is it today?",
+  "options": [
+   "France",
+   "Belgium",
+   "Poland",
+   "Denmark"
+  ],
+  "correct_answer": "France",
+  "acceptable_answers": [],
+  "explanation": "This is Colmar in the northeast of France. It has been part of France again since 1945.",
+  "hint": "The Rhine marks part of the border between the two countries.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What is the name of the region where this town lies?",
+   "options": [
+    "Brittany",
+    "Normandy",
+    "Alsace",
+    "Provence"
+   ],
+   "correct_answer": "Alsace",
+   "acceptable_answers": [],
+   "explanation": "Colmar is in Alsace, where French and German traditions mix.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Einaz80",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Houses_in_Petite_Venise_5.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "edited": "shop sign removed",
+   "file": "P0001311_5d693cf9.jpg"
+  },
+  "source": {
+   "title": "Colmar",
+   "url": "https://en.wikipedia.org/wiki/Colmar"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "انتقلت هذه البلدة عدة مرات بين ألمانيا وجارتها، ففي أي دولة تقع اليوم؟",
+   "options": [
+    "فرنسا",
+    "بلجيكا",
+    "بولندا",
+    "الدنمارك"
+   ],
+   "correct_answer": "فرنسا",
+   "acceptable_answers": [],
+   "explanation": "هذه كولمار في شمال شرق فرنسا، وقد عادت إلى فرنسا منذ عام 1945.",
+   "hint": "يشكل نهر الراين جزءًا من الحدود بين البلدين.",
+   "bonus": {
+    "question": "ما اسم الإقليم الذي تقع فيه هذه البلدة؟",
+    "options": [
+     "بريتاني",
+     "نورماندي",
+     "الألزاس",
+     "بروفانس"
+    ],
+    "correct_answer": "الألزاس",
+    "acceptable_answers": [],
+    "explanation": "تقع كولمار في الألزاس حيث تمتزج التقاليد الفرنسية والألمانية."
+   }
+  },
+  "updated_at": "2026-12-19T21:33:12"
+ },
+ {
+  "id": "P0001312",
+  "points": 400,
+  "subject": "Ethiopia (coffee ceremony)",
+  "type": "text",
+  "question": "Guests watch as coffee is roasted and poured in a ceremony. Which landlocked African country is this?",
+  "options": [],
+  "correct_answer": "Ethiopia",
+  "acceptable_answers": [
+   "Federal Democratic Republic of Ethiopia",
+   "Etiopia",
+   "Abyssinia"
+  ],
+  "explanation": "The coffee ceremony is a daily custom in Ethiopia, a way to spend time with family, neighbours and visitors.",
+  "hint": "Its capital is Addis Ababa.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Loose fresh grass is spread on the floor for this ceremony.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "The grass is often decorated with small yellow flowers.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Steve Evans from Citizen of the World",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ethiopan_Coffee_Ceremony_006_(6061106189).jpg",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "file": "P0001312_b49af184.jpg"
+  },
+  "source": {
+   "title": "Coffee ceremony of Ethiopia and Eritrea",
+   "url": "https://en.wikipedia.org/wiki/Coffee_ceremony_of_Ethiopia_and_Eritrea"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:45",
+  "ar": {
+   "question": "يشاهد الضيوف القهوة وهي تُحمَّص وتُصب في احتفال تقليدي، فأي دولة إفريقية بلا ساحل هذه؟",
+   "options": [],
+   "correct_answer": "إثيوبيا",
+   "acceptable_answers": [
+    "اثيوبيا",
+    "أثيوبيا",
+    "الحبشة",
+    "Ethiopia",
+    "Federal Democratic Republic of Ethiopia",
+    "Etiopia",
+    "Abyssinia"
+   ],
+   "explanation": "احتفال القهوة عادة يومية في إثيوبيا تجمع الأقارب والجيران والزوار.",
+   "hint": "عاصمتها أديس أبابا.",
+   "bonus": {
+    "question": "يُفرش عشب طازج على الأرض من أجل هذا الاحتفال.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كثيرًا ما يُزيَّن العشب بزهور صفراء صغيرة."
+   }
+  }
+ },
+ {
+  "id": "P0001313",
+  "points": 400,
+  "subject": "Najran (mud tower house)",
+  "type": "multiple_choice",
+  "question": "Tall mud houses like this one are typical of a city in southwestern Saudi Arabia. Which city?",
+  "options": [
+   "Jazan",
+   "Najran",
+   "Taif",
+   "Al Bahah"
+  ],
+  "correct_answer": "Najran",
+  "acceptable_answers": [],
+  "explanation": "This is a traditional mud house in Najran, an old city in a fertile valley.",
+  "hint": "The ruins of ancient Al-Ukhdud are next to this city.",
+  "bonus": {
+   "type": "true_false",
+   "question": "In ancient times, two great caravan routes met in this city.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "One led towards the Mediterranean, the other towards Mesopotamia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "TacoJeddah",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Origineel_huis_Najran.JPG",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "file": "P0001313_7bb80645.jpg"
+  },
+  "source": {
+   "title": "Najran",
+   "url": "https://en.wikipedia.org/wiki/Najran"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "تشتهر مدينة في جنوب غرب السعودية ببيوت طينية عالية كهذا البيت، فما هي؟",
+   "options": [
+    "جازان",
+    "نجران",
+    "الطائف",
+    "الباحة"
+   ],
+   "correct_answer": "نجران",
+   "acceptable_answers": [],
+   "explanation": "هذا بيت طيني تقليدي في نجران، وهي مدينة قديمة في وادٍ خصب.",
+   "hint": "تقع بجوارها آثار الأخدود القديمة.",
+   "bonus": {
+    "question": "في العصور القديمة التقى في هذه المدينة طريقان كبيران للقوافل.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "كان أحدهما يتجه نحو البحر المتوسط والآخر نحو بلاد الرافدين."
+   }
+  }
+ },
+ {
+  "id": "P0001314",
+  "points": 400,
+  "subject": "Ecuador (weaving a straw hat)",
+  "type": "text",
+  "question": "This man is weaving a \"Panama hat\", but the hat does not come from Panama. Which country is its home?",
+  "options": [],
+  "correct_answer": "Ecuador",
+  "acceptable_answers": [
+   "Republic of Ecuador",
+   "Equador"
+  ],
+  "explanation": "The straw hats known as Panama hats are from Ecuador, where they are woven from the leaves of the toquilla plant.",
+  "hint": "The Equator gave this South American country its name.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which famous islands belong to this country?",
+   "options": [
+    "Galápagos Islands",
+    "Falkland Islands",
+    "Canary Islands",
+    "Easter Island"
+   ],
+   "correct_answer": "Galápagos Islands",
+   "acceptable_answers": [],
+   "explanation": "The Galápagos Islands, studied by Charles Darwin, are a province of Ecuador.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "hatsfromtheheart.ec",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_toquilla_straw_hat_is_woven_from_fibres_from_a_palm_tree_characteristic_of_the_Ecuadorian_coast.jpg",
+   "focus": [
+    0.28,
+    0.4
+   ],
+   "file": "P0001314_b79c37f3.jpg"
+  },
+  "source": {
+   "title": "Panama hat",
+   "url": "https://en.wikipedia.org/wiki/Panama_hat"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "ينسج هذا الرجل \"قبعة بنما\"، لكن أصلها ليس من بنما، فما موطنها الحقيقي؟",
+   "options": [],
+   "correct_answer": "الإكوادور",
+   "acceptable_answers": [
+    "إكوادور",
+    "الاكوادور",
+    "الإكوادر",
+    "Ecuador",
+    "Republic of Ecuador",
+    "Equador"
+   ],
+   "explanation": "قبعات القش المعروفة بقبعات بنما أصلها من الإكوادور، وتُنسج من أوراق نبات التوكيا.",
+   "hint": "أخذت هذه الدولة في أمريكا الجنوبية اسمها من خط الاستواء.",
+   "bonus": {
+    "question": "أي جزر شهيرة تتبع هذه الدولة؟",
+    "options": [
+     "جزر غالاباغوس",
+     "جزر فوكلاند",
+     "جزر الكناري",
+     "جزيرة القيامة"
+    ],
+    "correct_answer": "جزر غالاباغوس",
+    "acceptable_answers": [],
+    "explanation": "جزر غالاباغوس التي درسها تشارلز داروين مقاطعة من مقاطعات الإكوادور."
+   }
+  }
+ },
+ {
+  "id": "P0001315",
+  "points": 400,
+  "subject": "Sweden (red lakeside cottages)",
+  "type": "multiple_choice",
+  "question": "The red paint on cottages like these came from a copper mine at Falun. In which country is this?",
+  "options": [
+   "Sweden",
+   "Finland",
+   "Iceland",
+   "Scotland"
+  ],
+  "correct_answer": "Sweden",
+  "acceptable_answers": [],
+  "explanation": "\"Falun red\" was made from what was left over at the Falun copper mine in Sweden. Cottages all over the country wear it.",
+  "hint": "Its capital is Stockholm.",
+  "bonus": {
+   "type": "true_false",
+   "question": "The mine that gave this red colour closed after only about fifty years.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "It worked for about a thousand years, from the 10th century until 1992.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 641,
+   "author": "Holger Ellgaard",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ferienhaus_Schweden_2006.jpg",
+   "focus": [
+    0.78,
+    0.45
+   ],
+   "edited": "flag removed",
+   "file": "P0001315_ed9a121f.jpg"
+  },
+  "source": {
+   "title": "Falun red",
+   "url": "https://en.wikipedia.org/wiki/Falun_red"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "جاء الطلاء الأحمر لأكواخ كهذه من منجم نحاس في فالون، ففي أي دولة هذا المكان؟",
+   "options": [
+    "السويد",
+    "فنلندا",
+    "آيسلندا",
+    "اسكتلندا"
+   ],
+   "correct_answer": "السويد",
+   "acceptable_answers": [],
+   "explanation": "كان \"أحمر فالون\" يُصنع من مخلفات منجم النحاس في فالون بالسويد، وتُطلى به الأكواخ في أنحاء البلاد.",
+   "hint": "عاصمتها ستوكهولم.",
+   "bonus": {
+    "question": "أُغلق المنجم الذي أعطى هذا اللون الأحمر بعد نحو خمسين عامًا فقط.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "عمل المنجم نحو ألف عام، من القرن العاشر حتى عام 1992."
+   }
+  }
+ },
+ {
+  "id": "P0001316",
+  "points": 400,
+  "subject": "Italy (trulli houses of Alberobello)",
+  "type": "text",
+  "question": "These stone houses with cone-shaped roofs are called trulli. In which country do they stand?",
+  "options": [],
+  "correct_answer": "Italy",
+  "acceptable_answers": [
+   "Italia",
+   "Italian Republic",
+   "Apulia, Italy",
+   "Puglia, Italy"
+  ],
+  "explanation": "Trulli are typical of Apulia in the south of Italy. These are in the small town of Alberobello.",
+  "hint": "The region lies in the \"heel\" of the country.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The name of the town, Alberobello, means \"beautiful ...\" what?",
+   "options": [
+    "Roof",
+    "Stone",
+    "Village",
+    "Tree"
+   ],
+   "correct_answer": "Tree",
+   "acceptable_answers": [],
+   "explanation": "Alberobello literally means \"beautiful tree\".",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 690,
+   "author": "Berthold Werner",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Alberobello_BW_2016-10-16_13-43-03.jpg",
+   "focus": [
+    0.62,
+    0.4
+   ],
+   "file": "P0001316_2b809aad.jpg"
+  },
+  "source": {
+   "title": "Trullo",
+   "url": "https://en.wikipedia.org/wiki/Trullo"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "تُسمى هذه البيوت الحجرية ذات السقوف المخروطية \"ترولي\"، ففي أي دولة توجد؟",
+   "options": [],
+   "correct_answer": "إيطاليا",
+   "acceptable_answers": [
+    "ايطاليا",
+    "جنوب إيطاليا",
+    "Italy",
+    "Italia",
+    "Italian Republic",
+    "Apulia, Italy",
+    "Puglia, Italy"
+   ],
+   "explanation": "بيوت الترولي من سمات إقليم بوليا في جنوب إيطاليا، وهذه في بلدة ألبيروبيلو الصغيرة.",
+   "hint": "يقع الإقليم في \"كعب\" البلاد.",
+   "bonus": {
+    "question": "اسم البلدة ألبيروبيلو يتكوّن من كلمة \"جميلة\" وكلمة أخرى، فما معنى الأخرى؟",
+    "options": [
+     "سقف",
+     "حجر",
+     "قرية",
+     "شجرة"
+    ],
+    "correct_answer": "شجرة",
+    "acceptable_answers": [],
+    "explanation": "يعني الاسم حرفيًا \"الشجرة الجميلة\"."
+   }
+  }
+ },
+ {
+  "id": "P0001317",
+  "points": 400,
+  "subject": "Libya (old town of Ghadames)",
+  "type": "text",
+  "question": "Covered alleys run like tunnels below the roofs of this oasis town, Ghadames. In which country is it?",
+  "options": [],
+  "correct_answer": "Libya",
+  "acceptable_answers": [
+   "State of Libya",
+   "Lybia"
+  ],
+  "explanation": "Ghadames in northwestern Libya is called \"the pearl of the desert\". Its houses lean over the alleys and keep them shady.",
+  "hint": "Its capital is Tripoli.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "The open rooftops of the old houses here were kept for one group of people. Which?",
+   "options": [
+    "The guards",
+    "The women",
+    "The merchants",
+    "The elders"
+   ],
+   "correct_answer": "The women",
+   "acceptable_answers": [],
+   "explanation": "The ground floor was for supplies, the first floor for the family and the roof terraces for the women.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 576,
+   "author": "Alhotmane",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D8%A8%D9%8A%D9%88%D8%AA_%D8%BA%D8%AF%D8%A7%D9%85%D8%B3_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9_%D9%85%D9%86_%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89.jpg",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "file": "P0001317_f3641743.jpg"
+  },
+  "source": {
+   "title": "Ghadames",
+   "url": "https://en.wikipedia.org/wiki/Ghadames"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "تمتد أزقة مسقوفة كالأنفاق تحت أسطح هذه الواحة، غدامس، ففي أي دولة تقع؟",
+   "options": [],
+   "correct_answer": "ليبيا",
+   "acceptable_answers": [
+    "دولة ليبيا",
+    "الجماهيرية الليبية",
+    "Libya",
+    "State of Libya",
+    "Lybia"
+   ],
+   "explanation": "تُلقب غدامس في شمال غرب ليبيا بـ\"لؤلؤة الصحراء\"، وتمتد بيوتها فوق الأزقة فتبقيها في الظل.",
+   "hint": "عاصمتها طرابلس.",
+   "bonus": {
+    "question": "كانت الأسطح المفتوحة للبيوت القديمة هنا مخصصة لفئة من الناس، فمن هم؟",
+    "options": [
+     "الحراس",
+     "النساء",
+     "التجار",
+     "الشيوخ"
+    ],
+    "correct_answer": "النساء",
+    "acceptable_answers": [],
+    "explanation": "كان الطابق الأرضي للمؤن، والأول للعائلة، والأسطح للنساء."
+   }
+  }
+ },
+ {
+  "id": "P0001318",
+  "points": 500,
+  "subject": "Ghana (fishing harbour of Elmina)",
+  "type": "multiple_choice",
+  "question": "This fishing harbour is in a West African country once known as the Gold Coast. Which country is it?",
+  "options": [
+   "Sierra Leone",
+   "Gambia",
+   "Togo",
+   "Ghana"
+  ],
+  "correct_answer": "Ghana",
+  "acceptable_answers": [],
+  "explanation": "This is Elmina in Ghana. The Portuguese built a castle here in the 15th century, the first European settlement in West Africa.",
+  "hint": "Its capital is Accra.",
+  "bonus": {
+   "type": "true_false",
+   "question": "It was the first colony in Africa south of the Sahara to become independent.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Ghana became independent on 6 March 1957.",
+   "points": 100
+  },
+  "photo": {
+   "width": 950,
+   "height": 515,
+   "author": "Mwintirew",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Benya_lagoon_and_it_surroundings_located_in_Elmina.jpg",
+   "focus": [
+    0.78,
+    0.62
+   ],
+   "edited": "cropped, flag removed",
+   "file": "P0001318_65f63e9e.jpg"
+  },
+  "source": {
+   "title": "Elmina",
+   "url": "https://en.wikipedia.org/wiki/Elmina"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "يقع ميناء الصيد هذا في دولة في غرب إفريقيا كانت تُعرف بساحل الذهب، فما هي؟",
+   "options": [
+    "سيراليون",
+    "غامبيا",
+    "توغو",
+    "غانا"
+   ],
+   "correct_answer": "غانا",
+   "acceptable_answers": [],
+   "explanation": "هذه بلدة إلمينا في غانا، وقد بنى البرتغاليون قلعة فيها في القرن الخامس عشر، وكانت أول مستوطنة أوروبية في غرب إفريقيا.",
+   "hint": "عاصمتها أكرا.",
+   "bonus": {
+    "question": "كانت أول مستعمرة في إفريقيا جنوب الصحراء تنال استقلالها.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "استقلت غانا في 6 مارس 1957."
+   }
+  }
+ },
+ {
+  "id": "P0001319",
+  "points": 500,
+  "subject": "Brunei (Kampong Ayer water village)",
+  "type": "multiple_choice",
+  "question": "Houses, schools and mosques stand on stilts in the river of this capital city. In which country is it?",
+  "options": [
+   "Malaysia",
+   "Philippines",
+   "Brunei",
+   "Thailand"
+  ],
+  "correct_answer": "Brunei",
+  "acceptable_answers": [],
+  "explanation": "Kampong Ayer is a village on stilts in Bandar Seri Begawan, the capital of Brunei. Its nickname is \"Venice of the East\".",
+  "hint": "A sultan rules this small country.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This country has a whole island to itself.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Brunei shares the island of Borneo with Malaysia and Indonesia.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 699,
+   "author": "the Tourism Development Department of Brunei",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kampong_Ayer_Brunei_Darussalam.jpg",
+   "focus": [
+    0.6,
+    0.72
+   ],
+   "file": "P0001319_25cedff0.jpg"
+  },
+  "source": {
+   "title": "Kampong Ayer",
+   "url": "https://en.wikipedia.org/wiki/Kampong_Ayer"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "تقوم البيوت والمدارس والمساجد على ركائز في نهر هذه العاصمة، ففي أي دولة تقع؟",
+   "options": [
+    "ماليزيا",
+    "الفلبين",
+    "بروناي",
+    "تايلاند"
+   ],
+   "correct_answer": "بروناي",
+   "acceptable_answers": [],
+   "explanation": "كامبونغ آير قرية على ركائز في بندر سري بكاوان عاصمة بروناي، ولقبها \"فينيسيا الشرق\".",
+   "hint": "يحكم هذه الدولة الصغيرة سلطان.",
+   "bonus": {
+    "question": "لهذه الدولة جزيرة كاملة لها وحدها.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تتقاسم بروناي جزيرة بورنيو مع ماليزيا وإندونيسيا."
+   }
+  }
+ },
+ {
+  "id": "P0001320",
+  "points": 500,
+  "subject": "Benin (stilt house in Ganvie)",
+  "type": "multiple_choice",
+  "question": "People built this lake village on stilts to be safe from slave raiders. In which West African country is it?",
+  "options": [
+   "Liberia",
+   "Benin",
+   "Guinea",
+   "Gabon"
+  ],
+  "correct_answer": "Benin",
+  "acceptable_answers": [],
+  "explanation": "Ganvie in Benin was founded in the 16th or 17th century by the Tofinu people. You can only reach it by boat.",
+  "hint": "It is a narrow country between Togo and Nigeria.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Under which name did this country become independent in 1960?",
+   "options": [
+    "Upper Volta",
+    "Zaire",
+    "Rhodesia",
+    "Dahomey"
+   ],
+   "correct_answer": "Dahomey",
+   "acceptable_answers": [],
+   "explanation": "It was called Dahomey, after an old kingdom in the area.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 683,
+   "author": "Manu25 at French Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ganvie1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "file": "P0001320_07d2ae56.jpg"
+  },
+  "source": {
+   "title": "Ganvie",
+   "url": "https://en.wikipedia.org/wiki/Ganvie"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "بنى الناس قرية البحيرة هذه على ركائز ليحتموا من صائدي العبيد، ففي أي دولة في غرب إفريقيا تقع؟",
+   "options": [
+    "ليبيريا",
+    "بنين",
+    "غينيا",
+    "الغابون"
+   ],
+   "correct_answer": "بنين",
+   "acceptable_answers": [],
+   "explanation": "أسس شعب التوفينو قرية غانفييه في بنين في القرن السادس عشر أو السابع عشر، ولا يمكن الوصول إليها إلا بالقارب.",
+   "hint": "دولة ضيقة تقع بين توغو ونيجيريا.",
+   "bonus": {
+    "question": "بأي اسم استقلت هذه الدولة عام 1960؟",
+    "options": [
+     "فولتا العليا",
+     "زائير",
+     "روديسيا",
+     "داهومي"
+    ],
+    "correct_answer": "داهومي",
+    "acceptable_answers": [],
+    "explanation": "كان اسمها داهومي نسبة إلى مملكة قديمة في المنطقة."
+   }
+  }
+ },
+ {
+  "id": "P0001321",
+  "points": 500,
+  "subject": "Cameroon (Musgum mud houses)",
+  "type": "multiple_choice",
+  "question": "The Musgum people shape these tall houses from mud with only a few tools. In which country was this photo taken?",
+  "options": [
+   "Uganda",
+   "Zambia",
+   "Cameroon",
+   "Angola"
+  ],
+  "correct_answer": "Cameroon",
+  "acceptable_answers": [],
+  "explanation": "These shell-shaped houses are in the far north of Cameroon. Their curved form can carry a lot with very little material.",
+  "hint": "Its football team is known as the Indomitable Lions.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Only about five native languages are spoken in this country.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "People in Cameroon speak about 250 native languages, as well as English and French.",
+   "points": 100
+  },
+  "photo": {
+   "width": 960,
+   "height": 623,
+   "author": "Unknown",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Maison_obus.jpg",
+   "focus": [
+    0.75,
+    0.5
+   ],
+   "file": "P0001321_d5a9d71f.jpg"
+  },
+  "source": {
+   "title": "Musgum mud hut",
+   "url": "https://en.wikipedia.org/wiki/Musgum_mud_hut"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "يشكّل شعب الموسغوم هذه البيوت العالية من الطين بأدوات قليلة، ففي أي دولة التُقطت هذه الصورة؟",
+   "options": [
+    "أوغندا",
+    "زامبيا",
+    "الكاميرون",
+    "أنغولا"
+   ],
+   "correct_answer": "الكاميرون",
+   "acceptable_answers": [],
+   "explanation": "تقع هذه البيوت الشبيهة بالأصداف في أقصى شمال الكاميرون، ويتيح شكلها المقوس تحمّل وزن كبير بمواد قليلة جدًا.",
+   "hint": "يُلقب منتخبها لكرة القدم بـ\"الأسود غير المروضة\".",
+   "bonus": {
+    "question": "لا يُتحدث في هذه الدولة إلا بنحو خمس لغات محلية.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "يتحدث سكان الكاميرون نحو 250 لغة محلية إلى جانب الإنجليزية والفرنسية."
+   }
+  }
+ },
+ {
+  "id": "P0001322",
+  "points": 500,
+  "subject": "Lesotho (stone rondavel)",
+  "type": "text",
+  "question": "This round stone house is in a mountain kingdom with South Africa on every side. Which country is it?",
+  "options": [],
+  "correct_answer": "Lesotho",
+  "acceptable_answers": [
+   "Kingdom of Lesotho",
+   "Lesoto",
+   "Basutoland"
+  ],
+  "explanation": "A round hut of this kind is called a rondavel. Lesotho is completely surrounded by South Africa.",
+  "hint": "Its capital is Maseru.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Every part of this country lies more than 1,000 metres above the sea.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "It is the only independent state that lies entirely above 1,000 metres. Its lowest point is at 1,400 metres.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Photo by Rich Tracy / Original uploader was Jeff.t.mcdonald at en.wikipedia",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lesotho_Slide_Show_(294).JPG",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "file": "P0001322_3f1a42ae.jpg"
+  },
+  "source": {
+   "title": "Geography of Lesotho",
+   "url": "https://en.wikipedia.org/wiki/Geography_of_Lesotho"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "يقع هذا البيت الحجري الدائري في مملكة جبلية تحيط بها جنوب إفريقيا من كل جانب، فما هي؟",
+   "options": [],
+   "correct_answer": "ليسوتو",
+   "acceptable_answers": [
+    "مملكة ليسوتو",
+    "لوسوتو",
+    "ليسوثو",
+    "Lesotho",
+    "Kingdom of Lesotho",
+    "Lesoto",
+    "Basutoland"
+   ],
+   "explanation": "يُسمى هذا النوع من الأكواخ الدائرية \"روندافل\"، وليسوتو دولة تحيط بها جنوب إفريقيا بالكامل.",
+   "hint": "عاصمتها ماسيرو.",
+   "bonus": {
+    "question": "ترتفع كل أراضي هذه الدولة أكثر من 1000 متر فوق سطح البحر.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "هي الدولة المستقلة الوحيدة التي تقع كلها فوق 1000 متر، وأدنى نقطة فيها على ارتفاع 1400 متر."
+   }
+  }
+ },
+ {
+  "id": "P0001323",
+  "points": 500,
+  "subject": "Curaçao (Handelskade in Willemstad)",
+  "type": "multiple_choice",
+  "question": "Houses in old Dutch style line this warm Caribbean waterfront. On which island was this photo taken?",
+  "options": [
+   "Curaçao",
+   "Barbados",
+   "Martinique",
+   "Puerto Rico"
+  ],
+  "correct_answer": "Curaçao",
+  "acceptable_answers": [],
+  "explanation": "This is Willemstad, the capital of Curaçao. The island is a country within the Kingdom of the Netherlands.",
+  "hint": "It is one of the \"ABC islands\", together with Aruba and Bonaire.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "Which South American country lies only about 65 km south of this island?",
+   "options": [
+    "Venezuela",
+    "Brazil",
+    "Peru",
+    "Chile"
+   ],
+   "correct_answer": "Venezuela",
+   "acceptable_answers": [],
+   "explanation": "Curaçao lies about 65 km north of the coast of Venezuela.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 512,
+   "author": "Coolcaesar",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Handelskade_in_Willemstad.jpg",
+   "focus": [
+    0.42,
+    0.27
+   ],
+   "edited": "cropped",
+   "file": "P0001323_71333612.jpg"
+  },
+  "source": {
+   "title": "Willemstad",
+   "url": "https://en.wikipedia.org/wiki/Willemstad"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "تصطف بيوت على الطراز الهولندي القديم على هذه الواجهة البحرية الدافئة في الكاريبي، ففي أي جزيرة؟",
+   "options": [
+    "كوراساو",
+    "باربادوس",
+    "مارتينيك",
+    "بورتوريكو"
+   ],
+   "correct_answer": "كوراساو",
+   "acceptable_answers": [],
+   "explanation": "هذه فيلمستاد عاصمة كوراساو، والجزيرة بلد ضمن مملكة هولندا.",
+   "hint": "هي إحدى جزر \"ABC\" مع أروبا وبونير.",
+   "bonus": {
+    "question": "أي دولة في أمريكا الجنوبية تبعد نحو 65 كيلومترًا فقط جنوب هذه الجزيرة؟",
+    "options": [
+     "فنزويلا",
+     "البرازيل",
+     "بيرو",
+     "تشيلي"
+    ],
+    "correct_answer": "فنزويلا",
+    "acceptable_answers": [],
+    "explanation": "تقع كوراساو على بعد نحو 65 كيلومترًا شمال ساحل فنزويلا."
+   }
+  }
+ },
+ {
+  "id": "P0001324",
+  "points": 500,
+  "subject": "Poland (painted cottage in Zalipie)",
+  "type": "multiple_choice",
+  "question": "In the village of Zalipie, people paint flowers on their cottages. In which country is it?",
+  "options": [
+   "Latvia",
+   "Serbia",
+   "Czech Republic",
+   "Poland"
+  ],
+  "correct_answer": "Poland",
+  "acceptable_answers": [],
+  "explanation": "Zalipie is a small village in the southeast of Poland, known for its custom of painting the cottages.",
+  "hint": "Its neighbours include Germany and Ukraine.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This country has no coast on the sea.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Poland reaches the Baltic Sea in the north.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "myself ( User:Piotrus )",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zalipie_-_painted_cottage_04.JPG",
+   "focus": [
+    0.47,
+    0.62
+   ],
+   "file": "P0001324_0ef8fd28.jpg"
+  },
+  "source": {
+   "title": "Zalipie, Lesser Poland Voivodeship",
+   "url": "https://en.wikipedia.org/wiki/Zalipie,_Lesser_Poland_Voivodeship"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "في قرية زاليبيه يرسم الناس الزهور على بيوتهم، ففي أي دولة تقع؟",
+   "options": [
+    "لاتفيا",
+    "صربيا",
+    "التشيك",
+    "بولندا"
+   ],
+   "correct_answer": "بولندا",
+   "acceptable_answers": [],
+   "explanation": "زاليبيه قرية صغيرة في جنوب شرق بولندا تشتهر بعادة تزيين البيوت بالرسوم.",
+   "hint": "من جيرانها ألمانيا وأوكرانيا.",
+   "bonus": {
+    "question": "ليس لهذه الدولة ساحل على البحر.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تصل بولندا شمالًا إلى بحر البلطيق."
+   }
+  }
+ },
+ {
+  "id": "P0001325",
+  "points": 500,
+  "subject": "Madeira (thatched houses of Santana)",
+  "type": "text",
+  "question": "These little thatched houses stand on a green Portuguese island in the Atlantic. Which island is it?",
+  "options": [],
+  "correct_answer": "Madeira",
+  "acceptable_answers": [
+   "Madeira Island",
+   "Madeira, Portugal",
+   "Madera"
+  ],
+  "explanation": "The pointed houses of Santana are a well-known sight on the north coast of Madeira.",
+  "hint": "The footballer Cristiano Ronaldo was born here.",
+  "bonus": {
+   "type": "true_false",
+   "question": "This island is closer to mainland Portugal than to Morocco.",
+   "options": [],
+   "correct_answer": "False",
+   "acceptable_answers": [],
+   "explanation": "Madeira is about 520 km from Morocco but 805 km from mainland Portugal.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 682,
+   "author": "Anne and David from Kent, England UK",
+   "license": "Public domain",
+   "license_url": "",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Madeira._Santana._These_small,_triangular_and_colourful_houses_represent_a_part_of_Madeira%E2%80%99s_heritage_and_one_of_the_most_popular_tourist_attractions_of_the_island._(51859850569).jpg",
+   "focus": [
+    0.79,
+    0.5
+   ],
+   "file": "P0001325_de3cffac.jpg"
+  },
+  "source": {
+   "title": "Santana, Madeira",
+   "url": "https://en.wikipedia.org/wiki/Santana,_Madeira"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "تقع هذه البيوت الصغيرة المسقوفة بالقش في جزيرة برتغالية خضراء في المحيط الأطلسي، فما هي؟",
+   "options": [],
+   "correct_answer": "ماديرا",
+   "acceptable_answers": [
+    "جزيرة ماديرا",
+    "ماديرا البرتغالية",
+    "Madeira",
+    "Madeira Island",
+    "Madeira, Portugal",
+    "Madera"
+   ],
+   "explanation": "بيوت سانتانا المدببة من أشهر مشاهد الساحل الشمالي لجزيرة ماديرا.",
+   "hint": "وُلد فيها لاعب كرة القدم كريستيانو رونالدو.",
+   "bonus": {
+    "question": "هذه الجزيرة أقرب إلى البر البرتغالي منها إلى المغرب.",
+    "options": [],
+    "correct_answer": "False",
+    "acceptable_answers": [],
+    "explanation": "تبعد ماديرا نحو 520 كيلومترًا عن المغرب، و805 كيلومترات عن البر البرتغالي."
+   }
+  }
+ },
+ {
+  "id": "P0001326",
+  "points": 500,
+  "subject": "Kyrgyzstan (yurt in the Alai Valley)",
+  "type": "multiple_choice",
+  "question": "Yurts still dot the summer pastures of this land, where men wear tall white felt hats. Which country is it?",
+  "options": [
+   "Armenia",
+   "Kyrgyzstan",
+   "Tajikistan",
+   "Azerbaijan"
+  ],
+  "correct_answer": "Kyrgyzstan",
+  "acceptable_answers": [],
+  "explanation": "This yurt stands by the mountain road to Osh in Kyrgyzstan. The white felt hat is called an ak-kalpak.",
+  "hint": "Its capital is Bishkek.",
+  "bonus": {
+   "type": "multiple_choice",
+   "question": "What does the name of this country's great lake, Issyk-Kul, mean?",
+   "options": [
+    "Deep Lake",
+    "Silent Lake",
+    "Hot Lake",
+    "Eagle Lake"
+   ],
+   "correct_answer": "Hot Lake",
+   "acceptable_answers": [],
+   "explanation": "The lake is salty and rarely freezes, even in the cold mountain winter.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 653,
+   "author": "Ninara from Helsinki, Finland",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:From_Sary_Tash_to_Osh,_Kyrgyzstan_(29434942457).jpg",
+   "focus": [
+    0.47,
+    0.6
+   ],
+   "file": "P0001326_80417a74.jpg"
+  },
+  "source": {
+   "title": "Ak-kalpak",
+   "url": "https://en.wikipedia.org/wiki/Ak-kalpak"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "ما زالت خيام اليورت تنتشر في مراعي هذه البلاد حيث يلبس الرجال قبعات بيضاء عالية من اللباد، فما هي؟",
+   "options": [
+    "أرمينيا",
+    "قيرغيزستان",
+    "طاجيكستان",
+    "أذربيجان"
+   ],
+   "correct_answer": "قيرغيزستان",
+   "acceptable_answers": [],
+   "explanation": "تقع هذه الخيمة على الطريق الجبلي إلى مدينة أوش في قيرغيزستان، وتُسمى القبعة البيضاء \"آق قلباق\".",
+   "hint": "عاصمتها بيشكك.",
+   "bonus": {
+    "question": "ماذا يعني اسم \"إيسيك كول\"، البحيرة الكبرى في هذه الدولة؟",
+    "options": [
+     "البحيرة العميقة",
+     "البحيرة الصامتة",
+     "البحيرة الساخنة",
+     "بحيرة النسر"
+    ],
+    "correct_answer": "البحيرة الساخنة",
+    "acceptable_answers": [],
+    "explanation": "مياه البحيرة مالحة ونادرًا ما تتجمد، حتى في شتاء الجبال البارد."
+   }
+  }
+ },
+ {
+  "id": "P0001327",
+  "points": 500,
+  "subject": "Albania (concrete bunker)",
+  "type": "text",
+  "question": "This is one of more than 170,000 bunkers left over from the Cold War in one small Balkan country. Which?",
+  "options": [],
+  "correct_answer": "Albania",
+  "acceptable_answers": [
+   "Republic of Albania",
+   "Shqiperia",
+   "Shqipëria"
+  ],
+  "explanation": "Enver Hoxha's government covered Albania with bunkers from the 1960s to the 1980s, almost six for every square kilometre.",
+  "hint": "Its capital is Tirana.",
+  "bonus": {
+   "type": "true_false",
+   "question": "Some of the old bunkers have been turned into cafés.",
+   "options": [],
+   "correct_answer": "True",
+   "acceptable_answers": [],
+   "explanation": "Others are used as homes, storehouses and shelters for animals, but most are falling apart.",
+   "points": 100
+  },
+  "photo": {
+   "width": 1024,
+   "height": 768,
+   "author": "Fingalo",
+   "license": "CC BY-SA 2.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:07Albanisch_makedonische_Grenze02.jpg",
+   "focus": [
+    0.48,
+    0.43
+   ],
+   "file": "P0001327_3c38427e.jpg"
+  },
+  "source": {
+   "title": "Bunkers in Albania",
+   "url": "https://en.wikipedia.org/wiki/Bunkers_in_Albania"
+  },
+  "language": "english",
+  "active": true,
+  "created_at": "2026-12-19T21:20:46",
+  "ar": {
+   "question": "هذا واحد من أكثر من 170 ألف مخبأ بُنيت زمن الحرب الباردة في دولة بلقانية صغيرة، فما هي؟",
+   "options": [],
+   "correct_answer": "ألبانيا",
+   "acceptable_answers": [
+    "البانيا",
+    "جمهورية ألبانيا",
+    "Albania",
+    "Republic of Albania",
+    "Shqiperia",
+    "Shqipëria"
+   ],
+   "explanation": "ملأت حكومة أنور خوجة ألبانيا بالمخابئ من الستينيات إلى الثمانينيات، بمعدل ستة تقريبًا لكل كيلومتر مربع.",
+   "hint": "عاصمتها تيرانا.",
+   "bonus": {
+    "question": "حُوّلت بعض المخابئ القديمة إلى مقاهٍ.",
+    "options": [],
+    "correct_answer": "True",
+    "acceptable_answers": [],
+    "explanation": "يُستخدم بعضها مساكن ومخازن وحظائر للحيوانات، لكن معظمها متهالك."
+   }
+  }
  }
 ]
