@@ -9,6 +9,12 @@ service is deployed.
 What gets uploaded is controlled by [`.gcloudignore`](../.gcloudignore) (tests,
 docs, IDE folders and CI config are excluded; runtime data is kept).
 
+The Python version the live site runs on is set in [`.python-version`](../.python-version)
+(currently 3.14). Without that file Cloud Run picks the newest Python there is,
+and a deploy fails on the day a new Python comes out that a pinned package in
+`requirements.txt` (Pillow, for one) has no ready-made build for. Raise the
+number only after checking that every package in `requirements.txt` supports it.
+
 ## Secrets
 
 Cloud Run reads these from **Secret Manager** (mapped in `cloudbuild.yaml`
