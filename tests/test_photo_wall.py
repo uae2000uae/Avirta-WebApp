@@ -231,6 +231,34 @@ def test_download_refuses_unknown_hosts_and_non_images(monkeypatch):
     assert photo_sources.download_photo({"download_url": "https://upload.wikimedia.org/x.jpg"}) is None
 
 
+def test_a_rate_limited_request_waits_and_tries_again(monkeypatch):
+    """Wikimedia answers 429 with Retry-After when a client sends too much: that is waited out, not read as "nothing found"."""
+    class Answer:
+        def __init__(self, status, data=None, headers=None):
+            self.status_code, self.data, self.headers = status, data, headers or {}
+
+        def json(self):
+            return self.data
+    answers = [Answer(429, headers={"Retry-After": "30"}), Answer(200, {"query": {"general": {}}})]
+    sent, waits = [], []
+    monkeypatch.setattr(photo_sources.requests, "get", lambda url, **k: sent.append(k["headers"]["User-Agent"]) or answers.pop(0))
+    monkeypatch.setattr(photo_sources.time, "sleep", waits.append)
+    monkeypatch.delenv("PHOTO_SOURCE_USER_AGENT", raising=False)
+    monkeypatch.setenv("PHOTO_SOURCE_CONTACT", "https://example.org/contact")
+    assert photo_sources._get_json("https://en.wikipedia.org/w/api.php", {}) == {"query": {"general": {}}}
+    assert waits == [31] and len(sent) == 2
+    # The contact is what earns the higher limit; without one the app says so.
+    assert "(https://example.org/contact)" in sent[0] and photo_sources.has_contact()
+    monkeypatch.delenv("PHOTO_SOURCE_CONTACT")
+    assert not photo_sources.has_contact()
+    # Still refused after the last try: an empty answer, and "reachable" asks once without waiting.
+    monkeypatch.setattr(photo_sources.requests, "get", lambda url, **k: Answer(429, headers={"Retry-After": "600"}))
+    waits.clear()
+    assert photo_sources._get_json("https://en.wikipedia.org/w/api.php", {}) == {} and waits == [61, 61]
+    waits.clear()
+    assert not photo_sources.reachable() and waits == []
+
+
 # ---------------------------------------------------------------- AI generator
 class FakeClient:
     """Answers the three kinds of request the generator makes."""
@@ -327,6 +355,140 @@ def test_generator_drops_a_card_the_checker_does_not_confirm_and_skips_known_sub
                 existing=["alhambra", "Sagrada Família"])
 
 
+class RoundsClient(FakeClient):
+    """Proposes new subjects each time it is asked and writes one simple card per subject."""
+
+    def __init__(self, rounds, main_type="multiple_choice"):
+        super().__init__()
+        self.rounds, self.main_type = list(rounds), main_type
+
+    def complete_json(self, system, user, role="generate", max_tokens=None, list_key=None):
+        self.prompts.append(user)
+        if list_key == "subjects":
+            return {"subjects": self.rounds.pop(0) if self.rounds else []}, {}
+        if list_key == "cards":
+            import json
+            items = json.JSONDecoder().raw_decode(user[user.index('[{"id"'):])[0]
+            cards = []
+            for item in items:
+                name = item["name"]
+                main = {"type": self.main_type, "question": "What is shown here?", "correct_answer": name,
+                        "options": [name, "B", "C", "D"] if self.main_type == "multiple_choice" else [],
+                        "acceptable_answers": [name.split()[-1]] if self.main_type == "text" else []}
+                arabic = dict(main, question="ماذا يظهر هنا؟")
+                cards.append({"id": item["id"], "points": 200, "hint": "", "main": main, "ar": {"hint": "", "main": arabic}})
+            return {"cards": cards}, {}
+        import json
+        items = json.JSONDecoder().raw_decode(user[user.index('[{'):])[0]
+        return {"answers": [{"id": i["id"], "answer": i["question"].split("The photo shows: ")[1].split(". ")[0],
+                             "confidence": "high", "ambiguous": False} for i in items]}, {}
+
+
+def test_generator_chooses_more_subjects_until_the_count_is_reached(monkeypatch):
+    fake_sources(monkeypatch)                                   # "Old Thing" has no article
+    client = RoundsClient([["Old Thing", "Petra"], ["Petra", "Colosseum", "Taj Mahal"]])
+    job = run_job(client, {"category": "Sights", "count": 3})
+    assert [c["subject"] for c in job["cards"]] == ["Petra", "Colosseum", "Taj Mahal"]
+    assert job["lost"]["no_source"] == 1 and "1 no article with a free photo" in job["stage"]
+    second = [p for p in client.prompts if p.startswith("Choose")][1]
+    assert "Choose 4 subjects" in second and '"old thing","petra"' in second   # 2 still needed; tried ones not repeated
+    # Fewer than asked for after every round: the cards made are offered, and the message says so.
+    short = run_job(RoundsClient([["Petra"]]), {"category": "Sights", "count": 3})
+    assert len(short["cards"]) == 1 and "1 photo cards of the 3 asked for" in short["stage"]
+
+
+def test_a_failed_later_round_keeps_the_cards_already_made(monkeypatch):
+    fake_sources(monkeypatch)
+    from questionmanagement.ai_engine.client import AIError
+
+    class FailsSecondTime(RoundsClient):
+        def complete_json(self, system, user, role="generate", max_tokens=None, list_key=None):
+            if list_key == "subjects" and not self.rounds:
+                raise AIError("AI service error HTTP 529")
+            return super().complete_json(system, user, role, max_tokens, list_key)
+    job = run_job(FailsSecondTime([["Petra"]]), {"category": "Sights", "count": 3})
+    assert job["status"] == "done" and [c["subject"] for c in job["cards"]] == ["Petra"]
+    assert "Stopped early: AI service error HTTP 529" in job["stage"]
+    with pytest.raises(AIError):                               # with nothing made, the error is the result
+        run_job(FailsSecondTime([]), {"category": "Sights", "count": 3})
+    # A subject proposed again under another name (same article) does not become a second card.
+    find = photo_sources.find_candidates
+    monkeypatch.setattr(photo_sources, "find_candidates", lambda subjects, language="english": [
+        dict(c, subject="Petra", asked=c["subject"]) if c["subject"] == "Rose City" else c for c in find(subjects, language)])
+    again = run_job(RoundsClient([["Petra"], ["Rose City", "Colosseum"]]), {"category": "Sights", "count": 3})
+    assert [c["subject"] for c in again["cards"]] == ["Petra", "Colosseum"]
+
+
+def test_generator_allows_people_and_keeps_typed_answers(monkeypatch):
+    fake_sources(monkeypatch)
+    client = RoundsClient([["Umm Kulthum"]], main_type="text")
+    job = run_job(client, {"category": "Singers", "count": 1})
+    card = job["cards"][0]
+    assert card["type"] == "text" and card["acceptable_answers"] == ["Kulthum"] and card["ar"]["correct_answer"] == "Umm Kulthum"
+    assert "People, living or dead" in client.prompts[0] and "Do not choose living people" not in client.prompts[0]
+    assert "When the subject is a person" in client.prompts[1]
+
+
+def test_typed_subjects_are_searched_for_and_a_job_with_no_card_says_why(monkeypatch):
+    fake_sources(monkeypatch)
+    exact = photo_sources.find_candidates
+    monkeypatch.setattr(photo_sources, "find_candidates", lambda subjects, language="english": exact(
+        [s for s in subjects if s in ("Burj Khalifa", "Petra")], language))
+    monkeypatch.setattr(photo_sources, "suggest_titles", lambda names: {
+        n: {"برج خليفة": "Burj Khalifa", "petra jordan": "Petra"}[n] for n in names if n in ("برج خليفة", "petra jordan")})
+    monkeypatch.setattr(photo_sources, "reachable", lambda: True)
+    client = RoundsClient([])
+    job = run_job(client, {"category": "Sights", "count": 10, "subjects": ["برج خليفة", "petra jordan", "Nothing Xyz"]},
+                  existing=["petra"])
+    # The Arabic name was found; Petra is already a card; only the typed subjects are made (no AI choice).
+    assert [c["subject"] for c in job["cards"]] == ["Burj Khalifa"]
+    assert job["lost"]["known"] == 1 and job["lost"]["no_source"] == 1
+    assert not any(p.startswith("Choose") for p in client.prompts)
+    from questionmanagement.ai_engine.client import AIError
+    with pytest.raises(AIError, match="No article with a freely licensed photo was found for: Nothing Xyz"):
+        run_job(RoundsClient([]), {"category": "Sights", "count": 2, "subjects": ["Nothing Xyz"]})
+    monkeypatch.setattr(photo_sources, "reachable", lambda: False)
+    monkeypatch.setattr(photo_sources, "has_contact", lambda: False)
+    with pytest.raises(AIError, match="did not answer this server.*PHOTO_SOURCE_CONTACT"):
+        run_job(RoundsClient([["Nothing Xyz"]]), {"category": "Sights", "count": 2})
+    with pytest.raises(AIError, match="found no new subjects"):
+        run_job(RoundsClient([]), {"category": "Sights", "count": 2})
+
+
+def test_a_new_category_is_made_by_saving_its_first_cards(store, monkeypatch):
+    """Generate for a name that is no category yet, save: the cards land in it and its typed names are kept."""
+    from flask import Flask
+    from contents.admin_controls import photo_routes
+    fake_sources(monkeypatch)
+    monkeypatch.setattr(service, "jobs", service.Jobs())        # no job left running by another test
+    monkeypatch.setattr(service, "build_client", lambda admin: (RoundsClient([["Petra", "Colosseum"]]), {"model": "m", "label": "L"}))
+    monkeypatch.setattr(service, "run_in_background", lambda job_id, fn, *a, **k: fn(job_id, *a, **k))
+
+    class Admin:
+        def log_event(self, *a, **k): pass
+        def record_stat(self, *a, **k): pass
+    app = Flask(__name__)
+    app.secret_key = "test"
+    photo_routes.register_photo_card_routes(app, admin_setup=Admin(), store=store)
+    client = app.test_client()
+    with client.session_transaction() as sess:
+        sess["admin_authenticated"] = True
+    assert client.post("/api/photo_cards/generate", json={"category": "  "}).status_code == 400
+    started = client.post("/api/photo_cards/generate", json={"category": "Cats & Dogs", "category_ar": "قطط وكلاب"}).get_json()
+    job = client.get(f"/api/photo_cards/jobs/{started['job_id']}").get_json()["job"]
+    assert job["status"] == "done" and job["category"] == "Cats & Dogs" and len(job["cards"]) == 2
+    # The save goes to the job's category, whatever the page sends.
+    saved = client.post("/api/photo_cards/save", json={"job_id": started["job_id"], "indexes": [0, 1], "category": "Other"}).get_json()
+    assert saved["saved"] == [0, 1]
+    category_id = store.category_id_for("Cats & Dogs")
+    assert [c["subject"] for c in store.questions.values() if c["category_id"] == category_id] == ["Petra", "Colosseum"]
+    assert store.category_name(category_id) == "Cats & Dogs" and store.category_name(category_id, "ar") == "قطط وكلاب"
+    # An existing category keeps its own names when more cards are added to it.
+    store.save_category_settings("test_sights", {"en": "Test Sights", "ar": "معالم"})
+    assert not store.name_new_category("test_sights", "test sights", "")
+    assert store.category_name("test_sights", "ar") == "معالم"
+
+
 # ---------------------------------------------------------------- pages
 def test_pages_photo_route_and_admin_gate(client, store, monkeypatch):
     import app as app_module
@@ -368,6 +530,12 @@ def test_admin_page_lists_saved_cards_and_generation_needs_a_category(client):
     assert page.status_code == 200
     body = page.get_data(as_text=True)
     assert 'id="photo-generate-form"' in body and "photo_cards.js" in body
+    # A new category needs no existing one picked: "New category" is the default choice, nothing is
+    # "required" by the browser, 10 cards are asked for, and every category card offers "Add cards".
+    assert 'id="photo-topic-new" name="topic_pick" value="" checked' in body
+    form = body[body.index('id="photo-generate-form"'):body.index('id="photo-status"')]
+    assert " required" not in form
+    assert 'name="count" min="1" max="20" value="10"' in body and "data-add-category=" in body
     with client.session_transaction() as sess:
         token = sess["_csrf_token"]
     res = client.post("/api/photo_cards/generate", json={"category": ""}, headers={"X-CSRFToken": token})

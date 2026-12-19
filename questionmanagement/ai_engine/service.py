@@ -78,6 +78,8 @@ jobs = Jobs()
 
 
 def run_in_background(job_id: str, fn, *args, **kwargs) -> None:
+    """Run ``fn(job_id, ...)`` in a thread. How the job ended is printed, so the server
+    log shows why a job made nothing (AIError messages are safe to show: no keys)."""
     def _run():
         try:
             fn(job_id, *args, **kwargs)
@@ -85,4 +87,6 @@ def run_in_background(job_id: str, fn, *args, **kwargs) -> None:
             jobs.update(job_id, status="error", error=str(exc), stage="Stopped")
         except Exception as exc:  # never leave a job "running" forever
             jobs.update(job_id, status="error", error=f"{type(exc).__name__}: {exc}", stage="Stopped")
+        job = jobs.get(job_id) or {}
+        print(f"[AI job {job_id}] {job.get('kind')} {job.get('status')}: {job.get('error') or job.get('stage')}", flush=True)
     threading.Thread(target=_run, daemon=True).start()

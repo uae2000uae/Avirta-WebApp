@@ -4,7 +4,7 @@ Registered from app.py via ``register_photo_card_routes(app, ...)``. Admin only.
 
     /photo_cards                               the page: overview, then tabs Categories, Questions, AI Generator
     /photo_cards/category/<category_id> GET/POST  edit a category: names, AI prompt, tags, help tools
-    /api/photo_cards/generate        POST      start a generation job
+    /api/photo_cards/generate        POST      start a generation job (an existing category or a new name)
     /api/photo_cards/jobs/<job_id>             job progress and the cards to review
     /api/photo_cards/preview/<job_id>/<n>      the photo of card n of a finished job
     /api/photo_cards/save            POST      save the chosen cards of a job
@@ -192,13 +192,13 @@ def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=Non
                               per_game=per_game, use_counts=use_counts, unit="photo cards")
         dash["kpis"]["bilingual"] = sum(1 for c in cards if has_language(c, "en") and has_language(c, "ar"))
         dash["kpis"]["unplayable"] = sum(1 for c in cards if not (c.get("active", True) and store.image_path(c["id"])))
-        return render_template("photo_cards.html", categories=store.categories(), cards=cards,
+        return render_template("photo_cards.html", cards=cards,
                                use_counts=use_counts, dash=dash,
                                category_rows=category_rows(store, use_counts, per_game),
                                tag_defs=tag_defs,
                                category_names=dict(sorted(names.items(), key=lambda item: item[1])),
                                point_values=POINT_VALUES, ai_summary=ai_summary, ai_error=ai_error,
-                               max_cards=photo_generator.MAX_CARDS)
+                               max_cards=photo_generator.MAX_CARDS, default_cards=photo_generator.DEFAULT_CARDS)
 
     @app.route("/photo_cards/category/<category_id>", methods=["GET", "POST"], endpoint="photo_cards_category_edit")
     def photo_cards_category_edit(category_id):
@@ -232,7 +232,7 @@ def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=Non
         data = request.get_json(silent=True) or {}
         category = (data.get("category") or "").strip()[:60]
         if not category:
-            return jsonify({"ok": False, "error": "Enter a category."}), 400
+            return jsonify({"ok": False, "error": "Pick a category, or type a name for a new one."}), 400
         running = service.jobs.latest(JOB_KIND)
         if running and running["status"] == "running":
             return jsonify({"ok": False, "error": "A generation is already running.", "job_id": running["id"]}), 409
@@ -246,13 +246,15 @@ def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=Non
         req = {
             "category": category,
             "subjects": subjects[:photo_generator.MAX_CARDS * 2],
-            "count": data.get("count") or 6,
+            "count": data.get("count") or photo_generator.DEFAULT_CARDS,
             "points": photo_generator.points_choice(data.get("points")) or "mixed",
             # An existing category's own guidance for the AI (set on its Categories tab card).
             "ai_prompt": store.category_settings(category_id)["ai_prompt"],
         }
         existing = [c.get("subject", "") for c in store.questions.values() if c.get("category_id") == category_id]
-        job_id = service.jobs.create(JOB_KIND, model=runtime["model"], option=runtime["label"])
+        # The job keeps where its cards go: the category as typed, and a new category's Arabic name.
+        job_id = service.jobs.create(JOB_KIND, model=runtime["model"], option=runtime["label"], category=category,
+                                     category_ar=str(data.get("category_ar") or "").strip()[:60])
         service.run_in_background(job_id, photo_generator.generate, client, runtime, req, existing)
         admin_setup.log_event(f"AI photo cards started: '{category}' ({runtime['model']})", category="AI")
         return jsonify({"ok": True, "job_id": job_id})
@@ -285,7 +287,7 @@ def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=Non
         cards = job.get("cards") or []
         if job.get("kind") != JOB_KIND or not cards:
             return jsonify({"ok": False, "error": "These cards are no longer available. Generate them again."}), 404
-        category = (data.get("category") or job.get("category") or "").strip()
+        category = (job.get("category") or data.get("category") or "").strip()   # where the job was made for
         saved_before = set(job.get("saved") or [])
         saved = []
         for index in data.get("indexes") or []:
@@ -295,6 +297,7 @@ def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=Non
             if store.add_card(category, card, card["image"], card["extension"]):
                 saved.append(index)
         if saved:
+            store.name_new_category(store.category_id_for(category), category, job.get("category_ar") or "")
             service.jobs.update(job["id"], saved=sorted(saved_before | set(saved)))
             admin_setup.record_stat("ai_generations")
             admin_setup.log_event(f"Saved {len(saved)} AI photo card(s) to '{category}'", level="SUCCESS", category="AI")

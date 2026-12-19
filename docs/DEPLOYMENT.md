@@ -105,6 +105,24 @@ the Cloud Run service account needs **Secret Manager Secret Version Adder** on
 secret once yourself in the console). When running locally, that key goes to the
 untracked file `contents/admin_controls/.local_ai_keys.json` instead.
 
+### Photo lookups (Wikipedia)
+
+The AI photo-card generator reads articles and photos from Wikipedia and
+Wikimedia Commons. Since 2026 Wikimedia limits requests per minute: 10 for an
+app that does not say who runs it, 200 for one whose User-Agent holds a contact
+(https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits). Cloud Run shares
+its outgoing addresses with other services, so without a contact most lookups
+are refused. Set the contact once (a website or an email address you are happy
+to show Wikimedia):
+
+```
+gcloud run services update avirta --region=us-central1 --project=avirta-461720 --update-env-vars=PHOTO_SOURCE_CONTACT=https://your-site.example
+```
+
+It stays across deploys (the build only changes the variables it names). A
+refused lookup is waited out and tried again either way, and shows in the
+service log as `[photo_sources] ... HTTP 429`.
+
 ## Live games survive deploys
 
 Every game room is saved to Firestore (database `avirta-state`, us-central1,

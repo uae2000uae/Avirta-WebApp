@@ -355,6 +355,14 @@ class PhotoCardStore:
             os.replace(tmp, os.path.join(self.root, 'categories.json'))
             return None
 
+    def name_new_category(self, category_id: str, en: str, ar: str = '') -> bool:
+        """Keep the names typed for a new category (its first cards were just saved), so
+        "Movies & TV" is not shown as "Movies & Tv". A category that already has settings
+        is left alone. True when the names were written."""
+        if not category_id or category_id in self._category_file():
+            return False
+        return self.save_category_settings(category_id, {'en': str(en or '').strip(), 'ar': str(ar or '').strip()}) is None
+
     def category_tag_map(self) -> Dict[str, List[str]]:
         """{category_id: [tag ids]} of the photo categories (the create form's tag filter)."""
         return {cid: list(entry.get('tags') or []) for cid, entry in self._category_file().items()

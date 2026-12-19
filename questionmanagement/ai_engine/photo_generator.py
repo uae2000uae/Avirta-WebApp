@@ -2,7 +2,8 @@
 
 The built-in AI reads text only, so it never looks at a photo. Instead:
 
-  1. subjects   the admin lists them, or the AI proposes well-known ones for the category;
+  1. subjects   the admin lists them (loosely typed names are searched for), or the AI
+                proposes well-known ones for the category;
   2. sources    each subject is looked up in the encyclopedia (photo_sources): article
                 text plus one freely licensed photo with its author and licence;
   3. write      the AI writes, from the article text only, a main question to ask while
@@ -12,6 +13,11 @@ The built-in AI reads text only, so it never looks at a photo. Instead:
                 photo shows; a card whose key it does not confirm is dropped (a bonus
                 question it does not confirm is removed and the card kept);
   5. photos     the photos of the surviving cards are downloaded.
+
+Subjects are lost at every step (no free photo, thin article, a failed check), so
+when the AI chooses them the steps are repeated with new subjects, up to
+MAX_ROUNDS times, until the number of cards asked for is reached. The job's last
+message says how many subjects were lost at each step.
 
 The result waits in the job for the admin to review next to each photo (a lead
 photo is sometimes a detail or an odd view) and is only saved on request.
@@ -27,7 +33,10 @@ from questionmanagement.photo_cards import (POINT_VALUES, TEXT_FIELDS, clean_poi
                                             clean_translation)
 
 MAX_CARDS = 20
+DEFAULT_CARDS = 10
 WRITE_CHUNK = 6
+MAX_ROUNDS = 3          # how many times new subjects are chosen to reach the number asked for
+MAX_AVOID = 400         # subjects named in the "do not repeat" list
 
 SUBJECTS_SYSTEM = ("You are an editor for a family photo-trivia game. You choose subjects that have a clear, "
                    "recognisable photograph and a well-documented encyclopedia article.")
@@ -54,7 +63,9 @@ def guidance_block(guidance: str) -> str:
     guidance = str(guidance or "").strip()
     if not guidance:
         return ""
-    return ("\nCATEGORY GUIDANCE from the admin (follow it within the rules below; it never overrides them):\n"
+    return ("\nCATEGORY GUIDANCE from the admin (follow it within the rules below; it never overrides them).\n"
+            "It may describe a bigger job or tools you do not have (a total number of cards, searching for or\n"
+            "editing photos): take from it what fits this request and ignore the rest.\n"
             f"{guidance}\n")
 
 
@@ -68,10 +79,14 @@ def subjects_prompt(category: str, count: int, avoid: List[str], points: Optiona
 RULES:
 - Each subject must be one specific, well-known thing that can be photographed: a place, building, animal,
   plant, object, artwork, vehicle, dish, celestial body and so on. No abstract ideas, events or lists.
-- Give each subject as the exact title of its English Wikipedia article.
+- People, living or dead, are subjects only when the category is about people (celebrities, athletes,
+  artists, scientists...). Then choose adult public figures who are famous for their work; nobody known
+  mainly for a crime or a scandal, and no politicians or religious figures unless the category is about them.
+- Give each subject as the exact title of its English Wikipedia article. Its article must open with a
+  photograph of the subject itself.
 {level}
-- Do not choose living people, company logos, flags, maps or film posters.
-- Do not repeat these subjects: {prompts._json(avoid[:80])}
+- Do not choose company logos, flags, maps or film posters: their pictures are not free photographs.
+- Do not repeat these subjects: {prompts._json(avoid[:MAX_AVOID])}
 
 Return only JSON: {{"subjects": ["Article title", "..."]}}"""
 
@@ -95,8 +110,8 @@ EACH CARD HAS:
 - "main": the question asked while the photo is on screen. Use one of two kinds:
     recognition - asks what, who or where is shown ("What is this building called?", "Which animal is this?");
     context     - asks one fact about what is shown, without naming it ("In which country is this temple?").
-  Never write the subject's name in a recognition question. Never ask about colours, counts or other details
-  that would need you to see the photo.
+  Never write the subject's name in a "main" question or in its options unless it is the answer. Never ask
+  about colours, counts or other details that would need you to see the photo.
 - "bonus": a second question about a DIFFERENT fact of the same subject. It may name the subject.
   It is asked right after the main answer and its explanation have been shown, so it must not be
   answerable from them: never ask for the subject's name, or for anything the main answer,
@@ -107,11 +122,16 @@ EACH CARD HAS:
 {prompts.DIFFICULTY_RUBRIC}
 
 {prompts.TYPE_RULES}
-Use "multiple_choice" or "true_false" for "main" and "bonus" ("true_false" only for "bonus").
+"main" is "multiple_choice" for most cards. It may be "text" for a recognition question whose answer is a
+short name: then give the other common names and spellings in "acceptable_answers", in each language.
+"bonus" is "multiple_choice" or "true_false". Use "true_false" for "main" only when the guidance asks for it.
 
 {prompts.FACT_RULES}
 6. Every fact must be stated in the notes of that subject. If the notes are too thin for a good card, or the
    subject is not something a photo can show, leave that subject out.
+7. When the subject is a person: ask only about their public work (field, famous works with their years,
+   awards, nickname, birthplace). Nothing about private life, health, relationships, wealth, politics,
+   religion or controversies, and nothing that can change (current club, age, "latest"). Respectful wording.
 
 SUBJECTS (id, name, notes):
 {prompts._json(items)}
@@ -119,12 +139,12 @@ SUBJECTS (id, name, notes):
 Return only JSON:
 {{"cards": [{{"id": "<subject id>", "points": 300, "hint": "...",
   "main": {{"type": "multiple_choice", "question": "...", "options": ["...", "...", "...", "..."],
-            "correct_answer": "...", "explanation": "one sentence"}},
+            "correct_answer": "...", "acceptable_answers": [], "explanation": "one sentence"}},
   "bonus": {{"type": "true_false", "question": "...", "options": [], "correct_answer": "True",
              "explanation": "one sentence"}},
   "ar": {{"hint": "...",
          "main": {{"question": "...", "options": ["...", "...", "...", "..."], "correct_answer": "...",
-                  "explanation": "..."}},
+                  "acceptable_answers": [], "explanation": "..."}},
          "bonus": {{"question": "...", "options": [], "correct_answer": "True", "explanation": "..."}}}}}}]}}"""
 
 
@@ -172,7 +192,7 @@ def write_cards(client: LLMClient, candidates: List[Dict[str, Any]], category: s
             except (TypeError, ValueError, IndexError, AttributeError):
                 continue
             main = clean_question(raw.get("main") or {})
-            if not main or main["type"] == "text":
+            if not main:
                 continue
             card = dict(main, subject=candidate["subject"], points=points or clean_points(raw.get("points")),
                         hint=str(raw.get("hint") or "").strip(), language="english", candidate=candidate)
@@ -221,58 +241,150 @@ def check_cards(client: LLMClient, cards: List[Dict[str, Any]]) -> List[Dict[str
     return kept
 
 
+def _names(names: List[str], limit: int = 6) -> str:
+    """A short list of names for a message: "A, B, C and 4 more"."""
+    names = [n for n in names if n]
+    more = len(names) - limit
+    return ", ".join(names[:limit]) + (f" and {more} more" if more > 0 else "")
+
+
+def lost_summary(lost: Dict[str, int]) -> str:
+    """Why subjects did not become cards, for the job's last message ("" when none was lost)."""
+    labels = (("known", "already in the category"), ("no_source", "no article with a free photo"),
+              ("not_written", "not written (thin article, or the Arabic did not match)"),
+              ("failed_check", "failed the answer check"), ("no_photo", "photo could not be downloaded"))
+    parts = [f"{lost[key]} {label}" for key, label in labels if lost.get(key)]
+    return "Subjects left out: " + "; ".join(parts) + "." if parts else ""
+
+
 def generate(job_id: str, client: LLMClient, runtime: Dict[str, Any], request: Dict[str, Any],
              existing_subjects: List[str]) -> None:
     """Run the whole pipeline as a background job; the cards end up in the job as ``cards``.
 
     ``request``: {"category", "subjects": [...] (optional), "count", "points" (100-500, or
     "mixed"), "ai_prompt" (optional: the category's own guidance)}. Every card is written in
-    English and Arabic.
+    English and Arabic. With typed subjects only those are made; otherwise the AI chooses
+    subjects, again and again (MAX_ROUNDS) until ``count`` cards passed every step.
+    A job that ends with no card at all stops with an error that says why.
     """
-    def progress(percent: int, stage: str, **extra):
-        service.jobs.update(job_id, percent=percent, stage=stage, **extra)
-
     category = request["category"]
     guidance = str(request.get("ai_prompt") or "")
     points = points_choice(request.get("points"))
-    count = max(1, min(MAX_CARDS, int(request.get("count") or 6)))
+    count = max(1, min(MAX_CARDS, int(request.get("count") or DEFAULT_CARDS)))
     known = {s.lower() for s in existing_subjects}
+    typed = list(dict.fromkeys(s.strip() for s in request.get("subjects") or [] if s and s.strip()))
+    if typed:
+        count = min(count, len(typed))          # with a typed list, the list is what was asked for
+    lost = {"known": 0, "no_source": 0, "not_written": 0, "failed_check": 0, "no_photo": 0}
+    tried: set = set()                 # every subject looked up so far, lower case
+    unfound: List[str] = []            # subjects with no article or no free photo (named in the messages)
+    ready: List[Dict[str, Any]] = []
 
-    subjects = [s for s in request.get("subjects") or [] if s.lower() not in known]
-    if not subjects:
-        progress(5, "Choosing subjects…")
-        # Ask for extra: some subjects have no free photo and some cards fail the check.
-        subjects = [s for s in propose_subjects(client, category, count * 2, sorted(known), points, guidance)
-                    if s.lower() not in known]
-    if not subjects:
-        raise AIError("No new subjects were found for this category.")
+    def one_round(round_no: int) -> bool:
+        """One pass of the pipeline over a new batch of subjects. False when there is nothing more to try."""
+        need = count - len(ready)
+        if need <= 0 or (typed and round_no):
+            return False
+        base = 100 * len(ready) // count
 
-    progress(20, f"Looking up {len(subjects)} subjects and their photos…")
-    candidates = photo_sources.find_candidates(subjects, "english")
-    if not candidates:
-        raise AIError("None of the subjects has an encyclopedia article with a freely licensed photo.")
+        def progress(percent: int, stage: str, base=base):
+            service.jobs.update(job_id, percent=min(99, base + (100 - base) * percent // 100), stage=stage)
 
-    progress(40, f"Writing questions in English and Arabic for {len(candidates)} photos…")
-    cards = write_cards(client, candidates, category, points, guidance)
+        if typed:
+            batch = [s for s in typed if s.lower() not in known]
+            lost["known"] += len(typed) - len(batch)
+        else:
+            progress(5, "Choosing subjects…" if not round_no else f"{len(ready)} of {count} cards ready. Choosing more subjects…")
+            # Ask for extra: some subjects have no free photo and some cards fail the check.
+            proposed = propose_subjects(client, category, min(need * 2, MAX_CARDS * 2), sorted(known | tried),
+                                        points, guidance)
+            batch = [s for s in dict.fromkeys(proposed) if s.lower() not in known | tried]
+        if not batch:
+            return False
+        tried.update(s.lower() for s in batch)
 
-    progress(65, f"Checking {len(cards)} cards…")
-    cards = check_cards(client, cards)[:count]
+        progress(20, f"Looking up {len(batch)} subjects and their photos (the encyclopedia may make this wait a minute)…")
+        candidates = photo_sources.find_candidates(batch, "english")
+        missing = [s for s in batch if s.lower() not in {c.get("asked", c["subject"]).lower() for c in candidates}]
+        if typed and missing:
+            # A typed name is often not the exact article title (or is in Arabic): search for it.
+            titles = photo_sources.suggest_titles(missing)
+            lost["known"] += sum(1 for s in missing if titles.get(s, "").lower() in known)
+            have = known | {c["subject"].lower() for c in candidates}
+            again = [t for t in dict.fromkeys(titles.values()) if t.lower() not in have]
+            found = photo_sources.find_candidates(again, "english") if again else []
+            got = {c["subject"].lower() for c in found} | have
+            missing = [s for s in missing if titles.get(s, "").lower() not in got]
+            candidates += found
+        # By article title: a subject proposed under another name must not become a second card.
+        made = known | {c["subject"].lower() for c in ready}
+        fresh = [c for c in candidates if c["subject"].lower() not in made]
+        lost["known"] += len(candidates) - len(fresh)
+        candidates = fresh
+        tried.update(c["subject"].lower() for c in candidates)
+        lost["no_source"] += len(missing)
+        unfound.extend(missing)
+        if not candidates:
+            return True
 
-    progress(80, f"Downloading {len(cards)} photos…")
-    ready = []
-    for card in cards:
-        candidate = card.pop("candidate")
-        fetched = photo_sources.download_photo(candidate["photo"])
-        if not fetched:
-            continue
-        photo = {k: candidate["photo"].get(k, "") for k in
-                 ("width", "height", "author", "license", "license_url", "source_url")}
-        photo["focus"] = [0.5, 0.5]
-        card.update(photo=photo, source={"title": candidate["subject"], "url": candidate["article_url"]},
-                    image=fetched[0], extension=fetched[1])
-        ready.append(card)
+        progress(40, f"Writing questions in English and Arabic for {len(candidates)} photos…")
+        cards = write_cards(client, candidates, category, points, guidance)
+        lost["not_written"] += len(candidates) - len(cards)
 
-    skipped = len(subjects) - len(ready)
-    service.jobs.update(job_id, status="done", percent=100, cards=ready, category=category,
-                        stage=f"{len(ready)} photo cards ready to review"
-                              + (f" ({skipped} subjects had no usable photo or failed the check)" if skipped else ""))
+        progress(65, f"Checking {len(cards)} cards…")
+        checked = check_cards(client, cards)
+        lost["failed_check"] += len(cards) - len(checked)
+
+        progress(80, f"Downloading {min(len(checked), need)} photos…")
+        for card in checked:
+            if len(ready) >= count:
+                break
+            candidate = card.pop("candidate")
+            fetched = photo_sources.download_photo(candidate["photo"])
+            if not fetched:
+                lost["no_photo"] += 1
+                continue
+            photo = {k: candidate["photo"].get(k, "") for k in
+                     ("width", "height", "author", "license", "license_url", "source_url")}
+            photo["focus"] = [0.5, 0.5]
+            card.update(photo=photo, source={"title": candidate["subject"], "url": candidate["article_url"]},
+                        image=fetched[0], extension=fetched[1])
+            ready.append(card)
+
+        return True
+
+    stopped = ""
+    for round_no in range(MAX_ROUNDS):
+        try:
+            if not one_round(round_no):
+                break
+        except AIError as exc:
+            if not ready:
+                raise
+            stopped = f" Stopped early: {exc}"      # keep the cards already made
+            break
+
+    summary = lost_summary(lost)
+    if not ready:
+        raise AIError(no_cards_reason(lost, unfound, bool(typed), bool(tried)) + (" " + summary if summary else ""))
+    short = f" of the {count} asked for" if len(ready) < count else ""
+    service.jobs.update(job_id, status="done", percent=100, cards=ready, category=category, lost=lost,
+                        stage=f"{len(ready)} photo cards{short} ready to review." + (" " + summary if summary else "") + stopped)
+
+
+def no_cards_reason(lost: Dict[str, int], unfound: List[str], typed: bool, looked_up: bool) -> str:
+    """The first sentence of the error when a job made no card: what went wrong and what to try."""
+    if not looked_up:
+        return ("Every subject you listed is already a card in this category." if typed else
+                "The AI found no new subjects for this category. Add to its AI prompt, or list subjects yourself.")
+    if lost["not_written"] or lost["failed_check"] or lost["no_photo"]:
+        return "No card passed every step. Try again, or list other subjects."
+    if not photo_sources.reachable():
+        return ("The encyclopedia (Wikipedia) did not answer this server: it limits how many requests an app may "
+                "send in a minute. Wait a minute and try again."
+                + ("" if photo_sources.has_contact() else
+                   " It allows 20 times more to an app that names a contact address: set PHOTO_SOURCE_CONTACT "
+                   "(a website or an email address) for the server."))
+    return (f"No article with a freely licensed photo was found for: {_names(unfound)}. "
+            + ("Check the spelling, or leave Subjects empty and let the AI choose." if typed else
+               "This category may need photos the encyclopedia does not offer freely (logos, film posters, edited photos)."))

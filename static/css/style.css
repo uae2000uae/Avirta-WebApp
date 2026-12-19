@@ -2706,6 +2706,7 @@ a.feature:hover .button { background: var(--veil-2), var(--accent); }
 .form-step > legend { display: flex; align-items: center; gap: var(--s-2); margin-bottom: var(--s-2); padding: 0; font-size: var(--fs-4); font-weight: bold; }
 .form-step > .form-group-equal-md, .form-step > .form-group-equal-sm { flex: 1 1 220px; display: block; }
 .form-step > .form-group-inline, .form-step > .chip-group, .form-step > .categories-grid, .form-step > .category-toolbar, .form-step > .field-label { flex-basis: 100%; }
+.form-step > [hidden], .photo-filters > [hidden] { display: none; }   /* fields and buttons that do not apply right now */
 .step-num {
     display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: var(--r-pill);
     font-size: var(--fs-2); color: var(--on-accent); background: var(--accent);

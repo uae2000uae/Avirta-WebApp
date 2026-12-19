@@ -3,12 +3,15 @@
  *
  * 1. Starts an AI generation and follows its progress.
  * 2. Shows the generated cards next to their photos for review.
- * 3. Saves the ticked cards, and deletes saved cards from the library.
- * 4. Category tags fill the Category field; the saved cards filter by category
- *    and points (the counter follows). Each card is one row; a click or Enter on
- *    it opens its details row (photo, both languages, bonus), and the photo
- *    there opens full size.
- * 5. A category's "Cards" button opens the Questions tab filtered to it.
+ * 3. Saves the ticked cards (to the category they were made for), and deletes
+ *    saved cards from the library.
+ * 4. The generator's category is one chip: "New category" (its name fields show)
+ *    or an existing one. The saved cards filter by category and points (the
+ *    counter follows). Each card is one row; a click or Enter on it opens its
+ *    details row (photo, both languages, bonus), and the photo there opens full size.
+ * 5. A category's "Cards" button opens the Questions tab filtered to it; its
+ *    "Add cards" button (and the one beside the filters) opens the AI Generator
+ *    with that category picked.
  * The tabs themselves are run by charts.js (.qb-tabs).
  */
 (function () {
@@ -43,13 +46,21 @@
     var list = document.getElementById('photo-review-list');
     var generateButton = document.getElementById('photo-generate-button');
     var saveButton = document.getElementById('photo-save-button');
+    var saveTarget = document.getElementById('photo-save-target');
     var jobId = null;
     var pollTimer = null;
+    var nameWarning = false;
 
     function say(message, tone) {
       status.hidden = !message;
       status.className = 'status-message ' + (tone || 'status-info');
       status.textContent = message || '';
+      nameWarning = false;
+    }
+
+    // The "type a name" warning goes once a category is picked; a job's own message stays.
+    function clearNameWarning() {
+      if (nameWarning) say('');
     }
 
     // -- one generated card in the review list ---------------------------------
@@ -114,6 +125,7 @@
           stop();
           if (job.status === 'error') { say(job.error || 'The generation stopped.', 'status-error'); return; }
           say(job.stage, 'status-success');
+          saveTarget.textContent = job.category || '';
           showReview(job);
         })
         .catch(function () { /* keep polling: a single failed request is not the end */ });
@@ -125,31 +137,66 @@
       generateButton.disabled = false;
     }
 
+    // -- the category: "New category" (typed name) or one existing category ----------------
+    var categoryField = form.elements.category;
+    var countField = form.elements.count;
+
+    function pickedTopic() {
+      return form.querySelector('input[name="topic_pick"]:checked');
+    }
+
+    // The name fields belong to "New category" only.
+    function syncNewCategory() {
+      var picked = pickedTopic();
+      var isNew = !picked || !picked.value;
+      form.querySelectorAll('[data-new-category]').forEach(function (node) { node.hidden = !isNew; });
+    }
+    form.addEventListener('change', function (event) {
+      if (event.target.name === 'topic_pick') { syncNewCategory(); clearNameWarning(); }
+    });
+    syncNewCategory();
+
+    // Opens the AI Generator tab with an existing category picked, ready to generate.
+    function openGenerator(categoryId) {
+      var chip = categoryId && form.querySelector('input[name="topic_pick"][data-category-id="' + categoryId + '"]');
+      if (chip) chip.checked = true;
+      syncNewCategory();
+      clearNameWarning();
+      document.getElementById('photo-tab-generator').click();
+      form.scrollIntoView({ block: 'start' });
+      (generateButton.disabled ? countField : generateButton).focus();
+    }
+
+    page.addEventListener('click', function (event) {
+      var add = event.target.closest('[data-add-category]');
+      if (add) openGenerator(add.getAttribute('data-add-category'));
+    });
+
     form.addEventListener('submit', function (event) {
       event.preventDefault();
       var data = new FormData(form);
+      var picked = pickedTopic();
+      var category = (picked && picked.value) || String(data.get('category') || '').trim();
+      if (!category) {
+        say('Type a name for the new category, or pick an existing one.', 'status-error');
+        nameWarning = true;
+        categoryField.focus();
+        return;
+      }
+      var max = parseInt(countField.max, 10);
+      var count = Math.min(max, Math.max(1, parseInt(data.get('count'), 10) || parseInt(countField.dataset.default, 10)));
+      countField.value = count;
       generateButton.disabled = true;
       review.hidden = true;
       say('Starting…');
       postJson(page.dataset.generateUrl, {
-        category: data.get('category'), subjects: data.get('subjects'), count: parseInt(data.get('count'), 10),
-        points: data.get('points')
+        category: category, category_ar: picked && picked.value ? '' : data.get('category_ar'),
+        subjects: data.get('subjects'), count: count, points: data.get('points')
       }).then(function (answer) {
         if (!answer.ok && !answer.job_id) { stop(); say(answer.error || 'Could not start.', 'status-error'); return; }
         jobId = answer.job_id;
         pollTimer = setInterval(follow, 1500);
       }).catch(function () { stop(); say('Network error. Please try again.', 'status-error'); });
-    });
-
-    // -- category tags: one at a time, its name goes into the Category field -------------
-    var categoryField = form.elements.category;
-    form.addEventListener('change', function (event) {
-      if (event.target.name === 'topic_pick') categoryField.value = event.target.value;
-    });
-    categoryField.addEventListener('input', function () {
-      form.querySelectorAll('input[name="topic_pick"]').forEach(function (tag) {
-        tag.checked = tag.value === categoryField.value;
-      });
     });
 
     // -- the saved cards: filters, counter, photo at full size ---------------------------
@@ -158,6 +205,7 @@
     var byCategory = document.getElementById('photo-filter-category');
     var byPoints = document.getElementById('photo-filter-points');
     var emptyNote = document.getElementById('photo-filter-empty');
+    var addFiltered = document.getElementById('photo-add-filtered');
 
     function detailsOf(row) {
       return document.getElementById(row.getAttribute('aria-controls'));
@@ -183,6 +231,7 @@
       var filtered = byCategory.value || byPoints.value;
       counter.textContent = filtered ? shown + ' of ' + rows.length : String(rows.length);
       emptyNote.hidden = shown > 0;
+      addFiltered.hidden = !byCategory.value;
     }
     function toggleRow(row) {
       row.setAttribute('aria-expanded', row.getAttribute('aria-expanded') === 'true' ? 'false' : 'true');
@@ -192,6 +241,7 @@
     if (table) {
       byCategory.addEventListener('change', applyFilters);
       byPoints.addEventListener('change', applyFilters);
+      addFiltered.addEventListener('click', function () { openGenerator(byCategory.value); });
       applyFilters();
       // The row opens and closes its details, except when an action (edit, delete) is clicked.
       table.addEventListener('click', function (event) {
@@ -240,7 +290,7 @@
       });
       if (!indexes.length) { notify('Tick at least one card to save.'); return; }
       saveButton.disabled = true;
-      postJson(page.dataset.saveUrl, { job_id: jobId, indexes: indexes, category: form.elements.category.value })
+      postJson(page.dataset.saveUrl, { job_id: jobId, indexes: indexes })   // the job knows its category
         .then(function (answer) {
           saveButton.disabled = false;
           if (!answer.ok) { notify(answer.error || 'Could not save the cards.'); return; }

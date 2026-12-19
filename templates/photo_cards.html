@@ -2,8 +2,8 @@
    Categories (names, AI prompt, tags, help tools; edited on their own page),
    Questions (the saved cards, filtered) and AI Generator (generate, review, save).
    Behaviour: static/js/photo_cards.js (+ charts.js for the tabs and tooltips).
-   Expects: dash, category_rows, tag_defs, categories, cards, use_counts,
-   category_names, point_values, ai_summary, ai_error, max_cards. #}
+   Expects: dash, category_rows, tag_defs, cards, use_counts, category_names,
+   point_values, ai_summary, ai_error, max_cards, default_cards. #}
 {% extends "base.html" %}
 {% from "_charts.html" import fmt %}
 {% from "_bank_overview.html" import overview_charts %}
@@ -104,6 +104,7 @@
                     <p class="category-counts"><span><strong>{{ row.cards }}</strong> cards{% if row.playable != row.cards %} ({{ row.playable }} playable){% endif %}</span><span><strong>{{ row.fresh }}</strong> never played{% if row.low %} <span class="low-flag"><i class="fas fa-triangle-exclamation" aria-hidden="true"></i> Low</span>{% endif %}</span></p>
                     <div class="category-actions">
                         <button type="button" class="button" data-show-category="{{ row.id }}" aria-label="Show the cards of {{ row.en }}">Cards</button>
+                        <button type="button" class="button" data-add-category="{{ row.id }}" title="Add cards with AI" aria-label="Add cards to {{ row.en }} with AI"><i class="fas fa-plus" aria-hidden="true"></i> Add</button>
                     </div>
                 </article>
                 {% endfor %}
@@ -127,6 +128,8 @@
                     <option value="">All points</option>
                     {% for value in point_values %}<option value="{{ value }}">{{ value }}</option>{% endfor %}
                 </select>
+                {# Shown while one category is filtered: opens the AI Generator with it picked. #}
+                <button type="button" class="button" id="photo-add-filtered" hidden><i class="fas fa-plus" aria-hidden="true"></i> Add cards to this category</button>
             </div>
             {# One compact row per card, like the Question Bank: a click (or Enter) on the row
                opens the details row under it with the photo, both languages and the bonus. #}
@@ -205,40 +208,44 @@
         <div class="tab-pane" role="tabpanel" id="photo-panel-generator" aria-labelledby="photo-tab-generator" tabindex="0">
             <p class="muted">The AI picks well-known subjects, reads their encyclopedia articles, and writes the questions; each
                 photo comes from Wikimedia Commons under a free licence and keeps its author and licence. A category's
-                AI prompt (Categories tab) is added to its instructions.</p>
+                AI prompt (Categories tab) is added to its instructions. It uses each article's own photo as it is, so it
+                cannot make cards that need an edited picture, a logo or a film poster.</p>
 
             {% if ai_error %}
             <p class="warning-message" role="alert">{{ ai_error }} <a href="{{ url_for('admin_controls') }}">Open AI Settings</a></p>
             {% endif %}
 
-            <form class="form-group-xx setup-form" id="photo-generate-form">
+            <form class="form-group-xx setup-form" id="photo-generate-form" novalidate>
                 <fieldset class="form-step">
-                    <legend><span class="step-num">1</span> What to create</legend>
-                    {% if categories %}
-                    <span class="field-label" id="photo-topic-label">Available categories <span class="muted">(pick one to add its cards to it, or type a new one below)</span></span>
+                    <legend><span class="step-num">1</span> Category</legend>
+                    <span class="field-label" id="photo-topic-label">Start a new category, or pick one to add cards to it</span>
+                    {# One choice at a time. Each chip's value is the category name sent to the generator;
+                       "New category" (empty value) takes the name typed below. #}
                     <div class="chip-group" role="radiogroup" aria-labelledby="photo-topic-label" id="photo-topic-tags">
-                        {% for category_id, category in categories.items() %}
-                        <input type="radio" class="chip-input" id="photo-topic-{{ category_id }}" name="topic_pick" value="{{ category.name }}">
-                        <label class="chip" for="photo-topic-{{ category_id }}">{{ category.name }} <span class="muted">{{ category.count }}</span></label>
+                        <input type="radio" class="chip-input" id="photo-topic-new" name="topic_pick" value="" checked>
+                        <label class="chip" for="photo-topic-new">New category</label>
+                        {% for row in category_rows %}
+                        <input type="radio" class="chip-input" id="photo-topic-{{ row.id }}" name="topic_pick" value="{{ row.en }}" data-category-id="{{ row.id }}">
+                        <label class="chip" for="photo-topic-{{ row.id }}"><span dir="auto">{{ row.en }}</span> <span class="muted">{{ row.cards }}</span></label>
                         {% endfor %}
                     </div>
-                    {% endif %}
-                    <div class="form-group-equal-md">
-                        <label for="photo-category">Category</label>
-                        <input type="text" id="photo-category" name="category" required maxlength="60" placeholder="World Landmarks">
+                    <div class="form-group-equal-md" data-new-category>
+                        <label for="photo-category">New category name</label>
+                        <input type="text" id="photo-category" name="category" maxlength="60" placeholder="World Landmarks" aria-describedby="photo-category-note">
                     </div>
-                    <div class="form-group-equal-sm">
-                        <label for="photo-count">Cards to create (up to {{ max_cards }})</label>
-                        <input type="number" id="photo-count" name="count" min="1" max="{{ max_cards }}" value="6" required>
+                    <div class="form-group-equal-md" data-new-category>
+                        <label for="photo-category-ar">Arabic name <span class="muted">(optional)</span></label>
+                        <input type="text" id="photo-category-ar" name="category_ar" maxlength="60" lang="ar" dir="rtl" placeholder="معالم العالم">
                     </div>
-                    <div class="form-group-inline">
-                        <label for="photo-subjects">Subjects <span class="muted">(optional: one per line, as encyclopedia article titles. Leave empty and the AI chooses.)</span></label>
-                        <textarea id="photo-subjects" name="subjects" rows="3" placeholder="Alhambra&#10;Sagrada Família"></textarea>
-                    </div>
+                    <span class="field-label muted" id="photo-category-note" data-new-category>The category is created when you save its first cards.</span>
                 </fieldset>
 
                 <fieldset class="form-step">
-                    <legend><span class="step-num">2</span> Difficulty</legend>
+                    <legend><span class="step-num">2</span> Cards</legend>
+                    <div class="form-group-equal-sm">
+                        <label for="photo-count">How many <span class="muted">(up to {{ max_cards }})</span></label>
+                        <input type="number" id="photo-count" name="count" min="1" max="{{ max_cards }}" value="{{ default_cards }}" data-default="{{ default_cards }}">
+                    </div>
                     <span class="field-label" id="photo-points-label">Point value <span class="muted">(every card is written in English and Arabic)</span></span>
                     <div class="chip-group" role="radiogroup" aria-labelledby="photo-points-label">
                         <input type="radio" class="chip-input" id="photo-points-mixed" name="points" value="mixed" checked>
@@ -247,6 +254,10 @@
                         <input type="radio" class="chip-input" id="photo-points-{{ value }}" name="points" value="{{ value }}">
                         <label class="chip" for="photo-points-{{ value }}">{{ value }}</label>
                         {% endfor %}
+                    </div>
+                    <div class="form-group-inline">
+                        <label for="photo-subjects">Your own subjects <span class="muted">(optional: one per line, in English or Arabic. Leave empty and the AI chooses.)</span></label>
+                        <textarea id="photo-subjects" name="subjects" rows="2" placeholder="Alhambra&#10;Sagrada Família"></textarea>
                     </div>
                 </fieldset>
 
@@ -261,7 +272,8 @@
             {# Filled by photo_cards.js when a generation finishes. #}
             <section class="section" id="photo-review" hidden>
                 <h2 class="h3-like">Review before saving</h2>
-                <p class="muted">Check each photo really shows the subject and the question fits it. Untick anything you do not want.</p>
+                <p class="muted">Check each photo really shows the subject and the question fits it. Untick anything you do not want.
+                    The ticked cards are saved to <strong id="photo-save-target" dir="auto"></strong>.</p>
                 <div class="photo-review-list" id="photo-review-list"></div>
                 <div class="form-actions">
                     <button type="button" class="button primary" id="photo-save-button">Save selected cards</button>
