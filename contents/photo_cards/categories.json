@@ -218,7 +218,10 @@
   "en": "Technology",
   "ar": "التقنية",
   "ai_prompt": "Scope: gadgets and devices (smartphones, game consoles, cameras, music players, computers), vintage devices (rotary phone, typewriter, gramophone, cassette, floppy disk, VHS, Walkman, Game Boy, Nokia 3310...), inventions (light bulb, telegraph, transistor, printing press), parts (CPU, motherboard, SIM card, USB plug types), and free-licensed interfaces or tech logos only when the file's Commons licence is free. Questions: what is it, who made it, what was it used for, which decade. Avoid facts that change (current versions, sales rankings); dated historic facts are fine. A visible brand name on the device can give the answer away: focus elsewhere and ask something the name does not answer, or pick another photo.",
-  "tags": [],
+  "tags": [
+   "general",
+   "science"
+  ],
   "zoom_out": true,
   "hint": true,
   "start": "in"
