@@ -12,13 +12,15 @@
 {% macro table_view(caption, rows, cols) -%}
 <details class="chart-table">
     <summary>Show as table</summary>
-    <table class="data-table">
+    <div class="table-scroll">
+    <table class="data-table{% if cols|length > 4 %} is-wide{% endif %}">
         <caption class="visually-hidden">{{ caption }}</caption>
         <thead><tr>{% for h, k in cols %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
         <tbody>
         {% for r in rows %}<tr>{% for h, k in cols %}<td{% if not loop.first %} class="num"{% endif %} dir="auto">{{ fmt(r[k]) }}</td>{% endfor %}</tr>{% endfor %}
         </tbody>
     </table>
+    </div>
 </details>
 {%- endmacro %}
 

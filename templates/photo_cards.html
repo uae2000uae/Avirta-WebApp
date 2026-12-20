@@ -91,7 +91,7 @@
                     <p class="category-id">ID: {{ row.id }}</p>
                     <ul class="tag-pills" aria-label="Tags">
                         {% for tid in row.tags if tid in tag_defs %}
-                        <li class="tag-pill{% if tag_defs[tid].group == 'language' %} is-language{% endif %}">{{ tag_defs[tid].en }}</li>
+                        <li class="tag-pill">{{ tag_defs[tid].en }}</li>
                         {% else %}
                         <li class="tag-pill is-missing"><a href="{{ url_for('photo_cards_category_edit', category_id=row.id) }}">No tags: add some</a></li>
                         {% endfor %}
@@ -209,7 +209,8 @@
             <p class="muted">The AI picks well-known subjects, reads their encyclopedia articles, and writes the questions; each
                 photo comes from Wikimedia Commons under a free licence and keeps its author and licence. A category's
                 AI prompt (Categories tab) is added to its instructions. It uses each article's own photo as it is, so it
-                cannot make cards that need an edited picture, a logo or a film poster.</p>
+                cannot make cards that need an edited picture, a logo or a film poster. Country flags are used only when you
+                ask for them.</p>
 
             {% if ai_error %}
             <p class="warning-message" role="alert">{{ ai_error }} <a href="{{ url_for('admin_controls') }}">Open AI Settings</a></p>
@@ -256,8 +257,8 @@
                         {% endfor %}
                     </div>
                     <div class="form-group-inline">
-                        <label for="photo-subjects">Your own subjects <span class="muted">(optional: one per line, in English or Arabic. Leave empty and the AI chooses.)</span></label>
-                        <textarea id="photo-subjects" name="subjects" rows="2" placeholder="Alhambra&#10;Sagrada Família"></textarea>
+                        <label for="photo-subjects">Your own subjects or instructions <span class="muted">(optional, in English or Arabic. Subjects: one per line. Or say what you want in a sentence and the AI chooses the subjects. Leave empty and the AI decides.)</span></label>
+                        <textarea id="photo-subjects" name="subjects" rows="3" placeholder="Alhambra&#10;Sagrada Família&#10;or: Use the flags of Arab countries and ask which country it is."></textarea>
                     </div>
                 </fieldset>
 

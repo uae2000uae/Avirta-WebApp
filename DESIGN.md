@@ -195,6 +195,7 @@ Source: `.chip`, `.chip-input` in static/css/style.css.
 Tag chips filter the category list on the create-room forms; they are buttons with `aria-pressed`, not checkboxes.
 
 - Groups: Language (English, Arabic) and Topic; a `tag-divider` separates them. Within a group chips widen the filter (any of them); across groups they narrow it (all groups must match). "All" clears.
+- Photo categories have Topic tags only: every photo card is in English and Arabic, and Photo Wall's language choice only sets the language the game loads in.
 - Smaller than form chips: 14px (`meta`) text, 3px × 12px padding. Pressed = brass gradient with `on-accent` text.
 - Tags are data on each category tile (`data-tags`), never shown on the tiles.
 

@@ -29,6 +29,8 @@
     <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet" type="text/css">
 </head>
 <body class="site">
+    {# Keeps the phone's status bar solid: see .status-strip in style.css. #}
+    <div class="status-strip" aria-hidden="true"></div>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
         {# One logo for both modes: the ribbon mark (gaps show the page colour) and

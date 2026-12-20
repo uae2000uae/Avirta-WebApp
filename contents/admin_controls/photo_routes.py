@@ -186,8 +186,10 @@ def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=Non
         from questionmanagement.photo_cards import has_language
         use_counts = account_usage.counts(account_session.current_account_id())
         per_game = next(o["default"] for o in GAME_OPTIONS if o["name"] == "tiles")
-        tag_defs = {t["id"]: t for t in ctags.all_tags()}
         tag_map = store.category_tag_map()
+        # Only the topics some photo category has: the rest belong to the question bank and would show 0.
+        used_tags = {tid for cid in names for tid in tag_map.get(cid, [])}
+        tag_defs = {t["id"]: t for t in ctags.all_tags() if t["id"] in used_tags}
         dash = bank_dashboard(cards, {cid: {"name": name} for cid, name in names.items()}, tag_map, tag_defs,
                               per_game=per_game, use_counts=use_counts, unit="photo cards")
         dash["kpis"]["bilingual"] = sum(1 for c in cards if has_language(c, "en") and has_language(c, "ar"))
@@ -223,7 +225,7 @@ def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=Non
             settings.update(changes)            # keep what was typed
         from questionmanagement import category_tags as ctags
         return render_template("photo_category_edit.html", category_id=category_id, settings=settings,
-                               card_count=count, error=error, tag_groups=ctags.tags_by_group(), max_ai_prompt=MAX_AI_PROMPT,
+                               card_count=count, error=error, tag_groups=ctags.tags_by_group(groups=("topic",)), max_ai_prompt=MAX_AI_PROMPT,
                                back_url=url_for("photo_cards_admin") + "#" + CATEGORIES_TAB)
 
     @app.route("/api/photo_cards/generate", methods=["POST"], endpoint="photo_cards_generate")
@@ -240,12 +242,13 @@ def register_photo_card_routes(app, *, admin_setup, request_sync=None, store=Non
             client, runtime = service.build_client(admin_setup)
         except AIError as exc:
             return jsonify({"ok": False, "error": str(exc)}), 400
-        subjects = [s.strip()[:120] for s in str(data.get("subjects") or "").replace(",", "\n").splitlines() if s.strip()]
+        subjects, instructions = photo_generator.read_requests(str(data.get("subjects") or ""))
         store.load_questions()
         category_id = store.category_id_for(category)
         req = {
             "category": category,
             "subjects": subjects[:photo_generator.MAX_CARDS * 2],
+            "instructions": instructions,
             "count": data.get("count") or photo_generator.DEFAULT_CARDS,
             "points": photo_generator.points_choice(data.get("points")) or "mixed",
             # An existing category's own guidance for the AI (set on its Categories tab card).

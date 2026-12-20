@@ -3,7 +3,8 @@
 The built-in AI reads text only, so it never looks at a photo. Instead:
 
   1. subjects   the admin lists them (loosely typed names are searched for), or the AI
-                proposes well-known ones for the category;
+                proposes well-known ones for the category, following the admin's
+                instructions when the box holds a sentence instead (read_requests);
   2. sources    each subject is looked up in the encyclopedia (photo_sources): article
                 text plus one freely licensed photo with its author and licence;
   3. write      the AI writes, from the article text only, a main question to ask while
@@ -24,7 +25,8 @@ photo is sometimes a detail or an odd view) and is only saved on request.
 """
 from __future__ import annotations
 
-from typing import Any, Dict, List, Optional
+import re
+from typing import Any, Dict, List, Optional, Tuple
 
 from questionmanagement import photo_sources
 from questionmanagement.ai_engine import prompts, service, verify
@@ -37,6 +39,7 @@ DEFAULT_CARDS = 10
 WRITE_CHUNK = 6
 MAX_ROUNDS = 3          # how many times new subjects are chosen to reach the number asked for
 MAX_AVOID = 400         # subjects named in the "do not repeat" list
+MAX_INSTRUCTIONS = 1500 # characters of typed instructions kept
 
 SUBJECTS_SYSTEM = ("You are an editor for a family photo-trivia game. You choose subjects that have a clear, "
                    "recognisable photograph and a well-documented encyclopedia article.")
@@ -69,13 +72,76 @@ def guidance_block(guidance: str) -> str:
             f"{guidance}\n")
 
 
+# How a typed instruction starts ("Get the flag of...", "Please ask...", "استخدم..."). A name can start
+# like this too ("Get Out"), so a line also needs MIN_INSTRUCTION_WORDS words to count as one.
+_REQUEST_START = re.compile(
+    r"^(please\b|(i|we) (want|need|would like)\b|"
+    r"(get|use|ask|choose|pick|select|find|include|exclude|avoid|add|create|generate|write|focus|give|prefer|"
+    r"search|don'?t|do not|only|make sure|make (the|all|every|each|it|them|cards|questions))\b|"
+    r"(من فضلك|اريد|نريد|استخدم|استعمل|اسال|اختر|اختار|احصل|ابحث|اضف|اكتب|اجعل|ركز|تجنب|انشئ|هات|ضع|لا (تستخدم|تستعمل|تضع|تضف|تختر|تسال))\s)", re.I)
+MIN_INSTRUCTION_WORDS = 4
+# A sentence that starts some other way: this long, and it ends like a sentence.
+SENTENCE_WORDS = 7
+
+
+def _title_case(line: str) -> bool:
+    """True for a line written like a title: every longer word after the first has a capital
+    ("Only Murders in the Building"), which a typed request does not."""
+    longer = [w for w in re.findall(r"[A-Za-z']+", line)[1:] if len(w) > 3]
+    return bool(longer) and all(w[0].isupper() for w in longer)
+
+
+def is_instruction(line: str) -> bool:
+    """True when a typed line tells the AI what to do instead of naming one subject."""
+    line = re.sub("[أإآ]", "ا", str(line or "").strip()).replace("\u2019", "'")
+    words = len(line.split())
+    return (words >= MIN_INSTRUCTION_WORDS and bool(_REQUEST_START.match(line)) and not _title_case(line)) or \
+        (words >= SENTENCE_WORDS and line[-1] in ".!?؟")
+
+
+def read_requests(text: str) -> Tuple[List[str], str]:
+    """What the admin typed in the subjects box: (subject names, instructions for the AI).
+    One subject per line; a comma stays part of its line ("Paris, Texas")."""
+    lines = [line.strip() for line in str(text or "").splitlines() if line.strip()]
+    instructions = "\n".join(line for line in lines if is_instruction(line))
+    return [line[:120] for line in lines if not is_instruction(line)], instructions[:MAX_INSTRUCTIONS]
+
+
+_FLAGS = re.compile(r"\bflags?\b|اعلام|علم\s+(ال)?(دول|بلد|بلاد)", re.I)
+
+# "Don't use flags", "no maps or flags", "بدون أعلام": flags named only to leave them out.
+_NO_FLAGS = re.compile(r"(\b(no|not|don'?t|without|avoid|exclude|except)\b|بدون|تجنب|لا تستخدم|ما عدا)"
+                       r"[^.,;!?\n]{0,30}?(\bflags?\b|اعلام)", re.I)
+
+
+def wants_flags(text: str) -> bool:
+    """True when what the admin typed (category name, instructions, subjects) asks for flags. Flag pictures are refused otherwise:
+    they are drawings, not photos of the subject."""
+    text = re.sub("[أإآ]", "ا", str(text or "")).replace("\u2019", "'")
+    return bool(_FLAGS.search(_NO_FLAGS.sub(" ", text)))
+
+
+def instructions_block(instructions: str) -> str:
+    """The admin's instructions for this batch, as a section of a prompt."""
+    instructions = str(instructions or "").strip()
+    if not instructions:
+        return ""
+    return ("\nINSTRUCTIONS FOR THIS BATCH from the admin. They say which subjects to choose and what to ask: follow\n"
+            "them within the rules below. Where they differ from the category guidance, they win.\n"
+            f"{instructions}\n")
+
+
 def subjects_prompt(category: str, count: int, avoid: List[str], points: Optional[int] = None,
-                    guidance: str = "") -> str:
+                    guidance: str = "", instructions: str = "") -> str:
+    unfree = "company logos, maps or film posters: their pictures are" if wants_flags(f"{category}\n{instructions}") else \
+        "company logos, flags, maps or film posters: their pictures are"
+    flags = ('\n- Flags are allowed for this batch: give each one as its own article, "Flag of <country>".'
+             if wants_flags(f"{category}\n{instructions}") else "")
     level = (f"- Every subject must suit a {points}-point ({LEVELS[points]}) question for an adult audience in the "
              f"Gulf/Arab region." if points else
              "- Mix very famous subjects with a few that only enthusiasts recognise.")
     return f"""Choose {count} subjects for the photo-trivia category "{category}".
-{guidance_block(guidance)}
+{guidance_block(guidance)}{instructions_block(instructions)}
 RULES:
 - Each subject must be one specific, well-known thing that can be photographed: a place, building, animal,
   plant, object, artwork, vehicle, dish, celestial body and so on. No abstract ideas, events or lists.
@@ -85,19 +151,19 @@ RULES:
 - Give each subject as the exact title of its English Wikipedia article. Its article must open with a
   photograph of the subject itself.
 {level}
-- Do not choose company logos, flags, maps or film posters: their pictures are not free photographs.
+- Do not choose {unfree} not free photographs.{flags}
 - Do not repeat these subjects: {prompts._json(avoid[:MAX_AVOID])}
 
 Return only JSON: {{"subjects": ["Article title", "..."]}}"""
 
 
 def writer_prompt(items: List[Dict[str, Any]], category: str, points: Optional[int] = None,
-                  guidance: str = "") -> str:
+                  guidance: str = "", instructions: str = "") -> str:
     spread = (f"every card is {points} ({LEVELS[points]}): write questions of exactly that difficulty"
               if points else "a mix from 100 to 500")
     return f"""Write one photo card for each subject below, for the category "{category}".
 The players see a PHOTO OF THE SUBJECT. They do not see its name.
-{guidance_block(guidance)}
+{guidance_block(guidance)}{instructions_block(instructions)}
 LANGUAGES: every card is played in English or in Arabic, so write it in BOTH.
 - The card itself (hint, main, bonus) is in clear, natural English.
 - "ar" holds the same card in clear Modern Standard Arabic with correct grammar and spelling: the same
@@ -160,15 +226,16 @@ def arabic_block(raw: Any) -> Optional[Dict[str, Any]]:
 
 
 def propose_subjects(client: LLMClient, category: str, count: int, avoid: List[str],
-                     points: Optional[int] = None, guidance: str = "") -> List[str]:
-    data, _ = client.complete_json(SUBJECTS_SYSTEM, subjects_prompt(category, count, avoid, points, guidance),
+                     points: Optional[int] = None, guidance: str = "", instructions: str = "") -> List[str]:
+    data, _ = client.complete_json(SUBJECTS_SYSTEM,
+                                   subjects_prompt(category, count, avoid, points, guidance, instructions),
                                    list_key="subjects")
     subjects = data.get("subjects") if isinstance(data, dict) else data
     return [str(s).strip() for s in (subjects or []) if isinstance(s, str) and s.strip()]
 
 
 def write_cards(client: LLMClient, candidates: List[Dict[str, Any]], category: str,
-                points: Optional[int] = None, guidance: str = "") -> List[Dict[str, Any]]:
+                points: Optional[int] = None, guidance: str = "", instructions: str = "") -> List[Dict[str, Any]]:
     """Cards written by the AI for the candidates it found good enough (best-effort per chunk).
 
     Every card is in English with its Arabic in "ar"; a card whose Arabic does not
@@ -181,7 +248,7 @@ def write_cards(client: LLMClient, candidates: List[Dict[str, Any]], category: s
         chunk = candidates[start:start + WRITE_CHUNK]
         items = [{"id": str(start + i), "name": c["subject"], "notes": c["extract"]} for i, c in enumerate(chunk)]
         try:
-            data, _ = client.complete_json(WRITER_SYSTEM, writer_prompt(items, category, points, guidance),
+            data, _ = client.complete_json(WRITER_SYSTEM, writer_prompt(items, category, points, guidance, instructions),
                                            list_key="cards")
         except AIError as exc:
             last_error = exc
@@ -262,17 +329,23 @@ def generate(job_id: str, client: LLMClient, runtime: Dict[str, Any], request: D
     """Run the whole pipeline as a background job; the cards end up in the job as ``cards``.
 
     ``request``: {"category", "subjects": [...] (optional), "count", "points" (100-500, or
-    "mixed"), "ai_prompt" (optional: the category's own guidance)}. Every card is written in
-    English and Arabic. With typed subjects only those are made; otherwise the AI chooses
+    "mixed"), "ai_prompt" (optional: the category's own guidance), "instructions" (optional: what
+    the admin asked for in this batch)}. Every card is written in English and Arabic.
+    With typed subjects only those are made; otherwise the AI chooses
     subjects, again and again (MAX_ROUNDS) until ``count`` cards passed every step.
     A job that ends with no card at all stops with an error that says why.
     """
     category = request["category"]
     guidance = str(request.get("ai_prompt") or "")
+    instructions = str(request.get("instructions") or "")
     points = points_choice(request.get("points"))
     count = max(1, min(MAX_CARDS, int(request.get("count") or DEFAULT_CARDS)))
     known = {s.lower() for s in existing_subjects}
     typed = list(dict.fromkeys(s.strip() for s in request.get("subjects") or [] if s and s.strip()))
+    lookup = {"flags": True} if wants_flags("\n".join([category, instructions] + typed)) else {}
+    # Said with every result, so a subject mistaken for an instruction is easy to spot.
+    short_text = instructions if len(instructions) <= 120 else instructions[:117] + "..."
+    read_as = f' Read as instructions, not as a subject: "{short_text}"' if instructions else ""
     if typed:
         count = min(count, len(typed))          # with a typed list, the list is what was asked for
     lost = {"known": 0, "no_source": 0, "not_written": 0, "failed_check": 0, "no_photo": 0}
@@ -297,14 +370,14 @@ def generate(job_id: str, client: LLMClient, runtime: Dict[str, Any], request: D
             progress(5, "Choosing subjects…" if not round_no else f"{len(ready)} of {count} cards ready. Choosing more subjects…")
             # Ask for extra: some subjects have no free photo and some cards fail the check.
             proposed = propose_subjects(client, category, min(need * 2, MAX_CARDS * 2), sorted(known | tried),
-                                        points, guidance)
+                                        points, guidance, instructions)
             batch = [s for s in dict.fromkeys(proposed) if s.lower() not in known | tried]
         if not batch:
             return False
         tried.update(s.lower() for s in batch)
 
         progress(20, f"Looking up {len(batch)} subjects and their photos (the encyclopedia may make this wait a minute)…")
-        candidates = photo_sources.find_candidates(batch, "english")
+        candidates = photo_sources.find_candidates(batch, "english", **lookup)
         missing = [s for s in batch if s.lower() not in {c.get("asked", c["subject"]).lower() for c in candidates}]
         if typed and missing:
             # A typed name is often not the exact article title (or is in Arabic): search for it.
@@ -312,7 +385,7 @@ def generate(job_id: str, client: LLMClient, runtime: Dict[str, Any], request: D
             lost["known"] += sum(1 for s in missing if titles.get(s, "").lower() in known)
             have = known | {c["subject"].lower() for c in candidates}
             again = [t for t in dict.fromkeys(titles.values()) if t.lower() not in have]
-            found = photo_sources.find_candidates(again, "english") if again else []
+            found = photo_sources.find_candidates(again, "english", **lookup) if again else []
             got = {c["subject"].lower() for c in found} | have
             missing = [s for s in missing if titles.get(s, "").lower() not in got]
             candidates += found
@@ -328,7 +401,7 @@ def generate(job_id: str, client: LLMClient, runtime: Dict[str, Any], request: D
             return True
 
         progress(40, f"Writing questions in English and Arabic for {len(candidates)} photos…")
-        cards = write_cards(client, candidates, category, points, guidance)
+        cards = write_cards(client, candidates, category, points, guidance, instructions)
         lost["not_written"] += len(candidates) - len(cards)
 
         progress(65, f"Checking {len(cards)} cards…")
@@ -366,10 +439,10 @@ def generate(job_id: str, client: LLMClient, runtime: Dict[str, Any], request: D
 
     summary = lost_summary(lost)
     if not ready:
-        raise AIError(no_cards_reason(lost, unfound, bool(typed), bool(tried)) + (" " + summary if summary else ""))
+        raise AIError(no_cards_reason(lost, unfound, bool(typed), bool(tried)) + (" " + summary if summary else "") + read_as)
     short = f" of the {count} asked for" if len(ready) < count else ""
     service.jobs.update(job_id, status="done", percent=100, cards=ready, category=category, lost=lost,
-                        stage=f"{len(ready)} photo cards{short} ready to review." + (" " + summary if summary else "") + stopped)
+                        stage=f"{len(ready)} photo cards{short} ready to review." + (" " + summary if summary else "") + stopped + read_as)
 
 
 def no_cards_reason(lost: Dict[str, int], unfound: List[str], typed: bool, looked_up: bool) -> str:
@@ -385,6 +458,6 @@ def no_cards_reason(lost: Dict[str, int], unfound: List[str], typed: bool, looke
                 + ("" if photo_sources.has_contact() else
                    " It allows 20 times more to an app that names a contact address: set PHOTO_SOURCE_CONTACT "
                    "(a website or an email address) for the server."))
-    return (f"No article with a freely licensed photo was found for: {_names(unfound)}. "
-            + ("Check the spelling, or leave Subjects empty and let the AI choose." if typed else
+    return (f"No article with a freely licensed photo was found for: {_names(unfound).rstrip('.')}. "
+            + ("Check the spelling, or leave the box empty and let the AI choose." if typed else
                "This category may need photos the encyclopedia does not offer freely (logos, film posters, edited photos)."))

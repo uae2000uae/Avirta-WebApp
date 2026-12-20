@@ -82,11 +82,19 @@ def all_tags(path=None):
     return out
 
 
-def tags_by_group(path=None):
-    """[{"id", "en", "ar", "tags": [...]}] for building tag pickers."""
+def tags_by_group(path=None, groups=GROUPS):
+    """[{"id", "en", "ar", "tags": [...]}] for building tag pickers.
+    `groups` limits the picker (photo categories offer topics only)."""
     tags = all_tags(path)
     return [{"id": g, "en": GROUP_LABELS[g][0], "ar": GROUP_LABELS[g][1],
-             "tags": [t for t in tags if t["group"] == g]} for g in GROUPS]
+             "tags": [t for t in tags if t["group"] == g]} for g in groups]
+
+
+def language_tag_ids(path=None):
+    """The tags of the Language group (English, Arabic). They describe question bank
+    categories, which are in one language; every photo card is in both, so photo
+    categories never carry them. (The topic tag called "language" is not one of these.)"""
+    return {t["id"] for t in all_tags(path) if t["group"] == "language"}
 
 
 def category_tag_map(path=None):

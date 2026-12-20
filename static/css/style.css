@@ -227,6 +227,16 @@ footer {
 }
 footer p { margin: 0; }
 
+/* iPhones (iOS 26) show the page through the status bar, blurred, as it scrolls.
+   They paint that area in one solid colour when an element with a background
+   colour is fixed to the top edge: this strip, in the header's colour. 4px of it
+   show; the rest reaches up behind the status bar. */
+.status-strip {
+    position: fixed; top: -120px; left: 0; right: 0; z-index: 900;
+    height: 124px; background-color: var(--surface);
+}
+@media (min-width: 900px) { .status-strip { display: none; } }
+
 /* Site header (base.html) */
 .site-header {
     display: grid;
@@ -2956,7 +2966,7 @@ a.feature:hover .button { background: var(--veil-2), var(--accent); }
 .sbar-seg:last-of-type { border-radius: 0 4px 4px 0; }
 .sbar-seg[style*="--w: 0.00%"] { display: none; }
 .sbar-seg.seg-1[style*="--w: 0.00%"] + .seg-2 { border-radius: 0 4px 4px 0; }
-.sbars { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); column-gap: var(--s-4); }
+.sbars { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); column-gap: var(--s-4); }
 .sbar-row { grid-template-columns: minmax(110px, 34%) 1fr; }
 .low-flag { margin-inline-start: var(--s-1); font-size: var(--fs-1); font-weight: bold; color: var(--text); }
 .low-flag i { color: var(--danger); }
@@ -2978,6 +2988,19 @@ a.feature:hover .button { background: var(--veil-2), var(--accent); }
 .chart-table summary { cursor: pointer; font-size: var(--fs-2); color: var(--accent-ink); }
 .chart-table table { margin-top: var(--s-2); font-size: var(--fs-2); }
 .chart-table td.num { text-align: end; font-variant-numeric: tabular-nums; }
+/* Phones: bars, counts and the six-column table all fit the card's width. The
+   headings wrap and the category name takes what the number columns leave. */
+@media (max-width: 640px) {
+    .chart-card { padding: var(--s-3); }
+    .hbar-row, .sbar-row { grid-template-columns: minmax(0, 32%) minmax(0, 1fr); padding: 0; }
+    .hbar-row .hbar-bar { width: calc(var(--w) * .68); }
+    .sbar-row .sbar-seg { width: calc(var(--w) * .42); }          /* room for "12 / 215 Low" after the longest bar */
+    .chart-table .is-wide { table-layout: fixed; font-size: var(--fs-1); line-height: 1.35; }
+    .chart-table .is-wide th, .chart-table .is-wide td { padding: 6px 2px; overflow-wrap: anywhere; vertical-align: top; }
+    .chart-table .is-wide td.num { white-space: nowrap; overflow-wrap: normal; }      /* a number never breaks in two */
+    .chart-table .is-wide th:first-child { width: 28%; }
+    .chart-table .is-wide th:not(:first-child) { text-align: end; overflow-wrap: normal; font-size: 11px; letter-spacing: -.01em; }
+}
 .chart-tip {
     position: fixed; z-index: 4000; display: flex; flex-direction: column; gap: 1px; max-width: 320px;
     padding: 6px 10px; border-radius: var(--r-4); pointer-events: none; font-size: var(--fs-2); line-height: 1.35;

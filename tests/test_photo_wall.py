@@ -455,6 +455,81 @@ def test_typed_subjects_are_searched_for_and_a_job_with_no_card_says_why(monkeyp
         run_job(RoundsClient([]), {"category": "Sights", "count": 2})
 
 
+FLAG_REQUEST = "Get the official flag for the countries, and ask what country is it."
+
+
+def test_a_typed_instruction_is_told_apart_from_a_subject():
+    read = photo_generator.read_requests
+    assert read(FLAG_REQUEST) == ([], FLAG_REQUEST)
+    assert read("Alhambra\n\n Paris, Texas \nO Brother, Where Art Thou?") == (
+        ["Alhambra", "Paris, Texas", "O Brother, Where Art Thou?"], "")
+    assert read("Petra\nAsk which country it is in") == (["Petra"], "Ask which country it is in")
+    for line in ("استخدم أعلام الدول العربية واسأل عن اسم الدولة", "أريد صور حيوانات من الخليج",
+                 "Please use only Arab landmarks", "The photos should all be of old cars from Italy."):
+        assert photo_generator.is_instruction(line), line
+    for line in ("Get Out", "برج خليفة", "لا لا لاند", "The Lord of the Rings: The Return of the King", "Washington, D.C.",
+                 "Only Murders in the Building", "Get Rich or Die Tryin'", "I Want to Hold Your Hand", "لا تراجع ولا استسلام"):
+        assert not photo_generator.is_instruction(line), line
+
+
+def test_an_instruction_guides_the_ai_and_flags_are_used_only_when_asked_for(monkeypatch):
+    fake_sources(monkeypatch)
+    find, asked_flags = photo_sources.find_candidates, []
+    monkeypatch.setattr(photo_sources, "find_candidates", lambda subjects, language="english", flags=False:
+                        asked_flags.append(flags) or find(subjects, language))
+    client = RoundsClient([["Flag of Japan", "Flag of Brazil"]])
+    job = run_job(client, {"category": "Countries", "count": 2, "instructions": FLAG_REQUEST})
+    assert [c["subject"] for c in job["cards"]] == ["Flag of Japan", "Flag of Brazil"] and asked_flags == [True]
+    assert FLAG_REQUEST in client.prompts[0] and FLAG_REQUEST in client.prompts[1]
+    assert "Flags are allowed for this batch" in client.prompts[0] and "logos, flags" not in client.prompts[0]
+    plain = RoundsClient([["Petra"]])
+    run_job(plain, {"category": "Countries", "count": 1})
+    assert asked_flags[-1] is False and "logos, flags, maps" in plain.prompts[0]
+    assert "INSTRUCTIONS FOR THIS BATCH" not in plain.prompts[0]
+    # A category about flags needs no instruction.
+    named = RoundsClient([["Flag of Japan"]])
+    run_job(named, {"category": "Countries Flags", "count": 1})
+    assert asked_flags[-1] is True and "Flags are allowed for this batch" in named.prompts[0]
+    assert "Read as instructions" in job["stage"] and FLAG_REQUEST in job["stage"]
+    for text, wanted in (("Don't use flags or maps", False), ("No maps or flags please", False), ("بدون أعلام", False),
+                         ("Don't use maps, use flags", True), ("استخدم أعلام الدول", True), ("Flag of Japan", True)):
+        assert photo_generator.wants_flags(text) is wanted, text
+    # The flag's picture is a drawing: accepted only in this mode, and other drawings never.
+    ok = photo_sources.looks_like_a_photo
+    assert ok("Flag of Japan.svg", "image/png", 960, flags=True) and not ok("Flag of Japan.svg", "image/png", 960)
+    assert not ok("Map of Japan.svg", "image/png", 960, flags=True)
+
+
+def test_the_no_photo_message_has_one_full_stop(monkeypatch):
+    monkeypatch.setattr(photo_sources, "reachable", lambda: True)
+    lost = {"known": 0, "no_source": 1, "not_written": 0, "failed_check": 0, "no_photo": 0}
+    message = photo_generator.no_cards_reason(lost, ["Washington, D.C."], True, True)
+    assert "found for: Washington, D.C. Check" in message and ".." not in message
+
+
+def test_the_generate_route_sends_a_sentence_as_an_instruction(store, monkeypatch):
+    from flask import Flask
+    from contents.admin_controls import photo_routes
+    monkeypatch.setattr(service, "jobs", service.Jobs())
+    monkeypatch.setattr(service, "build_client", lambda admin: (None, {"model": "m", "label": "L"}))
+    sent = []
+    monkeypatch.setattr(service, "run_in_background",
+                        lambda job_id, fn, client, runtime, req, existing: sent.append(req) or service.jobs.update(job_id, status="done"))
+
+    class Admin:
+        def log_event(self, *a, **k): pass
+    app = Flask(__name__)
+    app.secret_key = "test"
+    photo_routes.register_photo_card_routes(app, admin_setup=Admin(), store=store)
+    client = app.test_client()
+    with client.session_transaction() as sess:
+        sess["admin_authenticated"] = True
+    for typed in (FLAG_REQUEST, "Petra\nParis, Texas"):
+        assert client.post("/api/photo_cards/generate", json={"category": "X", "subjects": typed}).get_json()["ok"]
+    assert (sent[0]["subjects"], sent[0]["instructions"]) == ([], FLAG_REQUEST)
+    assert (sent[1]["subjects"], sent[1]["instructions"]) == (["Petra", "Paris, Texas"], "")
+
+
 def test_a_new_category_is_made_by_saving_its_first_cards(store, monkeypatch):
     """Generate for a name that is no category yet, save: the cards land in it and its typed names are kept."""
     from flask import Flask

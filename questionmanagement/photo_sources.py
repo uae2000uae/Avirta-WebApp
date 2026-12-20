@@ -45,6 +45,8 @@ _NOT_FREE = re.compile(r'\b(nc|nd|fair use|non-free)\b', re.I)
 # Lead images that are not a photo of the subject.
 _NOT_A_PHOTO = re.compile(r'(map|flag|logo|coat[ _]of[ _]arms|locator|icon|diagram|seal|emblem|signature|chart|'
                           r'location|blank|symbol|wordmark|banner)', re.I)
+# The one kind of drawing accepted, and only when the admin asks for flags.
+_A_FLAG = re.compile(r'^(civil |state |national )?flag[ _]of[ _]', re.I)
 
 
 MAX_WAIT = 60          # the longest one "come back later" answer is waited for, in seconds
@@ -123,13 +125,16 @@ def license_is_free(short_name: str) -> bool:
     return bool(name) and bool(_FREE_LICENSE.match(name)) and not _NOT_FREE.search(name)
 
 
-def looks_like_a_photo(file_name: str, mime: str, width: int) -> bool:
+def looks_like_a_photo(file_name: str, mime: str, width: int, flags: bool = False) -> bool:
+    """``flags``: also accept the picture of a flag ("Flag of Japan")."""
+    name = str(file_name or '')
     return (mime in MIME_EXTENSIONS and int(width or 0) >= MIN_PHOTO_WIDTH
-            and not _NOT_A_PHOTO.search(str(file_name or '')))
+            and (not _NOT_A_PHOTO.search(name) or (flags and bool(_A_FLAG.match(name)))))
 
 
-def commons_photos(file_names: List[str]) -> Dict[str, Dict[str, Any]]:
-    """Licence, author and a download address for Wikimedia Commons files: {file name: photo}."""
+def commons_photos(file_names: List[str], flags: bool = False) -> Dict[str, Dict[str, Any]]:
+    """Licence, author and a download address for Wikimedia Commons files: {file name: photo}.
+    ``flags``: flags are wanted too; they are SVG drawings, used as the PNG Commons makes of them."""
     photos: Dict[str, Dict[str, Any]] = {}
     names = [n for n in dict.fromkeys(file_names) if n]
     for start in range(0, len(names), 40):
@@ -137,7 +142,7 @@ def commons_photos(file_names: List[str]) -> Dict[str, Dict[str, Any]]:
         data = _get_json('https://commons.wikimedia.org/w/api.php', {
             'action': 'query', 'format': 'json', 'formatversion': 2,
             'titles': '|'.join(f'File:{n}' for n in chunk),
-            'prop': 'imageinfo', 'iiprop': 'extmetadata|url|size|mime', 'iiurlwidth': PHOTO_WIDTH,
+            'prop': 'imageinfo', 'iiprop': 'extmetadata|url|size|mime' + ('|thumbmime' if flags else ''), 'iiurlwidth': PHOTO_WIDTH,
         })
         query = data.get('query') or {}
         renamed = {n.get('to'): n.get('from') for n in query.get('normalized') or []}
@@ -150,11 +155,14 @@ def commons_photos(file_names: List[str]) -> Dict[str, Dict[str, Any]]:
             width = info.get('thumbwidth') or info.get('width') or 0
             if not info or not license_is_free(license_name):
                 continue
-            if not looks_like_a_photo(name, info.get('thumbmime') or info.get('mime'), width):
+            mime = info.get('mime')
+            if flags and _A_FLAG.match(name):
+                mime = info.get('thumbmime') or mime
+            if not looks_like_a_photo(name, mime, width, flags):
                 continue
             photos[name.replace('_', ' ')] = {
                 'download_url': info.get('thumburl') or info.get('url'),
-                'mime': info.get('thumbmime') or info.get('mime'),
+                'mime': mime,
                 'width': int(width), 'height': int(info.get('thumbheight') or info.get('height') or 0),
                 'author': _plain((meta.get('Artist') or {}).get('value'))[:120] or 'Unknown',
                 'license': license_name,
@@ -164,8 +172,8 @@ def commons_photos(file_names: List[str]) -> Dict[str, Dict[str, Any]]:
     return photos
 
 
-def wikipedia_candidates(subjects: List[str], language: str = 'english') -> List[Dict[str, Any]]:
-    """Article text and a free lead photo for each subject that has both.
+def wikipedia_candidates(subjects: List[str], language: str = 'english', flags: bool = False) -> List[Dict[str, Any]]:
+    """Article text and a free lead photo (or, with ``flags``, a flag) for each subject that has both.
     A candidate's "asked" is the subject as it was given (its article may have another title)."""
     lang = 'ar' if str(language).lower().startswith('ar') else 'en'
     titles = [s.strip() for s in dict.fromkeys(subjects) if s and s.strip()]
@@ -191,7 +199,7 @@ def wikipedia_candidates(subjects: List[str], language: str = 'english') -> List
                 final = moved[final]
             asked.setdefault(final, title)
     wanted = [p for p in pages if not p.get('missing') and p.get('pageimage') and p.get('extract')]
-    photos = commons_photos([p['pageimage'] for p in wanted])
+    photos = commons_photos([p['pageimage'] for p in wanted], flags)
     candidates = []
     for page in wanted:
         photo = photos.get(page['pageimage'].replace('_', ' '))
@@ -236,17 +244,18 @@ def suggest_titles(names: List[str]) -> Dict[str, str]:
     return found
 
 
-# Sources in the order they are tried. Each: (subjects, language) -> candidates.
-SOURCES: Dict[str, Callable[[List[str], str], List[Dict[str, Any]]]] = {
+# Sources in the order they are tried. Each: (subjects, language, flags) -> candidates.
+SOURCES: Dict[str, Callable[[List[str], str, bool], List[Dict[str, Any]]]] = {
     'wikipedia': wikipedia_candidates,
 }
 
 
-def find_candidates(subjects: List[str], language: str = 'english') -> List[Dict[str, Any]]:
-    """Candidates for the subjects from every source; the first source to cover a subject wins."""
+def find_candidates(subjects: List[str], language: str = 'english', flags: bool = False) -> List[Dict[str, Any]]:
+    """Candidates for the subjects from every source; the first source to cover a subject wins.
+    ``flags``: pictures of flags count as photos (the admin asked for them)."""
     found: Dict[str, Dict[str, Any]] = {}
     for source in SOURCES.values():
-        for candidate in source(subjects, language):
+        for candidate in source(subjects, language, flags):
             found.setdefault(candidate['subject'].lower(), candidate)
     return list(found.values())
 

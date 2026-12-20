@@ -46,7 +46,8 @@ language (chosen when the room is created) and uses only cards that have it.
 Category settings are in ``categories.json``, edited on the Photo Cards page:
     {category_id: {"en": "...", "ar": "...",      # the name in both languages
                    "ai_prompt": "...",            # extra guidance for the AI generator
-                   "tags": ["places", ...],       # filter tags (defined in contents/category_tags.json)
+                   "tags": ["places", ...],       # topic tags (defined in contents/category_tags.json);
+                                                  # never English/Arabic: every card is in both
                    "zoom_out": true,              # the Zoom Out help is offered
                    "hint": true,                  # the Hint help is offered
                    "start": "in"}}                # with Zoom Out off: "in" zoomed in, "out" the whole photo
@@ -66,6 +67,8 @@ import re
 import threading
 from datetime import datetime
 from typing import Any, Dict, List, Optional
+
+from questionmanagement.category_tags import language_tag_ids
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'contents', 'photo_cards')
 ID_PATTERN = re.compile(r'^P\d{7}$')
@@ -226,6 +229,13 @@ def starts_zoomed_out(settings: Dict[str, Any]) -> bool:
     return not settings.get('zoom_out', True) and settings.get('start') == 'out'
 
 
+def topic_tags(tags: Any) -> List[str]:
+    """A photo category's tags without the English/Arabic ones (every card is in both languages)."""
+    tags = [t for t in (tags or []) if isinstance(t, str) and t]
+    languages = language_tag_ids() if tags else set()
+    return [t for t in tags if t not in languages]
+
+
 def clean_category_settings(data: Any) -> Dict[str, Any]:
     """A category's settings with every field present (missing ones take today's defaults:
     both helps on, starting zoomed in)."""
@@ -235,7 +245,7 @@ def clean_category_settings(data: Any) -> Dict[str, Any]:
         'en': str(data.get('en') or '').strip(),
         'ar': str(data.get('ar') or '').strip(),
         'ai_prompt': str(data.get('ai_prompt') or '').strip()[:MAX_AI_PROMPT],
-        'tags': [str(t) for t in (data.get('tags') or []) if isinstance(t, str) and t],
+        'tags': topic_tags(data.get('tags')),
         'zoom_out': data.get('zoom_out', True) is not False,
         'hint': data.get('hint', True) is not False,
         'start': start if start in START_VIEWS else 'in',
@@ -364,9 +374,10 @@ class PhotoCardStore:
         return self.save_category_settings(category_id, {'en': str(en or '').strip(), 'ar': str(ar or '').strip()}) is None
 
     def category_tag_map(self) -> Dict[str, List[str]]:
-        """{category_id: [tag ids]} of the photo categories (the create form's tag filter)."""
-        return {cid: list(entry.get('tags') or []) for cid, entry in self._category_file().items()
-                if isinstance(entry, dict) and entry.get('tags')}
+        """{category_id: [topic tag ids]} of the photo categories (the create form's tag filter)."""
+        tags = {cid: topic_tags(entry.get('tags')) for cid, entry in self._category_file().items()
+                if isinstance(entry, dict)}
+        return {cid: ids for cid, ids in tags.items() if ids}
 
     def category_id_for(self, name: str) -> str:
         """The id of the category a typed name means: an existing category whose id or

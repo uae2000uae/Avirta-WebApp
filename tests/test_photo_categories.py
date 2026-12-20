@@ -75,6 +75,38 @@ def test_photo_categories_use_their_own_tags_in_the_create_picker(tmp_path):
     assert by_cat == {"test_sights": ["places"]} and groups[0]["tags"][0]["en"] == "Places"
 
 
+def test_photo_categories_never_carry_english_or_arabic_tags(store):
+    """Every card is in both languages. The topic tag whose id is "language" is not a language tag."""
+    path = f"{store.root}/categories.json"
+    with open(path, "w", encoding="utf-8") as fh:      # saved before the language tags were removed
+        json.dump({"test_sights": {"en": "Sights", "tags": ["english", "places", "arabic", "language"]},
+                   "old": {"en": "Old", "tags": ["arabic"]}}, fh)
+    assert store.category_settings("test_sights")["tags"] == ["places", "language"]
+    assert store.category_tag_map() == {"test_sights": ["places", "language"]}
+    assert store.save_category_settings("test_sights", {"tags": ["arabic", "nature"]}) is None
+    with open(path, encoding="utf-8") as fh:
+        assert json.load(fh)["test_sights"]["tags"] == ["nature"]
+
+
+def test_photo_pages_offer_no_language_tags_and_chart_only_tags_in_use(client, monkeypatch):
+    from questionmanagement.photo_cards import get_store
+    category = next(iter(get_store().categories()))
+    monkeypatch.setattr(PhotoCardStore, "_category_file",
+                        lambda self: {category: {"en": "Sights", "tags": ["english", "places"]}})
+    with client.session_transaction() as sess:
+        sess["admin_authenticated"] = True
+    body = client.get("/photo_cards").get_data(as_text=True)
+    chart = body.split('id="pc-tags-title"')[1].split("</figure>")[0]
+    assert "Places" in chart and "Largest first." in chart
+    for unused in ("Arabic", "English", "Islamic", "Language"):
+        assert unused not in chart, unused
+    edit = client.get(f"/photo_cards/category/{category}").get_data(as_text=True)
+    assert 'value="places" checked' in edit and 'value="islamic"' in edit
+    assert 'value="english"' not in edit and 'value="arabic"' not in edit
+    create = client.get("/photowall/create_room").get_data(as_text=True)
+    assert 'data-tag="places"' in create and 'data-group="language"' not in create
+
+
 # ---------------------------------------------------------------- the game
 def test_zoom_out_off_keeps_the_photo_zoomed_in_until_the_reveal(store):
     store.save_category_settings("test_sights", {"zoom_out": False, "start": "in"})

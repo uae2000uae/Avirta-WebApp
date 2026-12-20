@@ -37,7 +37,7 @@
     {{ columns(prefix ~ '-plays', dash.plays.title, 'How many times each of the ' ~ unit ~ ' has been played in a game.', dash.plays.rows, dash.plays.max, unit, 'Times played') }}
     {{ columns(prefix ~ '-points', dash.points.title, unit|capitalize ~ ' at each point value.', dash.points.rows, dash.points.max, unit, 'Points') }}
     {{ hbars(prefix ~ '-types', dash.types.title, unit|capitalize ~ ' by answer format.', dash.types.rows, dash.types.max, unit, [('Share (%)', 'pct')]) }}
-    {{ hbars(prefix ~ '-tags', unit|capitalize ~ ' by tag', 'Each one counts once for every tag its category has. Language tags first, then topics by size.', dash.tags.rows, dash.tags.max, unit, [('Categories', 'categories')]) }}
+    {{ hbars(prefix ~ '-tags', unit|capitalize ~ ' by tag', 'Each one counts once for every tag its category has. ' ~ ('Language tags first, then topics by size.' if dash.tags.rows|selectattr('group', 'equalto', 'language')|list else 'Largest first.'), dash.tags.rows, dash.tags.max, unit, [('Categories', 'categories')]) }}
     <div class="chart-wide-slot">
     {{ columns(prefix ~ '-months', dash.months.title, unit|capitalize ~ ' added each month, by creation date.', dash.months.rows, dash.months.max, unit, 'Month added', False) }}
     </div>
