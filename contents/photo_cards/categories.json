@@ -12,7 +12,10 @@
   "en": "Animals",
   "ar": "عالم الحيوان",
   "ai_prompt": "Scope: species identification, habitats and unusual animal facts — mammals, birds, reptiles, fish, insects, sea life from every continent, including animals of the Arab region (dromedary camel, Arabian horse, falcons, Arabian leopard, dugong, sand cat...). 100 = animals everyone knows; 400-500 = unusual animals a nature-documentary fan would know. For multiple choice pick look-alike options (e.g. leopard / jaguar / cheetah / serval). Bonus questions: habitat, diet, record or behaviour facts from the article.",
-  "tags": [],
+  "tags": [
+   "general",
+   "science"
+  ],
   "zoom_out": true,
   "hint": true,
   "start": "in"
