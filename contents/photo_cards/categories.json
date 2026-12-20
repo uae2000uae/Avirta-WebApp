@@ -134,7 +134,10 @@
   "en": "Nature",
   "ar": "الطبيعة",
   "ai_prompt": "Scope: mountains (named: Mount Everest, Mount Fuji, Kilimanjaro, Matterhorn...), forests and landscape types (desert dunes, mangroves, fjords, glaciers, tundra, oasis, wadi, coral reef), weather and sky phenomena (aurora, lightning, rainbow, tornado, sandstorm/haboob, halo), plants, flowers and trees (date palm, baobab, cactus, lotus, sunflower, Venus flytrap...), rocks and minerals. Do NOT use the named natural wonders that belong to world_landmarks (Grand Canyon, Victoria Falls, Niagara Falls, Iguazu Falls, Uluru) and no animals (that is another category). Include nature of the Arab region (Rub' al Khali dunes, Jebel Jais, Wadi Rum desert landscape is fine as a landscape-type card, date palms, frankincense tree...).",
-  "tags": [],
+  "tags": [
+   "places",
+   "nature"
+  ],
   "zoom_out": true,
   "hint": true,
   "start": "in"
