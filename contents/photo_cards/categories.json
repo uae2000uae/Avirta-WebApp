@@ -19,7 +19,15 @@
  },
  "arab_world_sights": {
   "en": "Arab World Sights",
-  "ar": "معالم عربية"
+  "ar": "معالم عربية",
+  "ai_prompt": "",
+  "tags": [
+   "general",
+   "places"
+  ],
+  "zoom_out": true,
+  "hint": true,
+  "start": "in"
  },
  "brands_and_logos": {
   "en": "Brands & Logos",
