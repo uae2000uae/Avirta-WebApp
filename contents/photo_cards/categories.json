@@ -62,7 +62,10 @@
   "en": "Countries & Cities",
   "ar": "دول ومدن",
   "ai_prompt": "Scope: identify a city from its skyline or a famous city view, or a country from its national flag or typical national scenery. Mix roughly: 25 city skylines/views, 12 national flags (easy flags at 100-200, harder ones at 300-500 — and for flags make sure the options are flags that look alike, e.g. Chad/Romania, Indonesia/Monaco), 13 national scenery (rice terraces of the Philippines, Dutch windmill fields, Swiss alpine villages...). Include Arab and Gulf cities and countries as well as world ones. A single famous landmark must not be the subject (that is world_landmarks) — for skylines, the question is the city, and the focus point should be on a telling part of the skyline. Do not use Burj Khalifa as the focus of a Dubai card (it has its own card elsewhere).",
-  "tags": [],
+  "tags": [
+   "places",
+   "nature"
+  ],
   "zoom_out": true,
   "hint": true,
   "start": "in"
