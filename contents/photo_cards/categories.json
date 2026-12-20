@@ -205,7 +205,11 @@
   "en": "Sports",
   "ar": "رياضة",
   "ai_prompt": "Scope: sports venues and stadiums (Camp Nou, Wembley, Maracanã, Lusail, Khalifa International Stadium, Yas Marina Circuit, Wimbledon Centre Court...), equipment and iconic objects (which sport uses this ball/racket/bat/helmet? the FIFA World Cup trophy, the Olympic rings/torch, camel racing, falconry as a heritage sport, dhow sailing), sports in action (which sport is this? positions, rules), and well-known athletes ONLY where a freely licensed photo exists on Commons and no jersey name/caption gives it away (keep athlete cards to at most about 10; ask timeless facts only, no current club, title, record or age). Include sports popular in the Gulf and Arab region (football, padel, camel and horse racing, falconry, motorsport, sailing). Celebrities is another category, so athletes here should be asked about as athletes (sport, nation, famous achievement with a year).",
-  "tags": [],
+  "tags": [
+   "places",
+   "people",
+   "sports"
+  ],
   "zoom_out": true,
   "hint": true,
   "start": "in"
