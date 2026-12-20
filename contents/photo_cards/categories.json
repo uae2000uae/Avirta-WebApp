@@ -179,7 +179,11 @@
   "en": "Science & Space",
   "ar": "علوم وفضاء",
   "ai_prompt": "Scope: planets and moons (Jupiter, Earth from space, the Moon, Venus, Mercury, Uranus, Neptune, Io, Europa, Titan... NOT Saturn or Mars), the Sun and phenomena (solar eclipse, sunspots, comets, meteor showers, the Milky Way), spacecraft and telescopes (Apollo lunar module, Saturn V, Space Shuttle, James Webb Space Telescope, Voyager, Curiosity is fine as a rover photo, the UAE's Hope Probe if a free image exists; NOT the ISS or Hubble), nebulae and galaxies (NOT Andromeda or the Crab Nebula), astronauts' famous moments (Earthrise, Blue Marble, footprint on the Moon), lab equipment and experiments (microscope, Bunsen burner, test tubes, Tesla coil, periodic table, DNA model, centrifuge), scientific phenomena (lightning in a plasma ball, crystals, refraction, magnetism), and inventions in science (telescope, thermometer, barometer). Many NASA/ESA images are free (public domain / CC BY). Arab and Muslim scientific heritage (astrolabe, Al-Battani, Ibn al-Haytham's optics illustrations) is welcome where the photo is free.",
-  "tags": [],
+  "tags": [
+   "general",
+   "science",
+   "nature"
+  ],
   "zoom_out": true,
   "hint": true,
   "start": "in"
