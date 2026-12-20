@@ -190,7 +190,16 @@
  },
  "space": {
   "en": "Space",
-  "ar": "الفضاء"
+  "ar": "الفضاء",
+  "ai_prompt": "",
+  "tags": [
+   "general",
+   "science",
+   "nature"
+  ],
+  "zoom_out": true,
+  "hint": true,
+  "start": "in"
  },
  "sports": {
   "en": "Sports",
