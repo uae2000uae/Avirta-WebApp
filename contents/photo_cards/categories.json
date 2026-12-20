@@ -72,7 +72,15 @@
  },
  "famous_paintings": {
   "en": "Famous Paintings",
-  "ar": "لوحات شهيرة"
+  "ar": "لوحات شهيرة",
+  "ai_prompt": "",
+  "tags": [
+   "general",
+   "people"
+  ],
+  "zoom_out": true,
+  "hint": true,
+  "start": "in"
  },
  "guess_the_location": {
   "en": "Guess the Location",
