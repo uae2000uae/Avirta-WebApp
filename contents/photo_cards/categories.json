@@ -267,7 +267,12 @@
   "en": "World Landmarks",
   "ar": "معالم عالمية",
   "ai_prompt": "Scope: famous buildings, monuments, bridges, towers and named natural wonders from all continents. Spread them across the world (include some from Asia, Africa, the Americas and Europe; Arab-world landmarks are fine except the six listed in the brief). For 100-point cards pick landmarks nearly everyone recognises (e.g. Statue of Liberty, Big Ben, Great Wall of China); 400-500 are still famous to well-travelled or well-read people.",
-  "tags": [],
+  "tags": [
+   "general",
+   "history",
+   "places",
+   "nature"
+  ],
   "zoom_out": true,
   "hint": true,
   "start": "in"
