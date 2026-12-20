@@ -230,7 +230,11 @@
   "en": "Transportation",
   "ar": "وسائل النقل",
   "ai_prompt": "Scope: cars, trains, aircraft, ships and boats, motorcycles, buses and other vehicles — iconic models (VW Beetle, Ford Model T, Land Cruiser, Concorde, Boeing 747, Airbus A380, Shinkansen, Orient Express, Titanic-era liners, dhow, gondola, Vespa, Harley-Davidson...), vehicle types and historic firsts. Mix questions: model, maker, type, country of origin. A visible maker badge or name gives the answer away: then put the focus point away from it and ask something the badge does not answer, or pick another photo. Avoid airline-specific questions that change over time (current fleets, routes); historic facts are fine. Include vehicles familiar in the Gulf (Toyota Land Cruiser, Nissan Patrol, abra boats, dhows, Dubai Metro...).",
-  "tags": [],
+  "tags": [
+   "general",
+   "history",
+   "cars"
+  ],
   "zoom_out": true,
   "hint": true,
   "start": "in"
