@@ -45,7 +45,7 @@ app = Flask(__name__, static_url_path='/static', template_folder="templates")
 
 # Secret key for signing session cookies.
 # Resolution order: SECRET_KEY env var / Google Secret Manager (via get_secret),
-# then FLASK_SECRET_KEY env var, then an ephemeral random key as a last resort.
+# then an ephemeral random key as a last resort.
 # Never commit a real key to source. In production, set a "SECRET_KEY" secret
 # (see cloudbuild.yaml --set-secrets) so sessions survive restarts.
 try:
@@ -53,8 +53,6 @@ try:
     _resolved_secret_key = _get_secret('SECRET_KEY')
 except Exception:
     _resolved_secret_key = None
-
-_resolved_secret_key = _resolved_secret_key or os.environ.get('FLASK_SECRET_KEY')
 
 if not _resolved_secret_key:
     _resolved_secret_key = secrets.token_hex(32)
@@ -810,6 +808,24 @@ def board_signature(game_room):
     return f"{game_room.current_player}|{len(getattr(game_room, 'answered_questions', ()))}|{int(doubled)}"
 
 
+def player_scores(game_room):
+    """The players in turn order with their live scores, for the Knowledge Columns
+    board. The badge (P1, P2, ...) also marks the tiles each player has won."""
+    manager = getattr(game_room, 'question_manager', None)
+    scores = manager.scores if manager else {}
+    return [{'name': name, 'badge': f'P{number}', 'score': scores.get(name, 0),
+             'is_turn': name == game_room.current_player}
+            for number, name in enumerate(game_room.players, 1)]
+
+
+def tile_marks(game_room):
+    """{tile id: {'player', 'is_correct', 'badge'}} for the tiles already played.
+    A player who has left keeps the win, without a badge."""
+    badges = {name: f'P{number}' for number, name in enumerate(game_room.players, 1)}
+    return {tile: {**result, 'badge': badges.get(result['player'], '')}
+            for tile, result in (getattr(game_room, 'tile_results', None) or {}).items()}
+
+
 def question_seconds_left(game_room):
     """Seconds left on the open question (the admin's time setting plus any Extend Time)."""
     limit = host_settings.for_room('default_time_limit', game_room)
@@ -876,8 +892,10 @@ def settle_answer(room_id, game_room, question, player, answer=None, is_correct=
 
     game_room.open_question = None
     game_room.question_active = False
+    tile = game_room.record_tile_result(player, is_correct, question.get('id'))
     game_room.last_answer = {'seq': (getattr(game_room, 'last_answer', None) or {}).get('seq', 0) + 1,
-                             'is_correct': is_correct, 'player': player}
+                             'is_correct': is_correct, 'player': player,
+                             'points': points if is_correct else 0, 'tile': tile}
 
     previous_player = game_room.current_player
     game_room.advance_turn()
@@ -918,6 +936,9 @@ def pop_answer_result(room_id, game_room):
     return {
         'is_correct': pending.get('is_correct', False),
         'player': pending.get('player', ''),
+        # What the board plays once the popup closes: the tile turning over, the points won.
+        'points': (last or {}).get('points', 0),
+        'tile': (last or {}).get('tile') or '',
         'question_id': question.get('id', ''),
         'question': question.get('question', ''),
         'answer': question.get('correct_answer', ''),
@@ -984,6 +1005,8 @@ def game_room(room_id):
         is_current_player_turn=is_current_player_turn,
         is_host=is_host,
         answer_result=pop_answer_result(room_id, game_room),
+        player_scores=player_scores(game_room),
+        tile_marks=tile_marks(game_room),
         board_signature=board_signature(game_room)
     )
 
@@ -2624,46 +2647,6 @@ def sync_retry():
         return jsonify({"ok": False, "message": "Admins only."}), 403
     ok, msg = _request_github_sync("retry after failure")
     return jsonify({"ok": ok, "message": msg})
-
-
-@app.route('/get_game_state/<room_id>')
-def get_game_state(room_id):
-    """
-    Get the current game state for a room.
-    This endpoint is used by the legacy JavaScript in joined_room.html.
-    It redirects to the new /api/game_updates endpoint.
-    """
-    return redirect(url_for('game_updates', room_id=room_id))
-
-@app.route('/_ah/health')
-def health_check():
-    """
-    Health check endpoint for App Engine.
-    This endpoint is used by App Engine to determine if the application is healthy.
-    """
-    return jsonify({"status": "healthy", "timestamp": datetime.now().isoformat()})
-
-@app.route('/get-json')
-def get_json():
-    """
-    Get data from data.json file as a JSON response.
-    This endpoint reads the data.json file and returns its contents.
-    """
-    try:
-        # Use a configurable path or relative to application root
-        file_path = current_app.config.get('DATA_JSON_PATH', 'data.json')
-        with open(file_path, 'r') as file:
-            data = json.load(file)
-        return jsonify(data)
-    except FileNotFoundError as e:
-        current_app.logger.error(f"File not found: {e}")
-        return jsonify({"error": "File not found"}), 404
-    except json.JSONDecodeError as e:
-        current_app.logger.error(f"JSON decode error: {e}")
-        return jsonify({"error": "Invalid JSON format"}), 500
-    except Exception as e:
-        current_app.logger.error(f"Unexpected error: {e}")
-        return jsonify({"error": "Internal server error"}), 500
 
 
 register_ai_routes(

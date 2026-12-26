@@ -61,7 +61,7 @@ def _detect_project_id() -> Optional[str]:
     vars alone means the Secret Manager fallback never runs unless a secret was
     also injected as an env var via --set-secrets. This resolves the project id
     from, in order:
-      1) env vars (GOOGLE_CLOUD_PROJECT / GCP_PROJECT / GCLOUD_PROJECT)
+      1) the GOOGLE_CLOUD_PROJECT env var
       2) Application Default Credentials (google.auth.default)
       3) the GCE/Cloud Run metadata server
     Result (including failure) is cached for the process lifetime.
@@ -69,11 +69,7 @@ def _detect_project_id() -> Optional[str]:
     if _PROJECT_ID_CACHE["resolved"]:
         return _PROJECT_ID_CACHE["value"]
 
-    project_id = (
-        os.environ.get("GOOGLE_CLOUD_PROJECT")
-        or os.environ.get("GCP_PROJECT")
-        or os.environ.get("GCLOUD_PROJECT")
-    )
+    project_id = os.environ.get("GOOGLE_CLOUD_PROJECT")
 
     # 2) Application Default Credentials
     if not project_id:

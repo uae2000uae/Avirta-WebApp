@@ -100,15 +100,15 @@
                 {% if question.type == 'multiple_choice' %}
                     <div class="form-group-grid3">
                         {% for option in question.options %}
-                            <button type="button" class="option-button" onclick="submitAnswer('{{ option }}')">
+                            <button type="button" class="option-button" data-answer="{{ option }}" onclick="submitAnswer(this.dataset.answer, this)">
                                 <span dir="{% if option|is_arabic %}rtl{% else %}ltr{% endif %}">{{ option }}</span>
                             </button>
                         {% endfor %}
                     </div>
                 {% elif question.type == 'true_false' %}
                     <div class="form-group-grid3">
-                        <button type="button" class="option-button" onclick="submitAnswer('true')">{{ bi('True', 'صحيح') }}</button>
-                        <button type="button" class="option-button" onclick="submitAnswer('false')">{{ bi('False', 'خطأ') }}</button>
+                        <button type="button" class="option-button" onclick="submitAnswer('true', this)">{{ bi('True', 'صحيح') }}</button>
+                        <button type="button" class="option-button" onclick="submitAnswer('false', this)">{{ bi('False', 'خطأ') }}</button>
                     </div>
                 {% endif %}
             </form>
@@ -143,7 +143,8 @@
 </script>
 
 <script>
-    function submitAnswer(answer) {
+    function submitAnswer(answer, button) {
+        if (button) button.classList.add('is-chosen');   // the pick stays lit while the result loads
         // Create a hidden input for the answer
         const hiddenInput = document.createElement('input');
         hiddenInput.type = 'hidden';

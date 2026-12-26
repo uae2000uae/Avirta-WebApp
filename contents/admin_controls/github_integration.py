@@ -6,8 +6,8 @@ This module is deliberately SELF-CONTAINED and INDEPENDENT of any other tool:
   * It does NOT shell out to the `git` binary.
   * It does NOT depend on local git credentials, SSH keys, or a checked-out
     working tree.
-  * It does NOT import `git_push_helper` or any other Avirta module for its core
-    work (only the optional `secret_loader`, with a graceful fallback).
+  * It does NOT import any other Avirta module for its core work (only the
+    optional `secret_loader`, with a graceful fallback).
 
 Instead it talks directly to the GitHub REST API (https://api.github.com) using a
 personal-access token (``GITHUB_TOKEN``). Because it is pure HTTP, it works
@@ -19,7 +19,6 @@ Public surface (can be called from anywhere in the app):
     from contents.admin_controls.github_integration import (
         GitHubIntegration,
         push_all_amended_questions_async,
-        push_files_async,
         get_push_progress,
     )
 
@@ -30,9 +29,6 @@ Public surface (can be called from anywhere in the app):
     ok, msg = push_all_amended_questions_async(detach=False)
 
     # Push an explicit list of files:
-    push_files_async(["contents/questions/cars.json"], commit_message="Update cars")
-
-    # Direct object use:
     gh = GitHubIntegration()
     if gh.token:
         gh.push_paths(["contents/questions/cars.json"], "Update cars")
@@ -50,7 +46,6 @@ from __future__ import annotations
 import base64
 import os
 import re
-import threading
 from datetime import datetime, timezone
 from typing import Dict, List, Optional, Tuple
 
@@ -66,7 +61,7 @@ except Exception:  # pragma: no cover - fallback if module layout differs
 
 
 # --- Defaults ----------------------------------------------------------------
-_DEFAULT_REPO = "uae2000uae/Avirta-WebApp"  # renamed from Avirta-1
+_DEFAULT_REPO = "uae2000uae/Avirta-WebApp"
 _DEFAULT_BRANCH = "main"
 _DEFAULT_API = "https://api.github.com"
 _COMMIT_AUTHOR_NAME = "Copilot"
@@ -75,7 +70,7 @@ _REQUEST_TIMEOUT = 30
 
 # Token that tells Cloud Build to skip the build for a commit, so question-data
 # syncs never trigger a Cloud Run redeploy. Appended to every commit this module
-# makes. (The full-source push in git_push_helper.py intentionally omits it.)
+# makes.
 _SKIP_CI_TOKEN = "[skip ci]"
 
 
@@ -84,41 +79,10 @@ def _repo_root() -> str:
     return os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 
-# =============================================================================
-# Thread-safe progress state (shape matches git_push_helper for UI parity)
-# =============================================================================
-_progress_lock = threading.Lock()
-_progress_status: Dict[str, object] = {
-    "status": "idle",          # "idle" | "running" | "success" | "failed"
-    "message": "",
-    "errors": [],
-    "files_count": 0,
-    "current_branch": _DEFAULT_BRANCH,
-}
-
-
 def get_push_progress() -> dict:
     """Progress of the shared GitHub sync (see github_sync.py)."""
     from contents.admin_controls.github_sync import get_status
     return get_status()
-
-
-def _update_progress(status: Optional[str] = None, message: Optional[str] = None,
-                     files_count: Optional[int] = None, error: Optional[str] = None,
-                     branch: Optional[str] = None, reset_errors: bool = False) -> None:
-    with _progress_lock:
-        if reset_errors:
-            _progress_status["errors"] = []
-        if status is not None:
-            _progress_status["status"] = status
-        if message is not None:
-            _progress_status["message"] = message
-        if files_count is not None:
-            _progress_status["files_count"] = files_count
-        if error is not None:
-            _progress_status["errors"].append(error)  # type: ignore[attr-defined]
-        if branch is not None:
-            _progress_status["current_branch"] = branch
 
 
 # =============================================================================
@@ -317,40 +281,6 @@ def _list_question_files(repo_root: Optional[str] = None) -> List[str]:
     return out
 
 
-def _list_report_files(repo_root: Optional[str] = None) -> List[str]:
-    """Return repo-relative paths of all reported-question JSON files."""
-    root = repo_root or _repo_root()
-    rdir = os.path.join(root, "questionmanagement", "reported_questions")
-    out: List[str] = []
-    if not os.path.isdir(rdir):
-        return out
-    for name in sorted(os.listdir(rdir)):
-        if name.lower().endswith(".json"):
-            out.append(f"questionmanagement/reported_questions/{name}")
-    return out
-
-
-def _run_push(rel_paths: List[str], commit_message: Optional[str],
-              gh: Optional[GitHubIntegration] = None) -> Tuple[bool, str]:
-    """Perform a push while updating the shared progress state."""
-    gh = gh or GitHubIntegration()
-    _update_progress(status="running", message="Initializing GitHub push...",
-                     branch=gh.branch, files_count=len(rel_paths), reset_errors=True)
-
-    if not gh.token:
-        msg = "Missing GITHUB_TOKEN. GitHub upload not started."
-        _update_progress(status="failed", message=msg, error=msg)
-        return False, msg
-
-    _update_progress(message=f"Uploading {len(rel_paths)} file(s) to {gh.repo}@{gh.branch}...")
-    ok, msg = gh.push_paths(rel_paths, commit_message=commit_message)
-    if ok:
-        _update_progress(status="success", message=msg)
-    else:
-        _update_progress(status="failed", message=msg, error=msg)
-    return ok, msg
-
-
 # All app pushes go through the single sync in github_sync.py: it sends every
 # changed data file in one commit, queues requests instead of dropping them,
 # retries, and reports failures to the in-game / admin pop-up. These wrappers
@@ -358,11 +288,6 @@ def _run_push(rel_paths: List[str], commit_message: Optional[str],
 def _sync(reason: str) -> Tuple[bool, str]:
     from contents.admin_controls.github_sync import request_sync
     return request_sync(reason)
-
-
-def push_files_async(rel_paths: List[str], commit_message: Optional[str] = None,
-                     detach: bool = True) -> Tuple[bool, str]:
-    return _sync(commit_message or "files updated")
 
 
 def push_all_amended_questions_async(commit_message: Optional[str] = None,
@@ -375,16 +300,6 @@ def push_reports_async(commit_message: Optional[str] = None, detach: bool = True
                        repo_root: Optional[str] = None,
                        include_questions: bool = True) -> Tuple[bool, str]:
     return _sync(commit_message or "question reported")
-
-
-def push_usage_ledger_async(commit_message: Optional[str] = None,
-                            detach: bool = True) -> Tuple[bool, str]:
-    return _sync(commit_message or "usage counts")
-
-
-def push_to_github(commit_message: Optional[str] = None,
-                   detach: bool = False) -> Tuple[bool, str]:
-    return _sync(commit_message or "manual sync")
 
 
 # =============================================================================
@@ -419,6 +334,6 @@ if __name__ == "__main__":
             print(f"  - {t}")
         sys.exit(0)
 
-    ok, msg = _run_push(targets, args.message, gh=gh)
+    ok, msg = gh.push_paths(targets, commit_message=args.message)
     print(f"\nResult: {msg}")
     sys.exit(0 if ok else 1)

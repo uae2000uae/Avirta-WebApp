@@ -639,14 +639,11 @@ This document defines the core specifications, design guidelines, and system cod
 
 ### PRJ-016: GitHub Integration & Auto-Sync of Question Data
 
-* **Rule**: Persisting question-bank content back to the GitHub repository must go through the self-contained `contents/admin_controls/github_integration.py` module, which uses the GitHub REST API (token-based) and is independent of the local `git` binary, git credentials, SSH keys, and any other module. It must be callable from anywhere in the app (Flask routes, background threads, or the CLI) and must degrade gracefully (never crash a request) when `GITHUB_TOKEN` is missing. Full source-code pushes (all changed files) are a separate concern handled by `contents/admin_controls/git_push_helper.py` (native git) and must not be conflated with question sync.
+* **Rule**: Persisting question-bank content back to the GitHub repository must go through the self-contained `contents/admin_controls/github_integration.py` module, which uses the GitHub REST API (token-based) and is independent of the local `git` binary, git credentials, SSH keys, and any other module. It must be callable from anywhere in the app (Flask routes, background threads, or the CLI) and must degrade gracefully (never crash a request) when `GITHUB_TOKEN` is missing. The app never pushes source code.
 * **What GitHub keeps**: only what the site needs to load for everyone: `contents/questions/*.json`, `contents/category_tags.json` and the photo cards (`SYNC_GLOBS` in `github_sync.py`). Reported questions, game logs and room snapshots, AI batches, the saved AI presets and the old game settings file are private admin data: they are never sent to GitHub. On Cloud Run (`PRIVATE_STORE=firestore`) they are kept in Firestore by `contents/admin_controls/private_store.py`, on the same triggers as the GitHub sync, and the files the app reads are put back on disk at startup. Do not add a private file to `SYNC_GLOBS` or `PULL_GLOBS`; add it to `LIVE_GLOBS` (read back) or `ARCHIVE_GLOBS` (write only) in `private_store.py`.
 * **Public interface** (import from `contents.admin_controls.github_integration`):
   * `push_all_amended_questions_async(commit_message=None, detach=True)` — push all `contents/questions/*.json` via the API. Fire-and-forget when `detach=True`.
-  * `push_files_async(rel_paths, commit_message=None, detach=True)` — push an explicit list of files.
   * `push_reports_async(commit_message=None, detach=True, include_questions=True)` — push all `questionmanagement/reported_questions/*.json` (plus the question files carrying the `reported` flag).
-  * `push_usage_ledger_async(commit_message=None, detach=True)` — kept for the end/reset game call sites; it now runs the general data sync (play counts are no longer files, see PRJ-020).
-  * `push_to_github(commit_message=None, detach=False)` — one-call convenience helper.
   * `GitHubIntegration` — client class; always check `.token` before pushing.
   * `get_push_progress()` — thread-safe progress dict used for status polling.
 * **Configuration** (resolved by `secret_loader.get_secret` from env var or Google Secret Manager):
@@ -667,22 +664,18 @@ This document defines the core specifications, design guidelines, and system cod
   | Auto | `/question_bank/add` | `add_question_page` | question added or edited |
   | Auto | `/bulk_import` | `bulk_import_page` | questions bulk-imported |
   | Auto | `/save_ai_questions` | `save_ai_questions` | AI-generated questions saved (guarded by `GitHubIntegration().token`) |
-  | Auto | `/save_processed_files_to_database` | `save_processed_files_to_database` | AI-validated files saved |
   | Auto | `/report_question` | `report_question` | a player reports a question (pushes the report record + the `reported` flag) |
   | Manual | `/admin/git_push` | `admin_git_push` | "Sync Questions to GitHub" button |
   | Status | `/admin/git_push_status` | `admin_git_push_status` | modal polls question-sync progress |
   | CLI/Code | — | `python -m contents.admin_controls.github_integration` or direct import | scripts, schedulers, other modules |
 
-* **Related (native git, NOT this module)**:
-  * `/admin/git_push_all` → `admin_git_push_all` — "Push All Source Files" button (all changed files via `git_push_helper.py`).
-  * `/admin/git_push_all_status` → `admin_git_push_all_status` — progress for the full source push.
 * **Implementation Requirements**:
   1. All question-data pushes must call the `github_integration` module — never shell out to `git` for question sync.
   2. Auto-push hooks must be best-effort: wrapped in `try/except` so a failed or missing-token push never breaks the originating request.
   3. Commits are attributed to `Copilot <223556219+Copilot@users.noreply.github.com>` and land as a single atomic commit (blobs → tree → commit → ref); unchanged files must produce no commit.
-  4. Question-sync and full-source pushes must keep separate progress state and separate status endpoints.
+  4. Sync progress has one state, kept in `github_sync.py` and read through `get_push_progress()`.
   5. This Trigger Map must be updated whenever a call site is added or removed.
-  6. Every commit this module makes carries a `[skip ci]` token so question-data syncs never trigger a Cloud Run redeploy — defense-in-depth alongside the Cloud Build `ignoredFiles` filter for `contents/questions/**`. The native full-source push (`git_push_helper.py`) intentionally omits it so code pushes still deploy.
+  6. Every commit this module makes carries a `[skip ci]` token so question-data syncs never trigger a Cloud Run redeploy — defense-in-depth alongside the Cloud Build `ignoredFiles` filter for `contents/questions/**`.
   7. Play counts are not in the repository at all. They belong to accounts (PRJ-020) and live in the account store; the question and photo card files hold no `use_count`. The old ledgers under `datastore/usage/` are history only: nothing writes them.
   8. A sync request contacts GitHub only when a file in `SYNC_GLOBS` changed on this server since it last matched GitHub (`sync_once` in `github_sync.py`). With nothing changed (a game that ended, a repeated report) it makes no GitHub request and only saves the private data to Google Cloud. A file whose push failed stays "changed", so the next request sends it. Only the admin "Sync to GitHub" button and "Retry" always check GitHub (`FULL_CHECK_REASONS`), so a missing token or wrong branch is still reported there.
   9. Pushing is only half of the sync: because data commits carry `[skip ci]`, a running server never gets them by redeploy. Reading them back is required by [PRJ-017](#prj-017-github-data-is-live-in-every-session).

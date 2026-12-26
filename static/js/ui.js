@@ -686,7 +686,8 @@
       cascade(board.querySelectorAll('.category-header-grid, .question-item'), function (el) {
         var col = Array.prototype.indexOf.call(board.children, el.closest('.category'));
         var row = el.classList.contains('question-item') ? Array.prototype.indexOf.call(el.parentNode.children, el) + 1 : 0;
-        return col + row;
+        // The tiles are dealt one after another (style.css 7.9.1), twice the usual step.
+        return (col + row) * (board.closest('.columns-board') ? 2 : 1);
       });
     }
 

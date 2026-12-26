@@ -37,7 +37,10 @@ class GameRoom:
     open_started_at = 0        # when its clock started
     open_extra = 0             # seconds added by Extend Time
     open_revealed_left = None  # seconds that were left when the host showed the answer (None = not shown)
-    last_answer = None         # {"seq", "is_correct", "player"} of the last answer
+    last_answer = None         # {"seq", "is_correct", "player", "points", "tile"} of the last answer
+    open_tile = None           # id of the board tile being played (Change Question swaps the
+                               # question for one that is not on the board; the tile stays)
+    tile_results = None        # {tile id: {"player", "is_correct"}}: who played each tile
     # The account that hosts this game (contents/accounts). Question plays are
     # counted against it, and its counts decide which questions are least used.
     # None for a room with no signed-in host: those share the guest counter.
@@ -197,7 +200,27 @@ class GameRoom:
             # Deactivate double points for this player after use
             self.player_tools[effective_player]["double_points"]["active"] = False
 
+        self.open_tile = question['id']
         return question
+
+    def record_tile_result(self, player, is_correct, question_id=None):
+        """
+        Remember who played the open tile, so the board can show who won it.
+
+        Args:
+            player (str): Name of the player the answer is credited to
+            is_correct (bool): Whether the answer was right
+            question_id (str, optional): Tile to use when none was picked from the board
+
+        Returns:
+            str: The id of the tile, or None if there is none
+        """
+        tile = self.open_tile or question_id
+        self.open_tile = None
+        if tile:
+            self.tile_results = {**(self.tile_results or {}),
+                                 tile: {"player": player, "is_correct": bool(is_correct)}}
+        return tile
 
     def get_available_questions(self):
         """

@@ -28,11 +28,6 @@ def test_ping_ok(client):
     assert b"pong" in resp.data
 
 
-def test_health_check_ok(client):
-    resp = client.get("/_ah/health")
-    assert resp.status_code == 200
-
-
 def test_security_headers_present(client):
     resp = client.get("/")
     assert resp.headers.get("X-Content-Type-Options") == "nosniff"

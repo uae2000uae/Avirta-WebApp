@@ -384,6 +384,8 @@ function updateGameBoard() {
                             infos.forEach((info, i) => {
                                 const button = buttons[i];
                                 if (!button) return;
+                                // A played tile shows who won it (P1, P2, ...) and never changes back.
+                                if (button.matches('.is-won, .is-missed')) return;
                                 button.innerHTML = `<strong>${info.points}${info.doubled ? '!' : ''}</strong>`;
                                 button.disabled = info.answered;
                                 button.style.cursor = info.answered ? 'not-allowed' : 'pointer';

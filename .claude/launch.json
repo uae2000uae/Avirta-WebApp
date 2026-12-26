@@ -7,6 +7,13 @@
       "runtimeArgs": ["app.py"],
       "port": 8080,
       "autoPort": true
+    },
+    {
+      "name": "avirta-local",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-Command", "& (Join-Path $env:LOCALAPPDATA 'Avirta/venv/Scripts/python.exe') app.py"],
+      "port": 8080,
+      "autoPort": true
     }
   ]
 }

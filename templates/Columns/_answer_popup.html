@@ -58,7 +58,9 @@
     if (!popup.isConnected) return;
     popup.remove();
     document.removeEventListener('keydown', onKey);
-    if (boardDone && typeof showGameOverModal === 'function') setTimeout(showGameOverModal, 400);
+    document.dispatchEvent(new CustomEvent('avirta:answer-closed'));   // the board plays the outcome
+    // The last tile turns over and the score settles before the game-over message.
+    if (boardDone && typeof showGameOverModal === 'function') setTimeout(showGameOverModal, 1500);
   }
   function reportOpen() { return modal && modal.style.display === 'block'; }
   function openReport() { lastFocus = document.activeElement; modal.style.display = 'block'; modal.querySelector('.confirm-report')?.focus(); }
