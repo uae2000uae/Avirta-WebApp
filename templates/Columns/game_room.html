@@ -16,7 +16,7 @@
 {% endblock %}
 
 {% block content %}
-<div class="page-section columns-board" data-room-id="{{ room.room_id }}" data-player-name="{{ player_name }}" data-is-host="{{ is_host|default('false')|lower }}" data-board-completed="{{ room.is_board_completed()|lower }}" data-board-signature="{{ board_signature }}" data-question-url="{{ url_for('question', room_id=room.room_id) }}">
+<div class="page-section columns-board" data-room-id="{{ room.room_id }}" data-player-name="{{ player_name }}" data-is-host="{{ is_host|default('false')|lower }}" data-board-completed="{{ game_over|lower }}" data-board-signature="{{ board_signature }}" data-question-url="{{ url_for('question', room_id=room.room_id) }}">
     <h1 class="text-center text-nomargin">{{ room.name }}</h1>
 	<p class="visually-hidden" role="status" data-announce="It is {{ current_player }}'s turn."></p>
   <div class="section">
@@ -89,8 +89,9 @@
     {% endif %}
   </div>
 
-  {% if room.is_board_completed() %}
-    {# Board finished: point everyone at the results and offer a rematch. #}
+  {% if game_over %}
+    {# Board finished: the winner pop-up opens by itself (see the script below);
+       this card brings it back once closed, and offers a rematch. #}
     <div class="game-over-card" role="status">
       <i class="fas fa-trophy" aria-hidden="true"></i>
       <p class="game-over-title">{{ bi('All questions answered', 'تمت الإجابة على جميع الأسئلة') }}</p>
@@ -142,6 +143,19 @@
       setTimeout(() => { value.textContent = total; }, length + 300);   // background tabs: land on the score anyway
     }
     document.addEventListener('avirta:answer-closed', play, { once: true });
+  })();
+  {% endif %}
+  {% if game_over %}
+  // The game is finished: the winner pop-up opens by itself, as in The Hive. After
+  // the last answer it waits for the tile to turn over and the score to settle; on
+  // a reload it opens straight away.
+  (function () {
+    const reveal = () => { if (window.AvirtaUI) AvirtaUI.openScores(); };
+    {% if answer_result %}
+    document.addEventListener('avirta:answer-closed', () => setTimeout(reveal, 1500), { once: true });
+    {% else %}
+    document.addEventListener('DOMContentLoaded', reveal);
+    {% endif %}
   })();
   {% endif %}
   const PICK_HOLD_MS = 1000;      // a picked question shows this long (as ui.js holds the host's own pick)
@@ -258,74 +272,6 @@ function setupScrollPositionSaving() {
         localStorage.setItem(scrollKey, window.scrollY);
     }, 1000);
 }
-
-/**
- * Display a game over modal with a button to go to the leaderboard
- */
-function showGameOverModal() {
-    // Create modal elements
-    const modalOverlay = document.createElement('div');
-    modalOverlay.className = 'modal';
-    modalOverlay.id = 'game-over-modal';
-
-    const modalContent = document.createElement('div');
-    modalContent.className = 'modal-content';
-
-    const closeButton = document.createElement('span');
-    closeButton.className = 'close-modal';
-    closeButton.innerHTML = '&times;';
-    closeButton.title = 'Close';
-
-    const messageElement = document.createElement('p');
-    messageElement.innerHTML = 'Game Over! All questions have been answered.<br><span lang="ar" dir="rtl">انتهت اللعبة! تمت الإجابة على جميع الأسئلة.</span>';
-
-    const leaderboardButton = document.createElement('a');
-    leaderboardButton.href = "{{ url_for('leaderboard', room_id=room.room_id) }}";
-    leaderboardButton.className = 'button';
-    leaderboardButton.dataset.scorePopup = '';   // opens over the board (ui.js)
-    leaderboardButton.textContent = 'Go to Leaderboard | عرض النتائج';
-
-    // Assemble the modal
-    modalContent.appendChild(closeButton);
-    modalContent.appendChild(messageElement);
-    modalContent.appendChild(leaderboardButton);
-    modalOverlay.appendChild(modalContent);
-
-    // Add to the document
-    document.body.appendChild(modalOverlay);
-
-    // Display the modal
-    modalOverlay.style.display = 'block';
-
-    // Event listeners for closing the modal
-    closeButton.addEventListener('click', () => {
-        modalOverlay.style.display = 'none';
-        if (modalOverlay.parentNode) {
-            modalOverlay.parentNode.removeChild(modalOverlay);
-        }
-    });
-
-    modalOverlay.addEventListener('click', (event) => {
-        if (event.target === modalOverlay) {
-            modalOverlay.style.display = 'none';
-            if (modalOverlay.parentNode) {
-                modalOverlay.parentNode.removeChild(modalOverlay);
-            }
-        }
-    });
-
-    // Allow closing with Escape key
-    document.addEventListener('keydown', function escapeHandler(event) {
-        if (event.key === 'Escape') {
-            modalOverlay.style.display = 'none';
-            if (modalOverlay.parentNode) {
-                modalOverlay.parentNode.removeChild(modalOverlay);
-            }
-            document.removeEventListener('keydown', escapeHandler);
-        }
-    });
-}
-
 </script>
 
 {% endblock %}

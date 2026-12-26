@@ -63,3 +63,20 @@ def test_admin_look_and_feel_offers_modes_not_themes(client):
     assert "apply_theme" not in body
     assert "Apply Selected Theme" not in body
     assert 'name="primary_color"' not in body
+
+
+def test_every_game_board_has_the_night_sky_and_the_phones_do_not():
+    css = _read("static", "css", "style.css")
+    scope = re.search(r"body\.game:has\(([^)]*)\)::before", css).group(1)
+    boards = {
+        ".columns-board": ("Columns", "game_room.html"),
+        ".columns-question-body": ("Columns", "question.html"),
+        ".quiz-page": ("QuizStage", "play.html"),
+        "#hex_root": ("thehive", "play.html"),
+    }
+    assert {s.strip() for s in scope.split(",")} == set(boards)
+    for selector, path in boards.items():
+        assert selector[1:] in _read("templates", *path)
+    assert "quiz-page" in _read("templates", "Fastest", "play.html")
+    phone = _read("templates", "Player", "play.html")
+    assert not any(selector[1:] in phone for selector in boards)

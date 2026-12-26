@@ -482,8 +482,6 @@
     if (!link || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
     setGameMenu(false);
-    var modal = link.closest('#game-over-modal');   // the board's game-over pop-up
-    if (modal) modal.remove();
     openScorePopup(link, true);
   });
   // Arrived with ?scores=1 (after giving points, or from an old scores
@@ -696,7 +694,7 @@
     if (hive && document.getElementById('hex_root')) {
       if (store.once('avirta-entered:' + path)) {
         sfx('start');
-        cascade(hive.querySelectorAll('.cell'), function (el, n) { return Math.floor(n / 5) + (n % 5); });
+        cascade(hive.querySelectorAll('.cell'), function (el, n) { return (Math.floor(n / 5) + (n % 5)) * 2; });
       }
       var opts = document.getElementById('options_container');
       if (opts) {
@@ -757,13 +755,6 @@
         setTimeout(function () { sfx('win'); celebrate(); }, 250);
       }
     }
-
-    // Game over pop-up on the board.
-    new MutationObserver(function (list) {
-      list.forEach(function (m) {
-        m.addedNodes.forEach(function (n) { if (n.id === 'game-over-modal') sfx('complete'); });
-      });
-    }).observe(document.body, { childList: true });
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

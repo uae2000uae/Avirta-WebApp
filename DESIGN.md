@@ -12,7 +12,7 @@ Avirta is a bilingual (English and Arabic) web app for live quiz games: Knowledg
 
 1. **Depth without shadows.** Layers are tonal: `bg` < `surface` < `raised`. Edges are 1px hairlines (`line`) drawn as inset outlines so they never add size, plus a lighter top edge (`line-hi`). There are no drop shadows anywhere; the stylesheet's tests reject `box-shadow`, `text-shadow` and `drop-shadow`.
 2. **Brass is for the main thing.** The brass gradient (`grad-1` → `grad-2`, 135°) marks only the primary action, chosen chips and selected states. Everything else is `raised` or `surface`.
-3. **Interaction = edge colour + a soft wash.** Hover and selection change the outline to `accent-1` and add a `tint` or `tint-2` wash. Nothing darkens, insets or scales. The Knowledge Columns board is the exception: its tiles lift, turn and swing (see Columns Board).
+3. **Interaction = edge colour + a soft wash.** Hover and selection change the outline to `accent-1` and add a `tint` or `tint-2` wash. Nothing darkens, insets or scales. The Knowledge Columns board and The Hive are the exceptions: their tiles and cells lift, turn and swing (see Columns Board and Hive Cell).
 4. **One text size for forms.** Body text, labels, hints, inputs, buttons and chips are all 16px (`body`) with 1.6 line height. Smaller sizes are for badges, counts and the footer only.
 5. **Readable everywhere.** Text is 4.5:1 or better on its background in both themes; control edges use `line-strong` (3:1). Text on brass is always `on-accent`, never grey. Text on `success` or `danger` fills is `on-status`.
 6. **Game geometry is frozen.** Board sizes, spacing and radii marked `[frozen]` in the stylesheet never change; only colours may. The Knowledge Columns host screens have their own compact layout (`style.css` 7.9.1), sized to fit one phone screen.
@@ -51,7 +51,7 @@ One family: **Cairo**, which covers Latin and Arabic. Regular (400) for text, Bo
 
 - Space runs on a 5px rhythm: `s-1` 5 · `s-2` 10 · `s-3` 15 · `s-4` 20 · `s-5` 30 · `s-6` 60. Card padding `s-4`; gaps between chips and tiles `s-2`.
 - Radius: `r-2` (4px) buttons and tiles, `r-3` (5px) form cards, `r-4` (8px) inputs and alerts, `r-6` (14px) content cards, `r-pill` chips, tabs and badges.
-- Motion: one curve, `cubic-bezier(.2, .7, .2, 1)`, three durations: 120ms (hover), 200ms (panels), 320ms (page-level). Elegant and brief: answers lift (correct) or shake once (wrong), pages cross-fade with the logo making a half turn, a win gets rays, a trophy spring and confetti. Nothing loops except the loading spin and, on the Knowledge Columns host screens, the slow night sky, the lamp on the player whose turn it is and the glint across the board. Everything turns off under `prefers-reduced-motion`.
+- Motion: one curve, `cubic-bezier(.2, .7, .2, 1)`, three durations: 120ms (hover), 200ms (panels), 320ms (page-level). Elegant and brief: answers lift (correct) or shake once (wrong), pages cross-fade with the logo making a half turn, a win gets rays, a trophy spring and confetti. Nothing loops except the loading spin, the slow night sky behind every game board, the Hive's team pulse and, on the Knowledge Columns host screens, the lamp on the player whose turn it is and the glint across the board. Everything turns off under `prefers-reduced-motion`.
 
 ## Iconography and logo
 
@@ -273,13 +273,15 @@ Source: `.badge`, `.ai-badge`, `.ai-stamp` in static/css/style.css.
 
 ### Columns Board
 
-"Midnight, alive": the host's Knowledge Columns board and question, the same brand with depth and motion. The players' phones and the other games do not use it.
+"Midnight, alive": the host's Knowledge Columns board and question, the same brand with depth and motion. The players' phones and the other games do not use it, apart from the backdrop.
 
 - **One screen.** At 375 × 667 the scores and the whole board fit without scrolling, up to 8 players and 10 questions a category; sideways, `ui.js` scales the stage to fit. Tiles grow into the height that is left and stop at 56px.
 - **Scores**: one chip a player with a badge (P1, P2 …) in turn order. The current turn has the brass badge, a 2px `accent-1` edge and a slow lamp.
 - **Tiles**: the brass gradient with a painted 4px lip (a darker `grad-2`), never a shadow. Played: flat, showing the winner's badge in `accent-ink`, or a dash when nobody won it.
 - **Motion**: tiles are dealt once a room; the picked tile lifts while the others fade; it turns over into the question card, which turns again to show the result; when the result closes, the tile turns to its winner, the points fly up and the score counts to them. Only the winner's score waits for the popup, and the page always lands on the real numbers.
-- **Backdrop**: stars and a turning astrolabe in `accent-1`, fainter in light mode. Decorative, behind everything.
+- **The end**: the winner popup opens by itself, as in The Hive. The last answer's result closes after 6 seconds (touching it keeps it open until Continue), its tile and score settle, then the winner shows.
+- **Tools**: once the answer is showing or time is up, the tools stay in place, shaded with a dashed edge, and cannot be used (`lockQuestionTools` in `script.js`). A slash means a tool is spent; shading alone means not now.
+- **Backdrop**: stars and a turning astrolabe in `accent-1`, fainter in light mode. Decorative, behind everything, and the same on every game board (Columns, The Hive, Fastest, Survival, The Ladder, Photo Wall), never on the players' phones.
 - The page-to-page card turn uses cross-document view transitions; browsers without them simply change page.
 
 Source: `style.css` 7.9.1; `templates/Columns/game_room.html`, `question.html`.
@@ -291,9 +293,10 @@ A Hive board cell: a hexagon with a point value, lit from the top-left for depth
 - Unclaimed: `tile` (the primary button brass) with `on-accent` numbers. Claimed: `team-a` (Blue) or `team-b` (Red) with white numbers. Bold numbers.
 - The cell whose question is open: a `select` ring inside the hexagon. The team name box of the team whose turn it is: a 3px border in that team's colour, 2px out.
 - Depth uses gradient layers (a light top, a shaded bottom), never shadows. The current team's cells pulse with its edges; on a win the winner's colour holds.
-- Game geometry is frozen: change colours only.
+- Game geometry is frozen: change colours only. The Columns look (lips, brass card edge, dimmed cells) was tried here and rejected; the Hive keeps its own.
+- Motion only: cells spin in once a room; the picked cell lifts and the question card swings out of it; a right answer turns the cell over into the team's colour and sends a light through the cells it links to; a wrong one shakes. Cells animate with `scale`, `rotate` and `translate`, because their `transform` holds the layout.
 
-Source: `#hex_root .cell` in static/css/style.css; `templates/thehive/play.html`.
+Source: `style.css` 7.5 (look) and 7.9.2 (motion); `#hex_root .cell` in static/css/style.css; `templates/thehive/play.html`.
 
 ## Notes
 

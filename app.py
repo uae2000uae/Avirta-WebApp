@@ -808,6 +808,13 @@ def board_signature(game_room):
     return f"{game_room.current_player}|{len(getattr(game_room, 'answered_questions', ()))}|{int(doubled)}"
 
 
+def columns_game_over(game_room):
+    """Every question is played and the last answer is in. Picking a question already
+    marks its tile as played, so the last one must also be off the table."""
+    return (bool(game_room.board) and game_room.is_board_completed()
+            and not getattr(game_room, 'open_question', None))
+
+
 def player_scores(game_room):
     """The players in turn order with their live scores, for the Knowledge Columns
     board. The badge (P1, P2, ...) also marks the tiles each player has won."""
@@ -1007,6 +1014,7 @@ def game_room(room_id):
         answer_result=pop_answer_result(room_id, game_room),
         player_scores=player_scores(game_room),
         tile_marks=tile_marks(game_room),
+        game_over=columns_game_over(game_room),
         board_signature=board_signature(game_room)
     )
 

@@ -136,9 +136,8 @@
                       : k === 'w' ? document.querySelector('button[value="incorrect"]') : null;
             if (btn) { e.preventDefault(); document.removeEventListener('keydown', onKey); btn.click(); }
         });
-        // No tools once the answer is out.
-        const tray = document.getElementById('tools-tray');
-        if (tray) tray.hidden = true;
+        // The tools stay in view, shaded: none can be used once the answer is out.
+        lockQuestionTools();
     }
 </script>
 

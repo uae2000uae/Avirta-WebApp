@@ -254,9 +254,51 @@
     // first draw, and not when the same update ends the game: the win music plays).
     const owners = state.grid.map(c => c.state === teamA || c.state === teamB ? c.state : '');
     if (lastOwners && !state.winner && owners.some((o, i) => o && !lastOwners[i]) && window.AvirtaSFX) AvirtaSFX.play('claim');
+    // ...and a light runs from it through the team's linked cells.
+    if (lastOwners && !state.winner) owners.forEach((o, i) => { if (o && !lastOwners[i]) lightLinked(cells, owners, i); });
     lastOwners = owners;
 
     if (state.winner) showWinner(state.winner);
+  }
+
+  /* ---- Motion (style.css 7.9.2). It only decorates: the state is already drawn. */
+  const stillMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // The cells touching a cell (as HexGameRoom.neighbors on the server).
+  function neighbours(i) {
+    const row = Math.floor(i / 5), col = i % 5, side = row % 2 ? 1 : -1;
+    return [[row, col - 1], [row, col + 1], [row - 1, col], [row + 1, col], [row - 1, col + side], [row + 1, col + side]]
+      .filter(([r, c]) => r >= 0 && r < 5 && c >= 0 && c < 5).map(([r, c]) => r * 5 + c);
+  }
+
+  function lightLinked(cells, owners, start) {
+    const steps = new Map([[start, 0]]), queue = [start];
+    while (queue.length) {
+      const at = queue.shift();
+      neighbours(at).forEach(n => {
+        if (owners[n] === owners[start] && !steps.has(n)) { steps.set(n, steps.get(at) + 1); queue.push(n); }
+      });
+    }
+    steps.forEach((step, i) => {
+      if (cells[i].classList.contains('is-answered')) return;     // it is turning over itself
+      cells[i].style.setProperty('--d', step);
+      cells[i].classList.add('is-linked');
+      setTimeout(() => cells[i].classList.remove('is-linked'), 700 + step * 110);
+    });
+  }
+
+  // The question card swings out of the picked cell.
+  function dealCard(cell) {
+    const card = document.querySelector('#hex_root .question-section');
+    if (stillMotion || !cell || !card || !card.animate) return;
+    const from = cell.getBoundingClientRect(), to = card.getBoundingClientRect();
+    const zoom = to.width / card.offsetWidth || 1;   // the landscape fit scales the whole stage
+    const x = (from.left + from.width / 2 - to.left - to.width / 2) / zoom;
+    const y = (from.top + from.height / 2 - to.top - to.height / 2) / zoom;
+    card.animate([
+      { opacity: .3, transform: `translate(${x}px, ${y}px) perspective(1200px) rotateY(-120deg) scale(${from.width / to.width})` },
+      { opacity: 1, transform: 'translate(0, 0) perspective(1200px) rotateY(0deg) scale(1)' }
+    ], { duration: 560, easing: 'cubic-bezier(.2, .7, .2, 1)' });
   }
 
   /* ---- Winner: a team linked its two edges ---------------------------- */
@@ -394,6 +436,7 @@
     document.getElementById('feedback').textContent = '';
     document.getElementById('next_container').hidden = true;
     startTimer(wait);
+    dealCard(lastCell);
     if (typeof remaining === 'number' && remaining < HIVE_SECONDS) { secondsLeft = Math.max(1, remaining); showSeconds(); }
   }
 

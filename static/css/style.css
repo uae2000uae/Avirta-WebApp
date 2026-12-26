@@ -2208,6 +2208,11 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
     border-radius: 2px; background: currentColor; transform: rotate(-35deg);
 }
 .tool-icon.is-used + .tool-caption { opacity: .5; }     /* used: faded, the words stay whole */
+/* Cannot be used right now (the answer is showing, time is up): shaded, with no
+   slash, so it does not read as spent. The host's tray is locked as a whole. */
+.tools-tray.is-locked .tool-icon, .tool-icon:disabled:not(.is-used) { color: var(--muted); background: var(--surface); outline: 1px dashed var(--line-strong); }
+.tools-tray.is-locked .tool-icon-badge, .tool-icon:disabled:not(.is-used) .tool-icon-badge { color: var(--surface); background: var(--muted); }
+.tools-tray.is-locked .tool-caption, .tool-icon:disabled:not(.is-used) + .tool-caption { opacity: .5; }
 @media (prefers-reduced-motion: reduce) { .tool-icon, .tool-icon:hover:not(:disabled) { transition: none; transform: none; } }
 
 /* Report flag */
@@ -2916,11 +2921,12 @@ a.feature:hover .button { background: var(--veil-2), var(--accent); }
    The board, the live scores and the question card. Compact: a phone held
    upright shows the scores and the whole board on one screen; tiles grow to
    use the height that is left and stop at 56px. Depth is painted (a darker
-   lip under each tile), never a shadow. Everything is scoped to the host's
-   Columns screens, so the players' phones and the other games are untouched. */
+   lip under each tile), never a shadow. Scoped to the host's Columns screens;
+   only the night sky is shared with the other game boards. */
 
-/* The night sky: slow stars and a turning astrolabe behind the game. */
-body.game:has(.columns-board, .columns-question-body)::before {
+/* The night sky: slow stars and a turning astrolabe behind every game board
+   (Columns, The Hive, and the .quiz-page games). Not on the players' phones. */
+body.game:has(.columns-board, .columns-question-body, .quiz-page, #hex_root)::before {
     content: ""; position: fixed; inset: -200px; z-index: -1; pointer-events: none; opacity: .5;
     background:
         radial-gradient(var(--text) 1px, transparent 1.6px) 20px 30px / 190px 170px,
@@ -2928,8 +2934,8 @@ body.game:has(.columns-board, .columns-question-body)::before {
         radial-gradient(var(--muted) 1px, transparent 1.5px) 60px 10px / 130px 210px;
     animation: sky-drift 90s linear infinite;
 }
-:root:not([data-theme="dark"]) body.game:has(.columns-board, .columns-question-body)::before { opacity: .22; }
-body.game:has(.columns-board, .columns-question-body)::after {
+:root:not([data-theme="dark"]) body.game:has(.columns-board, .columns-question-body, .quiz-page, #hex_root)::before { opacity: .22; }
+body.game:has(.columns-board, .columns-question-body, .quiz-page, #hex_root)::after {
     content: ""; position: fixed; top: 54%; left: 50%; z-index: -1; pointer-events: none;
     width: min(140vmin, 980px); aspect-ratio: 1; translate: -50% -50%; opacity: .15;
     background: var(--accent-1);
@@ -3109,6 +3115,29 @@ html:not(.fit-stage) .columns-board { min-height: calc(100vh - 32px - 2 * var(--
     .columns-board .question-button:hover:not(:disabled), .columns-board .question-button:active:not(:disabled),
     .columns-board button.question-button.is-picked, .columns-question-body .option-button:hover { transform: none; }
     .score-chip > .score-gain { animation: none; }
+}
+
+/* 7.9.2 The Hive: motion ----------------------------------------------------
+   Movement only: the hive's look (7.5) stays as it is. The cells' transform
+   holds the layout, so they move with scale, rotate and translate. */
+#hex_root .cell { transition: background-color var(--t-2) var(--ease), scale var(--t-2) var(--ease); }
+#hex_root:not(.hive-won) .cell[aria-disabled="false"]:not(.is-selected):hover { z-index: 1; scale: 1.08; }
+#hex_root .cell.is-selected { z-index: 2; scale: 1.16; }                   /* the pick lifts */
+/* The answer: the cell turns over into the team's colour, or shakes. */
+#hex_root .cell.is-answered { animation: hive-claim 560ms var(--ease) backwards; }
+#hex_root .cell.is-answered.is-wrong { animation: hive-miss 460ms ease-in-out; }
+@keyframes hive-claim { 0% { rotate: y -180deg; scale: 1.4; } 100% { rotate: y 0deg; scale: 1.16; } }
+@keyframes hive-miss { 20%, 60% { translate: -4px 0; } 40%, 80% { translate: 4px 0; } }
+/* A new cell sends a light through every cell of the team it is linked to. */
+#hex_root .cell.is-linked { animation: hive-link 640ms var(--ease) calc(var(--d, 0) * 110ms) backwards; }
+@keyframes hive-link { 40% { filter: brightness(1.6); scale: 1.1; } }
+/* The first view: the cells spin in one after another. */
+#hex_root .cell.enter { animation: hive-deal 420ms var(--ease) backwards; animation-delay: calc(var(--i, 0) * 24ms); }
+@keyframes hive-deal { from { opacity: .35; scale: .25; rotate: -120deg; } }
+#hex_root .answer-option.enter { animation: answer-rise 420ms var(--ease) backwards; animation-delay: calc(var(--i, 0) * 60ms); }
+#hex_root .timer-pulsating { animation: timer-beat 1s var(--ease) infinite; }
+@media (prefers-reduced-motion: reduce) {
+    #hex_root .cell, #hex_root .cell:hover, #hex_root .cell.is-selected { scale: none !important; }
 }
 
 /* 7.10 Question Bank dashboard (templates/_charts.html, static/js/charts.js).

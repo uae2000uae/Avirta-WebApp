@@ -111,3 +111,42 @@ def test_an_answer_with_an_apostrophe_can_be_clicked(client, room):
         "QMC", 100, type="multiple_choice", options=["I'm Lovin' It", "Just Do It"]))
     body = client.get(f"/question/{ROOM}").get_data(as_text=True)
     assert 'data-answer="I&#39;m Lovin&#39; It" onclick="submitAnswer(this.dataset.answer, this)"' in body
+
+
+def test_tools_are_locked_not_hidden_once_the_answer_shows(client, room):
+    app_module.set_open_question(room, question("Q100", 100))
+    body = client.get(f"/question/{ROOM}").get_data(as_text=True)
+    assert 'id="tools-tray"' in body and "lockQuestionTools();" in body
+    script = client.get("/static/js/script.js").get_data(as_text=True)
+    assert "tray.hidden" not in body and "tray.hidden" not in script
+
+
+REVEAL = "AvirtaUI.openScores()"
+
+
+def test_the_winner_opens_by_itself_when_the_game_is_finished(client, room):
+    play(client, room, 200, "correct")
+    assert REVEAL not in board(client)                 # one question left
+    play(client, room, 100, "incorrect")
+    last = board(client)
+    assert 'data-board-completed="true"' in last and REVEAL in last
+    assert "'avirta:answer-closed', () => setTimeout(reveal" in last    # after the last result
+    again = board(client)                              # a reload shows it straight away
+    assert "'DOMContentLoaded', reveal" in again and 'id="answer-popup"' not in again
+    popup = client.get(f"/leaderboard/{ROOM}?popup=1").get_data(as_text=True)
+    assert re.search(r'class="winner-name"[^>]*>Host<', popup)
+    assert "showGameOverModal" not in last             # no step in between
+
+
+def test_the_winner_waits_for_the_last_answer(client, room):
+    play(client, room, 200, "correct")
+    client.post("/select_question", headers={"X-CSRFToken": token(client)}, data={
+        "category_id": "cars", "points": 100, "acting_player": room.current_player})
+    assert room.is_board_completed()                   # its tile already counts as played
+    body = board(client)
+    assert 'data-board-completed="false"' in body and REVEAL not in body
+
+
+def test_a_room_without_questions_has_no_winner(client, room):
+    room.board = {}
+    assert REVEAL not in board(client)

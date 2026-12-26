@@ -52,15 +52,16 @@
   const popup = document.getElementById('answer-popup');
   const modal = document.getElementById('report-modal');
   const boardDone = document.querySelector('.page-section')?.dataset.boardCompleted === 'true';
-  let lastFocus = null;
+  const LAST_ANSWER_MS = 6000;     // the last answer of the game closes by itself after this
+  let lastFocus = null, autoClose = null;
 
   function closePopup() {
     if (!popup.isConnected) return;
+    clearTimeout(autoClose);
     popup.remove();
     document.removeEventListener('keydown', onKey);
-    document.dispatchEvent(new CustomEvent('avirta:answer-closed'));   // the board plays the outcome
-    // The last tile turns over and the score settles before the game-over message.
-    if (boardDone && typeof showGameOverModal === 'function') setTimeout(showGameOverModal, 1500);
+    // The board plays the outcome, then shows the winner if the game is over.
+    document.dispatchEvent(new CustomEvent('avirta:answer-closed'));
   }
   function reportOpen() { return modal && modal.style.display === 'block'; }
   function openReport() { lastFocus = document.activeElement; modal.style.display = 'block'; modal.querySelector('.confirm-report')?.focus(); }
@@ -75,6 +76,14 @@
   });
   document.addEventListener('keydown', onKey);
   document.addEventListener('DOMContentLoaded', () => popup.querySelector('[data-close-answer]')?.focus());
+
+  // The last answer leads to the winner without a click. Touching the popup
+  // (scrolling the explanation, reporting) keeps it open until Continue.
+  if (boardDone) {
+    autoClose = setTimeout(closePopup, LAST_ANSWER_MS);
+    ['pointerdown', 'wheel', 'keydown'].forEach(type =>
+      popup.addEventListener(type, () => clearTimeout(autoClose), { passive: true }));
+  }
 
   if (!modal) return;
   document.getElementById('report-btn')?.addEventListener('click', openReport);

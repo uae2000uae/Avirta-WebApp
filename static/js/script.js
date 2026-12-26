@@ -57,6 +57,18 @@ function initializeGameInterface() {
 }
 
 /**
+ * Knowledge Columns: shade the helping tools and stop them being used, once the
+ * answer is showing or time is up. The whole tray is locked, not each button, so
+ * a button that is updated or added afterwards (a player joins) is locked too.
+ */
+function lockQuestionTools() {
+    const tray = document.getElementById('tools-tray');
+    if (!tray) return;
+    tray.inert = true;
+    tray.classList.add('is-locked');
+}
+
+/**
  * Set up a timer for answering questions
  */
 function setupQuestionTimer() {
@@ -164,8 +176,7 @@ function setupQuestionTimer() {
             note.textContent = "Time's up | انتهى الوقت";
             timerDisplay.after(note);
             document.querySelectorAll('.option-button, #show-answer-btn').forEach(b => { b.disabled = true; });
-            const tray = document.getElementById('tools-tray');
-            if (tray) tray.hidden = true;
+            lockQuestionTools();
 
             setTimeout(function () {
                 if (form) {
