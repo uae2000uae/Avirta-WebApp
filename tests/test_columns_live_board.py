@@ -87,6 +87,15 @@ def test_the_outcome_handed_to_the_animation_matches_the_answer(client, room):
     assert "const outcome" not in board(client)        # once only, like the popup
 
 
+def test_double_points_leaves_every_tile_in_its_place(client, room):
+    play(client, room, 200, "incorrect")
+    room.board["cars"][150] = [question("Q150", 150)]
+    order = lambda: re.findall(r'data-question-id="(\w+)"', board(client))
+    before = order()
+    room.player_tools[room.current_player]["double_points"]["active"] = True
+    assert "300!" in board(client) and order() == before == ["Q200", "Q150", "Q100"]
+
+
 def test_a_player_who_left_keeps_the_win_without_a_badge(client, room):
     play(client, room, 200, "correct")
     room.players.remove("Host")

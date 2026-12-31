@@ -33,6 +33,11 @@
 
     {# Game card and scoreboard, then the stage: stacked in portrait, side by side otherwise. #}
     <div class="quiz-body">
+        {% if room.GAME_KEY == 'photowall' %}
+        {# While a tile is being picked: the scores in a strip above the wall, as on
+           the Knowledge Columns board, so the wall has the whole width. #}
+        <ul class="score-strip" id="stage-strip" aria-label="Players and scores" hidden></ul>
+        {% endif %}
         {# The side column, first: the room card on top of the scoreboard. It sits
            left of the stage on wide screens and above it in portrait. #}
         <div class="quiz-side">

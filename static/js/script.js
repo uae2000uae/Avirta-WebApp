@@ -181,7 +181,10 @@ function setupQuestionTimer() {
             setTimeout(function () {
                 if (form) {
                     // Multiple choice or true/false: send it with no answer (counts as wrong).
-                    form.submit();
+                    // Not if an option was clicked just before the clock ran out.
+                    if (form.dataset.sent) return;
+                    form.dataset.sent = '1';
+                    if (form.requestSubmit) form.requestSubmit(); else form.submit();
                 } else if (showAnswerBtn && evaluateForm) {
                     // Written answer: mark it wrong.
                     const incorrectButton = evaluateForm.querySelector('button[value="incorrect"]');

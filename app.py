@@ -6,6 +6,7 @@ access and play the game through a web browser.
 """
 
 from flask import Flask, render_template, request, redirect, url_for, session, flash, make_response, send_file, jsonify, current_app
+from flask.sessions import SecureCookieSessionInterface
 import os
 import sys
 import tempfile
@@ -82,6 +83,22 @@ app.config.update(
     SESSION_COOKIE_SAMESITE='Lax',
     SESSION_COOKIE_SECURE=_on_cloud_run and not _force_insecure,
 )
+
+
+class _SessionCookies(SecureCookieSessionInterface):
+    """Renew a signed-in visitor's cookie on page loads only.
+
+    The game screens check the server every second. Flask would send the session
+    cookie back with each of those replies, and a late one would undo what an
+    answer had just saved in the session."""
+
+    def should_set_cookie(self, app, session):
+        if session.modified:
+            return True
+        return super().should_set_cookie(app, session) and request.headers.get('Sec-Fetch-Dest') == 'document'
+
+
+app.session_interface = _SessionCookies()
 
 
 @app.after_request
@@ -914,38 +931,35 @@ def settle_answer(room_id, game_room, question, player, answer=None, is_correct=
     return is_correct
 
 
-def finish_answer(room_id, game_room, player, is_correct):
+def finish_answer(room_id):
     """After an answer: send this screen back to the board, where it shows the
     result in a popup (once)."""
     session.pop('current_question', None)
     session.pop('acting_player', None)
-    session['answer_result'] = {'room_id': room_id, 'is_correct': bool(is_correct), 'player': player}
     return redirect(url_for('game_room', room_id=room_id))
 
 
 def pop_answer_result(room_id, game_room):
-    """The result popup's content, or None. Shown once: a reload won't repeat it."""
-    pending = session.pop('answer_result', None)
-    if pending and pending.get('room_id') != room_id:
-        pending = None
-    # An answer given from a player's phone shows here too, once per screen.
+    """The result popup's content, or None. Shown once per screen: a reload won't
+    repeat it. The verdict is always the one the score was counted from, kept in the
+    room, whether the answer came from this screen or a player's phone. It is never
+    kept in the session, where an older cookie could bring back another answer's."""
+    session.pop('answer_result', None)          # left by an earlier version
     last = getattr(game_room, 'last_answer', None)
-    if last and session.get('answer_seen') != [room_id, last['seq']]:
-        session['answer_seen'] = [room_id, last['seq']]
-        pending = pending or last
-    if not pending:
+    if not last or session.get('answer_seen') == [room_id, last['seq']]:
         return None
+    session['answer_seen'] = [room_id, last['seq']]
     qm = getattr(game_room, 'question_manager', None)
     question = None
     if qm and qm.questions and qm.current_question_index >= 0:
         question = qm.questions[qm.current_question_index]
     question = question or {}
     return {
-        'is_correct': pending.get('is_correct', False),
-        'player': pending.get('player', ''),
+        'is_correct': last.get('is_correct', False),
+        'player': last.get('player', ''),
         # What the board plays once the popup closes: the tile turning over, the points won.
-        'points': (last or {}).get('points', 0),
-        'tile': (last or {}).get('tile') or '',
+        'points': last.get('points', 0),
+        'tile': last.get('tile') or '',
         'question_id': question.get('id', ''),
         'question': question.get('question', ''),
         'answer': question.get('correct_answer', ''),
@@ -1183,10 +1197,10 @@ def answer_question():
         return redirect(url_for('game_room', room_id=room_id))
 
     effective_player = answering_player(game_room, question, player_name, acting_player)
-    is_correct = settle_answer(room_id, game_room, question, effective_player, answer=request.form.get('answer'))
+    settle_answer(room_id, game_room, question, effective_player, answer=request.form.get('answer'))
 
     # Back to the board, which shows the result in a popup.
-    return finish_answer(room_id, game_room, effective_player, is_correct)
+    return finish_answer(room_id)
 
 @app.route('/reveal_open_answer', methods=['POST'])
 def reveal_open_answer():
@@ -1231,11 +1245,11 @@ def evaluate_answer():
         return redirect(url_for('game_room', room_id=room_id))
 
     effective_player = answering_player(game_room, question, player_name, acting_player)
-    is_correct = settle_answer(room_id, game_room, question, effective_player,
-                               is_correct=request.form.get('evaluation') == 'correct', evaluator=player_name)
+    settle_answer(room_id, game_room, question, effective_player,
+                  is_correct=request.form.get('evaluation') == 'correct', evaluator=player_name)
 
     # Back to the board, which shows the result in a popup.
-    return finish_answer(room_id, game_room, effective_player, is_correct)
+    return finish_answer(room_id)
 
 @app.route('/result/<room_id>')
 def result(room_id):

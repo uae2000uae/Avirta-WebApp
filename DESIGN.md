@@ -51,7 +51,7 @@ One family: **Cairo**, which covers Latin and Arabic. Regular (400) for text, Bo
 
 - Space runs on a 5px rhythm: `s-1` 5 · `s-2` 10 · `s-3` 15 · `s-4` 20 · `s-5` 30 · `s-6` 60. Card padding `s-4`; gaps between chips and tiles `s-2`.
 - Radius: `r-2` (4px) buttons and tiles, `r-3` (5px) form cards, `r-4` (8px) inputs and alerts, `r-6` (14px) content cards, `r-pill` chips, tabs and badges.
-- Motion: one curve, `cubic-bezier(.2, .7, .2, 1)`, three durations: 120ms (hover), 200ms (panels), 320ms (page-level). Elegant and brief: answers lift (correct) or shake once (wrong), pages cross-fade with the logo making a half turn, a win gets rays, a trophy spring and confetti. Nothing loops except the loading spin, the slow night sky behind every game board, the Hive's team pulse and, on the Knowledge Columns host screens, the lamp on the player whose turn it is and the glint across the board. Everything turns off under `prefers-reduced-motion`.
+- Motion: one curve, `cubic-bezier(.2, .7, .2, 1)`, three durations: 120ms (hover), 200ms (panels), 320ms (page-level). Elegant and brief: answers lift (correct) or shake once (wrong), pages cross-fade with the logo making a half turn, a win gets rays, a trophy spring and confetti. Nothing loops except the loading spin, the slow night sky behind every game board and the Hive's team pulse. Everything turns off under `prefers-reduced-motion`.
 
 ## Iconography and logo
 
@@ -273,11 +273,11 @@ Source: `.badge`, `.ai-badge`, `.ai-stamp` in static/css/style.css.
 
 ### Columns Board
 
-"Midnight, alive": the host's Knowledge Columns board and question, the same brand with depth and motion. The players' phones and the other games do not use it, apart from the backdrop.
+"Midnight, alive": the host's Knowledge Columns board and question, the same brand with depth and motion. The players' phones and the other games do not use it, apart from the backdrop. It must stay light to draw: nothing on the board loops, sweeps or blends, and only the backdrop moves by itself.
 
 - **One screen.** At 375 × 667 the scores and the whole board fit without scrolling, up to 8 players and 10 questions a category; sideways, `ui.js` scales the stage to fit. Tiles grow into the height that is left and stop at 56px.
-- **Scores**: one chip a player with a badge (P1, P2 …) in turn order. The current turn has the brass badge, a 2px `accent-1` edge and a slow lamp.
-- **Tiles**: the brass gradient with a painted 4px lip (a darker `grad-2`), never a shadow. Played: flat, showing the winner's badge in `accent-ink`, or a dash when nobody won it.
+- **Scores**: one chip a player with a badge (P1, P2 …) in turn order. The current turn has the brass badge and a 2px `accent-1` edge.
+- **Tiles and answers**: the plain flat buttons (`r-3`, brass gradient tiles, `raised` answers), no painted lip. Played: muted, showing the winner's badge in `accent-ink`, or a dash when nobody won it.
 - **Motion**: tiles are dealt once a room; the picked tile lifts while the others fade; it turns over into the question card, which turns again to show the result; when the result closes, the tile turns to its winner, the points fly up and the score counts to them. Only the winner's score waits for the popup, and the page always lands on the real numbers.
 - **The end**: the winner popup opens by itself, as in The Hive. The last answer's result closes after 6 seconds (touching it keeps it open until Continue), its tile and score settle, then the winner shows.
 - **Tools**: once the answer is showing or time is up, the tools stay in place, shaded with a dashed edge, and cannot be used (`lockQuestionTools` in `script.js`). A slash means a tool is spent; shading alone means not now.
@@ -285,6 +285,14 @@ Source: `.badge`, `.ai-badge`, `.ai-stamp` in static/css/style.css.
 - The page-to-page card turn uses cross-document view transitions; browsers without them simply change page.
 
 Source: `style.css` 7.9.1; `templates/Columns/game_room.html`, `question.html`.
+
+### Photo Wall
+
+- While a tile is being picked, the host's screen has the Columns Board layout: the same score chips in turn order on top, then the wall across the full width, with the same column headings (14 to 18px, smaller only when a word does not fit). `quizstage.js` sets `.on-wall`.
+- Tiles are compact: two lines, the points under the code, about 41px high.
+- With a photo open, the scores slide out and the question card takes the width.
+
+Source: `style.css` 7.9.1 (`.on-wall`); `drawStrip` and `drawWall` in static/js/quizstage.js.
 
 ### Hive Cell
 

@@ -194,7 +194,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
                 // Always update the game board if we're on the game room page
                 if (window.location.pathname.includes('/game_room/') && typeof updateGameBoard === 'function') {
-                    updateGameBoard();
+                    updateGameBoard(data);          // this same reply: no second request
                 }
 
                 // Check if the game has ended via latest_events
@@ -277,8 +277,9 @@ window.addEventListener('pageshow', function (e) {
     if (e.persisted) boardFrozen = false;   // came back with the browser's Back button
 });
 
-// Game board update function (only used in game_room.html)
-function updateGameBoard() {
+// Game board update function (only used in game_room.html). Give it the reply of
+// /api/game_updates when there is one; without it, it asks the server itself.
+function updateGameBoard(latest) {
     if (boardFrozen) return;
     const gameRoomSection = document.querySelector('.page-section');
     if (!gameRoomSection) return;
@@ -286,8 +287,7 @@ function updateGameBoard() {
     const roomId = gameRoomSection.dataset.roomId || '';
     if (!roomId) return;
 
-    fetch(`/api/game_updates/${roomId}`)
-        .then(response => response.json())
+    (latest ? Promise.resolve(latest) : fetch(`/api/game_updates/${roomId}`).then(response => response.json()))
         .then(data => {
             if (boardFrozen) return;   // a question was picked while this poll was in flight
             if (data.available_questions) {
@@ -386,11 +386,16 @@ function updateGameBoard() {
                                 if (!button) return;
                                 // A played tile shows who won it (P1, P2, ...) and never changes back.
                                 if (button.matches('.is-won, .is-missed')) return;
-                                button.innerHTML = `<strong>${info.points}${info.doubled ? '!' : ''}</strong>`;
-                                button.disabled = info.answered;
-                                button.style.cursor = info.answered ? 'not-allowed' : 'pointer';
-                                button.classList.toggle('doubled', info.doubled);
-                                button.title = info.doubled ? 'Double Points Active!' : '';
+                                // This runs every second: touch only a tile that changed, so
+                                // the board is not drawn again for nothing.
+                                const label = `${info.points}${info.doubled ? '!' : ''}`;
+                                if (button.textContent.trim() !== label) button.innerHTML = `<strong>${label}</strong>`;
+                                if (button.disabled !== !!info.answered) button.disabled = !!info.answered;
+                                const cursor = info.answered ? 'not-allowed' : 'pointer';
+                                if (button.style.cursor !== cursor) button.style.cursor = cursor;
+                                if (button.classList.contains('doubled') !== !!info.doubled) button.classList.toggle('doubled', !!info.doubled);
+                                const title = info.doubled ? 'Double Points Active!' : '';
+                                if (button.title !== title) button.title = title;
                             });
                         }
                     }

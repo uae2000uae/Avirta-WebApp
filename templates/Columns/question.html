@@ -143,6 +143,9 @@
 
 <script>
     function submitAnswer(answer, button) {
+        const form = document.querySelector('.answer-form');
+        if (form.dataset.sent) return;                  // one answer a question
+        form.dataset.sent = '1';
         if (button) button.classList.add('is-chosen');   // the pick stays lit while the result loads
         // Create a hidden input for the answer
         const hiddenInput = document.createElement('input');
@@ -151,11 +154,11 @@
         hiddenInput.value = answer;
 
         // Add the hidden input to the form
-        const form = document.querySelector('.answer-form');
         form.appendChild(hiddenInput);
 
-        // Submit the form
-        form.submit();
+        // requestSubmit fires the submit event, which stops this page's checks for
+        // updates: they must not leave for the board before the answer has.
+        if (form.requestSubmit) form.requestSubmit(); else form.submit();
     }
 </script>
 

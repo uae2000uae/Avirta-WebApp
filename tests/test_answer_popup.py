@@ -61,3 +61,26 @@ def test_popup_shows_once_without_scores(client, room):
 def test_old_result_address_returns_to_the_board(client, room):
     resp = client.get(f"/result/{ROOM}?is_correct=True")
     assert resp.status_code == 302 and resp.headers["Location"].endswith(f"/game_room/{ROOM}")
+
+
+def test_a_stale_cookie_cannot_change_the_verdict(client, room):
+    """A signed-in host's page polls every second, and a late reply can put an older
+    session cookie back. The pop-up must still show how the last answer was scored."""
+    for stale, verdict, expected in ((True, "incorrect", "Sorry, Host."), (False, "correct", "Great job, Host!")):
+        room.current_player, room.last_answer = "Host", None
+        with client.session_transaction() as s:
+            s["current_question"] = dict(QUESTION)
+        room.open_question = dict(QUESTION)
+        evaluate(client, verdict)
+        with client.session_transaction() as s:        # the late reply lands here
+            s["answer_result"] = {"room_id": ROOM, "is_correct": stale, "player": "Sam"}
+            s.pop("answer_seen", None)
+        assert expected in client.get(f"/game_room/{ROOM}").get_data(as_text=True)
+
+
+def test_background_checks_leave_the_session_cookie_alone(client, room):
+    with client.session_transaction() as s:
+        s.permanent = True                             # signed in with Google
+    client.get(f"/game_room/{ROOM}")
+    resp = client.get(f"/api/game_updates/{ROOM}")
+    assert resp.status_code == 200 and "Set-Cookie" not in resp.headers

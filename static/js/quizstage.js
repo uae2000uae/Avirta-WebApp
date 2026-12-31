@@ -68,6 +68,7 @@
 
     var state = null;
     var drawn = {};            // last drawn value of each part of the page
+    var wallDrawn = false;     // Photo Wall: the wall was just drawn, its titles are not sized yet
     var deadline = 0;          // when the open question runs out (ms)
     var timerSeq = 0;          // question the deadline belongs to
     var shownSeconds = null;
@@ -162,6 +163,7 @@
       var box = byId('stage-wall');
       if (!box) return;
       var show = !!state.wall && state.phase === 'ready';
+      drawStrip(show);
       if (!changed('wall', [show, state.wall, state.can_pick])) return;
       box.hidden = !show;
       box.replaceChildren();
@@ -186,7 +188,29 @@
         wall.appendChild(column);
       });
       box.appendChild(wall);
-      if (window.AvirtaUI && window.AvirtaUI.fitTitles) window.AvirtaUI.fitTitles(box);   // shrink long titles to fit
+      wallDrawn = true;                     // photoLayout sizes the titles, once the wall has its real width
+    }
+
+    /* Photo Wall: the live scores above the wall, the chips of the Knowledge
+     * Columns board, in turn order. They stand in for the side column. */
+    function drawStrip(show) {
+      var strip = byId('stage-strip');
+      if (!strip) return;
+      strip.parentNode.classList.toggle('on-wall', show);
+      strip.hidden = !show;
+      if (!show || !changed('strip', [state.seats, state.players, state.current_player])) return;
+      var rows = {};
+      state.players.forEach(function (row) { rows[row.name] = row; });
+      strip.replaceChildren();
+      (state.seats || Object.keys(rows)).forEach(function (name, i) {
+        var isTurn = name === state.current_player;
+        var chip = make('li', 'score-chip' + (isTurn ? ' is-turn' : ''));
+        if (isTurn) chip.setAttribute('aria-current', 'true');
+        chip.appendChild(make('span', 'score-badge', 'P' + (i + 1), { 'aria-hidden': 'true' }));
+        chip.appendChild(make('span', 'score-name', name, { dir: 'auto' }));
+        chip.appendChild(make('strong', 'score-value', rows[name] ? rows[name].score : 0));
+        strip.appendChild(chip);
+      });
     }
 
     /* Photo Wall: the photo's zoom, hint and credit. The frame itself is built
@@ -239,7 +263,14 @@
      * screen and its last the new one, never the new content in the old layout. */
     function photoLayout(on, draw) {
       var body = document.querySelector('.quiz-body');
-      var swap = function () { draw(); if (body) body.classList.toggle('has-photo', on); };
+      var swap = function () {
+        draw();
+        if (body) body.classList.toggle('has-photo', on);
+        // Only now: coming back from a photo, the wall is drawn while the page still
+        // has the photo's layout, and titles fitted to that narrow half stay tiny.
+        if (wallDrawn && window.AvirtaUI && window.AvirtaUI.fitTitles) window.AvirtaUI.fitTitles(byId('stage-wall'));
+        wallDrawn = false;
+      };
       var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (!body || body.classList.contains('has-photo') === on || !document.startViewTransition || still || document.hidden) {
         swap();

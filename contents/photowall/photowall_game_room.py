@@ -354,6 +354,7 @@ class PhotoWallRoom(QuizStageRoom):
         state.update({
             'stage': self.stage,
             'wall': self._wall(),
+            'seats': list(self.players),         # turn order: the P1, P2 ... badges above the wall
             'photo': None,
             'hint': self._texts(self.card)['hint'] if self.card and self.hint_shown and open_question else None,
             'language': self.language,

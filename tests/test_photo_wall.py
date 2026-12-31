@@ -582,6 +582,12 @@ def test_pages_photo_route_and_admin_gate(client, store, monkeypatch):
             sess["player_name"] = "Sara"
         page = client.get("/photowall/play/photowall_t1")
         assert page.status_code == 200 and 'id="stage-wall"' in page.get_data(as_text=True)
+        # The scores strip above the full-width wall: chips in turn order, whoever leads.
+        assert 'class="score-strip" id="stage-strip"' in page.get_data(as_text=True)
+        room.scores["Sara"] = 100
+        state = room.get_state()
+        assert state["seats"] == ["Ali", "Sara"] and state["players"][0]["name"] == "Sara"
+        room.scores["Sara"] = 0
         with client.session_transaction() as sess:
             token = sess["_csrf_token"]
         send = lambda action, value="": client.post(                               # noqa: E731

@@ -80,3 +80,9 @@ def test_every_game_board_has_the_night_sky_and_the_phones_do_not():
     assert "quiz-page" in _read("templates", "Fastest", "play.html")
     phone = _read("templates", "Player", "play.html")
     assert not any(selector[1:] in phone for selector in boards)
+
+
+def test_wall_titles_are_sized_after_the_photo_layout_is_gone():
+    js = _read("static", "js", "quizstage.js")
+    swap = js[js.index("var swap = function"):js.index("var still = window.matchMedia")]
+    assert js.count("fitTitles(") == 1 and swap.index("'has-photo', on") < swap.index("fitTitles(")

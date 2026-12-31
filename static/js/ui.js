@@ -126,6 +126,7 @@
   }
 
   function sweep(el) {
+    if (document.querySelector('.columns-board')) return;      // no sweeping light on Knowledge Columns
     if (!el || reduceMotion || document.visibilityState !== 'visible') return;
     el.classList.add('win-sweep');
     setTimeout(function () { el.classList.remove('win-sweep'); }, 1250);
@@ -731,13 +732,12 @@
       if (players.length && store.once('avirta-answer:' + path + ':' + (qt ? qt.textContent : ''))) cascade(players);
     }
 
-    // Result page: chime + settle + sweep on a correct answer.
+    // Knowledge Columns result: chime + settle.
     var result = document.querySelector('.result');
     if (result) {
       var good = result.classList.contains('correct');
       sfx(good ? 'correct' : 'wrong');
       cascade([result]);
-      if (good) setTimeout(function () { sweep(result); }, 260);
       document.querySelectorAll('.leaderboard-table tbody tr td:last-child').forEach(countUp);
     }
 
@@ -775,6 +775,7 @@
       head.appendChild(span);
     }
     head.style.fontSize = '';
+    span.style.overflowWrap = '';
     if (!head.offsetWidth) return;                  // not on screen yet
     var cs = getComputedStyle(head);
     var size = parseFloat(cs.fontSize);
@@ -789,6 +790,8 @@
       size -= 0.5;
       head.style.fontSize = size + 'px';
     }
+    // A word still too wide at the smallest size goes on two lines, not cut off.
+    if (span.scrollWidth > span.clientWidth + 1) span.style.overflowWrap = 'anywhere';
     return size;
   }
   // Every title on one board shares the size of the tightest one, and every

@@ -1631,8 +1631,8 @@ details.ai-advanced > .ai-advanced-body { display: flex; flex-direction: column;
     background: var(--hairline) bottom / 100% 1px no-repeat, var(--raised);
 }
 .question-list { padding: var(--s-1) 3px; flex-direction: column; column-fill: auto; }
-/* The title inside a column heading: whole words only (no breaking inside a
-   word), two lines (three on phones); ui.js lowers the size until it fits. */
+/* The title inside a column heading: whole words, two lines (three on phones);
+   ui.js lowers the size until it fits, and breaks a word only if it would be cut off. */
 .title-fit { display: block; min-width: 0; overflow-wrap: normal; word-break: normal; hyphens: none; }
 .question-item { margin-bottom: 0; }
 /* Several questions at the same score share the row: equal side-by-side buttons. */
@@ -2394,6 +2394,7 @@ html.fit-stage .fastest-body { display: grid; grid-template-columns: minmax(200p
 #hex_root .team-section { flex: 1; margin: 0; padding: 8px 12px; font-size: 14px; font-weight: bold; text-align: center; color: #fff; }
 #hex_root .active-glow { animation: turn-pulse 1.6s var(--ease) infinite; }
 #hex_root .board {
+    position: relative; z-index: 1;   /* above every team edge, so an enlarged cell is never covered */
     display: grid;
     grid-template-columns: repeat(5, 53.18px);
     justify-content: center;
@@ -2920,9 +2921,10 @@ a.feature:hover .button { background: var(--veil-2), var(--accent); }
 /* 7.9.1 Knowledge Columns: "Midnight, alive" --------------------------------
    The board, the live scores and the question card. Compact: a phone held
    upright shows the scores and the whole board on one screen; tiles grow to
-   use the height that is left and stop at 56px. Depth is painted (a darker
-   lip under each tile), never a shadow. Scoped to the host's Columns screens;
-   only the night sky is shared with the other game boards. */
+   use the height that is left and stop at 56px. The buttons are the plain ones
+   of 7.1, and nothing on the board loops: it has to run on weak screens. Scoped
+   to the host's Columns screens; only the night sky is shared with the other
+   game boards. */
 
 /* The night sky: slow stars and a turning astrolabe behind every game board
    (Columns, The Hive, and the .quiz-page games). Not on the players' phones. */
@@ -2938,25 +2940,29 @@ body.game:has(.columns-board, .columns-question-body, .quiz-page, #hex_root)::be
 body.game:has(.columns-board, .columns-question-body, .quiz-page, #hex_root)::after {
     content: ""; position: fixed; top: 54%; left: 50%; z-index: -1; pointer-events: none;
     width: min(140vmin, 980px); aspect-ratio: 1; translate: -50% -50%; opacity: .15;
-    background: var(--accent-1);
-    --astrolabe: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' fill='none' stroke='%23000'%3E%3Ccircle cx='400' cy='400' r='390' stroke-width='16' stroke-dasharray='2 18.4'/%3E%3Ccircle cx='400' cy='400' r='372'/%3E%3Ccircle cx='400' cy='400' r='250' stroke-width='10' stroke-dasharray='1.5 24.7'/%3E%3Ccircle cx='400' cy='400' r='238'/%3E%3Ccircle cx='490' cy='400' r='150'/%3E%3Cpath d='M28 400h744M400 28v744M137 137l526 526M663 137L137 663'/%3E%3C/svg%3E");
-    -webkit-mask: var(--astrolabe) center / contain no-repeat; mask: var(--astrolabe) center / contain no-repeat;
-    animation: astrolabe-turn 160s linear infinite;
+    /* A plain picture in the accent-1 colour, not a mask: a turning mask is worked
+       out again on every frame. */
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' fill='none' stroke='%23946823'%3E%3Ccircle cx='400' cy='400' r='390' stroke-width='16' stroke-dasharray='2 18.4'/%3E%3Ccircle cx='400' cy='400' r='372'/%3E%3Ccircle cx='400' cy='400' r='250' stroke-width='10' stroke-dasharray='1.5 24.7'/%3E%3Ccircle cx='400' cy='400' r='238'/%3E%3Ccircle cx='490' cy='400' r='150'/%3E%3Cpath d='M28 400h744M400 28v744M137 137l526 526M663 137L137 663'/%3E%3C/svg%3E") center / contain no-repeat;
+    animation: astrolabe-turn 160s linear infinite; will-change: rotate;
+}
+:root[data-theme="dark"] body.game:has(.columns-board, .columns-question-body, .quiz-page, #hex_root)::after {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' fill='none' stroke='%23d9b26a'%3E%3Ccircle cx='400' cy='400' r='390' stroke-width='16' stroke-dasharray='2 18.4'/%3E%3Ccircle cx='400' cy='400' r='372'/%3E%3Ccircle cx='400' cy='400' r='250' stroke-width='10' stroke-dasharray='1.5 24.7'/%3E%3Ccircle cx='400' cy='400' r='238'/%3E%3Ccircle cx='490' cy='400' r='150'/%3E%3Cpath d='M28 400h744M400 28v744M137 137l526 526M663 137L137 663'/%3E%3C/svg%3E");
 }
 @keyframes sky-drift { to { transform: translate(190px, 170px); } }
 @keyframes astrolabe-turn { to { rotate: 360deg; } }
 
 /* One screen: the board takes the height left under the 32px game bar. */
-.container:has(> .columns-board, > .page-section > .columns-question-body) { padding-block: var(--s-2); }
+.container:has(> .columns-board, > .page-section > .columns-question-body, > .quiz-photowall) { padding-block: var(--s-2); }
 .columns-board { display: flex; flex-direction: column; gap: var(--s-2); margin: 0; }
 html:not(.fit-stage) .columns-board { min-height: calc(100vh - 32px - 2 * var(--s-2)); min-height: calc(100dvh - 32px - 2 * var(--s-2)); }
-.columns-board > h1 { font-size: var(--fs-5); line-height: 1.3; }
+.columns-board > h1, .quiz-photowall h1 { font-size: var(--fs-5); line-height: 1.3; }
+body.game .columns-board > h1 { animation: none; }
 .columns-board > .section { margin: 0; padding: 0; background: none; outline: none; }
 .columns-board .game-board-section { flex: 1 1 auto; display: flex; flex-direction: column; margin: 0; }
 .columns-board .game-board { position: relative; flex: 1 1 auto; margin: 0; }
-.columns-board .category { display: flex; flex-direction: column; overflow: visible; background: none; outline: none; }
-.columns-board .category-header-grid {
-    flex: none; border-radius: var(--r-4);
+.columns-board .category, .on-wall .category { display: flex; flex-direction: column; overflow: visible; background: none; outline: none; }
+.columns-board .category-header-grid, .on-wall .category-header-grid {
+    flex: none; padding-inline: 2px; border-radius: var(--r-4);
     background: linear-gradient(var(--accent-1), var(--accent-1)) bottom / 100% 2px no-repeat, var(--edge-hi), var(--surface);
 }
 .columns-board .question-list { flex: 1 1 auto; display: flex; padding: 3px 0 0; }
@@ -2964,8 +2970,8 @@ html:not(.fit-stage) .columns-board { min-height: calc(100vh - 32px - 2 * var(--
 .columns-board .question-box { height: 100%; box-sizing: border-box; margin: 0; padding: 2px 0; border-radius: 0; }
 .columns-board .question-split { gap: 3px; }
 
-/* The scores: one chip a player, the current turn lit like a lamp. */
-.turn-row .score-strip {
+/* The scores: one chip a player, the current turn lit. */
+.turn-row .score-strip, .on-wall > .score-strip {
     display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--s-1);
     margin: 0; padding: 0; list-style: none;
 }
@@ -2984,37 +2990,22 @@ html:not(.fit-stage) .columns-board { min-height: calc(100vh - 32px - 2 * var(--
 .score-chip.is-turn { background: var(--veil-2), var(--edge-hi), var(--surface); outline: 2px solid var(--accent-1); outline-offset: -2px; }
 .score-chip.is-turn .score-badge { color: var(--on-accent); background: var(--accent); }
 .score-chip.is-turn .score-name { font-weight: bold; }
-.score-chip.is-turn::after {
-    content: ""; position: absolute; inset: -4px; border: 2px solid var(--accent-1); border-radius: 13px;
-    pointer-events: none; opacity: 0; animation: turn-lamp 2.4s ease-in-out infinite;
-}
-@keyframes turn-lamp { 50% { opacity: .55; } }
 .score-gain {
     position: absolute; inset-inline-end: var(--s-2); top: 0; z-index: 3; pointer-events: none;
     font-size: var(--fs-5); font-weight: bold; color: var(--success); animation: score-gain 1.5s var(--ease) both;
 }
 @keyframes score-gain { 0% { opacity: 0; transform: translateY(10px) scale(.7); } 25% { opacity: 1; transform: translateY(-14px) scale(1.15); } 70% { opacity: 1; } 100% { opacity: 0; transform: translateY(-34px); } }
 
-/* The tiles: brass blocks with a painted lip. */
+/* The tiles: the plain buttons of 7.1, sized to the board. */
 .columns-board .question-button {
-    --face: var(--accent);
-    --lip: color-mix(in srgb, var(--grad-2) 58%, #000);
-    height: 100%; min-height: 34px; margin: 0; padding: 0 2px 4px; border-radius: var(--r-4); font-size: 18px; line-height: 1.2;
-    background:
-        linear-gradient(var(--lip), var(--lip)) bottom / 100% 4px no-repeat,
-        linear-gradient(rgb(255 255 255 / .5), rgb(255 255 255 / .5)) top / 100% 1px no-repeat,
-        var(--face);
-    transition: transform var(--t-2) var(--ease), opacity var(--t-3) var(--ease), filter var(--t-1) var(--ease);
+    height: 100%; min-height: 34px; margin: 0; font-size: 18px; line-height: 1.2;
+    transition: transform var(--t-2) var(--ease), opacity var(--t-3) var(--ease);
 }
-.columns-board .question-button.doubled:not(:disabled) {
-    --face: linear-gradient(var(--success), var(--success));
-    --lip: color-mix(in srgb, var(--success) 58%, #000);
-    background: linear-gradient(var(--lip), var(--lip)) bottom / 100% 4px no-repeat, var(--face);
-}
+.columns-board .question-button.doubled:not(:disabled) { animation: none; }   /* green, without the pulse */
 .columns-board .question-button:hover:not(:disabled) { z-index: 1; transform: translateY(-3px); }
 .columns-board .question-button:active:not(:disabled) { transform: translateY(2px); }
 /* Played: flat, with the winner's badge or a dash. */
-.columns-board .question-button:disabled { padding-bottom: 0; background: color-mix(in srgb, var(--surface) 70%, transparent); outline-color: var(--line); font-size: 16px; }
+.columns-board .question-button:disabled { font-size: 16px; }
 .columns-board .question-button.is-won { color: var(--accent-ink); }
 .columns-board .question-button.is-just { animation: tile-turn 760ms var(--ease) backwards; }
 @keyframes tile-turn {
@@ -3028,13 +3019,20 @@ html:not(.fit-stage) .columns-board { min-height: calc(100vh - 32px - 2 * var(--
 /* The deal: headings drop in, tiles swing down (ui.js adds .enter once a room). */
 .columns-board .enter { animation: tile-deal 420ms var(--ease) backwards; animation-delay: calc(var(--i, 0) * 24ms); }
 @keyframes tile-deal { from { opacity: .35; transform: perspective(500px) rotateX(-80deg) translateY(-16px); } }
-/* A glint crosses the board now and then. */
-.columns-board .game-board::after {
-    content: ""; position: absolute; inset: 0; pointer-events: none; mix-blend-mode: soft-light;
-    background: linear-gradient(105deg, transparent 44%, rgb(255 255 255 / .4) 50%, transparent 56%) 130% 0 / 300% 100% no-repeat;
-    animation: board-glint 10s ease-in-out 3s infinite;
-}
-@keyframes board-glint { 0% { background-position: 130% 0; } 20%, 100% { background-position: -30% 0; } }
+
+/* Photo Wall while a tile is being picked (quizstage.js sets .on-wall): the same
+   layout, scores on top and the wall across the whole width. */
+.score-strip[hidden] { display: none; }
+html .quiz-photowall .quiz-body.on-wall { display: flex; flex-direction: column; align-items: stretch; }
+.on-wall > .quiz-side { display: none; }
+.on-wall > .score-strip { view-transition-name: pw-side; }      /* slides out as a photo opens, like the side column */
+html .quiz-photowall .on-wall > .quiz-stage { padding: 0; background: none; outline: none; }
+.on-wall #stage-info { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }   /* the lit chip shows the turn; this one tells screen readers */
+.on-wall .photo-wall { gap: var(--s-1); }
+.on-wall .photo-wall-tiles { flex: 1 1 auto; padding: var(--s-1) 0 0; }
+/* Compact tiles: two lines, the points under the code, with little room around them. */
+html:not(.fit-stage) .on-wall .photo-tile { gap: 1px; min-height: 40px; padding: 2px; }
+.on-wall .photo-tile-note { line-height: 1.3; }
 
 /* The question card turns over out of the picked tile, and turns again to show
    the result (cross-document view transitions; other browsers just change page). */
@@ -3054,11 +3052,10 @@ html:not(.fit-stage) .columns-board { min-height: calc(100vh - 32px - 2 * var(--
 /* Two by two at every size: long answers stay readable on a phone held sideways. */
 .columns-question-body .form-group-grid3 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .columns-question-body .option-button {
-    width: 100%; max-width: none; min-width: 0; overflow-wrap: anywhere; border-radius: var(--r-4); padding-bottom: 18px;
-    background: linear-gradient(var(--line-strong), var(--line-strong)) bottom / 100% 3px no-repeat, var(--edge-hi), var(--raised);
+    width: 100%; max-width: none; min-width: 0; overflow-wrap: anywhere;
     transition: transform var(--t-2) var(--ease), outline-color var(--t-1) var(--ease);
 }
-.columns-question-body .option-button:hover { transform: translateY(-2px); background: linear-gradient(var(--accent-1), var(--accent-1)) bottom / 100% 3px no-repeat, var(--veil-2), var(--raised); }
+.columns-question-body .option-button:hover { transform: translateY(-2px); }
 .columns-question-body .option-button:active { transform: translateY(1px); }
 .columns-question-body .option-button.is-chosen { color: var(--on-accent); background: var(--accent); }
 .columns-question-body .enter { animation: answer-rise 420ms var(--ease) backwards; animation-delay: calc(var(--i, 0) * 60ms); }
@@ -3068,10 +3065,11 @@ html:not(.fit-stage) .columns-board { min-height: calc(100vh - 32px - 2 * var(--
 
 /* Phones held upright. */
 @media (max-width: 640px) {
-    .container:has(> .columns-board, > .page-section > .columns-question-body) { width: auto; max-width: none; padding-inline: var(--s-2); }
+    .container:has(> .columns-board, > .page-section > .columns-question-body, > .quiz-photowall) { width: auto; max-width: none; padding-inline: var(--s-2); }
     .columns-board { gap: var(--s-1); }
     .columns-board .turn-row { gap: var(--s-2); }
-    .turn-row .score-strip { grid-template-columns: repeat(auto-fit, minmax(78px, 1fr)); }
+    .turn-row .score-strip, .on-wall > .score-strip { grid-template-columns: repeat(auto-fit, minmax(78px, 1fr)); }
+    .on-wall .photo-wall { gap: 3px; }
     .score-chip { grid-template-columns: auto minmax(0, 1fr); gap: 0 4px; padding: 3px 6px; }
     .score-badge { min-width: 20px; height: 18px; }
     .score-name { font-size: var(--fs-2); line-height: 1.4; }
@@ -3080,10 +3078,10 @@ html:not(.fit-stage) .columns-board { min-height: calc(100vh - 32px - 2 * var(--
     .columns-board .question-button { font-size: 16px; }
     .columns-board .question-split .question-button { font-size: 13px; }
     /* The invite tab sits beside the room name, clear of the tiles. */
-    .columns-board > h1 { padding-inline: 40px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-    body:has(.columns-board) > .qr-tab { top: 38px; align-items: flex-start; transform: translate(var(--qr-w), 0); }
-    body:has(.columns-board) > .qr-tab.is-open { transform: none; }
-    body:has(.columns-board) > .qr-tab .qr-handle { width: 34px; height: 34px; }
+    .columns-board > h1, .quiz-photowall h1 { max-width: 100%; box-sizing: border-box; padding-inline: 40px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+    body:has(.columns-board, .on-wall) > .qr-tab { top: 38px; align-items: flex-start; transform: translate(var(--qr-w), 0); }
+    body:has(.columns-board, .on-wall) > .qr-tab.is-open { transform: none; }
+    body:has(.columns-board, .on-wall) > .qr-tab .qr-handle { width: 34px; height: 34px; }
 
     /* The finished board: the result card stays on the same screen. */
     .columns-board .game-over-card { box-sizing: border-box; width: 100%; margin: 0 auto; padding: var(--s-2); }
@@ -3106,7 +3104,7 @@ html:not(.fit-stage) .columns-board { min-height: calc(100vh - 32px - 2 * var(--
     .columns-question-body .room-info th { width: auto; padding: 0; }
     .columns-question-body .room-info td { order: -1; flex: 1 0 100%; padding: 0; font-size: var(--fs-3); line-height: 1.3; }
     .columns-question-body .question-text { margin-bottom: var(--s-2); padding: var(--s-2) var(--s-3); font-size: 20px; line-height: 1.45; }
-    .columns-question-body .option-button { padding: var(--s-2) var(--s-1) 13px; line-height: 1.35; }
+    .columns-question-body .option-button { padding: var(--s-2) var(--s-1); line-height: 1.35; }
     .columns-question-body .timer-container { height: auto; gap: var(--s-2); margin-top: var(--s-1); }
     .columns-question-body .timer-container p, .columns-question-body .timer-container h4 { margin: 0; }
 }

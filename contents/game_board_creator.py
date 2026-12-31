@@ -470,8 +470,9 @@ def get_available_questions(board, answered_questions, current_player=None, play
 
                 all_questions.append((points, question_info))
 
-        # Sort by actual points in descending order (most difficult to least difficult)
-        all_questions.sort(key=lambda item: item[1]["points"], reverse=True)
+        # Sort by actual points in descending order (most difficult to least difficult),
+        # before doubling: Double Points must not move the tiles around.
+        all_questions.sort(key=lambda item: item[1]["points"] // (2 if item[1]["doubled"] else 1), reverse=True)
 
         # Add questions to the available dictionary (all questions per score)
         for points, question_info in all_questions:
